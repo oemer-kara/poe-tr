@@ -93,14 +93,6 @@ Bu komut `act1/*.json` dosyalarındaki çevirileri okuyup `tools/NPCTextAudio_pa
 
 ⚠️ **Uyarı**: Oyun dosyalarını değiştirmek ToS'a aykırı olabilir. Risk size aittir. Sorun olursa PoE launcher'dan dosya doğrulaması yapabilirsiniz.
 
-## İhtiyaç Duyulan
-
-- [ ] Act 1 quest metinleri (QuestStates, NPCTalk tabloları)
-- [ ] Act 1 yeşil NPC yazıları
-- [ ] Act 2-10 NPC diyalogları
-- [ ] Quest isimleri
-- [ ] Patcher'ı diğer tablolara genişletme
-
 ## Lisans
 
 MIT

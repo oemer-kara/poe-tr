@@ -1,0 +1,24 @@
+{
+  "npc": "Wounded Exile",
+  "act": 1,
+  "dialogues": [
+    {
+      "id": "WoundedExileBeachWeapon",
+      "topic": "Beach - Has Weapon",
+      "en": "You and I, we're the only ones that made it to shore... Alive, anyway.\r\n\r\nLooks like you found something you can defend yourself with. Good, this place is crawling with criminals. There's smoke rising just east of here. Could be worth checking if there's-",
+      "tr": "Sen ve ben, kıyıya çıkabilen tek biziz... Sağ olarak, en azından.\r\n\r\nKendini savunacak bir şey bulmuşsun. İyi, burası suçluyla kaynaşıyor. Doğuda bir duman yükseliyor. Belki bir baksan-"
+    },
+    {
+      "id": "WoundedExileBeachWeaponCont",
+      "topic": "Beach - Weapon Continue",
+      "en": "That'll do for now. I thought I saw some smoke rising just north of here. Could be worth checking if-",
+      "tr": "Şimdilik yeter. Kuzeyde bir duman yükseldiğini gördüm sanırım. Belki bir baksan-"
+    },
+    {
+      "id": "WoundedExileBeachNoWeapon",
+      "topic": "Beach - No Weapon",
+      "en": "You and I, we're the only ones that made it to shore... Alive, anyway.\r\n\r\nThis place is crawling with criminals. Find something you can defend yourself with.",
+      "tr": "Sen ve ben, kıyıya çıkabilen tek biziz... Sağ olarak, en azından.\r\n\r\nBurası suçluyla kaynaşıyor. Kendini savunacak bir şey bul."
+    }
+  ]
+}

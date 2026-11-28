@@ -1,0 +1,60 @@
+{
+  "npc": "Fairgraves",
+  "act": 1,
+  "dialogues": [
+    {
+      "id": "FairgravesIntroduction",
+      "topic": "Introduction",
+      "en": "Frankly I would've been surprised if you <italic>{hadn't} recognised me. Yes, tis I, Captain Sigmund Fairgraves. Wave Tamer, Piratebane, and conveyor of civilisation to barbaric lands. \r\n\r\nSo what am I doing here, apart from blowing my own bugle? I'm marooned. Languishing, thanks to a pair of pretty blue eyes.",
+      "tr": "Açıkçası beni tanımasaydın <italic>{asıl o zaman} şaşırırdım. Evet, karşında duran bizzat Kaptan Sigmund Fairgraves. Dalgaların Efendisi, Korsanların Belası, medeniyetin barbar diyarlara taşıyıcısı.\r\n\r\nPeki burada ne işim var, kendi kendimi övmek dışında? Mahsur kaldım. Bir çift güzel mavi gözün yüzünden burada çürüyorum."
+    },
+    {
+      "id": "FairgravesAllflameQuest",
+      "topic": "Allflame Quest",
+      "en": "Stuck fast in the filthy mud of Wraeclast, thanks to one sultry little slave girl. I liberated her from the flesh pits of Trarthus and she repaid me in full, with sleight of hand and swift feet. Turned the coat of my first mate, took my hard-earned Allflame, and with it the wind out of my sails.\r\n\r\nFind my Allflame, I beg of you. Until I feel its warmth again, I'm trapped here, high and dry until the sun's final setting.",
+      "tr": "Wraeclast'ın pis çamuruna saplandım kaldım, hep o cilveli küçük cariye yüzünden. Trarthus'un köle çukurlarından kurtardım kızı, o da bana el çabukluğu ve taban tepiyle karşılığını verdi. Güvertecibaşımı kandırdı, emek verdiğim Allflame'imi aldı, yelkenlerimi de söndürdü.\r\n\r\nAllflame'imi bul, yalvarırım. Onun sıcaklığını tekrar hissetmeden buradan kurtulamam. Güneşin son batışına kadar burada çakılı kalacağım."
+    },
+    {
+      "id": "FairgravesOnAllflame",
+      "topic": "On Allflame",
+      "en": "I hunted the vagaries of a near-forgotten myth to a shattered cathedral in the inner Empire. I took the Allflame, and encased it within a lantern of pure silver... the only element it seemed incapable of consuming.\r\n\r\nOh, the Allflame does many a marvellous thing, in the hands of one who knows how to harness its power. Banish any thoughts of using it for yourself. It would burn you alive.",
+      "tr": "Neredeyse unutulmuş bir efsanenin izini sürdüm, İmparatorluk'un iç bölgelerindeki yıkık bir katedrale kadar. Allflame'i aldım ve saf gümüşten bir fenere kapattım... yutamadığı tek element buydu.\r\n\r\nAllflame, gücünü kullanmayı bilen ellerde harikalar yaratır. Ama onu kendin kullanmayı aklından bile geçirme. Seni diri diri yakar."
+    },
+    {
+      "id": "FairgravesOnReal",
+      "topic": "On Being Real",
+      "en": "So, you take me for a phantom? Or perhaps a charlatan with most unusual working conditions? I assure you, I am neither.\r\n\r\nThe Allflame has bestowed a unique gift upon me. Return it, and a small portion of that gift will be yours.",
+      "tr": "Yani beni hayalet mi sandın? Yoksa alışılmadık koşullarda çalışan bir şarlatan mı? Emin ol, ikisi de değilim.\r\n\r\nAllflame bana eşsiz bir armağan bahşetti. Onu geri getir, bu armağanın küçük bir payı da senin olsun."
+    },
+    {
+      "id": "FairgravesOnMerveil",
+      "topic": "On Merveil",
+      "en": "My loveliest neighbour in this most salubrious of neighbourhoods. Facing Merveil and finding my Allflame are two mutually exclusive endeavours. I'd much prefer you to live to see your errand fulfilled.\r\n\r\nAlthough, it is possible that my wayward slave girl fell prey to one of Merveil's slithering progeny. If that be the case, you look resourceful enough to handle a tentacled wench or two. But if Merveil herself has my flame, be very wary. That necklace of hers provides the old siren with some subtle wiles indeed.",
+      "tr": "Bu enfes mahallenin en güzel komşum. Merveil'le yüzleşmek ve Allflame'imi bulmak birbirini tutmayan iki iş. Görevini tamamlayana kadar hayatta kalmanı tercih ederim açıkçası.\r\n\r\nGerçi, kaçak cariyemin Merveil'in sürünen yavrularından birine yem olmuş olması mümkün. Öyleyse, bir iki dokunaçlı kaltakla başa çıkacak kadar becerikli görünüyorsun. Ama Allflame'im Merveil'in kendisindeyse çok dikkatli ol. O kolyesi yaşlı sirene bayağı sinsi kurnazlıklar veriyor."
+    },
+    {
+      "id": "FairgravesOnNecklace",
+      "topic": "On Necklace",
+      "en": "If the history books are to be believed, Daresso the Daring presented the necklace to Merveil on bended knee. And from the moment he placed that little chunk of Wraeclast at her throat, Merveil began to sing. It's told her sweet voice grew to fill even the largest concert halls of Oriath, and brought warmth to even the coldest of hearts.\r\n\r\nBut then she began to change. Her mind and body twisted, as did her songs. The sweetness remained while the sanity fled. Knowing what little I do about the powers that lie dormant here in Wraeclast, I'd surmise that if you have Merveil's necklace, you have the Siren's voice.",
+      "tr": "Tarih kitaplarına inanılacaksa, Cesur Daresso o kolyeyi diz çökerek Merveil'e sunmuş. O küçük Wraeclast parçasını boynuna taktığı andan itibaren Merveil şarkı söylemeye başlamış. Tatlı sesinin Oriath'ın en büyük konser salonlarını bile doldurduğu, en soğuk kalpleri bile ısıttığı söylenir.\r\n\r\nAma sonra değişmeye başlamış. Aklı ve bedeni bozulmuş, şarkıları da öyle. Tatlılık kalmış ama akıl gitmiş. Wraeclast'ta uykuda yatan güçler hakkında bildiklerime dayanarak şunu söyleyebilirim: Merveil'in kolyesine sahipsen, Siren'in sesine sahipsindir."
+    },
+    {
+      "id": "FairgravesAllflameGiven",
+      "topic": "Allflame Given",
+      "en": "My Allflame. My blessed, damned Allflame!\r\n\r\nOh, you want your moment in the firelight now, do you? Unfortunately, necessity is what it is, and for the Allflame to give life it must first be kindled <italic>{with} life. And since suitable kindling is in short supply around these parts, I have little option but to make do with what I have.\r\n\r\nNamely, you.",
+      "tr": "Allflame'im. Kutsal, lanetli Allflame'im!\r\n\r\nŞimdi sen de ateşin ışığından payını almak istiyorsun, öyle mi? Ne yazık ki zorunluluk zorunluluktur ve Allflame'in hayat vermesi için önce hayatla <italic>{tutuşturulması} gerek. Bu civarda uygun yakacak da kıt olduğundan, elimdekiyle idare etmekten başka çarem yok.\r\n\r\nYani sen."
+    },
+    {
+      "id": "FairgravesBetrayal",
+      "topic": "Betrayal",
+      "en": "Oh, you want your moment in the firelight now, do you? Unfortunately, necessity is what it is, and for the Allflame to give life it must first be kindled <italic>{with} life. And since suitable kindling is in short supply around these parts, I have little option but to make do with what I have.\r\n\r\nNamely, you.",
+      "tr": "Şimdi sen de ateşin ışığından payını almak istiyorsun, öyle mi? Ne yazık ki zorunluluk zorunluluktur ve Allflame'in hayat vermesi için önce hayatla <italic>{tutuşturulması} gerek. Bu civarda uygun yakacak da kıt olduğundan, elimdekiyle idare etmekten başka çarem yok.\r\n\r\nYani sen."
+    },
+    {
+      "id": "FairgravesAttacks",
+      "topic": "Attacks",
+      "en": "Please understand that as a gentleman of honour, it pains me greatly to do this. Hard times call for hard hearts. I'm sure, were the circumstances reversed, you'd do precisely the same.",
+      "tr": "Anlaman gerekir ki, namuslu bir beyefendi olarak bunu yapmak beni derinden üzüyor. Zor zamanlar katı yürekler gerektirir. Eminim roller değişse, sen de aynısını yapardın."
+    }
+  ]
+}

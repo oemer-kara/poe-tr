@@ -40,7 +40,8 @@ function encodeUtf16(str) {
 
 // --- Load translations ---
 const trMap = new Map();
-for (const file of ['bestel.json', 'nessa.json', 'tarkleigh.json']) {
+import { readdirSync } from 'node:fs';
+for (const file of readdirSync(join(projectRoot, 'act1')).filter(f => f.endsWith('.json'))) {
   const data = JSON.parse(readFileSync(join(projectRoot, 'act1', file), 'utf-8'));
   for (const entry of data.dialogues) trMap.set(entry.id, entry.tr);
 }
