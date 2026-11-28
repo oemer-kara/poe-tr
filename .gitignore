@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+*.bak
+
+# Binary game data (too large for git)
+tools/*.datc64
+tools/VisualGGPK2/
+
+# Exported tables and cache (can be regenerated)
+export/tables/
+export/.cache/
+
+# Superseded scripts
+tools/patch_dialogue.py

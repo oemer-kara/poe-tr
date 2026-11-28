@@ -1,0 +1,156 @@
+{
+  "npc": "Tarkleigh",
+  "act": 1,
+  "dialogues": [
+    {
+      "id": "TarkleighHillockReward",
+      "topic": "Hillock Reward",
+      "en": "Fine work with Hillock. Where'd you learn to fight like that? No, forget I asked. We exiles have no history. Dominus took it from us when he had his Blackguards dump us in the water out there.\r\n\r\nHere, got something for you. Should help you kill a few more of those undead bastards. No, don't bother thanking me. The way I figure it, the longer we fighters live, the longer everyone lives.",
+      "tr": "Hillock'u güzel hallettin. Böyle dövüşmeyi nereden öğrendin? Boş ver, sormasaydım. Biz sürgünlerin geçmişi yok. Dominus elimizden aldı, Karagömleklilerine bizi denize attırdığında.\r\n\r\nAl, sana bir şey var. Birkaç hortlak daha devirmene yarar. Teşekkür etme. Hesap basit: biz dövüşenler ne kadar ayakta kalırsak, herkes o kadar yaşar."
+    },
+    {
+      "id": "TarkleighIntroduction",
+      "topic": "Introduction",
+      "en": "Fine work with Hillock. Where'd you learn to fight like that? No, forget I asked. We exiles have no history. Dominus took it from us when he had his Blackguards dump us in the water out there.",
+      "tr": "Hillock'u güzel hallettin. Böyle dövüşmeyi nereden öğrendin? Boş ver, sormasaydım. Biz sürgünlerin geçmişi yok. Dominus elimizden aldı, Karagömleklilerine bizi denize attırdığında."
+    },
+    {
+      "id": "TarkleighBrutusQuest",
+      "topic": "Brutus Quest",
+      "en": "There's a fine line between man and monster. Brutus, the Warden of Axiom Prison... he crossed that line long ago. A big lad, and as you know from Hillock, big lads are slow. Hit and run, that's the way to cut them down to size. Unless there's thaumaturgy involved. Then forget the 'hitting' bit. Just run.",
+      "tr": "İnsanla canavar arasında ince bir çizgi var. Axiom Hapishanesi Müdürü Brutus... o çizgiyi çoktan geçti. Kocaman herif, Hillock'tan bilirsin, iri olanlar ağır olur. Vur kaç, büyüğü yıkmanın yolu bu. Tabii işin içinde büyü yoksa. Varsa vurma kısmını unut. Sadece kaç."
+    },
+    {
+      "id": "TarkleighBrutusDead",
+      "topic": "Brutus Dead",
+      "en": "The Warden's free of his own prison? Well, since you're so bloody determined to cheat the britches off death, you'd better have one of these... for luck. \r\n\r\nAnd when they write the song about you, just be sure to mention that it was Tarkleigh who taught you everything you know.",
+      "tr": "Müdür kendi hapishanesinden kurtuldu ha? Madem ölüme bu kadar kafa tutmaya kararlısın, al şunu... uğurun olsun. \r\n\r\nSenin hakkında türkü yazdıklarında, her şeyi Tarkleigh'den öğrendiğini söylemeyi unutma yeter."
+    },
+    {
+      "id": "TarkleighOnTown",
+      "topic": "On Town",
+      "en": "Founded by Marceus Lioneye as a supply station for his campaigns against the Karui. In its day, Lioneye's Watch could be defended by just a small garrison of well-armed legionnaires.\r\n\r\nWhat have I got? A handful of starving criminals with driftwood clubs and rusted hatchets.",
+      "tr": "Burayı Marceus Lioneye kurmuş, Karui seferlerinde ikmal noktası olarak. Zamanında birkaç iyi silahlı lejyoner savunmaya yetiyormuş.\r\n\r\nBende ne var? Bir avuç aç suçlu, ellerinde odun parçası ve paslı balta."
+    },
+    {
+      "id": "TarkleighOnZombies",
+      "topic": "On Zombies",
+      "en": "The Eternal Empire has some right nasty leftovers. Whether it's something in the air or in the water, no one stays dead in Wraeclast... not the first time. Can take a little while, but sooner or later corpses wake up and go looking for breakfast.",
+      "tr": "Ebedi İmparatorluk'tan fena pislikler kalmış geride. Havadan mı sudan mı bilinmez ama Wraeclast'ta kimse ölü kalmıyor... ilk seferinde en azından. Biraz zaman alır ama eninde sonunda cesetler uyanıp kahvaltılık aramaya başlıyor."
+    },
+    {
+      "id": "TarkleighOnMerveil",
+      "topic": "On Merveil",
+      "en": "If you have to quench your curiosity about Merveil, go look at the corsairs that haunt the grave of ships. Like any mother, Merveil's got hungry mouths to feed.",
+      "tr": "Merveil'i bu kadar merak ediyorsan, git gemi mezarlığındaki korsanlara bir bak. Her ana gibi Merveil'in de doyurması gereken aç ağızları var."
+    },
+    {
+      "id": "TarkleighOnRhoas",
+      "topic": "On Rhoas",
+      "en": "Rhoas? Overgrown chickens with a murderous streak. If you're not careful, they'll talon your guts out and snap them up like big, fat worms.\r\n\r\nThat said, be sure to rifle through their nests if you get the chance. Rhoas are like magpies, attracted to what shines.",
+      "tr": "Rhoalar mı? Cana kıyıcı dev tavuklar. Dikkat etmezsen pençeleriyle bağırsaklarını söker, tombul solucan gibi yutuverir.\r\n\r\nAma fırsat bulursan yuvalarını karıştır. Rhoalar saksağan gibi, parlayan her şeye düşkündür."
+    },
+    {
+      "id": "TarkleighOnCannibals",
+      "topic": "On Cannibals",
+      "en": "Though they might look like you or I, behind those eyes there's nothing but darkness and hunger. Whatever's got inside those folks... is not even close to being human.",
+      "tr": "Dıştan sana bana benziyorlar ama o gözlerin arkasında karanlık ve açlıktan başka bir şey yok. İçlerine ne girdiyse... insana uzaktan yakından benzemez."
+    },
+    {
+      "id": "TarkleighOnBestel",
+      "topic": "On Bestel",
+      "en": "That hat Bestel wears? Saw him pluck it from the real captain's head, right before the cannibals barbequed the poor bastard. Waste not want not, I suppose.\r\n\r\nYes, Bestel's got a gift for telling tales but I'd never call him a liar. The truth's always in there. You just have to listen for it.",
+      "tr": "Bestel'in şapkası mı? Yamyamlar zavallı herifi ızgaraya vermeden hemen önce gerçek kaptanın kafasından kaptığını gördüm. Atılacak hali yok tabii.\r\n\r\nEvet, Bestel hikâye anlatmayı sever ama ona yalancı demem. Gerçek hep bir yerlerde gizlidir. Dinlemeyi bileceksin."
+    },
+    {
+      "id": "TarkleighMerveilDead",
+      "topic": "Merveil Dead",
+      "en": "Damn me! I didn't think it possible. All these souls Merveil and her brood have consumed over the years... you've done right by those that are dead, and by those who still might live.",
+      "tr": "Allah Allah! Olacağına inanmazdım. Yıllardır Merveil ve soyu yüzünden yok olan bunca can... Hem ölenlerin hem hâlâ yaşayabileceklerin hakkını verdin."
+    },
+    {
+      "id": "TarkleighOnNessa",
+      "topic": "On Nessa",
+      "en": "Nessa's the one keeps the rest of us from losing our minds. To be honest, when she first arrived, I didn't think she'd survive more than a day, two at most. She's been proving me wrong every dawn since.\r\n\r\nHeard a bard once sing that \"the fairest flowers bloom in the foulest places\". He was bloody well right.",
+      "tr": "Nessa olmasaydı çoktan aklımızı kaçırmıştık. Açık söyleyeyim, ilk geldiğinde bir gün dayanır dedim, fazlası iki. O günden beri her sabah beni haksız çıkarıyor.\r\n\r\nBir ozan duymuştum, \"en güzel çiçekler en pis toprakta açar\" diye. Çok haklıymış."
+    },
+    {
+      "id": "TarkleighOnTunnel",
+      "topic": "On Tunnel",
+      "en": "The Submerged Passage doesn't look like it's always been underwater, and I'd wager it has something to do with those empty sockets in the cliff face. Whatever filled them... are long lost now. Though if they were shiny, who knows, maybe they're decorating some rhoa nests?",
+      "tr": "Sualtı Geçidi hep böyle su altında değilmiş gibi duruyor, kayalıktaki o boş yuvalarla da alakası vardır eminim. İçlerinde ne vardıysa... çoktan kaybolmuş. Parlak bir şeylerse, kim bilir, belki şimdi bir rhoa yuvasını süslüyordur."
+    },
+    {
+      "id": "TarkleighOnGlyphs",
+      "topic": "On Glyphs",
+      "en": "I've spent enough time smuggling from coast to coast to know that those shells don't come from these waters. They're Karui, and look about right to fit into that rock wall in the Mud Flats. I say complete the set, fit them into the sockets, and stand well back.",
+      "tr": "Kıyıdan kıyıya yeteri kadar kaçakçılık yaptım, o kabuklar bu sulardan değil. Karui malı, Çamur Düzlükleri'ndeki kaya duvara tam oturur gibi duruyor. Bence takımı tamamla, yuvalara yerleştir, sonra iyice uzaklaş."
+    },
+    {
+      "id": "TarkleighDeepDweller",
+      "topic": "Deep Dweller",
+      "en": "Now that you've drained that passage, best I warn you about something.\r\n\r\nI was running down a wounded rhoa, one night's eve, when I glimpsed something in that water-logged cavern. Looked a bit like a sand spitter, only the size of a bloody ox.\r\n\r\nI reckon it's nesting down in those flooded depths somewhere. If you're going that way then do us a favour. Spill the old shield crab's guts before it gets hungry and comes looking for us.",
+      "tr": "Madem geçidin suyunu boşalttın, seni bir şey hakkında uyarayım.\r\n\r\nBir gece yaralı bir rhoayı kovalıyordum, o su basmış mağarada bir şey gördüm. Kum tükürücüye benziyordu ama öküz kadardı.\r\n\r\nO su basmış derinliklerde bir yerde yuvalanmış olmalı. Oraya gideceksen bize bir iyilik yap. O yaşlı zırhlı yengecin işini, acıkmadan önce bitir."
+    },
+    {
+      "id": "TarkleighDeadDweller",
+      "topic": "Dead Dweller",
+      "en": "You managed to kill a Grandaddy Crab? A pity you couldn't lug it up out of the caves for us. Could have made quite the chowder out of it. No matter. We've got one less reason to fear the dark and I've got one more thing to thank you for.",
+      "tr": "O dev yengeci öldürdün mü? Mağaradan yukarı çıkaramamanız yazık, fena çorba yapardık. Neyse. Karanlıktan korkacak bir sebebimiz azaldı, sana teşekkür edecek bir sebebim de arttı."
+    },
+    {
+      "id": "TarkleighFetidPoolQuest",
+      "topic": "Fetid Pool Quest",
+      "en": "Got a job for you, if you're willing. There's a pool near the Mud Flats needs investigating. You'll smell it before you see it. Stinks like a carcass in high summer. But that's not the worst of it.\r\n\r\nDead birds walking. Animals don't rise up again the same as people do here. So if they aren't raising themselves, what's doing it for them? The answer's in that Fetid Pool. \r\n\r\nClear the place out and kill whatever's raising those rhoas. We've got enough living dead to contend with already.",
+      "tr": "İstersen sana bir iş var. Çamur Düzlükleri yakınında bir göl var, bakılması lazım. Görmeden kokusunu alırsın. Yaz sıcağında leş gibi kokuyor. Ama asıl kötüsü o değil.\r\n\r\nÖlü kuşlar yürüyor. Hayvanlar burada insanlar gibi kendi kendine dirilmez. Kendileri yapmıyorsa, yapan ne? Cevap o Kokmuş Göl'de.\r\n\r\nOrayı temizle ve rhoaları dirilteni öldür. Zaten başımızdaki yaşayan ölüler yetip de artıyor."
+    },
+    {
+      "id": "TarkleighFetidPoolQuestVisited",
+      "topic": "Fetid Pool Quest (Visited)",
+      "en": "You've seen the Fetid Pool, have you? Or smelt it, rather. Stinks like a carcass in high summer. But that's not the worst of it.\r\n\r\nDead birds walking. Animals don't rise up again the same as people do here. So if they aren't raising themselves, what's doing it for them? The answer's in that Fetid Pool. \r\n\r\nClear the place out and kill whatever's raising those rhoas. We've got enough living dead to contend with already.",
+      "tr": "Kokmuş Göl'ü gördün ha? Daha doğrusu kokladın. Yaz sıcağında leş gibi kokuyor. Ama asıl kötüsü o değil.\r\n\r\nÖlü kuşlar yürüyor. Hayvanlar burada insanlar gibi kendi kendine dirilmez. Kendileri yapmıyorsa, yapan ne? Cevap o Kokmuş Göl'de.\r\n\r\nOrayı temizle ve rhoaları dirilteni öldür. Zaten başımızdaki yaşayan ölüler yetip de artıyor."
+    },
+    {
+      "id": "TarkleighNecromancer",
+      "topic": "Necromancer",
+      "en": "A necromancer? Just the one, was it? Guess the bastard got a bit lonely, decided to make himself some pets. \r\n\r\nWell, good to see you don't mind getting your hands good and filthy. Here... to mark a dirty job well done.",
+      "tr": "Ölü büyücüsü mü? Bir taneydi yani? Herif canı sıkılmış, kendine evcil hayvan yapmaya kalkmış demek ki.\r\n\r\nElini kirletmekten korkmaman iyi. Al şunu... pis ama güzel yapılmış bir işin karşılığı."
+    },
+    {
+      "id": "TarkleighOnCutOff",
+      "topic": "On Cut Off",
+      "en": "Why would Piety go and cut us off from the interior? Thankfully, I don't have it in me to know what that witch thinks.\r\n \r\nBut I reckon you'll work it out, once you've lowered Shavronne's Barricade for us, of course.",
+      "tr": "Piety niye tutup bizi iç bölgelerden kesti ki? İyi ki o cadının kafasından ne geçtiğini anlayacak kapasitem yok.\r\n \r\nAma sen çözersin, tabii Shavronne'un Barikatı'nı bizim için indirdikten sonra."
+    },
+    {
+      "id": "TarkleighOnRoad",
+      "topic": "On Road",
+      "en": "I've travelled inland, on the Emperor's Road via the Prisoner's Gate. Had to skirt around Axiom Prison... that's the holdfast of Brutus, the Warden. Bloody treacherous trip, it was.\r\n\r\nWorth it? There's forest inland. Game, berries, fruit... more food than we can scrounge here. \r\n\r\nBut most here wouldn't survive the journey. Would be a damn sight easier if we could pass through the Prison. Tell you what... you carve us a path up the coast, find us a way past or through Brutus, and you'll have more than a few lives owing to you.",
+      "tr": "İç bölgelere gittim, İmparator Yolu'ndan, Mahkum Kapısı üzerinden. Axiom Hapishanesi'ni dolanmak zorunda kaldım... Müdür Brutus'un kalesi orası. Berbat bir yolculuktu.\r\n\r\nDeğdi mi? İçeride orman var. Av, böğürtlen, meyve... burada bulabileceğimizden kat kat fazla yiyecek.\r\n\r\nAma buradakilerin çoğu o yoldan sağ çıkamaz. Hapishane'den geçebilsek hayat çok daha kolay olurdu. Şöyle yapalım... sen bize kıyı boyunca bir yol aç, Brutus'un etrafından ya da içinden geçecek bir yol bul, epey can sana borçlu kalır."
+    },
+    {
+      "id": "TarkleighOnOpenedRoad",
+      "topic": "On Opened Road",
+      "en": "You found a way to bring down Shavronne's Barricade? It's at times like these I recall I'm a man of action, not words. Should we encounter each other in the forest, the roast boar's on me, my friend.",
+      "tr": "Shavronne'un Barikatı'nı indirmenin yolunu mu buldun? İşte böyle zamanlarda hatırlıyorum, ben lafla değil işle adam olan birisiyim. Ormanda karşılaşırsak domuz çevirme benden, dostum."
+    },
+    {
+      "id": "TarkleighOnGoatmen",
+      "topic": "On Goatmen",
+      "en": "There's many a way to die in Wraeclast. Most of them are mercifully quick. But you get caught alive by the goatmen, you'll wish by any god you believe in that you hadn't.\r\n\r\nI've heard some of the more superstitious exiles say there's a deity these goatmen worship. Abberath, Eater of Agony. Sounds like a right bastard, if you ask me. So if the goatmen hand you an invitation to go have dinner with the Cloven God, tell them where to stick it.",
+      "tr": "Wraeclast'ta ölmenin yolu çok. Çoğu en azından çabuk olur. Ama keçi adamlara canlı yakalanırsan, inandığın ne tanrı varsa yakalanmasaydım diye yalvarırsın.\r\n\r\nBatıl inançlı sürgünlerden duydum, bu keçi adamların taptığı bir tanrı varmış. Acı Yiyici Abberath. Bana sorarsan tam bir alçak. Keçi adamlar seni Toynaklı Tanrı'yla yemeğe çağırırsa, o daveti nereye koyacaklarını söyle."
+    },
+    {
+      "id": "TarkleighOnLettersOfExile",
+      "topic": "On Letters of Exile",
+      "en": "I've seen many an exile pass through Lioneye's Watch. And many more that simply pass on. Those letters are my way of keeping track... of remembering.\r\n\r\nOriath might want to forget us all, but I'll be damned if I will.",
+      "tr": "Lioneye's Watch'tan geçen çok sürgün gördüm. Daha fazlası da geldi, göçtü gitti. O mektuplar benim takip etme yolum... hatırlama yolum.\r\n\r\nOriath hepimizi unutmak isteyebilir ama unutursam namerdim."
+    },
+    {
+      "id": "TarkleighOnMedicineChest",
+      "topic": "On Medicine Chest",
+      "en": "That medicine chest you found, it'll do more than you might think. The medicine will run out, it always does. But Nessa won't. Give that girl a sliver of hope and she'll carry it to the end of the world.",
+      "tr": "Bulduğun ilaç sandığı düşündüğünden çok iş yapar. İlaçlar biter, hep öyle olur. Ama Nessa bitmez. O kıza bir tutam umut ver, dünyanın sonuna kadar taşır."
+    }
+  ]
+}

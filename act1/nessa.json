@@ -1,0 +1,126 @@
+{
+  "npc": "Nessa",
+  "act": 1,
+  "dialogues": [
+    {
+      "id": "NessaIntro1",
+      "topic": "Introduction (Witch)",
+      "en": "I saw what you did to Hillock out there, Witch. Your black art is the reason you're here, in exile. It may also be the only thing that allows you to see another dawn.\r\n\r\nI'm Nessa. And I suppose I should thank you for ridding us of that putrid giant. Back in Oriath I judged your kind without hesitation. In Wraeclast, I don't have that luxury.",
+      "tr": "Hillock'a ne yaptığını gördüm, Cadı. Kara büyün yüzünden buradasın, sürgünde. Ama yarını göreceksen, seni kurtaracak olan da o büyün.\r\n\r\nBen Nessa. O kokmuş devden bizi kurtardığın için teşekkür etmeliyim. Oriath'tayken senin gibilere gözümü kırpmadan hüküm verirdim. Burada o lüksüm yok."
+    },
+    {
+      "id": "NessaIntro2",
+      "topic": "Introduction (Marauder)",
+      "en": "Tala moana, Marauder of Ngamakanui. No need to be surprised, Karui. My father and I were amongst those who tried to save your people from ignorance and damnation. My father paid for his arrogance with his life. I'm still paying for mine.\r\n\r\nI'm Nessa. And I suppose I should thank you ridding us of Hillock, that putrid giant you felled out there.\r\n\r\nBe careful in the days to come. Karui savagery is nothing when compared to the ferocity that is Wraeclast.",
+      "tr": "Tala moana, Ngamakanui'nin Marauder'ı. Şaşırma Karui. Babamla ben, senin halkını cehaletten kurtarmaya çalışanlardandık. Babam bu kibrinin bedelini canıyla ödedi. Ben hâlâ ödüyorum.\r\n\r\nBen Nessa. Dışarıda o pis devi deviren sensin, sağ ol.\r\n\r\nBundan sonraki günlerde dikkat et. Karui vahşeti, Wraeclast'ın yanında hiç kalır."
+    },
+    {
+      "id": "NessaIntro3",
+      "topic": "Introduction (Ranger)",
+      "en": "I've seen you before, back in Oriath! Running like a frightened rabbit from my father and his gameskeepers. Fleet as a fox you were, even with that leg of prize venison over your shoulder. And from what I saw you do to Hillock, you've grown even faster since then.\r\n\r\nI'm Nessa, and I suppose I should thank you for ridding us of that putrid giant. \r\n\r\nI hope your speed never fails you, Ranger. It's all that stands between you and death, here in Wraeclast.",
+      "tr": "Seni hatırlıyorum, Oriath'tan! Babamın av bekçilerinden korkmuş tavşan gibi kaçıyordun. Omzunda koskoca geyik buduyla bile tilki gibi hızlıydın. Hillock'a yaptığına bakılırsa, o günden beri daha da hızlanmışsın.\r\n\r\nBen Nessa, o pis devden bizi kurtardığın için sağ ol.\r\n\r\nUmarım hızın seni hiç yarı yolda bırakmaz, Ranger. Wraeclast'ta seninle ölüm arasındaki tek şey o."
+    },
+    {
+      "id": "NessaIntro4",
+      "topic": "Introduction (Shadow)",
+      "en": "I saw what you did to Hillock out there, Shadow. Your murderous art is the reason you're here, in exile... and it'll be the one thing that sees you through to another dawn.\r\n\r\nI'm Nessa, and I suppose I should thank you for ridding us of the putrid giant. \r\n\r\nBack in Oriath, I feared your kind... condemned you from afar. In Wraeclast, I don't have that luxury.",
+      "tr": "Hillock'a ne yaptığını gördüm, Shadow. Öldürme sanatın yüzünden buradasın, sürgünde... ama yarını görmeni sağlayacak olan da o.\r\n\r\nBen Nessa, o pis devden bizi kurtardığın için sağ ol.\r\n\r\nOriath'ta senin gibillerden korkardım... uzaktan yargılardım. Burada o lüksüm yok."
+    },
+    {
+      "id": "NessaIntro5",
+      "topic": "Introduction (Duelist)",
+      "en": "Now there's a face I never expected to see in exile. The maidens of Oriath must be wailing in their beds now that their mighty Duelist has left them. Or is that why you're here? Did you perhaps choose the wrong bed in which to celebrate your conquests?\r\n\r\nI'm Nessa, and I suppose I should thank you for ridding us of Hillock, that putrid giant you felled out there.\r\n\r\nBack in Oriath, I disdained your kind. In Wraeclast, I don't have that luxury.",
+      "tr": "Sürgünde görmeyi hiç beklemezdim seni. Oriath'ın kızları, yüce Duelist'leri gidince yataklarında ağlaşıyordur şimdi. Yoksa bu yüzden mi geldin buraya? Zaferini kutlamak için yanlış yatağı mı seçtin?\r\n\r\nBen Nessa, dışarıda o pis devi deviren sensin, sağ ol.\r\n\r\nOriath'ta senin gibileri küçümserdim. Burada o lüksüm yok."
+    },
+    {
+      "id": "NessaIntro6",
+      "topic": "Introduction (Templar)",
+      "en": "I know you. The blasphemer. That's what my father called you. God saw fit to drown my father, and everyone else I ever loved. I wonder what fate He has in store for you.\r\n\r\nI'm Nessa, and I suppose I should thank you for ridding us of Hillock, that putrid giant you felled out there. \r\n\r\nYou know, back in Oriath, I was taught that God loved me. He has a funny way of showing His love, doesn't He, Templar.",
+      "tr": "Seni tanıyorum. Dinsiz. Babam sana öyle derdi. Tanrı babamı boğmaya karar verdi, sevdiğim herkesi de. Senin için neler planladığını merak ediyorum.\r\n\r\nBen Nessa, o pis devi devirdiğin için sağ ol.\r\n\r\nBiliyor musun, Oriath'ta Tanrı'nın beni sevdiğini öğrettiler bana. Sevgisini gösterme şekli pek garip, değil mi Templar."
+    },
+    {
+      "id": "NessaIntro7",
+      "topic": "Introduction (Scion)",
+      "en": "Welcome to our home away from home... for what it's worth. I'm Nessa.\r\n\r\nThat putrid giant you just laid to rest? That was Hillock. You're lucky; he's eaten stronger exiles than you. Don't count on that luck lasting. It's in short supply here in Wraeclast.\r\n\r\nStill, you've rid us of a curse, and we owe you our thanks.",
+      "tr": "Gurbet yuvamıza hoş geldin... ne ederse artık. Ben Nessa.\r\n\r\nAz önce yere serdiğin o pis dev? Hillock'tı. Şanslısın; senden güçlü sürgünleri yemiş adamdı. Ama bu şansa fazla bel bağlama. Wraeclast'ta şans çabuk tükenir.\r\n\r\nGene de bizi bir beladan kurtardın, sağ ol."
+    },
+    {
+      "id": "NessaMedicineThanks",
+      "topic": "Medicine Chest Thanks",
+      "en": "I'd almost stopped believing in miracles. This medicine chest... it's greater than the serums and salves it holds. It tells us that we can do more in Wraeclast than merely suffer. \r\n\r\nI've not much to offer in return but please, take something in thanks for what you've done.",
+      "tr": "Mucizelere inanmayı neredeyse bırakmıştım. Bu ilaç sandığı... içindeki ilaçlardan daha kıymetli. Wraeclast'ta sadece acı çekmekten başka şeyler de yapabileceğimizi gösteriyor bize.\r\n\r\nKarşılığında verecek çok şeyim yok ama lütfen, yaptıkların için şunu kabul et."
+    },
+    {
+      "id": "NessaOnTarkleigh",
+      "topic": "On Tarkleigh",
+      "en": "Tarkleigh's as good a man as you can find on this God-forsaken coast. He has some wrongs to right, no doubt. What they are, I've never asked and I never will. If not for Tarkleigh, we'd all be dead.",
+      "tr": "Tarkleigh, bu Tanrı'nın unuttuğu kıyıda bulabileceğin en iyi adam. Düzeltmesi gereken şeyler var, kuşkusuz. Neler olduğunu hiç sormadım, sormam da. O olmasaydı hepimiz ölmüştük."
+    },
+    {
+      "id": "NessaMedicineQuest",
+      "topic": "Medicine Quest",
+      "en": "Lioneye's Watch isn't much, but it's ours. We could use you here, while you live.\r\n\r\nBut, should you wish to venture out, do just one thing for me? Out on the coast, amongst the wrecks, there must be a ship's medicine chest. I have many to care for and there's only so much I can do with herbs and seawater.",
+      "tr": "Lioneye's Watch büyük bir yer değil ama bizim. Yaşadığın sürece burada işimize yararsın.\r\n\r\nAma dışarı çıkacaksan, benim için bir şey yapar mısın? Kıyıda, enkazların arasında bir gemi ilaç sandığı olmalı. Bakacak çok hastam var, otla deniz suyuyla yapabileceğimin bir sınırı var."
+    },
+    {
+      "id": "NessaOnTown",
+      "topic": "On Town",
+      "en": "Lioneye's Watch isn't much, but it's ours. We could use you here, while you live.",
+      "tr": "Lioneye's Watch büyük bir yer değil ama bizim. Yaşadığın sürece burada işimize yararsın."
+    },
+    {
+      "id": "NessaOnPiety",
+      "topic": "On Piety",
+      "en": "I can think of only one reason why Piety would be here. She's interested in the sickness that pervades this place, the corruption that raises the dead and twists the wildlife into aberrations.",
+      "tr": "Piety'nin burada olmasının tek bir sebebi olabilir. Bu topraklara yayılmış hastalıkla ilgileniyor, ölüleri ayağa kaldıran ve hayvanları ucubelere çeviren o bozulmayla."
+    },
+    {
+      "id": "NessaOnRhoas",
+      "topic": "On Rhoas",
+      "en": "Don't tell Tarkleigh, but they're the foulest fowl I've ever tasted. Still, exiles can't be choosers.",
+      "tr": "Tarkleigh'e söyleme ama hayatımda yediğim en iğrenç kuş eti. Ama sürgünler seçici olamaz."
+    },
+    {
+      "id": "NessaOnBestel",
+      "topic": "On Bestel",
+      "en": "The 'Merry Gull' ran aground on the Tidal Island trying to escape from pirates. As tends to happen here in Wraeclast, her crew met a far worse fate: Cannibals.\r\n\r\nTarkleigh pulled Bestel from some hideaway in the wreckage... the ship's only survivor. Whether the ordeal fractured his mind or whether it was just his nature all along, it's clear that Bestel sails a different course to the rest of us.",
+      "tr": "'Merry Gull' korsanlardan kaçarken Gelgit Adası'na oturdu. Wraeclast'ta hep olduğu gibi, mürettebat çok daha kötü bir sonla karşılaştı: Yamyamlar.\r\n\r\nTarkleigh, Bestel'i enkazda bir delikten çıkardı... gemide tek sağ kalan oymuş. Yaşadıkları mı kafayı yemesine yol açtı, yoksa başından beri böyle miydi, belli değil. Ama Bestel'in bizden farklı bir dünyada yaşadığı ortada."
+    },
+    {
+      "id": "NessaOnBrutus",
+      "topic": "On Brutus",
+      "en": "The tale of Brutus was a popular one in the schools of Theopolis, taught in the hopes of deterring students from ambitions not condoned by the Templar.\r\n\r\nBrutus was Warden of Axiom Prison and one of the most feared men in the Eternal Empire. But there the histories end... and the myth begins, with Brutus commissioning a witch to transform him, in a mad attempt at immortality. A moment of hubris that didn't end well... for anyone.\r\n\r\nIf it's true then Brutus has my pity. Some of us pay too dearly for our mistakes.\r\n\r\nYet if you insist on learning from your own mistakes then please, take one of these. You might need it.",
+      "tr": "Brutus'un hikâyesi Theopolis okullarında çok anlatılırdı, Templar'ın onaylamadığı hırslardan öğrencileri caydırmak için.\r\n\r\nBrutus, Axiom Hapishanesi'nin müdürüydü, Ebedi İmparatorluk'un en korkulan adamlarından biri. Ama tarih orada bitiyor... efsane başlıyor. Ölümsüzlük peşinde çılgınca bir hevesle bir cadıya kendini dönüştürtmüş. Kimse için iyi bitmemiş.\r\n\r\nDoğruysa Brutus'a üzülürüm. Bazılarımız hatalarının bedelini fazlasıyla öder.\r\n\r\nAma kendi hatalarından öğrenmekte ısrar ediyorsan, al şunu. İşine yarayabilir."
+    },
+    {
+      "id": "NessaOnBrutusDead",
+      "topic": "On Brutus Dead",
+      "en": "For some, death is welcomed with open arms. Did you end Brutus' suffering out of avarice, or mercy? Only you know the answer to that one.",
+      "tr": "Bazıları ölümü kollarını açarak karşılar. Brutus'un çilesine hırstan mı son verdin, merhametten mi? Bunu sadece sen bilirsin."
+    },
+    {
+      "id": "NessaOnOpenedRoad",
+      "topic": "On Opened Road",
+      "en": "Some have dared hope for a better life beyond Prisoners Gate. Not me. My place is here, easing the suffering of exile as best I can.",
+      "tr": "Bazıları Prisoners Gate'in ötesinde daha iyi bir hayat umdu. Ben değil. Benim yerim burası, elimden geldiğince sürgünlerin acısını dindirmek."
+    },
+    {
+      "id": "NessaOnMerveil",
+      "topic": "On Merveil",
+      "en": "Merveil dwells in the caves beyond the wrecks, at the head of Siren's Cove.\r\n\r\nLeave her be and we can only hope that she continues to return the favour.",
+      "tr": "Merveil enkazların ötesindeki mağaralarda yaşıyor, Siren's Cove'un başında.\r\n\r\nBiz ona dokunmayalım, o da bize dokunmasın, umabileceğimiz tek şey bu."
+    },
+    {
+      "id": "NessaMerveilReward",
+      "topic": "Merveil Reward",
+      "en": "If you must take your chances with the Siren, then have this. It may be of some help.\r\n\r\nBut please, know that you don't have to do this. Tarkleigh and I are getting used to having you around.",
+      "tr": "Siren'le şansını denemekte kararlıysan, al bunu. Belki işine yarar.\r\n\r\nAma lütfen, bunu yapmak zorunda değilsin. Tarkleigh'le ben seni buralarda görmeye alıştık."
+    },
+    {
+      "id": "NessaMerveilDead",
+      "topic": "Merveil Dead",
+      "en": "I thought you were a fool for seeking out Merveil. A fool in love with death. Now... I don't know.\r\n\r\nStill, you've delivered this coast from the terrors that long held sway here. We may now find some respite and that's more than any of us could have hoped for.\r\n\r\nBut please... consider this. What have you become when even nightmares fear you?",
+      "tr": "Merveil'i aramaya gittiğinde deli sandım seni. Ölüme âşık bir deli. Şimdi... bilmiyorum.\r\n\r\nAma bu kıyıyı uzun zamandır pençesinde tutan dehşetten kurtardın. Artık biraz rahat nefes alabiliriz, hiçbirimizin beklemediğinden fazlası bu.\r\n\r\nAma lütfen... bir düşün. Kabuslar bile senden korkuyorsa, sen ne oldun?"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "patch": "3.30.0.4.3",
+  "translations": ["English"],
+  "tables": [
+    {
+      "name": "NPCTextAudio",
+      "columns": [
+        "Id",
+        "Text",
+        "Mono_AudioFile",
+        "Stereo_AudioFile",
+        "HasStereo"
+      ]
+    }
+  ]
+}
