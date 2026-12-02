@@ -1,0 +1,126 @@
+{
+  "npc": "Tarkleigh",
+  "act": 6,
+  "dialogues": [
+    {
+      "id": "TarkleighIntroduction2",
+      "topic": "Introduction",
+      "en": "First we hear that Oriath has lost its bloody mind, and then you turn up. Doesn't take a scholar to work out how those two events might be connected.\r\n\r\nI don't know what's going on out there, and I probably wouldn't understand it even if I saw it with my own two eyes. What I do know is this. The world we knew... it's gone. Now we have to do our damndest to make sure we don't go with it.",
+      "tr": "Önce Oriath'ın lanet aklını kaçırdığını duyuyoruz, sonra sen çıkageliyorsun. Bu iki olayın nasıl bağlantılı olabileceğini anlamak için bilgin olmaya gerek yok.\r\n\r\nDışarıda neler olduğunu bilmiyorum, kendi iki gözümle görsem bile muhtemelen anlamazdım. Bildiğim şu. Tanıdığımız dünya... gitti. Şimdi onunla birlikte gitmemek için elimizden gelenin en iyisini yapmamız gerek."
+    },
+    {
+      "id": "TarkleighNessaQuest",
+      "topic": "Nessa",
+      "en": "Nessa... I saw her one night, running out across the Coast, headed in the direction of the Mud Flats. Called out to her... but she didn't even turn her head. Maybe she couldn't hear me, maybe she didn't want to, I don't bloody know. I tried to run after her but she'd vanished into the darkness before my feet had barely touched the sand.\r\n\r\nSo I tracked her, all the way to the Mud Flats, and that's when her tracks... they just stopped. No sign of meeting someone or something, no sign of a struggle. It's like one moment she was running and the next... gone. \r\n\r\nLook, I've heard some things, about what you've done. Things that beggar belief. Now, you can do this. Please, find Nessa. Bring her back to us.",
+      "tr": "Nessa... Bir gece onu gördüm, Coast boyunca Mud Flats'e doğru koşuyordu. Seslendim... ama başını bile çevirmedi. Belki beni duyamadı, belki duymak istemedi, lanet olsun bilmiyorum. Peşinden koşmaya çalıştım ama ayaklarım kuma daha değmeden karanlıkta kaybolmuştu.\r\n\r\nBen de izini sürdüm, ta Mud Flats'e kadar, ve orada izleri... öylece bitti. Biriyle ya da bir şeyle karşılaştığına dair iz yok, boğuşma izi yok. Sanki bir an koşuyordu, sonraki an... yok oldu. \r\n\r\nBak, yaptıkların hakkında bazı şeyler duydum. İnanılması güç şeyler. Sen bunu yapabilirsin. Lütfen, Nessa'yı bul. Onu bize geri getir."
+    },
+    {
+      "id": "TarkleighNessaMermaid",
+      "topic": "Nessa",
+      "en": "You've seen Nessa? Talked to her? That's more than I had dared hope for, truth be told.\r\n\r\nThis... change... she's going through, this curse the so-called 'Brine King' has put on her... it can be broken. I know it!\r\n\r\nYou've got to keep going, follow her trail before it gets any colder. Make your way along the Coast, the Ship Graveyard, even Merveil's Cave if you must.\r\n\r\nBy my reckoning, this King's not the sort to venture far from his briny bed.",
+      "tr": "Nessa'yı gördün mü? Onunla konuştun mu? Doğrusu umduğumdan da fazlası bu.\r\n\r\nGeçirdiği bu... değişim, o sözde 'Brine King'in ona yaptığı bu lanet... kırılabilir. Biliyorum!\r\n\r\nDevam etmelisin, iz soğumadan peşine düş. Coast boyunca ilerle, Ship Graveyard'a, gerekirse Merveil's Cave'e bile git.\r\n\r\nBana kalırsa bu Kral, tuzlu yatağından pek uzaklaşacak türden değil."
+    },
+    {
+      "id": "TarkleighOnLilly",
+      "topic": "Lilly",
+      "en": "I wonder how much Lilly squeezed out of those refugees from Oriath. Yes, she did risk her life and ship to save them, but I knew the Lilly of old. A damn fine smuggler, and that Lilly never did a good deed that didn't also turn a profit.",
+      "tr": "Lilly o Oriathlı mültecilerden ne kadar sızdırdı merak ediyorum. Evet, onları kurtarmak için hayatını ve gemisini tehlikeye attı, ama eski Lilly'yi bilirim. Kahrolası iyi bir kaçakçıydı ve o Lilly kâr getirmeyen hiçbir iyilik yapmazdı."
+    },
+    {
+      "id": "TarkleighOnShavronne",
+      "topic": "Shavronne of Umbra",
+      "en": "Axiom Prison has been fairly quiet since you saw fit to retire its warden. Afraid that's no longer the case.\r\n \r\nShavronne of Umbra, the very witch that made Brutus the man he was. I don't know if she's a ghost, a ghoul or some other death-scorning creature I've never heard of, but she's up there, tinkering away with her black arts and twisting nature around her bony old fingers.\r\n \r\nHonestly, I don't care why she's come back or what cruelty she's brewing up there. She's a boil that needs lancing before the infection spreads.\r\n",
+      "tr": "Sen müdürünü emekliye ayırmayı uygun gördüğünden beri Axiom Prison oldukça sakindi. Korkarım artık öyle değil.\r\n \r\nUmbralı Shavronne, Brutus'u o adam yapan cadının ta kendisi. Hayalet mi, gulyabani mi, yoksa adını hiç duymadığım ölüme meydan okuyan başka bir yaratık mı bilmiyorum, ama orada, kara sanatlarıyla uğraşıyor ve doğayı kemikli yaşlı parmaklarına doluyor.\r\n \r\nDoğrusu neden geri döndüğü ya da orada ne zulüm pişirdiği umurumda değil. Enfeksiyon yayılmadan deşilmesi gereken bir çıban o.\r\n"
+    },
+    {
+      "id": "TarkleighOnShavronneDead",
+      "topic": "Shavronne of Umbra",
+      "en": "Good work clearing another path through Axiom Prison. I'm starting to think those stories I've heard about you might be true.",
+      "tr": "Axiom Prison'dan bir yol daha açmışsın, iyi iş. Senin hakkında duyduğum hikâyelerin doğru olabileceğini düşünmeye başlıyorum."
+    },
+    {
+      "id": "TarkleighOnShipGraveyard",
+      "topic": "The Ship Graveyard",
+      "en": "The Ship Graveyard's blocked off? Dammit... that means that Brine King bastard knows you're coming after Nessa.\r\n \r\nIn that case, you'll have to pass through Prisoner's Gate, follow the mountains, and make your way back to the sea by way of Merveil's Caverns.\r\n \r\nFrom the sound of it, Nessa's in no condition to venture far from the coast, so she has to be around there somewhere.\r\n",
+      "tr": "Ship Graveyard kapanmış mı? Kahretsin... demek o Brine King piçi Nessa'nın peşine düştüğünü biliyor.\r\n \r\nO zaman Prisoner's Gate'ten geçip dağları izlemen ve Merveil's Caverns üzerinden denize geri dönmen gerekecek.\r\n \r\nAnlaşılan Nessa kıyıdan uzaklaşacak durumda değil, o yüzden oralarda bir yerde olmalı.\r\n"
+    },
+    {
+      "id": "TarkleighOnBlackFlag",
+      "topic": "The Black Flag",
+      "en": "If Nessa thinks you can use that old rag of a banner to rustle up a phantom ship, who am I to argue? I don't need to understand how she comes back to us, only that she can.",
+      "tr": "Nessa o eski paçavra sancakla hayalet bir gemi çağırabileceğini düşünüyorsa ben kimim ki itiraz edeyim? Bize nasıl döneceğini anlamama gerek yok, yeter ki dönebilsin."
+    },
+    {
+      "id": "TarkleighTukohamaQuest",
+      "topic": "The Karui Fortress",
+      "en": "The Submerged Passage... it's underwater again and there's no sign of those shells you used to drain it.\r\n\r\nFortunately, there's another way to reach Axiom Prison and beyond, a path I scouted out myself, through what was once the Fetid Pool and then along the Ridge above it.\r\n\r\nProblem is, whatever's brought those Karui revenants to life has also sealed the pool entranceway with a bloody great totem.",
+      "tr": "Submerged Passage... yine su altında ve onu boşaltmak için kullandığın o kabuklardan iz yok.\r\n\r\nNeyse ki Axiom Prison'a ve ötesine ulaşmanın başka bir yolu var; bizzat keşfettiğim bir yol, eskiden Fetid Pool olan yerden geçip üstündeki Ridge boyunca ilerleyen.\r\n\r\nSorun şu ki o Karui hortlaklarını canlandıran her neyse havuzun girişini de koca lanet bir totemle mühürlemiş."
+    },
+    {
+      "id": "TarkleighFortressOpen",
+      "topic": "The Karui Fortress",
+      "en": "The Fetid Pool's lost its stink. Washed clean, like the Autumn rain that gives Theopolis its only decent bath for the year.\r\n\r\nAnd turns out, when you scrub away the fetid filth, there's a Karui fortress underneath. Probably built by King Kaom himself. Now home to... I don't even know what. Needless to say, I didn't get too close, but looks like it's big, Karui, and right royally pissed off about something.",
+      "tr": "Fetid Pool'un pis kokusu gitmiş. Tertemiz yıkanmış, Theopolis'e yılda bir kez düzgün bir banyo yaptıran Sonbahar yağmuru gibi.\r\n\r\nMeğer o kokuşmuş pisliği kazıyınca altından bir Karui kalesi çıkıyormuş. Muhtemelen bizzat Kral Kaom yaptırmış. Şimdi de... ne bileyim neyin yuvası. Söylemeye gerek yok, pek yaklaşmadım, ama büyük, Karui ve bir şeye fena hâlde sinirli gibi görünüyor."
+    },
+    {
+      "id": "TarkleighTukohamaReward",
+      "topic": "Tukohama",
+      "en": "You've killed the Karui war god? Can you kill a god?\r\n\r\nLook, I can't even begin to understand what you've just done. Bestel will be able to put our gratitude into words more fitting of a legend. Me, I'll work with what I know. A solid reward for a damn fine deed.",
+      "tr": "Karui savaş tanrısını mı öldürdün? Bir tanrı öldürülebilir mi?\r\n\r\nBak, az önce ne yaptığını anlamaya başlayamıyorum bile. Bestel minnetimizi bir efsaneye daha yakışır sözlerle dile getirebilir. Ben bildiğimle yetineceğim. Kahrolası güzel bir iş için sağlam bir ödül."
+    },
+    {
+      "id": "TarkleighNessaQuestComplete",
+      "topic": "Nessa",
+      "en": "I'd hoped for a chance to see Nessa again, dreamed it like some poor bloody child believing in fairytales.\r\n\r\nNo, she's not one of us anymore, but at least she's not like Merveil either. Can't overlook a mercy like that. Who knows, perhaps Nessa is better off this way. Not like this is much of a home to come back to, anyway.\r\n\r\nLook, I know you did what you could, and for that, you'll always have my thanks.",
+      "tr": "Nessa'yı bir kez daha görme şansı ummuştum, masallara inanan zavallı bir çocuk gibi hayalini kurmuştum.\r\n\r\nHayır, artık bizden biri değil, ama en azından Merveil gibi de değil. Böyle bir merhameti göz ardı edemezsin. Kim bilir, belki Nessa için böylesi daha iyidir. Zaten dönülecek pek bir yuva sayılmaz burası.\r\n\r\nBak, elinden geleni yaptığını biliyorum ve bunun için teşekkürüm hep seninle olacak."
+    },
+    {
+      "id": "TarkleighPuppetMasterQuest",
+      "topic": "The Puppet Mistress",
+      "en": "With the road to the Phrecian Forest clear again, I trekked through to the forests beyond, to see if the strangeness we're seeing on the coast is also happening inland. What I saw nearly froze my heart solid.\r\n\r\nThe animals there, poor wretches... overtaken by some sort of parasite. As close as I can reckon they're like termites, burrowing into flesh and mind instead of wood. If I'm right, there'll be a nest somewhere, and a queen. If you can find it, destroy it. Those parasites aren't something we want to see around here any time soon.",
+      "tr": "Phrecian Forest yolu yeniden açılınca kıyıda gördüğümüz tuhaflıkların iç kesimlerde de olup olmadığını görmek için ötedeki ormanlara kadar yürüdüm. Gördüğüm şey kalbimi neredeyse dondurdu.\r\n\r\nOradaki hayvanlar, zavallılar... bir tür parazitin istilasına uğramış. Tahminimce termitler gibiler, ama tahta yerine ete ve akla oyuk açıyorlar. Haklıysam bir yerlerde bir yuva ve bir kraliçe olacak. Bulabilirsen yok et. O parazitleri yakın zamanda buralarda görmek istemeyiz."
+    },
+    {
+      "id": "TarkleighPuppetMasterReward",
+      "topic": "The Puppet Mistress",
+      "en": "Another damned god, you say? Yeah, that figures. A primitive deity from a primitive time, crawling up out of the dirt with a view to enslaving us all with its creepy bloody offspring.\r\n\r\nI think we could all do without gods like that. So here, take something for the road ahead. The way things are going, it'll be a tough one.",
+      "tr": "Bir lanet tanrı daha mı diyorsun? Evet, beklenirdi. İlkel bir zamandan kalma ilkel bir tanrı, hepimizi ürkütücü lanet yavrularıyla köleleştirmek için topraktan sürünerek çıkıyor.\r\n\r\nBence hepimiz böyle tanrılar olmadan da yaşayabiliriz. Al bakalım, önündeki yol için bir şey. İşlerin gidişatına bakılırsa zorlu bir yol olacak."
+    },
+    {
+      "id": "TarkleighOnKaruiEye",
+      "topic": "The Eye of Conquest",
+      "en": "That Karui relic you're carrying... looks bloody familiar. Yeah, I've seen it's twin stuck in that totem guarding Tukohama's doorstep. If I were you... and in this case I'm glad I'm not... I'd see about putting that eye back where it belongs. It might do nothing at all, but it's at least worth a shot, I reckon.",
+      "tr": "Taşıdığın o Karui kalıntısı... lanet tanıdık görünüyor. Evet, ikizini Tukohama'nın kapısını koruyan o totemde saplı görmüştüm. Senin yerinde olsam... ki bu durumda olmadığıma seviniyorum... o gözü ait olduğu yere geri koymaya bakardım. Hiçbir işe yaramayabilir ama bence denemeye değer."
+    },
+    {
+      "id": "TarkleighOnBrineKing",
+      "topic": "The Brine King",
+      "en": "Never took much stock in the stories Lilly told. Didn't sit right, those full moon sacrifices her and her ilk would do out on the open water. But now, in light of everything, I'm obliged to reconsider. \r\n \r\nIf it meant Nessa might be spared the attentions of that wretched Brine King, I'd even be inclined to slit a mutineering throat or two myself. \r\n",
+      "tr": "Lilly'nin anlattığı hikâyelere pek itibar etmezdim. Onun ve onun gibilerin açık denizde yaptığı o dolunay kurbanları bana hiç doğru gelmedi. Ama şimdi, olan bitene bakınca yeniden düşünmek zorundayım. \r\n \r\nNessa'nın o sefil Brine King'in ilgisinden kurtulması anlamına gelecekse bir iki isyancının boğazını kendim kesmeye bile meyilli olurdum. \r\n"
+    },
+    {
+      "id": "TarkleighOnOriathanZombies",
+      "topic": "The Twilight Strand",
+      "en": "Those shambling 'nobles' out there on the strand? They left Oriath to die a bloody death. Rats fleeing a sinking ship. Seems they learned a bit of a hard truth though. Doesn't matter how much money you have, you can't outrun death when it comes for you.\r\n \r\nCan't say they've actually noticed though. They're still the same flesh-eating bastards they've always been. Just a bit more obvious about it now.\r\n",
+      "tr": "Kumsaldaki o ayak sürüyen 'soylular' mı? Oriath'ı lanet bir ölümle ölmeye terk ettiler. Batan gemiden kaçan fareler. Gerçi acı bir gerçeği öğrenmişler. Ne kadar paran olursa olsun, ölüm peşine düştüğünde ondan kaçamazsın.\r\n \r\nGerçi fark etmiş gibi değiller. Hep oldukları gibi aynı et yiyen piçler. Sadece artık biraz daha belli ediyorlar.\r\n"
+    },
+    {
+      "id": "TarkleighOnLillyPast",
+      "topic": "Life with Lilly",
+      "en": "I had a life before Lioneye's Watch. Not much of one by some people's standards, but it was good enough for me. \r\n \r\nLilly and I, we'd smuggle a bit of booze to keep our purses full. We were good at it too. Made us a fine partnership, her quick mind and my steady nerves, right up until the day she left me drunk and trussed on Penance Quay. By the time the Blackguards unwrapped their present, she was halfway to Trarthus. \r\n \r\nThat's how I ended up here. Yes, it smarts a bit to look at her, but what right have I to say where the flotsam finally washes up?",
+      "tr": "Lioneye's Watch'tan önce bir hayatım vardı. Bazılarının ölçülerine göre pek bir şey sayılmaz, ama bana yetiyordu. \r\n \r\nLilly'yle keselerimizi dolu tutmak için biraz içki kaçırırdık. İşimizde de iyiydik. Onun çabuk aklı ve benim sağlam sinirlerimle güzel bir ortaklıktık; ta ki bir gün beni sarhoş ve bağlanmış hâlde Penance Quay'de bırakıp gidene kadar. Blackguard'lar hediyelerini açtığında o çoktan Trarthus yolunu yarılamıştı. \r\n \r\nBuraya böyle düştüm. Evet, ona bakmak biraz acıtıyor, ama enkazın sonunda nereye vuracağına karar vermek bana mı düşer?"
+    },
+    {
+      "id": "TarkleighOnRevenants1",
+      "topic": "Karui Revenants",
+      "en": "Seems Tukohama's raised up a host out of whatever afterlife you Karui believe in. I feel for those poor bastards, if I'm to be honest. You Karui haven't had an easy history. Colonised, enslaved, used as pawns in many a war, and now abused in death by your own bloody god. \r\n \r\nThis is why I don't follow any deity. They're all as bad as each other.",
+      "tr": "Görünüşe göre Tukohama, siz Karuilerin inandığı öbür dünyadan her neyse oradan bir ordu kaldırmış. Doğrusu o zavallı piçlere üzülüyorum. Siz Karuilerin kolay bir tarihi olmadı. Sömürüldünüz, köleleştirildiniz, nice savaşta piyon olarak kullanıldınız, şimdi de ölümde kendi lanet tanrınız tarafından hor kullanılıyorsunuz. \r\n \r\nİşte bu yüzden hiçbir tanrıya bağlanmıyorum. Hepsi birbirinden beter."
+    },
+    {
+      "id": "TarkleighOnRevenants2",
+      "topic": "Karui Revenants",
+      "en": "Seems Tukohama's raised up a host out of whatever afterlife the Karui believe in. I feel for those poor bastards, if I'm to be honest. The Karui haven't had an easy history. Colonised, enslaved, used as pawns in many a war, and now abused in death by their own bloody god. \r\n \r\nThis is why I don't follow any deity. They're all as bad as each other.",
+      "tr": "Görünüşe göre Tukohama, Karuilerin inandığı öbür dünyadan her neyse oradan bir ordu kaldırmış. Doğrusu o zavallı piçlere üzülüyorum. Karuilerin kolay bir tarihi olmadı. Sömürüldüler, köleleştirildiler, nice savaşta piyon olarak kullanıldılar, şimdi de ölümde kendi lanet tanrıları tarafından hor kullanılıyorlar. \r\n \r\nİşte bu yüzden hiçbir tanrıya bağlanmıyorum. Hepsi birbirinden beter."
+    }
+  ]
+}

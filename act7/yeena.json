@@ -1,0 +1,90 @@
+{
+  "npc": "Yeena",
+  "act": 7,
+  "dialogues": [
+    {
+      "id": "YeenaGreetingsA7",
+      "topic": "Greetings",
+      "en": "You arrive! The great Spirit spoke in my dreams, told me that darkness would again drown our lands. And you, exile, would walk before the flood. \r\n\r\nBut what is this? You are not alone. A shade, a memory, older even than... no... older than Spirit? Fear grips my throat, I shake, but the Spirit drapes a warming cloak upon my shoulders. \r\n\r\nThis ancient ghost that follows you, it has the trust of the Spirit, and if the Spirit trusts then I trust.",
+      "tr": "Geldin! Büyük Ruh rüyalarımda konuştu, karanlığın topraklarımızı yeniden boğacağını söyledi. Ve sen, sürgün, selin önünde yürüyecektin. \r\n\r\nAma bu ne? Yalnız değilsin. Bir gölge, bir anı, daha da yaşlı... hayır... Ruh'tan da mı yaşlı? Korku boğazımı sıkıyor, titriyorum, ama Ruh omuzlarıma sıcak bir pelerin örtüyor. \r\n\r\nSeni izleyen bu kadim hayalet, Ruh'un güvenine sahip ve Ruh güveniyorsa ben de güvenirim."
+    },
+    {
+      "id": "YeenaOnForestEncampment",
+      "topic": "The Forest Encampment",
+      "en": "My heart weeps for our old home, but what the Spirit gives, we must embrace. The Spirit, it claims who it needs to, when it needs to. There is no sense in sadness.",
+      "tr": "Kalbim eski yuvamız için ağlıyor, ama Ruh ne verirse kucaklamalıyız. Ruh kime ihtiyaç duyarsa, ne zaman ihtiyaç duyarsa onu alır. Üzülmenin anlamı yok."
+    },
+    {
+      "id": "YeenaOnSilkMissing",
+      "topic": "Silk",
+      "en": "I watch Silk for many days, scurrying to this old Vaal stone, scurrying to that old Vaal ruin, always muttering. He talked and talked and talked yet I heard no one answer. The Spirit warned that I should stay away from him. It pained me. Silk is my friend, yet I must listen to Spirit. I go from Silk's side and now he is gone from mine.\r\n\r\nI do not know where Silk go, but I see him in dreams. He is caught in great spider web that stretch into darkness. And that spider web, it is full of bones, more bones from more people than I ever see in my life.\r\n\r\nIf you find Silk, please, free him from the web. Don't let him become bones like the rest.",
+      "tr": "Silk'i günlerce izliyorum; bu eski Vaal taşına koşturuyor, şu eski Vaal harabesine koşturuyor, hep mırıldanıyor. Konuştu da konuştu da konuştu, ama kimsenin cevap verdiğini duymadım. Ruh benden uzak durmamı söyledi. Bu canımı yaktı. Silk benim dostum, ama Ruh'u dinlemeliyim. Silk'in yanından ayrılıyorum ve şimdi o benim yanımdan gitti.\r\n\r\nSilk'in nereye gittiğini bilmiyorum, ama onu rüyalarda görüyorum. Karanlığa uzanan büyük bir örümcek ağına yakalanmış. Ve o örümcek ağı kemiklerle dolu, hayatımda gördüğümden daha çok insandan daha çok kemik.\r\n\r\nSilk'i bulursan lütfen onu ağdan kurtar. Diğerleri gibi kemik olmasına izin verme."
+    },
+    {
+      "id": "YeenaOnSilkFound",
+      "topic": "Silk",
+      "en": "What you tell me of Silk, this I understand, though I do not want to. I have spent many nights pondering Silk's journey, why he has stepped from the Spirit path. Now I know. He has walked into the eight arms of blind lust. Arakaali.\r\n\r\nSilk is a warning to us all. He is trying to take the short trail to greatness, to the story Spirit has made for him. Silk tries to steal his story but now he holds only a lie.\r\n\r\nPlease, you must find the place where this Arakaali sleeps in her web of shadow. You must stop Silk before he wakes her, a mistake that we all will come to regret. The Spirit tells me this is so.",
+      "tr": "Bana Silk hakkında anlattığını anlıyorum, gerçi anlamak istemiyorum. Silk'in yolculuğunu, neden Ruh'un yolundan çıktığını düşünerek çok gece geçirdim. Şimdi biliyorum. Kör şehvetin sekiz koluna yürüdü. Arakaali.\r\n\r\nSilk hepimiz için bir uyarı. Büyüklüğe, Ruh'un onun için yazdığı hikâyeye kestirme yoldan gitmeye çalışıyor. Silk hikâyesini çalmaya çalışıyor ama şimdi elinde yalnızca bir yalan var.\r\n\r\nLütfen, bu Arakaali'nin gölge ağında uyuduğu yeri bulmalısın. Silk onu uyandırmadan önce durdurmalısın; hepimizin pişman olacağı bir hata bu. Ruh bana böyle söylüyor."
+    },
+    {
+      "id": "YeenaOnSilkDead",
+      "topic": "Silk",
+      "en": "I miss my friend. Silk knew the Spirit as I did. We would talk, understand it, together. Now there is no one but me.",
+      "tr": "Dostumu özlüyorum. Silk de benim gibi Ruh'u bilirdi. Konuşur, onu birlikte anlardık. Şimdi benden başka kimse yok."
+    },
+    {
+      "id": "YeenaOnWraeclast",
+      "topic": "Wraeclast",
+      "en": "Wraeclast has changed. Once, I knew my place in this world. I knew my place within the Spirit. Now, doorways have opened. Doorways I can neither see, nor touch, but through which the spiritless ones pass all the same. The spiritless ones must be driven back, their doors must be closed. May the Great Spirit guide you in your battles against these ancients that mean us nothing but ill.",
+      "tr": "Wraeclast değişti. Bir zamanlar bu dünyadaki yerimi bilirdim. Ruh'un içindeki yerimi bilirdim. Şimdi kapılar açıldı. Ne görebildiğim ne dokunabildiğim kapılar, ama ruhsuz olanlar yine de içlerinden geçiyor. Ruhsuz olanlar geri sürülmeli, kapıları kapatılmalı. Bize kötülükten başka bir şey istemeyen bu kadimlere karşı savaşlarında Büyük Ruh sana yol göstersin."
+    },
+    {
+      "id": "YeenaOnArakaali",
+      "topic": "Arakaali",
+      "en": "I have asked questions of Spirit and it has answered in dreams that wake me with screaming. Arakaali will suck all life from this land, leave only empty husks and dusty bones. There will be no Spirit, no us, no thing left to love and laugh.\r\n\r\nOnly husks and dust... and Arakaali.",
+      "tr": "Ruh'a sorular sordum, o da beni çığlıklarla uyandıran rüyalarla cevap verdi. Arakaali bu topraklardan bütün hayatı emecek, geride yalnızca boş kabuklar ve tozlu kemikler bırakacak. Ne Ruh kalacak, ne biz, ne de sevip gülecek bir şey.\r\n\r\nYalnızca kabuklar ve toz... ve Arakaali."
+    },
+    {
+      "id": "YeenaOnGreustDead",
+      "topic": "Greust",
+      "en": "Greust hunted too far from the lands of Spirit and fell prey to a spiritless one. I am sad at how he passed. An ugly death. Yet I am thankful that he suffers no more, that he has now found his way back to the Spirit. That he can rest now.",
+      "tr": "Greust Ruh'un topraklarından çok uzakta avlandı ve ruhsuz birine av oldu. Ölüş şekline üzülüyorum. Çirkin bir ölüm. Ama artık acı çekmediğine, Ruh'a dönüş yolunu bulduğuna şükrediyorum. Artık dinlenebilir."
+    },
+    {
+      "id": "YeenaOnWeylam",
+      "topic": "Weylam",
+      "en": "I belong to no one but the Spirit, I have no need for the sweet words and caresses of a ghost. Weylam, he makes me laugh, and he hears the voice of the Spirit. Not in the same way I do. His Spirit speaks of the great waters beyond this land. He pays heed to the Spirit and the Spirit loves him for it. I do not.\r\n\r\nIt is better to speak to the dead than no one at all. Weylam knows the Spirit but he will not know me.",
+      "tr": "Ben Ruh'tan başka kimseye ait değilim, bir hayaletin tatlı sözlerine ve okşamalarına ihtiyacım yok. Weylam beni güldürüyor ve Ruh'un sesini duyuyor. Benim duyduğum gibi değil. Onun Ruh'u bu toprakların ötesindeki büyük sulardan söz ediyor. Ruh'a kulak veriyor ve Ruh da onu bunun için seviyor. Ben sevmiyorum.\r\n\r\nÖlülerle konuşmak hiç kimseyle konuşmamaktan iyidir. Weylam Ruh'u biliyor ama beni tanımayacak."
+    },
+    {
+      "id": "YeenaFireflyQuest",
+      "topic": "Fireflies",
+      "en": "You have found the resting place of this Arakaali? Good, though Spirit tells me that we will not reach her, not without help. Webs she weaves with fibres of faith and fear. Too strong to break. Too strong to cut.\r\n\r\nYet there is an Azmeri potion, most ancient. 'Fire Dew'. It might be enough to burn a path, make way for us to pass into heart of spider web. I could brew it for you, but there is one ingredient I do not possess. The blazing blood of the firefly that lives in the most dreaded of thickets. \r\n\r\nTravel I shall to Arakaali, to sit on her doorstep until you bring me seven flames that flit and fly. Then I make you a Fire Dew and together we go talk to this bride of foolish Silk.",
+      "tr": "Bu Arakaali'nin dinlendiği yeri buldun mu? Güzel, ama Ruh bana yardım olmadan ona ulaşamayacağımızı söylüyor. Ağlarını iman ve korku liflerinden örüyor. Kırılamayacak kadar güçlü. Kesilemeyecek kadar güçlü.\r\n\r\nAma çok kadim bir Azmeri iksiri var. 'Ateş Çiyi'. Bir yol yakmaya, örümcek ağının kalbine geçmemizi sağlamaya yetebilir. Senin için kaynatabilirim, ama bende olmayan bir malzeme var. En korkulan çalılıklarda yaşayan ateşböceğinin alevli kanı. \r\n\r\nArakaali'ye gideceğim, sen bana uçuşan ve süzülen yedi alev getirene kadar kapısının önünde oturacağım. Sonra sana bir Ateş Çiyi yaparım ve ahmak Silk'in bu gelinine birlikte konuşmaya gideriz."
+    },
+    {
+      "id": "YeenaFireflyQuest2",
+      "topic": "Fireflies",
+      "en": "Webs she weaves with fibres of faith and fear. Too strong to break. Too strong to cut.\r\n \r\nYet there is an Azmeri potion, most ancient. 'Fire Dew'. It might be enough to burn a path, make way for us to pass into heart of spider web. I could brew it for you, but there is one ingredient I do not possess. The blazing blood of the firefly that lives in the most dreaded of thickets. \r\n \r\nBring me seven flames that flit and fly. Then I make you a Fire Dew and together we go talk to this bride of foolish Silk.\r\n",
+      "tr": "Ağlarını iman ve korku liflerinden örüyor. Kırılamayacak kadar güçlü. Kesilemeyecek kadar güçlü.\r\n \r\nAma çok kadim bir Azmeri iksiri var. 'Ateş Çiyi'. Bir yol yakmaya, örümcek ağının kalbine geçmemizi sağlamaya yetebilir. Senin için kaynatabilirim, ama bende olmayan bir malzeme var. En korkulan çalılıklarda yaşayan ateşböceğinin alevli kanı. \r\n \r\nBana uçuşan ve süzülen yedi alev getir. Sonra sana bir Ateş Çiyi yaparım ve ahmak Silk'in bu gelinine birlikte konuşmaya gideriz.\r\n"
+    },
+    {
+      "id": "YeenaFireflyClue",
+      "topic": "Arakaali's Temple",
+      "en": "You are like the frog that strikes the fly faster than eye can see! No, carry your bright bugs to Arakaali's gate. We will meet there and brew our Fire Dew. Not here. Too much to burn. Too many to make blind!",
+      "tr": "Sen gözün göremeyeceği hızda sineği kapan kurbağa gibisin! Hayır, parlak böceklerini Arakaali'nin kapısına götür. Orada buluşup Ateş Çiyimizi kaynatacağız. Burada değil. Yanacak çok şey var. Kör olacak çok kişi var!"
+    },
+    {
+      "id": "YeenaFirefliesDelivered",
+      "topic": "Fireflies",
+      "en": "Fireflies! So bright and juicy with flame. Now for the rite. I warn you, stand back and be not afraid of what you see. And be not afraid for me. The Spirit guides and protects. Though I may change, I shall still be, will always be, Yeena.",
+      "tr": "Ateşböcekleri! Alevle öyle parlak ve sulu ki. Şimdi ayin zamanı. Seni uyarıyorum, geri çekil ve gördüğünden korkma. Benim için de korkma. Ruh yol gösterir ve korur. Değişsem de yine Yeena olacağım, her zaman Yeena olacağım."
+    },
+    {
+      "id": "YeenaOnArakaaliDead",
+      "topic": "Arakaali",
+      "en": "You hear that? No? It is Spirit singing as does the fly who escapes the web. Yes, it is most happy with us... and with your strange friend there too.\r\n\r\nHe is a god, yes I can see that much. But why he helps you? Of all questions, that one you must have answer to. \r\n\r\nNow I must return to Broken Bridge... so tired now. We will speak more of Silk and sorrow then.",
+      "tr": "Duyuyor musun? Hayır mı? Ağdan kurtulan sinek gibi şarkı söyleyen Ruh bu. Evet, bizden çok memnun... ve şuradaki tuhaf dostundan da.\r\n\r\nO bir tanrı, evet, o kadarını görebiliyorum. Ama sana neden yardım ediyor? Bütün sorular içinde cevabını bilmen gereken o. \r\n\r\nŞimdi Broken Bridge'e dönmeliyim... çok yorgunum artık. Silk ve keder hakkında o zaman daha çok konuşuruz."
+    }
+  ]
+}

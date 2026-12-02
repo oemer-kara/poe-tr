@@ -1,0 +1,84 @@
+{
+  "npc": "Weylam Roth",
+  "act": 7,
+  "dialogues": [
+    {
+      "id": "WeylamOnBrokenBridge",
+      "topic": "The Broken Bridge",
+      "en": "What'll I do now? This here Broken Bridge speaks to me some. A fair place to rest me old bones for a bit. And tell you what, with all this sunlight and fresh air, I can feel the calling forth of the poetic muse beneath me trousers! \r\n\r\nBeen a long time since I've felt this here compass point in any direction.",
+      "tr": "Şimdi ne yapayım? Bu Broken Bridge bana bir şeyler söylüyor. Yaşlı kemiklerimi bir süre dinlendirmek için güzel bir yer. Hem bak ne diyeceğim, bütün bu güneş ışığı ve temiz havayla pantolonumun altında şiir perisinin çağrısını hissedebiliyorum! \r\n\r\nBu pusulanın herhangi bir yönü göstermesini hissetmeyeli uzun zaman oldu."
+    },
+    {
+      "id": "WeylamOnMerveil",
+      "topic": "Merveil",
+      "en": "It's a bit of an embarrassing affair, truth be told. \r\n \r\nThought I could return to the golden days, you know? Be a terror of the high seas like in me youth. Problem was, they'd all forgotten me. Those young blighters sailing about, they had no clue who I even were! Figured if I could complete another great feat, like slaying that sea-bitch Merveil, maybe that'd earn me my respect back.\r\n \r\nArr, suppose I don't need to tell you; that girlie's stronger than she looks. All it took were one slip of the old hands and next I knew, the Black Crest were wrecked against the coast and I'm getting meself eaten alive by that hag.\r\n \r\nPeeled each separate muscle from my bones, she did. I'll tell you, it weren't pretty.\r\n",
+      "tr": "Doğrusu biraz utanç verici bir mesele. \r\n \r\nAltın günlere dönebileceğimi sandım, anlarsın ya? Gençliğimdeki gibi açık denizlerin dehşeti olmak. Sorun şu ki hepsi beni unutmuştu. Ortalıkta yelken açan o genç serseriler kim olduğumu bile bilmiyordu! O deniz kaltağı Merveil'i öldürmek gibi büyük bir iş daha başarırsam belki saygımı geri kazanırım diye düşündüm.\r\n \r\nArr, sanırım sana söylememe gerek yok; o kız göründüğünden güçlü. Yaşlı ellerimin bir kayması yetti ve bir baktım, Black Crest kıyıya çarpıp parçalanmış, ben de o cadı tarafından diri diri yeniyorum.\r\n \r\nHer bir kası kemiklerimden tek tek soydu. Sana söyleyeyim, hiç hoş değildi.\r\n"
+    },
+    {
+      "id": "WeylamOnLilly",
+      "topic": "Lilly",
+      "en": "Aye, I know Lilly be missing me something great, and it cuts me deep not to go visit the lass. Thing is, I reckon she should remember me as I was, not retch at the sight of this spectre I be now. Let the legend live on in her mind, I say.",
+      "tr": "Evet, Lilly'nin beni çok özlediğini biliyorum ve kızı ziyaret etmemek içimi derinden yaralıyor. Mesele şu ki bence beni olduğum gibi hatırlamalı, şimdiki bu hayalete bakıp öğürmemeli. Efsane onun aklında yaşamaya devam etsin, derim."
+    },
+    {
+      "id": "WeylamOnYeena",
+      "topic": "Yeena",
+      "en": "Yeena's a pretty young thing ain't she. Bosoms to eclipse the sun, she has! Might be that I spend some time here, get to know the lass a tad more. Never mind that she's young and alive and I be... argh, old and dead. Once she hears me poetry, that is. Not a girlie alive who won't want for a bit of ol' rot tooth once he breaks out the... heh, tongue twisters and... word plays!\r\n \r\nNot that she'd likely hold much interest in an old ghost like me. Still, a man can dream. Even a dead one.\r\n",
+      "tr": "Yeena ne güzel bir kız, değil mi? Güneşi tutulduracak göğüsleri var! Belki burada biraz vakit geçirir, kızı biraz daha tanırım. Onun genç ve canlı, benim de... arg, yaşlı ve ölü olmama aldırma. Yani şiirimi bir duysun. Yaşlı Çürük Diş... heh, tekerlemelerini ve... kelime oyunlarını ortaya döktü mü, ondan biraz istemeyecek bir kız yoktur!\r\n \r\nGerçi benim gibi yaşlı bir hayalete pek ilgi duyacağını sanmam. Yine de insan hayal kurabilir. Ölü olanı bile.\r\n"
+    },
+    {
+      "id": "WeylamOnHelena",
+      "topic": "Helena",
+      "en": "Arr, that lassie. Pretty on the eyes I reckon, but she's got her knickers pulled up far too high. Bit uptight if ye ask me.",
+      "tr": "Arr, o kız. Göze hoş geliyor bence, ama donunu fazla yukarı çekmiş. Bana sorarsan biraz fazla kasıntı."
+    },
+    {
+      "id": "WeylamOnEramir",
+      "topic": "Eramir",
+      "en": "Eramir? He's a tad dull, tends to ramble on a bit. Still, he's a few interesting stories of his own, so might be worth chewing the fat with from time to time.",
+      "tr": "Eramir mi? Biraz sıkıcı, lafı uzatmaya meyilli. Yine de kendine ait birkaç ilginç hikâyesi var, ara sıra çene çalmaya değer."
+    },
+    {
+      "id": "WeylamLocketQuest",
+      "topic": "The Silver Locket",
+      "en": "Now speaking of navigations and the like, a long time ago, I had me a nice collection of riches stuffed away in a lockbox. Being the stupid arse that I am, I buried the thing one eve when I was high in me cups. Can't for the death of me remember where I... except, I know it was near this broken bridge.\r\n \r\nThe box has a silver locket in it, holds the portrait of me late wife, Meredith. It's the last thing I have in this world to remember her by. If you happen across me lockbox in your travels, I'd be appreciating of its return.",
+      "tr": "Hazır yön bulmaktan falan bahsetmişken, uzun zaman önce bir kutuya tıkıştırılmış güzel bir hazine koleksiyonum vardı. Ben de aptal kıçın teki olduğumdan bir akşam kafam iyiyken o şeyi gömdüm. Nereye gömdüğümü ölsem hatırlayamıyorum... yalnız bu kırık köprünün yakınında olduğunu biliyorum.\r\n \r\nKutuda gümüş bir madalyon var, içinde rahmetli karım Meredith'in portresi var. Bu dünyada onu hatırlamak için elimde kalan son şey. Yolculuklarında kutuma rastlarsan geri getirirsen minnettar olurum."
+    },
+    {
+      "id": "WeylamLocketReward",
+      "topic": "The Silver Locket",
+      "en": "Me locket! Ohoh! Oh, me darling, my beautiful Meredith. How I miss your shuddering bosoms, your quivering thighs. She had a heart to melt an iceberg, and teats the size of... well, anyway, I thank you greatly.\r\n\r\nPlease, whatever else be in that lockbox, take your pick from it. This locket be the only treasure I need.",
+      "tr": "Madalyonum! Ohoh! Ah, sevgilim, güzel Meredith'im. Titreyen göğüslerini, kıpırdayan kalçalarını nasıl da özlüyorum. Buzdağını eritecek bir kalbi ve şu büyüklükte memeleri vardı... neyse, sana çok teşekkür ederim.\r\n\r\nLütfen, o kutuda başka ne varsa içinden seç. Bu madalyon ihtiyacım olan tek hazine."
+    },
+    {
+      "id": "WeylamStarQuest",
+      "topic": "Kishara's Star",
+      "en": "I be missing me granddaughter something terrible. You know, I used to tell Lilly bedtime stories till she fell asleep in me arms. She loved the ones about Kishara, a tough-as-nails Vaal lassie said to have explored every coast, cove and bay of this blasted continent with the help of her Star, some nifty artefact she nabbed from somewhere on her first voyage. Young Lilly, she were fascinated by Kishara's Star. Said to be fair humming with thaumaturgy, able to guide its mistress wherever she be fixing to journey.\r\n \r\nMethinks me granddaughter liked to imagine that one day she'd hold the Star in her hands and explore the outer reaches of this world. I'd dearly love to see her again, but there ain't no way I'm making that journey with nothing to show for it. She looks up to me, does Lilly. So I'm reckoning that Star might put a smile on her pretty face. With such a gift in hand, I'd maybe have the guts to go visit me granddaughter instead of skulking here like some craven ghost... that's if some kind and brave soul fetched it for me.",
+      "tr": "Torunumu çok özlüyorum. Biliyor musun, Lilly kollarımda uyuyakalana kadar ona yatmadan önce hikâyeler anlatırdım. Kishara'yla ilgili olanları severdi; bu lanet kıtanın her kıyısını, koyunu ve körfezini ilk yolculuğunda bir yerden araklayıp aldığı şık bir eser olan Yıldızı'nın yardımıyla keşfettiği söylenen, çivi gibi sert bir Vaal kızı. Küçük Lilly, Kishara's Star'a hayrandı. Büyüyle vızıldadığı, sahibesini gitmek istediği her yere yönlendirebildiği söylenirdi.\r\n \r\nBence torunum bir gün Yıldızı ellerinde tutup bu dünyanın en uzak köşelerini keşfedeceğini hayal etmeyi severdi. Onu yeniden görmeyi çok isterim, ama elimde gösterecek hiçbir şey olmadan o yolculuğu yapmamın imkânı yok. Bana hayrandır, Lilly. O yüzden o Yıldız onun güzel yüzüne bir gülümseme kondurabilir diye düşünüyorum. Elimde böyle bir hediye olursa belki burada korkak bir hayalet gibi pusmak yerine torunumu ziyaret etmeye cesaret ederdim... tabii nazik ve cesur bir ruh onu benim için getirirse."
+    },
+    {
+      "id": "WeylamStarReward",
+      "topic": "Kishara's Star",
+      "en": "So this is Kishara's famed Star. Hmmm, just as I reckoned, it won't point me in any one direction, it can't make up its mind I suspect due to me not being able to make up mine. I feel a tremor of prophecy coming over me, like some scallywag's just stomped over me grave. If I go see Lilly, there's to be only disappointment and sorrow.\r\n \r\nIf that's what the future has in store then it can keep it. I wish a long and vibrant life for the girly, one free of the trouble that an old, dead buccaneer like I might bring upon her.\r\n",
+      "tr": "Demek bu, Kishara'nın meşhur Yıldızı. Hmmm, tam tahmin ettiğim gibi, beni tek bir yöne göstermiyor; sanırım ben karar veremediğim için o da karar veremiyor. İçimde bir kehanet titremesi hissediyorum, sanki bir serseri mezarımın üzerinde tepindi. Lilly'yi görmeye gidersem yalnızca hayal kırıklığı ve keder olacak.\r\n \r\nGelecek bunu saklıyorsa kendine saklasın. Kıza uzun ve canlı bir hayat diliyorum; benim gibi yaşlı, ölü bir korsanın başına açabileceği dertlerden uzak bir hayat.\r\n"
+    },
+    {
+      "id": "WeylamOnKisharaStar",
+      "topic": "Kishara",
+      "en": "Legend has it, Kishara got herself in some hot water with a certain Queen Atziri. Details are vague as to exactly how, but by all accounts, Atziri weren't the most understanding of lasses. Kishara, being the free spirited sort probably just pricked the royal arse with some spiky facts from the outside world. Almost lost her head for her trouble, Kishara. Atziri took her ship and made sacrifices of her crew. Forced the poor girlie into hiding. \r\n \r\nStill, Kishara being of a wily inclination like meself, she slipped through Atziri's talons and right out of the empire. But before she left, Kishara hid the Star somewhere near the Causeway that leads into the old Vaal city up north, just in case she got caught, I suppose. Something like that in the hands of a tyrant like Atziri... who knows what trouble she might've found with it.",
+      "tr": "Efsaneye göre Kishara bir Kraliçe Atziri yüzünden başını belaya sokmuş. Tam olarak nasıl olduğu belirsiz, ama anlatılanlara göre Atziri pek anlayışlı bir kız değilmiş. Kishara özgür ruhlu biri olduğundan muhtemelen dış dünyadan birkaç dikenli gerçekle kraliyet kıçını dürtmüştür. Bu yüzden neredeyse kellesini kaybediyordu Kishara. Atziri gemisini aldı ve tayfasını kurban etti. Zavallı kızı saklanmaya zorladı. \r\n \r\nYine de Kishara da benim gibi kurnaz yaradılışlı olduğundan Atziri'nin pençelerinden sıyrılıp imparatorluktan kaçtı. Ama gitmeden önce Kishara, sanırım yakalanırsa diye, Yıldızı kuzeydeki eski Vaal şehrine giden Causeway'in yakınında bir yere sakladı. Atziri gibi bir zorbanın elinde böyle bir şey... kim bilir başına ne dertler açardı."
+    },
+    {
+      "id": "WeylamOnPondium",
+      "topic": "Pondium",
+      "en": "Think of the worst place ye can imagine. That's Pondium. Now think of the gods-be-damned best whore house you've ever had the pleasure of. That's Pondium. A 'pirate paradise' full of bodies to stab, holes to fill, and devious liquor to imbibe.\r\n\r\nBrinerots control the whole island, and make sure it lives up to the lowest of expectations.\r\n\r\nCan't imagine much has changed since I was there last. Still, it's a good place to swash your buckle and make love to a bawdy buxom bunter out back of a boozy bar!",
+      "tr": "Hayal edebileceğin en kötü yeri düşün. İşte Pondium. Şimdi de keyfini sürdüğün, tanrıların lanetlediği en iyi genelevi düşün. İşte Pondium. Bıçaklanacak bedenler, doldurulacak delikler ve içilecek hain içkilerle dolu bir 'korsan cenneti'.\r\n\r\nBütün adayı Brinerot'lar kontrol ediyor ve en düşük beklentileri bile karşılamasını sağlıyorlar.\r\n\r\nOraya en son gittiğimden beri pek bir şey değiştiğini sanmam. Yine de kılıcını sallayıp içkili bir barın arkasında şehvetli, dolgun bir fahişeyle sevişmek için iyi bir yer!"
+    },
+    {
+      "id": "WeylamOnBrinerots",
+      "topic": "The Brinerot Clan",
+      "en": "Aye, them Brinerots be a nasty bunch. Led by me very own flesh and blood. Me baby sister, Lussi! The \"Rotmother\" they call her now. Used to be that I were their leader, back when the Brinerots were about one thing and one thing only - raiding, pillaging and plundering their scrawny black guts out!\r\n\r\nOld Lussi were me first mate for years, but she got a whiff of the power that being Captain could gain her, and mutineered me! Me own sister! Dropped me on some deserted island off the coast of somewhere, the bitch. Took months to make it back to the mainland.\r\n\r\nThat Brinerot clan's been trouble ever since. Used to have some good old fashioned pirate honour, and now they're raving mad lunatics out for their next fix of fear and fortune.",
+      "tr": "Evet, o Brinerot'lar pis bir güruh. Başlarında da kendi etim kanım var. Küçük kız kardeşim Lussi! Şimdi ona \"Çürük Ana\" diyorlar. Eskiden liderleri bendim; Brinerot'ların tek ve yalnızca tek bir derdi olduğu zamanlar: baskın yapmak, yağmalamak ve sıska kara bağırsaklarını çıkarana kadar talan etmek!\r\n\r\nYaşlı Lussi yıllarca ikinci kaptanımdı, ama Kaptan olmanın ona kazandırabileceği gücün kokusunu aldı ve bana isyan etti! Kendi kız kardeşim! Beni bir yerlerin açığındaki ıssız bir adaya bıraktı, kaltak. Anakaraya dönmem aylarımı aldı.\r\n\r\nO Brinerot klanı o günden beri bela. Eskiden eski usul korsan onurları vardı, şimdi korku ve servetten bir sonraki dozun peşinde koşan çıldırmış deliler."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "npc": "Silk",
+  "act": 7,
+  "dialogues": [
+    {
+      "id": "SilkIntro",
+      "topic": "Boss fight",
+      "en": "Hello to you, Great Dreamer!",
+      "tr": "Merhaba sana, Büyük Düşçü!"
+    },
+    {
+      "id": "SilkBlackDeathQuest",
+      "topic": "Black Venom",
+      "en": "We have woven a tale together in days past. Perhaps we shall again? We make mighty stories, you and I, and now I have daunting task before me... the last in my great journey. \r\n\r\nNear to us, cast in shadow, a monster awaits. Black Death is his name, a beauteous eight-leg, twisted grotesque by the master of these loathsome halls. I wish to give this eight-leg the merciful peace he deserves, and to save what is still beautiful, the elixir that only Black Death can make.\r\n\r\nPlease, will you find him, kill this Black Death, take the eight-leg's venom for me? I may be fearsome warrior but Black Death's master has made him into a thing more monstrous than even I can best. Who knows? Perhaps Black Death is too strong even for you?",
+      "tr": "Geçmiş günlerde birlikte bir hikâye ördük. Belki yine öreriz? Sen ve ben kudretli hikâyeler yaparız, ve şimdi önümde göz korkutan bir görev var... büyük yolculuğumun sonuncusu. \r\n\r\nYakınımızda, gölgeye bürünmüş bir canavar bekliyor. Adı Black Death; bu iğrenç salonların efendisinin çarpık bir ucubeye çevirdiği güzel bir sekiz bacaklı. Bu sekiz bacaklıya hak ettiği merhametli huzuru vermek ve hâlâ güzel olanı, yalnızca Black Death'in yapabildiği iksiri kurtarmak istiyorum.\r\n\r\nLütfen, onu bulur musun, bu Black Death'i öldürür, sekiz bacaklının zehrini benim için alır mısın? Ben korkunç bir savaşçı olabilirim ama Black Death'in efendisi onu benim bile yenemeyeceğim kadar canavarca bir şeye dönüştürdü. Kim bilir? Belki Black Death senin için bile fazla güçlüdür?"
+    },
+    {
+      "id": "SilkBlackDeathReward",
+      "topic": "Black Venom",
+      "en": "The Black Venom! Oh, Great Dreamer who has done great deeds, I shall see to it that my queen rewards you with honour and mercy when she rises up to claim what is hers. Yes, this elixir, so aged and potent, shall be life-giving draught that she sips upon first waking. It is my gift to her... my wedding gift!\r\n\r\nGreat Dreamer, you be wrapped in silken finery and made welcome at our wedding feast. Guest of honour, and oh what a feast we all shall enjoy!",
+      "tr": "Black Venom! Ah, büyük işler yapmış Büyük Düşçü, kraliçem kendine ait olanı almak için yükseldiğinde seni onur ve merhametle ödüllendirmesini sağlayacağım. Evet, bu öyle eski ve güçlü iksir, ilk uyanışında yudumlayacağı hayat veren içki olacak. Bu benim ona armağanım... düğün armağanım!\r\n\r\nBüyük Düşçü, ipek süslere sarılacak ve düğün ziyafetimizde ağırlanacaksın. Onur konuğu, ve ah, hep birlikte ne ziyafet yiyeceğiz!"
+    },
+    {
+      "id": "SilkOnBlackDeath",
+      "topic": "Black Death",
+      "en": "I have climbed the great eight-leg web. I know the eight-legs like no other. This eight-leg, this Black Death, is one of the oldest and most fearsome eight-legs in all this land and beyond. To its shame, it was made pet, plaything, by the malicious master of this place. For years countless it grew in pain. Pain is all it knows, all it can understand, all it can give.\r\n\r\nEnd Black Death's pain, for all and once.",
+      "tr": "Büyük sekiz bacaklı ağına tırmandım. Sekiz bacaklıları kimsenin bilmediği kadar bilirim. Bu sekiz bacaklı, bu Black Death, bu topraklardaki ve ötesindeki en yaşlı ve en korkunç sekiz bacaklılardan biri. Utancına, bu yerin kötü niyetli efendisi onu evcil hayvan, oyuncak yaptı. Sayısız yıl boyunca acı içinde büyüdü. Bildiği, anlayabildiği, verebildiği tek şey acı.\r\n\r\nBlack Death'in acısını bir kerede ve herkes için sona erdir."
+    },
+    {
+      "id": "SilkOnJourney",
+      "topic": "Silk's Journey",
+      "en": "My great journey led me to places of great power beyond even your stories, Great Dreamer. I am carried on legs and webs and shadows. That is all you can know for now.",
+      "tr": "Büyük yolculuğum beni senin hikâyelerinin bile ötesinde büyük güç yerlerine götürdü, Büyük Düşçü. Bacaklar, ağlar ve gölgeler üzerinde taşınıyorum. Şimdilik bilebileceğin tek şey bu."
+    },
+    {
+      "id": "SilkPreBoss",
+      "topic": "Boss fight",
+      "en": "My bride has arrived, exile! I hope you brought a wedding gift!",
+      "tr": "Gelinim geldi, sürgün! Umarım bir düğün hediyesi getirmişsindir!"
+    },
+    {
+      "id": "SilkArakaaliGlyph",
+      "topic": "Read",
+      "en": "Your soft whispers beneath earth tingle my skin, like breath of lover against my loins. I sleep not. I hear your name inside my skull. Arakaali. No name tasted so sweet on my tongue.\r\n \r\nStories I have heard, tales of cursed beauty. Visage of woman, jewel that walks the streets in final days of a great empire. Heard tell you sought victims, but I know truth. You sought man to love you, to break spell. You hoped true love might allow you to shed eight-leg body, to become goddess of love once more.\r\n \r\nI pledge myself to you, my lady of Vaal. I promise love, for I am that man you have waited on. Corrupt corpse-lovers claim to worship you, call you Spinner of Shadows, but you have spun only shadows of desire about my heart.\r\n \r\nSweet Arakaali, I have found your altar. I will speak the call. I will return you to beauty. I will raise you from black pits of despair and together we shall rule Wraeclast in glory... forever.",
+      "tr": "Toprağın altındaki yumuşak fısıltıların, kasıklarımdaki bir sevgili nefesi gibi tenimi karıncalandırıyor. Uyumuyorum. Adını kafatasımın içinde duyuyorum. Arakaali. Hiçbir ad dilimde bu kadar tatlı olmadı.\r\n \r\nHikâyeler duydum, lanetli güzellik masalları. Kadın yüzü, büyük bir imparatorluğun son günlerinde sokaklarda yürüyen bir mücevher. Kurban aradığını söylediler, ama ben gerçeği biliyorum. Seni sevecek, büyüyü bozacak bir erkek aradın. Gerçek aşkın sekiz bacaklı bedeninden kurtulup yeniden aşk tanrıçası olmanı sağlayacağını umdun.\r\n\r\nKendimi sana adıyorum, Vaal leydim. Aşk vaat ediyorum, çünkü beklediğin o erkek benim. Yozlaşmış ceset âşıkları sana taptıklarını söyler, sana Gölgelerin Dokuyucusu der, ama sen kalbimin etrafına yalnızca arzu gölgeleri dokudun.\r\n \r\nTatlı Arakaali, sunağını buldum. Çağrıyı söyleyeceğim. Seni güzelliğe döndüreceğim. Seni umutsuzluğun kara çukurlarından kaldıracağım ve birlikte Wraeclast'ı şan içinde yöneteceğiz... sonsuza dek."
+    }
+  ]
+}

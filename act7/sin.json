@@ -1,0 +1,114 @@
+{
+  "npc": "Sin",
+  "act": 7,
+  "dialogues": [
+    {
+      "id": "SinMaligaroQuest",
+      "topic": "Inquisitor Maligaro",
+      "en": "Judging by that rather curious ship and its aberrant captain, I imagine you had rather an interesting voyage here.\r\n \r\nNow, Inquisitor Maligaro... we must have his soul. He has most certainly returned to his old haunt, yet his manifestations are like wisps on the wind: there one moment, gone the next. While I am familiar with the phantasmal trails and tributaries that filigree this reality, Maligaro's exact whereabouts eludes me. \r\n \r\nYou should speak with these desperates who cling to this broken bridge, that young Templar scholar in particular. Their mundane knowledge must provide where my enlightened sapience cannot.",
+      "tr": "O oldukça tuhaf gemiye ve sapkın kaptanına bakılırsa buraya epey ilginç bir yolculukla geldin.\r\n \r\nŞimdi, Engizisyoncu Maligaro... onun ruhunu almalıyız. Kesinlikle eski uğrak yerine döndü, ama belirişleri rüzgârdaki tüyler gibi: bir an orada, sonraki an yok. Bu gerçekliği süsleyen hayalet izlere ve kollara aşina olsam da Maligaro'nun tam yeri benden kaçıyor. \r\n \r\nBu kırık köprüye tutunan çaresizlerle konuşmalısın, özellikle de şu genç Tapınakçı bilginle. Benim aydınlanmış bilgeliğimin yetmediği yerde onların sıradan bilgisi yetmeli."
+    },
+    {
+      "id": "SinMaligaroReward",
+      "topic": "Inquisitor Maligaro",
+      "en": "Our brutal construction nears completion and now only the wretched Doedre Darktongue remains.\r\n \r\nUnlike her compeers who, in undeath, have yearned for the familiar, Doedre appears drawn to the old wounds of calamity. The cataclysm took Sarn and left much that a parasite like Doedre might enjoy.\r\n \r\nI shall meet you in Sarn, where I hope you shall make swift and bloody work of that foul hag.",
+      "tr": "Acımasız yapımız tamamlanmak üzere ve geriye yalnızca sefil Kara Dilli Doedre kaldı.\r\n \r\nÖlümsüzlükte tanıdık olanı özleyen akranlarının aksine Doedre felaketin eski yaralarına çekiliyor gibi. Kıyamet Sarn'ı aldı ve geride Doedre gibi bir parazitin keyif alacağı çok şey bıraktı.\r\n \r\nSeninle Sarn'da buluşacağım; umarım o iğrenç cadının işini hızlı ve kanlı bir şekilde bitirirsin."
+    },
+    {
+      "id": "SinOnGodOrigins",
+      "topic": "The Origins of the Gods",
+      "en": "There was a time before the Beast, bathed in the shadows of lost memory, when men and women like you could ascend. Through rareness of quality and the adoration of their people, these few could reach out into the quickening mists of immortality and grasp the power of godhood. \r\n \r\nMind you, transcendence is never easy. Like the pains of childbirth, it reeks of agony, tragedy and sacrifice. The sacrifice most often being of one's humanity. That is simply the way of it. Those of us who seek the immortal throne live long enough to see ourselves become truly monstrous.",
+      "tr": "Canavar'dan önce, kayıp hatıranın gölgelerine bürünmüş bir zaman vardı; senin gibi erkeklerin ve kadınların yükselebildiği bir zaman. Nadir nitelikleri ve halklarının hayranlığıyla bu birkaç kişi ölümsüzlüğün canlandırıcı sislerine uzanıp tanrılığın gücünü kavrayabilirdi. \r\n \r\nAma aklında olsun, aşkınlık asla kolay değildir. Doğum sancıları gibi ızdırap, trajedi ve fedakârlık kokar. Fedakârlık çoğu zaman kişinin insanlığıdır. İşin doğası budur. Ölümsüz tahtı arayanlarımız kendilerinin gerçekten canavarlaştığını görecek kadar uzun yaşar."
+    },
+    {
+      "id": "SinOnRalakeshQuest",
+      "topic": "Ralakesh",
+      "en": "Let us go hunting. This time amongst the ruins of an encampment most familiar to you... once inhabited by your friends, the Azmeri.\r\n \r\nHmmm... Ralakesh. He's ruthless and cruel, with cunning unfathomable. Yet he bears one defining weakness. A fear he forged into chains of his own keeping. His is the terror of grasping too much and having it all slip through his fingers. It makes him irrational, and therefore vulnerable.",
+      "tr": "Haydi ava çıkalım. Bu sefer sana pek tanıdık gelecek bir yerleşimin harabeleri arasında... bir zamanlar dostların Azmerilerin yaşadığı yer.\r\n \r\nHmmm... Ralakesh. Acımasız ve zalimdir, kurnazlığı akıl almazdır. Ama onu tanımlayan bir zaafı var. Kendi elleriyle zincire dönüştürdüğü bir korku. Onunki, fazlasını kavrayıp hepsinin parmaklarının arasından kayıp gitmesinin dehşetidir. Bu onu mantıksız, dolayısıyla savunmasız yapar."
+    },
+    {
+      "id": "SinOnRalakeshOrigin",
+      "topic": "The Master of a Million Faces",
+      "en": "Ralakesh, the illustrious \"Master of a Million Faces\". I call him the God of Hide and Seek.\r\n \r\nWhile other deities waged wars, spread their seed, and laid waste to whole empires, Ralakesh perched on his throne in a dark palace of ebony, choked with incense, blinded by obedience and deafened by a senseless cacophony of brass gongs.\r\n \r\nThankfully, he never had the courage to peek over the high walls he'd built, else the world might have been in trouble.",
+      "tr": "Ralakesh, ünlü \"Milyon Yüzün Efendisi\". Ben ona Saklambaç Tanrısı derim.\r\n\r\nDiğer tanrılar savaşlar açıp tohumlarını saçar ve koca imparatorlukları yerle bir ederken Ralakesh abanozdan karanlık bir saraydaki tahtına tünemişti; tütsüyle boğulmuş, itaatle kör olmuş, pirinç gonglardan oluşan anlamsız bir kakofoniyle sağırlaşmış.\r\n\r\nNeyse ki kendi ördüğü yüksek duvarların üzerinden bakmaya hiç cesareti olmadı, yoksa dünyanın başı belada olabilirdi."
+    },
+    {
+      "id": "SinRalakeshReward",
+      "topic": "Ralakesh",
+      "en": "When you try to control everything, you ultimately control nothing. Ralakesh has never quite been able to grasp that concept.",
+      "tr": "Her şeyi kontrol etmeye çalışırsan sonunda hiçbir şeyi kontrol edemezsin. Ralakesh bu kavramı hiçbir zaman tam kavrayamadı."
+    },
+    {
+      "id": "SinOnGruthkulQuest",
+      "topic": "Gruthkul",
+      "en": "Into the most dreaded of thickets you must go, I'm afraid. For there, Gruthkul the Despairing sulks and schemes. \r\n\r\nThe Vaal laid waste to her kingdom and placed her slaughtered children at her feet. Grief enveloped Gruthkul, transformed her, flooded her mind with a singular thought. To share her suffering with those who had murdered her daughters.\r\n\r\nThough she has returned, her sanity has not. There is no fury like a mother bereaved.",
+      "tr": "Korkarım en korkulan çalılıklara gitmen gerekiyor. Çünkü orada Umutsuz Gruthkul surat asıp entrika çeviriyor. \r\n\r\nVaal'lar krallığını yerle bir etti ve katledilmiş çocuklarını ayaklarının dibine koydu. Keder Gruthkul'u sardı, dönüştürdü, aklını tek bir düşünceyle doldurdu. Kızlarını öldürenlere kendi acısını paylaştırmak.\r\n\r\nGeri dönmüş olsa da akıl sağlığı dönmedi. Evladını yitirmiş bir ananın öfkesine benzer öfke yoktur."
+    },
+    {
+      "id": "SinOnGruthkulOrigin",
+      "topic": "The Mother of Despair",
+      "en": "I wonder if Gruthkul would still grieve for her children if she knew the truth.\r\n\r\nThe Spinner of Shadows had no aspirations until Gruthkul's daughters plotted against her. They saw her power over the people, her miraculous potions, her intoxicating lusts.\r\n\r\nThey feared Arakaali, thought she might threaten their legacy. Yet that's the curious thing about spiders. They only leave their web when you force them to.",
+      "tr": "Gerçeği bilseydi Gruthkul çocukları için hâlâ yas tutar mıydı, merak ediyorum.\r\n\r\nGruthkul'un kızları ona karşı komplo kurana kadar Gölgelerin Dokuyucusu'nun hiçbir hırsı yoktu. Onun halk üzerindeki gücünü, mucizevi iksirlerini, sarhoş edici şehvetlerini gördüler.\r\n\r\nArakaali'den korktular, miraslarını tehdit edebileceğini düşündüler. Ama örümcekler hakkında tuhaf olan da bu. Ağlarından ancak sen onları zorlarsan çıkarlar."
+    },
+    {
+      "id": "SinGruthkulReward",
+      "topic": "Gruthkul",
+      "en": "The tragedy is that our world, our kind, may turn something as pure and honourable as a mother's love into such a vicious weapon of wrath and butchery.\r\n\r\nI only hope that Gruthkul will find her children, happy in her arms, in the realms beyond.",
+      "tr": "Trajedi şu ki dünyamız, türümüz, bir ananın sevgisi kadar saf ve onurlu bir şeyi böylesine vahşi bir öfke ve kasaplık silahına dönüştürebiliyor.\r\n\r\nTek umudum Gruthkul'un ötedeki diyarlarda çocuklarını kollarında mutlu bulması."
+    },
+    {
+      "id": "SinOnArakaaliQuest",
+      "topic": "Arakaali",
+      "en": "A temptress and a predator. Vaal legends say she crawled up from the blackest of pits during the creation of the world.\r\n\r\nNo, her beginnings were far more mundane, a mortal harlot whose endless lust for loin and lecherous delight saw her transformed into the very image of her dark desires.\r\n\r\n'The Spinner of Shadows' they once called her. She sees herself as a regular goddess of love, and has the romantically forged temple to prove it.\r\n\r\nThat's where you'll find her. Yet there's little romance to the lady herself. At least, I doubt the corpses that now embrace her carapace would think so.",
+      "tr": "Bir baştan çıkarıcı ve bir yırtıcı. Vaal efsaneleri dünyanın yaratılışı sırasında en kara çukurlardan sürünerek çıktığını söyler.\r\n\r\nHayır, başlangıcı çok daha sıradandı; kasıklara ve şehvetli zevklere duyduğu bitmek bilmeyen tutku onu karanlık arzularının ta kendisinin suretine dönüştüren ölümlü bir fahişe.\r\n\r\nBir zamanlar ona 'Gölgelerin Dokuyucusu' derlerdi. Kendini sıradan bir aşk tanrıçası olarak görür ve bunu kanıtlayan romantik biçimde dövülmüş bir tapınağı da vardır.\r\n\r\nOnu orada bulacaksın. Ama hanımefendinin kendisinde pek romantizm yok. En azından şimdi kabuğuna sarılan cesetlerin öyle düşüneceğinden şüpheliyim."
+    },
+    {
+      "id": "SinOnArakaaliOrigin",
+      "topic": "The Spinner of Shadows",
+      "en": "Answering the call of a royal invitation, I visited the Spinner of Shadows as an emissary for a small and fragile alliance of gods. Mostly weak deities huddling together in terror of being consumed by their greaters. At this time, Queen Arakaali ruled an empire, and so invited me to gaze upon her mighty works with appropriate wonder. \r\n\r\nIf I'd looked past this pretense, I may have chanced to see her hidden desire to have me share her bed. For years I lay trapped in her webbed sheets. Some days she enjoyed my prowess, other days we enjoyed each other.\r\n\r\nYet, this illusion of love and leisure simply veiled the morbid reality that I was not free to leave. I languished under her bewitching spell until the day the spider was betrayed by her own flies, and sealed within that temple of her own fevered making.",
+      "tr": "Bir kraliyet davetine icabet ederek Gölgelerin Dokuyucusu'nu küçük ve kırılgan bir tanrılar ittifakının elçisi olarak ziyaret ettim. Çoğu, büyükleri tarafından yutulma korkusuyla birbirine sokulmuş zayıf tanrılardı. O zamanlar Kraliçe Arakaali bir imparatorluk yönetiyordu ve beni kudretli eserlerini uygun bir hayranlıkla seyretmeye davet etti. \r\n\r\nBu bahanenin ötesine baksaydım belki de onun yatağını paylaşmam için gizli arzusunu görebilirdim. Yıllarca ağdan çarşaflarında tutsak yattım. Bazı günler o benim maharetimin tadını çıkardı, bazı günler birbirimizin.\r\n\r\nAma bu aşk ve keyif yanılsaması, ayrılmakta özgür olmadığım hastalıklı gerçeği örtmekten ibaretti. Örümcek kendi sinekleri tarafından ihanete uğrayıp kendi ateşli eseri olan o tapınağa mühürlendiği güne dek onun büyüleyici etkisi altında eridim."
+    },
+    {
+      "id": "SinArakaaliReward",
+      "topic": "Arakaali",
+      "en": "Many an artist of Azmerian descent has engaged in the sad worship of that sultry arachnid, but you looked her in those hypnotic eyes, and then ripped them out. She lies in her bed of sordid memory... alone.\r\n\r\nA little of this spider yet creeps and crawls in my palm. A touch more power for my subduer of gods?",
+      "tr": "Azmeri soyundan nice sanatçı o baştan çıkarıcı örümceğe hüzünlü bir tapınmayla bağlandı, ama sen onun büyüleyici gözlerine baktın ve sonra onları söküp attın. Sefil anılarla dolu yatağında yatıyor... yalnız.\r\n\r\nBu örümceğin bir parçası hâlâ avucumda sürünüp kıpırdıyor. Tanrıları dize getirenim için biraz daha güç?"
+    },
+    {
+      "id": "SinFinisher1_Ralakesh",
+      "topic": "Boss fight",
+      "en": "Ralakesh!",
+      "tr": "Ralakesh!"
+    },
+    {
+      "id": "SinFinisher2_Ralakesh",
+      "topic": "Boss fight",
+      "en": "Turn away the tyrant's face and kingdom end without a trace.",
+      "tr": "Zorbanın yüzünü çevir, krallığı iz bırakmadan son bulsun."
+    },
+    {
+      "id": "SinFinisher1_Gruthkul",
+      "topic": "Boss fight",
+      "en": "Gruthkul!",
+      "tr": "Gruthkul!"
+    },
+    {
+      "id": "SinFinisher2_Gruthkul",
+      "topic": "Boss fight",
+      "en": "Thus I release you from motherhood's rage.",
+      "tr": "Böylece seni analığın öfkesinden azat ediyorum."
+    },
+    {
+      "id": "SinFinisher1_Arakaali",
+      "topic": "Boss fight",
+      "en": "Arakaali!",
+      "tr": "Arakaali!"
+    },
+    {
+      "id": "SinFinisher2_Arakaali",
+      "topic": "Boss fight",
+      "en": "Death is the true climax of perverted lust.",
+      "tr": "Ölüm, sapkın şehvetin gerçek doruğudur."
+    }
+  ]
+}

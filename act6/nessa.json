@@ -1,0 +1,72 @@
+{
+  "npc": "Nessa",
+  "act": 6,
+  "dialogues": [
+    {
+      "id": "NessaMermaidMudFlats",
+      "topic": "Quest",
+      "en": "He did this to me... the King of Brine, and he wants me to be... oh god... his... Please... I don't know how I am doing this, nor if I may again. Help me... help us... before he... before...",
+      "tr": "Bunu bana o yaptı... Tuzlu Suların Kralı, ve benim... ah tanrım... onun... olmamı istiyor... Lütfen... Bunu nasıl yaptığımı bilmiyorum, bir daha yapabilir miyim onu da. Yardım et bana... bize... o... daha önce..."
+    },
+    {
+      "id": "NessaMermaidPrisonersGate",
+      "topic": "Quest",
+      "en": "What are you doing?! God drag you to damnation if you're going to stand by and let this happen to me! To us! Because believe me, the Brine King has far greater appetites than one nothing of a girl from Oriath. It doesn't matter what he'll do to me now... it's what he'll do to Wraeclast. Yet there's hope. There's always hope... if only you can reach Merveil's cave. If only...",
+      "tr": "Ne yapıyorsun?! Bunun bana olmasına seyirci kalacaksan Tanrı seni lanete sürüklesin! Bize olmasına! Çünkü inan bana, Brine King'in iştahı Oriath'tan gelmiş hiç kimse bir kızdan çok daha büyük. Şimdi bana ne yapacağı önemli değil... Wraeclast'a ne yapacağı önemli. Ama umut var. Her zaman umut vardır... yeter ki Merveil'in mağarasına ulaşabil. Yeter ki..."
+    },
+    {
+      "id": "NessaMermaidMerveilsCaverns",
+      "topic": "Quest",
+      "en": "The Brine King... his time has almost come. Then hope will be... I will be gone. Please... take the Black Flag. It once fluttered from the mast of the Black Crest, Weylam Roth's ship. Throw it into the flames of the Beacon. It's your only chance of reaching me, of turning this tide. The King can't keep secrets like this from me any longer. It's just... the way of things. Find me, please, before...",
+      "tr": "Brine King... vakti neredeyse geldi. O zaman umut... ben yok olacağım. Lütfen... Black Flag'i al. Bir zamanlar Weylam Roth'un gemisi Black Crest'in direğinde dalgalanıyordu. Onu Beacon'ın alevlerine at. Bana ulaşmanın, bu gidişatı tersine çevirmenin tek şansın bu. Kral bu tür sırları artık benden saklayamıyor. Bu... işlerin doğası. Bul beni, lütfen, daha..."
+    },
+    {
+      "id": "NessaMermaidCallOut",
+      "topic": "Boss fight",
+      "en": "Over here! Hurry!",
+      "tr": "Buraya! Çabuk!"
+    },
+    {
+      "id": "NessaMermaidFightIntro1",
+      "topic": "Boss fight",
+      "en": "So strong, so dedicated. A man like you would never disappoint a lady in need. You're a gift, don't you see? A sumptuous feast for his majesty on his wedding day. Really, we are both so touched by your generosity.",
+      "tr": "Ne kadar güçlü, ne kadar kendini adamış. Senin gibi bir adam yardıma muhtaç bir hanımı asla hayal kırıklığına uğratmaz. Sen bir armağansın, görmüyor musun? Majestelerine düğün gününde sunulacak görkemli bir ziyafet. Gerçekten, cömertliğin ikimizi de çok duygulandırdı."
+    },
+    {
+      "id": "NessaMermaidFightIntro2",
+      "topic": "Boss fight",
+      "en": "So strong, so dedicated. A man like you would never disappoint a lady in need. You're a gift, don't you see? A sumptuous feast for his majesty on his wedding day. Really, we are both so touched by your generosity.",
+      "tr": "Ne kadar güçlü, ne kadar kendini adamış. Senin gibi bir adam yardıma muhtaç bir hanımı asla hayal kırıklığına uğratmaz. Sen bir armağansın, görmüyor musun? Majestelerine düğün gününde sunulacak görkemli bir ziyafet. Gerçekten, cömertliğin ikimizi de çok duygulandırdı."
+    },
+    {
+      "id": "NessaMermaidFightIntro3",
+      "topic": "Boss fight",
+      "en": "So strong, so dedicated. A man like you would never disappoint a lady in need. You're a gift, don't you see? A sumptuous feast for his majesty on his wedding day. Really, we are both so touched by your generosity.",
+      "tr": "Ne kadar güçlü, ne kadar kendini adamış. Senin gibi bir adam yardıma muhtaç bir hanımı asla hayal kırıklığına uğratmaz. Sen bir armağansın, görmüyor musun? Majestelerine düğün gününde sunulacak görkemli bir ziyafet. Gerçekten, cömertliğin ikimizi de çok duygulandırdı."
+    },
+    {
+      "id": "NessaMermaidFightIntro4",
+      "topic": "Boss fight",
+      "en": "So strong, so dedicated. A man like you would never disappoint a lady in need. You're a gift, don't you see? A sumptuous feast for his majesty on his wedding day. Really, we are both so touched by your generosity.",
+      "tr": "Ne kadar güçlü, ne kadar kendini adamış. Senin gibi bir adam yardıma muhtaç bir hanımı asla hayal kırıklığına uğratmaz. Sen bir armağansın, görmüyor musun? Majestelerine düğün gününde sunulacak görkemli bir ziyafet. Gerçekten, cömertliğin ikimizi de çok duygulandırdı."
+    },
+    {
+      "id": "NessaMermaidFightIntro5",
+      "topic": "Boss fight",
+      "en": "So courageous, such a fine example of womanhood. I simply knew you wouldn't disappoint me. Or my husband. You see, his majesty could never be satiated on his wedding day by one bride alone. Thank you, my new sister. I shall always treasure your company.",
+      "tr": "Ne kadar cesur, kadınlığın ne güzel bir örneği. Beni hayal kırıklığına uğratmayacağını biliyordum. Kocamı da. Görüyorsun, majesteleri düğün gününde tek bir gelinle asla doymaz. Teşekkür ederim, yeni kız kardeşim. Arkadaşlığına her zaman değer vereceğim."
+    },
+    {
+      "id": "NessaMermaidFightIntro6",
+      "topic": "Boss fight",
+      "en": "So courageous, such a fine example of womanhood. I simply knew you wouldn't disappoint me. Or my husband. You see, his majesty could never be satiated on his wedding day by one bride alone. Thank you, my new sister. I shall always treasure your company.",
+      "tr": "Ne kadar cesur, kadınlığın ne güzel bir örneği. Beni hayal kırıklığına uğratmayacağını biliyordum. Kocamı da. Görüyorsun, majesteleri düğün gününde tek bir gelinle asla doymaz. Teşekkür ederim, yeni kız kardeşim. Arkadaşlığına her zaman değer vereceğim."
+    },
+    {
+      "id": "NessaMermaidFightIntro7",
+      "topic": "Boss fight",
+      "en": "So courageous, such a fine example of womanhood. I simply knew you wouldn't disappoint me. Or my husband. You see, his majesty could never be satiated on his wedding day by one bride alone. Thank you, my new sister. I shall always treasure your company.",
+      "tr": "Ne kadar cesur, kadınlığın ne güzel bir örneği. Beni hayal kırıklığına uğratmayacağını biliyordum. Kocamı da. Görüyorsun, majesteleri düğün gününde tek bir gelinle asla doymaz. Teşekkür ederim, yeni kız kardeşim. Arkadaşlığına her zaman değer vereceğim."
+    }
+  ]
+}

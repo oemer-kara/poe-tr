@@ -1,0 +1,1045 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Cruel Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Zalim Labirent'e girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth (map pin)",
+      "en": "Enter the Labyrinth in the Sarn Encampment",
+      "tr": "Sarn Encampment'taki Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Cruel Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Cruel Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Cruel Labyrinth.",
+      "tr": "Zalim Labirent'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Quest Complete - You have defeated the Brine King, rescued Nessa, and gained access to Act 7.",
+      "tr": "Görev Tamamlandı - Brine King'i yendin, Nessa'yı kurtardın ve Act 7'ye erişim kazandın."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Quest Complete - You have defeated the Brine King and rescued Nessa. Talk to Weylam Roth at the Brine King's Throne to access Act 7.",
+      "tr": "Görev Tamamlandı - Brine King'i yendin ve Nessa'yı kurtardın. Act 7'ye geçmek için Brine King's Throne'da Weylam Roth ile konuş."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Talk to Weylam Roth",
+      "tr": "Weylam Roth ile konuş"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Talk to Weylam Roth to access Act 7",
+      "tr": "Act 7'ye geçmek için Weylam Roth ile konuş"
+    },
+    {
+      "context": "The Brine King",
+      "en": "You have found Nessa at the Brine King's Reef, enthralled by the old sea god. Defeat him to rescue Nessa.",
+      "tr": "Nessa'yı Brine King's Reef'te, yaşlı deniz tanrısının büyüsü altında buldun. Nessa'yı kurtarmak için onu yen."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Defeat the Brine King",
+      "tr": "Brine King'i yen"
+    },
+    {
+      "context": "The Brine King",
+      "en": "Weylam Roth has provided transportation to the Brine King's Reef. Search the Reef to find Nessa.",
+      "tr": "Weylam Roth seni Brine King's Reef'e götürdü. Nessa'yı bulmak için Reef'i ara."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Find Nessa",
+      "tr": "Nessa'yı bul"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Search the Brine King's Reef for Nessa",
+      "tr": "Nessa için Brine King's Reef'i ara"
+    },
+    {
+      "context": "The Brine King",
+      "en": "You have summoned the Black Crest. Talk to its captain, Weylam Roth, to sail to the Brine King's Reef.",
+      "tr": "Black Crest'i çağırdın. Brine King's Reef'e yelken açmak için kaptanı Weylam Roth ile konuş."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Sail to the Brine King's Reef",
+      "tr": "Brine King's Reef'e yelken aç"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Board the Black Crest to sail to the Brine King's Reef",
+      "tr": "Brine King's Reef'e yelken açmak için Black Crest'e bin"
+    },
+    {
+      "context": "The Brine King",
+      "en": "You have summoned the Black Crest. Talk to its captain, Weylam Roth, to find out more.",
+      "tr": "Black Crest'i çağırdın. Daha fazlasını öğrenmek için kaptanı Weylam Roth ile konuş."
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Talk to Weylam Roth at the Beacon",
+      "tr": "Beacon'da Weylam Roth ile konuş"
+    },
+    {
+      "context": "The Brine King",
+      "en": "You need to find the Black Flag before you can use the Beacon.",
+      "tr": "Beacon'ı kullanmadan önce Black Flag'i bulman gerek."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Find the Black Flag",
+      "tr": "Black Flag'i bul"
+    },
+    {
+      "context": "The Brine King",
+      "en": "You have refueled the Beacon. Press the ignition switch to activate it and throw the Black Flag into the flames to summon Weylam Roth's ship, the Black Crest, which will take you to the Brine King's Reef.",
+      "tr": "Beacon'a yakıt doldurdun. Çalıştırmak için ateşleme düğmesine bas ve seni Brine King's Reef'e götürecek olan Weylam Roth'un gemisi Black Crest'i çağırmak için Black Flag'i alevlere at."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Light the Beacon",
+      "tr": "Beacon'ı yak"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Light the Beacon and throw the Black Flag into the flames",
+      "tr": "Beacon'ı yak ve Black Flag'i alevlere at"
+    },
+    {
+      "context": "The Brine King",
+      "en": "You have found the Beacon, but must first refuel it by pushing the two fuel carts into position.",
+      "tr": "Beacon'ı buldun, ama önce iki yakıt arabasını yerine iterek ona yakıt doldurmalısın."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Refuel the Beacon",
+      "tr": "Beacon'a yakıt doldur"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Push the fuel carts into position to refuel the Beacon",
+      "tr": "Beacon'a yakıt doldurmak için yakıt arabalarını yerine it"
+    },
+    {
+      "context": "The Brine King",
+      "en": "Use the Black Flag at the Beacon to summon Weylam Roth's ship, the Black Crest, which will take you to the Brine King's Reef.",
+      "tr": "Seni Brine King's Reef'e götürecek olan Weylam Roth'un gemisi Black Crest'i çağırmak için Black Flag'i Beacon'da kullan."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Take the Black Flag to the Beacon",
+      "tr": "Black Flag'i Beacon'a götür"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Use the Black Flag at the Beacon to summon the Black Crest",
+      "tr": "Black Crest'i çağırmak için Black Flag'i Beacon'da kullan"
+    },
+    {
+      "context": "The Brine King",
+      "en": "Nessa has offered the Black Flag. Take it, and use it at the Beacon to summon Weylam Roth's ship, the Black Crest, which will take you to the Brine King's Reef.",
+      "tr": "Nessa sana Black Flag'i verdi. Onu al ve seni Brine King's Reef'e götürecek olan Weylam Roth'un gemisi Black Crest'i çağırmak için Beacon'da kullan."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Take the Black Flag",
+      "tr": "Black Flag'i al"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Take the Black Flag from the chest",
+      "tr": "Black Flag'i sandıktan al"
+    },
+    {
+      "context": "The Brine King",
+      "en": "Access to the Ship Graveyard from Prisoner's Gate has been blocked. Travel through the forest to reach Merveil's Caverns and search for Nessa.",
+      "tr": "Prisoner's Gate'ten Ship Graveyard'a giden yol kapandı. Merveil's Caverns'e ulaşmak için ormandan geç ve Nessa'yı ara."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Travel through the forest to Merveil's Caverns",
+      "tr": "Ormandan geçerek Merveil's Caverns'e git"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Travel through the forest to Merveil's Caverns\nSearch for Nessa",
+      "tr": "Ormandan geçerek Merveil's Caverns'e git\nNessa'yı ara"
+    },
+    {
+      "context": "The Brine King",
+      "en": "Nessa has been transformed into a mermaid by the Brine King. Search for her in the coastal areas, such as the Ship Graveyard.",
+      "tr": "Nessa, Brine King tarafından bir deniz kızına dönüştürüldü. Onu Ship Graveyard gibi kıyı bölgelerinde ara."
+    },
+    {
+      "context": "The Brine King",
+      "en": "Travel through Prisoner's Gate to the Ship Graveyard",
+      "tr": "Prisoner's Gate'ten geçerek Ship Graveyard'a git"
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Travel through Prisoner's Gate to the Ship Graveyard\nSearch for Nessa",
+      "tr": "Prisoner's Gate'ten geçerek Ship Graveyard'a git\nNessa'yı ara"
+    },
+    {
+      "context": "The Brine King",
+      "en": "Nessa has disappeared. Tarkleigh last saw her running to the Mud Flats. Search the area to find her.",
+      "tr": "Nessa kayboldu. Tarkleigh onu en son Mud Flats'e koşarken gördü. Onu bulmak için bölgeyi ara."
+    },
+    {
+      "context": "The Brine King (map pin)",
+      "en": "Search the Mud Flats for Nessa",
+      "tr": "Nessa için Mud Flats'i ara"
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Quest Complete - You have killed Shavronne and Sin has harvested her soul. Tarkleigh has rewarded you.",
+      "tr": "Görev Tamamlandı - Shavronne'u öldürdün ve Sin ruhunu hasat etti. Tarkleigh seni ödüllendirdi."
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Quest Complete - You have killed Shavronne and Sin has harvested her soul. Talk to Tarkleigh for your reward.",
+      "tr": "Görev Tamamlandı - Shavronne'u öldürdün ve Sin ruhunu hasat etti. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "You have killed Shavronne and Sin has harvested her soul. Talk to Tarkleigh for your reward.",
+      "tr": "Shavronne'u öldürdün ve Sin ruhunu hasat etti. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Talk to Tarkleigh for your reward",
+      "tr": "Ödülün için Tarkleigh ile konuş"
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "You have found Shavronne of Umbra in the Prison. Kill her so that Sin can harvest her soul.",
+      "tr": "Umbralı Shavronne'u Prison'da buldun. Sin'in ruhunu hasat edebilmesi için onu öldür."
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Kill Shavronne and Brutus",
+      "tr": "Shavronne'u ve Brutus'u öldür"
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Sin wants you to find the spirit of Shavronne of Umbra in her tower in the Prison and kill her.",
+      "tr": "Sin, Umbralı Shavronne'un ruhunu Prison'daki kulesinde bulup öldürmeni istiyor."
+    },
+    {
+      "context": "Essence of Umbra (map pin)",
+      "en": "Kill Shavronne",
+      "tr": "Shavronne'u öldür"
+    },
+    {
+      "context": "Essence of Umbra (map pin)",
+      "en": "Travel to Axiom Prison\nKill Shavronne",
+      "tr": "Axiom Prison'a git\nShavronne'u öldür"
+    },
+    {
+      "context": "Essence of Umbra (map pin)",
+      "en": "The exit to the Karui Fortress is now open\nTravel to Axiom Prison\nKill Shavronne",
+      "tr": "Karui Fortress'ın çıkışı artık açık\nAxiom Prison'a git\nShavronne'u öldür"
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Sin wants you to find the spirit of Shavronne of Umbra in her tower in the Prison and kill her, but the way is currently blocked. Find a way to reach the Prison.",
+      "tr": "Sin, Umbralı Shavronne'un ruhunu Prison'daki kulesinde bulup öldürmeni istiyor, ama yol şu an kapalı. Prison'a ulaşmanın bir yolunu bul."
+    },
+    {
+      "context": "Essence of Umbra (map pin)",
+      "en": "Clear the way to Axiom Prison\nKill Shavronne",
+      "tr": "Axiom Prison'a giden yolu aç\nShavronne'u öldür"
+    },
+    {
+      "context": "Essence of Umbra",
+      "en": "Talk to Sin in town to find out what to do.",
+      "tr": "Ne yapacağını öğrenmek için kasabada Sin ile konuş."
+    },
+    {
+      "context": "Essence of Umbra (map pin)",
+      "en": "Talk to Sin",
+      "tr": "Sin ile konuş"
+    },
+    {
+      "context": "The Father of War",
+      "en": "Quest Complete - You have defeated Tukohama and found the Karui Fortress's exit. Tarkleigh has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Tukohama'yı yendin ve Karui Fortress'ın çıkışını buldun. Tarkleigh seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Father of War",
+      "en": "Quest Complete - You have defeated Tukohama and found the Karui Fortress's exit. Tarkleigh has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Tukohama'yı yendin ve Karui Fortress'ın çıkışını buldun. Tarkleigh seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "The Father of War",
+      "en": "You have defeated Tukohama and found the Karui Fortress's exit. Talk to Tarkleigh for your reward.",
+      "tr": "Tukohama'yı yendin ve Karui Fortress'ın çıkışını buldun. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "The Father of War",
+      "en": "The Karui Fortress exit is now unlocked",
+      "tr": "Karui Fortress'ın çıkışının kilidi artık açık"
+    },
+    {
+      "context": "The Father of War (map pin)",
+      "en": "Talk to Tarkleigh for a reward",
+      "tr": "Ödül için Tarkleigh ile konuş"
+    },
+    {
+      "context": "The Father of War",
+      "en": "Tarkleigh knows another way to reach the Prison via the Karui Fortress, but you must first defeat Tukohama, Father of War, to unlock the exit.",
+      "tr": "Tarkleigh, Karui Fortress üzerinden Prison'a ulaşmanın başka bir yolunu biliyor, ama çıkışın kilidini açmak için önce Savaşın Babası Tukohama'yı yenmelisin."
+    },
+    {
+      "context": "The Father of War",
+      "en": "Defeat Tukohama",
+      "tr": "Tukohama'yı yen"
+    },
+    {
+      "context": "The Father of War (map pin)",
+      "en": "Defeat Tukohama to unlock the exit",
+      "tr": "Çıkışın kilidini açmak için Tukohama'yı yen"
+    },
+    {
+      "context": "The Father of War",
+      "en": "Tarkleigh knows another way to reach the Prison via the Karui Fortress. Search the area to find a way to unlock the exit.",
+      "tr": "Tarkleigh, Karui Fortress üzerinden Prison'a ulaşmanın başka bir yolunu biliyor. Çıkışın kilidini açmanın bir yolunu bulmak için bölgeyi ara."
+    },
+    {
+      "context": "The Father of War",
+      "en": "Find a way to unlock the exit",
+      "tr": "Çıkışın kilidini açmanın bir yolunu bul"
+    },
+    {
+      "context": "The Father of War (map pin)",
+      "en": "Search the Karui Fortress for a way to unlock the exit",
+      "tr": "Çıkışın kilidini açmanın bir yolu için Karui Fortress'ı ara"
+    },
+    {
+      "context": "The Father of War",
+      "en": "Tarkleigh knows another way to reach the Prison via the Karui Fortress. Search the area to find the exit.",
+      "tr": "Tarkleigh, Karui Fortress üzerinden Prison'a ulaşmanın başka bir yolunu biliyor. Çıkışı bulmak için bölgeyi ara."
+    },
+    {
+      "context": "The Father of War",
+      "en": "Find the exit to the Karui Fortress",
+      "tr": "Karui Fortress'ın çıkışını bul"
+    },
+    {
+      "context": "The Father of War",
+      "en": "Tarkleigh knows another way to reach the Prison. Access the Karui Fortress to find a way.",
+      "tr": "Tarkleigh, Prison'a ulaşmanın başka bir yolunu biliyor. Yolu bulmak için Karui Fortress'a gir."
+    },
+    {
+      "context": "The Father of War (map pin)",
+      "en": "Access the Karui Fortress",
+      "tr": "Karui Fortress'a gir"
+    },
+    {
+      "context": "The Father of War",
+      "en": "Tarkleigh knows another way to reach the Prison. Use the missing eye to access the Karui Fortress.",
+      "tr": "Tarkleigh, Prison'a ulaşmanın başka bir yolunu biliyor. Karui Fortress'a girmek için kayıp gözü kullan."
+    },
+    {
+      "context": "The Father of War (map pin)",
+      "en": "Use the missing eye to access the Karui Fortress",
+      "tr": "Karui Fortress'a girmek için kayıp gözü kullan"
+    },
+    {
+      "context": "The Father of War",
+      "en": "Tarkleigh knows another way to reach the Prison. Find the missing eye to access the Karui Fortress.",
+      "tr": "Tarkleigh, Prison'a ulaşmanın başka bir yolunu biliyor. Karui Fortress'a girmek için kayıp gözü bul."
+    },
+    {
+      "context": "The Father of War",
+      "en": "Find the missing eye",
+      "tr": "Kayıp gözü bul"
+    },
+    {
+      "context": "The Father of War (map pin)",
+      "en": "Search the area for whoever has the missing eye\nUse the eye to access the Karui Fortress",
+      "tr": "Kayıp gözü kimin taşıdığını bulmak için bölgeyi ara\nKarui Fortress'a girmek için gözü kullan"
+    },
+    {
+      "context": "The Father of War (map pin)",
+      "en": "Travel through the Karui Fortress to reach the Prison",
+      "tr": "Prison'a ulaşmak için Karui Fortress'tan geç"
+    },
+    {
+      "context": "Fallen from Grace",
+      "en": "Quest Complete - You have cleared the Twilight Strand. Lilly has rewarded you with two Passive Respec Points.",
+      "tr": "Görev Tamamlandı - Twilight Strand'i temizledin. Lilly seni iki Pasif Sıfırlama Puanı ile ödüllendirdi."
+    },
+    {
+      "context": "Fallen from Grace",
+      "en": "Quest Complete - You have cleared the Twilight Strand. Lilly has rewarded you with a Book of Skill. Use it to gain two Passive Respec Points.",
+      "tr": "Görev Tamamlandı - Twilight Strand'i temizledin. Lilly seni bir Yetenek Kitabı ile ödüllendirdi. Kullanarak iki Pasif Sıfırlama Puanı kazan."
+    },
+    {
+      "context": "Fallen from Grace",
+      "en": "You have cleared the Twilight Strand. Talk to Lilly for a reward.",
+      "tr": "Twilight Strand'i temizledin. Ödül için Lilly ile konuş."
+    },
+    {
+      "context": "Fallen from Grace",
+      "en": "Talk to Lilly for your reward",
+      "tr": "Ödülün için Lilly ile konuş"
+    },
+    {
+      "context": "Fallen from Grace",
+      "en": "Lilly has asked you to clear the Twilight Strand of undead.",
+      "tr": "Lilly, Twilight Strand'i ölümsüzlerden temizlemeni istedi."
+    },
+    {
+      "context": "Fallen from Grace",
+      "en": "Clear the Twilight Strand",
+      "tr": "Twilight Strand'i temizle"
+    },
+    {
+      "context": "The Puppet Mistress",
+      "en": "Quest Complete - You have defeated the Puppet Mistress. Tarkleigh has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Kukla Hanım'ı yendin. Tarkleigh seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Puppet Mistress",
+      "en": "Quest Complete - You have defeated the Puppet Mistress. Tarkleigh has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Kukla Hanım'ı yendin. Tarkleigh seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "The Puppet Mistress",
+      "en": "You have defeated the Puppet Mistress. Talk to Tarkleigh for a reward.",
+      "tr": "Kukla Hanım'ı yendin. Ödül için Tarkleigh ile konuş."
+    },
+    {
+      "context": "The Puppet Mistress",
+      "en": "Tarkleigh has asked you to defeat the Puppet Mistress.",
+      "tr": "Tarkleigh, Kukla Hanım'ı yenmeni istedi."
+    },
+    {
+      "context": "The Puppet Mistress",
+      "en": "Defeat the Puppet Mistress",
+      "tr": "Kukla Hanım'ı yen"
+    },
+    {
+      "context": "The Cloven One",
+      "en": "Quest Complete - You have defeated Abberath. Bestel has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Abberath'ı yendin. Bestel seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Cloven One",
+      "en": "Quest Complete - You have defeated Abberath. Bestel has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Abberath'ı yendin. Bestel seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "The Cloven One",
+      "en": "You have defeated Abberath. Talk to Bestel for a reward.",
+      "tr": "Abberath'ı yendin. Ödül için Bestel ile konuş."
+    },
+    {
+      "context": "The Cloven One",
+      "en": "Talk to Bestel for your reward",
+      "tr": "Ödülün için Bestel ile konuş"
+    },
+    {
+      "context": "The Cloven One",
+      "en": "Bestel has asked you to defeat Abberath, the Cloven God, at Prisoner's Gate.",
+      "tr": "Bestel, Prisoner's Gate'te Çatal Toynaklı Tanrı Abberath'ı yenmeni istedi."
+    },
+    {
+      "context": "The Cloven One",
+      "en": "Defeat Abberath",
+      "tr": "Abberath'ı yen"
+    },
+    {
+      "context": "Bestel's Epic",
+      "en": "Quest Complete - You have returned Bestel's Manuscript to him. He has rewarded you.",
+      "tr": "Görev Tamamlandı - Bestel'in El Yazmasını ona geri getirdin. Seni ödüllendirdi."
+    },
+    {
+      "context": "Bestel's Epic",
+      "en": "You have returned Bestel's Manuscript to him. Talk to him for a reward.",
+      "tr": "Bestel'in El Yazmasını ona geri getirdin. Ödül için onunla konuş."
+    },
+    {
+      "context": "Bestel's Epic",
+      "en": "You have found Bestel's Manuscript. Bring it back to him in Lioneye's Watch.",
+      "tr": "Bestel'in El Yazmasını buldun. Onu Lioneye's Watch'ta ona geri götür."
+    },
+    {
+      "context": "Bestel's Epic",
+      "en": "Deliver the Manuscript to Bestel",
+      "tr": "El Yazmasını Bestel'e teslim et"
+    },
+    {
+      "context": "Bestel's Epic",
+      "en": "Bestel has asked you to find his Manuscript, which he left behind in the wreck of his ship on the Tidal Island.",
+      "tr": "Bestel, Tidal Island'daki gemi enkazında bıraktığı El Yazmasını bulmanı istedi."
+    },
+    {
+      "context": "Bestel's Epic",
+      "en": "Find Bestel's Manuscript",
+      "tr": "Bestel'in El Yazmasını bul"
+    },
+    {
+      "context": "Bestel's Epic (map pin)",
+      "en": "Find Bestel's Manuscript at the Tidal Island",
+      "tr": "Bestel'in El Yazmasını Tidal Island'da bul"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Quest Complete - You have gained access to the Rogue Harbour and completed your first Contract for Kurai.",
+      "tr": "Görev Tamamlandı - Rogue Harbour'a erişim kazandın ve Kurai için ilk Contract'ını tamamladın."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "You have successfully completed your first Heist and exchanged the artifact you found for more Rogue Markers. Speak to Kurai of your success.",
+      "tr": "İlk Heist'ini başarıyla tamamladın ve bulduğun eseri daha fazla Rogue Marker ile takas ettin. Başarını Kurai'ye anlat."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Talk to Kurai",
+      "tr": "Kurai ile konuş"
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Talk to Kurai about the Contract",
+      "tr": "Contract hakkında Kurai ile konuş"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "You have successfully completed your first Heist. Exchange the artifact you found with Faustus in the Rogue Harbour for more Rogue Markers.",
+      "tr": "İlk Heist'ini başarıyla tamamladın. Bulduğun eseri daha fazla Rogue Marker karşılığında Rogue Harbour'daki Faustus ile takas et."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Sell the Artifact to Faustus",
+      "tr": "Eseri Faustus'a sat"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "You have successfully completed your first Heist. Exchange the artifact you found with Faustus in the Rogue Harbour for more Rogue Markers, and speak to Kurai.",
+      "tr": "İlk Heist'ini başarıyla tamamladın. Bulduğun eseri daha fazla Rogue Marker karşılığında Rogue Harbour'daki Faustus ile takas et ve Kurai ile konuş."
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Sell the Artifact to Faustus\nTalk to Kurai about the Contract",
+      "tr": "Eseri Faustus'a sat\nContract hakkında Kurai ile konuş"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "You have been given a Contract to complete with Karst. Prepare the Contract with Adiyah in the Rogue Harbour to begin your first Heist.",
+      "tr": "Sana Karst ile tamamlaman için bir Contract verildi. İlk Heist'ine başlamak için Contract'ı Rogue Harbour'da Adiyah ile hazırla."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Complete the Contract",
+      "tr": "Contract'ı tamamla"
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Complete Kurai's Contract",
+      "tr": "Kurai'nin Contract'ını tamamla"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "You have introduced yourself to the members of The Ring. Talk to Kurai to see if she has any more tasks for you.",
+      "tr": "The Ring üyelerine kendini tanıttın. Senin için başka işi olup olmadığını öğrenmek için Kurai ile konuş."
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Talk to Kurai in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Kurai ile konuş"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Kurai has asked you to introduce yourself to the members of The Ring in the Rogue Harbour.",
+      "tr": "Kurai, Rogue Harbour'daki The Ring üyelerine kendini tanıtmanı istedi."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Introduce yourself to the Ring",
+      "tr": "Ring'e kendini tanıt"
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Introduce yourself to the members of The Ring ({0}/{1})",
+      "tr": "The Ring üyelerine kendini tanıt ({0}/{1})"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "The Rogue Marker led you to the Rogue Harbour. Talk to Kurai in the Rogue Harbour to learn more.",
+      "tr": "Rogue Marker seni Rogue Harbour'a götürdü. Daha fazlasını öğrenmek için Rogue Harbour'da Kurai ile konuş."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Enter the portal you created when you used a Rogue Marker.",
+      "tr": "Rogue Marker kullandığında açtığın portala gir."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Enter the Portal",
+      "tr": "Portala gir"
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Enter the Portal to the Rogue Harbour",
+      "tr": "Rogue Harbour'a giden Portala gir"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Kurai has told you to use a Rogue Marker. These can be used in any Town or Hideout.",
+      "tr": "Kurai sana bir Rogue Marker kullanmanı söyledi. Bunlar herhangi bir Kasabada ya da Hideout'ta kullanılabilir."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Use a Rogue Marker",
+      "tr": "Bir Rogue Marker kullan"
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Use a Rogue Marker to open a Portal",
+      "tr": "Portal açmak için bir Rogue Marker kullan"
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "You have found some Rogue Markers. See if anyone in town has any more information about them.",
+      "tr": "Birkaç Rogue Marker buldun. Kasabada onlar hakkında daha fazla bilgisi olan biri var mı bak."
+    },
+    {
+      "context": "The Rogue Harbour",
+      "en": "Return to Town",
+      "tr": "Kasabaya dön"
+    },
+    {
+      "context": "The Rogue Harbour (map pin)",
+      "en": "Show the Rogue Marker to people in town",
+      "tr": "Rogue Marker'ı kasabadaki insanlara göster"
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Quest Complete - You have assisted Gwennen and earned a role with her crew.",
+      "tr": "Görev Tamamlandı - Gwennen'e yardım ettin ve ekibinde bir yer kazandın."
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "You have defeated the monsters that arose from the disturbed ground. Talk to Gwennen.",
+      "tr": "Kazılan topraktan çıkan canavarları yendin. Gwennen ile konuş."
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Talk to Gwennen",
+      "tr": "Gwennen ile konuş"
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Monsters have arisen from the ground you disturbed with explosions. Defeat them.",
+      "tr": "Patlamalarla kazdığın topraktan canavarlar çıktı. Onları yen."
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Defeat the unearthed monsters",
+      "tr": "Topraktan çıkan canavarları yen"
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Activate the Detonator and set off the explosives you placed.",
+      "tr": "Detonator'ı çalıştır ve yerleştirdiğin patlayıcıları patlat."
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Activate the Detonator",
+      "tr": "Detonator'ı çalıştır"
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Place the Explosive Charges ({0}/{1}).",
+      "tr": "Patlayıcı Şarjları yerleştir ({0}/{1})."
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "Place the Explosive Charges",
+      "tr": "Patlayıcı Şarjları yerleştir"
+    },
+    {
+      "context": "Unearthing the Past (map pin)",
+      "en": "Place the Explosive Charges ({0}/{1})",
+      "tr": "Patlayıcı Şarjları yerleştir ({0}/{1})"
+    },
+    {
+      "context": "Unearthing the Past",
+      "en": "A foreigner has asked for your attention.",
+      "tr": "Bir yabancı dikkatini çekmek istiyor."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Quest Complete - You have assisted Gwennen in destroying a Remnant.",
+      "tr": "Görev Tamamlandı - Bir Remnant'ı yok etmesinde Gwennen'e yardım ettin."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Quest Failed - You failed to assist Gwennen in destroying a Remnant.",
+      "tr": "Görev Başarısız - Bir Remnant'ı yok etmesinde Gwennen'e yardım edemedin."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Quest Failed",
+      "tr": "Görev Başarısız"
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "You have defeated the monsters that were empowered by a destroyed Remnant. Talk to Gwennen.",
+      "tr": "Yok edilen bir Remnant'ın güçlendirdiği canavarları yendin. Gwennen ile konuş."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "The Remnant you destroyed empowered subsequently unearthed monsters. Defeat them.",
+      "tr": "Yok ettiğin Remnant, ardından topraktan çıkan canavarları güçlendirdi. Onları yen."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Defeat the Empowered monsters",
+      "tr": "Güçlendirilmiş canavarları yen"
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Activate the Detonator.",
+      "tr": "Detonator'ı çalıştır."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Place the remaining Explosives ({0}/{1}).",
+      "tr": "Kalan Patlayıcıları yerleştir ({0}/{1})."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Place the remaining Explosives",
+      "tr": "Kalan Patlayıcıları yerleştir"
+    },
+    {
+      "context": "Explosive Archaeology (map pin)",
+      "en": "Place the remaining Explosives ({0}/{1})",
+      "tr": "Kalan Patlayıcıları yerleştir ({0}/{1})"
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Place Explosives near a Remnant.",
+      "tr": "Patlayıcıları bir Remnant'ın yakınına yerleştir."
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Place Explosives near a Remnant",
+      "tr": "Patlayıcıları bir Remnant'ın yakınına yerleştir"
+    },
+    {
+      "context": "Explosive Archaeology",
+      "en": "Gwennen has found something interesting. Talk to her.",
+      "tr": "Gwennen ilginç bir şey buldu. Onunla konuş."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Quest Complete - You have discovered the full story of the ancient Kalguuran people on Wraeclast, and you have located the Triskelion Flame. Unfortunately, it had to be destroyed to defeat Olroth.",
+      "tr": "Görev Tamamlandı - Kadim Kalguuran halkının Wraeclast'taki hikâyesinin tamamını keşfettin ve Triskelion Flame'i buldun. Ne yazık ki Olroth'u yenmek için onun yok edilmesi gerekti."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "You have found an Ancient Kalguuran text. Return to Dannig to hear a translation of the long-lost words within.",
+      "tr": "Bir Kadim Kalguuran metni buldun. İçindeki uzun zamandır kayıp sözlerin çevirisini dinlemek için Dannig'e dön."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Return to Dannig for the translation",
+      "tr": "Çeviri için Dannig'e dön"
+    },
+    {
+      "context": "The Lost Expedition (map pin)",
+      "en": "Return to Dannig to hear a translation of the Ancient Kalguuran text you found",
+      "tr": "Bulduğun Kadim Kalguuran metninin çevirisini dinlemek için Dannig'e dön"
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Pick up the Ancient Kalguuran text and return to Dannig for translation, so that you may complete the story of the Kalguurans and how Olroth ended up with the Triskelion Flame.",
+      "tr": "Kalguuranların ve Triskelion Flame'in Olroth'un eline nasıl geçtiğinin hikâyesini tamamlamak için Kadim Kalguuran metnini al ve çeviri için Dannig'e dön."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Retrieve the Ancient Kalguuran text",
+      "tr": "Kadim Kalguuran metnini al"
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "You have defeated Olroth and destroyed the Triskelion Flame, but the story is not yet complete. Find Ancient Kalguuran texts and return them to Dannig for translation.",
+      "tr": "Olroth'u yendin ve Triskelion Flame'i yok ettin, ama hikâye henüz tamamlanmadı. Kadim Kalguuran metinleri bul ve çeviri için Dannig'e götür."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Search for Ancient Kalguuran texts",
+      "tr": "Kadim Kalguuran metinleri ara"
+    },
+    {
+      "context": "The Lost Expedition (map pin)",
+      "en": "Search for Ancient Kalguuran texts at Expedition sites",
+      "tr": "Expedition alanlarında Kadim Kalguuran metinleri ara"
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "The Triskelion Flame has resurrected Olroth the Grim, leader of the Knights of the Sun. Give him his final peace.",
+      "tr": "Triskelion Flame, Güneş Şövalyeleri'nin lideri Asık Suratlı Olroth'u diriltti. Ona son huzurunu ver."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Defeat Olroth",
+      "tr": "Olroth'u yen"
+    },
+    {
+      "context": "The Lost Expedition (map pin)",
+      "en": "Put Olroth to rest",
+      "tr": "Olroth'u huzura kavuştur"
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Approach the Triskelion Flame and attempt to retrieve it for the Kalguurans.",
+      "tr": "Triskelion Flame'e yaklaş ve onu Kalguuranlar için almaya çalış."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Approach the Triskelion Flame",
+      "tr": "Triskelion Flame'e yaklaş"
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "You have discovered the full story of the ancient Kalguurans on Wraeclast. Search for the Triskelion Flame, likely to be found at one of the final resting places of their four greatest heroes.",
+      "tr": "Kadim Kalguuranların Wraeclast'taki hikâyesinin tamamını keşfettin. Büyük ihtimalle dört büyük kahramanlarının son istirahat yerlerinden birinde bulunan Triskelion Flame'i ara."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Search for the Triskelion Flame",
+      "tr": "Triskelion Flame'i ara"
+    },
+    {
+      "context": "The Lost Expedition (map pin)",
+      "en": "Search for the Triskelion Flame at Expedition sites",
+      "tr": "Expedition alanlarında Triskelion Flame'i ara"
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Pick up the Ancient Kalguuran text and return it to Dannig for translation.",
+      "tr": "Kadim Kalguuran metnini al ve çeviri için Dannig'e götür."
+    },
+    {
+      "context": "The Lost Expedition",
+      "en": "Dannig has asked you to assist the Kalguurans in unearthing the fate of their past expedition to Wraeclast. Find Ancient Kalguuran texts and return them to him for translation.",
+      "tr": "Dannig, Kalguuranların Wraeclast'a yaptıkları geçmiş seferin akıbetini ortaya çıkarmalarına yardım etmeni istedi. Kadim Kalguuran metinleri bul ve çeviri için ona götür."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Quest Complete - You have bonded with the Genesis Tree.",
+      "tr": "Görev Tamamlandı - Genesis Tree ile bağ kurdun."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Speak to Ailith about the Genesis Tree.",
+      "tr": "Genesis Tree hakkında Ailith ile konuş."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Talk to Ailith",
+      "tr": "Ailith ile konuş"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Speak to Ailith",
+      "tr": "Ailith ile konuş"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Grow a Wombgift by inserting it into a Womb on the Genesis Tree.",
+      "tr": "Bir Wombgift'i Genesis Tree üzerindeki bir Womb'a yerleştirerek büyüt."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Grow a Wombgift",
+      "tr": "Bir Wombgift büyüt"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Grow a Wombgift on the Genesis Tree",
+      "tr": "Genesis Tree üzerinde bir Wombgift büyüt"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Visit the Monastery of the Keepers.",
+      "tr": "Monastery of the Keepers'ı ziyaret et."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Go to the Monastery",
+      "tr": "Monastery'ye git"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Visit the Monastery of the Keepers",
+      "tr": "Monastery of the Keepers'ı ziyaret et"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Speak to Ailith about the Horned Skull you found.",
+      "tr": "Bulduğun Horned Skull hakkında Ailith ile konuş."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Take the Horned Skull you found.",
+      "tr": "Bulduğun Horned Skull'ı al."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Take the Horned Skull",
+      "tr": "Horned Skull'ı al"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "You failed to defend Ailith. Find more Hiveborn.",
+      "tr": "Ailith'i savunamadın. Daha fazla Hiveborn bul."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "You failed to defend Ailith",
+      "tr": "Ailith'i savunamadın"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Defend Ailith from the Hiveborn while she deals with the threat.",
+      "tr": "Ailith tehditle uğraşırken onu Hiveborn'a karşı savun."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Defend Ailith",
+      "tr": "Ailith'i savun"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Defend Ailith from the Hiveborn",
+      "tr": "Ailith'i Hiveborn'a karşı savun"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Summon Ailith to destroy the Fortified Breach.",
+      "tr": "Fortified Breach'i yok etmesi için Ailith'i çağır."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Summon Ailith",
+      "tr": "Ailith'i çağır"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Summon Ailith to destroy the Fortified Breach",
+      "tr": "Fortified Breach'i yok etmesi için Ailith'i çağır"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Harness the flame to burn barriers in the Fortified Breach and make it to the centre.",
+      "tr": "Alevi kullanarak Fortified Breach'teki engelleri yak ve merkeze ulaş."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Reach the Centre",
+      "tr": "Merkeze ulaş"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Burn barriers to reach the centre of the Fortified Breach",
+      "tr": "Fortified Breach'in merkezine ulaşmak için engelleri yak"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "The Hiveborn are invading Wraeclast. Keep a vigilant eye for their attempts to gain entry to our world.",
+      "tr": "Hiveborn Wraeclast'ı istila ediyor. Dünyamıza girme girişimlerine karşı gözünü dört aç."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Find the Hiveborn",
+      "tr": "Hiveborn'u bul"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Look for Hiveborn to fight as you travel",
+      "tr": "Yolculuk ederken savaşacak Hiveborn ara"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Approach the barrier the Hiveborn built, and burn it away with your new power.",
+      "tr": "Hiveborn'un kurduğu engele yaklaş ve yeni gücünle onu yakıp yok et."
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Burn away the Hiveborn barrier",
+      "tr": "Hiveborn engelini yakıp yok et"
+    },
+    {
+      "context": "Into the Breach (map pin)",
+      "en": "Burn away the barrier the Hiveborn built",
+      "tr": "Hiveborn'un kurduğu engeli yakıp yok et"
+    },
+    {
+      "context": "Into the Breach",
+      "en": "Speak to the stranger in the Coast.",
+      "tr": "Coast'taki yabancıyla konuş."
+    }
+  ]
+}

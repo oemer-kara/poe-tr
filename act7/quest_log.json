@@ -1,0 +1,825 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Cruel Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Zalim Labirent'e girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth (map pin)",
+      "en": "Enter the Labyrinth in the Sarn Encampment",
+      "tr": "Sarn Encampment'taki Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Cruel Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Cruel Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Cruel Labyrinth.",
+      "tr": "Zalim Labirent'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Quest Complete - You have killed Greust and defeated Ralakesh. Eramir has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Greust'ü öldürdün ve Ralakesh'i yendin. Eramir seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Quest Complete - You have killed Greust and defeated Ralakesh. Eramir has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Greust'ü öldürdün ve Ralakesh'i yendin. Eramir seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "You have killed Greust and defeated Ralakesh. Talk to Eramir for a reward.",
+      "tr": "Greust'ü öldürdün ve Ralakesh'i yendin. Ödül için Eramir ile konuş."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Talk to Eramir for your reward",
+      "tr": "Ödülün için Eramir ile konuş"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. Kill Greust to defeat Ralakesh.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Ralakesh'i yenmek için Greust'ü öldür."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Kill Greust",
+      "tr": "Greust'ü öldür"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. Pass through the Den to reach the Forest Encampment and defeat Ralakesh.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Forest Encampment'a ulaşmak için Den'den geç ve Ralakesh'i yen."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Find the old Forest Encampment",
+      "tr": "Eski Forest Encampment'ı bul"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. Use the Obsidian Key to access the Den and from there reach the Forest Encampment and defeat Ralakesh.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Den'e girmek için Obsidian Key'i kullan, oradan Forest Encampment'a ulaş ve Ralakesh'i yen."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Use the Obsidian Key to access the Den",
+      "tr": "Den'e girmek için Obsidian Key'i kullan"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. Take the Obsidian Key from Silk to access the Den and from there reach the Forest Encampment and defeat Ralakesh.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Den'e girmek için Silk'ten Obsidian Key'i al, oradan Forest Encampment'a ulaş ve Ralakesh'i yen."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Take the Obsidian Key from Silk",
+      "tr": "Silk'ten Obsidian Key'i al"
+    },
+    {
+      "context": "The Master of a Million Faces (map pin)",
+      "en": "Take the Obsidian Key from Silk to access the Den.",
+      "tr": "Den'e girmek için Silk'ten Obsidian Key'i al."
+    },
+    {
+      "context": "The Master of a Million Faces (map pin)",
+      "en": "You can now access the Chamber of Sins Level 2\nUse the Obsidian Key to access the Den",
+      "tr": "Artık Chamber of Sins Level 2'ye girebilirsin\nDen'e girmek için Obsidian Key'i kullan"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. Help Silk to access the second level of the Chamber of Sins and the Den.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Chamber of Sins'in ikinci katına ve Den'e girmek için Silk'e yardım et."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Help Silk to access the Chamber of Sins Level 2",
+      "tr": "Chamber of Sins Level 2'ye girmek için Silk'e yardım et"
+    },
+    {
+      "context": "The Master of a Million Faces (map pin)",
+      "en": "Help Silk to access the Chamber of Sins Level 2 and reach the Den",
+      "tr": "Chamber of Sins Level 2'ye girip Den'e ulaşmak için Silk'e yardım et"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. Defeat Maligaro to lower the barrier to the second level of the Chamber of Sins and the Den.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Chamber of Sins'in ikinci katına ve Den'e giden engeli indirmek için Maligaro'yu yen."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Defeat Maligaro to access the Chamber of Sins Level 2",
+      "tr": "Chamber of Sins Level 2'ye girmek için Maligaro'yu yen"
+    },
+    {
+      "context": "The Master of a Million Faces (map pin)",
+      "en": "Defeat Maligaro to access the Chamber of Sins Level 2 and reach the Den",
+      "tr": "Chamber of Sins Level 2'ye girip Den'e ulaşmak için Maligaro'yu yen"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. Talk to Sin about how to lower the barrier to the second level of the Chamber of Sins and the Den.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Chamber of Sins'in ikinci katına ve Den'e giden engeli nasıl indireceğini Sin ile konuş."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Talk to Sin",
+      "tr": "Sin ile konuş"
+    },
+    {
+      "context": "The Master of a Million Faces (map pin)",
+      "en": "Talk to Sin about how to access the Chamber of Sins Level 2 and reach the Den",
+      "tr": "Chamber of Sins Level 2'ye girip Den'e nasıl ulaşacağını Sin ile konuş"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. The path from the Crossroads is blocked, but there is another way through the Den. Find a way to access the Den.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Crossroads'tan gelen yol kapalı, ama Den'den geçen başka bir yol var. Den'e girmenin bir yolunu bul."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Find a way into the Den",
+      "tr": "Den'e girmenin bir yolunu bul"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "The god Ralakesh has possessed Greust and taken over the old Forest Encampment. The path from the Crossroads is blocked. Talk to Helena to find another way around.",
+      "tr": "Tanrı Ralakesh, Greust'ü ele geçirdi ve eski Forest Encampment'ı işgal etti. Crossroads'tan gelen yol kapalı. Başka bir yol bulmak için Helena ile konuş."
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Talk to Helena",
+      "tr": "Helena ile konuş"
+    },
+    {
+      "context": "The Master of a Million Faces (map pin)",
+      "en": "Talk to Helena about how to reach the old Forest Encampment",
+      "tr": "Eski Forest Encampment'a nasıl ulaşacağını Helena ile konuş"
+    },
+    {
+      "context": "The Master of a Million Faces",
+      "en": "Travel to the old Forest Encampment and kill Greust",
+      "tr": "Eski Forest Encampment'a git ve Greust'ü öldür"
+    },
+    {
+      "context": "The Master of a Million Faces (map pin)",
+      "en": "Travel to the old Forest Encampment\nKill Greust to defeat Ralakesh",
+      "tr": "Eski Forest Encampment'a git\nRalakesh'i yenmek için Greust'ü öldür"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Quest Complete - You have killed Maligaro. Helena has rewarded you.",
+      "tr": "Görev Tamamlandı - Maligaro'yu öldürdün. Helena seni ödüllendirdi."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Quest Complete - You have killed Maligaro. Talk to Helena for your reward.",
+      "tr": "Görev Tamamlandı - Maligaro'yu öldürdün. Ödülün için Helena ile konuş."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "You have killed Maligaro and Sin has harvested his soul. Talk to Helena for your reward.",
+      "tr": "Maligaro'yu öldürdün ve Sin ruhunu hasat etti. Ödülün için Helena ile konuş."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Talk to Helena for your reward",
+      "tr": "Ödülün için Helena ile konuş"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. You have found him in his Sanctum, now you must fight him and kill him.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Onu Sanctum'unda buldun, şimdi onunla savaşıp onu öldürmelisin."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Kill Maligaro",
+      "tr": "Maligaro'yu öldür"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. Now that you have entered Maligaro's Sanctum, search for him and kill him.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Maligaro's Sanctum'a girdiğine göre onu ara ve öldür."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Find Maligaro",
+      "tr": "Maligaro'yu bul"
+    },
+    {
+      "context": "Essence of the Artist (map pin)",
+      "en": "Find Maligaro and kill him",
+      "tr": "Maligaro'yu bul ve öldür"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. You have opened the portals using his Map, now enter Maligaro's Sanctum.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Haritasını kullanarak portalları açtın, şimdi Maligaro's Sanctum'a gir."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Enter Maligaro's Sanctum",
+      "tr": "Maligaro's Sanctum'a gir"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. Use Maligaro's Map in the Reverie Device in the Chamber of Sins to find him.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Onu bulmak için Maligaro's Map'i Chamber of Sins'teki Reverie Device'ta kullan."
+    },
+    {
+      "context": "Essence of the Artist (map pin)",
+      "en": "Use Maligaro's Map in his Map Device",
+      "tr": "Maligaro's Map'i onun Map Device'ında kullan"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. Now that you have Maligaro's Map, you can search for him in the Chamber of Sins.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Artık Maligaro's Map sende olduğuna göre onu Chamber of Sins'te arayabilirsin."
+    },
+    {
+      "context": "Essence of the Artist (map pin)",
+      "en": "Travel to the Chamber of Sins\nUse Maligaro's Map in his Map Device",
+      "tr": "Chamber of Sins'e git\nMaligaro's Map'i onun Map Device'ında kullan"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Find Maligaro in the Chamber of Sins",
+      "tr": "Maligaro'yu Chamber of Sins'te bul"
+    },
+    {
+      "context": "Essence of the Artist (map pin)",
+      "en": "Travel to the Chamber of Sins\nFind Maligaro",
+      "tr": "Chamber of Sins'e git\nMaligaro'yu bul"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. Search the Crypt beneath the Fellshrine for Maligaro's Map, which will lead you to him.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Seni ona götürecek Maligaro's Map için Fellshrine'ın altındaki Crypt'i ara."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Find Maligaro's Map",
+      "tr": "Maligaro's Map'i bul"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. Travel to the Crypt beneath the Fellshrine and search for Maligaro's Map, which will lead you to him.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Fellshrine'ın altındaki Crypt'e git ve seni ona götürecek Maligaro's Map'i ara."
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Find Maligaro's Map in the Fellshrine Crypt",
+      "tr": "Maligaro's Map'i Fellshrine Crypt'te bul"
+    },
+    {
+      "context": "Essence of the Artist (map pin)",
+      "en": "Travel to the Fellshrine Crypt\nFind Maligaro's Map",
+      "tr": "Fellshrine Crypt'e git\nMaligaro's Map'i bul"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Sin wants you to kill Maligaro, so he can harvest his soul. Talk to Helena about how to reach him.",
+      "tr": "Sin, ruhunu hasat edebilmesi için Maligaro'yu öldürmeni istiyor. Ona nasıl ulaşacağını Helena ile konuş."
+    },
+    {
+      "context": "Essence of the Artist (map pin)",
+      "en": "Talk to Helena to find out how to reach Maligaro",
+      "tr": "Maligaro'ya nasıl ulaşacağını öğrenmek için Helena ile konuş"
+    },
+    {
+      "context": "Essence of the Artist",
+      "en": "Talk to Sin in town about Maligaro.",
+      "tr": "Maligaro hakkında kasabada Sin ile konuş."
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "Quest Complete - You have delivered the Black Venom to Silk and he has rewarded you with the Obsidian Key.",
+      "tr": "Görev Tamamlandı - Black Venom'ı Silk'e teslim ettin ve seni Obsidian Key ile ödüllendirdi."
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "You have delivered the Black Venom to Silk. Talk to him for your reward.",
+      "tr": "Black Venom'ı Silk'e teslim ettin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "Web of Secrets (map pin)",
+      "en": "Talk to Silk for your reward",
+      "tr": "Ödülün için Silk ile konuş"
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "You have killed Maligaro and his pet spider, Black Death. Deliver the Black Venom to Silk in the Chamber of Sins for your reward.",
+      "tr": "Maligaro'yu ve evcil örümceği Black Death'i öldürdün. Ödülün için Black Venom'ı Chamber of Sins'teki Silk'e teslim et."
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "Bring the Black Venom to Silk",
+      "tr": "Black Venom'ı Silk'e götür"
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "You have killed Maligaro and his pet spider, Black Death. Take the Black Venom and deliver it to Silk.",
+      "tr": "Maligaro'yu ve evcil örümceği Black Death'i öldürdün. Black Venom'ı al ve Silk'e teslim et."
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "Take the Black Venom",
+      "tr": "Black Venom'ı al"
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "Silk has asked to you to retrieve some venom from Black Death, Maligaro's pet spider. Kill it and Maligaro to obtain some Black Venom.",
+      "tr": "Silk, Maligaro'nun evcil örümceği Black Death'ten biraz zehir getirmeni istedi. Black Venom elde etmek için onu ve Maligaro'yu öldür."
+    },
+    {
+      "context": "Web of Secrets (map pin)",
+      "en": "Kill Maligaro and Black Death",
+      "tr": "Maligaro'yu ve Black Death'i öldür"
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "Silk has asked to you to retrieve some venom from Black Death, Maligaro's pet spider. Search for it in Maligaro's Sanctum.",
+      "tr": "Silk, Maligaro'nun evcil örümceği Black Death'ten biraz zehir getirmeni istedi. Onu Maligaro's Sanctum'da ara."
+    },
+    {
+      "context": "Web of Secrets (map pin)",
+      "en": "Search Maligaro's Sanctum for the Black Venom",
+      "tr": "Black Venom için Maligaro's Sanctum'u ara"
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "Silk has asked to you to retrieve some venom from Black Death, Maligaro's pet spider.",
+      "tr": "Silk, Maligaro'nun evcil örümceği Black Death'ten biraz zehir getirmeni istedi."
+    },
+    {
+      "context": "Web of Secrets",
+      "en": "Open Maligaro's Map and find the Black Venom",
+      "tr": "Maligaro's Map'i aç ve Black Venom'ı bul"
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Quest Complete - You have killed Arakaali and gained access to Act 8.",
+      "tr": "Görev Tamamlandı - Arakaali'yi öldürdün ve Act 8'e erişim kazandın."
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "You have killed Arakaali and gained access to Act 8, but failed to save Silk.",
+      "tr": "Arakaali'yi öldürdün ve Act 8'e erişim kazandın, ama Silk'i kurtaramadın."
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "The exit to Act 8 is now open",
+      "tr": "Act 8'e çıkış artık açık"
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Silk is consorting with Arakaali, an ancient Vaal goddess. Kill Arakaali at the heart of the Temple of Decay to save Silk.",
+      "tr": "Silk, kadim bir Vaal tanrıçası olan Arakaali ile düşüp kalkıyor. Silk'i kurtarmak için Temple of Decay'in kalbinde Arakaali'yi öldür."
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Kill Arakaali",
+      "tr": "Arakaali'yi öldür"
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Silk is consorting with Arakaali, an ancient Vaal goddess. Search the Temple of Decay for Silk and save him from Arakaali.",
+      "tr": "Silk, kadim bir Vaal tanrıçası olan Arakaali ile düşüp kalkıyor. Silk için Temple of Decay'i ara ve onu Arakaali'den kurtar."
+    },
+    {
+      "context": "The Mother of Spiders (map pin)",
+      "en": "Find Silk and Arakaali",
+      "tr": "Silk'i ve Arakaali'yi bul"
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Silk is consorting with Arakaali, an ancient Vaal goddess. Enter Arakaali's temple and save him.",
+      "tr": "Silk, kadim bir Vaal tanrıçası olan Arakaali ile düşüp kalkıyor. Arakaali'nin tapınağına gir ve onu kurtar."
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Enter Arakaali's temple and save Silk",
+      "tr": "Arakaali'nin tapınağına gir ve Silk'i kurtar"
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Silk is consorting with Arakaali, an ancient Vaal goddess. Find a way to get past the webs blocking the entrance to Arakaali's temple.",
+      "tr": "Silk, kadim bir Vaal tanrıçası olan Arakaali ile düşüp kalkıyor. Arakaali'nin tapınağının girişini kapatan ağları geçmenin bir yolunu bul."
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Find a way into the Arakaali's temple",
+      "tr": "Arakaali'nin tapınağına girmenin bir yolunu bul"
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Silk is consorting with Arakaali, an ancient Vaal goddess. Find him in Arakaali's temple and save him.",
+      "tr": "Silk, kadim bir Vaal tanrıçası olan Arakaali ile düşüp kalkıyor. Onu Arakaali'nin tapınağında bul ve kurtar."
+    },
+    {
+      "context": "The Mother of Spiders (map pin)",
+      "en": "Find Arakaali's temple and save Silk",
+      "tr": "Arakaali'nin tapınağını bul ve Silk'i kurtar"
+    },
+    {
+      "context": "The Mother of Spiders",
+      "en": "Silk is consorting with Arakaali, an ancient Vaal goddess. Find him and save him from Arakaali.",
+      "tr": "Silk, kadim bir Vaal tanrıçası olan Arakaali ile düşüp kalkıyor. Onu bul ve Arakaali'den kurtar."
+    },
+    {
+      "context": "The Mother of Spiders (map pin)",
+      "en": "Find Silk and save him from Arakaali",
+      "tr": "Silk'i bul ve onu Arakaali'den kurtar"
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Quest Complete - You have delivered the Fireflies to Yeena. She has burned open the entrance to the Temple of Decay.",
+      "tr": "Görev Tamamlandı - Ateşböceklerini Yeena'ya teslim ettin. Temple of Decay'in girişini yakarak açtı."
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Yeena needs seven Fireflies to burn open the entrance to Arakaali's temple. Deliver them to her at the entrance to the temple.",
+      "tr": "Yeena'nın Arakaali'nin tapınağının girişini yakarak açmak için yedi Ateşböceğine ihtiyacı var. Onları tapınağın girişinde ona teslim et."
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Deliver the Fireflies to Yeena at Arakaali's temple",
+      "tr": "Ateşböceklerini Arakaali'nin tapınağında Yeena'ya teslim et"
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Bring the Fireflies to Yeena in town.",
+      "tr": "Ateşböceklerini kasabadaki Yeena'ya götür."
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Deliver the Fireflies to Yeena",
+      "tr": "Ateşböceklerini Yeena'ya teslim et"
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Search for the Fireflies in the Dread Thicket, then deliver them to Yeena.",
+      "tr": "Dread Thicket'te Ateşböceklerini ara, sonra onları Yeena'ya teslim et."
+    },
+    {
+      "context": "Lighting the Way (map pin)",
+      "en": "Search the Dread Thicket for the remaining Fireflies",
+      "tr": "Kalan Ateşböcekleri için Dread Thicket'i ara"
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Yeena needs seven Fireflies to burn open the entrance to Arakaali's temple. Search for them in the Dread Thicket.",
+      "tr": "Yeena'nın Arakaali'nin tapınağının girişini yakarak açmak için yedi Ateşböceğine ihtiyacı var. Onları Dread Thicket'te ara."
+    },
+    {
+      "context": "Lighting the Way",
+      "en": "Search the Dread Thicket for Fireflies",
+      "tr": "Ateşböcekleri için Dread Thicket'i ara"
+    },
+    {
+      "context": "The Silver Locket",
+      "en": "Quest Complete - You have delivered the Silver Locket to Weylam. He has rewarded you.",
+      "tr": "Görev Tamamlandı - Gümüş Madalyonu Weylam'a teslim ettin. Seni ödüllendirdi."
+    },
+    {
+      "context": "The Silver Locket",
+      "en": "Quest Complete - You have delivered the Silver Locket to Weylam. Talk to him for a reward.",
+      "tr": "Görev Tamamlandı - Gümüş Madalyonu Weylam'a teslim ettin. Ödül için onunla konuş."
+    },
+    {
+      "context": "The Silver Locket",
+      "en": "You have delivered the Silver Locket to Weylam. Talk to him for a reward.",
+      "tr": "Gümüş Madalyonu Weylam'a teslim ettin. Ödül için onunla konuş."
+    },
+    {
+      "context": "The Silver Locket (map pin)",
+      "en": "Talk to Weylam for your reward",
+      "tr": "Ödülün için Weylam ile konuş"
+    },
+    {
+      "context": "The Silver Locket",
+      "en": "You have found Weylam's Silver Locket. Deliver it to him for a reward.",
+      "tr": "Weylam'ın Gümüş Madalyonunu buldun. Ödül için ona teslim et."
+    },
+    {
+      "context": "The Silver Locket",
+      "en": "Deliver the Silver Locket to Weylam",
+      "tr": "Gümüş Madalyonu Weylam'a teslim et"
+    },
+    {
+      "context": "The Silver Locket",
+      "en": "Weylam has asked you to find his Silver Locket, buried near the Broken Bridge.",
+      "tr": "Weylam, Broken Bridge yakınlarına gömülü Gümüş Madalyonunu bulmanı istedi."
+    },
+    {
+      "context": "The Silver Locket",
+      "en": "Find Weylam's Silver Locket",
+      "tr": "Weylam'ın Gümüş Madalyonunu bul"
+    },
+    {
+      "context": "Kishara's Star",
+      "en": "Quest Complete - You have found Kishara's Star and delivered it to Weylam. He has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Kishara's Star'ı buldun ve Weylam'a teslim ettin. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Kishara's Star",
+      "en": "You have found Kishara's Star and delivered it to Weylam. He has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Kishara's Star'ı buldun ve Weylam'a teslim ettin. Seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Kishara's Star",
+      "en": "You have found Kishara's Star and delivered it to Weylam. Talk to him for your reward.",
+      "tr": "Kishara's Star'ı buldun ve Weylam'a teslim ettin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "Kishara's Star",
+      "en": "You have found Kishara's Star. Deliver it to Weylam for a reward.",
+      "tr": "Kishara's Star'ı buldun. Ödül için Weylam'a teslim et."
+    },
+    {
+      "context": "Kishara's Star",
+      "en": "Deliver Kishara's Star to Weylam",
+      "tr": "Kishara's Star'ı Weylam'a teslim et"
+    },
+    {
+      "context": "Kishara's Star",
+      "en": "Weylam has asked you to find Kishara's Star, an ancient Vaal relic that he wants to gift to his granddaughter, Lilly. Its last known location is the Causeway.",
+      "tr": "Weylam, torunu Lilly'ye hediye etmek istediği kadim bir Vaal kalıntısı olan Kishara's Star'ı bulmanı istedi. Bilinen son konumu Causeway."
+    },
+    {
+      "context": "Kishara's Star",
+      "en": "Find Kishara's Star",
+      "tr": "Kishara's Star'ı bul"
+    },
+    {
+      "context": "Kishara's Star (map pin)",
+      "en": "Travel to the Causeway\nFind Kishara's Star",
+      "tr": "Causeway'e git\nKishara's Star'ı bul"
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "Quest Complete - You have placed Greust's Necklace on the Azmeri shrine and put his spirit to rest. Helena has rewarded you.",
+      "tr": "Görev Tamamlandı - Greust's Necklace'ı Azmeri tapınağına koydun ve ruhunu huzura kavuşturdun. Helena seni ödüllendirdi."
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "Quest Complete - You have placed Greust's Necklace on the Azmeri shrine and put his spirit to rest. Talk to Helena for your reward.",
+      "tr": "Görev Tamamlandı - Greust's Necklace'ı Azmeri tapınağına koydun ve ruhunu huzura kavuşturdun. Ödülün için Helena ile konuş."
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "You have placed Greust's Necklace on the Azmeri shrine and put his spirit to rest. Talk to Helena for your reward.",
+      "tr": "Greust's Necklace'ı Azmeri tapınağına koydun ve ruhunu huzura kavuşturdun. Ödülün için Helena ile konuş."
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "You have found the Azmeri shrine in the Northern Forest. Place Greust's Necklace on the shrine for Helena.",
+      "tr": "Northern Forest'taki Azmeri tapınağını buldun. Helena için Greust's Necklace'ı tapınağa koy."
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "Place Greust's Necklace on the Azmeri shrine",
+      "tr": "Greust's Necklace'ı Azmeri tapınağına koy"
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "You have received Greust's Necklace from Helena. Take it to the Azmeri shrine in the Northern Forest.",
+      "tr": "Helena'dan Greust's Necklace'ı aldın. Onu Northern Forest'taki Azmeri tapınağına götür."
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "Take Greust's Necklace to the shrine in the Northern Forest",
+      "tr": "Greust's Necklace'ı Northern Forest'taki tapınağa götür"
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "Helena has asked you to deliver Greust's Necklace to the Azmeri shrine in the Northern Forest. Take it from her and bring it there.",
+      "tr": "Helena, Greust's Necklace'ı Northern Forest'taki Azmeri tapınağına götürmeni istedi. Onu ondan al ve oraya götür."
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "Take Greust's Necklace",
+      "tr": "Greust's Necklace'ı al"
+    },
+    {
+      "context": "In Memory of Greust (map pin)",
+      "en": "Take Greust's Necklace from Helena",
+      "tr": "Greust's Necklace'ı Helena'dan al"
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "You have found an ancient Azmeri shrine in the Northern Forest. Ask Helena about it in town.",
+      "tr": "Northern Forest'ta kadim bir Azmeri tapınağı buldun. Kasabada Helena'ya onu sor."
+    },
+    {
+      "context": "In Memory of Greust",
+      "en": "Ask Helena about the Azmeri Shrine",
+      "tr": "Azmeri Tapınağını Helena'ya sor"
+    },
+    {
+      "context": "Queen of Despair",
+      "en": "Quest Complete - You have killed Gruthkul, the Mother of Despair. Eramir has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Umutsuzluğun Anası Gruthkul'u öldürdün. Eramir seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Queen of Despair",
+      "en": "Quest Complete - You have killed Gruthkul, the Mother of Despair. Eramir has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Umutsuzluğun Anası Gruthkul'u öldürdün. Eramir seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Queen of Despair",
+      "en": "You have killed Gruthkul, the Mother of Despair. Talk to Eramir for your reward.",
+      "tr": "Umutsuzluğun Anası Gruthkul'u öldürdün. Ödülün için Eramir ile konuş."
+    },
+    {
+      "context": "Queen of Despair",
+      "en": "Talk to Eramir",
+      "tr": "Eramir ile konuş"
+    },
+    {
+      "context": "Queen of Despair",
+      "en": "Sin has asked you to kill Gruthkul, the Mother of Despair. You have found her in the Dread Thicket, now kill her.",
+      "tr": "Sin, Umutsuzluğun Anası Gruthkul'u öldürmeni istedi. Onu Dread Thicket'te buldun, şimdi onu öldür."
+    },
+    {
+      "context": "Queen of Despair",
+      "en": "Kill Gruthkul",
+      "tr": "Gruthkul'u öldür"
+    },
+    {
+      "context": "Queen of Despair",
+      "en": "Sin has asked you to kill Gruthkul, the Mother of Despair. She can be found in the Dread Thicket.",
+      "tr": "Sin, Umutsuzluğun Anası Gruthkul'u öldürmeni istedi. Onu Dread Thicket'te bulabilirsin."
+    },
+    {
+      "context": "Queen of Despair (map pin)",
+      "en": "Travel to the Dread Thicket\nKill Gruthkul",
+      "tr": "Dread Thicket'e git\nGruthkul'u öldür"
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Quest Complete - You have completed a temporal Incursion for Alva.",
+      "tr": "Görev Tamamlandı - Alva için zamansal bir Incursion tamamladın."
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Complete the temporal Incursion for Alva at the Causeway.",
+      "tr": "Causeway'de Alva için zamansal Incursion'ı tamamla."
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Complete the Incursion",
+      "tr": "Incursion'ı tamamla"
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Complete the temporal Incursion for Alva.",
+      "tr": "Alva için zamansal Incursion'ı tamamla."
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Meet Alva at the Causeway that leads to the Vaal City, and search for the lost Temple of Atzoatl.",
+      "tr": "Vaal Şehri'ne giden Causeway'de Alva ile buluş ve kayıp Temple of Atzoatl'ı ara."
+    },
+    {
+      "context": "No Time like the Present (map pin)",
+      "en": "Meet Alva at the Causeway",
+      "tr": "Causeway'de Alva ile buluş"
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Find a way to access the Causeway that leads to the Vaal City, and meet Alva there to search for the lost Temple of Atzoatl.",
+      "tr": "Vaal Şehri'ne giden Causeway'e ulaşmanın bir yolunu bul ve kayıp Temple of Atzoatl'ı aramak için orada Alva ile buluş."
+    },
+    {
+      "context": "No Time like the Present (map pin)",
+      "en": "Find a way to access the Causeway",
+      "tr": "Causeway'e ulaşmanın bir yolunu bul"
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Meet Alva in the wild to search for the lost Temple of Atzoatl.",
+      "tr": "Kayıp Temple of Atzoatl'ı aramak için yaban topraklarda Alva ile buluş."
+    },
+    {
+      "context": "No Time like the Present",
+      "en": "Meet Alva in the wild",
+      "tr": "Yaban topraklarda Alva ile buluş"
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "You touched a strange object in the Forbidden Sanctum's true entrance, and now a new presence will appear in the Sanctum...",
+      "tr": "Forbidden Sanctum'un gerçek girişinde tuhaf bir nesneye dokundun ve şimdi Sanctum'da yeni bir varlık belirecek..."
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "You have found a strange object glowing with power in the Forbidden Sanctum's true entrance. Investigate it.",
+      "tr": "Forbidden Sanctum'un gerçek girişinde güçle parıldayan tuhaf bir nesne buldun. Onu incele."
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "Investigate the Accursed Pact",
+      "tr": "Accursed Pact'i incele"
+    },
+    {
+      "context": "Sanctum Temptations (map pin)",
+      "en": "Investigate the strange object in the Sanctum's true entrance",
+      "tr": "Sanctum'un gerçek girişindeki tuhaf nesneyi incele"
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "You have found the Forbidden Sanctum's true entrance once more. Enter it.",
+      "tr": "Forbidden Sanctum'un gerçek girişini bir kez daha buldun. İçeri gir."
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "Enter the Forbidden Sanctum",
+      "tr": "Forbidden Sanctum'a gir"
+    },
+    {
+      "context": "Sanctum Temptations (map pin)",
+      "en": "Enter the Forbidden Sanctum's true entrance",
+      "tr": "Forbidden Sanctum'un gerçek girişinden gir"
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "Divinia has informed you that something has changed in the Forbidden Sanctum. Travel to the Fellshrine Ruins and find its entrance again.",
+      "tr": "Divinia, Forbidden Sanctum'da bir şeyin değiştiğini sana bildirdi. Fellshrine Ruins'e git ve girişini yeniden bul."
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "Travel to the Fellshrine Ruins",
+      "tr": "Fellshrine Ruins'e git"
+    },
+    {
+      "context": "Sanctum Temptations (map pin)",
+      "en": "Travel to the Fellshrine Ruins and find the Entrance to the Forbidden Sanctum again",
+      "tr": "Fellshrine Ruins'e git ve Forbidden Sanctum'un Girişini yeniden bul"
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "You have encountered Divinia again, this time in the Bridge Encampment. Speak to her again.",
+      "tr": "Divinia ile yeniden karşılaştın, bu sefer Bridge Encampment'ta. Onunla yeniden konuş."
+    },
+    {
+      "context": "Sanctum Temptations",
+      "en": "Speak to Divinia",
+      "tr": "Divinia ile konuş"
+    },
+    {
+      "context": "Sanctum Temptations (map pin)",
+      "en": "Speak to Divinia in the Bridge Encampment",
+      "tr": "Bridge Encampment'ta Divinia ile konuş"
+    }
+  ]
+}

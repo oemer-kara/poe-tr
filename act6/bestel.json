@@ -1,0 +1,102 @@
+{
+  "npc": "Bestel",
+  "act": 6,
+  "dialogues": [
+    {
+      "id": "BestelIntroduction2",
+      "topic": "Introduction",
+      "en": "Now there's a pair of eyes I could never forget. If the tales are true, those peepers of yours have seen all the wonders of Wraeclast by now... and a few things they likely wish they hadn't.\r\n \r\nOh, and no need for us to speak of Oriath. My ears are brim full with the sorrows these wretched companions of yours have been spilling.\r\n",
+      "tr": "İşte asla unutamayacağım bir çift göz. Anlatılanlar doğruysa o gözlerin şimdiye kadar Wraeclast'ın bütün harikalarını görmüştür... ve muhtemelen hiç görmemiş olmayı dilediği birkaç şeyi de.\r\n \r\nAh, Oriath'tan bahsetmemize gerek yok. Kulaklarım bu sefil yol arkadaşlarının döküp saçtığı acılarla ağzına kadar dolu.\r\n"
+    },
+    {
+      "id": "BestelOnNessaGone",
+      "topic": "Nessa",
+      "en": "Now there's a sorry tale, more miserable than any dirge I've ever heard. Nessa's gone... Wandered off into the night muttering to herself about 'dancing to his ditty'.\r\n \r\nNo, I didn't go after her. In truth, she was gone when I woke up the next morn. I only imagined she'd be muttering, you see, on account of the murmurings she's been making these past few weeks.\r\n \r\nAlways the same, about 'him' and 'his song', whoever in damnation 'he' is. \r\n",
+      "tr": "İşte duyduğum her ağıttan daha acıklı, üzücü bir hikâye. Nessa gitti... Gece yarısı kendi kendine 'onun ezgisiyle dans etmek' diye mırıldanarak çekip gitti.\r\n \r\nHayır, peşinden gitmedim. Doğrusu ertesi sabah uyandığımda çoktan gitmişti. Mırıldandığını yalnızca tahmin ediyorum, anlarsın, son birkaç haftadır yaptığı mırıltılar yüzünden.\r\n \r\nHep aynı şey, 'o' ve 'onun şarkısı' hakkında, 'o' lanet olası her kimse artık. \r\n"
+    },
+    {
+      "id": "BestelOnLilly",
+      "topic": "Lilly",
+      "en": "Lilly Roth? Granddaughter of the legendary Rot-tooth Roth? Oh, apologies if I seem a little... giddy. It's not any old day you get to meet marine royalty. I mean, you know how I feel about pirates and all, but the Roths have as much in common with those scurvy sea rats as a... as a shark does with a goldfish.\r\n \r\nLilly has her granddaddy's blood in her veins; it's plain for all to see. Look at the lustre in her eyes, the ruddy blush of her skin. That there's a pirate princess, and no mistake.",
+      "tr": "Lilly Roth mu? Efsanevi Çürük Diş Roth'un torunu mu? Ah, biraz... heyecanlı görünüyorsam kusura bakma. Her gün denizcilik asaletiyle tanışılmıyor. Yani korsanlar hakkında ne düşündüğümü bilirsin, ama Roth'ların o iskorbüt deniz farelerine benzerliği... köpekbalığının japon balığına benzerliği kadar.\r\n \r\nLilly'nin damarlarında büyükbabasının kanı var; herkes görebiliyor. Gözlerindeki parıltıya, teninin kızıl kızarıklığına bak. İşte bir korsan prensesi, hiç şüphesiz."
+    },
+    {
+      "id": "BestelOnTukohama",
+      "topic": "Tukohama",
+      "en": "With Kitava now stomping around Oriath, it seems mythology is fast turning into reality.\r\n \r\nThen again, the gods didn't just spring out of some poet's head. I certainly couldn't pen an ode to the God of Eternally Flowing Ale and then just stick me mug out to catch the free brew.\r\n \r\nNo, I imagine the gods once dined, danced and defecated just like you or I. Now they seem ready to take another stab at it... at life, I mean.\r\n \r\nTake the Karui Father of War, for instance. Old Tukohama. All comfily tucked up in Kaom's holdfast and playing war like a few thousand years was only a quiet weekend for him.\r\n \r\nCome to think of it... perhaps it was!\r\n",
+      "tr": "Kitava şimdi Oriath'ta ortalığı kasıp kavururken mitoloji hızla gerçeğe dönüşüyor gibi.\r\n \r\nGerçi tanrılar bir şairin kafasından öylece fırlamadı. Ben Sonsuza Dek Akan Bira Tanrısı'na bir kaside yazıp sonra bedava birayı kapmak için kupamı uzatamam herhâlde.\r\n \r\nHayır, sanırım tanrılar bir zamanlar senin benim gibi yiyip içti, dans etti ve sıçtı. Şimdi bir kez daha denemeye hazır görünüyorlar... hayatı, yani.\r\n \r\nMesela Karui Savaş Babası'nı ele al. Yaşlı Tukohama. Kaom'un kalesinde rahatça yerleşmiş, birkaç bin yıl onun için sakin bir hafta sonuymuş gibi savaş oyunu oynuyor.\r\n \r\nŞimdi düşününce... belki de öyleydi!\r\n"
+    },
+    {
+      "id": "BestelOnBrineKing",
+      "topic": "The Brine King",
+      "en": "You won't find a sailor that doesn't whisper a quiet prayer to the Brine King before casting off. In fact, under the maddening radiance of a full moon, the more superstitious captains would drown some poor slave or failed mutineer... just to keep old Tsoagoth happy.\r\n \r\nNo, that wasn't a sneeze. That's the fish god's old Azmerian name. It's considered foul luck to speak it on board a ship. A keel-hauling offense.",
+      "tr": "Demir almadan önce Brine King'e sessizce dua etmeyen bir denizci bulamazsın. Hatta dolunayın çıldırtan ışığı altında daha batıl inançlı kaptanlar zavallı bir köleyi ya da başarısız bir isyancıyı boğardı... sırf yaşlı Tsoagoth'u mutlu etmek için.\r\n \r\nHayır, hapşırmadım. Bu, balık tanrısının eski Azmeri adı. Gemide söylemek uğursuzluk sayılır. Omurga altından çekme cezası gerektiren bir suç."
+    },
+    {
+      "id": "BestelOnBrineKingDead",
+      "topic": "The Brine King",
+      "en": "Clearly the old Brine King wasn't worth his salt! A fish out of water if ever there was. But I suppose, as someone wise once said, 'you can't teach a crab to walk straight'.\r\n\r\nToo much? Yeah, be honest with you, all this fishy mirth is me just swimming around a tricky topic.\r\n\r\nNessa.\r\n\r\nShe's not coming back to us, is she? Can't say I'm surprised, what with everything she's been through... what she's become. \r\n\r\nI wish her all the happiness she can find out there in the sea. More than she could muster on this gods-awful land of ours.",
+      "tr": "Belli ki yaşlı Brine King tuzuna değmezmiş! Sudan çıkmış balığa döndü. Ama sanırım bir bilgenin dediği gibi, 'yengece düz yürümeyi öğretemezsin'.\r\n\r\nFazla mı oldu? Evet, açık konuşayım, bu balıklı neşe zor bir konunun etrafında yüzmemden ibaret.\r\n\r\nNessa.\r\n\r\nBize geri dönmeyecek, değil mi? Şaşırdım diyemem, yaşadığı onca şeyden... dönüştüğü şeyden sonra. \r\n\r\nOrada, denizde bulabileceği bütün mutluluğu diliyorum. Bu tanrıların lanetlediği topraklarımızda bulabileceğinden fazlasını."
+    },
+    {
+      "id": "BestelOnWeylam",
+      "topic": "Weylam Roth",
+      "en": "You'll not find a more renowned pirate as Weylam 'Rot Tooth' Roth. In times when Fairgraves was still a whelp earning his sea legs, Rot-tooth was prowling the Strait of Oriath in his ship, the 'Black Crest'.\r\n\r\nIt's said he build it hisself, lining its hull with the bones of some great sea beast he slew with nothing but a harpoon and a bottle o' rum. Never was there a more nimble, more ferocious vessel. Like that leviathan's spirit still lived and breathed in its timbers.\r\n \r\nNo one's sighted Rot Tooth for twenty years or more, but I know where the Black Crest is. The Ship Graveyard, no less. Seems that Weylam Roth might have had his last meal with Lady Merveil.",
+      "tr": "Weylam 'Çürük Diş' Roth'tan daha ünlü bir korsan bulamazsın. Fairgraves henüz denize alışmaya çalışan bir köpek yavrusuyken Çürük Diş gemisi 'Black Crest' ile Oriath Boğazı'nda kol gezerdi.\r\n\r\nDerler ki gemiyi kendisi yapmış, gövdesini yalnızca bir zıpkın ve bir şişe romla öldürdüğü büyük bir deniz canavarının kemikleriyle kaplamış. Ondan daha çevik, daha yırtıcı bir tekne olmadı. Sanki o leviathan'ın ruhu hâlâ keresteleri içinde yaşıyor, nefes alıyordu.\r\n \r\nÇürük Diş'i yirmi yıldan fazladır gören olmadı, ama Black Crest'in nerede olduğunu biliyorum. Ship Graveyard'da, hem de. Görünen o ki Weylam Roth son yemeğini Leydi Merveil'le yemiş olabilir."
+    },
+    {
+      "id": "BestelOnShavronne",
+      "topic": "Shavronne of Umbra",
+      "en": "Screams. Howls and booms of unholy intonation. The shriek and clank of some unfathomable apparatus and the pervading stench of scorched flesh and boiling blood. That's Axiom Prison now that our lady of Umbra has come home to roost.\r\n \r\nAs a poet, I have nothing against a little creativity. Yet while I might mould word and wonder, Shavronne's art tends towards the visceral. Flesh, bone and soul.\r\n \r\nArtistic pursuit is the loftiest of callings, but in this instance, I believe some rigorous criticism is in order. \r\n",
+      "tr": "Çığlıklar. Uluma ve kutsal olmayan tonlamalarda gümbürtüler. Akıl almaz bir düzeneğin çığlığı ve takırtısı, her yere sinmiş yanık et ve kaynayan kan kokusu. Umbra'nın leydisi yuvasına döndüğünden beri Axiom Prison böyle.\r\n \r\nBir şair olarak biraz yaratıcılığa karşı değilim. Ama ben sözcüğü ve hayreti biçimlendirirken Shavronne'un sanatı daha çok bağırsaklara yöneliyor. Et, kemik ve ruh.\r\n \r\nSanatsal arayış çağrıların en yücesidir, ama bu durumda bence sıkı bir eleştiri yerinde olur. \r\n"
+    },
+    {
+      "id": "BestelOnShipGraveyard",
+      "topic": "The Ship Graveyard",
+      "en": "Poor Nessa. If the Ship Graveyard is sealed off with some brine-born barrier then the king clearly knows that you're coming to relieve him of his queen-to-be. \r\n \r\nAh well, you should be used to long and arduous journeys now. If nothing else, it's good fodder for an epic. I'd best get composing!\r\n",
+      "tr": "Zavallı Nessa. Ship Graveyard tuzlu sudan doğma bir engelle kapatıldıysa kral belli ki onu müstakbel kraliçesinden kurtarmaya geldiğini biliyor. \r\n \r\nNeyse, artık uzun ve çetin yolculuklara alışmış olmalısın. Başka bir şey değilse bile bir destan için iyi malzeme. Hemen bestelemeye başlasam iyi olur!\r\n"
+    },
+    {
+      "id": "BestelAberrathQuest",
+      "topic": "Abberath",
+      "en": "Who'd have thought those bleating bastards would go and find religion, eh? Now, there's nothing quite so sure to spoil a man's appetite than an ecclesiastical debate come suppertime.\r\n\r\nYet this goatmen god, this Abberath, seems fair determined to mix his morsels with his spiritual enlightenments.\r\n \r\nTo put no finer point on it, when the goatmen find him a soft, pink human or two as divine sacrifice... he eats them. Meat, soul and all.\r\n \r\nWell, that's what the legends say.",
+      "tr": "O meleyen piçlerin gidip din bulacağı kimin aklına gelirdi, ha? Akşam yemeği vakti çıkan bir dini tartışmadan daha çok iştah kaçıran bir şey yoktur.\r\n\r\nAma bu keçi adam tanrısı, bu Abberath, lokmalarını manevi aydınlanmalarıyla karıştırmaya pek kararlı görünüyor.\r\n \r\nLafı dolandırmadan söyleyeyim, keçi adamlar ona ilahi kurban olarak yumuşak, pembe bir iki insan bulduğunda... onları yiyor. Etiyle, ruhuyla, her şeyiyle.\r\n \r\nEh, efsaneler öyle diyor."
+    },
+    {
+      "id": "BestelAberrathReward",
+      "topic": "Abberath",
+      "en": "The old goat's turned up his tootsies, has he? Oh wait... I feel a poem coming on.\r\n \r\nThrough the bleating flock\r\nOur exile did wade\r\nOver hoof and horn and goat blood sprayed\r\nUntil at last an audience with Old King Billy\r\nOr The Cloven One\r\nOr Abberath\r\nAnd other names, just as silly\r\n\"Dine with me, friend.\"\r\nOld Billy did growl.\r\n\"Feed me your soul.\"\r\n\"Feed me it, now!\"\r\nOur exile just smiled and gutted that goat.\r\nSo that not one more soul\r\nWould get stuffed down his old throat.\r\n \r\nHonestly, you wouldn't believe how hard it is to find a good rhyme for 'goat', exile.\r\n",
+      "tr": "Yaşlı teke nalları dikti mi? Ah dur... içimden bir şiir geliyor.\r\n \r\nMeleyen sürünün içinden\r\nSürgünümüz geçti yol yararak\r\nToynak, boynuz ve keçi kanı fışkırarak\r\nSonunda Yaşlı Kral Teke'nin huzuruna çıktı\r\nYa da Çatal Toynaklı\r\nYa da Abberath\r\nVe daha nice saçma ad, onun gibi anlamsız\r\n\"Yemek ye benimle, dostum.\"\r\nDiye homurdandı Yaşlı Teke.\r\n\"Ruhunu yedir bana.\"\r\n\"Yedir hemen, tek seferde!\"\r\nSürgünümüz gülümsedi, deşti o keçiyi.\r\nKi bir ruh daha\r\nTıkılmasın onun yaşlı boğazına, işte böyle bitti.\r\n \r\nDoğrusu 'keçi'ye iyi bir kafiye bulmanın ne kadar zor olduğuna inanmazsın, sürgün.\r\n"
+    },
+    {
+      "id": "BestelManuscriptQuest",
+      "topic": "Bestel's Epic",
+      "en": "Now, I'm sure you've noticed that Lioneye's Watch has seen better days. Our once bubbling township has, alas, become a brooding quagmire of gloom and despair. I blame the unrelenting weather.\r\n \r\nAs you know, I am both a humanitarian and a strong believer in the soul-sustaining power of story. Back when I was still Captain of the Merry Gull, many days at sea afforded me time to work on my thespian aspirations. I wrote a theatrical epic, a one man show entitled \"Cedric and the Buxom Stranger\". \r\n \r\nI sealed the manuscript inside a roll of oiled leather and stashed it in the hold for safekeeping. Perhaps you could salvage it for me from that Tidal Island upon which my poor ship came to rest? Who knows, maybe we can bring some joy back to Lioneye's Watch with a bit of live entertainment?\r\n",
+      "tr": "Eminim Lioneye's Watch'ın daha iyi günler gördüğünü fark etmişsindir. Bir zamanlar kaynayan kasabamız ne yazık ki kasvet ve umutsuzluktan oluşan karamsar bir bataklığa dönüştü. Ben acımasız havayı suçluyorum.\r\n \r\nBildiğin gibi ben hem bir insanseverim hem de hikâyenin ruhu besleyen gücüne yürekten inanırım. Merry Gull'ın kaptanıyken denizdeki uzun günler bana tiyatro hevesim üzerinde çalışmak için vakit verirdi. \"Cedric ve Dolgun Yabancı\" adında tek kişilik bir oyun, teatral bir destan yazdım. \r\n \r\nEl yazmasını yağlı bir deri ruloya koyup mühürledim ve güvende kalsın diye ambara sakladım. Belki zavallı gemimin karaya oturduğu o Tidal Island'dan onu benim için kurtarabilirsin? Kim bilir, belki biraz canlı eğlenceyle Lioneye's Watch'a neşe getiririz?\r\n"
+    },
+    {
+      "id": "BestelManuscriptReward",
+      "topic": "Bestel's Epic",
+      "en": "Marvelous! Ah yes, yes, it's all here. Ahem, Act One, Scene One:\r\n \r\n\"Along the shoreline, the beach grass sways, A blazing sun sinks neath sparkling bays. O' strange be the night when the drowned dead rise, And a pale moon ascends upon cold skies. The Stranger still is lost to me, those silken pillows upon which I lay at sea...\"\r\n \r\nMoody, atmospheric... not as funny as I remember, but I'm sure it gets better in Act Two. Regardless, you have my thanks. Please, take something for your efforts.\r\n \r\nAnd next time you're in town, do come and see the show. I'll leave your name at the door... if I can salvage a door from somewhere, that is.",
+      "tr": "Muhteşem! Ah evet, evet, hepsi burada. Öhöm, Birinci Perde, Birinci Sahne:\r\n \r\n\"Kıyı boyunca sahil otları salınır, Kızgın güneş ışıldayan koyların ardına batar. Ey ne tuhaftır o gece, boğulmuş ölüler kalkar, Ve soğuk göklere solgun bir ay yükselir. Yabancı hâlâ kayıp bana, denizde başımı koyduğum o ipek yastıklar...\"\r\n \r\nKasvetli, atmosferik... hatırladığım kadar komik değil, ama eminim İkinci Perde'de açılıyordur. Her neyse, sana teşekkür ederim. Lütfen, emeğin için bir şey al.\r\n \r\nBir dahaki sefere kasabaya geldiğinde mutlaka gösteriye gel. Adını kapıya bırakırım... tabii bir yerlerden bir kapı kurtarabilirsem."
+    },
+    {
+      "id": "BestelOnFishNessa",
+      "topic": "Nessa",
+      "en": "You do know it's cruel to make jests of an addled mind, don't you? Nessa alive, and turned into a bloody cod? Hah! That said, you've never been wrong before so seems like I'm going to have to stare this fanciful tale in its fishy face.\r\n \r\nShe talked of the Brine King, did she? Now there's a name what can trouble the breeches off even the most jaded of poets. Though Merveil might be dead, the sea still has its seductive songs, and this time it's a big, briny baritone doing the wailing.\r\n",
+      "tr": "Bunak bir akılla dalga geçmenin zalimlik olduğunu biliyorsun, değil mi? Nessa yaşıyor ve lanet bir morina balığına mı dönüşmüş? Hah! Gerçi daha önce hiç yanılmadın, o yüzden bu hayalî hikâyenin balık suratına bakmam gerekecek gibi.\r\n \r\nBrine King'den mi bahsetti? İşte en bıkkın şairin bile donunu titretecek bir ad. Merveil ölmüş olabilir, ama denizin hâlâ baştan çıkarıcı şarkıları var ve bu sefer ağıtı yakan iri, tuzlu bir bariton.\r\n"
+    },
+    {
+      "id": "BestelOnOldGods",
+      "topic": "The Old Gods",
+      "en": "Yes, we live in curious times indeed. A time when old stories are being birthed, mewling and puking, into our world of dirt and blood.\r\n \r\nIt's all a bit inspiring really, hence I've written a little something.\r\n \r\nAncient anecdotes\r\nNow wake from their beds\r\nLooming in our fears\r\nTowering above our heads\r\nAge-old lusts\r\nAnd bygone greeds\r\nWalking and wreaking\r\nAs humanity bleeds\r\nRivers of history\r\nLakes of blood\r\nThe gods stand upon us\r\nAs we cower in the mud\r\n",
+      "tr": "Evet, gerçekten de ilginç zamanlarda yaşıyoruz. Eski hikâyelerin, mızıldanıp kusarak, bizim toprak ve kan dünyamıza doğduğu bir zaman.\r\n \r\nAslında hepsi biraz ilham verici, o yüzden küçük bir şey yazdım.\r\n \r\nKadim rivayetler\r\nŞimdi kalkar yataklarından\r\nKorkularımızda belirir\r\nYükselir başlarımızın yukarısından\r\nAsırlık şehvetler\r\nVe geçmiş hırslar\r\nYürür ve yıkar\r\nİnsanlık kan ağlar\r\nTarih nehirleri\r\nKan gölleri\r\nTanrılar üstümüzde durur\r\nBiz çamurda büzülürken öyle sessizce\r\n"
+    },
+    {
+      "id": "BestelOnBlackCrest",
+      "topic": "The Black Crest",
+      "en": "You've the deck of the mighty Black Crest under your feet and old Weylam hisself to man the helm? Well I'll be a pirate's monkey-mate. You sure do know how to travel in style, exile!",
+      "tr": "Ayaklarının altında koca Black Crest'in güvertesi, dümende de bizzat yaşlı Weylam mı var? Vay, korsanın maymun arkadaşı olayım. Sen yolculuğu stilinle yapmayı gerçekten biliyorsun, sürgün!"
+    }
+  ]
+}
