@@ -1,0 +1,102 @@
+{
+  "npc": "Vilenta",
+  "act": 5,
+  "dialogues": [
+    {
+      "id": "VilentaIntroduction",
+      "topic": "Introduction",
+      "en": "Unlike these assorted ignorami, I'm not surprised to see you here. The Beast is dead, all thanks to you, I suppose. I was listening to the Beast's death rattles when these lunatics broke in, wrecked the place and dragged me here to tend to their cuts and bruises.\r\n\r\nThankfully, I was able to bring some of my paraphernalia with me. The balance of power is shifting in your favour, O murderer of nightmares. If I am in possession of anything that might smooth the transition of governance, don't hesitate to ask. You'll find my terms quite reasonable.",
+      "tr": "Bu çeşit çeşit cahillerin aksine seni burada görmek beni şaşırtmadı. Canavar öldü, hepsi senin sayende sanırım. Bu deliler içeri dalıp ortalığı yıktığında ve beni kesiklerine, morluklarına bakayım diye buraya sürüklediğinde ben Canavar'ın can çekişmesini dinliyordum.\r\n\r\nNeyse ki gereçlerimin bir kısmını yanımda getirebildim. Güç dengesi senin lehine dönüyor, ey kâbusların katili. Yönetimin el değiştirmesini kolaylaştırabilecek bir şeyim varsa sormaktan çekinme. Şartlarımı oldukça makul bulacaksın."
+    },
+    {
+      "id": "VilentaOnLani",
+      "topic": "Lani",
+      "en": "In contrast to the company she keeps, Lani has quite an astute mind. I put it down to that Oriathan education she's managed somehow to procure.\r\n\r\nWhilst quelling whatever resistance you might meet in this 'noble' coup of yours, you'd be well-advised to look to Lani for counsel. She'd make the finest of advisers, second only to myself, of course.",
+      "tr": "Takıldığı kişilerin aksine Lani oldukça keskin bir zekâya sahip. Bunu bir şekilde edinmeyi başardığı Oriath eğitimine bağlıyorum.\r\n\r\nBu 'soylu' darbende karşılaşabileceğin direnişi bastırırken akıl danışmak için Lani'ye başvurman iyi olur. Danışmanların en iyisi olur, benden sonra tabii ki."
+    },
+    {
+      "id": "VilentaOnUtula",
+      "topic": "Utula",
+      "en": "Utula might appear to conduct himself with honesty and honour yet has all the telltale signs of a desperate man born of desperate times. As the cornered animal will bite and claw, the cornered man will lie, steal and murder in the name of survival. It's understandable, and deadly if underestimated.",
+      "tr": "Utula dürüst ve onurlu davranıyor gibi görünebilir, ama çaresiz zamanların doğurduğu çaresiz bir adamın bütün belirtilerini taşıyor. Köşeye sıkışmış hayvan nasıl ısırıp tırmalarsa köşeye sıkışmış adam da hayatta kalmak adına yalan söyler, çalar ve öldürür. Anlaşılır bir şey, hafife alınırsa da ölümcül."
+    },
+    {
+      "id": "VilentaOnUtulaTraitor",
+      "topic": "Utula",
+      "en": "I told you so. What more need I say?",
+      "tr": "Sana söylemiştim. Daha ne diyeyim?"
+    },
+    {
+      "id": "VilentaOnBannon",
+      "topic": "Bannon",
+      "en": "Bannon claims that a god now lives inside his head and talks to him. What's more common, divine possession or insanity? I'll leave you to calculate the odds.",
+      "tr": "Bannon artık kafasının içinde bir tanrının yaşadığını ve onunla konuştuğunu iddia ediyor. Hangisi daha yaygın, ilahi ele geçirilme mi yoksa delilik mi? İhtimalleri hesaplamayı sana bırakıyorum."
+    },
+    {
+      "id": "VilentaOnCasticus",
+      "topic": "Justicar Casticus",
+      "en": "I can't really fault Justicar Casticus. A man committed, heart and soul, to upholding the law. Of course, law isn't the same thing as justice, and men like Casticus lack the imagination necessary to make that distinction.",
+      "tr": "Justicar Casticus'u pek suçlayamam. Kalbiyle ruhuyla yasayı korumaya adanmış bir adam. Elbette yasa adaletle aynı şey değildir ve Casticus gibi adamlarda bu ayrımı yapacak hayal gücü yoktur."
+    },
+    {
+      "id": "VilentaOnAvarius",
+      "topic": "High Templar Avarius",
+      "en": "Avarius, Innocence... I'm not sure there's a great deal of difference. Around the time I heard the Beast's mortal scream, the newly appointed High Templar Avarius went through something of a... revelation.\r\n\r\nThe manner in which he speaks and acts now would indicate that he believes, without doubt, that he is some earthly embodiment of God. That's Faith for you. It'll reduce grown men to the madness of infancy.",
+      "tr": "Avarius, Innocence... aralarında pek fark olduğundan emin değilim. Canavar'ın ölüm çığlığını duyduğum sıralarda yeni atanan Yüce Tapınakçı Avarius bir tür... vahiy yaşadı.\r\n\r\nŞimdiki konuşma ve davranış biçimi, kendisinin Tanrı'nın yeryüzündeki bir cisimleşmesi olduğuna hiç şüphesiz inandığını gösteriyor. İşte İnanç bu. Yetişkin adamları bebeklik deliliğine indirger."
+    },
+    {
+      "id": "VilentaOnPiety",
+      "topic": "Piety",
+      "en": "I gave Piety everything, devoted my life to her work. What did that thankless bitch do for me in return? Left me here to polish her beakers while she pursued glory in Wraeclast. \r\n\r\nOh. You killed her, did you? Likely as not, you'd have killed me too had I been there. In that case, perhaps we both got exactly what we deserved.",
+      "tr": "Piety'ye her şeyimi verdim, hayatımı onun çalışmalarına adadım. O nankör kaltak karşılığında bana ne yaptı? Wraeclast'ta şanın peşinden koşarken beni burada beherlerini parlatmaya bıraktı. \r\n\r\nAa. Onu öldürdün demek? Ben de orada olsaydım büyük ihtimalle beni de öldürürdün. Öyleyse belki ikimiz de tam olarak hak ettiğimizi bulduk."
+    },
+    {
+      "id": "VilentaOnResearch",
+      "topic": "Research",
+      "en": "Piety and I have devoted ourselves to the betterment of the human condition. As for our methods, Piety had a saying that summed it up nicely. \"Would you consider the feelings of the stones when constructing a glorious cathedral in the name of God?\"\r\n\r\nCasticus supplied us with slaves, mostly Karui, and I put them to good use. In fact, I believe their participation in my experiments elevated them from squalor to splendor. Our subjects were able to give their otherwise meaningless lives to something greater than themselves.\r\n\r\nIsn't that what we all want in the end?",
+      "tr": "Piety ve ben kendimizi insanlık hâlinin iyileştirilmesine adadık. Yöntemlerimize gelince, Piety'nin bunu güzelce özetleyen bir sözü vardı. \"Tanrı adına görkemli bir katedral inşa ederken taşların duygularını dikkate alır mısın?\"\r\n\r\nCasticus bize köle sağladı, çoğu Karui'ydi, ben de onları iyi kullandım. Hatta deneylerime katılmalarının onları sefaletten ihtişama yükselttiğine inanıyorum. Deneklerimiz, aksi hâlde anlamsız olacak hayatlarını kendilerinden daha büyük bir şeye verebildiler.\r\n\r\nSonunda hepimizin istediği bu değil mi?"
+    },
+    {
+      "id": "VilentaOnGods",
+      "topic": "Gods",
+      "en": "People have talked about the 'return of the gods' since the birth of Oriath. It's a gambit, employed by charlatans to fleece the weak minded and morally desperate.\r\n\r\nOr so it seemed. \r\n\r\nAvarius and his Templar drones now greet the dawn filled with power and glorious purpose. Kitava has risen from whatever ethereal cesspit he's been hiding in for the last few millennia. \r\n\r\nSo what let the cats out of their proverbial bags? I'm a scholar, not a prophet, yet there's one occurrence that absolutely reeks with evidential causality. \r\n\r\nYou killed the Beast.",
+      "tr": "İnsanlar Oriath'ın doğuşundan beri 'tanrıların dönüşü'nden söz eder. Şarlatanların zayıf akıllıları ve ahlaken çaresizleri yolmak için kullandığı bir hile.\r\n\r\nYa da öyle görünüyordu. \r\n\r\nAvarius ve Tapınakçı kuklaları artık şafağı güçle ve görkemli bir amaçla dolu karşılıyor. Kitava, son birkaç bin yıldır saklandığı ruhani lağım çukurundan her neresiyse oradan yükseldi. \r\n\r\nPeki kedileri meşhur torbalarından ne çıkardı? Ben bir bilginim, peygamber değil, ama nedensellik kokusu genzi yakan tek bir olay var. \r\n\r\nCanavar'ı sen öldürdün."
+    },
+    {
+      "id": "VilentaOnInnocence",
+      "topic": "Innocence",
+      "en": "You really don't have a strong grip on cause and effect, do you. Things replace other things, it's the most fundamental of laws. The larger the thing you remove, the bigger the rush to fill the space it's left behind.\r\n\r\nInnocence was the nexus of power in Oriath. Remove him and something of equal or greater power was always going to take his spot. Any idiot could have predicted that Kitava was going to be that something... unless, of course, you thought it was going to be you.",
+      "tr": "Neden ve sonuç konusunda pek sağlam değilsin, değil mi? Şeyler başka şeylerin yerini alır, bu yasaların en temelidir. Kaldırdığın şey ne kadar büyükse geride bıraktığı boşluğu doldurma telaşı da o kadar büyük olur.\r\n\r\nInnocence, Oriath'taki gücün merkeziydi. Onu kaldırırsan yerini eşit ya da daha büyük güçte bir şeyin alacağı belliydi. Herhangi bir aptal o şeyin Kitava olacağını tahmin edebilirdi... tabii o şeyin sen olacağını düşünmediysen."
+    },
+    {
+      "id": "VilentaOnSignOfPurity",
+      "topic": "The Sign of Purity",
+      "en": "The Sign of Purity, yes... a descry staff that Piety sent me to study at one point. Apparently it was a gift from Innocence to the first High Templar, Maxarius. Dominus couldn't even bear to touch the thing so he had it locked up in the Ossuary. Quite reactive behaviour for a man of such formidable intellect, yet now it's making a little more sense.\r\n\r\nThe staff was certainly able to conduct and store energy, yet remained inert when I applied corruption to it. It must only respond to divine energy, and with corruption and divinity being diametrically opposed, it's no wonder that my experiments failed to excite the thing!\r\n\r\nMeaning, if the Sign of Purity is a repository for the power of Innocence, Dominus could never have wielded it, being steeped as he was in the opposing power of the Beast.\r\n\r\nYou though... you're a different matter entirely.",
+      "tr": "Sign of Purity, evet... Piety'nin bir ara incelemem için bana gönderdiği bir kehanet asası. Görünüşe göre Innocence'ın ilk Yüce Tapınakçı Maxarius'a armağanıymış. Dominus ona dokunmaya bile dayanamadığı için Ossuary'de kilit altına aldırdı. Böyle müthiş zekâlı bir adam için oldukça tepkisel bir davranış, ama artık biraz daha anlam kazanıyor.\r\n\r\nAsa kesinlikle enerji iletip depolayabiliyordu, ama yozlaşma uyguladığımda tepkisiz kaldı. Yalnızca ilahi enerjiye tepki veriyor olmalı ve yozlaşma ile ilahilik taban tabana zıt olduğundan deneylerimin onu harekete geçirememesine şaşmamalı!\r\n\r\nYani Sign of Purity, Innocence'ın gücünün bir deposuysa Dominus onu asla kullanamazdı, çünkü Canavar'ın karşıt gücüne batmıştı.\r\n\r\nSen ise... sen bambaşka bir mesele."
+    },
+    {
+      "id": "VilentaOnCathedral",
+      "topic": "Chitus Cathedral",
+      "en": "Dominus adopted Chitus Cathedral as his personal laboratory. He decked it out with everything his miraculous mind could conceive of. His great work in Sarn, that which you destroyed, it all began there.",
+      "tr": "Dominus, Chitus Cathedral'ı kişisel laboratuvarı yaptı. Mucizevi aklının hayal edebildiği her şeyle donattı. Sarn'daki büyük eseri, senin yok ettiğin o eser, hepsi orada başladı."
+    },
+    {
+      "id": "VilentaOnKitava",
+      "topic": "Kitava",
+      "en": "Kitava is a primal deity, forged from the most fundamental of human desires. Hunger. The simple act of craving that which we cannot yet consume.\r\n\r\nTo defeat Kitava is to squeeze the very heart of human nature into stillness. You don't think you can do that? I'll suppose we'll see, won't we.",
+      "tr": "Kitava, insan arzularının en temelinden dövülmüş ilkel bir tanrıdır. Açlık. Henüz tüketemediğimiz şeyi canımızın çekmesi gibi basit bir eylem.\r\n\r\nKitava'yı yenmek, insan doğasının ta kalbini sıkıp durdurmaktır. Bunu yapabileceğini düşünmüyor musun? Göreceğiz sanırım, değil mi?"
+    },
+    {
+      "id": "VilentaSideQuest",
+      "topic": "Miasmeter",
+      "en": "Some time ago, I fabricated a device able to sense and amplify the corrupt murmurings of Wraeclast. A Miasmeter.\r\n\r\nI listened to those whispers for years, lingering beyond sane comprehension. And then the scream... such profound agony that my mind was nearly sundered by its percussion. I thought another cataclysm might be upon us. But no, it was you, slaying the Beast. I was witness to a singularly potent cadence.\r\n\r\nThis corruption... I am convinced that it holds the very key to our human history, and with it, our very existence. Yet without the Miasmeter, I'm condemned to deafened ignorance.\r\n\r\nIt remains in Piety's laboratory, as long as Utula's miscreants haven't vandalised the poor thing. Find it!",
+      "tr": "Bir süre önce Wraeclast'ın yozlaşmış mırıltılarını algılayıp yükseltebilen bir cihaz yaptım. Bir Miasmeter.\r\n\r\nO fısıltıları yıllarca dinledim, aklın kavrayışının ötesinde oyalanarak. Sonra o çığlık... öyle derin bir ızdırap ki darbesiyle aklım neredeyse paramparça oldu. Yeni bir kıyamet geliyor sandım. Ama hayır, o sendin, Canavar'ı öldürüyordun. Eşsiz derecede güçlü bir ritme tanık oldum.\r\n\r\nBu yozlaşma... insan tarihimizin, onunla birlikte de varoluşumuzun anahtarını taşıdığına eminim. Ama Miasmeter olmadan sağır bir cehalete mahkûmum.\r\n\r\nUtula'nın serserileri o zavallı şeyi tahrip etmediyse hâlâ Piety'nin laboratuvarında duruyor. Bul onu!"
+    },
+    {
+      "id": "VilentaSideQuestReward",
+      "topic": "Miasmeter",
+      "en": "I simply can't express how wondrous it is to see you. What? No... not you, exile. The Miasmeter. The hope of humanity lies in this beautiful device and the precious knowledge it shall divulge.\r\n\r\nFar more useful than an accidental hulk of meat and instinct like yourself. In fact, I wouldn't be surprised to discover that your slaying of the Beast correlates directly to the strife we must currently suffer.\r\n\r\nAt least you've proved useful enough to return the Miasmeter to me. That deserves some small reward, I suppose.",
+      "tr": "Seni görmenin ne kadar harika olduğunu anlatamam. Ne? Hayır... sen değil, sürgün. Miasmeter. İnsanlığın umudu bu güzel cihazda ve onun açığa çıkaracağı kıymetli bilgide yatıyor.\r\n\r\nSenin gibi kazara ortaya çıkmış bir et ve içgüdü yığınından çok daha faydalı. Hatta Canavar'ı öldürmenin şu an yaşamak zorunda kaldığımız kargaşayla doğrudan bağlantılı olduğunu keşfetsem şaşırmam.\r\n\r\nEn azından Miasmeter'ı bana geri getirecek kadar işe yaradın. Bu da küçük bir ödülü hak ediyor sanırım."
+    }
+  ]
+}

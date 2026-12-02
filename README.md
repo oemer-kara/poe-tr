@@ -209,6 +209,13 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Piety**: Zehirli zekâlı, kibirli eski Tapınakçı. İğneleyici, aristokrat bir dille konuşur.
   - **Malachai**: Kendini tanrı sanan kâbus ustası. Gösterişli, kendinden emin ve tehditkâr konuşur.
   - **Daresso**: Aşkına adanmış gururlu gladyatör. Büyük sözlü, dramatik konuşur.
+  - **Lani**: Yaralı, melez Karui isyancı. Kararlı, acı tecrübeli; sıcak ama hayal kırıklığını saklamadan konuşur.
+  - **Utula**: Karui köle şefi. Sert, sokak ağzıyla konuşur; "ha?", "eh" gibi ilgeçler kullanır, kinini saklamaz.
+  - **Vilenta**: Kibirli, soğukkanlı Piety yardımcısı. Bilgiçlik taslayan, alaycı ve kitabi konuşur.
+  - **Bannon**: Kafasında Innocence'ı taşıyan, kaba saba eski Tapınakçı askeri. Dobra, küfürlü, içten konuşur.
+  - **Sin**: Unutulmuş tanrı. Ağır, şiirsel, kehanet gibi konuşur.
+  - **Avarius**: Innocence'a teslim olmuş Yüce Tapınakçı. Kısa, ürpertici, kendinden geçmiş konuşur.
+  - **Lilly Roth**: Kaba, işine bakan kaptan. Kısa ve sert konuşur.
 - Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
 - Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun

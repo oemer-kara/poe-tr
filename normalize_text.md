@@ -1,6 +1,6 @@
 # normalize_text (turkish-humanify)
 
-Mevcut çevirileri "makine çevirisi gibi" okunmaktan çıkarmak için act act yapılan düzeltme turu. **Act 1-4 bitti.** Act 5'ten itibaren aynı yöntemle devam edilecek. Bu dosya bir sonraki oturumun (insan ya da yapay zekâ) hiçbir şey bilmeden işe başlayabilmesi için yazıldı.
+Mevcut çevirileri "makine çevirisi gibi" okunmaktan çıkarmak için act act yapılan düzeltme turu. **Act 1-5 bitti.** Act 6'ten itibaren aynı yöntemle devam edilecek. Bu dosya bir sonraki oturumun (insan ya da yapay zekâ) hiçbir şey bilmeden işe başlayabilmesi için yazıldı.
 
 ## Durum
 
@@ -10,9 +10,10 @@ Mevcut çevirileri "makine çevirisi gibi" okunmaktan çıkarmak için act act y
 | 2 | ✅ Bitti | NPC tonları README'ye eklendi. Ortak tablo metinlerine dokunulmadı. |
 | 3 | ✅ Bitti | NPC tonları README'ye eklendi. Ortak tablo metinlerine dokunulmadı. |
 | 4 | ✅ Bitti | NPC tonları README'ye eklendi. Ortak tablo metinlerine dokunulmadı. |
-| 5-7 | ⏳ Sıradaki: Act 5 | İsim düzeltmeleri kısmen yapıldı |
+| 5 | ✅ Bitti | NPC tonları README'ye eklendi. Ortak tablo metinlerine dokunulmadı. |
+| 6-7 | ⏳ Sıradaki: Act 6 | İsim düzeltmeleri kısmen yapıldı |
 
-Act 5-7 dosyaları henüz commit'lenmedi (git'te `??` görünür). İçlerindeki isim düzeltmeleri dosyalarda duruyor, commit'lenmeyi bekliyor.
+Act 6-7 dosyaları henüz commit'lenmedi (git'te `??` görünür). İçlerindeki isim düzeltmeleri dosyalarda duruyor, commit'lenmeyi bekliyor.
 
 ## Skill
 

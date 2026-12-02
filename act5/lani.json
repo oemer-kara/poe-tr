@@ -1,0 +1,114 @@
+{
+  "npc": "Lani",
+  "act": 5,
+  "dialogues": [
+    {
+      "id": "LaniIntroduction1",
+      "topic": "Introduction",
+      "en": "An exile returned? How is that even possible? And a Karui warrior, too. Descending from the sky to destroy our enemies like Tukohama in the stories my mother used to tell me. Well, your 'divine intervention' gave us just the diversion we needed to take this tower, so if you keep doing things like that then I might have to start believing in the gods again.",
+      "tr": "Geri dönen bir sürgün mü? Bu nasıl mümkün olabilir ki? Üstelik bir Karui savaşçısı. Annemin bana anlattığı hikâyelerdeki Tukohama gibi gökten inip düşmanlarımızı yok ediyorsun. Eh, senin bu 'ilahi müdahalen' bu kuleyi almak için tam ihtiyacımız olan oyalamayı sağladı; böyle şeyler yapmaya devam edersen tanrılara yeniden inanmaya başlamam gerekebilir."
+    },
+    {
+      "id": "LaniIntroduction2",
+      "topic": "Introduction",
+      "en": "An exile returned? How is that even possible? And a Templar at that. Striding out of the sunlight to lay waste to our enemies like Ramako in the stories my mother used to tell me. Well, your 'divine intervention' gave us just the diversion we needed to take this tower, so if you keep doing things like that then I might have to start believing in the gods again.",
+      "tr": "Geri dönen bir sürgün mü? Bu nasıl mümkün olabilir ki? Hem de bir Templar. Annemin bana anlattığı hikâyelerdeki Ramako gibi güneş ışığının içinden çıkıp düşmanlarımızı yerle bir ediyorsun. Eh, senin bu 'ilahi müdahalen' bu kuleyi almak için tam ihtiyacımız olan oyalamayı sağladı; böyle şeyler yapmaya devam edersen tanrılara yeniden inanmaya başlamam gerekebilir."
+    },
+    {
+      "id": "LaniIntroduction3",
+      "topic": "Introduction",
+      "en": "An exile returned? How is that even possible? Rising out of the darkness to claim the souls of our enemies like Hinekora in the stories my mother used to tell me. Well, your 'divine intervention' gave us just the diversion we needed to take this tower, so if you keep doing things like that then I might have to start believing in the gods again.",
+      "tr": "Geri dönen bir sürgün mü? Bu nasıl mümkün olabilir ki? Annemin bana anlattığı hikâyelerdeki Hinekora gibi karanlıktan yükselip düşmanlarımızın ruhlarını alıyorsun. Eh, senin bu 'ilahi müdahalen' bu kuleyi almak için tam ihtiyacımız olan oyalamayı sağladı; böyle şeyler yapmaya devam edersen tanrılara yeniden inanmaya başlamam gerekebilir."
+    },
+    {
+      "id": "LaniOverseerReward",
+      "topic": "Overseer Krow",
+      "en": "And thank you for finishing off that last overseer for us. I don't know what sort of mother could've birthed that land-loving whale, but we were lucky he wasn't here when we took this tower. He'd have spread us across the floor like butter on a piece of bread.\r\n\r\nHere, take something, for helping us in this hopeless fight of ours.",
+      "tr": "Son gözcüyü de bizim için hallettiğin için teşekkürler. O karada yaşayan balinayı nasıl bir annenin doğurduğunu bilmiyorum, ama kuleyi aldığımızda burada olmaması bizim şansımızdı. Bizi ekmeğe sürülen tereyağı gibi yere yayardı.\r\n\r\nAl, bir şey seç; bu umutsuz kavgamızda bize yardım ettiğin için."
+    },
+    {
+      "id": "LaniCasticusReward",
+      "topic": "Justicar Casticus",
+      "en": "Thank you. By killing Casticus, you've given us a fighting chance. \r\n\r\nAnd about his eyes... I'm sorry you had to do that, yet although Utula's solution might seem brutal, I've seen Karui men blinded with a hot poker simply for looking a fraction too long at an Oriathan lady. Yes, this is war... and just a little revenge too. \r\n\r\nTake something, a token of our thanks.",
+      "tr": "Teşekkür ederim. Casticus'u öldürerek bize bir şans verdin. \r\n\r\nGözlerine gelince... bunu yapmak zorunda kaldığın için üzgünüm, ama Utula'nın çözümü acımasız görünse de, Oriathlı bir hanımefendiye bir an fazla baktı diye kızgın demirle kör edilen Karui erkekleri gördüm. Evet, bu bir savaş... biraz da intikam. \r\n\r\nBir şey al, teşekkürümüzün nişanesi olarak."
+    },
+    {
+      "id": "LaniOnUprising",
+      "topic": "Uprising",
+      "en": "We'd been planning it for months. Spreading the word. Stealing weapons. Gathering support. Utula and his followers did most of the dirty work. I just carried a few messages here and there. Should've known I'd end up like this when the real fighting started.\r\n\r\nIn the darkest hour before dawn, that's when we broke our chains, and as many overseer necks as we could wrap our hands around. We took the panopticon as the sun rose over Theopolis, and that's as far as we got. When you're up against cold steel and colder hearts, there's only so far that anger will take you.",
+      "tr": "Aylardır planlıyorduk. Haberi yaydık. Silah çaldık. Destek topladık. Pis işlerin çoğunu Utula ve takipçileri yaptı. Ben sadece oraya buraya birkaç mesaj taşıdım. Asıl çatışma başlayınca bu hâle düşeceğimi bilmeliydim.\r\n\r\nŞafaktan önceki en karanlık saatte zincirlerimizi kırdık, elimize geçirebildiğimiz kadar gözcünün boynunu da. Güneş Theopolis'in üzerinde doğarken gözetleme kulesini aldık ve ancak o kadar ilerleyebildik. Soğuk çeliğe ve daha da soğuk kalplere karşı durduğunda öfke seni ancak bir yere kadar götürür."
+    },
+    {
+      "id": "LaniOnUtula",
+      "topic": "Utula",
+      "en": "Few of us can say that we've devoted our lives to anything greater than ourselves. Can you? \r\n\r\nI think Utula can. Since the day I met him, I've seen Utula do nothing that wasn't in the service of his people.\r\n\r\nHe's a smart one. He could have escaped. He could have sailed off to Ngamakanui and never looked back. Yet there he stands, our herald of freedom. I might die of this wound, yet I'd be giving but a fraction of what Utula has to honour the Karui Way.",
+      "tr": "Hayatını kendinden daha büyük bir şeye adadığını söyleyebilecek pek azımız var. Sen söyleyebilir misin? \r\n\r\nBence Utula söyleyebilir. Onunla tanıştığım günden beri Utula'nın halkının hizmetinde olmayan tek bir şey yaptığını görmedim.\r\n\r\nZeki biridir. Kaçabilirdi. Ngamakanui'ye yelken açıp ardına bakmadan gidebilirdi. Ama işte orada duruyor, özgürlüğümüzün habercisi. Bu yaradan ölebilirim, ama Karui Yolu'nu onurlandırmak için Utula'nın verdiğinin ancak küçük bir kısmını vermiş olurum."
+    },
+    {
+      "id": "LaniOnUtulaTraitor",
+      "topic": "Utula",
+      "en": "I can't yet begin to unpick the lies that Utula has told us, but this piece of truth I do have. Utula sensed that very moment when you struck your final blow, when you broke the Templar's power. He turned to me and told me this. \r\n\r\n\"Now our King comes to us. He'll be hungry, so very hungry. I shall prepare him a feast!\" \r\n\r\nThen he gathered his followers and left. \r\n\r\nWhere's he gone? Oriath Square. You won't need directions. Just follow the screams.",
+      "tr": "Utula'nın bize söylediği yalanları çözmeye daha başlayamadım bile, ama elimde şu kadarlık bir gerçek var. Son darbeyi vurduğun, Tapınakçıların gücünü kırdığın o anı Utula hissetti. Bana döndü ve şunu söyledi. \r\n\r\n\"Şimdi Kralımız bize geliyor. Aç olacak, hem de çok aç. Ona bir ziyafet hazırlayacağım!\" \r\n\r\nSonra takipçilerini toplayıp gitti. \r\n\r\nNereye mi gitti? Oriath Square'e. Yol tarifine ihtiyacın olmayacak. Çığlıkları takip et yeter."
+    },
+    {
+      "id": "LaniOnUtulaDead",
+      "topic": "Utula",
+      "en": "You've sent the traitor to meet his Ancestors, have you? That'll be an interesting conversation. I'm no <i>{hatungo}, but I can foresee Utula walking a long road of trial and suffering before he earns himself a place at the Ancestors' table. \r\n\r\nAnd just as Utula's journey continues, so does yours, right into the jaws of Kitava.\r\n\r\nI don't profess to understand the mind of a god, but I know the stories. Kitava is patient. He waited in the darkest pit of Hinekora's realm. He will bide his time while his hunger spreads like the plague it is, and when his tribe is replenished, a hundred times over, Kitava will rise one final time to finish the feast that he has started. Oriath is merely the appetiser. There's a whole world out there for Kitava to taste.\r\n\r\nYou've proved that you're a hero who can slay legends. Let's see if you can kill a god.",
+      "tr": "Haini Atalarıyla buluşmaya gönderdin demek? İlginç bir sohbet olacak. Ben <i>{hatungo} değilim, ama Utula'nın Ataların sofrasında bir yer kazanmadan önce uzun bir sınav ve acı yolunda yürüyeceğini görebiliyorum. \r\n\r\nVe Utula'nın yolculuğu sürdüğü gibi seninki de sürüyor, doğruca Kitava'nın çenesine.\r\n\r\nBir tanrının aklını anladığımı iddia etmiyorum, ama hikâyeleri bilirim. Kitava sabırlıdır. Hinekora'nın diyarının en karanlık çukurunda bekledi. Açlığı salgın gibi yayılırken zamanını kollayacak ve kabilesi yüz kat çoğaldığında başlattığı ziyafeti bitirmek için son bir kez yükselecek. Oriath yalnızca ordövr. Kitava'nın tadına bakacağı koca bir dünya var.\r\n\r\nEfsaneleri öldürebilen bir kahraman olduğunu kanıtladın. Bakalım bir tanrıyı öldürebilecek misin."
+    },
+    {
+      "id": "LaniOnVilenta",
+      "topic": "Vilenta",
+      "en": "I'd be dead right now if not for Vilenta. I just hope I live long enough to repay her. And how will I do that? By talking Utula out of his inclination to slice Vilenta's throat open. \r\n\r\nAs far as I'm concerned, our pasts are as broken as our chains.",
+      "tr": "Vilenta olmasaydı şu an ölmüştüm. Umarım ona borcumu ödeyecek kadar yaşarım. Peki nasıl ödeyeceğim? Utula'yı Vilenta'nın boğazını kesme hevesinden vazgeçirerek. \r\n\r\nBana kalırsa geçmişlerimiz de zincirlerimiz kadar kırık."
+    },
+    {
+      "id": "LaniOnBannon",
+      "topic": "Bannon",
+      "en": "Bannon is... unexpected. At least, he's not the sort of Templar that I'm used to dealing with. His ideas about Innocence almost make sense to me. The way he worships Innocence, and receives such power in return, it's like his devotion actually brings out the best in his god.\r\n\r\nBut how is that possible? A god is a god. They bless us and they punish us, not the other way around. Yet for Bannon, somehow it's... different.",
+      "tr": "Bannon... beklenmedik biri. En azından alışık olduğum türden bir Tapınakçı değil. Innocence hakkındaki fikirleri bana neredeyse mantıklı geliyor. Innocence'a tapma biçimi ve karşılığında aldığı güç... sanki adanmışlığı tanrısının içindeki en iyiyi ortaya çıkarıyor.\r\n\r\nAma bu nasıl mümkün olabilir? Tanrı tanrıdır. Bizi onlar kutsar, onlar cezalandırır, tersi değil. Ama Bannon için bir şekilde... farklı."
+    },
+    {
+      "id": "LaniOnOriathSquare",
+      "topic": "Oriath Square",
+      "en": "When I was a courier for my father's house, I'd cross Cathedral Square a hundred times in a day. On the fairest days that square would be filled to bursting with Oriath's high born, come to bask in the sun and each other's glowing nobility. It was a pretty sight, depending on where you stood.",
+      "tr": "Babamın evinin ulağıyken Cathedral Square'i günde yüz kez geçerdim. En güzel günlerde o meydan, güneşte ve birbirlerinin parıldayan soyluluğunda keyif çatmaya gelen Oriath'ın yüksek soylularıyla tıklım tıklım dolardı. Güzel bir manzaraydı, nerede durduğuna bağlı olarak."
+    },
+    {
+      "id": "LaniInnocenceReward",
+      "topic": "High Templar Avarius",
+      "en": "You deserve recognition for what you have done, you've freed us from Templar oppression. Yet I fear you may have defeated the lesser of two evils.\r\n\r\nStill... take something. You'll be needing it in the dark times to come.",
+      "tr": "Yaptıkların için takdiri hak ediyorsun, bizi Tapınakçı zulmünden kurtardın. Ama korkarım iki kötüden küçüğünü yenmiş olabilirsin.\r\n\r\nYine de... bir şey al. Önümüzdeki karanlık günlerde ihtiyacın olacak."
+    },
+    {
+      "id": "LaniOnKingsFeast",
+      "topic": "The King's Feast",
+      "en": "The King's Feast is an ancient ritual born of less enlightened times. Long before the Karui followed the Way, one tribe would conquer another and a feast would be prepared for the triumphant King. The main dishes of this feast were selected carefully, for the sweetness of their nature and the tenderness of their flesh.\r\n\r\nYou see, when the conquered fills the belly of the conqueror, two tribes become one.\r\n\r\nAnd that's what's happening out there in Theopolis, right now. The Tribe of Kitava is feeding upon the Tribe of Oriath, and the feast won't end until two tribes become one.",
+      "tr": "Kral'ın Ziyafeti, daha az aydınlanmış zamanlardan kalma kadim bir ritüeldir. Karuiler Yol'u izlemeden çok önce bir kabile diğerini fetheder ve muzaffer Kral için bir ziyafet hazırlanırdı. Bu ziyafetin ana yemekleri, tabiatlarının tatlılığı ve etlerinin yumuşaklığı için özenle seçilirdi.\r\n\r\nGörüyorsun, fethedilen fatihin karnını doyurduğunda iki kabile bir olur.\r\n\r\nVe şu an dışarıda, Theopolis'te olan da bu. Kitava Kabilesi, Oriath Kabilesi'ni yiyor ve iki kabile bir olana dek ziyafet bitmeyecek."
+    },
+    {
+      "id": "LaniOnCultOfKitava",
+      "topic": "Cult of Kitava",
+      "en": "Remember what Utula said about Kitava? \r\n\r\n\"He is the Tormented One, destined to rise up from the darkness... And we, his children, rise with him.\"\r\n\r\nIt was there all along, in eyes too bright and smiles too wide. Cunning concealed by kindness. Conquest wearing the mask of Freedom. I didn't see it because I was looking for something else. Hope.\r\n\r\nThe Cult only wanted what it's always wanted. To be born again in their father's image. They are Kitava's children, the first of his tribe. Unless you do something about it, they won't be the last.",
+      "tr": "Utula'nın Kitava hakkında ne dediğini hatırlıyor musun? \r\n\r\n\"O, karanlıktan yükselmeye yazgılı İşkence Gören'dir... Ve biz, onun çocukları, onunla birlikte yükseliriz.\"\r\n\r\nBaştan beri oradaydı, fazla parlak gözlerde ve fazla geniş gülümsemelerde. İyilikle örtülmüş kurnazlık. Özgürlük maskesi takmış fetih. Göremedim, çünkü başka bir şey arıyordum. Umut.\r\n\r\nTarikat yalnızca hep istediği şeyi istiyordu. Babalarının suretinde yeniden doğmayı. Onlar Kitava'nın çocukları, kabilesinin ilkleri. Bir şey yapmazsan sonuncuları olmayacaklar."
+    },
+    {
+      "id": "LaniTormentQuest",
+      "topic": "Kitava's Torments",
+      "en": "Once Kitava has gobbled up every scrap of Oriathan flesh, sucked every Oriathan bone dry of marrow, he'll turn his endless hunger to Ngamakanui and the whole Karui Archipelago.\r\n\r\nAs you know, the Karui will fight, and they'll fight hard, but they're going to need all the help they can get. And I know of three treasures that might just make the difference.\r\n\r\nThey were taken when the Templar raided Ngamakanui. A whip woven of Hinekora's hair. A tooth that Tukohama ripped from his own mouth. A fish hook that was once the jawbone of Valako. Together they're known as 'Kitava's Torments' and lie within the Reliquary that borders Oriath Square. I saw them with my own eyes when delivering messages to the scholars there.\r\n\r\nPlease, go to the Reliquary and claim those treasures before Kitava's children do.",
+      "tr": "Kitava, Oriathlıların etinin son lokmasını da yiyip her Oriathlı kemiğin iliğini emdikten sonra bitmek bilmeyen açlığını Ngamakanui'ye ve bütün Karui Takımadaları'na çevirecek.\r\n\r\nBildiğin gibi Karuiler savaşacak, hem de sıkı savaşacak, ama alabilecekleri her yardıma ihtiyaçları olacak. Ve farkı yaratabilecek üç hazine biliyorum.\r\n\r\nTapınakçılar Ngamakanui'ye baskın yaptığında alındılar. Hinekora'nın saçından örülmüş bir kırbaç. Tukohama'nın kendi ağzından söktüğü bir diş. Bir zamanlar Valako'nun çene kemiği olan bir olta iğnesi. Hepsine birden 'Kitava'nın İşkenceleri' denir ve Oriath Square'e komşu olan Reliquary'de dururlar. Oradaki bilginlere mesaj götürürken onları kendi gözlerimle gördüm.\r\n\r\nLütfen, Reliquary'ye git ve o hazineleri Kitava'nın çocuklarından önce al."
+    },
+    {
+      "id": "LaniTormentReward",
+      "topic": "Kitava's Torments",
+      "en": "Not all slaves believed Utula's lies. Some I know have managed to steal a ship and are soon to set sail for Ngamakanui. Hopefully, with these treasures onboard, Valako will bless their voyage and breathe deeply into their sails.\r\n\r\nNo, I'm not going with them. I helped bring this curse down upon Oriath so I'll help save what little there is left to save. \r\n\r\nHere, take something, in thanks for your part in preserving the Karui Way.",
+      "tr": "Bütün köleler Utula'nın yalanlarına inanmadı. Tanıdığım bazıları bir gemi çalmayı başardı ve yakında Ngamakanui'ye yelken açacaklar. Umarım bu hazineler gemideyken Valako yolculuklarını kutsar ve yelkenlerine derin derin üfler.\r\n\r\nHayır, onlarla gitmiyorum. Bu lanetin Oriath'a çökmesine yardım ettim, o yüzden kurtarılacak ne kaldıysa onu kurtarmaya yardım edeceğim. \r\n\r\nAl, bir şey seç; Karui Yolu'nu korumadaki payın için teşekkür olarak."
+    },
+    {
+      "id": "LaniOnKitava",
+      "topic": "Kitava",
+      "en": "You're still alive. So is Kitava. What more do you need to know?\r\n\r\nYou'll find a way, I believe it.",
+      "tr": "Hâlâ hayattasın. Kitava da öyle. Başka ne bilmen gerek?\r\n\r\nBir yolunu bulacaksın, buna inanıyorum."
+    }
+  ]
+}

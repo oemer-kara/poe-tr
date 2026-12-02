@@ -1,0 +1,24 @@
+{
+  "npc": "Avarius",
+  "act": 5,
+  "dialogues": [
+    {
+      "id": "AvariusIntro",
+      "topic": "Boss fight",
+      "en": "The world must be cleansed of impurity.",
+      "tr": "Dünya kirden arındırılmalı."
+    },
+    {
+      "id": "AvariusTransition",
+      "topic": "Boss fight",
+      "en": "I am order, I am the new and the eternal. I am Innocence.",
+      "tr": "Ben düzenim, ben yeni ve ebedi olanım. Ben Innocence'ım."
+    },
+    {
+      "id": "AvariusDeath",
+      "topic": "Boss fight",
+      "en": "I am... no more...",
+      "tr": "Ben... artık yokum..."
+    }
+  ]
+}

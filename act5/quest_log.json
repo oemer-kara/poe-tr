@@ -1,0 +1,475 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Quest Complete - You have reached the rebel encampment at Overseer's Tower. Lani has rewarded you.",
+      "tr": "Görev Tamamlandı - Overseer's Tower'daki isyancı kampına ulaştın. Lani seni ödüllendirdi."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Quest Complete - You have reached the rebel encampment at Overseer's Tower. Talk to Lani for your reward.",
+      "tr": "Görev Tamamlandı - Overseer's Tower'daki isyancı kampına ulaştın. Ödülün için Lani ile konuş."
+    },
+    {
+      "context": "Return to Oriath (map pin)",
+      "en": "Talk to Lani for your reward",
+      "tr": "Ödülün için Lani ile konuş"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Quest Complete - You have reached the rebel encampment at Overseer's Tower. Talk to Lani for a reward.",
+      "tr": "Görev Tamamlandı - Overseer's Tower'daki isyancı kampına ulaştın. Ödül için Lani ile konuş."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Talk to Lani for a reward",
+      "tr": "Ödül için Lani ile konuş"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "You have killed Overseer Krow and can now access the safety of Overseer's Tower.",
+      "tr": "Gözcü Krow'u öldürdün, artık Overseer's Tower'ın güvenli bölgesine girebilirsin."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Enter Overseer's Tower",
+      "tr": "Overseer's Tower'a gir"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "You have almost reached safety, but Overseer Krow blocks the way. Kill him to access Overseer's Tower.",
+      "tr": "Güvenli bölgeye neredeyse ulaştın, ama Gözcü Krow yolu kesiyor. Overseer's Tower'a girmek için onu öldür."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Kill Overseer Krow",
+      "tr": "Gözcü Krow'u öldür"
+    },
+    {
+      "context": "Return to Oriath (map pin)",
+      "en": "Kill Overseer Krow to access town",
+      "tr": "Kasabaya girmek için Gözcü Krow'u öldür"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "You have discovered Overseer's Tower, a place of relative safety in the Slave Pens. Find a way to reach it.",
+      "tr": "Slave Pens'te görece güvenli bir yer olan Overseer's Tower'ı keşfettin. Oraya ulaşmanın bir yolunu bul."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Reach Overseer's Tower",
+      "tr": "Overseer's Tower'a ulaş"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "You have successfully reached Oriath, but are trapped in the Slave Pens. Find a way to escape.",
+      "tr": "Oriath'a başarıyla ulaştın, ama Slave Pens'te kapana kısıldın. Kaçmanın bir yolunu bul."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Escape the Slave Pens",
+      "tr": "Slave Pens'ten kaç"
+    },
+    {
+      "context": "The Key to Freedom",
+      "en": "Quest Complete - You have killed Justicar Casticus. Lani has rewarded you.",
+      "tr": "Görev Tamamlandı - Justicar Casticus'u öldürdün. Lani seni ödüllendirdi."
+    },
+    {
+      "context": "The Key to Freedom",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "The Key to Freedom",
+      "en": "Quest Complete - You have killed Justicar Casticus. Talk to Lani for your reward.",
+      "tr": "Görev Tamamlandı - Justicar Casticus'u öldürdün. Ödülün için Lani ile konuş."
+    },
+    {
+      "context": "The Key to Freedom",
+      "en": "You have killed Justicar Casticus. Talk to Lani for your reward.",
+      "tr": "Justicar Casticus'u öldürdün. Ödülün için Lani ile konuş."
+    },
+    {
+      "context": "The Key to Freedom",
+      "en": "You have found Justicar Casticus. Kill him to help the slave rebellion.",
+      "tr": "Justicar Casticus'u buldun. Köle isyanına yardım etmek için onu öldür."
+    },
+    {
+      "context": "The Key to Freedom",
+      "en": "Kill Justicar Casticus",
+      "tr": "Justicar Casticus'u öldür"
+    },
+    {
+      "context": "The Key to Freedom",
+      "en": "You have been asked to help the rebellion and kill Justicar Casticus. He should be located somewhere in the Control Blocks.",
+      "tr": "Senden isyana yardım edip Justicar Casticus'u öldürmen istendi. Control Blocks'ta bir yerde olmalı."
+    },
+    {
+      "context": "The Key to Freedom (map pin)",
+      "en": "Travel to the Control Blocks\nKill Justicar Casticus",
+      "tr": "Control Blocks'a git\nJusticar Casticus'u öldür"
+    },
+    {
+      "context": "In Service to Science",
+      "en": "Quest Complete - You have returned Vilenta's Miasmeter and she has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Vilenta'nın Miasmeter'ını geri getirdin ve seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "In Service to Science",
+      "en": "Quest Complete - You have returned Vilenta's Miasmeter and she has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Vilenta'nın Miasmeter'ını geri getirdin ve seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "In Service to Science",
+      "en": "You have returned Vilenta's Miasmeter. Talk to her for your reward.",
+      "tr": "Vilenta'nın Miasmeter'ını geri getirdin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "In Service to Science (map pin)",
+      "en": "Talk to Vilenta for your reward",
+      "tr": "Ödülün için Vilenta ile konuş"
+    },
+    {
+      "context": "In Service to Science",
+      "en": "You have found Vilenta's Miasmeter. Return it to her.",
+      "tr": "Vilenta'nın Miasmeter'ını buldun. Ona geri götür."
+    },
+    {
+      "context": "In Service to Science",
+      "en": "Return the Miasmeter to Vilenta",
+      "tr": "Miasmeter'ı Vilenta'ya geri götür"
+    },
+    {
+      "context": "In Service to Science",
+      "en": "Vilenta has asked you to find and return her Miasmeter that she left behind in her lab in the Control Blocks.",
+      "tr": "Vilenta, Control Blocks'taki laboratuvarında bıraktığı Miasmeter'ı bulup geri getirmeni istedi."
+    },
+    {
+      "context": "In Service to Science (map pin)",
+      "en": "Find Vilenta's Miasmeter",
+      "tr": "Vilenta'nın Miasmeter'ını bul"
+    },
+    {
+      "context": "In Service to Science (map pin)",
+      "en": "Travel to the Control Blocks\nFind Vilenta's Miasmeter",
+      "tr": "Control Blocks'a git\nVilenta'nın Miasmeter'ını bul"
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Quest Complete - You have slain High Templar Avarius, the source of the Templar's power. Lani has rewarded you.",
+      "tr": "Görev Tamamlandı - Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürdün. Lani seni ödüllendirdi."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Quest Complete - You have slain High Templar Avarius, the source of the Templar's power. Talk to Lani for your reward.",
+      "tr": "Görev Tamamlandı - Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürdün. Ödülün için Lani ile konuş."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You have slain High Templar Avarius, the source of the Templar's power. Talk to Lani for your reward.",
+      "tr": "Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürdün. Ödülün için Lani ile konuş."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You have slain High Templar Avarius, the source of the Templar's power, and a mysterious shadowy figure named Sin has appeared. Talk to him to find out more.",
+      "tr": "Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürdün ve Sin adında gizemli, gölgemsi bir figür belirdi. Daha fazlasını öğrenmek için onunla konuş."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Talk to Sin",
+      "tr": "Sin ile konuş"
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You have been asked to slay High Templar Avarius, the source of the Templar's power, in the Chamber of Innocence.",
+      "tr": "Senden Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u Chamber of Innocence'ta öldürmen istendi."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Kill High Templar Avarius",
+      "tr": "Yüce Tapınakçı Avarius'u öldür"
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You have been asked to slay High Templar Avarius, the source of the Templar's power, who is somewhere in the Chamber of Innocence.",
+      "tr": "Senden Chamber of Innocence'ta bir yerde olan, Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürmen istendi."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Find High Templar Avarius and kill him",
+      "tr": "Yüce Tapınakçı Avarius'u bul ve öldür"
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You have been asked to slay High Templar Avarius, the source of the Templar's power, who is somewhere within the Templar Courts.",
+      "tr": "Senden Templar Courts'ta bir yerde olan, Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürmen istendi."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You can now use Justicar Casticus' Eyes of Zeal to gain access to the Templar Courts and from there, slay High Templar Avarius, the source of the Templar's power.",
+      "tr": "Artık Justicar Casticus'un Eyes of Zeal'ını kullanarak Templar Courts'a girebilir ve oradan Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürebilirsin."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Enter the Templar Courts",
+      "tr": "Templar Courts'a gir"
+    },
+    {
+      "context": "Death to Purity (map pin)",
+      "en": "Use the Eyes of Zeal to access the Templar Courts\nFind High Templar Avarius and kill him",
+      "tr": "Templar Courts'a girmek için Eyes of Zeal'ı kullan\nYüce Tapınakçı Avarius'u bul ve öldür"
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You have killed Justicar Casticus. Take his Eyes of Zeal to gain access to the Templar Courts and from there, slay High Templar Avarius, the source of the Templar's power.",
+      "tr": "Justicar Casticus'u öldürdün. Templar Courts'a girmek için Eyes of Zeal'ını al ve oradan Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldür."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Take the Eyes of Zeal",
+      "tr": "Eyes of Zeal'ı al"
+    },
+    {
+      "context": "Death to Purity",
+      "en": "You have been asked to slay High Templar Avarius, the source of the Templar's power, but first you must find a way to gain access to the Templar Courts.",
+      "tr": "Senden Tapınakçıların gücünün kaynağı Yüce Tapınakçı Avarius'u öldürmen istendi, ama önce Templar Courts'a girmenin bir yolunu bulmalısın."
+    },
+    {
+      "context": "Death to Purity",
+      "en": "Gain access to the Templar Courts",
+      "tr": "Templar Courts'a girmenin yolunu bul"
+    },
+    {
+      "context": "The King's Feast",
+      "en": "You have killed Utula, but failed to prevent him from completing the ritual. Bannon has rewarded you.",
+      "tr": "Utula'yı öldürdün, ama ritüeli tamamlamasını engelleyemedin. Bannon seni ödüllendirdi."
+    },
+    {
+      "context": "The King's Feast",
+      "en": "You have killed Utula, but failed to prevent him from completing the ritual. Talk to Bannon for your reward.",
+      "tr": "Utula'yı öldürdün, ama ritüeli tamamlamasını engelleyemedin. Ödülün için Bannon ile konuş."
+    },
+    {
+      "context": "The King's Feast (map pin)",
+      "en": "Talk to Bannon for your reward",
+      "tr": "Ödülün için Bannon ile konuş"
+    },
+    {
+      "context": "The King's Feast (map pin)",
+      "en": "Talk to Bannon in town for your reward",
+      "tr": "Ödülün için kasabada Bannon ile konuş"
+    },
+    {
+      "context": "The King's Feast",
+      "en": "You have killed Utula, but failed to prevent him from completing the ritual. Talk to Bannon in the Chamber of Innocence.",
+      "tr": "Utula'yı öldürdün, ama ritüeli tamamlamasını engelleyemedin. Chamber of Innocence'ta Bannon ile konuş."
+    },
+    {
+      "context": "The King's Feast",
+      "en": "Talk to Bannon",
+      "tr": "Bannon ile konuş"
+    },
+    {
+      "context": "The King's Feast (map pin)",
+      "en": "Talk to Bannon in the Chamber of Innocence",
+      "tr": "Chamber of Innocence'ta Bannon ile konuş"
+    },
+    {
+      "context": "The King's Feast",
+      "en": "Utula has used the fall of Innocence to summon Kitava, the Ravenous God. Kill Utula to prevent him from completing the King's Feast ritual.",
+      "tr": "Utula, Innocence'ın düşüşünü Doymak Bilmeyen Tanrı Kitava'yı çağırmak için kullandı. Kral'ın Ziyafeti ritüelini tamamlamasını engellemek için Utula'yı öldür."
+    },
+    {
+      "context": "The King's Feast",
+      "en": "Kill Utula",
+      "tr": "Utula'yı öldür"
+    },
+    {
+      "context": "The King's Feast (map pin)",
+      "en": "Travel to the Ruined Square\nKill Utula",
+      "tr": "Ruined Square'e git\nUtula'yı öldür"
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Quest Failed - Kitava has destroyed the Sign of Purity and can no longer be defeated.",
+      "tr": "Görev Başarısız - Kitava, Sign of Purity'yi yok etti ve artık yenilemez."
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kitava has destroyed the Sign of Purity and can no longer be defeated. Take the ship back to Wraeclast to begin Part II.",
+      "tr": "Kitava, Sign of Purity'yi yok etti ve artık yenilemez. Part II'ye başlamak için gemiyle Wraeclast'a geri dön."
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Return to Wraeclast",
+      "tr": "Wraeclast'a dön"
+    },
+    {
+      "context": "The Ravenous God (map pin)",
+      "en": "Take the ship back to Wraeclast",
+      "tr": "Gemiyle Wraeclast'a geri dön"
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kitava has destroyed the Sign of Purity and can no longer be defeated. Talk to Sin about what to do next.",
+      "tr": "Kitava, Sign of Purity'yi yok etti ve artık yenilemez. Bundan sonra ne yapacağın konusunda Sin ile konuş."
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kitava has awakened and is destroying Oriath. Use the Sign of Purity to defeat Kitava.",
+      "tr": "Kitava uyandı ve Oriath'ı yok ediyor. Kitava'yı yenmek için Sign of Purity'yi kullan."
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kill Kitava",
+      "tr": "Kitava'yı öldür"
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kitava has awakened and is destroying Oriath. Take the Sign of Purity to the Cathedral Rooftop and use it to defeat Kitava.",
+      "tr": "Kitava uyandı ve Oriath'ı yok ediyor. Sign of Purity'yi Cathedral Rooftop'a götür ve Kitava'yı yenmek için kullan."
+    },
+    {
+      "context": "The Ravenous God (map pin)",
+      "en": "Use the Sign of Purity to defeat Kitava",
+      "tr": "Kitava'yı yenmek için Sign of Purity'yi kullan"
+    },
+    {
+      "context": "The Ravenous God (map pin)",
+      "en": "Access the Cathedral Rooftop from the Ruined Square\nUse the Sign of Purity to defeat Kitava",
+      "tr": "Cathedral Rooftop'a Ruined Square'den çık\nKitava'yı yenmek için Sign of Purity'yi kullan"
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kitava has awakened and is destroying Oriath. Find the Sign of Purity in the Ossuary and use it to defeat him.",
+      "tr": "Kitava uyandı ve Oriath'ı yok ediyor. Sign of Purity'yi Ossuary'de bul ve onu yenmek için kullan."
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Find the Sign of Purity",
+      "tr": "Sign of Purity'yi bul"
+    },
+    {
+      "context": "The Ravenous God (map pin)",
+      "en": "Search the Ossuary for the Sign of Purity",
+      "tr": "Sign of Purity için Ossuary'yi ara"
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kitava has awakened and is destroying Oriath. Search the ruined Oriath Square for the entrance to the Ossuary. Once inside, find the Sign of Purity and use it to defeat Kitava.",
+      "tr": "Kitava uyandı ve Oriath'ı yok ediyor. Yıkılmış Oriath Square'de Ossuary'nin girişini ara. İçeri girince Sign of Purity'yi bul ve Kitava'yı yenmek için kullan."
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Find the entrance to the Ossuary",
+      "tr": "Ossuary'nin girişini bul"
+    },
+    {
+      "context": "The Ravenous God (map pin)",
+      "en": "Find the entrance to the Ossuary\nSearch the Ossuary for the Sign of Purity",
+      "tr": "Ossuary'nin girişini bul\nSign of Purity için Ossuary'yi ara"
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Kitava has awakened and is destroying Oriath. Travel back through the Templar Courts to Oriath Square, and find the entrance to the Ossuary. Once inside, find the Sign of Purity and use it to defeat Kitava.",
+      "tr": "Kitava uyandı ve Oriath'ı yok ediyor. Templar Courts'tan geçerek Oriath Square'e geri dön ve Ossuary'nin girişini bul. İçeri girince Sign of Purity'yi bul ve Kitava'yı yenmek için kullan."
+    },
+    {
+      "context": "The Ravenous God (map pin)",
+      "en": "Travel back through the Torched Courts\nFind the Ossuary\nSearch the Ossuary for the Sign of Purity",
+      "tr": "Torched Courts'tan geçerek geri dön\nOssuary'yi bul\nSign of Purity için Ossuary'yi ara"
+    },
+    {
+      "context": "The Ravenous God",
+      "en": "Travel back through the Templar Courts",
+      "tr": "Templar Courts'tan geçerek geri dön"
+    },
+    {
+      "context": "The Ravenous God (map pin)",
+      "en": "Travel back through the Templar Courts\nFind the Ossuary\nSearch the Ossuary for the Sign of Purity",
+      "tr": "Templar Courts'tan geçerek geri dön\nOssuary'yi bul\nSign of Purity için Ossuary'yi ara"
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Quest Complete - You have delivered Kitava's Torments to Lani and she has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Kitava'nın İşkencelerini Lani'ye teslim ettin ve seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Quest Complete - You have delivered Kitava's Torments to Lani and she has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Kitava'nın İşkencelerini Lani'ye teslim ettin ve seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Quest Complete - You have delivered Kitava's Torments to Lani. Talk to her for a reward.",
+      "tr": "Görev Tamamlandı - Kitava'nın İşkencelerini Lani'ye teslim ettin. Ödül için onunla konuş."
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "You have found all three of Kitava's Torments, now deliver them to Lani.",
+      "tr": "Kitava'nın İşkencelerinin üçünü de buldun, şimdi onları Lani'ye teslim et."
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Deliver Kitava's Torments to Lani",
+      "tr": "Kitava'nın İşkencelerini Lani'ye teslim et"
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "You have found two of Kitava's Torments. Find the last one then deliver them to Lani.",
+      "tr": "Kitava'nın İşkencelerinden ikisini buldun. Sonuncusunu bul, sonra hepsini Lani'ye teslim et."
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Find the last of Kitava's Torments",
+      "tr": "Kitava'nın İşkencelerinin sonuncusunu bul"
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "You have found one of Kitava's Torments. Find the other two then deliver them to Lani.",
+      "tr": "Kitava'nın İşkencelerinden birini buldun. Diğer ikisini bul, sonra hepsini Lani'ye teslim et."
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Find the rest of Kitava's Torments",
+      "tr": "Kitava'nın İşkencelerinin geri kalanını bul"
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Lani has asked you to find Kitava's Torments, three mystical Karui artefacts that are being stored in the Reliquary.",
+      "tr": "Lani senden Reliquary'de saklanan üç gizemli Karui eseri olan Kitava'nın İşkencelerini bulmanı istedi."
+    },
+    {
+      "context": "Kitava's Torments",
+      "en": "Find Kitava's Torments",
+      "tr": "Kitava'nın İşkencelerini bul"
+    },
+    {
+      "context": "Kitava's Torments (map pin)",
+      "en": "Travel to the Reliquary\nFind Kitava's Torments",
+      "tr": "Reliquary'ye git\nKitava'nın İşkencelerini bul"
+    }
+  ]
+}

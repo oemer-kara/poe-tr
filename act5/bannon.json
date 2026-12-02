@@ -1,0 +1,78 @@
+{
+  "npc": "Bannon",
+  "act": 5,
+  "dialogues": [
+    {
+      "id": "BannonIntro",
+      "topic": "Boss fight",
+      "en": "What in damnation have you done?!",
+      "tr": "Lanet olsun, sen ne yaptın?!"
+    },
+    {
+      "id": "BannonRescued",
+      "topic": "Rescue",
+      "en": "You've destroyed Him and yet... I hear the voice of Innocence, begging for our forgiveness, asking for our help... you and I. I heard Him the moment the High Templar fell, whispering inside my damned skull, His heart beating within my chest.\r\n\r\nInnocence protects us now, holds fast the door against the murderous tide that rushes to meet us. He wants you to pass through that door, to bring order to the chaos beyond.\r\n\r\nI don't understand any of this. Moments ago I was just a soldier obeying his High Templar. Bannon the Nobody. Now... my god lays inside my head, telling me to let you through that door and to make my way to... Overseer's Tower, if it still stands.\r\n\r\nIt does? Alright. I don't know what's waiting for you out there, but should you survive it, I'll see you at Overseer's Tower.",
+      "tr": "O'nu yok ettin, ama yine de... Innocence'ın sesini duyuyorum, bizden af diliyor, yardım istiyor... senden ve benden. Yüce Tapınakçı düştüğü an O'nu duydum; lanet kafatasımın içinde fısıldıyordu, kalbi göğsümde atıyordu.\r\n\r\nArtık Innocence bizi koruyor, bize doğru akan katil sele karşı kapıyı sımsıkı tutuyor. O kapıdan geçmeni, ötesindeki kaosa düzen getirmeni istiyor.\r\n\r\nBunların hiçbirini anlamıyorum. Birkaç dakika önce Yüce Tapınakçısına itaat eden sıradan bir askerdim. Hiç Kimse Bannon. Şimdi... tanrım kafamın içinde yatıyor ve bana seni o kapıdan geçirmemi, sonra da... hâlâ ayaktaysa Overseer's Tower'a gitmemi söylüyor.\r\n\r\nAyakta mı? Peki. Dışarıda seni neyin beklediğini bilmiyorum, ama sağ çıkarsan Overseer's Tower'da görüşürüz."
+    },
+    {
+      "id": "BannonIntroduction",
+      "topic": "Introduction",
+      "en": "We're glad you made it. No, damn it all, that's just too strange to abide. I'm glad you made it, and Innocence tells me I need to keep helping you. So that's what I'm going to do.\r\n\r\nI know my way around weapons and armour, and all things Templar if you should want for further enlightenment on that subject. As for Innocence... I don't know. Sometimes he makes sense, other times... he's a shattered god, but he'll heal. I'll make sure of that.",
+      "tr": "Başardığına sevindik. Hayır, lanet olsun, bu katlanılamayacak kadar tuhaf. Başardığına sevindim ve Innocence sana yardım etmeye devam etmem gerektiğini söylüyor. Ben de bunu yapacağım.\r\n\r\nSilahtan zırhtan anlarım, Tapınakçılarla ilgili her şeyden de; o konuda aydınlanmak istersen. Innocence'a gelince... bilmiyorum. Bazen mantıklı konuşuyor, bazen de... paramparça bir tanrı, ama iyileşecek. Bunu ben sağlayacağım."
+    },
+    {
+      "id": "BannonOnProtection",
+      "topic": "Overseer's Tower",
+      "en": "I'm having a little trouble explaining it myself. I've never been the most devout of men, especially for a Templar. More of a soldier than a believer. But now? Innocence himself rests within me. His voice is weak, barely a whisper, yet still he has the power to keep us safe from Kitava's hunger... at least for now.\r\n\r\nFor my part, I'm simply grateful. Grateful that I have a god watching my back, and grateful that He's given me the power to watch others in return.",
+      "tr": "Bunu kendime açıklamakta bile biraz zorlanıyorum. Hiçbir zaman en dindar adam olmadım, hele bir Tapınakçı olarak. İnanandan çok askerdim. Ama şimdi? Bizzat Innocence içimde yatıyor. Sesi zayıf, ancak bir fısıltı kadar; yine de bizi Kitava'nın açlığından koruyacak gücü var... en azından şimdilik.\r\n\r\nBen sadece minnettarım. Arkamı kollayan bir tanrım olduğu için minnettarım; karşılığında başkalarını kollayabileyim diye bana güç verdiği için de."
+    },
+    {
+      "id": "BannonOnInnocence",
+      "topic": "Innocence",
+      "en": "For a long time now, I thought my God's intentions were being twisted by his supposed servants. Did I speak up? No. The pyre would have been my only answer. I did what I was told and drew the lines of morality where I could.\r\n\r\nNow I understand the truth. It wasn't Innocence's intention being twisted. It was Innocence himself, perverted by the selfish convictions of the men and women who worshipped Him. \r\n\r\nA god answers to the believer as the believer answers to their god.",
+      "tr": "Uzun zamandır Tanrımın niyetlerinin sözde hizmetkârları tarafından çarpıtıldığını düşünüyordum. Sesimi çıkardım mı? Hayır. Karşılığında alacağım tek cevap yakılmak olurdu. Bana söyleneni yaptım ve ahlakın sınırlarını çizebildiğim yerde çizdim.\r\n\r\nArtık gerçeği anlıyorum. Çarpıtılan Innocence'ın niyeti değildi. Bizzat Innocence'tı; O'na tapan erkeklerin ve kadınların bencil inançlarıyla yozlaştırılmıştı. \r\n\r\nİnanan tanrısına nasıl hesap veriyorsa tanrı da inanana öyle hesap verir."
+    },
+    {
+      "id": "BannonOnSignOfPurity",
+      "topic": "The Sign of Purity",
+      "en": "The Sign of Purity? Let's see... a staff, bathed in innocent blood. No, sorry, bathed in the blood of Innocence. Yes, Innocence gave a part of his divine self to the thing and gifted it to the Templar. \r\n\r\nNow that I recall, I read a tome about it when I was a cadet. Bloody long time ago. I skipped most of the boring pages, so only remember the bit where High Templar Maxarius 'smote with flame the army of the faithless with one ray of its hallowing light'. The book's words, not mine.\r\n\r\nOutside of my humble flesh, the Sign of Purity's about all that's left of Innocence.",
+      "tr": "Sign of Purity mi? Bir bakalım... masum kanla yıkanmış bir asa. Hayır, pardon, Innocence'ın kanıyla yıkanmış. Evet, Innocence ilahi benliğinin bir parçasını ona verip Tapınakçılara armağan etti. \r\n\r\nŞimdi hatırladım, kadetken onunla ilgili bir cilt okumuştum. Lanet olası uzun zaman önce. Sıkıcı sayfaların çoğunu atladım, o yüzden yalnızca Yüce Tapınakçı Maxarius'un 'kutsayan ışığının tek bir huzmesiyle imansızların ordusunu alevle çarptığı' kısmı aklımda. Kitabın sözleri, benim değil.\r\n\r\nBenim mütevazı etim dışında Innocence'tan geriye kalan neredeyse tek şey Sign of Purity."
+    },
+    {
+      "id": "BannonOnOssuary",
+      "topic": "The Ossuary",
+      "en": "Devotion should be honoured, I suppose. For centuries now, the Templar have boiled the flesh and skin from the devout and presented the polished remains for public appreciation in the Ossuary.\r\n\r\nPersonally, I think it's one of the better ways to remember those who have gone before us. To touch the bones is to remember neither the legend, the legacy, nor the lies. It reminds you that those bones belonged to a man or woman who was just like any other man or woman.",
+      "tr": "Adanmışlık onurlandırılmalı sanırım. Yüzyıllardır Tapınakçılar dindarların etini ve derisini kaynatıp ayıklıyor, cilalanmış kalıntılarını halkın takdirine Ossuary'de sunuyor.\r\n\r\nBence bizden önce gidenleri anmanın en iyi yollarından biri. Kemiklere dokunan ne efsaneyi hatırlar ne mirası ne de yalanları. Sana o kemiklerin de herkes gibi bir erkeğe ya da kadına ait olduğunu hatırlatır."
+    },
+    {
+      "id": "BannonOnLani",
+      "topic": "Lani",
+      "en": "I'd be lying if I said my hands were clean of slavery's blood. I was a soldier. I went where Dominus ordered me to go. I sailed with the expedition to Ngamakanui, killed Karui warriors and rounded up Karui captives like every other bastard in a Templar uniform.\r\n\r\nSo I don't blame Lani for wanting to take back her freedom. And I don't blame her for believing Utula's lies either. I certainly swallowed enough of Dominus' falsities to sicken my soul.\r\n\r\nIt's what we do now that matters. I can see that Lani's heart is in the right place, and for once in my damned life, so is mine.",
+      "tr": "Ellerimin köleliğin kanından temiz olduğunu söylesem yalan olur. Askerdim. Dominus nereye emrettiyse oraya gittim. Ngamakanui seferine katıldım, Karui savaşçıları öldürdüm ve Tapınakçı üniforması giyen diğer bütün piçler gibi Karui esirler topladım.\r\n\r\nO yüzden Lani'yi özgürlüğünü geri almak istediği için suçlamıyorum. Utula'nın yalanlarına inandığı için de suçlamıyorum. Ben de ruhumu hasta edecek kadar Dominus yalanı yuttum.\r\n\r\nÖnemli olan şimdi ne yaptığımız. Lani'nin kalbinin doğru yerde olduğunu görebiliyorum ve lanet hayatımda bir kez olsun benimki de öyle."
+    },
+    {
+      "id": "BannonOnVilenta",
+      "topic": "Vilenta",
+      "en": "To be perfectly honest with you, I don't trust her. Yeah, I've got my reasons. Piety kept her work pretty quiet but her results were brutally clear. The people she took, the people she... changed. Slaves mostly, and a few 'enemies of God'. Enemies of bloody Dominus more like it. I don't go in for black and white definitions of good and evil, but with Piety and her ilk, I make an exception.\r\n\r\nWhatever's lurking inside Vilenta, it ain't 'good', not by a long shot.",
+      "tr": "Sana açık konuşayım, ona güvenmiyorum. Evet, sebeplerim var. Piety çalışmalarını epey gizli tutardı ama sonuçları acımasızca açıktı. Götürdüğü insanlar, onun... değiştirdiği insanlar. Çoğu köle, birkaç da 'Tanrı düşmanı'. Daha çok lanet Dominus'un düşmanları. İyi ve kötünün siyah beyaz tanımlarına pek inanmam, ama Piety ve onun gibiler için bir istisna yaparım.\r\n\r\nVilenta'nın içinde ne pusuya yatmışsa 'iyi' değil, hem de hiç değil."
+    },
+    {
+      "id": "BannonUtulaQuest",
+      "topic": "Utula",
+      "en": "Lani's told me a little about Utula and his cult of Kitava. Enough to know what Utula's got planned. Bring about the fall of one god so he can raise up one of his own. And this Kitava, from what fragments I can piece together from Innocence... he's not of the benevolent kind.\r\n\r\nPlease, find Utula and stop him. I'm not saying this because I want to put Innocence back on his divine throne. I'm saying this because Oriath is my home. It's made some mistakes but it doesn't deserve the fate that Utula has in mind.",
+      "tr": "Lani bana Utula'dan ve onun Kitava tarikatından biraz bahsetti. Utula'nın ne planladığını anlamama yetecek kadar. Bir tanrıyı düşürüp yerine kendi tanrısını çıkarmak. Ve bu Kitava, Innocence'tan toparlayabildiğim kırıntılara bakılırsa... iyiliksever türden değil.\r\n\r\nLütfen, Utula'yı bul ve onu durdur. Bunu Innocence'ı ilahi tahtına geri oturtmak istediğim için söylemiyorum. Bunu Oriath benim yuvam olduğu için söylüyorum. Hatalar yaptı, ama Utula'nın aklındaki kaderi hak etmiyor."
+    },
+    {
+      "id": "BannonUtulaReward",
+      "topic": "Utula",
+      "en": "The high priest is dead yet the object of his devotion remains. There's no doubt, you did alright bringing that man-turned-monster to heel, but you weren't able to stop him fishing his master out of a river of blood.\r\n\r\nDamn... sorry, I never could get the hang of 'boosting morale'. Didn't seem right to polish the edges off harsh facts. Probably why I never made captain.\r\n\r\nStill, I've been poking around here a bit and have turned up Utula's stash. Quite the magpie he was so here... help yourself. When it comes to hunting a god, I suppose every little bit helps.",
+      "tr": "Başrahip öldü ama tapındığı şey hâlâ duruyor. Şüphesiz, canavara dönüşmüş o adamı dize getirmekle iyi iş çıkardın, ama efendisini bir kan nehrinden çekip çıkarmasını engelleyemedin.\r\n\r\nLanet... üzgünüm, 'moral yükseltme' işini hiç beceremedim. Acı gerçeklerin köşelerini törpülemek bana hiç doğru gelmedi. Muhtemelen bu yüzden hiç yüzbaşı olamadım.\r\n\r\nYine de buralarda biraz kurcaladım ve Utula'nın zulasını buldum. Tam bir saksağandı, o yüzden... buyur, al. Bir tanrı avlarken her küçük şey işe yarar sanırım."
+    },
+    {
+      "id": "BannonOnKitava",
+      "topic": "Kitava",
+      "en": "I don't ask this in the name of Innocence. He understands now the folly his devotees have wrought upon this world. I ask in the name of Oriath. There are many that deserve what Kitava offers, and there are many more who do not.\r\n\r\nPut an end to Kitava's savage reign, for there remains much in this land that is worth saving.",
+      "tr": "Bunu Innocence adına istemiyorum. O, müritlerinin bu dünyaya getirdiği ahmaklığı artık anlıyor. Oriath adına istiyorum. Kitava'nın sunduğunu hak eden çok kişi var, ama hak etmeyen çok daha fazlası var.\r\n\r\nKitava'nın vahşi saltanatına son ver, çünkü bu topraklarda kurtarılmaya değer daha çok şey var."
+    }
+  ]
+}

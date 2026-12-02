@@ -1,0 +1,54 @@
+{
+  "npc": "Sin",
+  "act": 5,
+  "dialogues": [
+    {
+      "id": "SinInnocenceIntro1",
+      "topic": "Kitava",
+      "en": "I am Sin, the Forgotten One. Would that humanity could forget all of my kind. Perhaps, with your help, that might still come to pass. \r\n\r\nFor now the blinding light has been dimmed, and darkness floods in to fill the void. The desperate and depraved set a feast for their lord incumbent, Kitava, the Ravenous One.",
+      "tr": "Ben Sin, Unutulmuş Olan. Keşke insanlık benim gibilerin hepsini unutabilse. Belki senin yardımınla bu hâlâ gerçekleşebilir. \r\n\r\nŞimdilik kör edici ışık kısıldı ve karanlık boşluğu doldurmak için içeri akıyor. Çaresizler ve ahlaksızlar, mevcut efendileri Doymak Bilmeyen Kitava için bir ziyafet sofrası kuruyor."
+    },
+    {
+      "id": "SinInnocenceIntro2",
+      "topic": "Kitava",
+      "en": "Should Kitava accept their invitation, there is but one thin sliver of hope for us all. My brother's Sign of Purity. \r\n\r\nLook to it in the choking passages of Templar reverence. It shall be your torch when night falls at last.",
+      "tr": "Kitava davetlerini kabul ederse hepimiz için yalnızca ince bir umut kırıntısı kalır. Kardeşimin Sign of Purity'si. \r\n\r\nOnu Tapınakçı hürmetinin boğucu koridorlarında ara. Sonunda gece çöktüğünde meşalen o olacak."
+    },
+    {
+      "id": "SinInnocenceQuest",
+      "topic": "The Sign of Purity",
+      "en": "Deep in the Templar's Ossuary, in the company of the dead, there lies the Sign of Purity.\r\n\r\nInnocence bled himself for the creation of that cruel and desperate weapon. Tempered in his own ruby ichor, it was forged to be a transcendent tool of punishment and purification. The Sign is a living agent of righteousness, or at least, the dubious kind of righteousness that my brother subscribes to.\r\n\r\nInnocence found, in the first High Templar, a most faithful servant and gifted the Sign to him, so that it might be used in times of great need. The great need of Innocence believers, that is. Humanity's general well-being has never been of particular concern to my brother.",
+      "tr": "Tapınakçıların Ossuary'sinin derinliklerinde, ölülerin arasında Sign of Purity yatıyor.\r\n\r\nInnocence o zalim ve çaresiz silahın yaratılması için kendi kanını akıttı. Kendi yakut ichor'unda su verilip cezalandırma ve arındırmanın aşkın bir aleti olarak dövüldü. Sign, doğruluğun yaşayan bir aracıdır; ya da en azından kardeşimin benimsediği şüpheli türden bir doğruluğun.\r\n\r\nInnocence ilk Yüce Tapınakçıda en sadık hizmetkârını buldu ve büyük ihtiyaç zamanlarında kullanılsın diye Sign'ı ona armağan etti. Yani Innocence'a inananların büyük ihtiyacında. İnsanlığın genel iyiliği kardeşimin hiçbir zaman pek umurunda olmadı."
+    },
+    {
+      "id": "SinInnocenceKitava",
+      "topic": "The Fall of Oriath",
+      "en": "Though I am a god, I have not forgotten my humanity. I care for that which I once was. Kitava remembers nothing and cares for nothing but his own hunger and greed. He is an endless pit of gnashing teeth and churning guts. \r\n\r\nWhile other gods rise on the mainland and fight for the meagre scraps of what was, Kitava has the most fecund and formidable civilisation of his age at his disposal. He can feed when he likes and he grows ever stronger with each morsel. All of Oriath shall soon belong to Kitava, and if that happens, he will rise beyond even our reach.",
+      "tr": "Bir tanrı olsam da insanlığımı unutmadım. Bir zamanlar olduğum şeyi önemsiyorum. Kitava ise hiçbir şey hatırlamaz ve kendi açlığından ve açgözlülüğünden başka hiçbir şeyi umursamaz. O, gıcırdayan dişlerden ve çalkalanan bağırsaklardan oluşan dipsiz bir çukurdur. \r\n\r\nDiğer tanrılar anakarada yükselip eskiden kalanın cılız kırıntıları için savaşırken Kitava'nın elinde çağının en verimli ve en heybetli uygarlığı var. Canı istediğinde beslenebilir ve her lokmada daha da güçlenir. Yakında bütün Oriath Kitava'nın olacak ve bu olursa bizim bile erişemeyeceğimiz bir yere yükselecek."
+    },
+    {
+      "id": "SinOnInnocence",
+      "topic": "Innocence",
+      "en": "He lives, after a fashion. That pretentious little vessel of his served only to encourage his divine follies. I have procured him a more... sensible host, one that should contain his excesses and temper that fragile ego of his.\r\n \r\nHear this, Brother! \"From mind of lead to heart of gold, your soul shall be bound, your wrath shall grow cold.\"",
+      "tr": "Yaşıyor, bir bakıma. O kendini beğenmiş küçük kap, ilahi çılgınlıklarını körüklemekten başka işe yaramadı. Ona daha... akıllıca bir ev sahibi buldum; taşkınlıklarını zapt edecek ve o kırılgan egosunu yumuşatacak biri.\r\n \r\nDuy beni, Kardeşim! \"Kurşun akıldan altın kalbe, ruhun bağlanacak, öfken soğuyacak.\""
+    },
+    {
+      "id": "SinPCHasSign",
+      "topic": "The Sign of Purity",
+      "en": "An empire is nothing more than a standard pitched in the naked earth. The time has come for you to raise this standard upon the peak of false faith, the apex of Chitus Cathedral.\r\n\r\nDrive it deep into that sacred stone. Mark the death of a faithless empire and slay the slavering kingdom that seeks to consume it.",
+      "tr": "Bir imparatorluk çıplak toprağa dikilmiş bir sancaktan ibarettir. Bu sancağı sahte imanın zirvesine, Chitus Cathedral'ın tepesine dikme vaktin geldi.\r\n\r\nOnu o kutsal taşa derin derin sapla. İmansız bir imparatorluğun ölümünü işaretle ve onu yutmaya çalışan salyalı krallığı öldür."
+    },
+    {
+      "id": "SinPCRescue",
+      "topic": "Quest",
+      "en": "The flame of hope may flicker but it cannot be extinguished!",
+      "tr": "Umudun alevi titreyebilir ama sönemez!"
+    },
+    {
+      "id": "SinKitavaFailed",
+      "topic": "Kitava",
+      "en": "There is no shame in falling to a god. Shame lies only in refusing to rise again. You shall soar, that much I'm permitted to foresee.\r\n\r\nYou shall ascend to the peak of your loftiest mistake and from there you shall pluck a single, surviving hope from the jaws of immortal despair.\r\n\r\nA ship sails for Lioneye's Watch not far from here. Be on it.",
+      "tr": "Bir tanrıya yenilmekte utanç yoktur. Utanç yalnızca yeniden ayağa kalkmayı reddetmekte yatar. Uçacaksın, bu kadarını önceden görmeme izin var.\r\n\r\nEn büyük hatanın zirvesine yükselecek ve oradan ölümsüz umutsuzluğun çenesinden hayatta kalan tek bir umudu koparıp alacaksın.\r\n\r\nBuradan çok uzak olmayan bir yerden Lioneye's Watch'a bir gemi kalkıyor. O gemide ol."
+    }
+  ]
+}

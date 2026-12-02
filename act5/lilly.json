@@ -1,0 +1,18 @@
+{
+  "npc": "Lilly Roth",
+  "act": 5,
+  "dialogues": [
+    {
+      "id": "LillyKitavaIntro",
+      "topic": "Introduction",
+      "en": "I'm Captain Lilly Roth, and we sail... for Wraeclast. Better to live in exile than die on this psychotic bonfire of an island.\r\n\r\nYou want to make it out of here, you better get on board. But make it quick, 'cause I ain't got time for tears and regrets.",
+      "tr": "Ben Kaptan Lilly Roth ve yelken açıyoruz... Wraeclast'a. Bu kafayı yemiş ateş yığını adada ölmektense sürgünde yaşamak daha iyi.\r\n\r\nBuradan çıkmak istiyorsan gemiye binsen iyi olur. Ama çabuk ol, çünkü gözyaşına ve pişmanlığa ayıracak vaktim yok."
+    },
+    {
+      "id": "LillySailToWraeclast",
+      "topic": "Sail to Wraeclast",
+      "en": "Remember, this ain't no charity run. You owe me. \r\n\r\nCast off!",
+      "tr": "Unutma, bu bir hayır seferi değil. Bana borçlusun. \r\n\r\nHalatları çözün!"
+    }
+  ]
+}
