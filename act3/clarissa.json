@@ -1,0 +1,138 @@
+{
+  "npc": "Clarissa",
+  "act": 3,
+  "dialogues": [
+    {
+      "id": "ClarissaTolmanQuest",
+      "topic": "Tolman",
+      "en": "I don't mean to sound ungrateful but we've no time for talk. Tolman was out here with me and now... Piety has him.\r\n\r\nThey're headed for the Crematorium. I've no chance against Piety and her Blackguards, but you - you're another matter entirely.\r\n\r\nPlease, you found it in your heart to rescue me. Tolman is just as worthy of your generosity.",
+      "tr": "Nankör gibi görünmek istemem ama konuşacak vaktimiz yok. Tolman burada benimleydi, şimdi de... Piety onu yakaladı.\r\n\r\nCrematorium'a gidiyorlar. Piety'ye ve Blackguard'larına karşı hiç şansım yok ama sen... seninki bambaşka.\r\n\r\nLütfen, beni kurtarmaya gönlün razı oldu. Tolman da cömertliğini en az benim kadar hak ediyor."
+    },
+    {
+      "id": "ClarissaTolmanQuest2",
+      "topic": "Tolman",
+      "en": "You're alone. So Tolman's... You didn't go to the Crematorium?\r\n\r\nNo, of course you didn't, this isn't your fight. I'm sorry. It was wrong of me to put that on you, to ask you to risk your life for someone you don't even know.\r\n\r\nDon't worry. I'll work something out. I always do.",
+      "tr": "Yalnızsın. Demek Tolman... Crematorium'a gitmedin mi?\r\n\r\nHayır, elbette gitmedin, bu senin savaşın değil. Özür dilerim. Bunu sana yüklemem, tanımadığın biri için hayatını tehlikeye atmanı istemem yanlıştı.\r\n\r\nMerak etme. Bir çaresini bulurum. Her zaman bulurum."
+    },
+    {
+      "id": "ClarissaTolmanFoundQuest",
+      "topic": "Tolman",
+      "en": "I don't mean to sound ungrateful but we've no time for talk. Tolman was out here with me and now... you found him? Where?\r\n\r\nOh my God... Tolman.\r\n\r\nWraeclast takes everything from us... My family, we always keep something from those we've lost. A silly tradition, yet we hold on to what we can, especially here. Please, if... I don't know why you would... but if you are in the Crematorium again, could you find Tolman's bracelet for me? It would mean a great deal.\r\n\r\nNo, you go on ahead. I'll meet you back at the encampment, later... we'll talk some more then. Just for now, I need to be alone.",
+      "tr": "Nankör gibi görünmek istemem ama konuşacak vaktimiz yok. Tolman burada benimleydi, şimdi de... onu buldun mu? Nerede?\r\n\r\nAman Tanrım... Tolman.\r\n\r\nWraeclast bizden her şeyi alıyor... Bizim ailede kaybettiklerimizden hep bir şey saklarız. Saçma bir gelenek ama tutunabildiğimize tutunuyoruz, özellikle burada. Lütfen, eğer... neden yapasın bilmiyorum ama... yine Crematorium'a gidersen, Tolman'ın bileziğini benim için bulabilir misin? Benim için çok değerli olur.\r\n\r\nHayır, sen önden git. Sonra kampta buluşuruz... o zaman daha çok konuşuruz. Şimdilik yalnız kalmam gerek."
+    },
+    {
+      "id": "ClarissaQuestDone",
+      "topic": "Tolman",
+      "en": "I don't mean to sound ungrateful but we've no time for talk. Tolman was out here with me and now... you found him? Where?\r\n\r\nOh my God... Tolman.\r\n\r\nThis bracelet, I made it for him when he first arrived here. Idiot said he'd never take it off. I called him a liar. He didn't, though. Not once. \r\n\r\nI'll meet you back at the encampment, later... we'll talk some more then. Just for now, I need to be alone.",
+      "tr": "Nankör gibi görünmek istemem ama konuşacak vaktimiz yok. Tolman burada benimleydi, şimdi de... onu buldun mu? Nerede?\r\n\r\nAman Tanrım... Tolman.\r\n\r\nBu bileziği buraya ilk geldiğinde onun için yapmıştım. Aptal, onu asla çıkarmayacağını söylemişti. Ona yalancı demiştim. Ama çıkarmadı. Bir kez bile. \r\n\r\nSonra kampta buluşuruz... o zaman daha çok konuşuruz. Şimdilik yalnız kalmam gerek."
+    },
+    {
+      "id": "ClarissaQuestDone2",
+      "topic": "Tolman",
+      "en": "I'll meet you back at the encampment, later... we'll talk some more then. Just for now, I need to be alone.",
+      "tr": "Sonra kampta buluşuruz... o zaman daha çok konuşuruz. Şimdilik yalnız kalmam gerek."
+    },
+    {
+      "id": "ClarissaBringBracelet",
+      "topic": "Tolman",
+      "en": "I'm sorry, I can't... I need some time. We should talk, I know. But please, not now.",
+      "tr": "Özür dilerim, yapamam... Biraz zamana ihtiyacım var. Konuşmamız gerek, biliyorum. Ama lütfen, şimdi değil."
+    },
+    {
+      "id": "ClarissaBraceletReceived",
+      "topic": "Tolman",
+      "en": "Poor Tolman. I made this bracelet for him... when he first arrived here. Idiot said he'd never take it off. I called him a liar. He didn't, though. Not once.",
+      "tr": "Zavallı Tolman. Bu bileziği onun için yapmıştım... buraya ilk geldiğinde. Aptal, onu asla çıkarmayacağını söylemişti. Ona yalancı demiştim. Ama çıkarmadı. Bir kez bile."
+    },
+    {
+      "id": "ClarissaTolmanReward",
+      "topic": "Tolman",
+      "en": "I need to give you something. I asked a lot of you out there in the Slums. More than I should have.\r\n\r\nYou tried, and that's all we exiles can ever hope to do.",
+      "tr": "Sana bir şey vermem gerek. Orada, Slums'da senden çok şey istedim. Haddimden fazlasını.\r\n\r\nDenedin, biz sürgünlerin umabileceği tek şey de bu."
+    },
+    {
+      "id": "ClarissaOnKeys",
+      "topic": "Sewer Keys",
+      "en": "Those keys unlock the gates to the sewers. Tolman found them... figured that in the worst of times people will hide their wealth in the worst of places.\r\n\r\nWe were never game to test his theory, not with the Undying down there. But you're strong... stronger than any of us here. I don't think <i>{you} need to fear the dark.",
+      "tr": "O anahtarlar lağımın kapılarını açıyor. Tolman bulmuştu onları... en kötü zamanlarda insanların servetlerini en kötü yerlere sakladığını düşünmüştü.\r\n\r\nAşağıda Ölümsüzler varken teorisini sınamaya hiç cesaret edemedik. Ama sen güçlüsün... buradaki herkesten güçlü. <i>{Senin} karanlıktan korkman gerektiğini sanmıyorum."
+    },
+    {
+      "id": "ClarissaCrying",
+      "topic": "Tolman",
+      "en": "Sorry, I... I need some more time to... to think. We'll talk soon, I promise.",
+      "tr": "Özür dilerim, ben... düşünmek için... biraz daha zamana ihtiyacım var. Yakında konuşuruz, söz veriyorum."
+    },
+    {
+      "id": "ClarissaOnMaramoa",
+      "topic": "Maramoa",
+      "en": "Maramoa? I've heard that the Karui have this philosophy... <i>{makanui}, the Way of the Warrior. I don't think you could get any more <i>{makanui} than her. \r\n\r\nShe took it upon herself to look after me... before Tolman arrived. Saved my skin more than once. I'm fine with that. Beats being on her bad side.",
+      "tr": "Maramoa mı? Karuilerin bir felsefesi olduğunu duydum... <i>{makanui}, Savaşçının Yolu. Ondan daha <i>{makanui} birinin olabileceğini sanmıyorum. \r\n\r\nTolman gelmeden önce bana göz kulak olmayı kendine görev edindi. Birden fazla kez canımı kurtardı. Buna itirazım yok. Onunla ters düşmekten iyidir."
+    },
+    {
+      "id": "ClarissaOnHargan",
+      "topic": "Hargan",
+      "en": "Hargan likes to think he was my kind, old 'uncle' back in Theopolis. Granted, the work he gave me saved my parents and I from starvation.\r\n\r\nThis was after my father lost the family fortune at the card table and we had to give up the manor in the country for a flea-box in Theopolis.\r\n\r\nBut he's not half as generous as he makes out. When Hargan gives you something, you can be damned sure that he's getting his pound of flesh in return.",
+      "tr": "Hargan, Theopolis'te benim iyi kalpli, yaşlı 'amcam' olduğunu düşünmeyi sever. Kabul, verdiği işler annemle babamı ve beni açlıktan kurtardı.\r\n\r\nBu, babam aile servetini kumar masasında kaybedip kırdaki malikâneyi Theopolis'te bir pire yuvası için bırakmak zorunda kaldıktan sonraydı.\r\n\r\nAma gösterdiğinin yarısı kadar bile cömert değil. Hargan sana bir şey veriyorsa, karşılığında bedelini kuruşu kuruşuna alacağından emin olabilirsin."
+    },
+    {
+      "id": "ClarissaOnGrigor",
+      "topic": "Grigor",
+      "en": "No one should have to go through what Grigor has. I help him as much as he'll let me, but he's a proud one... and so he should be.\r\n\r\nHe's survived what has destroyed... too many of us.",
+      "tr": "Kimse Grigor'un yaşadıklarını yaşamak zorunda kalmamalı. Ona izin verdiği kadar yardım ediyorum ama gururlu biri... olması da gerek.\r\n\r\nBizden... çok kişiyi yok eden şeyden sağ çıktı."
+    },
+    {
+      "id": "ClarissaOnPietyGems",
+      "topic": "Piety's Gems",
+      "en": "The Blackguards talked about Piety's precious gems being \"infected with nightmare\"...\r\n\r\nTolman... what did she <i>{do} to you...?",
+      "tr": "Blackguard'lar, Piety'nin değerli taşlarına \"kâbus bulaştığından\" bahsediyordu...\r\n\r\nTolman... sana ne <i>{yaptı}...?"
+    },
+    {
+      "id": "ClarissaOnPietyAlive",
+      "topic": "Piety",
+      "en": "Halfway across the world and yet the tie between Vinia and I endures. That was Piety's real name back in Theopolis, before her rise to greatness.\r\n\r\nVinia sold her thaumaturgy in the day, her body at night. Sought after, she was. Enough so to become one of my best buyers.\r\n\r\nBut money never meant much to Vinia. No, she was striving for something better... nobler. Used to tell me that \"Life needn't be this hard. It's time you all realised that.\"\r\n\r\nI bet she fed Tolman the same bloody line.",
+      "tr": "Dünyanın öbür ucundayız ama Vinia ile aramdaki bağ hâlâ sürüyor. Bu, Piety'nin şanlı yükselişinden önce Theopolis'te kullandığı gerçek adıydı.\r\n\r\nVinia gündüz büyücülüğünü, gece bedenini satardı. Pek rağbet görürdü. Benim en iyi müşterilerimden biri olacak kadar.\r\n\r\nAma para Vinia için hiçbir zaman pek bir şey ifade etmedi. Hayır, daha iyi... daha soylu bir şeyin peşindeydi. Bana hep \"Hayat bu kadar zor olmak zorunda değil. Bunu artık anlamanız gerek.\" derdi.\r\n\r\nBahse girerim Tolman'a da aynı lanet lafı yutturmuştur."
+    },
+    {
+      "id": "ClarissaPietyDead",
+      "topic": "Piety",
+      "en": "Wherever he is, I'm sure Tolman knows what you've done. I know you didn't do it for him, or for me. It doesn't matter. Piety's reign of cruelty is over. Thank you.",
+      "tr": "Nerede olursa olsun, eminim Tolman yaptığını biliyordur. Bunu onun için ya da benim için yapmadığını biliyorum. Önemi yok. Piety'nin zulüm saltanatı sona erdi. Teşekkür ederim."
+    },
+    {
+      "id": "ClarissaaOnVinia",
+      "topic": "Vinia",
+      "en": "Vinia was arrested for 'Consorting with the Unholy' and condemned to the pyre. This was before the banishments. \r\n\r\nDominus shared a last supper with her, heard her confession. Most think Vinia earned Dominus' patronage on her back. I don't. Vinia gave Dominus her 'better life' and got a new name in return.\r\n\r\nYou can count on one thing: Piety's grand future won't include the likes of you, me, or Tolman.\r\n",
+      "tr": "Vinia 'Kutsal Olmayanla Düşüp Kalkmak'tan tutuklanıp ateşte yakılmaya mahkûm edildi. Bu, sürgünlerden önceydi. \r\n\r\nDominus onunla son akşam yemeğini yedi, itirafını dinledi. Çoğu kişi Vinia'nın Dominus'un himayesini sırtüstü yatarak kazandığını düşünür. Ben öyle düşünmüyorum. Vinia, Dominus'a 'daha iyi hayat'ını verdi ve karşılığında yeni bir isim aldı.\r\n\r\nBir şeyden emin olabilirsin: Piety'nin görkemli geleceğinde senin, benim ya da Tolman gibilerin yeri olmayacak.\r\n"
+    },
+    {
+      "id": "ClarissaOnLunaris",
+      "topic": "The Lunaris Temple",
+      "en": "You find a high enough spot and you can see the Lunaris Temple over the river, at the western edge of the city.\r\n\r\nSince the Blackguards arrived, the clouds above that temple have been stained with the blackest of smoke. You can see it sometimes, when the westerly blows. It stinks worse than death.",
+      "tr": "Yeterince yüksek bir yer bulursan nehrin öbür yakasında, şehrin batı ucunda Lunaris Temple'ı görebilirsin.\r\n\r\nBlackguard'lar geldiğinden beri o tapınağın üstündeki bulutlar kapkara dumanla lekelendi. Batı rüzgârı estiğinde bazen görürsün. Ölümden beter kokar."
+    },
+    {
+      "id": "ClarissaGraviciusDead",
+      "topic": "General Gravicius",
+      "en": "Gravicius dined with us once. This was before my father's gambling debts caught up with him. I dined with him again, in Theopolis prison, the night before my exile. He wasn't so polite that time...\r\n\r\nThank you. That's one memory I can now put to rest.",
+      "tr": "Gravicius bir kez bizimle yemek yemişti. Bu, babamın kumar borçları yakasına yapışmadan önceydi. Sürgün edilmeden önceki gece Theopolis hapishanesinde onunla bir kez daha yemek yedim. O sefer o kadar kibar değildi...\r\n\r\nTeşekkür ederim. Artık bu anıyı gömebilirim."
+    },
+    {
+      "id": "ClarissaOnCataclysm",
+      "topic": "Cataclysm",
+      "en": "On the fall of the Empire, the historians are deathly silent. After the Purity Rebellion, the Kingdom of Kaom blockaded Oriath, preventing any trade or correspondence with the mainland. It's said that Kaom planned to invade.\r\n\r\nOnly when the Karui retreated did Oriath get any news from Wraeclast, but by that time there wasn't really anyone left to tell the tale.",
+      "tr": "İmparatorluğun çöküşü konusunda tarihçiler ölüm sessizliğinde. Saflık İsyanı'ndan sonra Kaom Krallığı Oriath'ı abluka altına aldı, anakarayla her türlü ticareti ve yazışmayı engelledi. Kaom'un istila planladığı söylenir.\r\n\r\nOriath, Wraeclast'tan ancak Karuiler geri çekilince haber alabildi ama o zamana kadar hikâyeyi anlatacak kimse kalmamıştı."
+    },
+    {
+      "id": "ClarissaOnStatues",
+      "topic": "Statues",
+      "en": "I know, so strange that stone and metal should move and live as you and I.\r\n\r\nStill, I read that Chitus' sculptors used to soften their materials with 'thaumetic sulphite', a by-product of gem refining. It's the only connection that I can fathom between the cataclysm and the living sculptures of Sarn.",
+      "tr": "Biliyorum, taşın ve metalin senin ve benim gibi hareket edip yaşaması çok tuhaf.\r\n\r\nYine de Chitus'un heykeltıraşlarının malzemelerini taş arıtmanın bir yan ürünü olan 'thaumetic sulphite' ile yumuşattığını okumuştum. Felaketle Sarn'ın yaşayan heykelleri arasında aklımın erdiği tek bağlantı bu."
+    },
+    {
+      "id": "ClarisasOnRebellion",
+      "topic": "The Purity Rebellion",
+      "en": "Chitus thought that the Gemling was the pinnacle of human progress. \"These glorious gems have brought us within spitting distance of godhood\", he once said.\r\n\r\nThe High Templar at the time, Voll of Thebrus, thought they were a perversion. He wanted the Empire made pure, \"cleansed of the stain of thaumaturgy\". You look at Sarn and tell me which one you think was right. \r\n\r\nAnd while you're out there, look out for monkeys. No, not those bloody monkeys from Phrecia. These ones are painted on the walls. I think you'll find them enlightening.",
+      "tr": "Chitus, Gemling'in insan ilerlemesinin zirvesi olduğunu düşünüyordu. Bir keresinde \"Bu görkemli taşlar bizi tanrılığa bir tükürük mesafesi kadar yaklaştırdı\" demişti.\r\n\r\nO zamanki Yüce Tapınakçı, Thebruslu Voll ise onları bir sapkınlık olarak görüyordu. İmparatorluğun saf olmasını, \"büyücülüğün lekesinden arındırılmasını\" istiyordu. Sarn'a bak da hangisinin haklı olduğunu düşündüğünü söyle. \r\n\r\nHem oradayken maymunları kolla. Hayır, Phrecia'daki o lanet maymunlar değil. Bunlar duvarlara boyanmış. Bence ufkunu açacaklar."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "npc": "Dialla",
+  "act": 3,
+  "dialogues": [
+    {
+      "id": "DiallaIntroduction",
+      "topic": "Introduction",
+      "en": "You are not a cockroach. Strange... inundated with cockroaches, I am. Black ones, four limbs, nasty, spiky things. Are you spiky? If so, my Ribbons will pluck your spines.\r\n\r\nMalachai liked spines. Liked <italic>{my} spine. Pretty spine, bejewelled and bountiful. Enough to make an empire weep.\r\n\r\nDo you weep, Not-a-Cockroach? I do. Tears are infinite. Why, on this very day, I have found a new reason to cry.",
+      "tr": "Sen hamamböceği değilsin. Garip... hamamböceklerine boğuldum ben. Kara olanlar, dört uzuvlu, iğrenç, dikenli şeyler. Sen dikenli misin? Öyleysen Ribbon'larım dikenlerini yolar.\r\n\r\nMalachai dikenleri severdi. <italic>{Benim} omurgamı severdi. Güzel omurga, mücevherli ve bereketli. Bir imparatorluğu ağlatmaya yeter.\r\n\r\nSen ağlar mısın, Hamamböceği-Değil? Ben ağlarım. Gözyaşları sonsuzdur. Hatta tam bugün ağlamak için yeni bir sebep buldum."
+    },
+    {
+      "id": "DiallaSpoolQuest",
+      "topic": "The Ribbon Spool",
+      "en": "The Ribbons are order. Clean and polish. Serve and protect.\r\n\r\nThen those cockroaches crawled in, swarmed through the cracks. The Ribbons' Spool is taken. <italic>{Stolen}. The black ones want them, my Ribbons. Want to wrap the city in black Ribbons.\t\r\n\r\nFind the Spool, Not-a-Cockroach. Look to my doorstep, where the Ribbons crush cockroaches yet. Bring the Spool, and I will find gratitude for you.",
+      "tr": "Ribbon'lar düzendir. Temizler ve cilalar. Hizmet eder ve korur.\r\n\r\nSonra o hamamböcekleri sürünerek girdi, çatlaklardan üşüştü. Ribbon'ların Spool'u alındı. <italic>{Çalındı}. Kara olanlar onları istiyor, Ribbon'larımı. Şehri kara Ribbon'lara sarmak istiyorlar.\t\r\n\r\nSpool'u bul, Hamamböceği-Değil. Kapımın eşiğine bak, Ribbon'ların hâlâ hamamböceklerini ezdiği yere. Spool'u getir, sana minnet duymanın bir yolunu bulurum."
+    },
+    {
+      "id": "DiallaSpoolDelivered",
+      "topic": "The Ribbon Spool",
+      "en": "What is that you have, Not-a-Cockroach? My Ribbon Spool! Those black ones wanted them, my Ribbons. Wanted to wrap the city in black Ribbons.\r\n\r\nNow they are <italic>{my} ribbons forever more. Forever more... I hate forever. I could tear 'happy ever after' from bards' bleeding tongues!\r\n\r\nYou're still here, Not-a-Cockroach? Oh, gratitude, yes. I should give you a token. Token... what token? This? Is this to your liking?",
+      "tr": "Elindeki ne, Hamamböceği-Değil? Ribbon Spool'um! O kara olanlar onları istiyordu, Ribbon'larımı. Şehri kara Ribbon'lara sarmak istiyorlardı.\r\n\r\nArtık sonsuza dek <italic>{benim} kurdelelerim onlar. Sonsuza dek... Sonsuzluktan nefret ederim. 'Sonsuza dek mutlu yaşadılar'ı ozanların kanayan dillerinden koparabilirim!\r\n\r\nHâlâ burada mısın, Hamamböceği-Değil? Ah, minnet, evet. Sana bir nişane vermeliyim. Nişane... ne nişanesi? Bu mu? Bu hoşuna gider mi?"
+    },
+    {
+      "id": "DiallaSpoolReward",
+      "topic": "The Ribbon Spool",
+      "en": "They are <italic>{my} ribbons forever more. Forever more... I hate forever. I could tear 'happy ever after' from bards' bleeding tongues!\r\n\r\nYou're still here, Not-a-Cockroach? Oh, gratitude. Yes, I should give you a token. A token. What token? This? Is this to your liking?",
+      "tr": "Artık sonsuza dek <italic>{benim} kurdelelerim onlar. Sonsuza dek... Sonsuzluktan nefret ederim. 'Sonsuza dek mutlu yaşadılar'ı ozanların kanayan dillerinden koparabilirim!\r\n\r\nHâlâ burada mısın, Hamamböceği-Değil? Ah, minnet. Evet, sana bir nişane vermeliyim. Bir nişane. Ne nişanesi? Bu mu? Bu hoşuna gider mi?"
+    },
+    {
+      "id": "DiallaOnSewers",
+      "topic": "The Sewers",
+      "en": "The cockroaches will come again. They want the Twist. That cockroach emperor... the other bugs shout his name. <italic>{Gravicius}. Cross the river, squash the emperor cockroach in his nest.\r\n\r\nThe bridge? It is barricaded? That spawns a tricky question. Questions, questions... I asked too many questions. Chitus told me so. I asked where it all went. Our... feculence. He made them show me. Under the river, the sewers from this side to that. Filthy, fetid tunnels, like a rhoa's cloaca.\r\n\r\nA black place, crawling with the Undying. Once beautiful and arrogant Gemlings, now the foul waste of the Empire. Fitting, isn't it? Apt, apt, apt.",
+      "tr": "Hamamböcekleri yine gelecek. Büküm'ü istiyorlar. O hamamböceği imparator... öteki böcekler adını haykırıyor. <italic>{Gravicius}. Nehri geç, imparator hamamböceğini yuvasında ez.\r\n\r\nKöprü mü? Barikatlı mı? Bu çetrefil bir soru doğurur. Sorular, sorular... Çok soru sordum ben. Chitus da öyle dedi. Hepsinin nereye gittiğini sordum. Bizim... pisliğimizin. Bana göstermelerini emretti. Nehrin altında, bu yakadan o yakaya lağımlar. Pis, kokuşmuş tüneller, bir rhoanın kloakası gibi.\r\n\r\nÖlümsüzlerle kaynayan kara bir yer. Bir zamanlar güzel ve kibirli Gemling'ler, şimdi İmparatorluğun iğrenç atığı. Yakışıyor, değil mi? Tam yerinde, yerinde, yerinde."
+    },
+    {
+      "id": "DiallaOnSulphite",
+      "topic": "Thaumetic Sulphite",
+      "en": "I like you, Not-a-Cockroach. I like that you listen. It would annoy me, if the Undying murdered you.\r\n\r\nThaumetic Sulphite. That's what you need. A nasty, nasty substance, it is. Malachai had his slaves mine it, carry it from northern mountains to the refinery by the docks. Ezomytes, Maraketh, Karui... it killed them all. Fevered the blood and scorched the mind.\r\n\r\nBut you are clever, Not-a-Cockroach. You will keep it at arm's length. You will bring it to me, so that I may make you something, an Infernal Talc that will bring furious light to Undying darkness.",
+      "tr": "Seni sevdim, Hamamböceği-Değil. Dinlemeni sevdim. Ölümsüzler seni öldürse canım sıkılırdı.\r\n\r\nThaumetic Sulphite. İhtiyacın olan bu. İğrenç, çok iğrenç bir madde. Malachai onu kölelerine kazdırır, kuzey dağlarından limanın yanındaki arıtım evine taşıtırdı. Ezomytler, Marakethler, Karuiler... hepsini öldürdü. Kanı ateşlendirdi, aklı kavurdu.\r\n\r\nAma sen akıllısın, Hamamböceği-Değil. Onu kendinden uzak tutarsın. Bana getirirsin, ben de sana bir şey yaparım; Ölümsüz karanlığına öfkeli ışık getirecek bir Infernal Talc."
+    },
+    {
+      "id": "DiallaSulphiteDone",
+      "topic": "Thaumetic Sulphite",
+      "en": "You have Thaumetic Sulphite? You are a resourceful Unbug, now aren't you? Give it to me. I was all eyes and ears when Malachai worked. I know exactly what to do.",
+      "tr": "Thaumetic Sulphite sende mi? Becerikli bir Böcek-Değilsin, öyle değil mi? Ver onu bana. Malachai çalışırken can kulağıyla dinler, gözümü dört açardım. Ne yapacağımı çok iyi biliyorum."
+    },
+    {
+      "id": "DiallaSulphiteQuestDone",
+      "topic": "Thaumetic Sulphite",
+      "en": "I like you, Not-a-Cockroach. I like that you listen. It would annoy me if the Undying murdered you.\r\n\r\nThaumetic Sulphite. That's what you need.\r\n\r\nYou have some already? You are a resourceful Unbug, now aren't you? Give it to me. I was all eyes and ears when Malachai worked. I will make something of your Thaumetic Sulphite. I will forge an Infernal Talc that will bring the most furious of light to the Undying darkness.",
+      "tr": "Seni sevdim, Hamamböceği-Değil. Dinlemeni sevdim. Ölümsüzler seni öldürse canım sıkılırdı.\r\n\r\nThaumetic Sulphite. İhtiyacın olan bu.\r\n\r\nZaten biraz var mı sende? Becerikli bir Böcek-Değilsin, öyle değil mi? Ver onu bana. Malachai çalışırken can kulağıyla dinler, gözümü dört açardım. Thaumetic Sulphite'ından bir şey yapacağım. Ölümsüz karanlığına en öfkeli ışığı getirecek bir Infernal Talc döveceğim."
+    },
+    {
+      "id": "DiallaOnSulphiteEarly",
+      "topic": "Thaumetic Sulphite",
+      "en": "Is that Thaumetic Sulphite you carry, Not-a-Cockroach? Be careful with that. It is a most caustic substance. I don't care to see your face melt from your skull.",
+      "tr": "Taşıdığın şey Thaumetic Sulphite mi, Hamamböceği-Değil? Ona dikkat et. Son derece yakıcı bir maddedir. Yüzünün kafatasından eriyip aktığını görmek istemem."
+    },
+    {
+      "id": "DiallaSulphiteReward",
+      "topic": "Infernal Talc",
+      "en": "A dash of arcanity, a pinch of insanity, a whisper of profanity, and the Infernal Talc is now ready.",
+      "tr": "Bir tutam gizem, bir çimdik delilik, bir fısıltı küfür ve Infernal Talc artık hazır."
+    },
+    {
+      "id": "DiallaOnTalc",
+      "topic": "Infernal Talc",
+      "en": "It's the most explosive of powders. A sprinkle, the gentlest of dustings of Infernal Talc will provoke gems to a molten rage. For the Undying, the very sun will rise within their flesh.\r\n\r\nThey will burn for their sins, Not-a-Cockroach. They will burn!",
+      "tr": "Tozların en patlayıcısıdır. Bir serpinti, en hafif bir Infernal Talc tozu taşları erimiş bir öfkeye kışkırtır. Ölümsüzler için güneşin ta kendisi etlerinin içinde doğar.\r\n\r\nGünahları için yanacaklar, Hamamböceği-Değil. Yanacaklar!"
+    },
+    {
+      "id": "DiallaOnMalachai",
+      "topic": "Malachai",
+      "en": "I loved Malachai. He gave me gems, divine jewels for his Gemling Queen. For his <italic>{dead} Queen. But I didn't want me dead! Malachai begged: for him, for the Empire. I chose me... selfish me. The Empire died, and I live. I live, and live, and live, and live.",
+      "tr": "Malachai'yi severdim. Bana taşlar verdi, Gemling Kraliçesi için ilahi mücevherler. <italic>{Ölü} Kraliçesi için. Ama ben ölmek istemedim! Malachai yalvardı: onun için, İmparatorluk için. Ben kendimi seçtim... bencil ben. İmparatorluk öldü, ben yaşıyorum. Yaşıyorum ve yaşıyorum ve yaşıyorum ve yaşıyorum."
+    },
+    {
+      "id": "DiallaOnChitus",
+      "topic": "Chitus",
+      "en": "I was the emperor's favourite, for a time. But Chitus had many favourites. He filled the Sceptre of God with favourites. Every now and then, he cleared away the clutter. Those who pleased him, they were given to his lords and generals. Those who did not... were given to his thaumaturgists. \r\n\r\nI talked too much, asked too many difficult questions. I was gifted to Malachai. My dear, troubled Malachai.",
+      "tr": "Bir süre imparatorun gözdesiydim. Ama Chitus'un çok gözdesi vardı. Sceptre of God'u gözdelerle doldurdu. Arada bir kalabalığı temizlerdi. Onu memnun edenler lordlarına ve generallerine verilirdi. Etmeyenler... büyücülerine verilirdi. \r\n\r\nÇok konuştum, çok zor sorular sordum. Malachai'ye hediye edildim. Sevgili, dertli Malachai'me."
+    },
+    {
+      "id": "DiallaGraviciusDead",
+      "topic": "General Gravicius",
+      "en": "The Gravicius cockroach is no more. Another emperor crushed underfoot. That's what happens to emperors. What always happens. They never learn.",
+      "tr": "Gravicius hamamböceği artık yok. Bir imparator daha ayak altında ezildi. İmparatorların başına gelen budur. Hep gelen. Hiç ders almazlar."
+    }
+  ]
+}

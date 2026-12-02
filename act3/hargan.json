@@ -1,0 +1,162 @@
+{
+  "npc": "Hargan",
+  "act": 3,
+  "dialogues": [
+    {
+      "id": "HarganIntroduction",
+      "topic": "Introduction",
+      "en": "I'll miss the boy. He was always up for a laugh, whether it was at his expense or not. But I would've missed our Clarissa more.\r\n\r\nHargan's the name, by the way. And it's my honour to welcome you to dirty old Sarn, the metropolis of opportunity. The opportunity to make something of yourself or the opportunity to have a very messy death.",
+      "tr": "O oğlanı özleyeceğim. Her zaman bir kahkahaya hazırdı, kendi pahasına da olsa. Ama Clarissa'mızı daha çok özlerdim.\r\n\r\nBu arada adım Hargan. Pis, ihtiyar Sarn'a, fırsatlar metropolüne hoş geldin demek benim için bir onur. Adam olma fırsatı ya da pek pis bir şekilde ölme fırsatı."
+    },
+    {
+      "id": "HarganPreoccupied",
+      "topic": "Clarissa",
+      "en": "We're not a very chatty bunch at the moment. Missing some doe-eyed lovers, you see. Clarissa and Tolman. The last I saw, they was headed out into the city. \r\n \r\nIf you feel like helping, keep your eyes peeled if you're out that way, eh? We'd rather like our young 'uns back. They pretty the place up a bit.",
+      "tr": "Şu sıralar pek muhabbet edecek hâlde değiliz. Ceylan gözlü iki âşığımız kayıp, anlarsın. Clarissa ve Tolman. En son gördüğümde şehre doğru gidiyorlardı. \r\n \r\nYardım etmek istersen o taraflarda gözünü dört aç, olur mu? Gençlerimizi geri istiyoruz. Buraya biraz renk katıyorlar."
+    },
+    {
+      "id": "HarganPreoccupied2",
+      "topic": "Clarissa",
+      "en": "Now you're a familiar face! A face that cost me a good deal of coin back at the arenas in Theopolis. Took you for a privileged pretty boy with a death wish. Bet all I had against you.\r\n\r\nTurns out you're as dandy with a blade as you were with your wardrobe. Maybe now's a good chance to pay me back, Duelist.\r\n\r\nWe're missing some doe-eyed lovers, Clarissa and Tolman. Last I saw, they were headed out into the city. Do us a favour and keep your eyes peeled when you're out there, eh?",
+      "tr": "İşte tanıdık bir yüz! Theopolis'teki arenalarda bana epey paraya mal olmuş bir yüz. Seni ölmeye can atan, el bebek gül bebek büyümüş bir güzel oğlan sanmıştım. Neyim varsa sana karşı oynamıştım.\r\n\r\nMeğer kılıçla da gardırobunla olduğun kadar şıkmışsın. Belki de şimdi borcunu ödemek için iyi bir fırsat, Duelist.\r\n\r\nCeylan gözlü iki âşığımız kayıp, Clarissa ve Tolman. En son gördüğümde şehre doğru gidiyorlardı. Bize bir iyilik yap da oradayken gözünü dört aç, olur mu?"
+    },
+    {
+      "id": "HarganPreoccupied3",
+      "topic": "Clarissa",
+      "en": "A templar... in exile? Now I've seen it all. Dominus must've run out of honest businessmen to banish and is finally getting to the real criminals.\r\n\r\nAh well, since you're here, your Worship, you might be able to help us out. We've lost some doe-eyed lovers. Clarissa and Tolman. Last I saw, they were headed out into the city.\r\n\r\nMay God above light your way to their salvation, brother.",
+      "tr": "Bir Templar... sürgünde mi? Artık her şeyi gördüm. Dominus'un sürgün edecek dürüst iş adamı kalmamış, nihayet gerçek suçlulara sıra gelmiş.\r\n\r\nNeyse, madem buradasın, Muhterem, belki bize yardım edebilirsin. Ceylan gözlü iki âşığımızı kaybettik. Clarissa ve Tolman. En son gördüğümde şehre doğru gidiyorlardı.\r\n\r\nYüce Tanrı onları kurtarman için yolunu aydınlatsın, birader."
+    },
+    {
+      "id": "HarganPreoccupied4",
+      "topic": "Clarissa",
+      "en": "\"You can't catch a Shadow\", that's what we honest businessmen were told when considering your services. But here you are. I call that false advertising.\r\n\r\nWell, let's see what you can do to polish up that tarnished reputation of yours. We've lost two doe-eyed lovers, Clarissa and Tolman. Last I saw, they were headed out into the city. And I know it's not really part of your job description, but we'd like them alive, please.",
+      "tr": "Biz dürüst iş adamları senin hizmetlerini tutmayı düşünürken bize \"Bir Shadow'u yakalayamazsın\" denmişti. Ama işte buradasın. Ben buna yanıltıcı reklam derim.\r\n\r\nPeki, bakalım o lekelenmiş itibarını parlatmak için ne yapabileceksin. Ceylan gözlü iki âşığımızı kaybettik, Clarissa ve Tolman. En son gördüğümde şehre doğru gidiyorlardı. Biliyorum, pek iş tanımına girmiyor ama onları canlı istiyoruz, lütfen."
+    },
+    {
+      "id": "HarganTolmanClue",
+      "topic": "Tolman",
+      "en": "A shame about the boy. A nice kid. None too smart though. The same can't be said for Clarissa. She's a survivor. Go and make sure she lives up to her reputation, will you?",
+      "tr": "O oğlana yazık oldu. İyi bir çocuktu. Pek akıllı değildi ama. Aynı şey Clarissa için söylenemez. O hayatta kalmayı bilir. Git de bu ününü boşa çıkarmasın, olur mu?"
+    },
+    {
+      "id": "HarganClarissaClue",
+      "topic": "Tolman",
+      "en": "A stranger walks into a town with a lost lover in tow. Sounds like the beginning of a jest. Which I wish it bloody were. Problem is, we're still one doe-eyed lover short, which ain't much good to anyone. They tend to come in pairs, you see.\r\n \r\nSince you seem to be in the 'good deeds' business, how about throwing a Tolman into the bargain.",
+      "tr": "Bir yabancı, kayıp bir âşığı peşine takmış hâlde kasabaya girer. Fıkra başlangıcı gibi. Keşke lanet olası öyle olsaydı. Sorun şu ki hâlâ bir ceylan gözlü âşık eksiğiz, bu da kimsenin işine yaramıyor. Çift gelirler, anlarsın.\r\n \r\nMadem 'iyilik' işindesin, üstüne bir de Tolman versene."
+    },
+    {
+      "id": "HarganClarissaClue2",
+      "topic": "Tolman",
+      "en": "Now you're a familiar face! A face that cost me a good deal of coin back at the arenas in Theopolis. Took you for a privileged pretty boy with a death wish. Bet all I had against you.\r\n\r\nTurns out you're as dandy with a blade as you were with your wardrobe. Well, at least you've brought Clarissa back to us. I'll take that as half payment of what I figure you owe me.\r\n\r\nProblem is, <i>{one} doe-eyed lover isn't much good to anyone. Like gloves, they tend to be more useful in pairs. The missing glove, in this case, is a young fella named Tolman.\r\n\r\nFetch Tolman back for us and you and I can happily call it quits.",
+      "tr": "İşte tanıdık bir yüz! Theopolis'teki arenalarda bana epey paraya mal olmuş bir yüz. Seni ölmeye can atan, el bebek gül bebek büyümüş bir güzel oğlan sanmıştım. Neyim varsa sana karşı oynamıştım.\r\n\r\nMeğer kılıçla da gardırobunla olduğun kadar şıkmışsın. Neyse, en azından Clarissa'yı bize geri getirdin. Bunu bana borçlu olduğunu düşündüğüm şeyin yarısı sayarım.\r\n\r\nSorun şu ki, <i>{tek} bir ceylan gözlü âşık kimsenin işine yaramaz. Eldiven gibidirler, çift olunca daha kullanışlı olurlar. Bu durumda kayıp eldiven, Tolman adında genç bir delikanlı.\r\n\r\nTolman'ı bize getir, seninle de seve seve ödeşmiş sayalım."
+    },
+    {
+      "id": "HarganClarissaClue3",
+      "topic": "Tolman",
+      "en": "A templar... in exile? Now I've seen it all. Dominus must've run out of honest businessmen to banish and is finally getting to the real criminals. Just joking with you, your Worship. In truth, I'm grateful to you for returning Clarissa to us.\r\n\r\nProblem is, <i>{one} doe-eyed lover ain't much good to anyone. Like gloves, they tend to be more useful in pairs. The missing glove, in this case, is a young fella named Tolman. \r\n\r\nMay God above light your way to Tolman's salvation, brother.",
+      "tr": "Bir Templar... sürgünde mi? Artık her şeyi gördüm. Dominus'un sürgün edecek dürüst iş adamı kalmamış, nihayet gerçek suçlulara sıra gelmiş. Şaka yapıyorum, Muhterem. Doğrusu, Clarissa'yı bize geri getirdiğin için minnettarım.\r\n\r\nSorun şu ki, <i>{tek} bir ceylan gözlü âşık kimsenin işine yaramaz. Eldiven gibidirler, çift olunca daha kullanışlı olurlar. Bu durumda kayıp eldiven, Tolman adında genç bir delikanlı. \r\n\r\nYüce Tanrı Tolman'ı kurtarman için yolunu aydınlatsın, birader."
+    },
+    {
+      "id": "HarganClarissaClue4",
+      "topic": "Tolman",
+      "en": "\"You can't catch a Shadow\", that's what we honest businessmen were told when considering your services. But here you are. I call that false advertising.\r\n\r\nWell, at least you've brought Clarissa back to us. That's gone part way to polishing up that tarnished reputation of yours.\r\n\r\nProblem is, <i>{one} doe-eyed lover ain't much good to anyone. Like gloves, they tend to be more useful in pairs. The missing glove, in this case, is a young fella named Tolman.\r\n\r\nSee if you can finish the job, eh? Find Tolman. And I know it's not really in your job description, but we'd like him alive, please.",
+      "tr": "Biz dürüst iş adamları senin hizmetlerini tutmayı düşünürken bize \"Bir Shadow'u yakalayamazsın\" denmişti. Ama işte buradasın. Ben buna yanıltıcı reklam derim.\r\n\r\nNeyse, en azından Clarissa'yı bize geri getirdin. Böylece o lekeli itibarını parlatmakta epey yol aldın.\r\n\r\nSorun şu ki, <i>{tek} bir ceylan gözlü âşık kimsenin işine yaramaz. Eldiven gibidirler, çift olunca daha kullanışlı olurlar. Bu durumda kayıp eldiven, Tolman adında genç bir delikanlı.\r\n\r\nBak bakalım işi bitirebilecek misin, ha? Tolman'ı bul. Biliyorum, pek iş tanımına girmiyor ama onu canlı istiyoruz, lütfen."
+    },
+    {
+      "id": "HarganGrigorClue1",
+      "topic": "Grigor",
+      "en": "You met Grigor yet? You have? Piety made a right mess of that poor bastard. Anyways, he wants to talk to you. Something about a 'Gemling Queen'.",
+      "tr": "Grigor'la tanıştın mı? Tanıştın demek. Piety o zavallı herifi fena hâlde mahvetmiş. Neyse, seninle konuşmak istiyor. 'Gemling Kraliçesi' hakkında bir şey."
+    },
+    {
+      "id": "HarganGrigorClue2",
+      "topic": "Grigor",
+      "en": "You met our bard-in-residence yet? No, suppose not. He likes to keep his own company. You'll know why when you see him. Anyways, he wants to talk to you. Muttered something about a 'Gemling Queen', whatever that is.",
+      "tr": "Bizim kamp ozanıyla tanıştın mı? Hayır, sanırım tanışmadın. Kendi kendine takılmayı sever. Onu görünce nedenini anlarsın. Neyse, seninle konuşmak istiyor. 'Gemling Kraliçesi' hakkında bir şeyler mırıldandı, o her neyse."
+    },
+    {
+      "id": "HarganOnClarissa",
+      "topic": "Clarissa",
+      "en": "I was Clarissa's guardian angel back in Oriath. Put food on her table in return for a bit of light work. I try to keep her out of trouble as best I can here, but Sarn's full of secrets... and Clarissa's full of curiosity.",
+      "tr": "Oriath'ta Clarissa'nın koruyucu meleğiydim. Biraz hafif iş karşılığında sofrasına yemek koydum. Burada onu elimden geldiğince beladan uzak tutmaya çalışıyorum ama Sarn sırlarla dolu... Clarissa da merakla."
+    },
+    {
+      "id": "HarganOnMaramoa",
+      "topic": "Maramoa",
+      "en": "She's just so... ample, is our Maramoa. In my mind you'll find no saucier specimen of womanhood. It's her tattoos and that fancy talk she does. Intoxicating.\r\n\r\nShe's a cool one though...",
+      "tr": "O öylesine... dolgun ki, bizim Maramoa. Bence ondan daha çekici bir kadın örneği bulamazsın. Dövmeleri ve o süslü konuşması. Baş döndürücü.\r\n\r\nAma soğuk biridir..."
+    },
+    {
+      "id": "HarganOnGrigor",
+      "topic": "Grigor",
+      "en": "I can't imagine what that poor bastard's been through. It's a miracle Grigor hasn't completely lost his mind. Granted, he's lost one or two pieces along the way, but there's still plenty that's worth listening to.",
+      "tr": "O zavallı herifin neler yaşadığını hayal bile edemiyorum. Grigor'un aklını tamamen kaybetmemiş olması bir mucize. Kabul, yol boyunca bir iki parçasını kaybetti ama hâlâ dinlemeye değer pek çok şey söylüyor."
+    },
+    {
+      "id": "HarganOnSlums",
+      "topic": "The Slums",
+      "en": "The Slums are east of here. Used to house the unwashed of the Empire a couple centuries back. Now it's home to the walking ulcers and sores of this poor city.",
+      "tr": "Slums buranın doğusunda. Birkaç yüzyıl önce İmparatorluğun yıkanmamışlarını barındırırdı. Şimdi bu zavallı şehrin yürüyen ülserlerine ve yaralarına yuva."
+    },
+    {
+      "id": "HarganOnUndying",
+      "topic": "The Undying",
+      "en": "Stay out of the shadows. They bite.",
+      "tr": "Gölgelerden uzak dur. Isırırlar."
+    },
+    {
+      "id": "HarganGravicius",
+      "topic": "General Gravicius",
+      "en": "Gravicius is the mailed and bloodied right hand of Dominus. And I thought the Templar were meant to be spiritual men of deepest humanity. You noticed the sarcasm in my tone, right?\r\n\r\nHad to smuggle a fellow out of Theopolis once. Got a bit too friendly with Gravicius' wife, he did. Every Blackguard was out on the streets looking for him, so I had to think lateral-like. We took to the drains and didn't pop our heads above the pavement until we sniffed the sea. A grubby bloody job it was, but worth it for the coin he paid.\r\n\r\nYou want a piece of Gravicius? Then sometimes the only way 'up' is 'down'.",
+      "tr": "Gravicius, Dominus'un zırhlı ve kanlı sağ eli. Bir de Tapınakçıların en derin insanlıkla dolu ruhani adamlar olması gerektiğini sanırdım. Sesimdeki alayı fark ettin, değil mi?\r\n\r\nBir keresinde bir herifi Theopolis'ten kaçırmam gerekmişti. Gravicius'un karısıyla biraz fazla samimi olmuştu. Bütün Blackguard'lar sokaklarda onu arıyordu, ben de biraz yan yoldan düşünmek zorunda kaldım. Kanalizasyona dalıp denizin kokusunu alana kadar kafamızı kaldırımın üstüne çıkarmadık. Lanet olası pis bir işti ama ödediği paraya değdi.\r\n\r\nGravicius'tan bir parça mı istiyorsun? O zaman bazen 'yukarı' çıkmanın tek yolu 'aşağı' inmektir."
+    },
+    {
+      "id": "HarganGraviciusKeys",
+      "topic": "General Gravicius",
+      "en": "Gravicius is the mailed and bloodied right hand of Dominus. And I thought the Templar were meant to be spiritual men of deepest humanity. You noticed the sarcasm in my tone, right?\r\n\r\nHad to smuggle a fellow out of Theopolis once. Got a bit too friendly with Gravicius' wife, he did. Every Blackguard was out on the streets looking for him, so I had to think lateral-like. We took to the drains and didn't pop our heads above the pavement until we sniffed the sea. A grubby bloody job it was, but worth it for the coin he paid.\r\n\r\nTrust me. The Sewers is the only way you'll sneak up on General Iron-arse. And you'll need a key to get in there. Have a chat to Clarissa about that.",
+      "tr": "Gravicius, Dominus'un zırhlı ve kanlı sağ eli. Bir de Tapınakçıların en derin insanlıkla dolu ruhani adamlar olması gerektiğini sanırdım. Sesimdeki alayı fark ettin, değil mi?\r\n\r\nBir keresinde bir herifi Theopolis'ten kaçırmam gerekmişti. Gravicius'un karısıyla biraz fazla samimi olmuştu. Bütün Blackguard'lar sokaklarda onu arıyordu, ben de biraz yan yoldan düşünmek zorunda kaldım. Kanalizasyona dalıp denizin kokusunu alana kadar kafamızı kaldırımın üstüne çıkarmadık. Lanet olası pis bir işti ama ödediği paraya değdi.\r\n\r\nBana güven. General Demir-Kıç'a sinsice yaklaşmanın tek yolu Sewers. Oraya girmek için de bir anahtar gerekecek. Bunu Clarissa'yla konuş."
+    },
+    {
+      "id": "HarganGraviciusDead",
+      "topic": "General Gravicius",
+      "en": "You've done for Gravicius? If only I could get word to that lad I smuggled away from the general's wife at the time. The good widow will need a sympathetic shoulder to cry on.",
+      "tr": "Gravicius'un işini bitirdin mi? Keşke o zamanlar generalin karısından kaçırdığım delikanlıya haber ulaştırabilsem. İyi yürekli dul, ağlayacak şefkatli bir omuza ihtiyaç duyacak."
+    },
+    {
+      "id": "HarganPietyDead",
+      "topic": "Piety",
+      "en": "Piety's off to meet the Maker, is she? I'd love to be a fly on the wall for that little chat.",
+      "tr": "Piety Yaradan'la buluşmaya gitti demek? O küçük sohbete kulak misafiri olmak isterdim."
+    },
+    {
+      "id": "HarganVictarioQuest",
+      "topic": "Victario",
+      "en": "Victario was a poet what ended up leading a rebellion, right under the nose of Emperor Chitus. But here's what really interests me. Our wordsmith was quite the talented larcenist as well. Pulled off the heist of the century, in the name of the people, of course. Three finely-crafted platinum busts commissioned by Chitus for his favourite trio of generals.\r\n \r\nVictario and his cobbers holed up in the sewers. Now that you have Clarissa's keys, perhaps you'd be inclined to search out those heroic busts for me. I'm sure I could make it worth your while. \r\n",
+      "tr": "Victario, İmparator Chitus'un burnunun dibinde bir isyana önderlik eden bir şairdi. Ama beni asıl ilgilendiren şu. Bizim söz ustası epey yetenekli bir hırsızdı da. Yüzyılın soygununu gerçekleştirdi, halk adına tabii. Chitus'un en sevdiği üç generali için yaptırdığı, ince işçilikli üç platin büst.\r\n \r\nVictario ve kafadarları lağımlara sığındı. Artık Clarissa'nın anahtarları sende olduğuna göre, belki o kahramanca büstleri benim için aramaya gönüllü olursun. Eminim zahmetine değecek bir şey ayarlayabilirim. \r\n"
+    },
+    {
+      "id": "HarganOnRebellion",
+      "topic": "The Purity Rebellion",
+      "en": "I'm no history scholar, but I know that Emperor Chitus was overthrown by Voll of Thebrus in the so-called 'Purity Rebellion'. But Voll had the shortest reign of any Eternal Emperor. The cataclysm saw to that.",
+      "tr": "Tarih bilgini değilim ama İmparator Chitus'un sözde 'Saflık İsyanı'nda Thebruslu Voll tarafından devrildiğini biliyorum. Ama Voll, bütün Eternal Emperor'lar arasında en kısa hüküm sürendi. Felaket onun icabına baktı."
+    },
+    {
+      "id": "HarganBust1",
+      "topic": "Victario's Holdfasts",
+      "en": "That's a pretty statuette indeed... If you don't mind, I might pop in there, now that you've done a bit of pest control. A nosey around for anything worth salvaging.",
+      "tr": "Bu gerçekten güzel bir heykelcik... Sakıncası yoksa, sen biraz haşere temizliği yaptığına göre oraya bir uğrayabilirim. Kurtarılmaya değer bir şey var mı diye burnumu sokarım."
+    },
+    {
+      "id": "HarganBust2",
+      "topic": "Victario's Holdfasts",
+      "en": "Two out of three busts, well, it's just not three, is it? Three's a tidy number. Victario's third and final refuge awaits you, my bold business partner.",
+      "tr": "Üç büstten ikisi, şey, üç değil, değil mi? Üç derli toplu bir sayıdır. Victario'nun üçüncü ve son sığınağı seni bekliyor, cesur iş ortağım."
+    },
+    {
+      "id": "HarganBust3",
+      "topic": "Victario's Holdfasts",
+      "en": "The people's poet could hide his spoils from Chitus, but not from us, eh? I knew you was the exile for the job. I'm sure you've been more than compensated already from Victario's stockpiles, but here's a little extra, care of something I found under a dead man's bed. Why? Just because I like you.",
+      "tr": "Halkın şairi ganimetini Chitus'tan saklayabildi ama bizden saklayamadı, değil mi? Bu işe biçilmiş kaftan olduğunu biliyordum. Eminim Victario'nun zulalarından fazlasıyla karşılığını aldın ama al, ölü bir adamın yatağının altında bulduğum şeylerden biraz da benden olsun. Neden mi? Seni sevdim de ondan."
+    }
+  ]
+}

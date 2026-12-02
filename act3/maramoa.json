@@ -1,0 +1,174 @@
+{
+  "npc": "Maramoa",
+  "act": 3,
+  "dialogues": [
+    {
+      "id": "MaramoaPreoccupied",
+      "topic": "Clarissa",
+      "en": "I've no time for babysitting. Our youngest, Clarissa, went out into the city to forage for supplies with her fool of a boyfriend, Tolman. They're overdue.\r\n\r\nYou want to stay? Lend us a hand in the search. Find Clarissa and Tolman before the Blackguards do.\r\n",
+      "tr": "Bebek bakıcılığına vaktim yok. En gencimiz Clarissa, o ahmak sevgilisi Tolman'la erzak toplamak için şehre çıktı. Dönmeleri gecikti.\r\n\r\nKalmak mı istiyorsun? Aramada bize yardım et. Clarissa ve Tolman'ı Blackguard'lardan önce bul.\r\n"
+    },
+    {
+      "id": "MaramoaPreoccupied2",
+      "topic": "Clarissa",
+      "en": "It is good to see you, son of the Ngakuramakoi.\r\n\r\nThere are days when I've questioned the Ancestors. Why bring me here, to Wraeclast, so far from all that I love?\r\n\r\nSeeing you vindicates their decision. It is easy to be Karui when you are surrounded by Karui, but to walk the Karui Way through the kingdom of Kitava, that is the true test of a warrior.\r\n\r\nAnd as is our fate, our calling demands our sweat and our blood, every moment of every day. Our youngest, Clarissa, went into the city to forage for supplies with her fool of a boyfriend, Tolman. They're overdue.\r\n\r\nHelp me, cousin. Help me find Clarissa and Tolman before the Blackguards do.",
+      "tr": "Seni görmek güzel, Ngakuramakoi'nin oğlu.\r\n\r\nAtaları sorguladığım günler oldu. Neden beni buraya, Wraeclast'a, sevdiğim her şeyden bu kadar uzağa getirdiler?\r\n\r\nSeni görmek kararlarını haklı çıkarıyor. Karuilerle çevriliyken Karui olmak kolaydır, ama Kitava'nın krallığında Karui Yolu'nda yürümek, işte bir savaşçının asıl sınavı budur.\r\n\r\nVe kaderimiz gereği, çağrımız her günün her anında terimizi ve kanımızı ister. En gencimiz Clarissa, o ahmak sevgilisi Tolman'la erzak toplamak için şehre çıktı. Dönmeleri gecikti.\r\n\r\nBana yardım et, kuzen. Clarissa ve Tolman'ı Blackguard'lardan önce bulmama yardım et."
+    },
+    {
+      "id": "MaramoaPreoccupied3",
+      "topic": "Clarissa",
+      "en": "You have the walk, the grace, of a woman who knows Death intimately. Men are born with that knowledge. We have to earn it. Yes, there's much that you and I might speak of but we have not the time now. Our youngest, Clarissa, went into the city to forage for supplies with her fool of a boyfriend, Tolman. They're overdue.\r\n\r\nWill you help me, Ranger? Can you find Clarissa and Tolman before the Blackguards do?",
+      "tr": "Ölümü yakından tanıyan bir kadının yürüyüşü, zarafeti var sende. Erkekler bu bilgiyle doğar. Biz onu kazanmak zorundayız. Evet, seninle konuşabileceğimiz çok şey var ama şimdi vaktimiz yok. En gencimiz Clarissa, o ahmak sevgilisi Tolman'la erzak toplamak için şehre çıktı. Dönmeleri gecikti.\r\n\r\nBana yardım eder misin, Ranger? Clarissa ve Tolman'ı Blackguard'lardan önce bulabilir misin?"
+    },
+    {
+      "id": "MaramoaOnBlackgaurds",
+      "topic": "The Ebony Legion",
+      "en": "Dominus and his Ebony Legion arrived some time ago. Now the Blackguards scour Sarn like hungry maggots on a carcass. What're they looking for? Only that which is best left unfound.",
+      "tr": "Dominus ve Ebony Legion bir süre önce geldi. Şimdi Blackguard'lar Sarn'ı leşteki aç kurtçuklar gibi didik didik ediyor. Ne mi arıyorlar? Yalnızca bulunmasa daha iyi olacak şeyi."
+    },
+    {
+      "id": "MaramoaTolmanClue",
+      "topic": "Tolman",
+      "en": "Tolman's dead then. Another victim of Piety's cruelty. Perhaps he escaped lightly. Look upon Grigor to see what life entails under Piety's influence.\r\n\r\nAnd there was no sign of Clarissa? Then she's either avoided capture or the Blackguards are keeping her for some other purpose. Either way, a shard of sunlight graces her survival. Find her, before that light wanes.",
+      "tr": "Demek Tolman öldü. Piety'nin zulmünün bir kurbanı daha. Belki de ucuz kurtuldu. Piety'nin etkisi altında hayatın neye benzediğini görmek için Grigor'a bak.\r\n\r\nClarissa'dan da hiç iz yok muydu? O zaman ya yakalanmaktan kurtuldu ya da Blackguard'lar onu başka bir amaç için tutuyor. Hangisi olursa olsun, hayatta olması bir güneş kırıntısı gibi. O ışık sönmeden onu bul."
+    },
+    {
+      "id": "MaramoaClarissaClue",
+      "topic": "Clarissa",
+      "en": "Maramoa Patua thanks you, exile, for returning our Clarissa to us. She is the gentle heart of this place, a spirit still capable of love in this wasteland of hatred.\r\n\r\nYet that gentle heart remains in jeopardy. Tolman isn't deserving of Clarissa, but she'll not smile until he's by her side.",
+      "tr": "Clarissa'mızı bize geri getirdiğin için Maramoa Patua sana teşekkür ediyor, sürgün. O bu yerin şefkatli kalbi, bu nefret çorağında hâlâ sevebilen bir ruh.\r\n\r\nAma o şefkatli kalp hâlâ tehlikede. Tolman, Clarissa'yı hak etmiyor ama Clarissa, o yanına dönmeden gülümsemez."
+    },
+    {
+      "id": "MaramoaClarissaClue2",
+      "topic": "Clarissa",
+      "en": "Maramoa Patua thanks you, son of the Ngakuramakoi, for returning our Clarissa to us. She is the gentle heart of this place, a spirit still capable of love in this wasteland of hatred.\r\n\r\nYet that gentle heart remains in jeopardy. Tolman isn't deserving of Clarissa, but she'll not smile until he's by her side.\r\n\r\nThere are days when I've questioned the Ancestors. Why bring me here, to Wraeclast, so far from all that I love? \r\n\r\nSeeing you vindicates their decision. It is easy to be Karui when you are surrounded by Karui, but to walk the Karui Way through this accursed land, that is the true test of a warrior. \r\n\r\nAnd as is our fate, our calling demands our sweat and our blood, every moment of every day. Help us, cousin. Help us by finding Tolman.",
+      "tr": "Clarissa'mızı bize geri getirdiğin için Maramoa Patua sana teşekkür ediyor, Ngakuramakoi'nin oğlu. O bu yerin şefkatli kalbi, bu nefret çorağında hâlâ sevebilen bir ruh.\r\n\r\nAma o şefkatli kalp hâlâ tehlikede. Tolman, Clarissa'yı hak etmiyor ama Clarissa, o yanına dönmeden gülümsemez.\r\n\r\nAtaları sorguladığım günler oldu. Neden beni buraya, Wraeclast'a, sevdiğim her şeyden bu kadar uzağa getirdiler? \r\n\r\nSeni görmek kararlarını haklı çıkarıyor. Karuilerle çevriliyken Karui olmak kolaydır, ama bu lanetli topraklarda Karui Yolu'nda yürümek, işte bir savaşçının asıl sınavı budur. \r\n\r\nVe kaderimiz gereği, çağrımız her günün her anında terimizi ve kanımızı ister. Bize yardım et, kuzen. Tolman'ı bularak bize yardım et."
+    },
+    {
+      "id": "MaramoaClarissaClue3",
+      "topic": "Clarissa",
+      "en": "Maramoa Patua thanks you for returning our Clarissa to us. She is the gentle heart of this place, a spirit still capable of love in this wasteland of hatred.\r\n\r\nYet that gentle heart remains in jeopardy. Tolman isn't deserving of Clarissa, but she'll not smile until he's by her side.\r\n\r\nYou have the walk, the grace, of a woman who knows Death intimately. Men are born with that knowledge. We have to earn it. \r\n\r\nSo from one woman to another, I ask for your help, Ranger. Please, find Tolman for us.",
+      "tr": "Clarissa'mızı bize geri getirdiğin için Maramoa Patua sana teşekkür ediyor. O bu yerin şefkatli kalbi, bu nefret çorağında hâlâ sevebilen bir ruh.\r\n\r\nAma o şefkatli kalp hâlâ tehlikede. Tolman, Clarissa'yı hak etmiyor ama Clarissa, o yanına dönmeden gülümsemez.\r\n\r\nÖlümü yakından tanıyan bir kadının yürüyüşü, zarafeti var sende. Erkekler bu bilgiyle doğar. Biz onu kazanmak zorundayız. \r\n\r\nBu yüzden, kadın kadına, senden yardım istiyorum, Ranger. Lütfen, Tolman'ı bizim için bul."
+    },
+    {
+      "id": "MaramoaClarissaReward",
+      "topic": "Clarissa",
+      "en": "Tolman's dead then. Another victim of Piety's cruelty. Perhaps he escaped lightly. Look upon Grigor to see what life entails under Piety's influence.\r\n\r\nI give you this, in recognition of all that you have done for us. We shall mourn Tolman's death as we shall treasure Clarissa's life.",
+      "tr": "Demek Tolman öldü. Piety'nin zulmünün bir kurbanı daha. Belki de ucuz kurtuldu. Piety'nin etkisi altında hayatın neye benzediğini görmek için Grigor'a bak.\r\n\r\nBizim için yaptığın her şeyin karşılığı olarak bunu sana veriyorum. Tolman'ın ölümünün yasını tutacağız, Clarissa'nın hayatını da baş tacı edeceğiz."
+    },
+    {
+      "id": "MaramoaOnClarissa",
+      "topic": "Tolman",
+      "en": "Clarissa will weep for Tolman. She must. The cloud is darkest before the rain.",
+      "tr": "Clarissa, Tolman için ağlayacak. Ağlamalı. Yağmurdan önce bulut en karanlık hâlindedir."
+    },
+    {
+      "id": "MaramoaOnHargan",
+      "topic": "Hargan",
+      "en": "Hargan is a man of many claims, and those claims seldom dance harmoniously together. A lie is a death sentence in Ngamakanui, so I was raised a daughter of Truth. Hargan is a son of self interest. He's no warrior nor spirit-singer; He's a <italic>{korangi}. I don't know the right word in Oriathan, but in Karui it means 'he who wins wars with false promises'.",
+      "tr": "Hargan pek çok iddiası olan bir adam ve o iddialar nadiren uyum içinde dans eder. Ngamakanui'de yalanın cezası ölümdür, bu yüzden ben Gerçeğin kızı olarak yetiştirildim. Hargan ise çıkarın oğlu. Ne savaşçı ne ruh-şarkıcısı; o bir <italic>{korangi}. Oriath dilinde doğru kelimeyi bilmiyorum ama Karui dilinde 'savaşları sahte vaatlerle kazanan' demek."
+    },
+    {
+      "id": "MaramoaOnGrigor",
+      "topic": "Grigor",
+      "en": "Grigor straddles two worlds. One foot planted on this soil, one in the dirt of spirit and shadow. When you speak with him, be sure to know from which world his words arise.",
+      "tr": "Grigor iki dünyaya birden basıyor. Bir ayağı bu toprakta, öteki ruh ve gölgenin toprağında. Onunla konuşurken sözlerinin hangi dünyadan geldiğini iyi ayırt et."
+    },
+    {
+      "id": "MaramoaOnRebellion",
+      "topic": "The Purity Rebellion",
+      "en": "It's an often-told story among the Karui. How Voll of Thebrus bent his knee to my ancestor, King Kaom, and promised freedom in return for war. While Voll raised his Purity Rebellion in the heart of the Empire, Kaom took Lord Lioneye's head and the southern coast all the way to the Siren's Cove. It was the greatest conquest the Karui had ever seen.",
+      "tr": "Karuiler arasında sık anlatılan bir hikâyedir. Thebruslu Voll'un atam Kral Kaom'un önünde diz çöküp savaş karşılığında özgürlük vaat etmesi. Voll Saflık İsyanı'nı İmparatorluğun kalbinde başlatırken Kaom, Lord Lioneye'ın başını ve Siren's Cove'a kadar bütün güney kıyısını aldı. Karuilerin gördüğü en büyük fetihti bu."
+    },
+    {
+      "id": "MaramoaGraviciusQuest",
+      "topic": "General Gravicius",
+      "en": "General Gravicius demands absolute obedience from his Blackguards... meaning he's surrounded himself with cowards and lackwits unable to lift a finger without orders.\r\n\r\nIf you are able, traverse the river and murder Gravicius in his own barracks. You'll be ripping the very mind from the skulls of our enemies.",
+      "tr": "General Gravicius, Blackguard'larından mutlak itaat ister... yani etrafını emir almadan parmağını kıpırdatamayan korkaklar ve akılsızlarla doldurmuş.\r\n\r\nYapabilirsen nehri geçip Gravicius'u kendi kışlasında öldür. Düşmanlarımızın kafataslarından aklın ta kendisini söküp alacaksın."
+    },
+    {
+      "id": "MaramoaGraviciusReward",
+      "topic": "General Gravicius",
+      "en": "You are the true spirit of <italic>{makoru}, the shark. Not the cowardly beast that sinks its teeth into the lonely swimmer. You strike the <italic>{waikoama}, the canoe, spilling a feast of men into the water. Hunters turned hunted that you dine on at your pleasure.\r\n\r\nHave this, Makoru.",
+      "tr": "Sen <italic>{makoru}'nun, köpekbalığının gerçek ruhusun. Yalnız yüzücüye dişlerini geçiren korkak hayvan değil. Sen <italic>{waikoama}'ya, kanoya vurur, suya bir insan ziyafeti dökersin. Avcıyken av olanları dilediğin gibi yersin.\r\n\r\nAl bunu, Makoru."
+    },
+    {
+      "id": "MaramoaOnGraviciusDead",
+      "topic": "General Gravicius",
+      "en": "You are the true spirit of <italic>{makoru}, the shark. Not the cowardly beast that sinks its teeth into the lonely swimmer. You strike the <italic>{waikoama}, the canoe, spilling a feast of men into the water. Hunters turned hunted that you dine on at your pleasure.",
+      "tr": "Sen <italic>{makoru}'nun, köpekbalığının gerçek ruhusun. Yalnız yüzücüye dişlerini geçiren korkak hayvan değil. Sen <italic>{waikoama}'ya, kanoya vurur, suya bir insan ziyafeti dökersin. Avcıyken av olanları dilediğin gibi yersin."
+    },
+    {
+      "id": "MaramoaOnUndying",
+      "topic": "The Undying",
+      "en": "Citizens of Sarn that was... the Undying have been around for hundreds of years. Left to their own devices, they're likely to survive for hundreds more.\r\n\r\nStill, they're not immune to mortality's touch. They can be killed... with some difficulty.",
+      "tr": "Bir zamanlar Sarn'ın vatandaşlarıydılar... Ölümsüzler yüzlerce yıldır buralarda. Kendi hâllerine bırakılırsa büyük ihtimalle yüzlerce yıl daha yaşarlar.\r\n\r\nYine de ölümün dokunuşundan muaf değiller. Öldürülebilirler... biraz zorlukla."
+    },
+    {
+      "id": "MaramoaOnCrossing",
+      "topic": "Crossing the River",
+      "en": "If I knew how to cross the river safely, I'd be wearing Gravicius' head on my belt.",
+      "tr": "Nehri güvenle nasıl geçeceğimi bilseydim, Gravicius'un kafası şimdi kemerimde asılı olurdu."
+    },
+    {
+      "id": "MaramoaOnSewers",
+      "topic": "Crossing the River",
+      "en": "Traversing the sewers under the river. I should have thought of that myself. Yet, the more of a picture you paint of that Undying concoction in the sewers, the less I want to see it.\r\n\r\nIf you manage to destroy it, expect a storm of undeath to descend upon you. The dark is their home, and there'd be nowhere more homely to the Undying than a pitch-swathed drain under a river.",
+      "tr": "Nehrin altındaki lağımlardan geçmek. Bunu kendim düşünmeliydim. Ama lağımdaki o Ölümsüz karışımını anlattıkça onu görmeyi o kadar az istiyorum.\r\n\r\nYok etmeyi başarırsan, üzerine bir ölümsüzlük fırtınasının çökmesini bekle. Karanlık onların evi ve Ölümsüzler için nehrin altındaki zifiri karanlık bir kanaldan daha sıcak bir yuva olamaz."
+    },
+    {
+      "id": "MaramoaOnStench",
+      "topic": "Crossing the River",
+      "en": "You found a way to the other side. Good, but stand no closer, please. Sewer with a tinge of roasted undeath... it's a powerful fragrance. Be sure to stand downwind of Gravicius' tent when you reach the Barracks. You wouldn't want to lose the element of surprise.",
+      "tr": "Öbür tarafa geçmenin bir yolunu buldun. Güzel ama daha fazla yaklaşma, lütfen. Kızarmış ölümsüzlük çeşnili lağım... güçlü bir koku. Barracks'a vardığında Gravicius'un çadırına göre rüzgâr altında durmaya dikkat et. Baskın avantajını yitirmek istemezsin."
+    },
+    {
+      "id": "MaramoaOnPiety",
+      "topic": "Piety",
+      "en": "There's still prey out there. An over-reaching witch, floundering out of her depth. Happy hunting, Makoru.",
+      "tr": "Dışarıda hâlâ av var. Haddini aşan, boyunu aşan sularda çırpınan bir cadı. İyi avlar, Makoru."
+    },
+    {
+      "id": "MaramoaPietyDead",
+      "topic": "Piety",
+      "en": "You have claimed the most worthy of prey, Makoru. Piety, the Mistress of Corruption. I'm not saying the war is over, but you've given Wraeclast a much needed respite. Because of you, this land lives to see another dawn.",
+      "tr": "En değerli avı sen aldın, Makoru. Piety, Yozlaşmanın Hanımı. Savaşın bittiğini söylemiyorum ama Wraeclast'a çok ihtiyaç duyduğu bir nefes aldırdın. Senin sayende bu topraklar bir şafak daha görecek."
+    },
+    {
+      "id": "MaramoaPietyDeadGrigor",
+      "topic": "Piety",
+      "en": "You have claimed the most worthy of prey, Makoru. Piety, the Mistress of Corruption. I'm not saying the war is over, but you've given Wraeclast a much needed respite. Because of you, this land lives to see another dawn.\r\n\r\nAnd don't forget that you've done Grigor a justice of some magnitude. He will wish to speak to you.",
+      "tr": "En değerli avı sen aldın, Makoru. Piety, Yozlaşmanın Hanımı. Savaşın bittiğini söylemiyorum ama Wraeclast'a çok ihtiyaç duyduğu bir nefes aldırdın. Senin sayende bu topraklar bir şafak daha görecek.\r\n\r\nGrigor'un hakkını epeyce aldığını da unutma. Seninle konuşmak isteyecek."
+    },
+    {
+      "id": "MaramoaPietyDeadClarissa",
+      "topic": "Piety",
+      "en": "You have claimed the most worthy of prey, Makoru. Piety, the Mistress of Corruption. I'm not saying the war is over, but you've given Wraeclast a much needed respite. Because of you, this land lives to see another dawn.\r\n\r\nAnd don't forget that you've done Clarissa a justice of some magnitude. She will wish to speak to you.",
+      "tr": "En değerli avı sen aldın, Makoru. Piety, Yozlaşmanın Hanımı. Savaşın bittiğini söylemiyorum ama Wraeclast'a çok ihtiyaç duyduğu bir nefes aldırdın. Senin sayende bu topraklar bir şafak daha görecek.\r\n\r\nClarissa'nın hakkını epeyce aldığını da unutma. Seninle konuşmak isteyecek."
+    },
+    {
+      "id": "MaramoaPietyDeadBoth",
+      "topic": "Piety",
+      "en": "You have claimed the most worthy of prey, Makoru. Piety, the Mistress of Corruption. I'm not saying the war is over, but you've given Wraeclast a much needed respite. Because of you, this land lives to see another dawn.\r\n\r\nAnd don't forget that you've done Grigor and Clarissa a justice of some magnitude. They will wish to speak to you.",
+      "tr": "En değerli avı sen aldın, Makoru. Piety, Yozlaşmanın Hanımı. Savaşın bittiğini söylemiyorum ama Wraeclast'a çok ihtiyaç duyduğu bir nefes aldırdın. Senin sayende bu topraklar bir şafak daha görecek.\r\n\r\nGrigor'la Clarissa'nın hakkını epeyce aldığını da unutma. Seninle konuşmak isteyecekler."
+    },
+    {
+      "id": "MaramoaOnDominus",
+      "topic": "Dominus",
+      "en": "To kill a man like Dominus, that's an accomplishment worthy of Kaom, my greatest ancestor. Were we in Ngamakanui, I'd make you a <i>{makanga}, an honoured warrior. But we are not in Ngamakanui. We dwell in a city of death, and my respect is all the honour I can bestow on you.",
+      "tr": "Dominus gibi bir adamı öldürmek, en büyük atam Kaom'a layık bir başarı. Ngamakanui'de olsaydık seni bir <i>{makanga}, onurlu bir savaşçı yapardım. Ama Ngamakanui'de değiliz. Bir ölüm şehrinde yaşıyoruz ve sana verebileceğim tek onur saygım."
+    },
+    {
+      "id": "MaramoaOnPietyAndDominus",
+      "topic": "Piety and Dominus",
+      "en": "You have claimed the most worthy of prey, Makoru. Piety and Dominus, the Harbingers of Nightmare. I'm not saying the war is over, but you've given Wraeclast a much needed respite. Because of you, this land lives to see another dawn.",
+      "tr": "En değerli avı sen aldın, Makoru. Piety ve Dominus, Kâbusun Habercileri. Savaşın bittiğini söylemiyorum ama Wraeclast'a çok ihtiyaç duyduğu bir nefes aldırdın. Senin sayende bu topraklar bir şafak daha görecek."
+    },
+    {
+      "id": "MaramoaRibbonSpoolClue",
+      "topic": "The Ribbon Spool",
+      "en": "This Ribbon Spool device... why would the Blackguards want to protect it, on this side of the river too? What is its import to them? And why have they not taken it back to their encampment?\r\n\r\nI give you only questions, I know. You found it near the Solaris Temple? Then perhaps that's where you should look for your answers.",
+      "tr": "Bu Ribbon Spool aygıtı... Blackguard'lar neden onu korumak istesin, hem de nehrin bu yakasında? Onlar için ne önemi var? Ve neden onu kamplarına geri götürmediler?\r\n\r\nSana sorudan başka bir şey veremiyorum, biliyorum. Onu Solaris Temple'ın yakınında mı buldun? O zaman belki de cevaplarını orada aramalısın."
+    }
+  ]
+}

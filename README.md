@@ -196,6 +196,12 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Alira**: Baştan çıkarıcı, tehditkâr haydut lideri. "Canım", "şekerim" gibi hitaplarla tatlı tatlı tehdit eder.
   - **Kraityn**: Sokak ağzıyla konuşan, hesapçı haydut. Argo ve bahçe benzetmeleri kullanır ("tüymek", "Eline sağlık").
   - **Oak**: Kendini barış getiren kral sanan kibirli haydut. Ağdalı, ahlak dersi veren bir dil kullanır.
+  - **Clarissa**: Genç, içten, Tolman'ın yasını tutan Oriathlı kız. Piety'yi eskiden tanır, ondan acı acı söz eder.
+  - **Maramoa**: Gururlu Karui savaşçı kadın. Ağırbaşlı, törensi konuşur; Karui sözcükleri ve av benzetmeleri kullanır.
+  - **Hargan**: Alaycı, çıkarcı kaçakçı. Sokak ağzıyla, şakacı ve iğneleyici konuşur ("ceylan gözlü âşıklar").
+  - **Grigor**: Piety'nin deneylerinden sağ çıkmış, acı dilli Ezomyte şairi. Kaba ama şiirsel konuşur.
+  - **Dialla**: Yüzyıllardır yaşayan deli Gemling Kraliçesi. Kopuk, tekrarlı, tuhaf cümlelerle konuşur ("Hamamböceği-Değil").
+  - **Siosa**: Tabloya hapsolmuş nazik Karui bilgini. Kibar, kitabi ve biraz telaşlı konuşur.
 - Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
 - Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun

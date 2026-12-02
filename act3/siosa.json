@@ -1,0 +1,96 @@
+{
+  "npc": "Siosa",
+  "act": 3,
+  "dialogues": [
+    {
+      "id": "SiosaIntro",
+      "topic": "Introduction",
+      "en": "Please, do not be alarmed. I am neither monster nor murderer, though that <i>{is} the duality of existence that defines Sarn these days.\r\n\r\nMy name is Siosa Foaga, and I have the bleak honour of being the sole scholar to the Imperius Intellection, this grand repository of knowledge you see about you. May Reason preserve us.",
+      "tr": "Lütfen, telaşlanma. Ne canavarım ne de katil, gerçi bugünlerde Sarn'ı tanımlayan varoluş ikiliği <i>{bu}.\r\n\r\nAdım Siosa Foaga ve etrafında gördüğün bu görkemli bilgi hazinesi Imperius Intellection'ın tek bilgini olmanın kasvetli onuruna sahibim. Akıl bizi korusun."
+    },
+    {
+      "id": "SiosaIntro2",
+      "topic": "Introduction",
+      "en": "A Karui! By the Ancestors! It has been so long since I saw my own kind in the flesh.\r\n\r\nMy name is Siosa Foaga, and I have the bleak honour of being the sole scholar to the Imperius Intellection, this grand repository of knowledge you see about you. May Reason preserve us.",
+      "tr": "Bir Karui! Atalar adına! Kendi soyumdan birini canlı kanlı görmeyeli çok uzun zaman oldu.\r\n\r\nAdım Siosa Foaga ve etrafında gördüğün bu görkemli bilgi hazinesi Imperius Intellection'ın tek bilgini olmanın kasvetli onuruna sahibim. Akıl bizi korusun."
+    },
+    {
+      "id": "SiosaPageQuest",
+      "topic": "Four Golden Pages",
+      "en": "In more mundane circumstances it would be preposterous to ask this of you, an utter stranger, but given that I don't know in which century I might see another pair of flesh and bone hands...\r\n\r\nThere's a door, you see, concealed behind the shelves... it leads into the Archives. That's where Icius Perandus concealed his Golden Pages. Can you see how maddening that would be for me? No, of course you can't. Ridiculous of me to... suffice to say that they are beyond my reach.\r\n\r\nFour Vaalish texts they are, of priceless historical insight. Please, find my friend's Golden Pages and bring them to me. You will be rewarded. I vow it before the Ancestors.",
+      "tr": "Daha sıradan koşullarda bunu senden, tamamen bir yabancıdan istemek saçma olurdu ama bir daha hangi yüzyılda etten kemikten bir çift el göreceğimi bilmediğime göre...\r\n\r\nBak, rafların arkasına gizlenmiş bir kapı var... Archives'a açılıyor. Icius Perandus Golden Page'lerini orada saklamıştı. Bunun benim için ne kadar çıldırtıcı olduğunu görebiliyor musun? Hayır, elbette göremezsin. Ne saçma, ben de tutmuş... şu kadarını söyleyeyim, erişimimin dışındalar.\r\n\r\nPaha biçilmez tarihsel kavrayış sunan dört Vaal metni bunlar. Lütfen, dostumun Golden Page'lerini bulup bana getir. Ödüllendirileceksin. Ataların huzurunda yemin ederim."
+    },
+    {
+      "id": "SiosaPagesDelivered",
+      "topic": "Four Golden Pages",
+      "en": "By the Ancestors, it's good to see fresh words in front of me.\r\n\r\nNow, my translation skills are not what Icius' were. I can achieve a meagre paraphrase, at best. But a little knowledge is better than none, is it not?\r\n\r\nLet us begin.\r\n",
+      "tr": "Atalar adına, önümde yeni sözcükler görmek ne güzel.\r\n\r\nYalnız, çeviride Icius kadar iyi değilim. En iyi ihtimalle cılız bir yorum yapabilirim. Ama az bilgi hiç yoktan iyidir, değil mi?\r\n\r\nBaşlayalım.\r\n"
+    },
+    {
+      "id": "SiosaPagesReward",
+      "topic": "Four Golden Pages",
+      "en": "This tapestry of truth is a threadbare cloth indeed. But at least you have allowed me to begin the first few stitches in its restoration... and to settle the memory of a dear friend.\r\n\r\nIn return, allow me to give you this. A little practical wisdom to improve your lot.",
+      "tr": "Bu gerçeklik dokuması gerçekten de lime lime olmuş bir kumaş. Ama en azından onu onarmak için ilk birkaç dikişi atmama izin verdin... ve sevgili bir dostun hatırasını huzura kavuşturmama.\r\n\r\nKarşılığında sana bunu vermeme izin ver. Hâlini iyileştirmek için biraz pratik bilgelik."
+    },
+    {
+      "id": "SiosaOnArchives",
+      "topic": "Archives",
+      "en": "It is the Karui Way to observe nature in nature. The fish without the sea is no longer a fish. It is dinner. \r\n\r\nThe Eternals did not see it that way. An Eternal catches the fish, guts the fish, preserves the fish and places it in a box. Only then does the Eternal feel he truly understands the fish.",
+      "tr": "Doğayı doğanın içinde gözlemlemek Karui Yolu'dur. Denizsiz balık artık balık değildir. Akşam yemeğidir. \r\n\r\nEternal'lar böyle görmezdi. Bir Eternal balığı yakalar, temizler, saklar ve bir kutuya koyar. Eternal ancak o zaman balığı gerçekten anladığını hisseder."
+    },
+    {
+      "id": "SiosaTranslation1",
+      "topic": "Page One Translation",
+      "en": "My word. Vaalish contextualised syntax is a slippery eel indeed. Let me see if I can grab it by the gills...\r\n\r\nThey carried their virtue gems to... \"Doryani's bed\"... no, that's not quite right. Ah yes, Doryani's <i>{cradle}. The historian finishes that it was a price they needed to pay to ensure a Vaalish future.\r\n\r\nA cradle of virtue gems? What sort of 'Vaalish future' did Doryani hope to ensure?",
+      "tr": "Aman. Vaal dilinin bağlamsal sözdizimi gerçekten kaygan bir yılanbalığı. Bakalım onu solungaçlarından yakalayabilecek miyim...\r\n\r\nErdem taşlarını... \"Doryani'nin yatağına\" taşıdılar... hayır, tam doğru değil. Ah evet, Doryani'nin <i>{beşiğine}. Tarihçi, bunun bir Vaal geleceğini güvenceye almak için ödemeleri gereken bir bedel olduğunu söyleyerek bitiriyor.\r\n\r\nErdem taşlarından bir beşik mi? Doryani nasıl bir 'Vaal geleceğini' güvenceye almayı umuyordu?"
+    },
+    {
+      "id": "SiosaTranslation2",
+      "topic": "Page Two Translation",
+      "en": "Splendid. Let's see what this page has to offer us... It talks of Queen Atziri. Now here's a portentous line:\r\n\r\n<i>{She drenches her altars with the blood of those deranged enough to question her vision.}\r\n\r\nThe next piece is a real eye-crosser, but I believe it refers to a 'communion', something to do with the harvest moon? Again, Doryani seems at the heart of it.\r\n\r\nGood, this line I can read without issue:\r\n\r\n<i>{This will be our final night of fear, our final night of suffering.}\r\n\r\nSacrifice, communion, the harvest moon... an unsettling combination.",
+      "tr": "Harika. Bakalım bu sayfa bize ne sunacak... Kraliçe Atziri'den bahsediyor. İşte uğursuz bir satır:\r\n\r\n<i>{Sunaklarını, onun vizyonunu sorgulayacak kadar aklını yitirmişlerin kanıyla sırılsıklam eder.}\r\n\r\nSonraki kısmı okurken gözlerim şaşı oldu ama sanırım bir 'birleşme'den bahsediyor, hasat ayıyla ilgili bir şey mi? Yine Doryani işin merkezinde gibi.\r\n\r\nGüzel, bu satırı sorunsuz okuyabiliyorum:\r\n\r\n<i>{Bu bizim son korku gecemiz, son ıstırap gecemiz olacak.}\r\n\r\nKurban, birleşme, hasat ayı... huzursuz edici bir birleşim."
+    },
+    {
+      "id": "SiosaTranslation3",
+      "topic": "Page Three Translation",
+      "en": "Oh my, this first line is frighteningly clear:\r\n\r\n<i>{Our Queen is dead. Doryani is dead. So many have fallen. So many have changed.}\r\n\r\nThe latter text is almost indecipherable. It practically hums with agitation. Let me see... I can make out the words \"sleep\", \"nightmare\" and... \"the Beast\", whatever that may be. Our historian finishes with:\r\n\r\n<i>{We have succeeded where our forebears did not. We have failed ourselves.}\r\n\r\nI need not imagine the fall of the Vaal. I saw the nightmare with my own eyes.",
+      "tr": "Aman Tanrım, bu ilk satır korkutucu derecede açık:\r\n\r\n<i>{Kraliçemiz öldü. Doryani öldü. Pek çoğu düştü. Pek çoğu değişti.}\r\n\r\nSonraki metin neredeyse okunmaz hâlde. Satırlar adeta huzursuzlukla uğulduyor. Bakalım... \"uyku\", \"kâbus\" ve... \"Canavar\" kelimelerini seçebiliyorum, o her neyse. Tarihçimiz şöyle bitiriyor:\r\n\r\n<i>{Atalarımızın başaramadığını başardık. Kendimizi yüzüstü bıraktık.}\r\n\r\nVaal'ın çöküşünü hayal etmeme gerek yok. O kâbusu kendi gözlerimle gördüm."
+    },
+    {
+      "id": "SiosaTranslation4",
+      "topic": "Page Four Translation",
+      "en": "Strange. I was put in charge of dating the most antiquated of texts. This parchment, it's a remarkable copy, but it's no original. Much younger.\r\n\r\nOh my... listen to this!\r\n\r\n<i>{My dearest Icius,}\r\n\r\n<i>{I have been enlightened beyond expectation. Your work in translating these artefacts is worthy of the highest recompense, and thus I am delighted to offer you a position in my personal laboratory. Please do not give your escorts any consternation. I would be most pained to see such a precious asset damaged in any way.}\r\n\r\n<i>{I very much look forward to working with you, Icius Perandus.}\r\n\r\n<i>{Your friend and admirer,}\r\n\r\n<i>{Malachai}\r\n\r\nPoor, poor Icius. Wherever you went, my pity goes with you.",
+      "tr": "Garip. En eski metinleri tarihlendirmekle görevlendirilmiştim. Bu parşömen olağanüstü bir kopya ama aslı değil. Çok daha yeni.\r\n\r\nAman Tanrım... şunu dinle!\r\n\r\n<i>{Sevgili Icius,}\r\n\r\n<i>{Beklentimin çok ötesinde aydınlandım. Bu eserleri çevirmedeki çalışman en yüksek karşılığa layık, bu yüzden sana kişisel laboratuvarımda bir görev teklif etmekten mutluluk duyuyorum. Lütfen refakatçilerini hiçbir şekilde telaşlandırma. Böylesine değerli bir varlığın herhangi bir şekilde zarar gördüğünü görmek beni çok üzerdi.}\r\n\r\n<i>{Seninle çalışmayı sabırsızlıkla bekliyorum, Icius Perandus.}\r\n\r\n<i>{Dostun ve hayranın,}\r\n\r\n<i>{Malachai}\r\n\r\nZavallı, zavallı Icius. Nereye gittiysen yüreğim sana yanıyor."
+    },
+    {
+      "id": "SiosaOnPainting",
+      "topic": "The Painting",
+      "en": "It was a Karui <i>{motiata} that discarded my failing body of flesh in favour of canvas and oil. An ancient song and a momentary lapse in judgement that I've had more than enough time to regret.",
+      "tr": "Çürüyen et bedenimi tuval ve yağlıboya uğruna atan bir Karui <i>{motiata}'sıydı. Kadim bir şarkı ve pişman olmak için fazlasıyla zamanım olan anlık bir muhakeme hatası."
+    },
+    {
+      "id": "SiosaOnDoryani",
+      "topic": "Doryani",
+      "en": "I suppose every civilisation has its Doryani... its Malachai. Men of divine talent and demented ambition. Without them, history would be a far less 'interesting' place.",
+      "tr": "Sanırım her uygarlığın bir Doryani'si... bir Malachai'si vardır. İlahi yetenekli ve çılgın hırslı adamlar. Onlar olmasa tarih çok daha az 'ilginç' bir yer olurdu."
+    },
+    {
+      "id": "SiosaOnMalachai",
+      "topic": "Malachai",
+      "en": "How Malachai survived the Purity Rebellion, I don't know. He was at Emperor Voll's side before Chitus' corpse was even cold.\r\n\r\nI suppose Voll found him as difficult to refuse as Icius did.",
+      "tr": "Malachai Saflık İsyanı'ndan nasıl sağ çıktı, bilmiyorum. Chitus'un cesedi daha soğumadan İmparator Voll'un yanındaydı.\r\n\r\nSanırım Voll de onu reddetmeyi Icius kadar zor buldu."
+    },
+    {
+      "id": "SiosaOnAtziri",
+      "topic": "Queen Atziri",
+      "en": "Malachai would never have risen so far without the patronage of an emperor like Chitus. It would appear that Doryani and Queen Atziri shared a similar relationship.\r\n\r\nIt was said of the beautiful Atziri that she \"wished to see her likeness reflected in the still waters of history\". Chitus was no less self-impressed.\r\n\r\nOf all the Sins, Vanity is the most hideous.",
+      "tr": "Malachai, Chitus gibi bir imparatorun himayesi olmadan asla bu kadar yükselemezdi. Görünüşe göre Doryani ile Kraliçe Atziri arasında da benzer bir ilişki varmış.\r\n\r\nGüzel Atziri için \"suretinin tarihin durgun sularında yansımasını görmek istediği\" söylenirdi. Chitus da kendini beğenmişlikte ondan geri kalmazdı.\r\n\r\nBütün Günahlar arasında en iğrenci Kibir'dir."
+    },
+    {
+      "id": "SiosaOnCataclysm",
+      "topic": "Cataclysm",
+      "en": "Sarn fell in the course of an hour, no more. A tempest raged down from the mountains and engulfed the city, throwing it into midday darkness.\r\n\r\nI saw madness in my colleagues' eyes. Watched as the most rational men in the Empire jabbered and slavered and slaughtered each other.\r\n\r\nI witnessed Trinian, our gemling Intellectus Prime, engulfed by the radiance of his flaming cranial gem and wither, like a grape in the sun, into a thing of desiccation and famishment.\r\n\r\nI've seen mountains spew fire in Ngamakanui. I've seen waves as tall as trees and winds that leveled warriors and walls alike. Nature is what nature is.\r\n\r\nThere was nothing natural about the cataclysm.",
+      "tr": "Sarn bir saat içinde düştü, fazlası değil. Dağlardan kopan bir fırtına şehri yutup öğle vaktini karanlığa gömdü.\r\n\r\nMeslektaşlarımın gözlerinde deliliği gördüm. İmparatorluğun en akılcı adamlarının saçmaladığını, salyalar akıttığını, birbirini katlettiğini izledim.\r\n\r\nGemling Intellectus Prime'ımız Trinian'ın, alev alan kafatası taşının ışıltısına gömüldüğünü ve güneşteki bir üzüm gibi büzülüp kurumuş, açlıktan kavrulmuş bir şeye dönüştüğünü gördüm.\r\n\r\nNgamakanui'de dağların ateş kustuğunu gördüm. Ağaç boyunda dalgalar, savaşçıları da duvarları da yerle bir eden rüzgârlar gördüm. Doğa, doğadır.\r\n\r\nFelakette doğal hiçbir şey yoktu."
+    }
+  ]
+}

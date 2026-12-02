@@ -1,0 +1,975 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Quest Complete - You have vanquished the Vaal Oversoul. You are now able to travel to Act 3.",
+      "tr": "Görev Tamamlandı - Vaal Oversoul'u yendin. Artık Act 3'e geçebilirsin."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Find the Sarn encampment",
+      "tr": "Sarn kampını bul"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Quest Complete - You have rescued Clarissa and returned Tolman's bracelet to her.",
+      "tr": "Görev Tamamlandı - Clarissa'yı kurtarıp Tolman'ın bileziğini ona geri verdin."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Quest Complete - You have rescued Clarissa and returned Tolman's bracelet to her. Speak with her for a reward.",
+      "tr": "Görev Tamamlandı - Clarissa'yı kurtarıp Tolman'ın bileziğini ona geri verdin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Quest Complete - You have rescued Clarissa and brought her Tolman's bracelet. Talk to Maramoa in town for a reward.",
+      "tr": "Görev Tamamlandı - Clarissa'yı kurtarıp ona Tolman'ın bileziğini getirdin. Ödülün için kasabada Maramoa ile konuş."
+    },
+    {
+      "context": "Lost in Love (map pin)",
+      "en": "Talk to Maramoa for your reward",
+      "tr": "Ödülün için Maramoa ile konuş"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Quest Complete - You have rescued Clarissa and brought her Tolman's bracelet. Talk to Clarissa and Maramoa in town for rewards.",
+      "tr": "Görev Tamamlandı - Clarissa'yı kurtarıp ona Tolman'ın bileziğini getirdin. Ödüllerin için kasabada Clarissa ve Maramoa ile konuş."
+    },
+    {
+      "context": "Lost in Love (map pin)",
+      "en": "Talk to Maramoa",
+      "tr": "Maramoa ile konuş"
+    },
+    {
+      "context": "Lost in Love (map pin)",
+      "en": "Talk to Clarissa",
+      "tr": "Clarissa ile konuş"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Get Tolman's bracelet from the Crematorium.",
+      "tr": "Tolman'ın bileziğini Crematorium'dan al."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Get Tolman's bracelet",
+      "tr": "Tolman'ın bileziğini al"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have rescued Clarissa and found Tolman. Bring his bracelet to her in the Sarn Encampment.",
+      "tr": "Clarissa'yı kurtarıp Tolman'ı buldun. Bileziğini Sarn Encampment'taki Clarissa'ya götür."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Bring Tolman's bracelet to Clarissa",
+      "tr": "Tolman'ın bileziğini Clarissa'ya götür"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have rescued Clarissa and found Tolman in the Crematorium. Defeat the guards and rescue him.",
+      "tr": "Clarissa'yı kurtarıp Tolman'ı Crematorium'da buldun. Muhafızları yenip onu kurtar."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Defeat the guards and rescue Tolman",
+      "tr": "Muhafızları yenip Tolman'ı kurtar"
+    },
+    {
+      "context": "Lost in Love (map pin)",
+      "en": "Kill Piety and her guards",
+      "tr": "Piety'yi ve muhafızlarını öldür"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have rescued Clarissa but still need to find Tolman in the Crematorium.",
+      "tr": "Clarissa'yı kurtardın ama Tolman'ı hâlâ Crematorium'da bulman gerek."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Find Tolman in the Crematorium",
+      "tr": "Tolman'ı Crematorium'da bul"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have found Tolman in the Crematorium and taken his bracelet. You have also found Clarissa in the City of Sarn. Defeat the guards and rescue her.",
+      "tr": "Tolman'ı Crematorium'da bulup bileziğini aldın. Clarissa'yı da City of Sarn'da buldun. Muhafızları yenip onu kurtar."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Defeat the guards and rescue Clarissa",
+      "tr": "Muhafızları yenip Clarissa'yı kurtar"
+    },
+    {
+      "context": "Lost in Love (map pin)",
+      "en": "Kill Clarissa's guards",
+      "tr": "Clarissa'nın muhafızlarını öldür"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have found Tolman in the Crematorium and Clarissa in the City of Sarn. Defeat the guards and rescue them.",
+      "tr": "Tolman'ı Crematorium'da, Clarissa'yı City of Sarn'da buldun. Muhafızları yenip onları kurtar."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Defeat the guards",
+      "tr": "Muhafızları yen"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have found a girl in the City of Sarn tied up by some Blackguards. Defeat them and free her.",
+      "tr": "City of Sarn'da bazı Blackguard'ların bağladığı bir kız buldun. Onları yenip kızı serbest bırak."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Defeat the guards and rescue the girl",
+      "tr": "Muhafızları yenip kızı kurtar"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have found Clarissa in the City of Sarn but not Tolman. Defeat the guards and rescue her.",
+      "tr": "Clarissa'yı City of Sarn'da buldun ama Tolman'ı bulamadın. Muhafızları yenip onu kurtar."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have found Tolman in the Crematorium and taken his bracelet. Find Clarissa in the City of Sarn.",
+      "tr": "Tolman'ı Crematorium'da bulup bileziğini aldın. Clarissa'yı City of Sarn'da bul."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Find Clarissa",
+      "tr": "Clarissa'yı bul"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have found Tolman in the Crematorium but not Clarissa. Defeat the guards and rescue him.",
+      "tr": "Tolman'ı Crematorium'da buldun ama Clarissa'yı bulamadın. Muhafızları yenip onu kurtar."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Clarissa and Tolman have gone missing in the City of Sarn. Find them.",
+      "tr": "Clarissa ve Tolman, City of Sarn'da kayboldu. Onları bul."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Find Clarissa and Tolman",
+      "tr": "Clarissa ve Tolman'ı bul"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "You have found a bracelet belonging to Tolman, who is now dead. Return to town and find out more information about him.",
+      "tr": "Artık ölmüş olan Tolman'a ait bir bilezik buldun. Kasabaya dönüp onun hakkında daha fazla bilgi edin."
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Bring Tolman's bracelet to town",
+      "tr": "Tolman'ın bileziğini kasabaya götür"
+    },
+    {
+      "context": "Lost in Love",
+      "en": "Defeat Piety and her guards in the Crematorium.",
+      "tr": "Crematorium'da Piety'yi ve muhafızlarını yen."
+    },
+    {
+      "context": "The Gemling Queen",
+      "en": "Quest Complete - You have found the Gemling Queen, Lady Dialla.",
+      "tr": "Görev Tamamlandı - Gemling Kraliçesi Lady Dialla'yı buldun."
+    },
+    {
+      "context": "The Gemling Queen",
+      "en": "Find the tomb of the Gemling Queen in the Solaris Temple.",
+      "tr": "Solaris Temple'da Gemling Kraliçesi'nin mezarını bul."
+    },
+    {
+      "context": "The Gemling Queen",
+      "en": "Find the tomb of the Gemling Queen",
+      "tr": "Gemling Kraliçesi'nin mezarını bul"
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "Quest Complete - You have delivered the Ribbon Spool to Lady Dialla.",
+      "tr": "Görev Tamamlandı - Ribbon Spool'u Lady Dialla'ya teslim ettin."
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "You have returned the Ribbon Spool to Lady Dialla. Talk to her for a reward.",
+      "tr": "Ribbon Spool'u Lady Dialla'ya geri verdin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "The Ribbon Spool (map pin)",
+      "en": "Talk to Lady Dialla for your reward",
+      "tr": "Ödülün için Lady Dialla ile konuş"
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "You have recovered the Ribbon Spool from the Blackguards, now return it to Lady Dialla in the Solaris Temple.",
+      "tr": "Ribbon Spool'u Blackguard'lardan geri aldın, şimdi onu Solaris Temple'daki Lady Dialla'ya götür."
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "Return the Ribbon Spool to Lady Dialla",
+      "tr": "Ribbon Spool'u Lady Dialla'ya geri götür"
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "Search the Solaris Temple for a use for the Ribbon Spool.",
+      "tr": "Ribbon Spool'un ne işe yarayacağını bulmak için Solaris Temple'ı ara."
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "You have obtained the Ribbon Spool",
+      "tr": "Ribbon Spool'u ele geçirdin"
+    },
+    {
+      "context": "The Ribbon Spool (map pin)",
+      "en": "Search the Solaris Temple",
+      "tr": "Solaris Temple'ı ara"
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "The Ebony Legion has stolen the Ribbon Spool. Recover it from the Battlefront and return it to Dialla in the Solaris Temple.",
+      "tr": "Ebony Legion, Ribbon Spool'u çaldı. Onu Battlefront'tan geri alıp Solaris Temple'daki Dialla'ya götür."
+    },
+    {
+      "context": "The Ribbon Spool",
+      "en": "Recover the Ribbon Spool",
+      "tr": "Ribbon Spool'u geri al"
+    },
+    {
+      "context": "The Ribbon Spool (map pin)",
+      "en": "Find the Ribbon Spool",
+      "tr": "Ribbon Spool'u bul"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Quest Complete - You have used the Infernal Talc to destroy the Undying blockage in the Sewers. You can now get past and access the Ebony Barracks.",
+      "tr": "Görev Tamamlandı - Infernal Talc ile Sewers'taki Ölümsüz tıkanıklığını yok ettin. Artık geçip Ebony Barracks'a ulaşabilirsin."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Burn the Undying blockage in the Sewers with the Infernal Talc.",
+      "tr": "Sewers'taki Ölümsüz tıkanıklığını Infernal Talc ile yak."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Burn the Undying blockage with the Infernal Talc",
+      "tr": "Ölümsüz tıkanıklığını Infernal Talc ile yak"
+    },
+    {
+      "context": "Fiery Dust (map pin)",
+      "en": "Destroy the Undying Blockage",
+      "tr": "Ölümsüz Tıkanıklığını yok et"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Get the keys to the Sewers from Clarissa.",
+      "tr": "Sewers'ın anahtarlarını Clarissa'dan al."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Get Clarissa's keys to the Sewers",
+      "tr": "Clarissa'nın Sewers anahtarlarını al"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Find a way through the Sewers. The Infernal Talc may be useful.",
+      "tr": "Sewers'tan geçmenin bir yolunu bul. Infernal Talc işe yarayabilir."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Find a way through the Sewers",
+      "tr": "Sewers'tan geçmenin bir yolunu bul"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Take the Infernal Talc from Lady Dialla.",
+      "tr": "Infernal Talc'ı Lady Dialla'dan al."
+    },
+    {
+      "context": "Fiery Dust (map pin)",
+      "en": "Talk to Lady Dialla",
+      "tr": "Lady Dialla ile konuş"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Bring the Thaumetic Sulphite to Lady Dialla in the Solaris Temple.",
+      "tr": "Thaumetic Sulphite'ı Solaris Temple'daki Lady Dialla'ya götür."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Bring the Thaumetic Sulphite to Lady Dialla",
+      "tr": "Thaumetic Sulphite'ı Lady Dialla'ya götür"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Help Lady Dialla find the Ribbon Spool and perhaps she will shed some light on the Thaumetic Sulphite.",
+      "tr": "Lady Dialla'nın Ribbon Spool'u bulmasına yardım et, belki o da Thaumetic Sulphite'a ışık tutar."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Search the Solaris Temple for a use for the Thaumetic Sulphite.",
+      "tr": "Thaumetic Sulphite'ın ne işe yarayacağını bulmak için Solaris Temple'ı ara."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "You have found the Thaumetic Sulphite",
+      "tr": "Thaumetic Sulphite'ı buldun"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Dialla wants you to bring her the Thaumetic Sulphite. Search the Docks for it and bring it to her.",
+      "tr": "Dialla, Thaumetic Sulphite'ı getirmeni istiyor. Onu Docks'ta arayıp Dialla'ya götür."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Find the Thaumetic Sulphite",
+      "tr": "Thaumetic Sulphite'ı bul"
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "A disgusting Undying Blockage prevents passage through the Sewers. Perhaps you can find a way to destroy it, eventually.",
+      "tr": "İğrenç bir Ölümsüz Tıkanıklığı, Sewers'tan geçişi engelliyor. Belki ileride onu yok etmenin bir yolunu bulursun."
+    },
+    {
+      "context": "Fiery Dust",
+      "en": "Find a way to destroy the Undying blockage",
+      "tr": "Ölümsüz tıkanıklığını yok etmenin bir yolunu bul"
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "Quest Complete - You have slain General Gravicius and prevented the Ebony Legion from assaulting the Sarn Encampment.",
+      "tr": "Görev Tamamlandı - General Gravicius'u alt edip Ebony Legion'ın Sarn Encampment'a saldırmasını engelledin."
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "You have slain General Gravicius and prevented the Ebony Legion from assaulting the Sarn Encampment. Talk to Maramoa for a reward.",
+      "tr": "General Gravicius'u alt edip Ebony Legion'ın Sarn Encampment'a saldırmasını engelledin. Ödülün için Maramoa ile konuş."
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "Kill General Gravicius in the Ebony Barracks before he begins his assault on the Sarn Encampment.",
+      "tr": "General Gravicius'u, Sarn Encampment'a saldırısını başlatmadan önce Ebony Barracks'ta öldür."
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "Kill General Gravicius",
+      "tr": "General Gravicius'u öldür"
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "Traverse the Sewers under the river to reach the Ebony Barracks, then assassinate General Gravicius before he begins his assault on the Sarn Encampment.",
+      "tr": "Ebony Barracks'a ulaşmak için nehrin altındaki Sewers'tan geç, sonra General Gravicius'u Sarn Encampment'a saldırısını başlatmadan önce suikastla öldür."
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "General Gravicius is preparing to assault the Sarn Encampment. Maramoa has asked you to track him down in the Ebony Barracks across the river and assassinate him. However, the bridge over the river is blocked by a forcefield. You will need to find another way to the other side.",
+      "tr": "General Gravicius, Sarn Encampment'a saldırmaya hazırlanıyor. Maramoa, nehrin karşısındaki Ebony Barracks'ta onun izini sürüp suikastla öldürmeni istedi. Ancak nehrin üzerindeki köprü bir güç alanıyla kapalı. Karşı tarafa geçmenin başka bir yolunu bulman gerekecek."
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "The bridge is blocked, find another way",
+      "tr": "Köprü kapalı, başka bir yol bul"
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "General Gravicius is preparing to assault the Sarn Encampment. Maramoa has asked you to track him down in the Ebony Barracks across the river and assassinate him.",
+      "tr": "General Gravicius, Sarn Encampment'a saldırmaya hazırlanıyor. Maramoa, nehrin karşısındaki Ebony Barracks'ta onun izini sürüp suikastla öldürmeni istedi."
+    },
+    {
+      "context": "Sever the Right Hand",
+      "en": "Assassinate General Gravicius",
+      "tr": "General Gravicius'a suikast düzenle"
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "Quest Complete - You have killed Piety. Grigor has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Piety'yi öldürdün. Grigor seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "You have killed Piety in her laboratory in the Lunaris Temple. Grigor has rewarded you with a Skill Book. Use it to gain {0}.",
+      "tr": "Piety'yi Lunaris Temple'daki laboratuvarında öldürdün. Grigor seni bir Yetenek Kitabı ile ödüllendirdi. Onu kullanarak {0} kazan."
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "You have killed Piety in her laboratory in the Lunaris Temple. Talk to Grigor in Town for a reward.",
+      "tr": "Piety'yi Lunaris Temple'daki laboratuvarında öldürdün. Ödülün için kasabada Grigor ile konuş."
+    },
+    {
+      "context": "Piety's Pets (map pin)",
+      "en": "Talk to Grigor for your reward",
+      "tr": "Ödülün için Grigor ile konuş"
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "Talk to Grigor for a reward",
+      "tr": "Ödül için Grigor ile konuş"
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "Kill Piety in her laboratory in the Lunaris Temple and put a stop to her terrible experiments.",
+      "tr": "Piety'yi Lunaris Temple'daki laboratuvarında öldürüp korkunç deneylerine son ver."
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "Kill Piety",
+      "tr": "Piety'yi öldür"
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "Piety has set up her laboratory in the Lunaris Temple, where she is conducting horrific experiments on the exiles. Grigor has asked you to find her there and kill her.",
+      "tr": "Piety, Lunaris Temple'da kurduğu laboratuvarında sürgünler üzerinde korkunç deneyler yapıyor. Grigor, onu orada bulup öldürmeni istedi."
+    },
+    {
+      "context": "Piety's Pets",
+      "en": "Find Piety's laboratory and kill her",
+      "tr": "Piety'nin laboratuvarını bulup onu öldür"
+    },
+    {
+      "context": "Piety's Pets (map pin)",
+      "en": "Find Piety",
+      "tr": "Piety'yi bul"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Quest Complete - You have killed Dominus. You are now able to travel to Act 4.",
+      "tr": "Görev Tamamlandı - Dominus'u öldürdün. Artık Act 4'e geçebilirsin."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "You have killed Dominus. You may now exit the top of the Sceptre of God to access the Aqueduct.",
+      "tr": "Dominus'u öldürdün. Artık Sceptre of God'un tepesinden çıkıp Aqueduct'a geçebilirsin."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "The tower exit is now unlocked",
+      "tr": "Kulenin çıkışı artık açık"
+    },
+    {
+      "context": "The Sceptre of God (map pin)",
+      "en": "Find the exit to Act 4",
+      "tr": "Act 4'e çıkışı bul"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "You have killed Dominus, now talk to Dialla atop the Sceptre of God.",
+      "tr": "Dominus'u öldürdün, şimdi Sceptre of God'un tepesinde Dialla ile konuş."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Talk to Dialla",
+      "tr": "Dialla ile konuş"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Kill Dominus atop the Sceptre of God.",
+      "tr": "Dominus'u Sceptre of God'un tepesinde öldür."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Kill Dominus",
+      "tr": "Dominus'u öldür"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Fight your way to Dominus atop the Sceptre of God.",
+      "tr": "Sceptre of God'un tepesindeki Dominus'a savaşarak ulaş."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Fight your way to Dominus",
+      "tr": "Dominus'a savaşarak ulaş"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Ascend the Sceptre of God, find Dominus, and kill him.",
+      "tr": "Sceptre of God'a tırmanıp Dominus'u bul ve öldür."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Ascend the Sceptre of God",
+      "tr": "Sceptre of God'a tırman"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "High Templar Dominus is currently conducting an experiment atop the Sceptre of God. Use Piety's Tower Key to gain access and kill him. The entrance to the tower is located in the Imperial Gardens.",
+      "tr": "Yüce Tapınakçı Dominus şu anda Sceptre of God'un tepesinde bir deney yürütüyor. Piety'nin Kule Anahtarı ile içeri girip onu öldür. Kulenin girişi Imperial Gardens'ta."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Unlock the Sceptre of God",
+      "tr": "Sceptre of God'un kilidini aç"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "You have killed Piety in her laboratory in the Lunaris Temple. Take the mysterious key she dropped.",
+      "tr": "Piety'yi Lunaris Temple'daki laboratuvarında öldürdün. Düşürdüğü gizemli anahtarı al."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Take Piety's Key",
+      "tr": "Piety'nin Anahtarını al"
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "You have found a hefty royal key, dropped by Piety as she died. Perhaps Grigor knows what to do with it.",
+      "tr": "Piety'nin ölürken düşürdüğü ağır bir kraliyet anahtarı buldun. Belki Grigor onunla ne yapılacağını bilir."
+    },
+    {
+      "context": "The Sceptre of God",
+      "en": "Talk to Grigor",
+      "tr": "Grigor ile konuş"
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Quest Complete - You have delivered all three Platinum Busts to Hargan and been rewarded with {0}.",
+      "tr": "Görev Tamamlandı - Üç Platinum Bust'ın hepsini Hargan'a teslim ettin ve {0} ile ödüllendirildin."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Quest Complete - You have delivered all three Platinum Busts to Hargan and been rewarded with a Skill Book. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Üç Platinum Bust'ın hepsini Hargan'a teslim ettin ve bir Yetenek Kitabı ile ödüllendirildin. Onu kullanarak {0} kazan."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Quest Complete - You have delivered all three Platinum Busts to Hargan. Talk to him in town for a reward.",
+      "tr": "Görev Tamamlandı - Üç Platinum Bust'ın hepsini Hargan'a teslim ettin. Ödülün için kasabada onunla konuş."
+    },
+    {
+      "context": "Victario's Secrets (map pin)",
+      "en": "Talk to Hargan for your reward",
+      "tr": "Ödülün için Hargan ile konuş"
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Deliver the last Platinum Bust to Hargan in town.",
+      "tr": "Son Platinum Bust'ı kasabadaki Hargan'a teslim et."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Deliver the Platinum Bust to Hargan",
+      "tr": "Platinum Bust'ı Hargan'a teslim et"
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Hargan wants you to find the last Platinum Bust in the Sewers.",
+      "tr": "Hargan, son Platinum Bust'ı Sewers'ta bulmanı istiyor."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Find the third Platinum Bust",
+      "tr": "Üçüncü Platinum Bust'ı bul"
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Deliver the Platinum Busts to Hargan in town.",
+      "tr": "Platinum Bust'ları kasabadaki Hargan'a teslim et."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Deliver the Platinum Busts to Hargan",
+      "tr": "Platinum Bust'ları Hargan'a teslim et"
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Hargan wants you to find the two remaining Platinum Busts in the Sewers.",
+      "tr": "Hargan, kalan iki Platinum Bust'ı Sewers'ta bulmanı istiyor."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Find the two remaining Platinum Busts",
+      "tr": "Kalan iki Platinum Bust'ı bul"
+    },
+    {
+      "context": "Victario's Secrets (map pin)",
+      "en": "Find the Platinum Bust",
+      "tr": "Platinum Bust'ı bul"
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Hargan wants you to find the three Platinum Busts scattered throughout the Sewers.",
+      "tr": "Hargan, Sewers'a dağılmış üç Platinum Bust'ı bulmanı istiyor."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Find the three Platinum Busts",
+      "tr": "Üç Platinum Bust'ı bul"
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "You have found a valuable Platinum Bust in the Sewers. Perhaps a savvy trader like Hargan will want it.",
+      "tr": "Sewers'ta değerli bir Platinum Bust buldun. Belki Hargan gibi işini bilen bir tüccar onu ister."
+    },
+    {
+      "context": "Victario's Secrets",
+      "en": "Talk to Hargan about the Platinum Bust",
+      "tr": "Platinum Bust hakkında Hargan ile konuş"
+    },
+    {
+      "context": "Victario's Secrets (map pin)",
+      "en": "Talk to Hargan",
+      "tr": "Hargan ile konuş"
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Quest Complete - You have delivered the four Golden Pages to Siosa.",
+      "tr": "Görev Tamamlandı - Dört Golden Page'i Siosa'ya teslim ettin."
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Quest Complete - You have delivered the four Golden Pages to Siosa. Talk to him for a reward.",
+      "tr": "Görev Tamamlandı - Dört Golden Page'i Siosa'ya teslim ettin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "A Fixture of Fate (map pin)",
+      "en": "Talk to Siosa for your reward",
+      "tr": "Ödülün için Siosa ile konuş"
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Return the Golden Pages to Siosa in the Library.",
+      "tr": "Golden Page'leri Library'deki Siosa'ya geri götür."
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Return the Golden Pages to Siosa",
+      "tr": "Golden Page'leri Siosa'ya geri götür"
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Siosa wants you to recover the last Golden Page hidden in the Archives.",
+      "tr": "Siosa, Archives'ta saklı son Golden Page'i bulmanı istiyor."
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Find the last Golden Page",
+      "tr": "Son Golden Page'i bul"
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Siosa wants you to recover the two remaining Golden Pages in the Archives.",
+      "tr": "Siosa, Archives'ta kalan iki Golden Page'i bulmanı istiyor."
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Find the two remaining Golden Pages",
+      "tr": "Kalan iki Golden Page'i bul"
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Siosa wants you to recover the three remaining Golden Pages in the Archives.",
+      "tr": "Siosa, Archives'ta kalan üç Golden Page'i bulmanı istiyor."
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Find the three remaining Golden Pages",
+      "tr": "Kalan üç Golden Page'i bul"
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Siosa wants you to bring him the four Golden Pages scattered about the Archives.",
+      "tr": "Siosa, Archives'a dağılmış dört Golden Page'i getirmeni istiyor."
+    },
+    {
+      "context": "A Fixture of Fate",
+      "en": "Find the four Golden Pages",
+      "tr": "Dört Golden Page'i bul"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Quest Complete - You have delivered the Decanter Spiritus and Chitus' Plum to Captain Fairgraves and received a reward. Fairgraves' fate, however, remains a mystery.",
+      "tr": "Görev Tamamlandı - Decanter Spiritus'u ve Chitus' Plum'u Kaptan Fairgraves'e teslim edip ödülünü aldın. Ama Fairgraves'in akıbeti hâlâ bir sır."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Deliver the Decanter Spiritus to Captain Fairgraves in the Docks, to help him find eternal rest.",
+      "tr": "Ebedi huzura ermesine yardım etmek için Decanter Spiritus'u Docks'taki Kaptan Fairgraves'e teslim et."
+    },
+    {
+      "context": "A Swig of Hope (map pin)",
+      "en": "Talk to Fairgraves",
+      "tr": "Fairgraves ile konuş"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Deliver Chitus' Plum to Captain Fairgraves in the Docks, to help him find eternal rest.",
+      "tr": "Ebedi huzura ermesine yardım etmek için Chitus' Plum'u Docks'taki Kaptan Fairgraves'e teslim et."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Quest Complete - You have delivered the Decanter Spiritus and Chitus' Plum to Captain Fairgraves. Talk to him for a reward, so that he will be free to finally find eternal rest.",
+      "tr": "Görev Tamamlandı - Decanter Spiritus'u ve Chitus' Plum'u Kaptan Fairgraves'e teslim ettin. Ödülün için onunla konuş, böylece o da sonunda ebedi huzura erebilsin."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Bring the Decanter Spiritus to Fairgraves",
+      "tr": "Decanter Spiritus'u Fairgraves'e götür"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Bring Chitus' Plum to Fairgraves",
+      "tr": "Chitus' Plum'u Fairgraves'e götür"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Deliver the Decanter Spiritus and Chitus' Plum to Captain Fairgraves in the Docks, to help him find eternal rest.",
+      "tr": "Ebedi huzura ermesine yardım etmek için Decanter Spiritus'u ve Chitus' Plum'u Docks'taki Kaptan Fairgraves'e teslim et."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Bring the items to Fairgraves",
+      "tr": "Eşyaları Fairgraves'e götür"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Thanks to the Allflame, Captain Fairgraves survived your initial encounter, but now he wants to die once and for all. To achieve this, he needs you to find Chitus' Plum on a tree in the Imperial Gardens.",
+      "tr": "Allflame sayesinde Kaptan Fairgraves ilk karşılaşmanızdan sağ çıktı ama artık bu sefer temelli ölmek istiyor. Bunun için Imperial Gardens'taki bir ağaçta Chitus' Plum'u bulmana ihtiyacı var."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Find Chitus' Plum",
+      "tr": "Chitus' Plum'u bul"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Thanks to the Allflame, Captain Fairgraves survived your initial encounter, but now he wants to die once and for all. To achieve this, he needs you to find the Decanter Spiritus in the Marketplace.",
+      "tr": "Allflame sayesinde Kaptan Fairgraves ilk karşılaşmanızdan sağ çıktı ama artık bu sefer temelli ölmek istiyor. Bunun için Marketplace'te Decanter Spiritus'u bulmana ihtiyacı var."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Find the Decanter Spiritus",
+      "tr": "Decanter Spiritus'u bul"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Thanks to the Allflame, Captain Fairgraves survived your initial encounter, but now he wants to die once and for all. To achieve this, he needs you to find Chitus' Plum on a tree in the Imperial Gardens, and the Decanter Spiritus in the Marketplace.",
+      "tr": "Allflame sayesinde Kaptan Fairgraves ilk karşılaşmanızdan sağ çıktı ama artık bu sefer temelli ölmek istiyor. Bunun için Imperial Gardens'taki bir ağaçta Chitus' Plum'u ve Marketplace'te Decanter Spiritus'u bulmana ihtiyacı var."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Find the Decanter Spiritus and Chitus' Plum",
+      "tr": "Decanter Spiritus'u ve Chitus' Plum'u bul"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Return to the Ship Graveyard in Act One and complete the Marooned Mariner quest.",
+      "tr": "Act 1'deki Ship Graveyard'a dönüp Kazazede Denizci görevini tamamla."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Return to The Ship Graveyard",
+      "tr": "Ship Graveyard'a dön"
+    },
+    {
+      "context": "A Swig of Hope (map pin)",
+      "en": "Return to The Ship Graveyard in Act One",
+      "tr": "Act 1'deki Ship Graveyard'a dön"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Search the Docks for a use for the Decanter Spiritus and Chitus' Plum.",
+      "tr": "Decanter Spiritus ve Chitus' Plum'un ne işe yarayacağını bulmak için Docks'u ara."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "You have found the Decanter Spiritus and Chitus' Plum",
+      "tr": "Decanter Spiritus'u ve Chitus' Plum'u buldun"
+    },
+    {
+      "context": "A Swig of Hope (map pin)",
+      "en": "Search the Docks",
+      "tr": "Docks'u ara"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Search the Docks for a use for the Decanter Spiritus.",
+      "tr": "Decanter Spiritus'un ne işe yarayacağını bulmak için Docks'u ara."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "You have found the Decanter Spiritus",
+      "tr": "Decanter Spiritus'u buldun"
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "Search the Docks for a use for the Chitus' Plum.",
+      "tr": "Chitus' Plum'un ne işe yarayacağını bulmak için Docks'u ara."
+    },
+    {
+      "context": "A Swig of Hope",
+      "en": "You have found Chitus' Plum",
+      "tr": "Chitus' Plum'u buldun"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Quest Complete - You have completed the Eternal Labyrinth.",
+      "tr": "Görev Tamamlandı - Eternal Labyrinth'i tamamladın."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Quest Complete - You have completed the Merciless Labyrinth. But could there be yet more secrets to unlock?",
+      "tr": "Görev Tamamlandı - Merciless Labyrinth'i tamamladın. Ama açılacak daha fazla sır olabilir mi?"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Merciless Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Merciless Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have completed the Cruel Labyrinth, but there may yet be more to discover about the Labyrinth...",
+      "tr": "Cruel Labyrinth'i tamamladın ama Labirent hakkında keşfedilecek daha çok şey olabilir..."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Cruel Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Cruel Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have completed the Lord's Labyrinth and earned your Ascendancy, but there may yet be more to discover about the Labyrinth...",
+      "tr": "Lord'un Labirenti'ni tamamladın ve Ascendancy'ni kazandın ama Labirent hakkında keşfedilecek daha çok şey olabilir..."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have completed the Lord's Labyrinth and slain Izaro. Activate the Altar of Ascendancy to earn your Ascendancy.",
+      "tr": "Lord'un Labirenti'ni tamamladın ve Izaro'yu alt ettin. Ascendancy'ni kazanmak için Altar of Ascendancy'yi etkinleştir."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Activate the Altar of Ascendancy",
+      "tr": "Altar of Ascendancy'yi etkinleştir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth (map pin)",
+      "en": "Enter the Labyrinth in the Sarn Encampment",
+      "tr": "Sarn Encampment'taki Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Lord's Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Lord'un Labirenti'ne girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Quest Complete - You have helped Cassia defend her Ichor Pump.",
+      "tr": "Görev Tamamlandı - Cassia'nın Ichor Pump'ını savunmasına yardım ettin."
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Talk to Cassia about the growth.",
+      "tr": "Büyüme hakkında Cassia ile konuş."
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Talk to Cassia",
+      "tr": "Cassia ile konuş"
+    },
+    {
+      "context": "Strange Growths (map pin)",
+      "en": "Talk to Cassia about the growth",
+      "tr": "Büyüme hakkında Cassia ile konuş"
+    },
+    {
+      "context": "Strange Growths",
+      "en": "You failed to defend the pump. Talk to Cassia about the next step.",
+      "tr": "Pompayı savunamadın. Bir sonraki adım hakkında Cassia ile konuş."
+    },
+    {
+      "context": "Strange Growths (map pin)",
+      "en": "Talk to Cassia about the pump",
+      "tr": "Pompa hakkında Cassia ile konuş"
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Defeat the Fungal Defenders before they reach the Ichor Pump.",
+      "tr": "Fungal Defender'ları Ichor Pump'a ulaşmadan yen."
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Defeat the Fungal Defenders",
+      "tr": "Fungal Defender'ları yen"
+    },
+    {
+      "context": "Strange Growths (map pin)",
+      "en": "Defeat the Fungal Defenders before they reach the Ichor Pump",
+      "tr": "Fungal Defender'ları Ichor Pump'a ulaşmadan yen"
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Build a Tower near the Mycelium to help protect Cassia's pump.",
+      "tr": "Cassia'nın pompasını korumaya yardım etmek için Mycelium'un yakınına bir Kule inşa et."
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Build a Tower near the Mycelium",
+      "tr": "Mycelium'un yakınına bir Kule inşa et"
+    },
+    {
+      "context": "Strange Growths (map pin)",
+      "en": "Build a Tower near the Mycelium to help protect Cassia's pump",
+      "tr": "Cassia'nın pompasını korumaya yardım etmek için Mycelium'un yakınına bir Kule inşa et"
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Activate the Ichor Pump to begin the Blight Encounter.",
+      "tr": "Blight Karşılaşmasını başlatmak için Ichor Pump'ı etkinleştir."
+    },
+    {
+      "context": "Strange Growths",
+      "en": "Activate the Ichor Pump",
+      "tr": "Ichor Pump'ı etkinleştir"
+    },
+    {
+      "context": "Strange Growths (map pin)",
+      "en": "Activate the Ichor Pump to begin the Blight Encounter",
+      "tr": "Blight Karşılaşmasını başlatmak için Ichor Pump'ı etkinleştir"
+    }
+  ]
+}
