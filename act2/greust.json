@@ -1,0 +1,102 @@
+{
+  "npc": "Greust",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "GreustIntroduction",
+      "topic": "Introduction",
+      "en": "I am Greust. I hunt boar, hunt to feed my people. If you are not a friend to us... you need to run faster than boar.",
+      "tr": "Ben Greust. Yaban domuzu avlarım, halkımı doyurmak için avlarım. Bize dost değilsen... domuzdan hızlı koşman gerek."
+    },
+    {
+      "id": "GreustOnAzmeri",
+      "topic": "Eramir",
+      "en": "We are Azmeri. You are not. Eramir is not. Life was good when it was just Azmeri.",
+      "tr": "Biz Azmeri'yiz. Sen değilsin. Eramir değil. Yalnız Azmeri varken hayat güzeldi."
+    },
+    {
+      "id": "GreustOnYeena",
+      "topic": "Yeena",
+      "en": "Yeena thinks she knows the Spirit. That it talks to her. She talks to herself.",
+      "tr": "Yeena Ruhu bildiğini sanıyor. Ruhun onunla konuştuğunu. O kendi kendine konuşuyor."
+    },
+    {
+      "id": "GreustOnSilk",
+      "topic": "Silk",
+      "en": "Silk is no hunter. Silk scares children with stories at fire time. That Eight-Leg he wears... he did not kill it. Found it in the forest, dead of age.\r\n\r\nI would like to see Silk face live Eight-Leg one day. See him wrapped up for lunch.",
+      "tr": "Silk avcı değil. Silk ateş başında çocukları hikâyelerle korkutur. Üstünde taşıdığı o Sekiz-Bacaklı... onu o öldürmedi. Ormanda buldu, yaşlılıktan ölmüş.\r\n\r\nBir gün Silk'i canlı bir Sekiz-Bacaklıyla karşı karşıya görmek isterim. Öğle yemeği için sarılıp sarmalanırken görmek."
+    },
+    {
+      "id": "GreustOnMonkeys",
+      "topic": "Blood Apes",
+      "en": "They fall from trees, try to swarm over you like fleas. Their chieftain... stand back when he beats his chest. Bark is worse than bite.",
+      "tr": "Ağaçlardan düşerler, pire gibi üstüne üşüşmeye çalışırlar. Reisleri... göğsünü dövünce geri çekil. Havlayan köpek ısırmaz."
+    },
+    {
+      "id": "GreustOnSnakes",
+      "topic": "Vipers",
+      "en": "Their skin makes good boots. Their spit makes painful death.",
+      "tr": "Derileri iyi çizme olur. Tükürükleri acılı ölüm olur."
+    },
+    {
+      "id": "GreustOnElementals",
+      "topic": "Elementals",
+      "en": "Rocks and water, they move and live like monkey and viper. They die like monkey and viper too. There is no heart to see, but there is a heart to stab, if you can find it with your spear.",
+      "tr": "Kayalar ve su, maymun ve engerek gibi kıpırdar, yaşar. Maymun ve engerek gibi ölürler de. Yürekleri görünmez ama saplanacak bir yürek var, mızrağınla bulabilirsen."
+    },
+    {
+      "id": "GreustOnSpike",
+      "topic": "Maligaro's Spike",
+      "en": "Silk has the mind of a blood monkey! That 'spear' stinks of sickness. And you are a monkey too if you believe his story.\r\n\r\nStuck in Mother Eight-Leg? More like he dropped it when he ran away from Baby Eight-Leg.",
+      "tr": "Silk'in aklı kan maymununun aklı! O 'mızrak' hastalık kokuyor. Onun hikâyesine inanırsan sen de maymunsun.\r\n\r\nSekiz-Bacaklı Ana'ya mı saplamış? Yavru Sekiz-Bacaklı'dan kaçarken düşürmüştür, olsa olsa."
+    },
+    {
+      "id": "GreustSinsQuest",
+      "topic": "Blackguards",
+      "en": "I have seen warriors in black in the East. They are from your Oriath. Better fed, better armed than you, exile. Oriath did not want you, so why does it follow you here?\r\n\r\nYou will understand what you see more than I. Go east and find these warriors in black. If there is danger to us, I need to learn of it.",
+      "tr": "Doğuda siyahlar giymiş savaşçılar gördüm. Sizin Oriath'tan geliyorlar. Senden daha tok, daha iyi silahlı, sürgün. Oriath seni istemedi, o zaman neden peşinden buraya geliyor?\r\n\r\nGördüğünü benden iyi anlarsın. Doğuya git, bu siyahlı savaşçıları bul. Bize bir tehlike varsa öğrenmem gerek."
+    },
+    {
+      "id": "GreustSinsReward",
+      "topic": "Helena",
+      "en": "The Oriathan girl... she is alive. She wants to stay with us, not to go back to her people. I say we take her traitor's heart to their chief. Ask that the warriors in black leave us be.\r\n\r\nI sleep less, but know more... thanks to you. Helena gave me this. Use it, or cast it away. I do not care. I have no time for Helena's breed of peace.",
+      "tr": "Oriathlı kız... yaşıyor. Bizimle kalmak istiyor, halkına dönmek istemiyor. Bence hain yüreğini reislerine götürüp siyahlı savaşçılardan bizi rahat bırakmalarını isteyelim.\r\n\r\nDaha az uyuyorum ama daha çok biliyorum... senin sayende. Helena bunu bana verdi. Kullan ya da at. Umurumda değil. Helena'nın barış anlayışıyla uğraşacak vaktim yok."
+    },
+    {
+      "id": "GreustOnHelena",
+      "topic": "Helena",
+      "en": "I have no use for Helena's kind of peace.",
+      "tr": "Helena'nın barış anlayışı işime yaramaz."
+    },
+    {
+      "id": "GreustOnSins",
+      "topic": "Chamber of Sins",
+      "en": "Unclean. Do not eat of the trees surrounding the Chamber of Sins, do not drink of the water, and do not rest. The beasts there look weak, born badly. They are faster, stronger than they seem.",
+      "tr": "Murdar. Chamber of Sins'i çevreleyen ağaçlardan yeme, suyundan içme, orada dinlenme. Oradaki hayvanlar zayıf görünür, kötü doğmuşlar. Göründüklerinden daha hızlı, daha güçlüler."
+    },
+    {
+      "id": "GreustOnBandits",
+      "topic": "Bandit Lords",
+      "en": "This is our home. We hunt, we grow, we build. Your kind in the forest... kill, steal, and burn.\r\n\r\nSoon they will take it all, leave us no food. Then we must move. Leave our home.",
+      "tr": "Burası bizim evimiz. Avlanırız, yetiştiririz, inşa ederiz. Ormandaki senin türün... öldürür, çalar, yakar.\r\n\r\nYakında her şeyi alacaklar, bize yiyecek bırakmayacaklar. O zaman göç etmemiz gerekir. Evimizi bırakmamız."
+    },
+    {
+      "id": "GreustOnBanditsDead",
+      "topic": "Bandit Lords",
+      "en": "You are a hunter of man. Today you have hunted bandits. Tomorrow, when you are restless, will you hunt us? You should go, find another hunting ground. Leave us in peace.",
+      "tr": "Sen insan avcısısın. Bugün haydut avladın. Yarın yerinde duramayınca bizi mi avlayacaksın? Gitmelisin, kendine başka bir av yeri bul. Bizi rahat bırak."
+    },
+    {
+      "id": "GreustOnDarkness",
+      "topic": "The Darkness",
+      "en": "Nothing like this happens until you are here. Bring back the light, or you will find my spear in your throat.",
+      "tr": "Sen buraya gelene kadar böyle bir şey olmadı. Işığı geri getir, yoksa mızrağımı boğazında bulursun."
+    },
+    {
+      "id": "GreustOnLight",
+      "topic": "The Light",
+      "en": "You have made peace with our land. For now, my spear is lowered.",
+      "tr": "Topraklarımızla barıştın. Şimdilik mızrağım aşağıda."
+    }
+  ]
+}

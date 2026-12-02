@@ -1,0 +1,102 @@
+{
+  "npc": "Kraityn",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "KraitynAmuletReward",
+      "topic": "Hand in Amulets",
+      "en": "Ah, sweeter than mother's milk. Might as well take this pretty husk with you. Something to remember me by.\r\n\r\nNice working with you, matey. I wish you luck on your travels but, from what I seen, you won't be needing it.",
+      "tr": "Ah, ana sütünden tatlı. Bu güzel kabuğu da al gitsin. Benden hatıra.\r\n\r\nSeninle çalışmak güzeldi, ahbap. Yolculuğunda bol şans dilerim ama gördüğüm kadarıyla şansa ihtiyacın olmayacak."
+    },
+    {
+      "id": "KraitynHelped",
+      "topic": "Kraityn's Rivals",
+      "en": "No pain, no gain, I once heard someone say. Make sure it's Oak and Alira's pain now, won't you. And lots of it.",
+      "tr": "Emek olmadan yemek olmaz, demiş biri. Şimdi o emeğin acısı Oak'la Alira'ya çıksın, olur mu? Hem de bol bol."
+    },
+    {
+      "id": "KraitynAttacks",
+      "topic": "Kraityn's Rivals",
+      "en": "Like I figured, first time I saw you: you're trouble. And trouble don't play nice with others.\r\n\r\nGuess what? I'm a bit troubled myself.",
+      "tr": "İlk gördüğümde tahmin ettiğim gibi: sen bela adamısın. Bela da başkalarıyla iyi geçinmez.\r\n\r\nHaberin olsun, ben de biraz belalıyım."
+    },
+    {
+      "id": "KraitynDone",
+      "topic": "Kraityn's Rivals",
+      "en": "You know, you could always stick around and be part of our cozy little commune. It's about to get a damn sight bigger, thanks to you...\r\n\r\nNo? I'd be making tracks then. I don't mind you hanging about, but this lot... They're not as <i>{tolerant} as I am. \r\n\r\nI'm afraid, my friend, I simply can't vouch for your safety.",
+      "tr": "Biliyor musun, istersen kalıp bizim şu küçük, sıcak komünümüzün bir parçası olabilirsin. Senin sayende epey büyümek üzere...\r\n\r\nHayır mı? O zaman ben olsam tüyerdim. Etrafta dolaşmana itirazım yok ama bu tayfa... Benim kadar <i>{hoşgörülü} değiller. \r\n\r\nKorkarım dostum, güvenliğine kefil olamam."
+    },
+    {
+      "id": "KraitynSpiel",
+      "topic": "Kraityn's Rivals",
+      "en": "You're trouble. I like that. Know what I don't like? Oak and Alira, and their thieving mongrels. They keep taking what's mine. I'm thinking you could do something about that.\r\n\r\nWhat's in it for you? The amulets around Oak's and Alira's necks. The ones like mine here. There's power in them beyond reckoning.\r\n\r\nTake two heads and two amulets, bring them to me, and take half the power. That add up right for you?",
+      "tr": "Sen bela adamısın. Hoşuma gitti. Neyi sevmem, biliyor musun? Oak'la Alira'yı ve onların hırsız itlerini. Benim olanı alıp duruyorlar. Bence sen bu konuda bir şey yapabilirsin.\r\n\r\nSana ne mi düşer? Oak'la Alira'nın boynundaki muskalar. Buradaki benimki gibi olanlar. İçlerinde hesapsız güç var.\r\n\r\nİki kelle, iki muska al, bana getir, gücün yarısını al. Hesabına uyar mı?"
+    },
+    {
+      "id": "KraitynSpielStr",
+      "topic": "Kraityn's Rivals",
+      "en": "Heard you toppled a big tree. Handy work, that. And if you can chop down an Oak, you can pull out a weed. The weed's got a name: Alira, and I'm sick of seeing her in my garden.\r\n\r\nWhat's in it for you? The amulets around Oak's and Alira's necks. The ones like mine here. There's power in them beyond reckoning.\r\n\r\nI'm thinking you got one already from old lumber-for-brains. Make it two, bring them to me, and take half the power for yourself. That add up right for you?",
+      "tr": "Koca bir ağaç devirmişsin, duydum. Eline sağlık. Bir Oak'ı kesebilen bir yabani otu da yolar. Otun bir adı var: Alira, onu bahçemde görmekten bıktım.\r\n\r\nSana ne mi düşer? Oak'la Alira'nın boynundaki muskalar. Buradaki benimki gibi olanlar. İçlerinde hesapsız güç var.\r\n\r\nBence yaşlı odun kafadan birini zaten aldın. İkiye tamamla, bana getir, gücün yarısını kendine al. Hesabına uyar mı?"
+    },
+    {
+      "id": "KraitynSpielInt",
+      "topic": "Kraityn's Rivals",
+      "en": "Heard you pulled a weed out of my garden: the Alira thistle. Handy work, that. Now there's a tree needs chopping down, too. An Oak. He's blocking my sun.\r\n\r\nWhat's in it for you? The amulets around Oak's and Alira's necks. The ones like mine here. There's power in them beyond reckoning.\r\n\r\nI'm thinking you got one already from the whore. Make it two, bring them to me, and take half the power for yourself. That add up right for you?",
+      "tr": "Bahçemden bir yabani ot yolmuşsun, duydum: Alira devedikeni. Eline sağlık. Şimdi kesilmesi gereken bir ağaç da var. Bir Oak. Güneşimi kesiyor.\r\n\r\nSana ne mi düşer? Oak'la Alira'nın boynundaki muskalar. Buradaki benimki gibi olanlar. İçlerinde hesapsız güç var.\r\n\r\nBence o fahişeden birini zaten aldın. İkiye tamamla, bana getir, gücün yarısını kendine al. Hesabına uyar mı?"
+    },
+    {
+      "id": "KraitynSpielStrInt",
+      "topic": "Kraityn's Rivals",
+      "en": "Heard you been doing some serious gardenin' around the place. Felled a big, dumb Oak, and plucked an Alira thistle from a foul bed.\r\n\r\nAnd I'm thinking you got a couple of amulets in your pockets. Ones like mine here. There's power in them, you know. But only when all three get to dance together.\r\n\r\nI'm not greedy, mind. I'm willing to split that power with you, right down the middle.\r\n\r\nHand me those amulets, and let's see what fate has in store for us.",
+      "tr": "Buralarda ciddi bir bahçıvanlık yapmışsın, duydum. Koca, aptal bir Oak devirmişsin, pis bir tarhtan da bir Alira devedikeni koparmışsın.\r\n\r\nBence ceplerinde birkaç muska var. Buradaki benimki gibi olanlar. İçlerinde güç var, biliyorsun. Ama yalnızca üçü birlikte dans ettiğinde.\r\n\r\nAç gözlü değilim, ha. O gücü seninle tam ortadan bölmeye razıyım.\r\n\r\nO muskaları bana ver de kaderin bize neler hazırladığını görelim."
+    },
+    {
+      "id": "KraitynOakSpiel",
+      "topic": "Kraityn's Rivals",
+      "en": "So you're Oak's lackey, are you? I could be wasting the last of my breath here, but you're barking up the wrong tree. Once he's done with you, your brains will be splattered all over the nearest trunk.\r\n\r\nHere's the truth of it. Oak and Alira, they care for nothing and no one. Me? I care about a thing called arithmetic.\r\n\r\nYou take two heads and two amulets, bring them to me, and you get half the power. That add up right for you?",
+      "tr": "Demek Oak'ın uşağısın, öyle mi? Burada son nefesimi boşa harcıyor olabilirim ama yanlış ağaca havlıyorsun. Seninle işi bittiğinde, beynin en yakın ağaç gövdesine sıçramış olacak.\r\n\r\nİşin aslı şu. Oak ve Alira hiçbir şeyi, hiç kimseyi umursamaz. Ben mi? Ben aritmetik denen şeyi önemserim.\r\n\r\nİki kelle, iki muska al, bana getir, gücün yarısını al. Hesabına uyar mı?"
+    },
+    {
+      "id": "KraitynOakSpielInt",
+      "topic": "Kraityn's Rivals",
+      "en": "Heard you pulled a weed out of my garden: the Alira thistle. Handy work, that. But you're Oak's lackey, are you? I could be wasting the last of my breath here but... you're barking up the wrong tree.\r\n\r\nOnce he's done with you, your brains will be splattered all over the nearest trunk. Me? I care about a thing called arithmetic.\r\n\r\nYou go take one head, bring me two amulets, and I'll give you half the power. That add up right to you?",
+      "tr": "Bahçemden bir yabani ot yolmuşsun, duydum: Alira devedikeni. Eline sağlık. Ama Oak'ın uşağısın, öyle mi? Burada son nefesimi boşa harcıyor olabilirim ama... yanlış ağaca havlıyorsun.\r\n\r\nSeninle işi bittiğinde, beynin en yakın ağaç gövdesine sıçramış olacak. Ben mi? Ben aritmetik denen şeyi önemserim.\r\n\r\nGit bir kelle al, bana iki muska getir, sana gücün yarısını vereyim. Hesabına uyar mı?"
+    },
+    {
+      "id": "KraitynIntSpiel",
+      "topic": "Kraityn's Rivals",
+      "en": "So you're Alira's lap dog, are you? I could be wasting the last of my breath here, but you're chasing the wrong tail. Once Alira's done with you, those brave guts of yours will be steaming on the ground.\r\n\r\nHere's the truth of it. Oak and Alira, they care for nothing and no one. Me? I care about a thing called arithmetic.\r\n\r\nYou go take two heads and two amulets, bring them to me, and you get half the power. That add up right to you?",
+      "tr": "Demek Alira'nın kucak köpeğisin, öyle mi? Burada son nefesimi boşa harcıyor olabilirim ama yanlış kuyruğun peşindesin. Alira'nın seninle işi bittiğinde, o cesur bağırsakların yerde tütüyor olacak.\r\n\r\nİşin aslı şu. Oak ve Alira hiçbir şeyi, hiç kimseyi umursamaz. Ben mi? Ben aritmetik denen şeyi önemserim.\r\n\r\nGit iki kelle, iki muska al, bana getir, gücün yarısını al. Hesabına uyar mı?"
+    },
+    {
+      "id": "KraitynIntSpielStr",
+      "topic": "Kraityn's Rivals",
+      "en": "Heard you felled a big tree. Handy work, that. But you're Alira's lap dog, are you? I could be wasting the last of my breath here... you're chasing the wrong tail. Once Alira's done with you, those brave guts of yours will be steaming on the ground.\r\n\r\nHere's the truth of it: Alira cares for nothing and no one. Me? I care about a thing called arithmetic.\r\n\r\nYou go take one head, bring me two amulets, and I'll give you half the power. That add up right to you?",
+      "tr": "Koca bir ağaç devirmişsin, duydum. Eline sağlık. Ama Alira'nın kucak köpeğisin, öyle mi? Burada son nefesimi boşa harcıyor olabilirim... yanlış kuyruğun peşindesin. Alira'nın seninle işi bittiğinde, o cesur bağırsakların yerde tütüyor olacak.\r\n\r\nİşin aslı şu: Alira hiçbir şeyi, hiç kimseyi umursamaz. Ben mi? Ben aritmetik denen şeyi önemserim.\r\n\r\nGit bir kelle al, bana iki muska getir, sana gücün yarısını vereyim. Hesabına uyar mı?"
+    },
+    {
+      "id": "KraitynOnStrDead",
+      "topic": "Kraityn's Rivals",
+      "en": "Heard you felled a big tree, and got yourself one of the amulets. Handy work, that.\r\n\r\nBut you don't seem the kind to leave a job half done. If you can chop down an Oak, you can pull out a weed.\r\n\r\nThe weed's got a name: Alira, and I'm sick of seeing her in my garden.",
+      "tr": "Koca bir ağaç devirmişsin, muskalardan birini de kapmışsın, duydum. Eline sağlık.\r\n\r\nAma işi yarım bırakacak birine benzemiyorsun. Bir Oak'ı kesebilen bir yabani otu da yolar.\r\n\r\nOtun bir adı var: Alira, onu bahçemde görmekten bıktım."
+    },
+    {
+      "id": "KraitynOnIntDead",
+      "topic": "Kraityn's Rivals",
+      "en": "Heard you pulled a weed out of my garden, and got yourself one of the amulets. Handy work, that.\r\n\r\nBut you don't seem the kind to leave a job half done. Remember, there's a tree needs chopping down. Goes by the name of Oak. He's blocking my sun.",
+      "tr": "Bahçemden bir yabani ot yolmuşsun, muskalardan birini de kapmışsın, duydum. Eline sağlık.\r\n\r\nAma işi yarım bırakacak birine benzemiyorsun. Unutma, kesilmesi gereken bir ağaç var. Adı Oak. Güneşimi kesiyor."
+    },
+    {
+      "id": "KraitynVictorious",
+      "topic": "Kraityn's Rivals",
+      "en": "My gardens all tidy, just like that. I knew you were just the kind of trouble I needed.\r\n\r\nNow, hand me those amulets, and let's see what fate has in store for us.",
+      "tr": "Bahçem bir çırpıda tertemiz oldu. Tam ihtiyacım olan türden bir bela olduğunu biliyordum.\r\n\r\nŞimdi o muskaları bana ver de kaderin bize neler hazırladığını görelim."
+    },
+    {
+      "id": "KraitynImpatient",
+      "topic": "Kraityn's Rivals",
+      "en": "Don't think we've got anything more to talk about, do we? Bring me a head or two. That's always a good conversation starter.",
+      "tr": "Konuşacak başka bir şeyimiz kaldığını sanmıyorum, değil mi? Bana bir iki kelle getir. Sohbet açmak için ondan iyisi yoktur."
+    }
+  ]
+}

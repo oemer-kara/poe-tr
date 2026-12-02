@@ -1,0 +1,78 @@
+{
+  "npc": "Helena",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "HelenaGemMissing",
+      "topic": "The Baleful Gem",
+      "en": "Have you the Baleful Gem? No? That troubles me. Were Piety to obtain it... it doesn't bear thinking about. I'm positive that the gem is in the Chamber of Sins, somewhere.\r\n\r\nCan you find the strength to return to that putrid place, saviour?",
+      "tr": "Baleful Gem sende mi? Yok mu? Bu beni endişelendiriyor. Piety onu ele geçirirse... düşünmesi bile korkunç. Taşın Chamber of Sins'te bir yerlerde olduğundan eminim.\r\n\r\nO kokuşmuş yere geri dönecek gücü bulabilir misin, kurtarıcım?"
+    },
+    {
+      "id": "HelenaOnBalefulGem",
+      "topic": "The Baleful Gem",
+      "en": "According to his notes, the Baleful Gem was a byproduct of Maligaro's attempts to enhance the already formidable qualities of virtue gems. It was an abject failure yet Maligaro wasn't one to waste his atrocities.\r\n\r\nBy combining the Baleful Gem with the venom extracted from one of his arachnid subjects, he brewed something called 'Black Elixir'. He proudly proclaimed it to be 'the most potent poison in existence' until it was stolen by a man named Victario.\r\n\r\nIt was rather entertaining to read Maligaro's intentions for Victario once he caught the man. Twisted... yet I can't fault the Inquisitor's creativity.",
+      "tr": "Notlarına göre Baleful Gem, Maligaro erdem taşlarının zaten müthiş olan niteliklerini güçlendirmeye çalışırken ortaya çıkmış bir yan ürünmüş. Tam bir fiyaskoymuş ama Maligaro vahşetlerini israf edecek biri değildi.\r\n\r\nBaleful Gem'i örümcek deneklerinden birinden çıkardığı zehirle birleştirip 'Kara İksir' denen bir şey kaynatmış. Victario adında bir adam çalıp götürene kadar da onu gururla 'var olan en güçlü zehir' ilan etmiş.\r\n\r\nMaligaro'nun Victario'yu yakaladığında ona neler yapmayı planladığını okumak epey eğlenceliydi. Sapkınca... ama Engizisyoncunun yaratıcılığına laf edemem."
+    },
+    {
+      "id": "HelenaIntroduction",
+      "topic": "Rescued",
+      "en": "I gave the Ebony Legion my faith and my loyalty and it offered me nothing but fear and death in return. Thank you, for freeing me from both.\r\n\r\nI have nothing to give you but my gratitude and my knowledge. I know you have no use for the former, so let's hope the latter makes up for it",
+      "tr": "Ebony Legion'a inancımı ve sadakatimi verdim, karşılığında bana korku ve ölümden başka bir şey vermedi. İkisinden de beni kurtardığın için teşekkür ederim.\r\n\r\nSana verebileceğim tek şey minnettarlığım ve bilgim. İlkinin işine yaramayacağını biliyorum, umalım da ikincisi bunu telafi etsin"
+    },
+    {
+      "id": "HelenaOnFidelitas",
+      "topic": "Fidelitas",
+      "en": "Maligaro had an assistant, a man named Raulo. If Maligaro's records spoke truly, Raulo offered himself freely as a test subject. With the Spike, Maligaro injected Raulo with a high dose of calibric extantia, thus gifting the poor man with both endless life and horrific deformity.\r\n\r\nIn honour of his sacrifice to Maligaro's work, the Inquisitor gave Raulo a new name. Fidelitas.",
+      "tr": "Maligaro'nun Raulo adında bir yardımcısı vardı. Maligaro'nun kayıtları doğruysa Raulo kendini gönüllü olarak denek yapmış. Maligaro Spike ile Raulo'ya yüksek dozda calibric extantia enjekte etmiş ve zavallı adama hem sonsuz hayatı hem de korkunç bir sakatlığı armağan etmiş.\r\n\r\nEngizisyoncu, Raulo'nun kendi çalışmaları uğruna yaptığı fedakârlığın onuruna ona yeni bir isim vermiş. Fidelitas."
+    },
+    {
+      "id": "HelenaSpikeQuest",
+      "topic": "Maligaro's Spike",
+      "en": "Piety led us into that wretched place in the hopes of finding a device named simply 'The Spike'. Fashioned by Inquisitor Maligaro, it was said to enable the injection of 'Calibric Extantia' into living flesh. Calibric Extantia being the corrupt energies locked within virtue gems.\r\n\r\nWe couldn't find the Spike, yet we met its most successful application.",
+      "tr": "Piety, adı yalnızca 'Spike' olan bir aygıtı bulma umuduyla bizi o berbat yere götürdü. Engizisyoncu Maligaro'nun yaptığı bu aygıtın, 'Calibric Extantia'yı canlı ete enjekte etmeye yaradığı söyleniyordu. Calibric Extantia, erdem taşlarının içine hapsolmuş yozlaşmış enerjilerdir.\r\n\r\nSpike'ı bulamadık ama onun en başarılı uygulamasıyla tanıştık."
+    },
+    {
+      "id": "HelenaOnDominus",
+      "topic": "Dominus",
+      "en": "I thought Dominus was a leader of vision, of purpose. The man who would resurrect the Eternal Empire. In truth, Dominus is only after power... the black, thaumaturgical power locked within the Virtue Gems. He wishes to create a new empire, one in his own image. I drank every night to try and wipe that image from my mind. It's still there.",
+      "tr": "Dominus'u vizyon ve amaç sahibi bir lider sanıyordum. Eternal Empire'ı yeniden diriltecek adam. Oysa Dominus'un tek derdi güç... Erdem Taşlarına hapsolmuş o kara, büyücül güç. Kendi suretinde yeni bir imparatorluk kurmak istiyor. O sureti aklımdan silmek için her gece içtim. Hâlâ orada."
+    },
+    {
+      "id": "HelenaOnPassage",
+      "topic": "Prisoner's Gate",
+      "en": "Our expedition made camp in the western forest while Piety took a few men through the pass to Axiom Prison. She was after the research notes of one Shavronne of Umbra, a witch who devoted herself to the study of transfiguration during the latter days of the Eternal Empire.\r\n\r\nPiety returned alone and disturbingly happy with her findings. I've learned that when Piety is happy, misery is soon to follow for everyone else.",
+      "tr": "Seferimiz batı ormanında kamp kurdu, Piety de birkaç adamla geçitten Axiom Prison'a gitti. Peşinde olduğu şey Umbralı Shavronne'un araştırma notlarıydı. Shavronne, Eternal Empire'ın son günlerinde kendini dönüşüm çalışmalarına adamış bir cadıydı.\r\n\r\nPiety tek başına döndü, bulduklarından ürkütücü derecede memnundu. Öğrendiğim bir şey var: Piety mutluysa çok geçmeden geri kalan herkesin payına sefalet düşer."
+    },
+    {
+      "id": "HelenaOnLorrata",
+      "topic": "Lorrata",
+      "en": "Piety would've concurred with Eramir's theory about that north-western ruin. The Vaal were a powerful civilization predating even the Eternal Empire and Piety very much wanted to see what toys the Vaal might have left for her to play with behind those stone doors. Yet we couldn't budge them, not with that giant of a tree holding them fast in her roots.\r\n\r\nYou now carry a cure to that problem, or rather, a useful illness. Use the Spike to inject the Baleful Gem's calibric extantia into the roots. One day soon, Piety will find her way into that ruin. You need to get there first.",
+      "tr": "Piety, Eramir'in kuzeybatıdaki o harabeyle ilgili teorisine katılırdı. Vaal, Eternal Empire'dan bile önce var olmuş güçlü bir uygarlıktı ve Piety, Vaal'ın o taş kapıların ardında oynaması için ne oyuncaklar bıraktığını görmeyi çok istiyordu. Ama o dev ağaç kapıları kökleriyle sımsıkı tutarken onları yerinden kıpırdatamadık.\r\n\r\nŞimdi o sorunun ilacı sende, daha doğrusu işe yarar bir hastalık. Spike'ı kullanarak Baleful Gem'in calibric extantia'sını köklere enjekte et. Yakında bir gün Piety o harabeye girmenin yolunu bulacak. Oraya ondan önce varmalısın."
+    },
+    {
+      "id": "HelenaOnDarkness",
+      "topic": "The Darkness",
+      "en": "There's one bright spot in this darkness you've released. At least it was you who did it. And you can undo it, I know it. Had it been Piety, we'd likely never see the sun again.",
+      "tr": "Saldığın bu karanlıkta tek bir aydınlık nokta var. En azından bunu yapan sendin. Ve bunu geri alabilirsin, biliyorum. Piety olsaydı, güneşi muhtemelen bir daha hiç göremezdik."
+    },
+    {
+      "id": "HelenaOnLight",
+      "topic": "The Light",
+      "en": "Thank you for returning our reality to us. I think we've all had a glimpse of what could happen if Piety tries to harness the power of the Vaal for her own ends.",
+      "tr": "Gerçekliğimizi bize geri verdiğin için teşekkür ederim. Sanırım Piety, Vaal'ın gücünü kendi amaçları için kullanmaya kalkarsa neler olabileceğini hepimiz bir an görmüş olduk."
+    },
+    {
+      "id": "HelenaPyramidClue",
+      "topic": "Yeena's Vision",
+      "en": "A man-crafted mountain of four sheer sides... that's a pyramid. Vaal architecture.\r\n\r\nI've covered a lot of the countryside with Piety and seen nothing like that. Still, history is in the habit of burying its dead. Perhaps you could try looking down instead of up.",
+      "tr": "Dört dik yamaçlı, insan yapımı bir dağ... bu bir piramit. Vaal mimarisi.\r\n\r\nPiety ile bu toprakların epey bir kısmını dolaştım, öyle bir şey görmedim. Yine de tarihin ölülerini gömmek gibi bir alışkanlığı vardır. Belki yukarı değil, aşağı bakmayı denemelisin."
+    },
+    {
+      "id": "HelenaFirstHideout",
+      "topic": "Secret Hideout",
+      "en": "The Blackguards will never stop pursuing someone they consider a traitor. I'm a danger to everyone around me, and not long for this world if I can't find a place to hide. Based on what the Azmeri have told me of this region, the Dread Thicket is rumoured to be a terribly dangerous and wild place. The Blackguards will never search there. Let's travel separately to avoid detection, and I'll meet you there.",
+      "tr": "Blackguard'lar, hain saydıkları birinin peşini asla bırakmaz. Etrafımdaki herkes için bir tehlikeyim ve saklanacak bir yer bulamazsam bu dünyada fazla kalmam. Azmerilerin bu bölge hakkında anlattıklarına göre Dread Thicket'ın son derece tehlikeli ve vahşi bir yer olduğu söyleniyor. Blackguard'lar orayı asla aramaz. Fark edilmemek için ayrı ayrı gidelim, seninle orada buluşurum."
+    }
+  ]
+}

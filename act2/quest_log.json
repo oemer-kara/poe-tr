@@ -1,0 +1,1100 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Way Forward",
+      "en": "You have opened the blocked pass between the Western Forest and Prisoner's Gate. Talk to Bestel in Lioneye's Watch for a reward.",
+      "tr": "Western Forest ile Prisoner's Gate arasındaki kapalı geçidi açtın. Ödülün için Lioneye's Watch'ta Bestel ile konuş."
+    },
+    {
+      "context": "The Way Forward (map pin)",
+      "en": "Talk to Bestel for your reward",
+      "tr": "Ödülün için Bestel ile konuş"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Use the Thaumetic Emblem to trigger the Thaumetic Seal and open the blocked pass.",
+      "tr": "Thaumetic Emblem ile Thaumetic Seal'i tetikleyip kapalı geçidi aç."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Activate the Thaumetic Seal",
+      "tr": "Thaumetic Seal'i etkinleştir"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Take the Thaumetic Emblem from Captain Arteri in the Western Forest.",
+      "tr": "Thaumetic Emblem'i Western Forest'taki Kaptan Arteri'den al."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Take the Thaumetic Emblem",
+      "tr": "Thaumetic Emblem'i al"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Kill the Blackguards guarding the blocked pass.",
+      "tr": "Kapalı geçidi koruyan Blackguard'ları öldür."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Kill the Blackguards",
+      "tr": "Blackguard'ları öldür"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Open the blocked pass back to Prisoner's Gate from the Western Forest.",
+      "tr": "Western Forest'tan Prisoner's Gate'e dönen kapalı geçidi aç."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Open the blocked pass",
+      "tr": "Kapalı geçidi aç"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "You have made your way to the forest. Find someone who knows where the other side of the blocked pass is.",
+      "tr": "Ormana ulaştın. Kapalı geçidin öbür tarafının nerede olduğunu bilen birini bul."
+    },
+    {
+      "context": "The Way Forward (map pin)",
+      "en": "Talk to Silk",
+      "tr": "Silk ile konuş"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "You have made your way to the forest. Find the encampment and look for someone who knows where the other side of the blocked pass is.",
+      "tr": "Ormana ulaştın. Kampı bulup kapalı geçidin öbür tarafının nerede olduğunu bilen birini ara."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Find the Forest Encampment",
+      "tr": "Forest Encampment'ı bul"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Tarkleigh wants you to find a path to the Emperor's Road and the inland forest it leads to.",
+      "tr": "Tarkleigh, Emperor's Road'a ve onun vardığı iç ormana bir yol bulmanı istiyor."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Find the Emperor's Road",
+      "tr": "Emperor's Road'u bul"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "You have made your way to the forest. Find the encampment.",
+      "tr": "Ormana ulaştın. Kampı bul."
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Quest Complete - You have slain Oak and Alira. Kraityn has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Oak ve Alira'yı alt ettin. Kraityn seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Quest Complete - You have slain Oak and Alira. Talk to Kraityn to get the Apex. He has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Oak ve Alira'yı alt ettin. Apex'i almak için Kraityn ile konuş. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Bandit Lord Kraityn (map pin)",
+      "en": "Talk to Kraityn",
+      "tr": "Kraityn ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Quest Abandoned - You have slain Kraityn.",
+      "tr": "Görev Bırakıldı - Kraityn'i alt ettin."
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "You have slain Kraityn, and can no longer ally with him",
+      "tr": "Kraityn'i alt ettin, artık onunla ittifak kuramazsın"
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "You have obtained the amulets of Kraityn's rivals. He can be found at the Broken Bridge, east of town. Kraityn will reward you with {0}.",
+      "tr": "Kraityn'in rakiplerinin muskalarını ele geçirdin. Onu kasabanın doğusundaki Broken Bridge'de bulabilirsin. Kraityn seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "You have the amulets. Talk to Kraityn for your reward",
+      "tr": "Muskalar sende. Ödülün için Kraityn ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Kraityn (map pin)",
+      "en": "Talk to Kraityn for your reward",
+      "tr": "Ödülün için Kraityn ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Kraityn wants you to bring him the amulets of his rivals - Alira and Oak. Alira can be found in the Western Forest. You have slain Oak and have his amulet. Kraityn will reward you with {0}.",
+      "tr": "Kraityn, rakipleri Alira ve Oak'ın muskalarını getirmeni istiyor. Alira'yı Western Forest'ta bulabilirsin. Oak'ı alt ettin ve muskası sende. Kraityn seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Acquire the amulet of Kraityn's rival - Alira",
+      "tr": "Kraityn'in rakibi Alira'nın muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Kraityn (map pin)",
+      "en": "Acquire Alira's amulet",
+      "tr": "Alira'nın muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Kraityn wants you to bring him the amulets of his rivals - Alira and Oak. Oak can be found in the Wetlands, west of town. You have slain Alira and have her amulet. Kraityn will reward you with {0}.",
+      "tr": "Kraityn, rakipleri Alira ve Oak'ın muskalarını getirmeni istiyor. Oak'ı kasabanın batısındaki Wetlands'te bulabilirsin. Alira'yı alt ettin ve muskası sende. Kraityn seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Acquire the amulet of Kraityn's rival - Oak",
+      "tr": "Kraityn'in rakibi Oak'ın muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Kraityn (map pin)",
+      "en": "Acquire Oak's amulet",
+      "tr": "Oak'ın muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Kraityn wants you to bring him the amulets of his rivals - Alira and Oak. Alira can be found in the Western Forest. Oak can be found in the Wetlands, west of town. Kraityn will reward you with {0}.",
+      "tr": "Kraityn, rakipleri Alira ve Oak'ın muskalarını getirmeni istiyor. Alira'yı Western Forest'ta, Oak'ı kasabanın batısındaki Wetlands'te bulabilirsin. Kraityn seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Acquire the amulets of Kraityn's rivals - Alira and Oak",
+      "tr": "Kraityn'in rakipleri Alira ve Oak'ın muskalarını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Kraityn",
+      "en": "Kraityn wants you to bring him the amulets of his rivals - Alira and Oak. Kraityn will reward you with {0}.",
+      "tr": "Kraityn, rakipleri Alira ve Oak'ın muskalarını getirmeni istiyor. Kraityn seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Kraityn (map pin)",
+      "en": "Talk to Kraityn and decide if you want to help him",
+      "tr": "Kraityn ile konuşup ona yardım edip etmeyeceğine karar ver"
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Quest Complete - You have slain Oak and Kraityn. Alira has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Oak ve Kraityn'i alt ettin. Alira seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Quest Complete - You have slain Oak and Kraityn. Talk to Alira to get the Apex. She has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Oak ve Kraityn'i alt ettin. Apex'i almak için Alira ile konuş. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Bandit Lord Alira (map pin)",
+      "en": "Talk to Alira",
+      "tr": "Alira ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Quest Abandoned - You have slain Alira.",
+      "tr": "Görev Bırakıldı - Alira'yı alt ettin."
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "You have slain Alira, and can no longer ally with her",
+      "tr": "Alira'yı alt ettin, artık onunla ittifak kuramazsın"
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "You have obtained the amulets of Alira's rivals. She can be found in the Western Forest, and will reward you with {0}.",
+      "tr": "Alira'nın rakiplerinin muskalarını ele geçirdin. Onu Western Forest'ta bulabilirsin, seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "You have the amulets. Talk to Alira for your reward",
+      "tr": "Muskalar sende. Ödülün için Alira ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Alira (map pin)",
+      "en": "Talk to Alira for your reward",
+      "tr": "Ödülün için Alira ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Alira wants you to bring her the amulets of her rivals - Kraityn and Oak. Kraityn can be found at the Broken Bridge, east of town. You have slain Oak and have his amulet. Alira will reward you with {0}.",
+      "tr": "Alira, rakipleri Kraityn ve Oak'ın muskalarını getirmeni istiyor. Kraityn'i kasabanın doğusundaki Broken Bridge'de bulabilirsin. Oak'ı alt ettin ve muskası sende. Alira seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Acquire the amulet of Alira's rival - Kraityn",
+      "tr": "Alira'nın rakibi Kraityn'in muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Alira (map pin)",
+      "en": "Acquire Kraityn's amulet",
+      "tr": "Kraityn'in muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Alira wants you to bring her the amulets of her rivals - Kraityn and Oak. Oak can be found in the Wetlands, west of town. You have slain Kraityn and have his amulet. Alira will reward you with {0}.",
+      "tr": "Alira, rakipleri Kraityn ve Oak'ın muskalarını getirmeni istiyor. Oak'ı kasabanın batısındaki Wetlands'te bulabilirsin. Kraityn'i alt ettin ve muskası sende. Alira seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Acquire the amulet of Alira's rival - Oak",
+      "tr": "Alira'nın rakibi Oak'ın muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Alira wants you to bring her the amulets of her rivals - Kraityn and Oak. Kraityn can be found at the Broken Bridge, east of town. Oak can be found in the Wetlands, west of town. Alira will reward you with {0}.",
+      "tr": "Alira, rakipleri Kraityn ve Oak'ın muskalarını getirmeni istiyor. Kraityn'i kasabanın doğusundaki Broken Bridge'de, Oak'ı kasabanın batısındaki Wetlands'te bulabilirsin. Alira seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Acquire the amulets of Alira's rivals - Kraityn and Oak",
+      "tr": "Alira'nın rakipleri Kraityn ve Oak'ın muskalarını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Alira",
+      "en": "Alira wants you to bring her the amulets of her rivals - Kraityn and Oak. Alira will reward you with {0}.",
+      "tr": "Alira, rakipleri Kraityn ve Oak'ın muskalarını getirmeni istiyor. Alira seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Alira (map pin)",
+      "en": "Talk to Alira and decide if you want to help her",
+      "tr": "Alira ile konuşup ona yardım edip etmeyeceğine karar ver"
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Quest Complete - You have slain Alira and Kraityn. Oak has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Alira ve Kraityn'i alt ettin. Oak seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Quest Complete - You have slain Alira and Kraityn. Talk to Oak to get the Apex. He has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Alira ve Kraityn'i alt ettin. Apex'i almak için Oak ile konuş. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Bandit Lord Oak (map pin)",
+      "en": "Talk to Oak",
+      "tr": "Oak ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Quest Abandoned - You have slain Oak.",
+      "tr": "Görev Bırakıldı - Oak'ı alt ettin."
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "You have slain Oak, and can no longer ally with him",
+      "tr": "Oak'ı alt ettin, artık onunla ittifak kuramazsın"
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "You have obtained the amulets of Oak's rivals. He can be found in the Wetlands, west of town. Oak will reward you with {0}.",
+      "tr": "Oak'ın rakiplerinin muskalarını ele geçirdin. Onu kasabanın batısındaki Wetlands'te bulabilirsin. Oak seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "You have the amulets. Talk to Oak for your reward",
+      "tr": "Muskalar sende. Ödülün için Oak ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Oak (map pin)",
+      "en": "Talk to Oak for your reward",
+      "tr": "Ödülün için Oak ile konuş"
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Oak wants you to bring him the amulets of his rivals - Alira and Kraityn. Alira can be found in the Western Forest. You have slain Kraityn and have his amulet. Oak will reward you with {0}.",
+      "tr": "Oak, rakipleri Alira ve Kraityn'in muskalarını getirmeni istiyor. Alira'yı Western Forest'ta bulabilirsin. Kraityn'i alt ettin ve muskası sende. Oak seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Acquire the amulet of Oak's rival - Alira",
+      "tr": "Oak'ın rakibi Alira'nın muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Oak wants you to bring him the amulets of his rivals - Alira and Kraityn. Kraityn can be found at the Broken Bridge, east of town. You have slain Alira and have her amulet. Oak will reward you with {0}.",
+      "tr": "Oak, rakipleri Alira ve Kraityn'in muskalarını getirmeni istiyor. Kraityn'i kasabanın doğusundaki Broken Bridge'de bulabilirsin. Alira'yı alt ettin ve muskası sende. Oak seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Acquire the amulet of Oak's rival - Kraityn",
+      "tr": "Oak'ın rakibi Kraityn'in muskasını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Oak wants you to bring him the amulets of his rivals - Alira and Kraityn. Alira can be found in the Western Forest. Kraityn can be found at the Broken Bridge, east of town. Oak will reward you with {0}.",
+      "tr": "Oak, rakipleri Alira ve Kraityn'in muskalarını getirmeni istiyor. Alira'yı Western Forest'ta, Kraityn'i kasabanın doğusundaki Broken Bridge'de bulabilirsin. Oak seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Acquire the amulets of Oak's rivals - Kraityn and Alira",
+      "tr": "Oak'ın rakipleri Kraityn ve Alira'nın muskalarını ele geçir"
+    },
+    {
+      "context": "The Bandit Lord Oak",
+      "en": "Oak wants you to bring him the amulets of his rivals - Alira and Kraityn. Oak will reward you with {0}.",
+      "tr": "Oak, rakipleri Alira ve Kraityn'in muskalarını getirmeni istiyor. Oak seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "The Bandit Lord Oak (map pin)",
+      "en": "Talk to Oak and decide if you want to help him",
+      "tr": "Oak ile konuşup ona yardım edip etmeyeceğine karar ver"
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "Quest Complete - You have slain the Bandit Lords. Eramir has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Haydut Lordlarını alt ettin. Eramir seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "Quest Abandoned - You have aided a Bandit Lord.",
+      "tr": "Görev Bırakıldı - Bir Haydut Lordu'na yardım ettin."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "You have killed all the Bandit Lords and obtained their amulets. Bring them to Eramir for {0}.",
+      "tr": "Bütün Haydut Lordlarını öldürüp muskalarını ele geçirdin. {0} için onları Eramir'e götür."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "Take the amulets back to Eramir",
+      "tr": "Muskaları Eramir'e geri götür"
+    },
+    {
+      "context": "Deal with the Bandits (map pin)",
+      "en": "Talk to Eramir for your reward",
+      "tr": "Ödülün için Eramir ile konuş"
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "You have killed Kraityn and Alira, but Oak continues to harass the Forest Encampment. If you kill him, Eramir will reward you with {0}.",
+      "tr": "Kraityn ve Alira'yı öldürdün ama Oak, Forest Encampment'ı taciz etmeyi sürdürüyor. Onu öldürürsen Eramir seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "Deal with the Bandits (map pin)",
+      "en": "Eramir wants you to kill Oak",
+      "tr": "Eramir, Oak'ı öldürmeni istiyor"
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "You have killed Kraityn and Oak, but Alira continues to harass the Forest Encampment. If you kill her, Eramir will reward you with {0}.",
+      "tr": "Kraityn ve Oak'ı öldürdün ama Alira, Forest Encampment'ı taciz etmeyi sürdürüyor. Onu öldürürsen Eramir seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "Deal with the Bandits (map pin)",
+      "en": "Eramir wants you to kill Alira",
+      "tr": "Eramir, Alira'yı öldürmeni istiyor"
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "You have killed Alira and Oak, but Kraityn continues to harrass the Forest Encampment. If you kill him, Eramir will reward you with {0}.",
+      "tr": "Alira ve Oak'ı öldürdün ama Kraityn, Forest Encampment'ı taciz etmeyi sürdürüyor. Onu öldürürsen Eramir seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "Deal with the Bandits (map pin)",
+      "en": "Eramir wants you to kill Kraityn",
+      "tr": "Eramir, Kraityn'i öldürmeni istiyor"
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "You have killed Alira, but Kraityn and Oak continue to harass the Forest Encampment. If you kill them, Eramir will reward you with {0}.",
+      "tr": "Alira'yı öldürdün ama Kraityn ve Oak, Forest Encampment'ı taciz etmeyi sürdürüyor. Onları öldürürsen Eramir seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "You have killed Oak, but Kraityn and Alira continue to harass the Forest Encampment. If you kill them, Eramir will reward you with {0}.",
+      "tr": "Oak'ı öldürdün ama Kraityn ve Alira, Forest Encampment'ı taciz etmeyi sürdürüyor. Onları öldürürsen Eramir seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "You have killed Kraityn, but Alira and Oak continue to harass the Forest Encampment. If you kill them, Eramir will reward you with {0}.",
+      "tr": "Kraityn'i öldürdün ama Alira ve Oak, Forest Encampment'ı taciz etmeyi sürdürüyor. Onları öldürürsen Eramir seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "The Forest Encampment is under constant attack by three bandit factions led by Kraityn, Alira and Oak. If you find a way to prevent these attacks, Eramir will reward you with {0}.",
+      "tr": "Forest Encampment; Kraityn, Alira ve Oak'ın yönettiği üç haydut çetesinin sürekli saldırısı altında. Bu saldırıları durdurmanın bir yolunu bulursan Eramir seni {0} ile ödüllendirecek."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "Stop the bandit lords from attacking",
+      "tr": "Haydut lordlarının saldırılarını durdur"
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "Talk to Eramir in the Forest Encampment about the bandits.",
+      "tr": "Haydutlar hakkında Forest Encampment'ta Eramir ile konuş."
+    },
+    {
+      "context": "Deal with the Bandits",
+      "en": "Talk to Eramir",
+      "tr": "Eramir ile konuş"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Quest Complete - You have vanquished the Vaal Oversoul. You are now able to travel to Act 3.",
+      "tr": "Görev Tamamlandı - Vaal Oversoul'u yendin. Artık Act 3'e geçebilirsin."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Find the Sarn encampment",
+      "tr": "Sarn kampını bul"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "You have killed the Vaal Oversoul and banished the darkness. The exit at the top of the Ancient Pyramid is now open.",
+      "tr": "Vaal Oversoul'u öldürüp karanlığı kovdun. Ancient Pyramid'in tepesindeki çıkış artık açık."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "The pyramid's exit is now open",
+      "tr": "Piramidin çıkışı artık açık"
+    },
+    {
+      "context": "Shadow of the Vaal (map pin)",
+      "en": "Find the exit to Act 3",
+      "tr": "Act 3'e çıkışı bul"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Kill the Vaal Oversoul atop the Ancient Pyramid to banish the darkness.",
+      "tr": "Karanlığı kovmak için Ancient Pyramid'in tepesindeki Vaal Oversoul'u öldür."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Kill the Vaal Oversoul",
+      "tr": "Vaal Oversoul'u öldür"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Kraityn at the Broken Bridge.",
+      "tr": "Apex'i Broken Bridge'deki Kraityn'den al."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Kraityn",
+      "tr": "Apex'i Kraityn'den al"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Alira in the Western Forest.",
+      "tr": "Apex'i Western Forest'taki Alira'dan al."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Alira",
+      "tr": "Apex'i Alira'dan al"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Oak in the Wetlands.",
+      "tr": "Apex'i Wetlands'teki Oak'tan al."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Oak",
+      "tr": "Apex'i Oak'tan al"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Eramir in the Forest Encampment.",
+      "tr": "Apex'i Forest Encampment'taki Eramir'den al."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Get the Apex from Eramir",
+      "tr": "Apex'i Eramir'den al"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Obtain the amulets of the Bandit Lords Oak, Kraityn and Alira to find a clue to activating the Dark Altar.",
+      "tr": "Dark Altar'ı etkinleştirmenin ipucunu bulmak için Haydut Lordları Oak, Kraityn ve Alira'nın muskalarını ele geçir."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Obtain the amulets from the Bandit Lords",
+      "tr": "Muskaları Haydut Lordlarından al"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Activate the Dark Altar at the top of the Ancient Pyramid to banish the darkness.",
+      "tr": "Karanlığı kovmak için Ancient Pyramid'in tepesindeki Dark Altar'ı etkinleştir."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Activate the Dark Altar",
+      "tr": "Dark Altar'ı etkinleştir"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Talk to Eramir about the Dark Altar atop the Ancient Pyramid.",
+      "tr": "Ancient Pyramid'in tepesindeki Dark Altar hakkında Eramir ile konuş."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Ask Eramir about the Dark Altar",
+      "tr": "Eramir'e Dark Altar'ı sor"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "You have found the ancient, buried Vaal pyramid. Climb to the top and find the creature of shadow.",
+      "tr": "Gömülü kadim Vaal piramidini buldun. Tepeye tırmanıp gölge yaratığını bul."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Ascend the Ancient Pyramid",
+      "tr": "Ancient Pyramid'e tırman"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Eramir believes the creature of shadow may be residing atop an ancient Vaal pyramid in a Cavern in the Northern Forest. Find it.",
+      "tr": "Eramir, gölge yaratığının Northern Forest'taki bir Mağarada, kadim bir Vaal piramidinin tepesinde yaşıyor olabileceğini düşünüyor. Piramidi bul."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Find the Ancient Pyramid",
+      "tr": "Ancient Pyramid'i bul"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Yeena has asked you to banish the darkness that now pervades the land. Perhaps someone in the Forest Encampment might be able to help?",
+      "tr": "Yeena, topraklara çöken karanlığı kovmanı istedi. Belki Forest Encampment'ta yardım edebilecek biri vardır?"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Banish the Darkness",
+      "tr": "Karanlığı Kov"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "You have combined the Bandit Lord amulets into the Apex. Show it to Yeena for a clue to help with banishing the darkness.",
+      "tr": "Haydut Lordu muskalarını birleştirip Apex'i oluşturdun. Karanlığı kovmana yardım edecek bir ipucu için Apex'i Yeena'ya göster."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Show the Apex to Yeena",
+      "tr": "Apex'i Yeena'ya göster"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "You must complete the Lords of Larceny quest and deal with the Bandit Lords to continue.",
+      "tr": "Devam etmek için Lords of Larceny görevini tamamlamalı ve Haydut Lordlarının hakkından gelmelisin."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Deal with the Bandit Lords",
+      "tr": "Haydut Lordlarının hakkından gel"
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "You have unleashed a terrible darkness upon the land. Find a way to lift it.",
+      "tr": "Topraklara korkunç bir karanlık saldın. Onu kaldırmanın bir yolunu bul."
+    },
+    {
+      "context": "Shadow of the Vaal",
+      "en": "Find a way to lift the Darkness",
+      "tr": "Karanlığı kaldırmanın bir yolunu bul"
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Quest Complete - You have poisoned the Ancient Tree and found a way through the Vaal Ruins.",
+      "tr": "Görev Tamamlandı - Kadim Ağacı zehirleyip Vaal Ruins'ten geçmenin bir yolunu buldun."
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "You have poisoned the ancient tree. Enter The Vaal Ruins and find a way to the other side.",
+      "tr": "Kadim ağacı zehirledin. Vaal Ruins'e girip öbür tarafa geçmenin bir yolunu bul."
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Enter the Vaal Ruins",
+      "tr": "Vaal Ruins'e gir"
+    },
+    {
+      "context": "The Root of the Problem (map pin)",
+      "en": "Find a way through the Vaal Ruins",
+      "tr": "Vaal Ruins'ten geçmenin bir yolunu bul"
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Use Maligaro's Spike and the Baleful Gem to poison the tree blocking your way in the Wetlands to gain access to the Vaal Ruins.",
+      "tr": "Vaal Ruins'e girebilmek için Maligaro's Spike ve Baleful Gem'i kullanarak Wetlands'te yolunu kesen ağacı zehirle."
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Poison the ancient tree",
+      "tr": "Kadim ağacı zehirle"
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Get the Baleful Gem from the Chamber of Sins and Maligaro's Spike from the Weaver's Chambers.",
+      "tr": "Baleful Gem'i Chamber of Sins'ten, Maligaro's Spike'ı Weaver's Chambers'tan al."
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Find the Baleful Gem and Maligaro's Spike",
+      "tr": "Baleful Gem'i ve Maligaro's Spike'ı bul"
+    },
+    {
+      "context": "The Root of the Problem (map pin)",
+      "en": "Find the Baleful Gem",
+      "tr": "Baleful Gem'i bul"
+    },
+    {
+      "context": "The Root of the Problem (map pin)",
+      "en": "Find Maligaro's Spike",
+      "tr": "Maligaro's Spike'ı bul"
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Get Maligaro's Spike from the Weaver's Chambers.",
+      "tr": "Maligaro's Spike'ı Weaver's Chambers'tan al."
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Get the Baleful Gem from the Chamber of Sins.",
+      "tr": "Baleful Gem'i Chamber of Sins'ten al."
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "There is a large, overgrown tree blocking the path into the Vaal Ruins. Perhaps there will be a way to gain entrance at a later time.",
+      "tr": "Vaal Ruins'e giden yolu büyük, sarmaşıklarla kaplı bir ağaç kesiyor. Belki ileride içeri girmenin bir yolu çıkar."
+    },
+    {
+      "context": "The Root of the Problem",
+      "en": "Find a way into The Vaal Ruins",
+      "tr": "Vaal Ruins'e girmenin bir yolunu bul"
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Quest Complete - You have found Maligaro's Spike and have been rewarded by Silk.",
+      "tr": "Görev Tamamlandı - Maligaro's Spike'ı buldun ve Silk seni ödüllendirdi."
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Quest Complete - You have found Maligaro's Spike and have been rewarded by Silk.\r\n\r\nYou need to keep Maligaro's spike with you for another quest.",
+      "tr": "Görev Tamamlandı - Maligaro's Spike'ı buldun ve Silk seni ödüllendirdi.\r\n\r\nMaligaro's Spike'ı başka bir görev için yanında tutmalısın."
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Quest Complete - You have found Maligaro's Spike. Talk to Silk for a reward.",
+      "tr": "Görev Tamamlandı - Maligaro's Spike'ı buldun. Ödülün için Silk ile konuş."
+    },
+    {
+      "context": "Sharp and Cruel (map pin)",
+      "en": "Talk to Silk for your reward",
+      "tr": "Ödülün için Silk ile konuş"
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Quest Complete - You have found Maligaro's Spike. Talk to Silk for a reward.\r\n\r\nYou need to keep Maligaro's Spike with you for another quest.",
+      "tr": "Görev Tamamlandı - Maligaro's Spike'ı buldun. Ödülün için Silk ile konuş.\r\n\r\nMaligaro's Spike'ı başka bir görev için yanında tutmalısın."
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "You have found Maligaro's Spike. Show it to Silk in the Forest Encampment.",
+      "tr": "Maligaro's Spike'ı buldun. Onu Forest Encampment'taki Silk'e göster."
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Kill the Weaver and retrieve Maligaro's Spike from its corpse.",
+      "tr": "Weaver'ı öldürüp Maligaro's Spike'ı cesedinden al."
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Kill the Weaver and get Maligaro's Spike",
+      "tr": "Weaver'ı öldürüp Maligaro's Spike'ı al"
+    },
+    {
+      "context": "Sharp and Cruel (map pin)",
+      "en": "Get Maligaro's Spike",
+      "tr": "Maligaro's Spike'ı al"
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Silk found Maligaro's Spike but lost it in the Weaver's Chambers. Go there and recover it.",
+      "tr": "Silk, Maligaro's Spike'ı bulmuş ama Weaver's Chambers'ta kaybetmiş. Oraya gidip geri al."
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Recover Maligaro's Spike from the Weaver's Chambers",
+      "tr": "Maligaro's Spike'ı Weaver's Chambers'tan geri getir"
+    },
+    {
+      "context": "Sharp and Cruel",
+      "en": "Helena has asked you to find Maligaro's Spike, which was missing from the Chamber of Sins. Ask around town to find a clue as to its whereabouts.",
+      "tr": "Helena, Chamber of Sins'ten kaybolan Maligaro's Spike'ı bulmanı istedi. Nerede olduğuna dair bir ipucu için kasabada etrafa sor."
+    },
+    {
+      "context": "Through Sacred Ground",
+      "en": "Quest Complete - You have returned the golden hand relic to Yeena. She has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Altın el kalıntısını Yeena'ya geri getirdin. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Through Sacred Ground",
+      "en": "Quest Complete - You have returned the golden hand relic to Yeena. She has rewarded you with a Skill Book. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Altın el kalıntısını Yeena'ya geri getirdin. Seni bir Yetenek Kitabı ile ödüllendirdi. Onu kullanarak {0} kazan."
+    },
+    {
+      "context": "Through Sacred Ground",
+      "en": "You have brought the golden hand relic that Yeena dreamt of to her. Talk with her for a reward.",
+      "tr": "Yeena'nın rüyasında gördüğü altın el kalıntısını ona getirdin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "Through Sacred Ground (map pin)",
+      "en": "Talk to Yeena for your reward",
+      "tr": "Ödülün için Yeena ile konuş"
+    },
+    {
+      "context": "Through Sacred Ground",
+      "en": "You have found the golden hand relic that Yeena dreamt of. Bring it to her in the Forest Encampment.",
+      "tr": "Yeena'nın rüyasında gördüğü altın el kalıntısını buldun. Onu Forest Encampment'taki Yeena'ya götür."
+    },
+    {
+      "context": "Through Sacred Ground",
+      "en": "Bring the Golden Hand to Yeena",
+      "tr": "Golden Hand'i Yeena'ya götür"
+    },
+    {
+      "context": "Through Sacred Ground",
+      "en": "Yeena has asked you to locate the Hand of the 'good man' in the Crypt to the south of the Crossroads which lie to the east of the Forest Encampment.",
+      "tr": "Yeena, 'iyi adam'ın Elini bulmanı istedi. El, Forest Encampment'ın doğusundaki Crossroads'un güneyinde kalan Crypt'te."
+    },
+    {
+      "context": "Through Sacred Ground",
+      "en": "Find the Golden Hand",
+      "tr": "Golden Hand'i bul"
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Quest Complete - You have rescued Helena from the Chamber of Sins and have been rewarded by Greust.",
+      "tr": "Görev Tamamlandı - Helena'yı Chamber of Sins'ten kurtardın ve Greust seni ödüllendirdi."
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Quest Complete - You have rescued Helena from the Chamber of Sins. Talk to Greust for a reward.",
+      "tr": "Görev Tamamlandı - Helena'yı Chamber of Sins'ten kurtardın. Ödülün için Greust ile konuş."
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Meet Helena back in the Forest Encampment, and bring the Baleful Gem with you.",
+      "tr": "Baleful Gem'i yanına alıp Forest Encampment'ta Helena ile buluş."
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Meet Helena in Town",
+      "tr": "Kasabada Helena ile buluş"
+    },
+    {
+      "context": "Intruders in Black (map pin)",
+      "en": "Talk to Helena",
+      "tr": "Helena ile konuş"
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Get the Baleful Gem from the Strange Device in the Chamber of Sins.",
+      "tr": "Baleful Gem'i Chamber of Sins'teki Garip Aygıttan al."
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Get the Baleful Gem",
+      "tr": "Baleful Gem'i al"
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Talk to Helena, who was hiding from Fidelitas and the other monsters in the Chamber of Sins.",
+      "tr": "Chamber of Sins'te Fidelitas'tan ve diğer canavarlardan saklanan Helena ile konuş."
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Kill Fidelitas and rescue Helena from the monsters in the Chamber of Sins.",
+      "tr": "Fidelitas'ı öldürüp Helena'yı Chamber of Sins'teki canavarlardan kurtar."
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Kill Fidelitas to rescue Helena",
+      "tr": "Helena'yı kurtarmak için Fidelitas'ı öldür"
+    },
+    {
+      "context": "Intruders in Black (map pin)",
+      "en": "Kill Fidelitas",
+      "tr": "Fidelitas'ı öldür"
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Investigate the Blackguards that are searching the Chamber of Sins.",
+      "tr": "Chamber of Sins'i arayan Blackguard'ları araştır."
+    },
+    {
+      "context": "Intruders in Black",
+      "en": "Investigate the Chamber of Sins",
+      "tr": "Chamber of Sins'i araştır"
+    },
+    {
+      "context": "Intruders in Black (map pin)",
+      "en": "Explore the Chamber of Sins",
+      "tr": "Chamber of Sins'i keşfet"
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "Quest Complete - You have killed the Great White Beast and have been rewarded by Yeena.",
+      "tr": "Görev Tamamlandı - Büyük Beyaz Canavar'ı öldürdün ve Yeena seni ödüllendirdi."
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "Quest Complete - You have killed the Great White Beast. Talk to Yeena for a reward.",
+      "tr": "Görev Tamamlandı - Büyük Beyaz Canavar'ı öldürdün. Ödülün için Yeena ile konuş."
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "You have killed the Great White Beast in the Den. Talk to Yeena in the Forest Encampment for a reward.",
+      "tr": "Den'deki Büyük Beyaz Canavar'ı öldürdün. Ödülün için Forest Encampment'ta Yeena ile konuş."
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "Talk to Yeena for a reward",
+      "tr": "Ödül için Yeena ile konuş"
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "Kill the Great White Beast in the Den located in the Old Fields.",
+      "tr": "Old Fields'taki Den'de yaşayan Büyük Beyaz Canavar'ı öldür."
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "Kill the Great White Beast",
+      "tr": "Büyük Beyaz Canavar'ı öldür"
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "Hunt down the Great White Beast in the Den located in the Old Fields.",
+      "tr": "Old Fields'taki Den'de yaşayan Büyük Beyaz Canavar'ın izini sür."
+    },
+    {
+      "context": "The Great White Beast",
+      "en": "Hunt down the Great White Beast",
+      "tr": "Büyük Beyaz Canavar'ın izini sür"
+    },
+    {
+      "context": "The Great White Beast (map pin)",
+      "en": "Find the Great White Beast",
+      "tr": "Büyük Beyaz Canavar'ı bul"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth (map pin)",
+      "en": "Enter the Labyrinth in the Sarn Encampment",
+      "tr": "Sarn Encampment'taki Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Lord's Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Lord'un Labirenti'ne girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Quest Complete - You have unlocked the Menagerie.",
+      "tr": "Görev Tamamlandı - Menagerie'nin kilidini açtın."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "You have helped Einhar capture a Beast. Talk to him to unlock the Menagerie.",
+      "tr": "Einhar'ın bir Canavar yakalamasına yardım ettin. Menagerie'nin kilidini açmak için onunla konuş."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Talk to Einhar",
+      "tr": "Einhar ile konuş"
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Complete Einhar's Beast-hunting mission in the Riverways. Search for the red Beasts along the road.",
+      "tr": "Einhar'ın Riverways'teki Canavar avı görevini tamamla. Yol boyunca kırmızı Canavarları ara."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Complete Einhar's mission",
+      "tr": "Einhar'ın görevini tamamla"
+    },
+    {
+      "context": "Einhar's Hunt (map pin)",
+      "en": "Search for red beasts along the road in the Riverways",
+      "tr": "Riverways'te yol boyunca kırmızı canavarları ara"
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Complete Einhar's Beast-hunting mission.",
+      "tr": "Einhar'ın Canavar avı görevini tamamla."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Talk to Einhar in the Riverways to begin the Hunt.",
+      "tr": "Avı başlatmak için Riverways'te Einhar ile konuş."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Talk to Einhar to begin the Hunt.",
+      "tr": "Avı başlatmak için Einhar ile konuş."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Meet Einhar in the wild to hunt a Beast.",
+      "tr": "Bir Canavar avlamak için vahşi doğada Einhar ile buluş."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Meet Einhar in the Riverways to hunt a Beast.",
+      "tr": "Bir Canavar avlamak için Riverways'te Einhar ile buluş."
+    },
+    {
+      "context": "Einhar's Hunt",
+      "en": "Meet Einhar in the Riverways",
+      "tr": "Riverways'te Einhar ile buluş"
+    },
+    {
+      "context": "Einhar's Menagerie",
+      "en": "Quest Complete - You have unlocked your Menagerie and successfully used the Blood Altar.",
+      "tr": "Görev Tamamlandı - Menagerie'nin kilidini açıp Blood Altar'ı başarıyla kullandın."
+    },
+    {
+      "context": "Einhar's Menagerie",
+      "en": "Use the Blood Altar in the Menagerie.",
+      "tr": "Menagerie'deki Blood Altar'ı kullan."
+    },
+    {
+      "context": "Einhar's Menagerie",
+      "en": "Use the Blood Altar",
+      "tr": "Blood Altar'ı kullan"
+    },
+    {
+      "context": "Einhar's Menagerie (map pin)",
+      "en": "Travel to the Menagerie\nUse the Blood Altar",
+      "tr": "Menagerie'ye git\nBlood Altar'ı kullan"
+    },
+    {
+      "context": "Einhar's Menagerie",
+      "en": "Talk to Einhar in the Menagerie.",
+      "tr": "Menagerie'de Einhar ile konuş."
+    },
+    {
+      "context": "Einhar's Menagerie (map pin)",
+      "en": "Travel to the Menagerie\nTalk to Einhar",
+      "tr": "Menagerie'ye git\nEinhar ile konuş"
+    },
+    {
+      "context": "Einhar's Menagerie",
+      "en": "You have unlocked the Menagerie. Travel there, then talk to Einhar.",
+      "tr": "Menagerie'nin kilidini açtın. Oraya gidip Einhar ile konuş."
+    },
+    {
+      "context": "Einhar's Menagerie",
+      "en": "Travel to the Menagerie",
+      "tr": "Menagerie'ye git"
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Quest Complete - You have claimed a Hideout.",
+      "tr": "Görev Tamamlandı - Bir Sığınak edindin."
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Quest Complete - You have claimed a Hideout and used it to enhance an item.",
+      "tr": "Görev Tamamlandı - Bir Sığınak edindin ve onu kullanarak bir eşyayı geliştirdin."
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Use the crafting bench in your Hideout to enhance an item.",
+      "tr": "Sığınağındaki Crafting Bench'i kullanarak bir eşyayı geliştir."
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Use the Crafting Bench",
+      "tr": "Crafting Bench'i kullan"
+    },
+    {
+      "context": "Safe and Sound (map pin)",
+      "en": "Use the Crafting Bench in your Hideout",
+      "tr": "Sığınağındaki Crafting Bench'i kullan"
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Talk to Helena in your Hideout.",
+      "tr": "Sığınağında Helena ile konuş."
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Talk to Helena in your Hideout",
+      "tr": "Sığınağında Helena ile konuş"
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "You have cleared the Hideout. Talk to Helena to claim it.",
+      "tr": "Sığınağı temizledin. Sahiplenmek için Helena ile konuş."
+    },
+    {
+      "context": "Safe and Sound (map pin)",
+      "en": "Talk to Helena to claim this Hideout",
+      "tr": "Bu Sığınağı sahiplenmek için Helena ile konuş"
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "You have found a location that would make a suitable hideout, but you need to clear out the dangerous monsters before you can use it.",
+      "tr": "Sığınak olmaya uygun bir yer buldun ama kullanmadan önce oradaki tehlikeli canavarları temizlemelisin."
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Helena wants you to find a suitable location for a Hideout. There is one rumoured to be located in the Dread Thicket beyond the Vaal Ruins.",
+      "tr": "Helena, Sığınak olmaya uygun bir yer bulmanı istiyor. Vaal Ruins'in ötesindeki Dread Thicket'ta böyle bir yer olduğu söyleniyor."
+    },
+    {
+      "context": "Safe and Sound",
+      "en": "Search the Dread Thicket for a Hideout",
+      "tr": "Dread Thicket'ta bir Sığınak ara"
+    }
+  ]
+}

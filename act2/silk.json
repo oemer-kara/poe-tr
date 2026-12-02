@@ -1,0 +1,84 @@
+{
+  "npc": "Silk",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "SilkIntroduction",
+      "topic": "Introduction",
+      "en": "You and me... we are the same. We dream big. We find new places. We do not tell stories. Stories are told about us! \r\n\r\nI learn the words, the ways of Oriath. You listen to me and not pig heads like Greust. Then you will live to find more new places.",
+      "tr": "Sen ve ben... biz aynıyız. Büyük düşleriz. Yeni yerler buluruz. Biz hikâye anlatmayız. Bizim hakkımızda hikâye anlatılır! \r\n\r\nBen Oriath'ın sözlerini, yollarını öğrenirim. Sen beni dinle, Greust gibi domuz kafalıları değil. O zaman yaşarsın, daha çok yeni yer bulursun."
+    },
+    {
+      "id": "SilkOnEramir",
+      "topic": "Eramir",
+      "en": "Many exiles come this way. Eramir is not like them. Not like you.\r\n\r\nHe is an old man with many stories. He teaches us words that you can understand. He teaches we Azmeri to be strong, not in our arms and legs like Greust. Strong in our heads.",
+      "tr": "Bu yoldan çok sürgün geçer. Eramir onlar gibi değil. Senin gibi de değil.\r\n\r\nÇok hikâyesi olan yaşlı bir adam. Bize senin anlayacağın sözleri öğretir. Biz Azmeri'ye güçlü olmayı öğretir; Greust gibi kolda bacakta değil. Kafada güçlü."
+    },
+    {
+      "id": "SilkOnYeena",
+      "topic": "Yeena",
+      "en": "I like Yeena. She thinks bigger than this place. She knows there is more to life than hunting and growing morcha. There is Spirit.",
+      "tr": "Yeena'yı severim. O bu yerden büyük düşünür. Hayatın avlanmaktan, morcha yetiştirmekten fazlası olduğunu bilir. Ruh vardır."
+    },
+    {
+      "id": "SilkOnGreust",
+      "topic": "Greust",
+      "en": "Greust is the big man in the tribe. All do what Greust says... but his spear goes limp when faced with the Eight-Legs.",
+      "tr": "Greust kabilenin büyük adamı. Herkes Greust ne derse yapar... ama Sekiz-Bacaklı karşısına çıkınca mızrağı sarkar."
+    },
+    {
+      "id": "SilkOnHelena",
+      "topic": "Helena",
+      "en": "I like this new Oriathan woman. She has new stories, not like Eramir who only speak of that which is dead and dust. Yes, I have many questions for this Helena.",
+      "tr": "Bu yeni Oriathlı kadını severim. Yeni hikâyeleri var; ölmüş, toz olmuş şeylerden başka bir şey anlatmayan Eramir gibi değil. Evet, bu Helena'ya çok sorum var."
+    },
+    {
+      "id": "SilkOnSpike",
+      "topic": "Maligaro's Spike",
+      "en": "I have story for you. A good story... but not finished. I go into eight-leg forest in south-west... meet the mother of all eight-legs. We fight, big fight, from sunrise to sunset. I stick my best spear in mother's eye and return to village. Must not stay away too long. Must protect my people.\r\n\r\nNow my best spear still in mother's eye! Eramir said to leave it there, that my spear is a thing made for 'dark science', whatever that be. No, I want it back, but Mother Eight-leg would smell me from far off. Catch me by surprise. She doesn't know your smell, so you go. Get my spear. Finish good story with good ending.\r\n",
+      "tr": "Sana hikâyem var. İyi bir hikâye... ama bitmedi. Güneybatıdaki sekiz-bacaklı ormanına giderim... bütün sekiz-bacaklıların annesiyle karşılaşırım. Dövüşürüz, büyük dövüş, gün doğumundan gün batımına. En iyi mızrağımı annenin gözüne saplarım ve köye dönerim. Çok uzak kalmamalı. Halkımı korumalı.\r\n\r\nŞimdi en iyi mızrağım hâlâ annenin gözünde! Eramir orada bırak dedi, mızrağım 'karanlık bilim' için yapılmış bir şeymiş, o ne demekse. Hayır, geri isterim ama Sekiz-Bacaklı Ana beni uzaktan koklar. Beni gafil avlar. Senin kokunu bilmez, o yüzden sen git. Mızrağımı al. İyi hikâyeyi iyi sonla bitir.\r\n"
+    },
+    {
+      "id": "SilkSpikeReward",
+      "topic": "Maligaro's Spike",
+      "en": "That spear... yes, that is my best spear, the one I stuck in eye of old Mother Eight-leg. I think you keep it now. Let the beasts and bandits fear you even more. It is my gift to you. From one hero to another.\r\n\r\nWait... no, you need more than just spear and happy words for this great deed. You kill mother of all eight legs! You need prize. Here, when I found my spear in the forest, I found these too. You will take, yes?",
+      "tr": "O mızrak... evet, bu benim en iyi mızrağım, yaşlı Sekiz-Bacaklı Ana'nın gözüne sapladığım. Bence artık sen tut. Canavarlar ve haydutlar senden daha çok korksun. Bu sana hediyem. Bir kahramandan ötekine.\r\n\r\nDur... hayır, bu büyük iş için mızraktan ve güzel sözlerden fazlası gerek. Bütün sekiz-bacaklıların anasını öldürdün! Ödül gerek. Al, ormanda mızrağımı bulduğumda bunları da buldum. Alırsın, değil mi?"
+    },
+    {
+      "id": "SilkOnDarkness",
+      "topic": "The Darkness",
+      "en": "What has happened? Did the world not rise from its sleep? How do we wake it up? Please... what should we do?!",
+      "tr": "Ne oldu? Dünya uykusundan kalkmadı mı? Onu nasıl uyandırırız? Lütfen... ne yapalım?!"
+    },
+    {
+      "id": "SilkOnWhiteBeast",
+      "topic": "The Great White Beast",
+      "en": "Her fur, her skin, it remind me of biting winter. I see her one night, follow her to a cave in the Old Fields, to the east. Listened to her howl at the stars. A sad, sad sound. Great white beast, she full of old pain.",
+      "tr": "Kürkü, derisi bana ısıran kışı hatırlatır. Bir gece onu gördüm, doğudaki Old Fields'ta bir mağaraya kadar takip ettim. Yıldızlara ulumasını dinledim. Hüzünlü, çok hüzünlü bir ses. Büyük beyaz canavar, eski acıyla dolu."
+    },
+    {
+      "id": "SilkOnWhiteBeastDead",
+      "topic": "The Great White Beast",
+      "en": "Great White beast is dead? Then make a tale, a song to sing, of the mighty exile and their teacher, Silk the Wise. Many will be impressed, yes?",
+      "tr": "Büyük Beyaz canavar öldü mü? O zaman güçlü sürgünle öğretmeni Bilge Silk'in destanını düz, türküsünü yak. Çok kişi hayran kalır, değil mi?"
+    },
+    {
+      "id": "SilkOnRoad",
+      "topic": "Blocked Passage",
+      "en": "The road? It runs east and west of here. To the west it passes the bandit woman's camp, then turns south, to the sea.\r\n\r\nBut you say it is now blocked? I have seen a strange thing in the rock by the south pass. Like one of Greust's carvings, but of stone. You should go look at it. What has been closed might be opened again.",
+      "tr": "Yol mu? Buradan doğuya ve batıya gider. Batıda haydut kadının kampını geçer, sonra güneye, denize döner.\r\n\r\nAma şimdi kapalı mı diyorsun? Güney geçidinin yanındaki kayada garip bir şey gördüm. Greust'un oymalarından biri gibi, ama taştan. Gidip bakmalısın. Kapanan şey yeniden açılabilir."
+    },
+    {
+      "id": "SilkOnOpenRoad",
+      "topic": "Reopened Passage",
+      "en": "The pass to the sea is open? You are a legend that lives, exile!",
+      "tr": "Denize giden geçit açıldı mı? Sen yaşayan bir efsanesin, sürgün!"
+    },
+    {
+      "id": "SilkOnLight",
+      "topic": "The Light",
+      "en": "I knew this strangeness would pass. Silk does not run from such things. I stand, I guard when others shiver and shake.",
+      "tr": "Bu tuhaflığın geçeceğini biliyordum. Silk böyle şeylerden kaçmaz. Başkaları tir tir titrerken ben yerimde durur, nöbet tutarım."
+    }
+  ]
+}

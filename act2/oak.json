@@ -1,0 +1,114 @@
+{
+  "npc": "Oak",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "OakOnDarkness",
+      "topic": "The Darkness",
+      "en": "Come to shelter from this strange weather, have you? This storm of the unreal. My usual guests knock instead of slaughtering my doormen... but you're not 'usual', are you?",
+      "tr": "Bu tuhaf havadan sığınmaya mı geldin? Bu gerçek dışı fırtınadan. Her zamanki misafirlerim kapıcılarımı katletmek yerine kapıyı çalar... ama sen 'her zamanki' değilsin, değil mi?"
+    },
+    {
+      "id": "OakOnLight",
+      "topic": "The Darkness",
+      "en": "It's a shame you felt compelled to dispel the climate of shadow. I was using it to my tactical advantage against those more confused remainders of Kraityn and Alira's camps. You should have checked with me before taking such dramatic action within my kingdom.",
+      "tr": "Gölge iklimini dağıtma gereği duyman yazık oldu. Kraityn'le Alira'nın kamplarından kalan, kafası karışmış artıklara karşı onu taktik üstünlük için kullanıyordum. Krallığımda böylesine sert bir adım atmadan önce bana danışmalıydın."
+    },
+    {
+      "id": "OakAmuletReward",
+      "topic": "Hand in Amulets",
+      "en": "Quite the rush to the head, that. You keep this, as a souvenir of your fine efforts.\r\n\r\nNow be on your way. Find yourself a patch of dirt to call your own, far from here. As you may have gathered, I have little tolerance for neighbours.",
+      "tr": "İnsanın başını epey döndürüyor bu. Bu sende kalsın, güzel çabalarının hatırası olsun.\r\n\r\nŞimdi yoluna git. Buradan çok uzakta kendine ait diyebileceğin bir toprak parçası bul. Anlamışsındır, komşulara pek tahammülüm yoktur."
+    },
+    {
+      "id": "OakHelped",
+      "topic": "Oak's Rivals",
+      "en": "I knew you were worthy. Rid this troubled land of two of its worst ailments... and before the light leaves Kraityn's and Alira's eyes, be sure to tell them that Oak sent you.",
+      "tr": "Layık olduğunu biliyordum. Bu dertli toprakları en kötü iki illetinden kurtar... ve Kraityn'le Alira'nın gözlerindeki ışık sönmeden önce onlara seni Oak'ın gönderdiğini söylemeyi unutma."
+    },
+    {
+      "id": "OakAttacks",
+      "topic": "Oak's Rivals",
+      "en": "And so a new enemy of hope rises from the ashes. Time to put you out, little flame.",
+      "tr": "Ve böylece umudun yeni bir düşmanı küllerinden doğuyor. Seni söndürme vakti, küçük alev."
+    },
+    {
+      "id": "OakDone",
+      "topic": "Oak's Rivals",
+      "en": "Now, I could have sworn we had concluded our business and said our cordial farewells. An understanding of mutual exclusion was reached. Perhaps you need a little reminder to jog your memory... a medicinal tap on the head like I administered to Kraityn.",
+      "tr": "Bak, işimizi bitirip nazikçe vedalaştığımıza yemin edebilirdim. Karşılıklı uzak durma konusunda anlaşmıştık. Belki hafızanı tazelemek için küçük bir hatırlatmaya ihtiyacın var... Kraityn'e uyguladığım gibi kafaya şifalı bir fiske."
+    },
+    {
+      "id": "OakSpiel",
+      "topic": "Oak's Rivals",
+      "en": "You strike me as someone who craves a higher purpose. Something worthy. Something like peace.\r\n\r\nThree tribes battle for this forest. Every day my brethren and I battle and die with Kraityn's rats of the bridge, and Alira's thralls of the old road. To spare the lives of many, you need take only two.\r\n\r\nBut if peace isn't reward enough for you, bring me the amulets that hang around Kraityn's and Alira's worthless necks. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to bring about peace.",
+      "tr": "Bana yüce bir amaç arzulayan biri gibi görünüyorsun. Değerli bir şey. Huzur gibi bir şey.\r\n\r\nBu orman için üç kabile savaşıyor. Kardeşlerimle her gün Kraityn'in köprü fareleriyle ve Alira'nın eski yoldaki köleleriyle savaşıp ölüyoruz. Pek çok canı bağışlamak için yalnızca iki can alman yeter.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Kraityn'le Alira'nın değersiz boyunlarından sarkan muskaları bana getir. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Huzuru getirecek güç."
+    },
+    {
+      "id": "OakSpielDex",
+      "topic": "Oak's Rivals",
+      "en": "So an enemy of hope has fallen. Kraityn will not be missed. Did you do it for a higher purpose, perhaps? Something worthy... like peace?\r\n\r\nEvery day my brethren must battle and die with Alira's thralls of the old road. To spare the lives of many, you need take only one.\r\n\r\nBut if peace isn't enough reward for you, bring me the amulet that hangs around Alira's worthless neck. I trust you have Kraityn's in hand already? I thought so. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to bring about peace.",
+      "tr": "Demek umudun bir düşmanı düştü. Kraityn'in yokluğunu kimse aramaz. Yoksa bunu yüce bir amaç için mi yaptın? Değerli bir şey... huzur gibi?\r\n\r\nKardeşlerim her gün Alira'nın eski yoldaki köleleriyle savaşıp ölmek zorunda. Pek çok canı bağışlamak için yalnızca bir can alman yeter.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Alira'nın değersiz boynundan sarkan muskayı bana getir. Kraityn'inki zaten elindedir, değil mi? Öyle düşünmüştüm. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Huzuru getirecek güç."
+    },
+    {
+      "id": "OakSpielInt",
+      "topic": "Oak's Rivals",
+      "en": "So an enemy of hope has fallen. Alira will not be missed. Did you do it for a higher purpose, perhaps? Something worthy... like peace?\r\n\r\nEvery day my brethren must battle and die with Kraityn's bridge rats. To save the lives of many, you need take only one.\r\n\r\nBut if peace isn't reward enough for you, bring me the amulet that hangs around Kraityn's worthless neck. I trust you have Alira's in hand already? I thought so. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to bring about peace.",
+      "tr": "Demek umudun bir düşmanı düştü. Alira'nın yokluğunu kimse aramaz. Yoksa bunu yüce bir amaç için mi yaptın? Değerli bir şey... huzur gibi?\r\n\r\nKardeşlerim her gün Kraityn'in köprü fareleriyle savaşıp ölmek zorunda. Pek çok canı kurtarmak için yalnızca bir can alman yeter.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Kraityn'in değersiz boynundan sarkan muskayı bana getir. Alira'nınki zaten elindedir, değil mi? Öyle düşünmüştüm. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Huzuru getirecek güç."
+    },
+    {
+      "id": "OakSpielDexInt",
+      "topic": "Oak's Rivals",
+      "en": "The halfwit and the whore are dead? I never thought I'd see the day.\r\n\r\nNow I am king, unquestioned, unrivaled. A fine feeling indeed. Not much of a kingdom to speak of, but at least it's a peaceful one.\r\n\r\nBut if peace isn't reward enough for you, give me the amulets that Kraityn and Alira wore around their worthless necks. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to continue to do what we must.",
+      "tr": "Yarım akıllıyla fahişe öldü mü? Bu günü göreceğimi hiç sanmazdım.\r\n\r\nArtık kralım, sorgusuz, rakipsiz. Gerçekten güzel bir his. Pek söz edilecek bir krallık sayılmaz ama en azından huzurlu.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Kraityn'le Alira'nın değersiz boyunlarında taşıdıkları muskaları bana ver. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Yapmamız gerekeni yapmaya devam edecek güç."
+    },
+    {
+      "id": "OakDexSpiel",
+      "topic": "Oak's Rivals",
+      "en": "Kraityn sent you? But you strike me as someone who craves a higher purpose than that. Something worthy. Something like peace.\r\n\r\nEvery day my brethren and I battle and die with Kraityn's rats of the bridge, and Alira's thralls of the old road. To spare the lives of many, you need take only two.\r\n\r\nBut if peace isn't reward enough for you, bring me the amulets that hang around Kraityn's and Alira's worthless necks. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to bring about peace.",
+      "tr": "Seni Kraityn mi gönderdi? Ama bana bundan daha yüce bir amaç arzulayan biri gibi görünüyorsun. Değerli bir şey. Huzur gibi bir şey.\r\n\r\nKardeşlerimle her gün Kraityn'in köprü fareleriyle ve Alira'nın eski yoldaki köleleriyle savaşıp ölüyoruz. Pek çok canı bağışlamak için yalnızca iki can alman yeter.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Kraityn'le Alira'nın değersiz boyunlarından sarkan muskaları bana getir. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Huzuru getirecek güç."
+    },
+    {
+      "id": "OakDexSpielInt",
+      "topic": "Oak's Rivals",
+      "en": "So Alira has fallen. A worthy achievement on your part. And yet you serve Kraityn? Not so worthy. You strike me as someone who craves a higher purpose than that. Something like... peace.\r\n\r\nEvery day my brethren must battle and die with Kraityn's bridge rats. To spare the lives of many, you need take only one.\r\n\r\nBut if peace isn't reward enough for you, bring me the amulet that hangs around Kraityn's worthless neck. I trust you have Alira's in hand already? I thought so. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to bring about peace.",
+      "tr": "Demek Alira düştü. Sana yakışan bir başarı. Ama yine de Kraityn'e mi hizmet ediyorsun? Bu pek yakışmıyor. Bana bundan daha yüce bir amaç arzulayan biri gibi görünüyorsun. Mesela... huzur.\r\n\r\nKardeşlerim her gün Kraityn'in köprü fareleriyle savaşıp ölmek zorunda. Pek çok canı bağışlamak için yalnızca bir can alman yeter.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Kraityn'in değersiz boynundan sarkan muskayı bana getir. Alira'nınki zaten elindedir, değil mi? Öyle düşünmüştüm. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Huzuru getirecek güç."
+    },
+    {
+      "id": "OakIntSpiel",
+      "topic": "Oak's Rivals",
+      "en": "Alira sent you? But you strike me as someone who craves a higher purpose than that. Something worthy. Something like peace.\r\n\r\nEvery day my brethren battle and die with Kraityn's rats of the bridge, and Alira's thralls of the old road. To spare the lives of many, you need take only two.\r\n\r\nBut if peace isn't reward enough for you, bring me the amulets that hang around Kraityn's and Alira's worthless necks. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to bring about peace.",
+      "tr": "Seni Alira mı gönderdi? Ama bana bundan daha yüce bir amaç arzulayan biri gibi görünüyorsun. Değerli bir şey. Huzur gibi bir şey.\r\n\r\nKardeşlerim her gün Kraityn'in köprü fareleriyle ve Alira'nın eski yoldaki köleleriyle savaşıp ölüyor. Pek çok canı bağışlamak için yalnızca iki can alman yeter.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Kraityn'le Alira'nın değersiz boyunlarından sarkan muskaları bana getir. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Huzuru getirecek güç."
+    },
+    {
+      "id": "OakIntSpielDex",
+      "topic": "Oak's Rivals",
+      "en": "So Kraityn has fallen. A worthy achievement on your part. And yet you serve Alira? Not so worthy. You strike me as someone who craves a higher purpose than that. Something like... peace.\r\n\r\nEvery day my brethren must battle and die with Alira's enthralled wretches. To spare the lives of many, you need take only one.\r\n\r\nBut if peace isn't reward enough for you, bring me the amulet that hangs around Alira's worthless neck. I trust you have Kraityn's in hand already? I thought so. When joined with mine, those trinkets will forge us a new strength, you and I. The strength to bring about peace.",
+      "tr": "Demek Kraityn düştü. Sana yakışan bir başarı. Ama yine de Alira'ya mı hizmet ediyorsun? Bu pek yakışmıyor. Bana bundan daha yüce bir amaç arzulayan biri gibi görünüyorsun. Mesela... huzur.\r\n\r\nKardeşlerim her gün Alira'nın büyülenmiş zavallılarıyla savaşıp ölmek zorunda. Pek çok canı bağışlamak için yalnızca bir can alman yeter.\r\n\r\nAma huzur sana yeterli bir ödül değilse, Alira'nın değersiz boynundan sarkan muskayı bana getir. Kraityn'inki zaten elindedir, değil mi? Öyle düşünmüştüm. Benimkiyle birleştiğinde o süs eşyaları bize, sana ve bana, yeni bir güç dövecek. Huzuru getirecek güç."
+    },
+    {
+      "id": "OakOnDexDead",
+      "topic": "Oak's Rivals",
+      "en": "And so an enemy of hope falls... I doubt Kraityn knew what hit him.\r\n\r\nAlira won't be so straightforward. There's some twisted mana in her veins. Still, a dagger in the belly? Best cure I know for unwanted enchantments.",
+      "tr": "Ve böylece umudun bir düşmanı düşüyor... Kraityn neye uğradığını anlamamıştır bile.\r\n\r\nAlira o kadar kolay olmayacak. Damarlarında çarpık bir mana var. Yine de karnına bir hançer mi? İstenmeyen büyüler için bildiğim en iyi ilaç."
+    },
+    {
+      "id": "OakOnIntDead",
+      "topic": "Oak's Rivals",
+      "en": "And so an enemy of hope falls... I doubt that Alira knew what hit her.\r\n\r\nKraityn won't be so straightforward. Those twin blades of his? He calls them his \"daughters\", and two sharper-tongued maidens you will never meet.",
+      "tr": "Ve böylece umudun bir düşmanı düşüyor... Alira neye uğradığını anlamamıştır bile.\r\n\r\nKraityn o kadar kolay olmayacak. O ikiz kılıçları var ya? Onlara \"kızlarım\" der; bundan daha sivri dilli iki kızla asla karşılaşmazsın."
+    },
+    {
+      "id": "OakVictorious",
+      "topic": "Oak's Rivals",
+      "en": "Today I am king. Unquestioned, unrivaled. A fine feeling indeed. Not much of a kingdom to speak of, but it's a start.\r\n\r\nNow, hand me those amulets so that I may reward my most resourceful of subjects.",
+      "tr": "Bugün kralım. Sorgusuz, rakipsiz. Gerçekten güzel bir his. Pek söz edilecek bir krallık sayılmaz ama bir başlangıç.\r\n\r\nŞimdi, en becerikli tebaamı ödüllendirebilmem için o muskaları bana ver."
+    },
+    {
+      "id": "OakImpatient",
+      "topic": "Oak's Rivals",
+      "en": "This forest bleeds from the wounds of a pointless war, and yet here you stand, idle. Perhaps you are not the ally of action I took you for.",
+      "tr": "Bu orman anlamsız bir savaşın yaralarından kan kaybediyor, sen ise burada boş boş duruyorsun. Belki de sandığım gibi eylem adamı bir müttefik değilsin."
+    }
+  ]
+}

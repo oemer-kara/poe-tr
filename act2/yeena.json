@@ -1,0 +1,114 @@
+{
+  "npc": "Yeena",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "YeenaIntroduction",
+      "topic": "Introduction",
+      "en": "I am Yeena, Keeper of the Spirit.\r\n\r\nAre you a kind exile, like Eramir? He is good to us... helps us. You will stay and help us too, yes?",
+      "tr": "Ben Yeena, Ruhun Bekçisi.\r\n\r\nSen de Eramir gibi iyi bir sürgün müsün? O bize iyi davranır... yardım eder. Sen de kalıp bize yardım edeceksin, değil mi?"
+    },
+    {
+      "id": "YeenaOnEramir",
+      "topic": "Eramir",
+      "en": "Eramir was a wise man in Oriath. He is our wise man now. Hear him. You will learn much.\r\n\r\nIf you do not hear, you will likely die.",
+      "tr": "Eramir, Oriath'ta bilge bir adamdı. Şimdi bizim bilgemiz. Onu dinle. Çok şey öğrenirsin.\r\n\r\nDinlemezsen, büyük ihtimalle ölürsün."
+    },
+    {
+      "id": "YeenaOnGreust",
+      "topic": "Greust",
+      "en": "Greust does what he thinks is right. And, in Greust's dream, he is never wrong.",
+      "tr": "Greust doğru bildiğini yapar. Greust'un rüyasında da Greust hiç yanılmaz."
+    },
+    {
+      "id": "YeenaOnSilk",
+      "topic": "Silk",
+      "en": "Silk knows more than others think. He watches, he learns. Look between the words and you will see the truth in Silk's stories.",
+      "tr": "Silk, başkalarının sandığından fazlasını bilir. İzler, öğrenir. Sözlerin arasına bak, Silk'in hikâyelerindeki gerçeği görürsün."
+    },
+    {
+      "id": "YeenaOnHelena",
+      "topic": "Helena",
+      "en": "Helena is healing, I make sure of that. But you want to know if you can trust her? I see her spirit. It was born good and needs work to keep it that way. Much like yours.",
+      "tr": "Helena iyileşiyor, buna ben göz kulak oluyorum. Ama ona güvenip güvenemeyeceğini mi bilmek istiyorsun? Ruhunu görüyorum. İyi doğmuş, öyle kalması için emek ister. Tıpkı seninki gibi."
+    },
+    {
+      "id": "YeenaOnMonkeys",
+      "topic": "Blood Apes",
+      "en": "The forest children are ill. Once they drank from fruit, ate nuts and berries. Now they drink blood, eat brain and heart. This land is in a nightmare from which it cannot wake.",
+      "tr": "Ormanın çocukları hasta. Eskiden meyve suyu içer, fındık, böğürtlen yerlerdi. Şimdi kan içiyor, beyin ve yürek yiyorlar. Bu topraklar uyanamadığı bir kâbusun içinde."
+    },
+    {
+      "id": "YeenaOnVipers",
+      "topic": "Vipers",
+      "en": "Viper eats monkey. Monkey eats viper. The forest is hurt, confused. It fights with itself. There is no peace for us in this war.",
+      "tr": "Engerek maymunu yer. Maymun engereği yer. Orman yaralı, şaşkın. Kendi kendiyle savaşıyor. Bu savaşta bize huzur yok."
+    },
+    {
+      "id": "YeenaOnElementals",
+      "topic": "Elementals",
+      "en": "There is land that has forgotten the Spirit. Some man told the rocks and water a different dream. Now, the rocks and water think they are Man.",
+      "tr": "Ruhu unutmuş bir toprak var. Bir adam kayalara ve suya başka bir rüya anlatmış. Şimdi kayalar ve su kendini İnsan sanıyor."
+    },
+    {
+      "id": "YeenaOnSpike",
+      "topic": "Maligaro's Spike",
+      "en": "If Silk's story of the mother of Eight-Legs is true, then you should go get the spear from her.\r\n\r\nThe creatures near the Chamber of Sins have suffered from a twisting of their spirits. They are sick and angry. If this happens to the Eight-Legs, we will all suffer from their fever.",
+      "tr": "Silk'in Sekiz-Bacaklıların anasıyla ilgili hikâyesi doğruysa, gidip mızrağı ondan almalısın.\r\n\r\nChamber of Sins'in yakınındaki yaratıkların ruhları bükülmüş, acı çekiyorlar. Hasta ve öfkeliler. Bu Sekiz-Bacaklılara da olursa, onların ateşiyle hepimiz yanarız."
+    },
+    {
+      "id": "YeenaOnLorrata",
+      "topic": "Lorrata",
+      "en": "Lorrata is dead. It is not news to me. The forest screams its grief.\r\n\r\nYou need not carry the blame; this was Lorrata's will. I do not question why she allowed you to end her days. I keep her in my dreams, where she might still help us.",
+      "tr": "Lorrata öldü. Bu bana yeni bir haber değil. Orman yasını haykırıyor.\r\n\r\nSuçu taşımana gerek yok; bu Lorrata'nın isteğiydi. Günlerini senin bitirmene neden izin verdiğini sorgulamam. Onu rüyalarımda tutuyorum, belki orada bize hâlâ yardım eder."
+    },
+    {
+      "id": "YeenaOnSins",
+      "topic": "Chamber of Sins",
+      "en": "Men did very bad things in the Chamber of Sins. The forest there hurts... it is changed. The animals, our kin spirits, are made ugly and angry. Why is one life lived not enough for some men?",
+      "tr": "İnsanlar Chamber of Sins'te çok kötü şeyler yaptı. Oradaki orman acı çekiyor... değişmiş. Hayvanları, akraba ruhlarımızı çirkin ve öfkeli yapmışlar. Neden bazı insanlara bir kez yaşamak yetmez?"
+    },
+    {
+      "id": "YeenaWhiteBeastQuest",
+      "topic": "The Great White Beast",
+      "en": "A beast hunts us in her dreams. A great, white beast, tortured and maddened by bad men, a long time gone.\r\n\r\nShe will come here one night, to tear, crush, and eat. Her pain tells her to. Find the white beast and end her pain, before she shares it with us.",
+      "tr": "Bir canavar rüyalarında bizi avlıyor. Büyük, beyaz bir canavar; çok zaman önce kötü insanların işkencesiyle çıldırmış.\r\n\r\nBir gece buraya gelecek; parçalamaya, ezmeye, yemeye. Acısı ona bunu söylüyor. Beyaz canavarı bul, o acıyı bizimle paylaşmadan acısına son ver."
+    },
+    {
+      "id": "YeenaWhiteBeastReward",
+      "topic": "The Great White Beast",
+      "en": "The white beast's spirit is at rest. No more pain. Take this, in thanks from me, and from the suffering animal that you have helped.",
+      "tr": "Beyaz canavarın ruhu huzura erdi. Artık acı yok. Al bunu; benden ve yardım ettiğin o acı çeken hayvandan bir teşekkür."
+    },
+    {
+      "id": "YeenaHandQuest",
+      "topic": "The Fellshrine Hand",
+      "en": "The spirit is strong in Fellshrine. You touch the stones, you will feel it. They spoke to me, those stones. Told me to take their altar, and to find the hand of a Good Man. He lived in that 'church' as you call it. The altar is his and it will wake when he touches it once more.\r\n\r\nYou could find the Good Man, bring me his hand? When the spirit of the altar awakes, I will share it with you. I promise.",
+      "tr": "Fellshrine'da ruh güçlüdür. Taşlara dokunursan hissedersin. O taşlar benimle konuştu. Sunaklarını almamı, İyi Bir Adamın elini bulmamı söylediler. O adam, sizin 'kilise' dediğiniz yerde yaşarmış. Sunak onun; eli bir kez daha dokununca uyanır.\r\n\r\nİyi Adamı bulup elini bana getirebilir misin? Sunağın ruhu uyandığında, onu seninle paylaşacağım. Söz veriyorum."
+    },
+    {
+      "id": "YeenaHandReward",
+      "topic": "The Fellshrine Hand",
+      "en": "You are Dream Tender, my new name for you. Badness is everywhere around us. You bring us something good.\r\n\r\nNow, I promised to share. Let us awaken this spirit, bring even more good into this life.",
+      "tr": "Sana yeni bir ad koydum: Rüya Bekçisi. Etrafımız kötülükle dolu. Sen bize iyi bir şey getiriyorsun.\r\n\r\nPaylaşacağıma söz vermiştim. Gel bu ruhu uyandıralım, bu hayata daha da çok iyilik getirelim."
+    },
+    {
+      "id": "YeenaShadowQuest",
+      "topic": "The Darkness",
+      "en": "I dreamed this. A vast creature, a thing of shadow. I saw it escape from a black prison and climb a man-crafted mountain, drifting up its four, sheer sides like the mist that reaches for the clouds. It gathered at the peak of that mountain and ate the heart from the sun.\r\n\r\nYou smell of that black mist and... something else. Guilt. That is it, yes. Guilt is a strong illness. It gnaws at the spirit until there is nothing left, until you are one of the walking corpses.\r\n\r\nYou want a cure? Find the man-crafted mountain, send the shadow home, and tell the monster to take your guilt with it.",
+      "tr": "Bunu rüyamda gördüm. Uçsuz bucaksız bir yaratık, gölgeden bir şey. Kara bir zindandan kaçtığını, insan yapımı bir dağa tırmandığını gördüm; bulutlara uzanan sis gibi dört dik yamacından yukarı süzülüyordu. O dağın tepesinde toplanıp güneşin yüreğini yedi.\r\n\r\nSende o kara sisin kokusu var ve... başka bir şeyin. Suçluluk. Evet, buydu. Suçluluk güçlü bir hastalıktır. Geriye hiçbir şey kalmayana, sen de yürüyen cesetlerden biri olana kadar ruhu kemirir.\r\n\r\nŞifa mı istiyorsun? İnsan yapımı dağı bul, gölgeyi evine yolla ve o canavara suçluluğunu da yanında götürmesini söyle."
+    },
+    {
+      "id": "YeenaOnDarkness",
+      "topic": "The Darkness",
+      "en": "I dreamed this. A vast creature, a thing of shadow. I saw it escape from a black prison and climb a man-crafted mountain, drifting up its four, sheer sides like the mist that reaches for the clouds. It gathered at the peak of that mountain and ate the heart from the sun.\r\n\r\nYou smell of that black mist and... something else. Guilt. That is it, yes. Guilt is a strong illness. It gnaws at the spirit until there is nothing left, until you are one of the walking corpses.",
+      "tr": "Bunu rüyamda gördüm. Uçsuz bucaksız bir yaratık, gölgeden bir şey. Kara bir zindandan kaçtığını, insan yapımı bir dağa tırmandığını gördüm; bulutlara uzanan sis gibi dört dik yamacından yukarı süzülüyordu. O dağın tepesinde toplanıp güneşin yüreğini yedi.\r\n\r\nSende o kara sisin kokusu var ve... başka bir şeyin. Suçluluk. Evet, buydu. Suçluluk güçlü bir hastalıktır. Geriye hiçbir şey kalmayana, sen de yürüyen cesetlerden biri olana kadar ruhu kemirir."
+    },
+    {
+      "id": "YeenaOnLight",
+      "topic": "The Light",
+      "en": "I am not surprised. I saw you, in my slumber, drive the darkness away.\r\n\r\nI am sorry that I did not tell you before. What I see is only what might happen, and I did not want to fill you with more confidence than would have been good for you.",
+      "tr": "Şaşırmadım. Uykumda seni karanlığı kovarken gördüm.\r\n\r\nSana önceden söylemediğim için üzgünüm. Gördüğüm şey yalnızca olabilecek olan. Seni sana iyi gelecek olandan fazla özgüvenle doldurmak istemedim."
+    }
+  ]
+}

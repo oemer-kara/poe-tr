@@ -1,0 +1,114 @@
+{
+  "npc": "Alira",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "AliraOnDarkness",
+      "topic": "The Darkness",
+      "en": "You come to me in dark times, exile. No... dark isn't the right word for what's befallen my forest. Twisted it is, in every sense of the word.",
+      "tr": "Karanlık bir zamanda geldin bana, sürgün. Hayır... karanlık, ormanımın başına geleni anlatmaya yetmez. Çarpık desek daha doğru, kelimenin her anlamıyla."
+    },
+    {
+      "id": "AliraOnLight",
+      "topic": "The Darkness",
+      "en": "Our forest has shaken off its malaise. It would seem that you are a carrier of clarity, not merely a vessel for violence. I adore that in an ally.",
+      "tr": "Ormanımız bu halsizliği üzerinden attı. Görünüşe göre sen yalnızca bir şiddet aracı değil, berraklık da taşıyorsun. Bir müttefikte buna bayılırım."
+    },
+    {
+      "id": "AliraAmuletReward",
+      "topic": "Hand in Amulets",
+      "en": "That was almost better than Oriathan chocolate. You keep this trinket... to remember me by on your travels.\r\n\r\nI'd ask you to stay but I think we both know where that would lead. How does the old maxim go? Oh yes: \"familiarity breeds contempt, and contempt is murder's concubine.\"\r\n\r\nA threat? No, my dear. Merely reality.",
+      "tr": "Bu neredeyse Oriath çikolatasından bile güzeldi. Bu süs eşyası sende kalsın... yolculuklarında beni hatırlarsın.\r\n\r\nKalmanı isterdim ama bunun nereye varacağını ikimiz de biliyoruz. Eski özdeyiş nasıldı? Ha, evet: \"yüz göz olmak hor görmeyi doğurur, hor görmek de cinayetin cariyesidir.\"\r\n\r\nTehdit mi? Hayır, canım. Sadece gerçek."
+    },
+    {
+      "id": "AliraHelped",
+      "topic": "Alira's Rivals",
+      "en": "Now go, my best of friends, and temper that sharp mind of yours in the blood of my enemies. I shall await your return with much... anticipation.",
+      "tr": "Şimdi git, en iyi dostum, o keskin aklını düşmanlarımın kanıyla su ver. Dönüşünü büyük bir... heyecanla bekleyeceğim."
+    },
+    {
+      "id": "AliraAttacks",
+      "topic": "Alira's Rivals",
+      "en": "A loner to the end, I see. Would you have chosen differently had you known how close that end could be?",
+      "tr": "Sonuna kadar yalnız kurt, anlaşılan. O sonun ne kadar yakın olabileceğini bilseydin, başka bir seçim mi yapardın?"
+    },
+    {
+      "id": "AliraDone",
+      "topic": "Alira's Rivals",
+      "en": "There's nothing quite so irksome as guests who have worn out their welcome.\r\n\r\nThis is my forest now, and I intend to decorate it as I see fit. You are not the current fashion, darling. Be gone.",
+      "tr": "Kabak tadı vermiş misafirler kadar sinir bozucu bir şey yoktur.\r\n\r\nBurası artık benim ormanım ve onu dilediğim gibi süslemeye niyetliyim. Sen şu an modada değilsin, şekerim. Defol."
+    },
+    {
+      "id": "AliraSpiel",
+      "topic": "Alira's Rivals",
+      "en": "You've a powerful aura... bright as a sunset before a storm. So let me rub an idea against that hot spirit of yours, see if it catches fire.\r\n\r\nMy little tribe has two problems. Oak in the North, and Kraityn in the East. They succeed in making our lives in Wraeclast even more miserable.\r\n\r\nAnd then there's the matter of the amulets around their necks, the ones like mine here. <italic>{Stolen}. Taken when we three called each other 'friend'. There's power in those trinkets, enchantment enough to keep my tribe safe.\r\n\r\nBring me a pair of amulets, and a pair of lying tongues, and I'll make you part of that power. You need friends in Wraeclast, and believe me: I can be a fine friend.",
+      "tr": "Üzerinde güçlü bir aura var... fırtına öncesi gün batımı kadar parlak. O ateşli ruhuna bir fikir sürteyim de bakalım tutuşacak mı.\r\n\r\nKüçük kabilemin iki sorunu var. Kuzeyde Oak, doğuda Kraityn. Wraeclast'taki hayatımızı daha da çekilmez kılmayı başarıyorlar.\r\n\r\nBir de boyunlarındaki, buradaki benimki gibi muskalar meselesi var. <italic>{Çalınmış}. Biz üçümüz birbirimize hâlâ 'dost' derken alınmış. O süs eşyalarında güç var, kabilemi güvende tutmaya yetecek kadar büyü.\r\n\r\nBana bir çift muska ve bir çift yalancı dil getir, seni o gücün bir parçası yapayım. Wraeclast'ta dostlara ihtiyacın var ve inan bana: ben iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraSpielStr",
+      "topic": "Alira's Rivals",
+      "en": "Some scared little birds told me that you've cut down their tree. A big, ugly Oak. Can't say I'm surprised. You've a powerful aura on you... bright as a sunset before a storm. So let me rub an idea against that hot spirit of yours, see if it catches fire.\r\n\r\nThe amulet I wear, sister to the one you took from Oak? Kraityn has its triplet. There's power in these trinkets, enchantment enough to keep my tribe safe.\r\n\r\nGo east, bring me an amulet, and Kraityn's lying tongue, and I'll make you part of that power. You need friends in Wraeclast, and believe me: I can be a fine friend.",
+      "tr": "Korkmuş küçük kuşlar bana ağaçlarını devirdiğini söyledi. Koca, çirkin bir Oak. Şaşırdığımı söyleyemem. Üzerinde güçlü bir aura var... fırtına öncesi gün batımı kadar parlak. O ateşli ruhuna bir fikir sürteyim de bakalım tutuşacak mı.\r\n\r\nTaktığım şu muska var ya, Oak'tan aldığının kardeşi? Üçüncüsü Kraityn'de. Bu süs eşyalarında güç var, kabilemi güvende tutmaya yetecek kadar büyü.\r\n\r\nDoğuya git, bana bir muska ve Kraityn'in yalancı dilini getir, seni o gücün bir parçası yapayım. Wraeclast'ta dostlara ihtiyacın var ve inan bana: ben iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraSpielDex",
+      "topic": "Alira's Rivals",
+      "en": "I caught some rats in my traps today. They told me an amusing tale: their rat king, Kraityn... dead. Can't say I'm surprised. You've a powerful aura on you... bright as a sunset before a storm. So let me rub an idea against that hot spirit of yours, see if it catches fire.\r\n\r\nThe amulet I wear, sister to the one you took from Kraityn? Oak has its triplet. There's power in these trinkets, enchantment enough to keep my tribe safe.\r\n\r\nGo north, bring me an amulet, and Oak's lying tongue, and I'll make you part of that power. You need friends in Wraeclast, and believe me: I can be a fine friend.",
+      "tr": "Bugün tuzaklarıma birkaç fare düştü. Bana eğlenceli bir hikâye anlattılar: fare kralları Kraityn... ölmüş. Şaşırdığımı söyleyemem. Üzerinde güçlü bir aura var... fırtına öncesi gün batımı kadar parlak. O ateşli ruhuna bir fikir sürteyim de bakalım tutuşacak mı.\r\n\r\nTaktığım şu muska var ya, Kraityn'den aldığının kardeşi? Üçüncüsü Oak'ta. Bu süs eşyalarında güç var, kabilemi güvende tutmaya yetecek kadar büyü.\r\n\r\nKuzeye git, bana bir muska ve Oak'ın yalancı dilini getir, seni o gücün bir parçası yapayım. Wraeclast'ta dostlara ihtiyacın var ve inan bana: ben iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraSpielStrDex",
+      "topic": "Alira's Rivals",
+      "en": "The king of rats, Kraityn? Dead. And that big, ugly Oak? Chopped down. You've made quite the impact around here. But I can't say I'm surprised. You've a powerful aura on you... bright as a sunset before a storm.\r\n\r\nNow, someone as resourceful as you would surely not have overlooked Oak's and Kraityn's amulets... the ones like mine here. There's power in those trinkets, enchantment enough to keep my friends and I safe.\r\n\r\nGive me the amulets and I'll gladly make you part of that power. You need friends in Wraeclast, and believe me: I can be a fine friend.",
+      "tr": "Farelerin kralı Kraityn mi? Ölü. Ya o koca, çirkin Oak? Kesilip devrilmiş. Buralarda epey iz bıraktın. Ama şaşırdığımı söyleyemem. Üzerinde güçlü bir aura var... fırtına öncesi gün batımı kadar parlak.\r\n\r\nSenin kadar becerikli biri Oak'ın ve Kraityn'in muskalarını gözden kaçırmamıştır elbet... buradaki benimki gibi olanları. O süs eşyalarında güç var, dostlarımı ve beni güvende tutmaya yetecek kadar büyü.\r\n\r\nMuskaları bana ver, seni seve seve o gücün bir parçası yapayım. Wraeclast'ta dostlara ihtiyacın var ve inan bana: ben iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraDexSpiel",
+      "topic": "Alira's Rivals",
+      "en": "You're one of Kraityn's bridge rats? But look at the aura on you: bright as the sunset before a storm. Not the mana of a minion.\r\n\r\nKraityn's no doubt spun you a line about sharing the power of the amulets with you. No, he'll make sword grips out of your sun-dried entrails. Seen him do the likes a hundred times over.\r\n\r\nBring me a pair of the amulets, and Kraityn's and Oak's lying tongues, and I promise to make you part of that power. I believe in friendship, and I can be a fine friend to those who treat me sweetly.",
+      "tr": "Sen Kraityn'in köprü farelerinden biri misin? Ama şu üzerindeki auraya bak: fırtına öncesi gün batımı kadar parlak. Bir uşağın manası değil bu.\r\n\r\nKraityn sana muskaların gücünü seninle paylaşacağına dair masal okumuştur, eminim. Hayır, senin güneşte kurumuş bağırsaklarından kılıç kabzası yapar. Bunun benzerini yüz kere yaptığını gördüm.\r\n\r\nBana bir çift muska ve Kraityn'le Oak'ın yalancı dillerini getir, seni o gücün bir parçası yapacağıma söz veriyorum. Dostluğa inanırım ve bana tatlı davrananlara iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraDexSpielStr",
+      "topic": "Alira's Rivals",
+      "en": "Some scared little birds told me you've cut down their tree. A big, ugly Oak. Quite a feat. And yet now you're one of Kraityn's bridge rats? Look at the aura on you: bright as the sunset before a storm. Not the mana of a minion.\r\n\r\nKraityn's no doubt spun you a line about sharing the power of the amulets with you. No, he'll make sword grips out of your sun-dried entrails. Seen him do the likes a hundred times over.\r\n\r\nBring me a pair of the amulets, and Kraityn's lying tongue, and I promise to make you part of that power. I believe in friendship, and I can be a fine friend to those who treat me sweetly.",
+      "tr": "Korkmuş küçük kuşlar bana ağaçlarını devirdiğini söyledi. Koca, çirkin bir Oak. Epey bir başarı. Ama şimdi Kraityn'in köprü farelerinden biri misin? Şu üzerindeki auraya bak: fırtına öncesi gün batımı kadar parlak. Bir uşağın manası değil bu.\r\n\r\nKraityn sana muskaların gücünü seninle paylaşacağına dair masal okumuştur, eminim. Hayır, senin güneşte kurumuş bağırsaklarından kılıç kabzası yapar. Bunun benzerini yüz kere yaptığını gördüm.\r\n\r\nBana bir çift muska ve Kraityn'in yalancı dilini getir, seni o gücün bir parçası yapacağıma söz veriyorum. Dostluğa inanırım ve bana tatlı davrananlara iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraStrSpiel",
+      "topic": "Alira's Rivals",
+      "en": "You're one of Oak's squawking little parrots? But look at the aura on you: bright as the sunset before a storm. Not the mana of a minion.\r\n\r\nOak's no doubt spun you a line about sharing the power of the amulets. No, he'll crack your head like a walnut. Seen him do the likes a hundred times over.\r\n\r\nBring me a pair of amulets, and Oak's and Kraityn's lying tongues, and I promise to make you part of that power. I believe in friendship, and I can be a fine friend to those who treat me sweetly.",
+      "tr": "Sen Oak'ın cıvıldayan küçük papağanlarından biri misin? Ama şu üzerindeki auraya bak: fırtına öncesi gün batımı kadar parlak. Bir uşağın manası değil bu.\r\n\r\nOak sana muskaların gücünü paylaşacağına dair masal okumuştur, eminim. Hayır, kafanı ceviz gibi kırar. Bunun benzerini yüz kere yaptığını gördüm.\r\n\r\nBana bir çift muska ve Oak'la Kraityn'in yalancı dillerini getir, seni o gücün bir parçası yapacağıma söz veriyorum. Dostluğa inanırım ve bana tatlı davrananlara iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraStrSpielDex",
+      "topic": "Alira's Rivals",
+      "en": "I caught some rats in my traps today. They told me an amusing tale. Their rat king, Kraityn... dead. And yet now you're one of Oak's squawking little parrots? Look at the aura on you: bright as the sunset before a storm. Not the mana of a minion.\r\n\r\nOak's no doubt spun you a line about divvying up the power of the amulets between the two of you. No, He'll take the power for himself and crack your head open like a walnut. Seen him do likes of that a hundred times over.\r\n\r\nBring me a pair of amulets, and Oak's lying tongue, and I promise to make you part of that power. I believe in friendship, and I can be a fine friend to those who treat me sweetly.",
+      "tr": "Bugün tuzaklarıma birkaç fare düştü. Bana eğlenceli bir hikâye anlattılar. Fare kralları Kraityn... ölmüş. Ama şimdi Oak'ın cıvıldayan küçük papağanlarından biri misin? Şu üzerindeki auraya bak: fırtına öncesi gün batımı kadar parlak. Bir uşağın manası değil bu.\r\n\r\nOak sana muskaların gücünü ikiniz arasında bölüşeceğine dair masal okumuştur, eminim. Hayır, gücü kendine alır ve kafanı ceviz gibi kırar. Bunun benzerini yüz kere yaptığını gördüm.\r\n\r\nBana bir çift muska ve Oak'ın yalancı dilini getir, seni o gücün bir parçası yapacağıma söz veriyorum. Dostluğa inanırım ve bana tatlı davrananlara iyi bir dost olabilirim."
+    },
+    {
+      "id": "AliraOnDexDead",
+      "topic": "Alira's Rivals",
+      "en": "A rat floats belly-up in the river... pleasing news. But a journey half travelled is a journey wasted.\r\n\r\nPut an end to that lumbering oaf in the North and bring me his amulet. Then we'll talk... intimately, and at length.",
+      "tr": "Nehirde bir fare karnı yukarı yüzüyor... hoş bir haber. Ama yarım kalan yolculuk, boşa gitmiş yolculuktur.\r\n\r\nKuzeydeki o hantal ahmağın işini bitir ve muskasını bana getir. Sonra konuşuruz... baş başa, uzun uzun."
+    },
+    {
+      "id": "AliraOnStrDead",
+      "topic": "Alira's Rivals",
+      "en": "You felled an Oak. I knew you had mana to spare. But a journey half travelled is a journey wasted.\r\n\r\nPut an end to that filthy rat in the East and bring me his amulet. Then we'll talk... intimately, and at length.",
+      "tr": "Bir Oak devirdin. Bol bol manan olduğunu biliyordum. Ama yarım kalan yolculuk, boşa gitmiş yolculuktur.\r\n\r\nDoğudaki o pis farenin işini bitir ve muskasını bana getir. Sonra konuşuruz... baş başa, uzun uzun."
+    },
+    {
+      "id": "AliraVictorious",
+      "topic": "Alira's Rivals",
+      "en": "Reliable <italic>{and} deadly. What a truly lovely combination. I do hope you mentioned my name as Kraityn and Oak bled their last into the dirt. You did? How sweet.\r\n\r\nNow, the amulets, if you please. You and I have hungry spirits to satiate.",
+      "tr": "Güvenilir <italic>{ve} ölümcül. Ne kadar da hoş bir birleşim. Umarım Kraityn ve Oak son kanlarını toprağa akıtırken adımı anmışsındır. Andın mı? Ne tatlı.\r\n\r\nŞimdi, muskalar lütfen. Seninle benim doyurmamız gereken aç ruhlarımız var."
+    },
+    {
+      "id": "AliraImpatient",
+      "topic": "Alira's Rivals",
+      "en": "As much as I delight in your company, I find myself distracted. The thorns in my mattress, Kraityn and Oak, they continue to prick me. Remove the thorns and we shall both sleep much more easily.",
+      "tr": "Arkadaşlığına bayılsam da aklım başka yerde. Yatağımdaki dikenler, Kraityn ve Oak, bana batıp duruyor. Dikenleri ayıkla, ikimiz de çok daha rahat uyuruz."
+    }
+  ]
+}

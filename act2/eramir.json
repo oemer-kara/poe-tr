@@ -1,0 +1,222 @@
+{
+  "npc": "Eramir",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "EramirIntroduction",
+      "topic": "Introduction",
+      "en": "I've seen many an exile come and go, into the forest or into the ground. You seem different somehow. Different good, different bad, it's hard to tell at this stage.\r\n \r\nThe name is Eramir, and for now you have the benefit of my doubt.",
+      "tr": "Gelip ormana ya da toprağın altına giden nice sürgün gördüm. Sen bir şekilde farklı görünüyorsun. İyi anlamda mı farklı, kötü anlamda mı, bu aşamada söylemek zor.\r\n \r\nAdım Eramir. Şimdilik şüpheyi senin lehine yorumluyorum."
+    },
+    {
+      "id": "EramirOnAzmeri",
+      "topic": "The Azmeri",
+      "en": "The Azmeri. The culture that descended from the Azmerian Mountains and founded the Eternal Empire, so long ago. Not that these people have any understanding of their lineage. Their history, identity... all but destroyed in the cataclysm. \r\n\r\nThese Azmeri took in a disowned son of Oriath, fed me, healed me. To repay my debt, I've taken in the orphans of a dead empire.",
+      "tr": "Azmeri. Azmeria Dağları'ndan inip çok uzun zaman önce Eternal Empire'ı kuran kültür. Gerçi bu insanların soylarından haberi yok. Tarihleri, kimlikleri... felakette neredeyse tamamen yok oldu. \r\n\r\nBu Azmeriler, Oriath'ın evlatlıktan reddedilmiş bir oğlunu bağırlarına bastı; beni doyurdular, iyileştirdiler. Borcumu ödemek için ben de ölü bir imparatorluğun yetimlerini bağrıma bastım."
+    },
+    {
+      "id": "EramirOnYeena",
+      "topic": "Yeena",
+      "en": "A large heart yet so little sense to go with it. Yeena dabbles in things she should not. This 'Spirit' she obsesses over. If she is not careful, she will find herself joining it.",
+      "tr": "Kocaman bir yürek ama yanında pek az akıl. Yeena uğraşmaması gereken şeylerle uğraşıyor. Takıntılı olduğu şu 'Ruh'. Dikkat etmezse sonunda kendisi de ona karışacak."
+    },
+    {
+      "id": "EramirOnGreust",
+      "topic": "Greust",
+      "en": "Greust is the strong right arm of this tribe. No man hunts better, and no man could do more to protect the ones he loves.",
+      "tr": "Greust bu kabilenin güçlü sağ koludur. Ondan iyi avlanan yoktur, sevdiklerini korumak için ondan fazlasını yapabilecek kimse de yoktur."
+    },
+    {
+      "id": "EramirOnSilk",
+      "topic": "Silk",
+      "en": "Tales and songs are Silk's meat and drink. Would have made a fine bard in the old Empire. Were a fraction of what he says true, we'd have nothing to fear from bandit nor beast with Silk among us.",
+      "tr": "Masallar ve türküler Silk'in ekmeği suyudur. Eski İmparatorluk'ta iyi bir ozan olurdu. Söylediklerinin azıcığı doğru olsaydı, Silk aramızdayken ne haydutlardan ne de canavarlardan korkmamız gerekirdi."
+    },
+    {
+      "id": "EramirOnHelena",
+      "topic": "Helena",
+      "en": "I have spoken with Helena, of Dominus and his expedition. It all sounds horribly plausible. Whether we can fully trust what she tells us... time will tell if her torn loyalties are to mend in our favour.",
+      "tr": "Helena ile Dominus ve seferi hakkında konuştum. Hepsi korkunç derecede akla yatkın. Bize anlattıklarına tamamen güvenip güvenemeyeceğimize gelince... bölünmüş sadakatinin bizim lehimize onarılıp onarılmayacağını zaman gösterecek."
+    },
+    {
+      "id": "EramirOnBlackguards",
+      "topic": "Blackguards",
+      "en": "The High Templar's Blackguards? They're here, rubbing shoulders with us mere exiles? A mystery indeed, and so near the Chamber of Sins. Whatever they want with that foul place, it won't be for the betterment of humanity.",
+      "tr": "Yüce Tapınakçı'nın Blackguard'ları mı? Burada, biz sıradan sürgünlerle omuz omuza mı? Gerçekten bir muamma, hem de Chamber of Sins'e bu kadar yakın. O iğrenç yerden ne istiyorlarsa, insanlığın iyiliği için olmayacağı kesin."
+    },
+    {
+      "id": "EramirBanditQuest",
+      "topic": "The Bandit Scourge",
+      "en": "Those bandits you've encountered out there... they're the dregs of Oriath. And with any foul broth, the nastiest chunks bubble to the surface. \r\n\r\nThe Lords of Larceny... Oak, Kraityn and Alira... the self-appointed monarchs of the forest. Kraityn in the East. Alira in the West. Oak in the North. And this village, this tribe... we pay their taxes.\r\n\r\nI would never venture to say that life in Wraeclast is easy, but with those three gone... well, living here might just become possible.",
+      "tr": "Dışarıda karşılaştığın o haydutlar... Oriath'ın tortusu onlar. Her pis çorbada olduğu gibi, en iğrenç parçalar yüzeye çıkar. \r\n\r\nHırsızlık Lordları... Oak, Kraityn ve Alira... ormanın kendinden menkul hükümdarları. Doğuda Kraityn. Batıda Alira. Kuzeyde Oak. Ve bu köy, bu kabile... onlara vergi ödüyoruz.\r\n\r\nWraeclast'ta hayatın kolay olduğunu asla söyleyemem ama o üçü gidince... burada yaşamak belki mümkün olur."
+    },
+    {
+      "id": "EramirBanditQuestInt",
+      "topic": "The Bandit Scourge",
+      "en": "Those bandits you've encountered out there... they're the dregs of Oriath. And with any foul broth, the nastiest chunks bubble to the surface. \r\n\r\nThe Lords of Larceny... Oak, Kraityn and Alira... the self-appointed monarchs of the forest. Thanks to you, Alira and her thralls are nourishing the trees as we speak. Giving rather than taking for once in their misguided lives. Yet Kraityn remains in the East. Oak in the North. And this village, this tribe... we continue to pay their taxes.\r\n\r\nI would never venture to say that life in Wraeclast is easy, but with Kraityn and Oak gone... well, living here might just become possible.",
+      "tr": "Dışarıda karşılaştığın o haydutlar... Oriath'ın tortusu onlar. Her pis çorbada olduğu gibi, en iğrenç parçalar yüzeye çıkar. \r\n\r\nHırsızlık Lordları... Oak, Kraityn ve Alira... ormanın kendinden menkul hükümdarları. Senin sayende Alira ve köleleri şu anda ağaçları besliyor. Yoldan çıkmış hayatlarında bir kez olsun almak yerine veriyorlar. Ama Kraityn hâlâ doğuda. Oak kuzeyde. Ve bu köy, bu kabile... onlara vergi ödemeyi sürdürüyoruz.\r\n\r\nWraeclast'ta hayatın kolay olduğunu asla söyleyemem ama Kraityn ve Oak gidince... burada yaşamak belki mümkün olur."
+    },
+    {
+      "id": "EramirBanditQuestDex",
+      "topic": "The Bandit Scourge",
+      "en": "Those bandits you've encountered out there... they're the dregs of Oriath. And with any foul broth, the nastiest chunks bubble to the surface. \r\n\r\nThe Lords of Larceny... Oak, Kraityn and Alira... the self-appointed monarchs of the forest. Thanks to you, Kraityn and his river rats are food for gulls and eels. Giving rather than taking for once in their misguided lives. Yet Alira remains in the West. Oak in the North. And this village, this tribe... we continue to pay their taxes.\r\n\r\nI would never venture to say that life in Wraeclast is easy, but with Alira and Oak gone... well, living here might just become possible.",
+      "tr": "Dışarıda karşılaştığın o haydutlar... Oriath'ın tortusu onlar. Her pis çorbada olduğu gibi, en iğrenç parçalar yüzeye çıkar. \r\n\r\nHırsızlık Lordları... Oak, Kraityn ve Alira... ormanın kendinden menkul hükümdarları. Senin sayende Kraityn ve nehir fareleri martılara ve yılanbalıklarına yem oldu. Yoldan çıkmış hayatlarında bir kez olsun almak yerine veriyorlar. Ama Alira hâlâ batıda. Oak kuzeyde. Ve bu köy, bu kabile... onlara vergi ödemeyi sürdürüyoruz.\r\n\r\nWraeclast'ta hayatın kolay olduğunu asla söyleyemem ama Alira ve Oak gidince... burada yaşamak belki mümkün olur."
+    },
+    {
+      "id": "EramirBanditQuestIntDex",
+      "topic": "The Bandit Scourge",
+      "en": "Those bandits you've encountered out there... they're the dregs of Oriath. And with any foul broth, the nastiest chunks bubble to the surface. \r\n\r\nThe Lords of Larceny... Oak, Kraityn and Alira... the self-appointed monarchs of the forest. Thanks to you, Alira and Kraityn are no more, their brigand clans dead or scattered. Yet Oak remains in the North. And this village, this tribe... we continue to pay his taxes.\r\n\r\nI would never venture to say that life in Wraeclast is easy, but with Oak gone... well, living here might just become possible.",
+      "tr": "Dışarıda karşılaştığın o haydutlar... Oriath'ın tortusu onlar. Her pis çorbada olduğu gibi, en iğrenç parçalar yüzeye çıkar. \r\n\r\nHırsızlık Lordları... Oak, Kraityn ve Alira... ormanın kendinden menkul hükümdarları. Senin sayende Alira ve Kraityn artık yok, haydut klanları ya öldü ya dağıldı. Ama Oak hâlâ kuzeyde. Ve bu köy, bu kabile... ona vergi ödemeyi sürdürüyoruz.\r\n\r\nWraeclast'ta hayatın kolay olduğunu asla söyleyemem ama Oak gidince... burada yaşamak belki mümkün olur."
+    },
+    {
+      "id": "EramirBanditQuestStr",
+      "topic": "The Bandit Scourge",
+      "en": "Those bandits you've encountered out there... they're the dregs of Oriath. And with any foul broth, the nastiest chunks bubble to the surface. \r\n\r\nThe Lords of Larceny... Oak, Kraityn and Alira... the self-appointed monarchs of the forest. Thanks to you, Oak and his minions are feeding the worms as we speak. Giving rather than taking for once in their misguided lives. Yet Kraityn remains in the East. Alira in the West. And this village, this tribe... we continue to pay their taxes.\r\n\r\nI would never venture to say that life in Wraeclast is easy, but with Kraityn and Alira gone... well, living here might just become possible.",
+      "tr": "Dışarıda karşılaştığın o haydutlar... Oriath'ın tortusu onlar. Her pis çorbada olduğu gibi, en iğrenç parçalar yüzeye çıkar. \r\n\r\nHırsızlık Lordları... Oak, Kraityn ve Alira... ormanın kendinden menkul hükümdarları. Senin sayende Oak ve uşakları şu anda solucanları besliyor. Yoldan çıkmış hayatlarında bir kez olsun almak yerine veriyorlar. Ama Kraityn hâlâ doğuda. Alira batıda. Ve bu köy, bu kabile... onlara vergi ödemeyi sürdürüyoruz.\r\n\r\nWraeclast'ta hayatın kolay olduğunu asla söyleyemem ama Kraityn ve Alira gidince... burada yaşamak belki mümkün olur."
+    },
+    {
+      "id": "EramirBanditQuestStrDex",
+      "topic": "The Bandit Scourge",
+      "en": "Those bandits you've encountered out there... they're the dregs of Oriath. And with any foul broth, the nastiest chunks bubble to the surface. \r\n\r\nThe Lords of Larceny... Oak, Kraityn and Alira... the self-appointed monarchs of the forest. Thanks to you, Oak and Kraityn are no more, their brigand clans dead or scattered. Yet Alira remains in the West. And this village, this tribe... we continue to pay her taxes.\r\n\r\nI would never venture to say that life in Wraeclast is easy, but with Alira gone... well, living here might just become possible.",
+      "tr": "Dışarıda karşılaştığın o haydutlar... Oriath'ın tortusu onlar. Her pis çorbada olduğu gibi, en iğrenç parçalar yüzeye çıkar. \r\n\r\nHırsızlık Lordları... Oak, Kraityn ve Alira... ormanın kendinden menkul hükümdarları. Senin sayende Oak ve Kraityn artık yok, haydut klanları ya öldü ya dağıldı. Ama Alira hâlâ batıda. Ve bu köy, bu kabile... ona vergi ödemeyi sürdürüyoruz.\r\n\r\nWraeclast'ta hayatın kolay olduğunu asla söyleyemem ama Alira gidince... burada yaşamak belki mümkün olur."
+    },
+    {
+      "id": "EramirBanditQuestStrInt",
+      "topic": "The Bandit Scourge",
+      "en": "Those bandits you've encountered out there... they're the dregs of Oriath. And with any foul broth, the nastiest chunks bubble to the surface. \r\n\r\nThe Lords of Larceny... Oak, Kraityn and Alira... the self-appointed monarchs of the forest. Thanks to you, Alira and Oak are no more, their brigand clans dead or scattered. Yet Kraityn remains in the East. And this village, this tribe... we continue to pay his taxes.\r\n\r\nI would never venture to say that life in Wraeclast is easy, but with Kraityn gone... well, living here might just become possible.",
+      "tr": "Dışarıda karşılaştığın o haydutlar... Oriath'ın tortusu onlar. Her pis çorbada olduğu gibi, en iğrenç parçalar yüzeye çıkar. \r\n\r\nHırsızlık Lordları... Oak, Kraityn ve Alira... ormanın kendinden menkul hükümdarları. Senin sayende Alira ve Oak artık yok, haydut klanları ya öldü ya dağıldı. Ama Kraityn hâlâ doğuda. Ve bu köy, bu kabile... ona vergi ödemeyi sürdürüyoruz.\r\n\r\nWraeclast'ta hayatın kolay olduğunu asla söyleyemem ama Kraityn gidince... burada yaşamak belki mümkün olur."
+    },
+    {
+      "id": "EramirBanditReward",
+      "topic": "Bandit Lords",
+      "en": "There's greatness in you. You've proved that without a doubt. And whether you've destroyed the bandits for us, or for your own ends, it matters not at all. You've given us back our home, and our future.",
+      "tr": "Sende bir büyüklük var. Bunu hiç şüphe bırakmadan kanıtladın. Haydutları bizim için mi yok ettin, kendi amaçların için mi, hiç önemi yok. Bize evimizi ve geleceğimizi geri verdin."
+    },
+    {
+      "id": "EramirCombinesAmulets",
+      "topic": "Bandit Amulets",
+      "en": "You say the Lords of Larceny wore these around their necks? These artefacts, and that ancient gateway to the northwest... crafted by the same hands, I'd venture. Vaal hands.\r\n\r\nAnd it appears the brigands' trinkets could form a single whole. Give me a moment with them. I used to be good at this sort of thing. Now, this one seems to fit neatly against here, and this third one, well it looks like it...",
+      "tr": "Hırsızlık Lordları bunları boyunlarında mı taşıyordu? Bu eserler ve kuzeybatıdaki o kadim geçit... aynı ellerden çıkmış derim. Vaal elleri.\r\n\r\nÜstelik haydutların bu süs eşyaları birleşip tek bir bütün oluşturabilir gibi görünüyor. Bana biraz zaman ver. Eskiden bu tür işlerde iyiydim. Bakalım, bu buraya tam oturuyor gibi, üçüncüsü de şey, sanki..."
+    },
+    {
+      "id": "EramirCombinedAmulet",
+      "topic": "Bandit Amulets",
+      "en": "I'm so sorry, my friend. Are you well? Yes, you are apparently intact. Remarkable considering... for the barest moment there you were something altogether different. I'm not afraid to admit it... a rather unnerving version of yourself.\r\n\r\nIf I were you I'd dispense with that artefact down the deepest, darkest hole that I could find.",
+      "tr": "Çok özür dilerim, dostum. İyi misin? Evet, görünüşe göre tek parçasın. Şaşılacak şey, hele... bir anlığına bambaşka bir şeydin. İtiraf etmekten çekinmem... kendinin epey tedirgin edici bir hâli.\r\n\r\nYerinde olsam o eseri bulabildiğim en derin, en karanlık çukura atardım."
+    },
+    {
+      "id": "EramirStrDead",
+      "topic": "Oak",
+      "en": "The giant is no more? I wish I could say that this bodes well for us, but with Oak gone, Kraityn and Alira will only grow stronger.",
+      "tr": "Dev artık yok mu? Bunun bizim için hayra alamet olduğunu söylemek isterdim ama Oak gidince Kraityn ve Alira daha da güçlenecek."
+    },
+    {
+      "id": "EramirIntDead",
+      "topic": "Alira",
+      "en": "The sorceress is no more? I wish I could say that this bodes well for us, but with Alira gone, Kraityn and Oak will only grow stronger.",
+      "tr": "Büyücü kadın artık yok mu? Bunun bizim için hayra alamet olduğunu söylemek isterdim ama Alira gidince Kraityn ve Oak daha da güçlenecek."
+    },
+    {
+      "id": "EramirDexDead",
+      "topic": "Kraityn",
+      "en": "The scarred one is no more? I wish I could say that this bodes well for us, but with Kraityn gone, Oak and Alira will only grow stronger.",
+      "tr": "Yaralı yüzlü artık yok mu? Bunun bizim için hayra alamet olduğunu söylemek isterdim ama Kraityn gidince Oak ve Alira daha da güçlenecek."
+    },
+    {
+      "id": "EramirDexIntDead",
+      "topic": "Oak",
+      "en": "You have done what none of us could, not even the fierce Greust. And while we are grateful, we dare not sleep with both eyes shut just yet.\r\n\r\nThe balance of power has gone. In overthrowing a Lord and a Lady, you have created a despot in Oak.",
+      "tr": "Hiçbirimizin, gözü pek Greust'un bile yapamadığını yaptın. Minnettarız ama henüz iki gözümüzü kapayıp uyumaya cesaret edemiyoruz.\r\n\r\nGüç dengesi bozuldu. Bir lordu ve bir leydiyi devirerek Oak'tan bir zorba yarattın."
+    },
+    {
+      "id": "EramirStrDexDead",
+      "topic": "Alira",
+      "en": "You have done what none of us could, not even the fierce Greust. And while we are grateful, we dare not sleep with both eyes shut just yet.\r\n\r\nThe balance of power has gone. In overthrowing two Lords, you have created an empress in Alira.",
+      "tr": "Hiçbirimizin, gözü pek Greust'un bile yapamadığını yaptın. Minnettarız ama henüz iki gözümüzü kapayıp uyumaya cesaret edemiyoruz.\r\n\r\nGüç dengesi bozuldu. İki lordu devirerek Alira'dan bir imparatoriçe yarattın."
+    },
+    {
+      "id": "EramirStrIntDead",
+      "topic": "Kraityn",
+      "en": "You have done what none of us could, not even the fierce Greust. And while we are grateful, we dare not sleep with both eyes shut just yet.\r\n\r\nThe balance of power has gone. In overthrowing a Lord and a Lady, you have created a tyrant in Kraityn.",
+      "tr": "Hiçbirimizin, gözü pek Greust'un bile yapamadığını yaptın. Minnettarız ama henüz iki gözümüzü kapayıp uyumaya cesaret edemiyoruz.\r\n\r\nGüç dengesi bozuldu. Bir lordu ve bir leydiyi devirerek Kraityn'den bir tiran yarattın."
+    },
+    {
+      "id": "EramirOnDarkness",
+      "topic": "The Darkness",
+      "en": "You disappear into that Vaal ruin and now the sky, the light, the very land limps as a leper. Somehow, whether through deliberate act or accident, you've caused this. Now we all suffer your consequences.\r\n\r\nDifferent good, different bad... we now know upon which side the coin has fallen.",
+      "tr": "O Vaal harabesinde gözden kayboldun, şimdi de gökyüzü, ışık, toprağın kendisi cüzamlı gibi topallıyor. Bir şekilde, ister bilerek ister kazayla, buna sen sebep oldun. Şimdi hepimiz bedelini ödüyoruz.\r\n\r\nİyi anlamda farklı, kötü anlamda farklı... yazı mı geldi tura mı, artık biliyoruz."
+    },
+    {
+      "id": "EramirOnLight",
+      "topic": "The Light",
+      "en": "Humanity has one redeeming trait. We learn from our mistakes. You certainly gave us a scare for a bit there, but the damage doesn't seem to have been lasting.\r\n\r\nThank you, for doing the right thing.",
+      "tr": "İnsanlığın tek bir kurtarıcı özelliği var. Hatalarımızdan ders alırız. Bir süre bizi epey korkuttun ama verilen zarar kalıcı görünmüyor.\r\n\r\nDoğru olanı yaptığın için teşekkür ederim."
+    },
+    {
+      "id": "EramirOnGem",
+      "topic": "The Baleful Gem",
+      "en": "Show me this gem from the Chamber of Sins. It has the aspect of a Virtue Gem, like those you carry already... yet it's clearly not made to slot into any of your standard equipment.\r\n\r\nLook at the colour. Feel the energy coming off it. Maligaro had little virtue in mind when he made this thing.",
+      "tr": "Chamber of Sins'ten getirdiğin şu taşı göster bana. Bir Erdem Taşı görünümü var, zaten taşıdıkların gibi... ama belli ki sıradan teçhizatına takılmak için yapılmamış.\r\n\r\nŞu rengine bak. Yaydığı enerjiyi hisset. Maligaro bunu yaparken aklında pek erdem yokmuş."
+    },
+    {
+      "id": "EramirOnSpike",
+      "topic": "Maligaro's Spike",
+      "en": "Could be the nasty piece of work Silk picked up near the Chamber of Sins. Looks too much like Maligaro's dark science to me.\r\n\r\nIf you can talk Silk into giving it to you, do history a favour, and sink that spike to the bottom of the river.",
+      "tr": "Silk'in Chamber of Sins yakınında bulduğu o pis zımbırtı olabilir. Bana fazlasıyla Maligaro'nun karanlık bilimi gibi görünüyor.\r\n\r\nSilk'i onu sana vermeye ikna edebilirsen, tarihe bir iyilik yap ve o çiviyi nehrin dibine batır."
+    },
+    {
+      "id": "EramirOnGemSpike",
+      "topic": "Maligaro's Creations",
+      "en": "The Baleful Gem and Maligaro's Spike. I'd wager these two grotesqueries were made for each other. A marriage born in darkness.\r\n\r\nMy advice? Send them to their wedding bed: the river bed.",
+      "tr": "Baleful Gem ve Maligaro's Spike. Bahse girerim bu iki ucube birbiri için yapılmış. Karanlıkta doğmuş bir evlilik.\r\n\r\nTavsiyem mi? Onları gerdek yataklarına yolla: nehir yatağına."
+    },
+    {
+      "id": "EramirOnGateway",
+      "topic": "Ancient Gateway",
+      "en": "That ancient gateway to the northwest, it's a peculiar thing. Not of the Eternal Empire. It could be Vaal in origin... a culture I've seen mentioned here and there in some of the most antique of texts.\r\n\r\nIt is the Vaal who began the use of Virtue Gems, well before our imperial ancestors. Little else is known about them. If only I had my old museum archives, I could have given you a more tempered theory.",
+      "tr": "Kuzeybatıdaki o kadim geçit tuhaf bir şey. Eternal Empire'dan değil. Kökeni Vaal olabilir... en eski metinlerin bazılarında orada burada adı geçen bir kültür.\r\n\r\nErdem Taşlarını imparatorluk atalarımızdan çok önce ilk kullanan Vaal'dır. Onlar hakkında bundan başka pek bir şey bilinmez. Keşke eski müze arşivlerim yanımda olsaydı, sana daha sağlam bir teori sunabilirdim."
+    },
+    {
+      "id": "EramirOnLorrata",
+      "topic": "Lorrata",
+      "en": "You've put an end to old Lorrata? Twisted of heart and mind were the men who made that gem and that implement of black surgery. And what of the one who chooses to wield their creations?\r\n\r\nOf course I wished to know the secrets locked in that tomb. But not at the cost of such a grand, old life.",
+      "tr": "Yaşlı Lorrata'nın sonunu mu getirdin? O taşı ve o kara cerrahi aletini yapan adamların yüreği de aklı da çarpıktı. Peki ya onların yarattıklarını kullanmayı seçen?\r\n\r\nElbette o mezarda kilitli sırları bilmek isterdim. Ama böylesine büyük, kadim bir hayat pahasına değil."
+    },
+    {
+      "id": "EramirOnFellshrine",
+      "topic": "Fellshrine Ruins",
+      "en": "The Fellshrine is a shadow of what was once good in Wraeclast.\r\n\r\nThat sigil etched into its stones? It's a Descry, from when the Templar truly stood for something. To the ancestors of Oriath, the Descry was a flickering torch in the night. A source of inspiration and comfort.\r\n\r\nSad thing about torches... they go out.",
+      "tr": "Fellshrine, Wraeclast'ta bir zamanlar iyi olan şeyin gölgesi.\r\n\r\nTaşlarına kazınmış o mühür mü? O bir Descry, Tapınakçıların gerçekten bir şeyi temsil ettiği zamanlardan. Oriath'ın ataları için Descry, gecenin içinde titreyen bir meşaleydi. Bir ilham ve teselli kaynağı.\r\n\r\nMeşalelerin hüzünlü yanı da şu... sönerler."
+    },
+    {
+      "id": "EramirOnDarkAltar",
+      "topic": "The Dark Altar",
+      "en": "So this altar you've found... it's a small pyramid, missing its apex? Must be Vaal in origin. And there's only one artefact that I've ever laid eyes on that could be the missing apex.\r\n\r\nAlira, Kraityn and Oak... they stayed with us for a short time, while recovering from the ordeals of the Siren Coast. Thick as thieves they were, until they discovered something: a small pyramid crafted in a Vaalish style. It had the power to enhance one's innate strengths. They fought over it, sundered the apex in trine... took a piece each, and fled.\r\n\r\nIf you're determined to unlock that altar, then I think your key lies with the Lords of Larceny.",
+      "tr": "Demek bulduğun bu sunak... küçük bir piramit ve tepesi eksik? Kökeni Vaal olmalı. Ve gözümle gördüğüm, o eksik tepe olabilecek tek bir eser var.\r\n\r\nAlira, Kraityn ve Oak... Siren Coast'taki çilelerinden toparlanırken kısa bir süre bizimle kaldılar. Aralarından su sızmazdı, ta ki bir şey keşfedene kadar: Vaal üslubunda yapılmış küçük bir piramit. İnsanın doğuştan gelen güçlerini artırma gücü vardı. Onun için kavga ettiler, tepeyi üçe böldüler... her biri bir parça alıp kaçtı.\r\n\r\nO sunağı açmaya kararlıysan, bence anahtarın Hırsızlık Lordlarında."
+    },
+    {
+      "id": "EramirOnYeenaVision",
+      "topic": "Yeena's Vision",
+      "en": "For all of her strange ways, I've learned not to discount Yeena's more vivid dreams. She's in tune with this land in ways I find difficult to comprehend.\r\n\r\nAs to this 'man-crafted' mountain she describes, I have seen only one structure of its like. Stumbled across sketches in the Theopolis archives, a piece of Vaal engineering, pyramidal in architecture. According to those documents the pyramid lies north of the Phrecian Forest, buried beneath the mantle upon which Sarn rests.\r\n\r\nI have no idea whether it still exists, or ever existed for that matter. Still, considering the current circumstances, there isn't much to lose in the search, is there?",
+      "tr": "Tüm tuhaflıklarına rağmen Yeena'nın canlı rüyalarını hafife almamayı öğrendim. Bu toprakla, aklımın pek ermediği bir uyum içinde.\r\n\r\nAnlattığı o 'insan yapımı' dağa gelince, onun gibi yalnızca bir yapı gördüm. Theopolis arşivlerinde bazı çizimlere rastlamıştım: piramit biçiminde bir Vaal mühendisliği eseri. O belgelere göre piramit Phrecian Forest'ın kuzeyinde, Sarn'ın üzerinde durduğu kabuğun altına gömülü.\r\n\r\nHâlâ var mı, hatta hiç var olmuş mu, hiçbir fikrim yok. Yine de şu anki koşullarda aramakla pek bir şey kaybetmeyiz, değil mi?"
+    },
+    {
+      "id": "EramirOnBlockage",
+      "topic": "Blocked Passage",
+      "en": "I've read about Shavronne of Umbra, and what she did to the Warden at Axiom. You did well to end Brutus' sorry existence.\r\n\r\nBut Shavronne's barricade, that's sad news indeed. There is little enough freedom in Wraeclast as it is, but to be stranded on that dismal coast... I pity the exiles to come.\r\n\r\nWould I know how to lower the barricade? Afraid not. I was a bit distracted the last time I took the pass. Hungry goatmen to avoid on that side, Alira's thralls on this side.",
+      "tr": "Umbralı Shavronne'u ve Axiom'daki Gardiyan'a yaptıklarını okudum. Brutus'un sefil varlığına son vermekle iyi ettin.\r\n\r\nAma Shavronne'un barikatı, işte bu gerçekten kötü haber. Wraeclast'ta zaten pek az özgürlük var, bir de o kasvetli kıyıda mahsur kalmak... gelecek sürgünlere acıyorum.\r\n\r\nBarikatı nasıl indireceğimi bilir miyim? Korkarım hayır. Geçitten son geçtiğimde aklım başka yerdeydi. O tarafta kaçınılacak aç keçi adamlar, bu tarafta Alira'nın köleleri."
+    },
+    {
+      "id": "EramirOnChamber",
+      "topic": "The Chamber of Sins",
+      "en": "The Chamber of Sins? Apparently the late Archbishop Geofri of Phrecia gave it that title. It was built by Emperor Chitus for one Inquisitor Maligaro.\r\n \r\nHow do I know this? To my shame, I did Dominus' dirty work in the selfish hopes of scholarly advancement. I scoured fragments of documents brought back by Fairgraves - and Daresso, before his disgrace. I unearthed all I could on the Eternal Empire's masters and mistresses of thaumaturgy, a subject of keen interest to our supposedly devout High Templar.\r\n \r\nIf I were you, I'd avoid Maligaro's old laboratory. A place of illness infected by a diseased mind.",
+      "tr": "Chamber of Sins mi? Görünüşe göre bu adı rahmetli Phrecialı Başpiskopos Geofri vermiş. İmparator Chitus, onu Engizisyoncu Maligaro için inşa ettirmiş.\r\n \r\nBunu nereden mi biliyorum? Utanarak söylüyorum, bencilce bir akademik yükselme umuduyla Dominus'un kirli işlerini yaptım. Fairgraves'in, gözden düşmeden önce de Daresso'nun getirdiği belge parçalarını didik didik ettim. Eternal Empire'ın büyü ustaları hakkında bulabildiğim her şeyi gün yüzüne çıkardım; sözde dindar Yüce Tapınakçımızın pek ilgilendiği bir konu.\r\n \r\nYerinde olsam Maligaro'nun eski laboratuvarından uzak dururdum. Hastalıklı bir aklın zehirlediği bir hastalık yuvası."
+    },
+    {
+      "id": "EramirOnDominus",
+      "topic": "Dominus",
+      "en": "I embraced the patronage that High Templar Dominus offered my struggling museum. I took his favour and conducted his research into the thaumaturgical arts practiced within the Eternal Empire.\r\n\r\nI wish I'd known then what I know now. That I was pandering to the warped dreams of a madman.",
+      "tr": "Yüce Tapınakçı Dominus zor durumdaki müzeme himaye sunduğunda kollarımı açarak kabul ettim. Lütfunu alıp onun için Eternal Empire'da uygulanan büyü sanatlarını araştırdım.\r\n\r\nKeşke o zaman şimdi bildiklerimi bilseydim: bir delinin çarpık hayallerine yaltaklandığımı."
+    }
+  ]
+}
