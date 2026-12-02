@@ -1,0 +1,284 @@
+{
+  "table": "NPCTalk",
+  "columns": [
+    "DialogueOption",
+    "DialogueOption2"
+  ],
+  "strings": [
+    {
+      "context": "NPC 1",
+      "en": "Introduction",
+      "tr": "Tanışma"
+    },
+    {
+      "context": "NPC 1",
+      "en": "The Medicine Chest",
+      "tr": "İlaç Sandığı"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Medicine Chest Reward",
+      "tr": "İlaç Sandığı Ödülü"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Medicine Chest Reward 2",
+      "tr": "İlaç Sandığı Ödülü 2"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Tarkleigh",
+      "tr": "Tarkleigh"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Lioneye's Watch",
+      "tr": "Lioneye's Watch"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Piety",
+      "tr": "Piety"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Rhoas",
+      "tr": "Rhoa'lar"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Bestel",
+      "tr": "Bestel"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Brutus",
+      "tr": "Brutus"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Prison Reward",
+      "tr": "Hapishane Ödülü"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Reopened Passage",
+      "tr": "Yeniden Açılan Geçit"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Merveil",
+      "tr": "Merveil"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Merveil's Lair",
+      "tr": "Merveil'in İni"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Merveil Reward",
+      "tr": "Merveil Ödülü"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Purchase Items",
+      "tr": "Eşya Satın Al"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Sell Items",
+      "tr": "Eşya Sat"
+    },
+    {
+      "context": "NPC 1",
+      "en": "Identify Items",
+      "tr": "Eşyaları Tanımla"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Hillock Reward",
+      "tr": "Hillock Ödülü"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Brutus Reward",
+      "tr": "Brutus Ödülü"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Drowned Dead",
+      "tr": "Boğulmuş Ölüler"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Cannibals",
+      "tr": "Yamyamlar"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Nessa",
+      "tr": "Nessa"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Glyph Wall",
+      "tr": "Glif Duvarı"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Strange Glyphs",
+      "tr": "Garip Glifler"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Dweller of the Deep",
+      "tr": "Derinlerin Sakini"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Glyph Reward",
+      "tr": "Glif Ödülü"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Glyph Reward 2",
+      "tr": "Glif Ödülü 2"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Dweller Reward",
+      "tr": "Derinlerin Sakini Ödülü"
+    },
+    {
+      "context": "NPC 0",
+      "en": "The Fetid Pool",
+      "tr": "Fetid Pool"
+    },
+    {
+      "context": "NPC 0",
+      "en": "The Necromancer",
+      "tr": "Ölü Çağıran"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Necromancer Reward",
+      "tr": "Ölü Çağıran Ödülü"
+    },
+    {
+      "context": "NPC 0",
+      "en": "The Blocked Road",
+      "tr": "Kapalı Yol"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Reaching the Forest",
+      "tr": "Ormana Ulaşmak"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Goatmen",
+      "tr": "Keçi Adamlar"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Letters of Exile",
+      "tr": "Sürgün Mektupları"
+    },
+    {
+      "context": "NPC 0",
+      "en": "Medicine Chest",
+      "tr": "İlaç Sandığı"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Marceus Lioneye",
+      "tr": "Marceus Lioneye"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Undead Rhoas",
+      "tr": "Ölümsüz Rhoa"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Captain Fairgraves",
+      "tr": "Kaptan Fairgraves"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Fairgraves Reward",
+      "tr": "Fairgraves Ödülü"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Prisoner's Gate",
+      "tr": "Prisoner's Gate"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Inspirational Poem",
+      "tr": "İlham Verici Şiir"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Road Reward",
+      "tr": "Yol Ödülü"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Surviving Wraeclast",
+      "tr": "Wraeclast'ta Hayatta Kalmak"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Gamble for Items",
+      "tr": "Eşya İçin Kumar"
+    },
+    {
+      "context": "NPC 2",
+      "en": "Respecialisation",
+      "tr": "Yeniden Uzmanlaşma"
+    },
+    {
+      "context": "NPC 4",
+      "en": "Marooned",
+      "tr": "Kazazede"
+    },
+    {
+      "context": "NPC 4",
+      "en": "The Allflame",
+      "tr": "Allflame"
+    },
+    {
+      "context": "NPC 4",
+      "en": "The Real Fairgraves",
+      "tr": "Gerçek Fairgraves"
+    },
+    {
+      "context": "NPC 4",
+      "en": "Merveil's Necklace",
+      "tr": "Merveil'in Kolyesi"
+    },
+    {
+      "context": "NPC 4",
+      "en": "Thank You",
+      "tr": "Teşekkürler"
+    },
+    {
+      "context": "NPC 4",
+      "en": "Allflame Reward",
+      "tr": "Allflame Ödülü"
+    },
+    {
+      "context": "NPC 6",
+      "en": "Exiled",
+      "tr": "Sürgün"
+    },
+    {
+      "context": "NPC 56",
+      "en": "Read",
+      "tr": "Oku"
+    }
+  ]
+}

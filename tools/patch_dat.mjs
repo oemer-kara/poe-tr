@@ -1,265 +1,154 @@
 /**
- * Patch NPCTextAudio.datc64: replace Bestel's English dialogue with Turkish.
- * Reads from the original extracted datc64, writes a patched version.
+ * Patch PoE .datc64 tables with the Turkish translations in act*\/*.json.
  *
- * Usage: node tools/patch_dat.mjs
+ * Translation files come in two shapes:
+ *   - NPC dialogue: { npc, act, dialogues: [{ id, en, tr }] }       -> NPCTextAudio.Text, matched by row Id
+ *   - Text table:   { table, columns: [...], strings: [{ en, tr }] } -> those columns, matched by English text
+ *
+ * For each table it reads tools/<Table>_original.datc64 and writes tools/<Table>_patched.datc64.
+ * Translated strings are appended to the end of the variable data section and the row (or array)
+ * pointers are moved to them, so no other offset in the file changes.
+ *
+ * Usage: node tools/patch_dat.mjs   (needs network: fetches the dat schema like `npx pathofexile-dat`)
  */
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { readDatFile, readColumn } from 'pathofexile-dat/dat.js';
 
-const __dirname = dirname(fileURLToPath(import.meta.url));
-const projectRoot = join(__dirname, '..');
+const MAGIC = Buffer.alloc(8, 0xbb);
+const TERM = Buffer.alloc(4);
+const SIZE = { bool: 1, u8: 1, i8: 1, u16: 2, i16: 2, u32: 4, i32: 4, f32: 4, enumrow: 4,
+  u64: 8, i64: 8, f64: 8, string: 8, row: 8, foreignrow: 16 };
 
-// --- Constants ---
-const MAGIC = Buffer.from([0xbb, 0xbb, 0xbb, 0xbb, 0xbb, 0xbb, 0xbb, 0xbb]);
-const STRING_TERM = Buffer.from([0x00, 0x00, 0x00, 0x00]);
-const TEXT_FIELD_OFFSET = 24; // Text column byte offset within each row
-
-// --- Helpers ---
-function findMagic(buf) {
-  for (let i = 4; i <= buf.length - 8; i++) {
-    if (buf[i] === 0xbb && buf.subarray(i, i + 8).equals(MAGIC)) return i;
-  }
-  return -1;
-}
-
-function readUtf16At(vd, offset) {
-  if (offset >= vd.length || offset < 0) return null;
-  let end = offset;
-  while (end + 3 < vd.length && !(vd[end]===0 && vd[end+1]===0 && vd[end+2]===0 && vd[end+3]===0)) {
-    end += 2;
-  }
-  return { text: vd.subarray(offset, end).toString('utf16le'), endPos: end + 4 };
-}
-
-function encodeUtf16(str) {
-  return Buffer.concat([Buffer.from(str, 'utf16le'), STRING_TERM]);
-}
-
-// --- Load translations ---
-const trMap = new Map();
-import { readdirSync } from 'node:fs';
-for (const file of readdirSync(join(projectRoot, 'act1')).filter(f => f.endsWith('.json'))) {
-  const data = JSON.parse(readFileSync(join(projectRoot, 'act1', file), 'utf-8'));
-  for (const entry of data.dialogues) trMap.set(entry.id, entry.tr);
-}
-console.log(`Loaded ${trMap.size} translations`);
-
-// --- Load and parse datc64 ---
-const origPath = join(__dirname, 'NPCTextAudio_original.datc64');
-const dat = readFileSync(origPath);
-const rowCount = dat.readUInt32LE(0);
-const magicOffset = findMagic(dat);
-if (magicOffset === -1) throw new Error('Magic not found');
-
-const rowLen = (magicOffset - 4) / rowCount;
-// Variable data starts AT the magic (offsets include the 8 magic bytes)
-const vd = dat.subarray(magicOffset);
-
-console.log(`Rows: ${rowCount}, RowLen: ${rowLen}, VarData: ${vd.length} bytes`);
-
-// --- Find Bestel rows and their Text string offsets ---
-const patches = []; // { rowIdx, varOffset, oldLen, newBytes }
-
-for (let row = 0; row < rowCount; row++) {
-  const rowStart = 4 + row * rowLen;
-  const idPtr = dat.readUInt32LE(rowStart + 0); // Id field
-  const idInfo = readUtf16At(vd, idPtr);
-  if (!idInfo) continue;
-
-  const id = idInfo.text;
-  if (!trMap.has(id)) continue;
-
-  const textPtr = dat.readUInt32LE(rowStart + TEXT_FIELD_OFFSET);
-  const textInfo = readUtf16At(vd, textPtr);
-  if (!textInfo) continue;
-
-  const oldStrBytes = textInfo.endPos - textPtr; // includes 4-byte terminator
-  const newBytes = encodeUtf16(trMap.get(id));
-
-  patches.push({
-    rowIdx: row,
-    id,
-    varOffset: textPtr,
-    oldLen: oldStrBytes,
-    newLen: newBytes.length,
-    newBytes,
+/** Byte offset of each schema column within a row, plus the total row length. */
+export function columnOffsets(columns) {
+  let offset = 0;
+  const out = columns.map((c) => {
+    const at = offset;
+    const size = c.array ? 16 : SIZE[c.type] * (c.interval ? 2 : 1);
+    if (!size) throw new Error(`Unknown column type "${c.type}" for ${c.name}`);
+    offset += size;
+    return { ...c, offset: at };
   });
-
-  console.log(`  ${id}: row ${row}, varOff ${textPtr}, ${oldStrBytes} -> ${newBytes.length} bytes`);
+  return { columns: out, rowLength: offset };
 }
 
-console.log(`\nPatching ${patches.length} entries...`);
-
-// --- Rebuild variable data ---
-// Sort patches by their position in varData
-patches.sort((a, b) => a.varOffset - b.varOffset);
-
-// Build a set of replacement regions
-const replacements = new Map(); // varOffset -> { oldLen, newBytes }
-for (const p of patches) {
-  replacements.set(p.varOffset, { oldLen: p.oldLen, newBytes: p.newBytes });
+function readString(vd, at) {
+  let end = at;
+  while (end + 3 < vd.length && vd.readUInt32LE(end) !== 0) end += 2;
+  return vd.subarray(at, end).toString('utf16le');
 }
 
-// Rebuild varData: copy original, replacing patched regions
-const newVdChunks = [];
-let pos = 0;
-const offsetShift = new Map(); // Maps old offsets to their cumulative shift
-
-let cumulativeShift = 0;
-
-// First pass: compute shifts
-const shiftPoints = []; // sorted by position
-for (const p of patches) {
-  shiftPoints.push({ pos: p.varOffset, oldLen: p.oldLen, newLen: p.newBytes.length });
-}
-
-// Build new varData and track shifts
-pos = 0;
-cumulativeShift = 0;
-let patchIdx = 0;
-
-while (pos < vd.length) {
-  if (patchIdx < shiftPoints.length && pos === shiftPoints[patchIdx].pos) {
-    const sp = shiftPoints[patchIdx];
-    const rep = replacements.get(pos);
-    newVdChunks.push(rep.newBytes);
-    cumulativeShift += (rep.newBytes.length - sp.oldLen);
-    pos += sp.oldLen;
-    patchIdx++;
-  } else {
-    // Find next patch point or end
-    const nextPatch = patchIdx < shiftPoints.length ? shiftPoints[patchIdx].pos : vd.length;
-    const chunkEnd = Math.min(nextPatch, vd.length);
-    newVdChunks.push(vd.subarray(pos, chunkEnd));
-    pos = chunkEnd;
+/**
+ * Returns a patched copy of `bytes`. `translate(columnName, english, rowIdx)` returns the
+ * replacement string, or undefined to keep the original.
+ */
+export function patchDat(bytes, schemaColumns, translate) {
+  const dat = readDatFile('.datc64', bytes);
+  const { columns, rowLength } = columnOffsets(schemaColumns);
+  if (rowLength !== dat.rowLength) {
+    throw new Error(`Schema row length ${rowLength} != file row length ${dat.rowLength}`);
   }
-}
+  const fixed = Buffer.from(dat.dataFixed);
+  const vd = Buffer.from(dat.dataVariable);
+  const appended = [];
+  const appendedAt = new Map(); // translated string -> new offset, so repeats share one copy
+  let end = vd.length;
 
-const newVd = Buffer.concat(newVdChunks);
-console.log(`VarData: ${vd.length} -> ${newVd.length} bytes (delta: ${newVd.length - vd.length})`);
-
-// --- Update string offsets in fixed rows ---
-// Build a shift lookup: for any old offset, compute the new offset
-// We need to know how much the data shifted at each position
-
-const shiftTable = []; // { start, oldLen, newLen, shift }
-let runningShift = 0;
-for (const sp of shiftPoints) {
-  shiftTable.push({
-    start: sp.pos,
-    end: sp.pos + sp.oldLen,
-    shift: runningShift,
-  });
-  runningShift += (sp.newLen - sp.oldLen);
-}
-
-function remapOffset(oldOff) {
-  let shift = 0;
-  for (const entry of shiftTable) {
-    if (oldOff < entry.start) break;
-    if (oldOff >= entry.start && oldOff < entry.end) {
-      // Points into a replaced region — it should be the start
-      shift = entry.shift;
-      break;
+  // Repoint the 8-byte string pointer stored at buf[at] if its string has a translation.
+  const patchPointer = (buf, at, column, row) => {
+    const tr = translate(column, readString(vd, buf.readUInt32LE(at)), row);
+    if (tr === undefined) return;
+    if (!appendedAt.has(tr)) {
+      const encoded = Buffer.concat([Buffer.from(tr, 'utf16le'), TERM]);
+      appended.push(encoded);
+      appendedAt.set(tr, end);
+      end += encoded.length;
     }
-    shift = entry.shift + (shiftTable.indexOf(entry) < shiftTable.length - 1 ? 0 : runningShift - entry.shift);
+    buf.writeBigUInt64LE(BigInt(appendedAt.get(tr)), at);
+  };
+
+  for (const c of columns.filter((c) => c.type === 'string')) {
+    for (let row = 0; row < dat.rowCount; row++) {
+      const at = row * rowLength + c.offset;
+      if (!c.array) {
+        patchPointer(fixed, at, c.name, row);
+        continue;
+      }
+      const count = fixed.readUInt32LE(at);
+      const arrAt = fixed.readUInt32LE(at + 8);
+      // Array elements live in vd; arrays shared between rows get the same translation anyway.
+      for (let i = 0; i < count; i++) patchPointer(vd, arrAt + i * 8, c.name, row);
+    }
   }
-  // Simpler: count cumulative shift from all patches before this offset
-  let s = 0;
-  for (const sp of shiftPoints) {
-    if (sp.pos >= oldOff) break;
-    s += (sp.newLen - sp.oldLen);
-  }
-  // For offsets AT a patch start, include that patch's shift? No — the new data starts at old + cumulative prior shifts
-  return oldOff + s;
+
+  const head = Buffer.alloc(4);
+  head.writeUInt32LE(dat.rowCount, 0);
+  return Buffer.concat([head, fixed, vd, ...appended]);
 }
 
-// All string field offsets in NPCTextAudio row (from schema):
-// Id @ 0, Text @ 24, Mono_AudioFile @ 32, Stereo_AudioFile @ 40, Video @ 50
-const ALL_STRING_OFFSETS = [0, 24, 32, 40, 50];
+// --- CLI ---
 
-const newFixed = Buffer.from(dat.subarray(4, magicOffset));
-let remappedCount = 0;
+async function main() {
+  const { SCHEMA_URL, ValidFor } = await import('pathofexile-dat-schema');
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const toolsDir = join(root, 'tools');
 
-for (let row = 0; row < rowCount; row++) {
-  const rowStart = row * rowLen;
-  for (const fieldOff of ALL_STRING_OFFSETS) {
-    const oldPtr = newFixed.readUInt32LE(rowStart + fieldOff);
-    if (oldPtr > 0 && oldPtr < vd.length) {
-      const newPtr = remapOffset(oldPtr);
-      if (newPtr !== oldPtr) {
-        newFixed.writeUInt32LE(newPtr, rowStart + fieldOff);
-        remappedCount++;
+  // table -> { byId: Map, byText: Map, columns: Set }
+  const plans = new Map();
+  const plan = (table) => {
+    if (!plans.has(table)) plans.set(table, { byId: new Map(), byText: new Map(), columns: new Set() });
+    return plans.get(table);
+  };
+  for (const dir of readdirSync(root).filter((d) => /^act\d+$/.test(d))) {
+    for (const file of readdirSync(join(root, dir)).filter((f) => f.endsWith('.json'))) {
+      const data = JSON.parse(readFileSync(join(root, dir, file), 'utf-8'));
+      if (data.dialogues) {
+        const p = plan('NPCTextAudio');
+        p.columns.add('Text');
+        for (const d of data.dialogues) if (d.tr) p.byId.set(d.id, d.tr);
+      } else {
+        const p = plan(data.table);
+        data.columns.forEach((c) => p.columns.add(c));
+        for (const s of data.strings) if (s.tr) p.byText.set(s.en, s.tr);
       }
     }
   }
 
-  // Array fields also have offsets: Characters @ 8 (count+offset), NPCs @ 70, Cooldown @ 107
-  // These point to array data in varData, not strings directly, but they still shift
-  const ARRAY_OFFSETS = [8, 70, 107]; // offset of the array field; the actual offset is at +8 within
-  for (const arrOff of ARRAY_OFFSETS) {
-    const countFieldOff = rowStart + arrOff;
-    const offsetFieldOff = rowStart + arrOff + 8;
-    if (offsetFieldOff + 4 <= newFixed.length) {
-      const count = newFixed.readUInt32LE(countFieldOff);
-      if (count > 0) {
-        const oldOff = newFixed.readUInt32LE(offsetFieldOff);
-        if (oldOff > 0 && oldOff < vd.length) {
-          const newOff = remapOffset(oldOff);
-          if (newOff !== oldOff) {
-            newFixed.writeUInt32LE(newOff, offsetFieldOff);
-            remappedCount++;
-          }
-        }
-      }
+  const schema = await (await fetch(SCHEMA_URL)).json();
+  for (const [table, p] of plans) {
+    const origPath = join(toolsDir, `${table}_original.datc64`);
+    if (!existsSync(origPath)) {
+      console.log(`SKIP ${table}: ${origPath} not found (extract it from the GGPK with VisualGGPK2)`);
+      continue;
     }
-  }
+    const tables = schema.tables.filter((t) => t.name === table);
+    const sch = tables.find((t) => t.validFor & ValidFor.PoE1) ?? tables[0];
+    const bytes = readFileSync(origPath);
 
-  // foreignrow fields: NPCPortrait @ 86 (rid + unknown, 16 bytes) — the rid is a row index, not a varData offset
-  // No remapping needed for foreign keys
-}
+    let ids = [];
+    if (p.byId.size) {
+      const { columns } = columnOffsets(sch.columns);
+      const idCol = columns.find((c) => c.name === 'Id');
+      ids = readColumn({ offset: idCol.offset, type: { string: {} } }, readDatFile('.datc64', bytes));
+    }
+    let count = 0;
+    const out = patchDat(bytes, sch.columns, (column, en, row) => {
+      if (!p.columns.has(column)) return undefined;
+      const tr = p.byId.get(ids[row]) ?? p.byText.get(en);
+      if (tr !== undefined) count++;
+      return tr;
+    });
 
-console.log(`Remapped ${remappedCount} offsets`);
-
-// --- Assemble final file ---
-const header = Buffer.alloc(4);
-header.writeUInt32LE(rowCount, 0);
-
-const finalDat = Buffer.concat([header, newFixed, newVd]);
-const outPath = join(__dirname, 'NPCTextAudio_patched.datc64');
-writeFileSync(outPath, finalDat);
-console.log(`\nPatched file: ${outPath} (${finalDat.length} bytes)`);
-
-// --- Verify ---
-console.log('\nVerification — reading patched file:');
-const pdat = readFileSync(outPath);
-const pRowCount = pdat.readUInt32LE(0);
-const pMagic = findMagic(pdat);
-const pVd = pdat.subarray(pMagic);
-const pRowLen = (pMagic - 4) / pRowCount;
-
-let verified = 0;
-for (let row = 0; row < pRowCount; row++) {
-  const rowStart = 4 + row * pRowLen;
-  const idPtr = pdat.readUInt32LE(rowStart + 0);
-  const idInfo = readUtf16At(pVd, idPtr);
-  if (!idInfo) continue;
-  if (!trMap.has(idInfo.text)) continue;
-
-  const textPtr = pdat.readUInt32LE(rowStart + TEXT_FIELD_OFFSET);
-  const textInfo = readUtf16At(pVd, textPtr);
-  const expected = trMap.get(idInfo.text);
-
-  if (textInfo && textInfo.text === expected) {
-    verified++;
-    console.log(`  OK: ${idInfo.text}`);
-  } else {
-    console.log(`  FAIL: ${idInfo.text}`);
-    console.log(`    Expected: "${expected.substring(0, 50)}..."`);
-    console.log(`    Got:      "${textInfo?.text?.substring(0, 50)}..."`);
+    // Self-check: the library must still read every row of the patched file.
+    const check = readDatFile('.datc64', out);
+    if (check.rowCount !== readDatFile('.datc64', bytes).rowCount) throw new Error(`${table}: row count changed`);
+    const outPath = join(toolsDir, `${table}_patched.datc64`);
+    writeFileSync(outPath, out);
+    console.log(`${table}: ${count} strings translated -> ${outPath}`);
   }
 }
-console.log(`\nVerified: ${verified}/${patches.length}`);
+
+if (import.meta.url === pathToFileURL(process.argv[1]).href) await main();

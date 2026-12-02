@@ -1,0 +1,1820 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "Enemy at the Gate",
+      "en": "Quest Complete - You have killed Hillock and received a reward from Tarkleigh.",
+      "tr": "Görev Tamamlandı - Hillock'u öldürdün ve Tarkleigh'den ödülünü aldın."
+    },
+    {
+      "context": "Enemy at the Gate",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "Enemy at the Gate",
+      "en": "You have killed Hillock, the zombie attacking the town. Talk to Tarkleigh for a reward.",
+      "tr": "Kasabaya saldıran zombi Hillock'u öldürdün. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "Enemy at the Gate (map pin)",
+      "en": "Talk to Tarkleigh for your reward",
+      "tr": "Ödülün için Tarkleigh ile konuş"
+    },
+    {
+      "context": "Enemy at the Gate",
+      "en": "You have killed Hillock, the zombie attacking the town and levelled up. Open the Passive Skill Screen and spend a Passive Skill Point to upgrade your character.",
+      "tr": "Kasabaya saldıran zombi Hillock'u öldürdün ve seviye atladın. Pasif Yetenek ekranını aç ve karakterini güçlendirmek için bir Pasif Yetenek Puanı harca."
+    },
+    {
+      "context": "Enemy at the Gate (map pin)",
+      "en": "Open the Passive Skill Screen\nSpend your Passive Skill Point",
+      "tr": "Pasif Yetenek ekranını aç\nPasif Yetenek Puanını harca"
+    },
+    {
+      "context": "Enemy at the Gate",
+      "en": "You have killed Hillock, the zombie attacking the town. Enter through the gate for a reward.",
+      "tr": "Kasabaya saldıran zombi Hillock'u öldürdün. Ödülün için kapıdan içeri gir."
+    },
+    {
+      "context": "Enemy at the Gate",
+      "en": "Enter town for your reward",
+      "tr": "Ödülün için kasabaya gir"
+    },
+    {
+      "context": "Enemy at the Gate",
+      "en": "A large zombie called Hillock is attacking the town. Kill him to gain access.",
+      "tr": "Hillock adında iri bir zombi kasabaya saldırıyor. İçeri girebilmek için onu öldür."
+    },
+    {
+      "context": "Enemy at the Gate",
+      "en": "Kill Hillock",
+      "tr": "Hillock'u öldür"
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "Quest Complete - You have slain Brutus and have received a reward from Tarkleigh.",
+      "tr": "Görev Tamamlandı - Brutus'u alt ettin ve Tarkleigh'den ödülünü aldın."
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "You have killed Brutus and found a way through the Prison. Talk to Tarkleigh in town for a reward.",
+      "tr": "Brutus'u öldürdün ve Hapishane'den geçmenin bir yolunu buldun. Ödülün için kasabada Tarkleigh ile konuş."
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "You have killed Brutus and unlocked the Prison's exit. Search for it in the Warden's Chambers in the Upper Prison.",
+      "tr": "Brutus'u öldürdün ve Hapishane'nin çıkışını açtın. Çıkışı Upper Prison'daki Warden's Chambers'ta ara."
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "The Prison's exit is now open",
+      "tr": "Hapishane'nin çıkışı artık açık"
+    },
+    {
+      "context": "The Caged Brute (map pin)",
+      "en": "Find the exit from the Prison",
+      "tr": "Hapishane'nin çıkışını bul"
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "You have found Brutus in the Warden's Chambers in the Upper Prison. Kill him to unlock the exit.",
+      "tr": "Brutus'u Upper Prison'daki Warden's Chambers'ta buldun. Çıkışı açmak için onu öldür."
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "Kill Brutus",
+      "tr": "Brutus'u öldür"
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "You have found Axiom Prison, home to Brutus, the Warden. Return to town for help preparing for the coming battle.",
+      "tr": "Hapishane Müdürü Brutus'un yuvası Axiom Prison'ı buldun. Yaklaşan savaşa hazırlanmak için kasabaya dönüp yardım iste."
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "Return to town for assistance",
+      "tr": "Yardım için kasabaya dön"
+    },
+    {
+      "context": "The Caged Brute (map pin)",
+      "en": "Talk to Nessa",
+      "tr": "Nessa ile konuş"
+    },
+    {
+      "context": "The Caged Brute (map pin)",
+      "en": "Talk to Tarkleigh",
+      "tr": "Tarkleigh ile konuş"
+    },
+    {
+      "context": "The Caged Brute",
+      "en": "The Warden, Brutus, has blockaded Axiom Prison. Kill him to get through.",
+      "tr": "Hapishane Müdürü Brutus, Axiom Prison'ın yolunu kesmiş. Geçmek için onu öldür."
+    },
+    {
+      "context": "The Caged Brute (map pin)",
+      "en": "Explore the Prison and kill Brutus",
+      "tr": "Hapishaneyi keşfet ve Brutus'u öldür"
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "Quest Complete - You have slain Merveil. You are now able to travel to Act 2.",
+      "tr": "Görev Tamamlandı - Merveil'i alt ettin. Artık Act 2'ye geçebilirsin."
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "Quest Complete - You have slain Merveil and reached Act 2. Talk to Nessa for a reward.",
+      "tr": "Görev Tamamlandı - Merveil'i alt ettin ve Act 2'ye ulaştın. Ödülün için Nessa ile konuş."
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "Talk to Nessa for your reward",
+      "tr": "Ödülün için Nessa ile konuş"
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "You have killed Merveil, the Siren. Find the exit to her lair and enter the forest.",
+      "tr": "Siren Merveil'i öldürdün. İninin çıkışını bul ve ormana gir."
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "The lair's exit is now unlocked",
+      "tr": "İnin çıkışı artık açık"
+    },
+    {
+      "context": "The Siren's Cadence (map pin)",
+      "en": "Find the exit to Act 2",
+      "tr": "Act 2'ye çıkışı bul"
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "You have killed Merveil, the Siren. Find the exit to her lair and enter the forest. You can also talk to Nessa in town for a reward.",
+      "tr": "Siren Merveil'i öldürdün. İninin çıkışını bul ve ormana gir. Ödülün için kasabada Nessa ile de konuşabilirsin."
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "Kill Merveil, the Siren, in her lair.",
+      "tr": "Siren Merveil'i kendi ininde öldür."
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "Kill Merveil",
+      "tr": "Merveil'i öldür"
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "Kill Merveil, the Siren, in her lair. You can also talk to Nessa in town for help with the battle.",
+      "tr": "Siren Merveil'i kendi ininde öldür. Savaşta yardım için kasabada Nessa ile de konuşabilirsin."
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "You have discovered the cavernous lair of Merveil, the Siren. Return to town for help preparing for the coming battle.",
+      "tr": "Siren Merveil'in mağara inini keşfettin. Yaklaşan savaşa hazırlanmak için kasabaya dönüp yardım iste."
+    },
+    {
+      "context": "The Siren's Cadence",
+      "en": "Merveil, the Siren, is luring sailors and exiles alike to their doom. Find her and kill her.",
+      "tr": "Siren Merveil, denizcileri de sürgünleri de ölüme çekiyor. Onu bul ve öldür."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Quest Complete - You have opened the Submerged Passage. Tarkleigh has rewarded you.",
+      "tr": "Görev Tamamlandı - Submerged Passage'ı açtın. Tarkleigh seni ödüllendirdi."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "The Submerged Passage is now open. Speak to Tarkleigh for a reward.",
+      "tr": "Submerged Passage artık açık. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "The Submerged Passage is now open",
+      "tr": "Submerged Passage artık açık"
+    },
+    {
+      "context": "Breaking Some Eggs (map pin)",
+      "en": "Enter the Submerged Passage",
+      "tr": "Submerged Passage'a gir"
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "You have opened the Submerged Passage. Talk to Tarkleigh for a reward.",
+      "tr": "Submerged Passage'ı açtın. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "In order to unlock the cave entrance you must take the three glyphs to the glyph wall.",
+      "tr": "Mağara girişini açmak için üç glifi glif duvarına götürmelisin."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Take the Glyphs to the Glyph Wall",
+      "tr": "Glifleri Glif Duvarı'na götür"
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "In order to unlock the cave entrance you must find all three glyphs. They can be found in Rhoa nests in the Mud Flats.",
+      "tr": "Mağara girişini açmak için üç glifin hepsini bulmalısın. Mud Flats'teki Rhoa yuvalarında bulunabilirler."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Find the Glyphs in the Rhoa Nests",
+      "tr": "Glifleri Rhoa Yuvalarında bul"
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Look around the Mud flats for more clues about how to lower the water. Tarkleigh has suggested that there might be a clue in the Rhoa nests.",
+      "tr": "Suyu alçaltmanın yolunu bulmak için Mud Flats'te başka ipuçları ara. Tarkleigh, Rhoa yuvalarında bir ipucu olabileceğini düşünüyor."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Investigate the Rhoa Nests in the Mud Flats",
+      "tr": "Mud Flats'teki Rhoa Yuvalarını araştır"
+    },
+    {
+      "context": "Breaking Some Eggs (map pin)",
+      "en": "Investigate the Rhoa Nests",
+      "tr": "Rhoa Yuvalarını araştır"
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Look around the Mud Flats for more clues about how to lower the water. There is a strange wall that looks like it needs three objects. Tarkleigh may have more ideas.",
+      "tr": "Suyu alçaltmanın yolunu bulmak için Mud Flats'te başka ipuçları ara. Üç nesne bekliyormuş gibi görünen garip bir duvar var. Tarkleigh'nin aklına başka bir şey gelebilir."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Investigate the Mud Flats for a way to lower the water",
+      "tr": "Suyu alçaltmanın yolunu bulmak için Mud Flats'i araştır"
+    },
+    {
+      "context": "Breaking Some Eggs (map pin)",
+      "en": "Explore the Mud Flats",
+      "tr": "Mud Flats'i keşfet"
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Look around the Mud Flats for more clues as to the purpose of the strange glyph.",
+      "tr": "Garip glifin ne işe yaradığını anlamak için Mud Flats'te başka ipuçları ara."
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Find a use for the strange glyph in the Mud Flats",
+      "tr": "Mud Flats'te garip glifin işe yarayacağı yeri bul"
+    },
+    {
+      "context": "Breaking Some Eggs",
+      "en": "Tarkleigh has suggested that Rhoas like to collect shiny objects. Investigate their nests in the Mud Flats.",
+      "tr": "Tarkleigh, Rhoa'ların parlak şeyler toplamayı sevdiğini söylüyor. Mud Flats'teki yuvalarını araştır."
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "Quest Complete - You have given the Medicine Chest to Nessa and have received a reward.",
+      "tr": "Görev Tamamlandı - İlaç Sandığı'nı Nessa'ya verdin ve ödülünü aldın."
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "You have given the medicine chest to Nessa. Talk to her for a reward.",
+      "tr": "İlaç sandığını Nessa'ya verdin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "You have found the medicine chest that Nessa wanted. Take it back to town for a reward.",
+      "tr": "Nessa'nın istediği ilaç sandığını buldun. Ödülün için kasabaya geri götür."
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "Take the Medicine Chest to Nessa",
+      "tr": "İlaç Sandığı'nı Nessa'ya götür"
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "Bestel has informed you that his ship, beached on the Tidal Island, contained a medicine chest. Find it and take it back to Nessa in town.",
+      "tr": "Bestel, Tidal Island'a oturan gemisinde bir ilaç sandığı olduğunu söyledi. Sandığı bul ve kasabadaki Nessa'ya götür."
+    },
+    {
+      "context": "Mercy Mission (map pin)",
+      "en": "Find the Medicine Chest",
+      "tr": "İlaç Sandığı'nı bul"
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "Find the Medicine Chest on the Tidal Island",
+      "tr": "İlaç Sandığı'nı Tidal Island'da bul"
+    },
+    {
+      "context": "Mercy Mission (map pin)",
+      "en": "Travel to the Tidal Island\nFind the Medicine Chest",
+      "tr": "Tidal Island'a git\nİlaç Sandığı'nı bul"
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "Nessa needs a medicine chest to heal the wounded in town. See if you can find one.",
+      "tr": "Nessa'nın kasabadaki yaralıları iyileştirmek için bir ilaç sandığına ihtiyacı var. Bir tane bulabilir misin, bir bak."
+    },
+    {
+      "context": "Mercy Mission",
+      "en": "Talk to Bestel",
+      "tr": "Bestel ile konuş"
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Quest Complete - You have slain Fairgraves. Bestel has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Fairgraves'i alt ettin. Bestel seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Quest Complete - You have slain Fairgraves. Bestel has rewarded you with a Skill Book. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Fairgraves'i alt ettin. Bestel seni bir Yetenek Kitabı ile ödüllendirdi. Kullanarak {0} kazan."
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "You have killed Captain Fairgraves. Talk to Bestel in town for a reward.",
+      "tr": "Kaptan Fairgraves'i öldürdün. Ödülün için kasabada Bestel ile konuş."
+    },
+    {
+      "context": "The Marooned Mariner (map pin)",
+      "en": "Talk to Bestel for your reward",
+      "tr": "Ödülün için Bestel ile konuş"
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Captain Fairgraves needs your life force to kindle the Allflame and has attacked you. Kill him in the Ship Graveyard.",
+      "tr": "Kaptan Fairgraves, Allflame'i yakmak için senin can özüne ihtiyaç duyuyor ve sana saldırdı. Onu Ship Graveyard'da öldür."
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Kill Fairgraves",
+      "tr": "Fairgraves'i öldür"
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "You have delivered the Allflame to Captain Fairgraves. Talk to him for a reward.",
+      "tr": "Allflame'i Kaptan Fairgraves'e teslim ettin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "The Marooned Mariner (map pin)",
+      "en": "Talk to Fairgraves",
+      "tr": "Fairgraves ile konuş"
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Captain Fairgraves wants you to find the mythical lantern, the Allflame. It should be somewhere inside the Ship Graveyard Cave.",
+      "tr": "Kaptan Fairgraves, efsanevi fener Allflame'i bulmanı istiyor. Ship Graveyard Cave'in içinde bir yerlerde olmalı."
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Find the Allflame",
+      "tr": "Allflame'i bul"
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Captain Fairgraves wants you to find the mythical lantern, the Allflame. It should be somewhere around the Ship Graveyard.",
+      "tr": "Kaptan Fairgraves, efsanevi fener Allflame'i bulmanı istiyor. Ship Graveyard'ın civarında bir yerlerde olmalı."
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Search the Ship Graveyard to find the purpose of the Allflame.",
+      "tr": "Allflame'in ne işe yaradığını öğrenmek için Ship Graveyard'ı ara."
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Investigate the Allflame",
+      "tr": "Allflame'i araştır"
+    },
+    {
+      "context": "The Marooned Mariner (map pin)",
+      "en": "Explore the Ship Graveyard",
+      "tr": "Ship Graveyard'ı keşfet"
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Captain Fairgraves wants the mythical lantern, the Allflame. Bring it to him in the Ship Graveyard.",
+      "tr": "Kaptan Fairgraves efsanevi fener Allflame'i istiyor. Onu Ship Graveyard'daki kaptana götür."
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Bring the Allflame to Fairgraves",
+      "tr": "Allflame'i Fairgraves'e götür"
+    },
+    {
+      "context": "The Marooned Mariner",
+      "en": "Search the Ship Graveyard for Captain Fairgraves.",
+      "tr": "Kaptan Fairgraves'i bulmak için Ship Graveyard'ı ara."
+    },
+    {
+      "context": "The Marooned Mariner (map pin)",
+      "en": "Find Fairgraves",
+      "tr": "Fairgraves'i bul"
+    },
+    {
+      "context": "The Dweller of the Deep",
+      "en": "Quest Complete - You have slain The Dweller of the Deep. Tarkleigh has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Derinlerin Sakini'ni alt ettin. Tarkleigh seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Dweller of the Deep",
+      "en": "Quest Complete - You have slain The Dweller of the Deep. Tarkleigh has rewarded you with a Skill Book. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Derinlerin Sakini'ni alt ettin. Tarkleigh seni bir Yetenek Kitabı ile ödüllendirdi. Kullanarak {0} kazan."
+    },
+    {
+      "context": "The Dweller of the Deep",
+      "en": "You have killed the Dweller of the Deep. Talk to Tarkleigh for a reward.",
+      "tr": "Derinlerin Sakini'ni öldürdün. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "The Dweller of the Deep",
+      "en": "Kill the Dweller of the Deep, a giant crab lurking in the Flooded Depths.",
+      "tr": "Flooded Depths'te pusuya yatan dev yengeç, Derinlerin Sakini'ni öldür."
+    },
+    {
+      "context": "The Dweller of the Deep",
+      "en": "Kill the Dweller of the Deep",
+      "tr": "Derinlerin Sakini'ni öldür"
+    },
+    {
+      "context": "The Dweller of the Deep",
+      "en": "Tarkleigh has asked you to dispatch the Dweller of the Deep, a giant crab lurking in the depths below the Submerged Passage.",
+      "tr": "Tarkleigh, Submerged Passage'ın altındaki derinliklerde pusuya yatan dev yengeç Derinlerin Sakini'ni haklamanı istedi."
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Quest Complete - You have cleared the Fetid Pool of the necromancer and his undead minions. Tarkleigh has rewarded you with two Passive Respec Points.",
+      "tr": "Görev Tamamlandı - Fetid Pool'u ölü çağırandan ve ölümsüz kölelerinden temizledin. Tarkleigh seni iki Pasif Sıfırlama Puanı ile ödüllendirdi."
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Quest Complete - You have cleared the Fetid Pool of the necromancer and his undead minions. Tarkleigh has rewarded you with a Skill Book. Use it to gain two Passive Respec Points.",
+      "tr": "Görev Tamamlandı - Fetid Pool'u ölü çağırandan ve ölümsüz kölelerinden temizledin. Tarkleigh seni bir Yetenek Kitabı ile ödüllendirdi. Kullanarak iki Pasif Sıfırlama Puanı kazan."
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "You have cleared the Fetid Pool of the necromancer and his undead minions. Talk to Tarkleigh for a reward.",
+      "tr": "Fetid Pool'u ölü çağırandan ve ölümsüz kölelerinden temizledin. Ödülün için Tarkleigh ile konuş."
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Wipe out the remaining monsters in the Fetid Pool.",
+      "tr": "Fetid Pool'da kalan canavarları yok et."
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Wipe out the remaining monsters",
+      "tr": "Kalan canavarları yok et"
+    },
+    {
+      "context": "A Dirty Job (map pin)",
+      "en": "Kill all the monsters in the Fetid Pool",
+      "tr": "Fetid Pool'daki bütün canavarları öldür"
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Kill the Necromancer and all his minions in the Fetid Pool.",
+      "tr": "Fetid Pool'daki Ölü Çağıran'ı ve bütün kölelerini öldür."
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Kill the Necromancer and his minions",
+      "tr": "Ölü Çağıran'ı ve kölelerini öldür"
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Tarkleigh wants you to clear the Fetid Pool of all undead and any other monsters.",
+      "tr": "Tarkleigh, Fetid Pool'u bütün ölümsüzlerden ve diğer canavarlardan temizlemeni istiyor."
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Clear the Fetid Pool",
+      "tr": "Fetid Pool'u temizle"
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Tarkleigh wants you to clear the Fetid Pool of all undead and any other monsters. Search the Mud Flats for the entrance to the Fetid Pool.",
+      "tr": "Tarkleigh, Fetid Pool'u bütün ölümsüzlerden ve diğer canavarlardan temizlemeni istiyor. Fetid Pool'un girişini Mud Flats'te ara."
+    },
+    {
+      "context": "A Dirty Job (map pin)",
+      "en": "Search the Mud Flats for the entrance to the Fetid Pool\nKill all monsters in the Fetid Pool",
+      "tr": "Fetid Pool'un girişini Mud Flats'te ara\nFetid Pool'daki bütün canavarları öldür"
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Tarkleigh wants you to clear the Fetid Pool of all undead and any other monsters. Take the waypoint to the Coast and enter the Mud Flats, then search for the Fetid Pool.",
+      "tr": "Tarkleigh, Fetid Pool'u bütün ölümsüzlerden ve diğer canavarlardan temizlemeni istiyor. Waypoint ile Coast'a git, Mud Flats'e gir ve Fetid Pool'u ara."
+    },
+    {
+      "context": "A Dirty Job (map pin)",
+      "en": "Take the waypoint to the Coast and enter the Mud Flats\nEnter the Fetid Pool and kill all the monsters there",
+      "tr": "Waypoint ile Coast'a git ve Mud Flats'e gir\nFetid Pool'a gir ve oradaki bütün canavarları öldür"
+    },
+    {
+      "context": "A Dirty Job",
+      "en": "Tarkleigh wants you to clear the Fetid Pool of all undead and any other monsters. Travel up the Coast and enter the Mud Flats, then search for the Fetid Pool.",
+      "tr": "Tarkleigh, Fetid Pool'u bütün ölümsüzlerden ve diğer canavarlardan temizlemeni istiyor. Coast boyunca ilerleyip Mud Flats'e gir, sonra Fetid Pool'u ara."
+    },
+    {
+      "context": "A Dirty Job (map pin)",
+      "en": "Travel up the Coast to the Mud Flats\nEnter the Fetid Pool and kill all the monsters there",
+      "tr": "Coast boyunca Mud Flats'e ilerle\nFetid Pool'a gir ve oradaki bütün canavarları öldür"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Quest Complete - You have opened the blocked pass between the Western Forest and Prisoner's Gate. Bestel has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Western Forest ile Prisoner's Gate arasındaki kapalı geçidi açtın. Bestel seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Quest Complete - You have opened the blocked pass between the Western Forest and Prisoner's Gate. Bestel has rewarded you with a Skill Book. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Western Forest ile Prisoner's Gate arasındaki kapalı geçidi açtın. Bestel seni bir Yetenek Kitabı ile ödüllendirdi. Kullanarak {0} kazan."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "You have opened the blocked pass between the Western Forest and Prisoner's Gate. Talk to Bestel in town for a reward.",
+      "tr": "Western Forest ile Prisoner's Gate arasındaki kapalı geçidi açtın. Ödülün için kasabada Bestel ile konuş."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "You have opened the blocked pass between the Western Forest and Prisoner's Gate. Talk to Bestel in Lioneye's Watch for a reward.",
+      "tr": "Western Forest ile Prisoner's Gate arasındaki kapalı geçidi açtın. Ödülün için Lioneye's Watch'ta Bestel ile konuş."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "The Emperor's Road, which leads to the Western Forest, has been blocked by Piety. Find another way around.",
+      "tr": "Western Forest'a giden Emperor's Road'u Piety kapatmış. Başka bir yol bul."
+    },
+    {
+      "context": "The Way Forward (map pin)",
+      "en": "Find another way to the forest",
+      "tr": "Ormana giden başka bir yol bul"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Tarkleigh wants you to find a path to the Emperor's Road and the inland forest it leads to. Search the Mud Flats for the entrance to the Submerged Passage to progress.",
+      "tr": "Tarkleigh, Emperor's Road'a ve onun vardığı iç ormana bir yol bulmanı istiyor. İlerlemek için Submerged Passage'ın girişini Mud Flats'te ara."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Enter the Submerged Passage in the Mud Flats",
+      "tr": "Mud Flats'teki Submerged Passage'a gir"
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Tarkleigh wants you to find a path to the Emperor's Road and the inland forest it leads to.",
+      "tr": "Tarkleigh, Emperor's Road'a ve onun vardığı iç ormana bir yol bulmanı istiyor."
+    },
+    {
+      "context": "The Way Forward",
+      "en": "Find the Emperor's Road",
+      "tr": "Emperor's Road'u bul"
+    },
+    {
+      "context": "The Way Forward (map pin)",
+      "en": "Follow the Emperor's Road",
+      "tr": "Emperor's Road'u takip et"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth (map pin)",
+      "en": "Enter the Labyrinth in the Sarn Encampment",
+      "tr": "Sarn Encampment'taki Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Lord's Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Lord'un Labirenti'ne girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Quest Complete - You have gained access to the Memory Nexus.",
+      "tr": "Görev Tamamlandı - Memory Nexus'a erişim kazandın."
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Find more memories for Cavas and stabilise them to help him restore his memory.",
+      "tr": "Cavas'ın hafızasını geri kazanmasına yardım etmek için yeni anılar bul ve onları sabitle."
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Find more of Cavas' Memories",
+      "tr": "Cavas'ın Anılarından daha fazlasını bul"
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Talk to Cavas about the memory.",
+      "tr": "Anı hakkında Cavas ile konuş."
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Talk to Cavas",
+      "tr": "Cavas ile konuş"
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Cavas needs you to explore the memory and activate the Memory Stabilisers before it decays.",
+      "tr": "Cavas, anı çürüyüp dağılmadan önce onu keşfetmeni ve Memory Stabiliser'ları çalıştırmanı istiyor."
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Activate the Memory Stabilisers before the memory decays",
+      "tr": "Anı dağılmadan önce Memory Stabiliser'ları çalıştır"
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Cavas has found a memory and needs your help exploring and stabilising it.",
+      "tr": "Cavas bir anı buldu ve onu keşfedip sabitlemek için yardımına ihtiyacı var."
+    },
+    {
+      "context": "Shattered Past",
+      "en": "Enter the Memory",
+      "tr": "Anıya gir"
+    },
+    {
+      "context": "Shattered Past (map pin)",
+      "en": "Enter and explore the Cavas' memory fragment",
+      "tr": "Cavas'ın anı parçasına gir ve keşfet"
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Quest Complete - You have explored the connected memories.",
+      "tr": "Görev Tamamlandı - Birbirine bağlanan anıları keşfettin."
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Cavas wants you to explore the memories you have connected at the Memory Nexus.",
+      "tr": "Cavas, Memory Nexus'ta birbirine bağladığın anıları keşfetmeni istiyor."
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Enter the Connected Memory",
+      "tr": "Bağlanan Anıya gir"
+    },
+    {
+      "context": "Into The Nexus (map pin)",
+      "en": "Enter and explore the memories you have connected together",
+      "tr": "Birbirine bağladığın anılara gir ve keşfet"
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Explore the memories you have connected at the Memory Nexus.",
+      "tr": "Memory Nexus'ta birbirine bağladığın anıları keşfet."
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Cavas wants you to connect the memories you have collected to the Memory Nexus.",
+      "tr": "Cavas, topladığın anıları Memory Nexus'a bağlamanı istiyor."
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Connect a Memory to the Nexus",
+      "tr": "Bir Anıyı Nexus'a bağla"
+    },
+    {
+      "context": "Into The Nexus (map pin)",
+      "en": "Connect one or more of the memories you have collected to the Memory Nexus",
+      "tr": "Topladığın anılardan bir ya da daha fazlasını Memory Nexus'a bağla"
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Connect the memories you have collected to the Memory Nexus.",
+      "tr": "Topladığın anıları Memory Nexus'a bağla."
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Cavas has remembered an important location called the Memory Nexus and wants you to speak to him there.",
+      "tr": "Cavas, Memory Nexus adında önemli bir yeri hatırladı ve seninle orada konuşmak istiyor."
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Visit the Memory Nexus",
+      "tr": "Memory Nexus'u ziyaret et"
+    },
+    {
+      "context": "Into The Nexus (map pin)",
+      "en": "Speak to Cavas and travel to the Memory Nexus",
+      "tr": "Cavas ile konuş ve Memory Nexus'a git"
+    },
+    {
+      "context": "Into The Nexus",
+      "en": "Use a waypoint to travel to the Memory Nexus.",
+      "tr": "Memory Nexus'a gitmek için bir Waypoint kullan."
+    },
+    {
+      "context": "Into The Nexus (map pin)",
+      "en": "Use a waypoint to travel to the Memory Nexus",
+      "tr": "Memory Nexus'a gitmek için bir Waypoint kullan"
+    },
+    {
+      "context": "Figments Reforged",
+      "en": "Quest Complete - You have Synthesised an Item.",
+      "tr": "Görev Tamamlandı - Bir Eşya Sentezledin."
+    },
+    {
+      "context": "Figments Reforged",
+      "en": "Use the Synthesiser in the Memory Nexus to Synthesise 3 Fractured Items of the same Type (such as 3 Helmets) into a new Item.",
+      "tr": "Memory Nexus'taki Synthesiser'ı kullanarak aynı Türden 3 Fractured Eşyayı (örneğin 3 Miğfer) yeni bir Eşyaya sentezle."
+    },
+    {
+      "context": "Figments Reforged",
+      "en": "Synthesise an Item in the Nexus",
+      "tr": "Nexus'ta bir Eşya sentezle"
+    },
+    {
+      "context": "Figments Reforged (map pin)",
+      "en": "Use the Synthesiser in the Memory Nexus to Synthesise 3 Fractured Items of the same Type into a new Item",
+      "tr": "Memory Nexus'taki Synthesiser'ı kullanarak aynı Türden 3 Fractured Eşyayı yeni bir Eşyaya sentezle"
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Quest Complete - You have completed a Ritual and sought Favours from it.",
+      "tr": "Görev Tamamlandı - Bir Ritüeli tamamladın ve ondan Lütuf istedin."
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Select an item to take or defer. Deferred items will appear again in the next area.",
+      "tr": "Alacağın ya da erteleyeceğin bir eşya seç. Ertelenen eşyalar bir sonraki bölgede tekrar çıkar."
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Claim a Favour",
+      "tr": "Bir Lütuf al"
+    },
+    {
+      "context": "Paying Tribute (map pin)",
+      "en": "Purchase or Defer a Favour from the Ritual Altar",
+      "tr": "Ritual Altar'dan bir Lütuf satın al ya da ertele"
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "You have defeated the monsters. Use the Ritual Altar to view the Favours being offered to you.",
+      "tr": "Canavarları yendin. Sana sunulan Lütufları görmek için Ritual Altar'ı kullan."
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Check the Ritual Altar",
+      "tr": "Ritual Altar'a bak"
+    },
+    {
+      "context": "Paying Tribute (map pin)",
+      "en": "Interact with the Ritual Altar to see your Favours",
+      "tr": "Lütuflarını görmek için Ritual Altar ile etkileşime geç"
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Defeat the monsters created by the Ritual.",
+      "tr": "Ritüelin yarattığı canavarları yen."
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Defeat the Ritual Monsters",
+      "tr": "Ritüel Canavarlarını yen"
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Activate the Ritual Altar to begin the Ritual.",
+      "tr": "Ritüeli başlatmak için Ritual Altar'ı etkinleştir."
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Activate the Ritual Altar",
+      "tr": "Ritual Altar'ı etkinleştir"
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Monsters are protecting the Ritual Altar. Slay them so you may begin the Ritual.",
+      "tr": "Canavarlar Ritual Altar'ı koruyor. Ritüeli başlatabilmek için onları öldür."
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Slay the Monsters near the Ritual Altar",
+      "tr": "Ritual Altar'ın yakınındaki Canavarları öldür"
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "There are always multiple Ritual Altars in an area. Seek another out and complete the Ritual.",
+      "tr": "Bir bölgede her zaman birden fazla Ritual Altar bulunur. Bir diğerini bul ve Ritüeli tamamla."
+    },
+    {
+      "context": "Paying Tribute",
+      "en": "Complete the remaining Rituals",
+      "tr": "Kalan Ritüelleri tamamla"
+    },
+    {
+      "context": "Paying Tribute (map pin)",
+      "en": "Complete the remaining Rituals in the area",
+      "tr": "Bölgedeki kalan Ritüelleri tamamla"
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "Quest Complete - You have implanted yourself with the Blood Crucible, spilled blood, and learned how to Shift to other realities with its powers.",
+      "tr": "Görev Tamamlandı - Blood Crucible'ı bedenine yerleştirdin, kan döktün ve onun gücüyle başka gerçekliklere Geçiş yapmayı öğrendin."
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "Survive until you return to your reality.",
+      "tr": "Kendi gerçekliğine dönene kadar hayatta kal."
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "Survive the Shift",
+      "tr": "Geçişte hayatta kal"
+    },
+    {
+      "context": "A Glimpse Beyond (map pin)",
+      "en": "Survive the temporary Shift to an alternate Wraeclast",
+      "tr": "Başka bir Wraeclast'a yaptığın geçici Geçişte hayatta kal"
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "The Blood Crucible has had its fill. Activate it to temporarily Shift to another far more horrifying Wraeclast.",
+      "tr": "Blood Crucible doydu. Çok daha korkunç başka bir Wraeclast'a geçici olarak Geçiş yapmak için onu etkinleştir."
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "Activate the Crucible to Shift realities",
+      "tr": "Gerçeklikler arası Geçiş için Crucible'ı etkinleştir"
+    },
+    {
+      "context": "A Glimpse Beyond (map pin)",
+      "en": "Spend the blood that you spilled to Shift to an alternate Wraeclast",
+      "tr": "Başka bir Wraeclast'a Geçiş yapmak için döktüğün kanı harca"
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "The Vaal device you implanted in yourself hungers for death. Slay monsters and spill their blood to fuel the Crucible.",
+      "tr": "Bedenine yerleştirdiğin Vaal aygıtı ölüme aç. Canavarları öldür ve Crucible'ı beslemek için kanlarını dök."
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "Spill blood to fuel the Crucible",
+      "tr": "Crucible'ı beslemek için kan dök"
+    },
+    {
+      "context": "A Glimpse Beyond (map pin)",
+      "en": "Kill monsters to fill your Crucible with blood",
+      "tr": "Crucible'ını kanla doldurmak için canavar öldür"
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "A mysterious stranger has given you a unique Vaal device. Implant it into yourself by placing it in the appropriate slot in your inventory.",
+      "tr": "Gizemli bir yabancı sana eşsiz bir Vaal aygıtı verdi. Envanterindeki uygun yuvaya koyarak onu bedenine yerleştir."
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "Implant the Blood Crucible into your inventory",
+      "tr": "Blood Crucible'ı envanterine yerleştir"
+    },
+    {
+      "context": "A Glimpse Beyond (map pin)",
+      "en": "Apply the Blood Crucible to your inventory",
+      "tr": "Blood Crucible'ı envanterine uygula"
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "A mysterious stranger has offered you an ancient Vaal device. Take it from her.",
+      "tr": "Gizemli bir yabancı sana kadim bir Vaal aygıtı uzattı. Onu ondan al."
+    },
+    {
+      "context": "A Glimpse Beyond (map pin)",
+      "en": "Take the Blood Crucible from The Last to Die",
+      "tr": "Blood Crucible'ı The Last to Die'dan al"
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "A mysterious stranger has arrived on Wraeclast. Talk to her.",
+      "tr": "Gizemli bir yabancı Wraeclast'a geldi. Onunla konuş."
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "Talk to The Last to Die",
+      "tr": "The Last to Die ile konuş"
+    },
+    {
+      "context": "A Glimpse Beyond",
+      "en": "A mysterious stranger has arrived on Wraeclast. Talk to her in town.",
+      "tr": "Gizemli bir yabancı Wraeclast'a geldi. Kasabada onunla konuş."
+    },
+    {
+      "context": "A Glimpse Beyond (map pin)",
+      "en": "Talk to The Last to Die in town",
+      "tr": "Kasabada The Last to Die ile konuş"
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "Quest Complete - You absorbed corruption and activated the Crucible to transform an item.",
+      "tr": "Görev Tamamlandı - Yozlaşmayı emdin ve Crucible'ı etkinleştirerek bir eşyayı dönüştürdün."
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "The Blood Crucible has had its fill of demonic corruption. Activate it to transform the item held within it.",
+      "tr": "Blood Crucible şeytani yozlaşmaya doydu. İçindeki eşyayı dönüştürmek için onu etkinleştir."
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "Transform the item within the Crucible",
+      "tr": "Crucible'ın içindeki eşyayı dönüştür"
+    },
+    {
+      "context": "Thirst for Blood (map pin)",
+      "en": "Activate the Blood Crucible to transform the item within",
+      "tr": "İçindeki eşyayı dönüştürmek için Blood Crucible'ı etkinleştir"
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "The Crucible produces mysterious transforming energies when it absorbs the corruption of the Scourge. Slay demons to fuel it further.",
+      "tr": "Crucible, Scourge'un yozlaşmasını emdiğinde gizemli dönüştürücü enerjiler üretir. Onu daha da beslemek için iblisleri öldür."
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "Absorb the corruption of the Scourge",
+      "tr": "Scourge'un yozlaşmasını em"
+    },
+    {
+      "context": "Thirst for Blood (map pin)",
+      "en": "Slay as many of the Scourge as you can to fuel the Crucible",
+      "tr": "Crucible'ı beslemek için öldürebildiğin kadar Scourge öldür"
+    },
+    {
+      "context": "Thirst for Blood (map pin)",
+      "en": "Spend the corruption you absorbed to Shift to an alternate Wraeclast",
+      "tr": "Başka bir Wraeclast'a Geçiş yapmak için emdiğin yozlaşmayı harca"
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "The Vaal device you implanted in yourself craves corruption. Slay monsters and absorb corruption to fuel the Crucible.",
+      "tr": "Bedenine yerleştirdiğin Vaal aygıtı yozlaşmaya can atıyor. Canavarları öldür ve Crucible'ı beslemek için yozlaşmayı em."
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "Absorb corruption to fuel the Crucible",
+      "tr": "Crucible'ı beslemek için yozlaşmayı em"
+    },
+    {
+      "context": "Thirst for Blood (map pin)",
+      "en": "Kill monsters to expose your Blood Crucible to corruption",
+      "tr": "Blood Crucible'ını yozlaşmaya maruz bırakmak için canavar öldür"
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "The Blood Crucible seems to have the capacity to hold an item. Place a piece of equipment into it.",
+      "tr": "Blood Crucible bir eşya taşıyabiliyor gibi görünüyor. İçine bir teçhizat parçası koy."
+    },
+    {
+      "context": "Thirst for Blood",
+      "en": "Place an item into the Blood Crucible",
+      "tr": "Blood Crucible'a bir eşya koy"
+    },
+    {
+      "context": "Archnemesis",
+      "en": "You have empowered a petrified monster at an Archnemesis Statue.",
+      "tr": "Bir Archnemesis Statue'daki taşlaşmış bir canavarı güçlendirdin."
+    },
+    {
+      "context": "Archnemesis",
+      "en": "Apply the Archnemesis Modifier you have found to the petrified monster at an Archnemesis Statue.",
+      "tr": "Bulduğun Archnemesis Modifier'ı bir Archnemesis Statue'daki taşlaşmış canavara uygula."
+    },
+    {
+      "context": "Archnemesis",
+      "en": "Apply the Archnemesis Modifier",
+      "tr": "Archnemesis Modifier'ı uygula"
+    },
+    {
+      "context": "Archnemesis (map pin)",
+      "en": "Apply the Archnemesis Modifier you have found to the petrified monster",
+      "tr": "Bulduğun Archnemesis Modifier'ı taşlaşmış canavara uygula"
+    },
+    {
+      "context": "Archnemesis",
+      "en": "Search for Archnemesis Statues in other areas to use the Modifier you have found.",
+      "tr": "Bulduğun Modifier'ı kullanmak için başka bölgelerde Archnemesis Statue ara."
+    },
+    {
+      "context": "Archnemesis",
+      "en": "Search for Archnemesis Statues",
+      "tr": "Archnemesis Statue ara"
+    },
+    {
+      "context": "Archnemesis (map pin)",
+      "en": "Search for Archnemesis Statues in other areas to use the Modifier you have found",
+      "tr": "Bulduğun Modifier'ı kullanmak için başka bölgelerde Archnemesis Statue ara"
+    },
+    {
+      "context": "Sentinel",
+      "en": "You have learned the basics of the Sentinel Controller.",
+      "tr": "Sentinel Controller'ın temellerini öğrendin."
+    },
+    {
+      "context": "Sentinel",
+      "en": "Place a Filament on the Sentinel Controller.",
+      "tr": "Sentinel Controller'a bir Filament yerleştir."
+    },
+    {
+      "context": "Sentinel",
+      "en": "Place a Filament",
+      "tr": "Bir Filament yerleştir"
+    },
+    {
+      "context": "Sentinel (map pin)",
+      "en": "Place a Filament on the Sentinel Controller",
+      "tr": "Sentinel Controller'a bir Filament yerleştir"
+    },
+    {
+      "context": "Sentinel",
+      "en": "Equip a Sentinel.",
+      "tr": "Bir Sentinel kuşan."
+    },
+    {
+      "context": "Sentinel",
+      "en": "Equip a Sentinel",
+      "tr": "Bir Sentinel kuşan"
+    },
+    {
+      "context": "Sentinel",
+      "en": "Equip the Controller in your inventory.",
+      "tr": "Envanterindeki Controller'ı kuşan."
+    },
+    {
+      "context": "Sentinel",
+      "en": "Equip the Controller",
+      "tr": "Controller'ı kuşan"
+    },
+    {
+      "context": "Sentinel (map pin)",
+      "en": "Equip the Controller in your inventory",
+      "tr": "Envanterindeki Controller'ı kuşan"
+    },
+    {
+      "context": "Sentinel",
+      "en": "Pick up the Sentinel Controller you found from the Cache.",
+      "tr": "Cache'ten bulduğun Sentinel Controller'ı al."
+    },
+    {
+      "context": "Sentinel",
+      "en": "Pick up the Controller",
+      "tr": "Controller'ı al"
+    },
+    {
+      "context": "Sentinel (map pin)",
+      "en": "Pick up the Sentinel Controller",
+      "tr": "Sentinel Controller'ı al"
+    },
+    {
+      "context": "Sentinel",
+      "en": "Open the Sentinel Cache.",
+      "tr": "Sentinel Cache'i aç."
+    },
+    {
+      "context": "Sentinel",
+      "en": "Open the Sentinel Cache",
+      "tr": "Sentinel Cache'i aç"
+    },
+    {
+      "context": "Lake of Kalandra",
+      "en": "You have discovered the Lake of Kalandra.",
+      "tr": "Lake of Kalandra'yı keşfettin."
+    },
+    {
+      "context": "Lake of Kalandra",
+      "en": "Your Mirrored Tablet is complete. Press the button on the tablet to open a portal.",
+      "tr": "Mirrored Tablet'ın tamamlandı. Bir portal açmak için tabletin üzerindeki düğmeye bas."
+    },
+    {
+      "context": "Lake of Kalandra",
+      "en": "Enter the portal to the Lake of Kalandra",
+      "tr": "Lake of Kalandra portalına gir"
+    },
+    {
+      "context": "Lake of Kalandra (map pin)",
+      "en": "Press the button on the tablet to open a portal",
+      "tr": "Bir portal açmak için tabletin üzerindeki düğmeye bas"
+    },
+    {
+      "context": "Lake of Kalandra",
+      "en": "You have found Reflections which can be applied to your Mirrored Tablet. Fill the Mirrored Tablet with Reflections in order to complete it.",
+      "tr": "Mirrored Tablet'ına uygulanabilecek Reflection'lar buldun. Tamamlamak için Mirrored Tablet'ı Reflection'larla doldur."
+    },
+    {
+      "context": "Lake of Kalandra",
+      "en": "Interact with the Mirrored Tablet",
+      "tr": "Mirrored Tablet ile etkileşime geç"
+    },
+    {
+      "context": "Lake of Kalandra (map pin)",
+      "en": "Apply Reflections to the Mirrored Tablet until it is complete",
+      "tr": "Mirrored Tablet tamamlanana kadar ona Reflection uygula"
+    },
+    {
+      "context": "Lake of Kalandra",
+      "en": "You have discovered a mysterious basalt column. Investigate it further.",
+      "tr": "Gizemli bir bazalt sütun keşfettin. Daha yakından incele."
+    },
+    {
+      "context": "Lake of Kalandra",
+      "en": "Investigate the mysterious basalt column",
+      "tr": "Gizemli bazalt sütunu incele"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Quest Complete - You have won a tournament in the Halls of the Dead and proven yourself worthy.",
+      "tr": "Görev Tamamlandı - Halls of the Dead'de bir turnuva kazandın ve değerini kanıtladın."
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "You have won a match in the Halls of the Dead. Now, you must win an entire tournament to prove yourself worthy.",
+      "tr": "Halls of the Dead'de bir maç kazandın. Şimdi değerini kanıtlamak için bütün bir turnuvayı kazanmalısın."
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Win a Tournament",
+      "tr": "Bir Turnuva kazan"
+    },
+    {
+      "context": "Dying for a Fight (map pin)",
+      "en": "Win a Tournament in the Halls of the Dead",
+      "tr": "Halls of the Dead'de bir Turnuva kazan"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "You have begun participating in the Halls of the Dead. Win a match to move forward.",
+      "tr": "Halls of the Dead'e katılmaya başladın. İlerlemek için bir maç kazan."
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Win the Match",
+      "tr": "Maçı kazan"
+    },
+    {
+      "context": "Dying for a Fight (map pin)",
+      "en": "Win the Match by banishing all of your opponent's Ancestral Totems",
+      "tr": "Rakibinin bütün Ancestral Totem'lerini sürgün ederek Maçı kazan"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "You have begun participating in the Halls of the Dead. Prepare your warriors in whatever manner you see fit.",
+      "tr": "Halls of the Dead'e katılmaya başladın. Savaşçılarını dilediğin gibi hazırla."
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Prepare your Team",
+      "tr": "Takımını hazırla"
+    },
+    {
+      "context": "Dying for a Fight (map pin)",
+      "en": "Place Warriors on the Battlefield",
+      "tr": "Savaş Alanına Savaşçı yerleştir"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Navali has broadly described the Halls of the Dead to you. Start a match to experience it for yourself.",
+      "tr": "Navali sana Halls of the Dead'i kabaca anlattı. Kendin deneyimlemek için bir maç başlat."
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Start a Match",
+      "tr": "Bir Maç başlat"
+    },
+    {
+      "context": "Dying for a Fight (map pin)",
+      "en": "Start a Match at the Eye of Destiny in the Halls of the Dead",
+      "tr": "Halls of the Dead'deki Eye of Destiny'de bir Maç başlat"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "You have apparently died. Speak to Navali to learn more.",
+      "tr": "Görünüşe göre öldün. Daha fazlasını öğrenmek için Navali ile konuş."
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Speak to Navali",
+      "tr": "Navali ile konuş"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Take a sip. What's the worst that could happen?",
+      "tr": "Bir yudum al. En kötü ne olabilir ki?"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Drink from the Well of Passing",
+      "tr": "Well of Passing'ten iç"
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "You have found a Silver Coin. Rub it between your fingers in a Town or Hideout to open a portal to the Halls of the Dead.",
+      "tr": "Bir Gümüş Sikke buldun. Halls of the Dead'e bir portal açmak için onu bir Kasabada ya da Sığınakta parmaklarının arasında ov."
+    },
+    {
+      "context": "Dying for a Fight",
+      "en": "Use the Silver Coin in Town",
+      "tr": "Gümüş Sikkeyi Kasabada kullan"
+    },
+    {
+      "context": "Dying for a Fight (map pin)",
+      "en": "Use the Silver Coin in a Town or Hideout",
+      "tr": "Gümüş Sikkeyi bir Kasabada ya da Sığınakta kullan"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Quest Complete - You have found corpses with unresolved anguish, buried them in the Necropolis, and exorcised them to create an item.",
+      "tr": "Görev Tamamlandı - Dinmemiş ıstırapla dolu cesetler buldun, onları Necropolis'e gömdün ve bir eşya yaratmak için ruhlarını kovdun."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Speak to Undertaker Arimor about the exorcism you performed.",
+      "tr": "Yaptığın ruh kovma hakkında Mezarcı Arimor ile konuş."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Speak to the Undertaker",
+      "tr": "Mezarcı ile konuş"
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Speak to Undertaker Arimor",
+      "tr": "Mezarcı Arimor ile konuş"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Perform an Exorcism in the Necropolis to create an item of your choosing.",
+      "tr": "Dilediğin bir eşyayı yaratmak için Necropolis'te bir Ruh Kovma yap."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Perform an Exorcism",
+      "tr": "Bir Ruh Kovma yap"
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Perform an Exorcism in the Necropolis",
+      "tr": "Necropolis'te bir Ruh Kovma yap"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Undertaker Arimor has suggested burying a corpse in the Necropolis. Do as he says.",
+      "tr": "Mezarcı Arimor, bir cesedi Necropolis'e gömmeni önerdi. Dediğini yap."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Bury a Corpse",
+      "tr": "Bir Ceset göm"
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Bury a corpse in the Necropolis",
+      "tr": "Necropolis'e bir ceset göm"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "You have visited the Necropolis. Speak to Undertaker Arimor about how to best... use... its secrets.",
+      "tr": "Necropolis'i ziyaret ettin. Sırlarını en iyi nasıl... kullanabileceğini... Mezarcı Arimor'a sor."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Undertaker Arimor has invited you to visit his Necropolis. Speak to him or use a Waypoint to travel there.",
+      "tr": "Mezarcı Arimor seni Necropolis'ine davet etti. Oraya gitmek için onunla konuş ya da bir Waypoint kullan."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Visit the Necropolis",
+      "tr": "Necropolis'i ziyaret et"
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Speak to Undertaker Arimor or use a Waypoint to travel to the Necropolis",
+      "tr": "Necropolis'e gitmek için Mezarcı Arimor ile konuş ya da bir Waypoint kullan"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Undertaker Arimor has collected the corpse with unresolved anguish. Talk to him about it.",
+      "tr": "Mezarcı Arimor, dinmemiş ıstırapla dolu cesedi topladı. Bu konuda onunla konuş."
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Speak to Undertaker Arimor about the corpse",
+      "tr": "Ceset hakkında Mezarcı Arimor ile konuş"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "You have found a corpse filled with unresolved anguish. Summon Undertaker Arimor and ask him about it.",
+      "tr": "Dinmemiş ıstırapla dolu bir ceset buldun. Mezarcı Arimor'u çağır ve ona bunu sor."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Summon Undertaker Arimor",
+      "tr": "Mezarcı Arimor'u çağır"
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Summon Undertaker Arimor to collect the corpse",
+      "tr": "Cesedi toplaması için Mezarcı Arimor'u çağır"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "By peering through the Lantern, you were able to see and manipulate hauntings. Slay the pack of monsters in this area that are Haunted.",
+      "tr": "Fenerin içinden bakarak lanetli musallatları görebildin ve onlara yön verebildin. Bu bölgedeki Haunted canavar sürüsünü öldür."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Slay Haunted Monsters",
+      "tr": "Haunted Canavarları öldür"
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Slay the Monsters that the Lantern showed you were Haunted",
+      "tr": "Fenerin sana Haunted olduğunu gösterdiği Canavarları öldür"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Undertaker Arimor has given you a strange lantern that allows you to see spectral energies at the transition between areas. Peer through the Lantern at one such transition.",
+      "tr": "Mezarcı Arimor sana bölgeler arasındaki geçişlerde ruhani enerjileri görmeni sağlayan garip bir fener verdi. Böyle bir geçişte Fenerin içinden bak."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Peer into the next area",
+      "tr": "Bir sonraki bölgeye göz at"
+    },
+    {
+      "context": "The Undertaker's Apprentice (map pin)",
+      "en": "Peer through the Lantern at the next area transition",
+      "tr": "Bir sonraki bölge geçişinde Fenerin içinden bak"
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "A mysterious old man has approached you. Speak with him.",
+      "tr": "Gizemli yaşlı bir adam sana yaklaştı. Onunla konuş."
+    },
+    {
+      "context": "The Undertaker's Apprentice",
+      "en": "Talk to Undertaker Arimor",
+      "tr": "Mezarcı Arimor ile konuş"
+    },
+    {
+      "context": "The Trarthan Code",
+      "en": "Quest Complete - You have completed a duel against a Mercenary. You will continue to find Mercenaries as you explore Wraeclast.",
+      "tr": "Görev Tamamlandı - Bir Paralı Askerle düelloyu tamamladın. Wraeclast'ı keşfettikçe Paralı Askerlerle karşılaşmaya devam edeceksin."
+    },
+    {
+      "context": "The Trarthan Code",
+      "en": "Complete the Duel with the Mercenary.",
+      "tr": "Paralı Askerle Düelloyu tamamla."
+    },
+    {
+      "context": "The Trarthan Code",
+      "en": "Complete the Duel with the Mercenary",
+      "tr": "Paralı Askerle Düelloyu tamamla"
+    },
+    {
+      "context": "The Trarthan Code",
+      "en": "Challenge the Mercenary to a Duel. You can choose to Hire, Take an Item or Exile the Mercenary.",
+      "tr": "Paralı Askere Düello teklif et. Paralı Askeri İşe Alabilir, bir Eşyasını Alabilir ya da Sürgün Edebilirsin."
+    },
+    {
+      "context": "The Trarthan Code",
+      "en": "Challenge the Mercenary to a Duel",
+      "tr": "Paralı Askere Düello teklif et"
+    },
+    {
+      "context": "The Trarthan Code",
+      "en": "Speak to the Mercenary.",
+      "tr": "Paralı Askerle konuş."
+    },
+    {
+      "context": "The Trarthan Code",
+      "en": "Speak to the Mercenary",
+      "tr": "Paralı Askerle konuş"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Quest Complete - You have finished your first Voyage.",
+      "tr": "Görev Tamamlandı - İlk Seferini tamamladın."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "The Bathysphere has arrived. You can now extract and return to the surface.",
+      "tr": "Bathysphere geldi. Artık çıkış yapıp yüzeye dönebilirsin."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Extract and return to the surface",
+      "tr": "Çıkış yap ve yüzeye dön"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "You have called for the Bathyshpere. Defend yourself until it arrives.",
+      "tr": "Bathysphere'i çağırdın. Gelene kadar kendini savun."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Wait for the Bathysphere to arrive",
+      "tr": "Bathysphere'in gelmesini bekle"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Explore the Voyage. You can call in the Bathysphere by interacting with Allflame Capsules scattered throughout the Voyage area. Calling in the Bathysphere will cause Allflame Lanterns in other rooms to collapse and you will be unable to place any more.",
+      "tr": "Seferi keşfet. Sefer bölgesine dağılmış Allflame Capsule'larla etkileşime geçerek Bathysphere'i çağırabilirsin. Bathysphere'i çağırmak diğer odalardaki Allflame Lantern'larının çökmesine yol açar ve artık yenilerini yerleştiremezsin."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Explore the Voyage and extract when ready",
+      "tr": "Seferi keşfet ve hazır olunca çıkış yap"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Speak with Valerie aboard the Sovereign to plot a Voyage using your completed Charts. Enter the Bathysphere once you have correctly placed your Charts.",
+      "tr": "Tamamladığın Chart'larla bir Sefer planlamak için Sovereign'da Valerie ile konuş. Chart'larını doğru yerleştirdikten sonra Bathysphere'e gir."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Use your completed Charts to plot a Voyage",
+      "tr": "Tamamladığın Chart'larla bir Sefer planla"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Keep finding and completing more Charts as you travel.",
+      "tr": "Yolculuk ederken yeni Chart'lar bulmaya ve tamamlamaya devam et."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Keep finding and completing more Charts",
+      "tr": "Yeni Chart'lar bulmaya ve tamamlamaya devam et"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "You have completed your first Chart. Talk to Valerie aboard the Sovereign.",
+      "tr": "İlk Chart'ını tamamladın. Sovereign'da Valerie ile konuş."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Talk to Valerie",
+      "tr": "Valerie ile konuş"
+    },
+    {
+      "context": "Maiden Voyage (map pin)",
+      "en": "Talk to Valerie aboard the Sovereign",
+      "tr": "Sovereign'da Valerie ile konuş"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Valerie has offered you some Dead Man's Sulphur. Take it.",
+      "tr": "Valerie sana biraz Dead Man's Sulphur uzattı. Al."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Take Valerie's Dead Man's Sulphur",
+      "tr": "Valerie'nin Dead Man's Sulphur'unu al"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "You were saved from drowning by Valerie and Vesper. Talk to Valerie aboard the Sovereign.",
+      "tr": "Valerie ve Vesper seni boğulmaktan kurtardı. Sovereign'da Valerie ile konuş."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "You have finished placing the Allflame Lanterns. Return to the Bathysphere and extract.",
+      "tr": "Allflame Lantern'larını yerleştirmeyi bitirdin. Bathysphere'e dön ve çıkış yap."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Return to the Bathysphere and extract",
+      "tr": "Bathysphere'e dön ve çıkış yap"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Place all of your Allflame Lanterns. Look for clusters of luminous coral and collect them by placing Allflame Lanterns near them.",
+      "tr": "Bütün Allflame Lantern'larını yerleştir. Işıldayan mercan kümeleri ara ve yanlarına Allflame Lantern yerleştirerek onları topla."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Place Allflame Lanterns",
+      "tr": "Allflame Lantern yerleştir"
+    },
+    {
+      "context": "Maiden Voyage (map pin)",
+      "en": "Place Allflame Lanterns ({0}/{1})",
+      "tr": "Allflame Lantern yerleştir ({0}/{1})"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Enter the Bathysphere and venture to the ocean floor.",
+      "tr": "Bathysphere'e gir ve okyanus tabanına in."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Enter the Bathysphere",
+      "tr": "Bathysphere'e gir"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Take the Chart Valerie handed you and place it in the device aboard the Sovereign.",
+      "tr": "Valerie'nin sana verdiği Chart'ı al ve Sovereign'daki aygıta yerleştir."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Place the Chart in the Device",
+      "tr": "Chart'ı Aygıta yerleştir"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Take the Chart that Valerie is offering you aboard the Sovereign.",
+      "tr": "Valerie'nin Sovereign'da sana uzattığı Chart'ı al."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Take Valerie's Chart",
+      "tr": "Valerie'nin Chart'ını al"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Valerie has asked you to be her First Mate. Talk to her aboard the Sovereign.",
+      "tr": "Valerie senden Birinci Kaptanı olmanı istedi. Sovereign'da onunla konuş."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Take the rowboat to the Sovereign and speak with Valerie.",
+      "tr": "Sandalla Sovereign'a git ve Valerie ile konuş."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Take Valerie's rowboat to the Sovereign",
+      "tr": "Valerie'nin sandalıyla Sovereign'a git"
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Speak to the stranger in the Coast.",
+      "tr": "Coast'taki yabancıyla konuş."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "You have found a Chart. There is someone in the Coast who will be interested in what you've found.",
+      "tr": "Bir Chart buldun. Coast'ta bulduğun şeyle ilgilenecek biri var."
+    },
+    {
+      "context": "Maiden Voyage",
+      "en": "Find a use for the Chart",
+      "tr": "Chart'ı kullanacak bir yer bul"
+    },
+    {
+      "context": "Maiden Voyage (map pin)",
+      "en": "Find someone interested in your Chart",
+      "tr": "Chart'ınla ilgilenecek birini bul"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Quest Complete - You can now speak with Vesper aboard the Sovereign to utilise Allflame Crafting.",
+      "tr": "Görev Tamamlandı - Artık Allflame Crafting'den yararlanmak için Sovereign'da Vesper ile konuşabilirsin."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "You have retrieved the Allflame and may now use it to help Vesper. Talk to Valerie belowdecks on the Sovereign.",
+      "tr": "Allflame'i geri aldın ve artık Vesper'a yardım etmek için kullanabilirsin. Sovereign'ın alt güvertesinde Valerie ile konuş."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Talk to Valerie belowdecks",
+      "tr": "Alt güvertede Valerie ile konuş"
+    },
+    {
+      "context": "The Spirit Flame (map pin)",
+      "en": "Talk to Valerie belowdecks on the Sovereign",
+      "tr": "Sovereign'ın alt güvertesinde Valerie ile konuş"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "You have retrieved the Allflame from the Ship Graveyard. Bring it to Valerie aboard the Sovereign.",
+      "tr": "Allflame'i Ship Graveyard'dan geri aldın. Onu Sovereign'daki Valerie'ye götür."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Bring the Allflame to Valerie",
+      "tr": "Allflame'i Valerie'ye götür"
+    },
+    {
+      "context": "The Spirit Flame (map pin)",
+      "en": "Bring the Allflame to Valerie aboard the Sovereign",
+      "tr": "Allflame'i Sovereign'daki Valerie'ye götür"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "You retrieved the Allflame after defeating Fairgraves. Someone on the Coast might have a use for this.",
+      "tr": "Fairgraves'i yendikten sonra Allflame'i geri aldın. Coast'ta birinin bunu kullanacak bir yeri olabilir."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Find a use for the Allflame",
+      "tr": "Allflame'i kullanacak bir yer bul"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "You have defeated Fairgraves in the Ship Graveyard. Pick up the Allflame.",
+      "tr": "Fairgraves'i Ship Graveyard'da yendin. Allflame'i al."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Pick up the Allflame",
+      "tr": "Allflame'i al"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Defeat Captain Fairgraves in the Ship Graveyard.",
+      "tr": "Kaptan Fairgraves'i Ship Graveyard'da yen."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Defeat Fairgraves",
+      "tr": "Fairgraves'i yen"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Search the Ship Graveyard for the mysterious spirit flame.",
+      "tr": "Gizemli ruh alevini bulmak için Ship Graveyard'ı ara."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Search the Ship Graveyard",
+      "tr": "Ship Graveyard'ı ara"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Vesper has sensed a mysterious spirit flame located in the Ship Graveyard. Travel there and retrieve it.",
+      "tr": "Vesper, Ship Graveyard'da gizemli bir ruh alevi sezdi. Oraya git ve alevi geri getir."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Travel to the Ship Graveyard",
+      "tr": "Ship Graveyard'a git"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "You have successfully crafted an item with Vesper's help. Speak with Valerie.",
+      "tr": "Vesper'ın yardımıyla bir eşyayı başarıyla işledin. Valerie ile konuş."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Valerie has handed you a ring and an Orb of Transmutation. Use these to craft an item with Vesper.",
+      "tr": "Valerie sana bir yüzük ve bir Orb of Transmutation verdi. Bunlarla Vesper ile birlikte bir eşya işle."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Craft an item with Vesper",
+      "tr": "Vesper ile bir eşya işle"
+    },
+    {
+      "context": "The Spirit Flame (map pin)",
+      "en": "Craft an item with Vesper on the Sovereign",
+      "tr": "Sovereign'da Vesper ile bir eşya işle"
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Speak with Valerie belowdecks to learn how to use Dead Man's Sulphur.",
+      "tr": "Dead Man's Sulphur'un nasıl kullanılacağını öğrenmek için alt güvertede Valerie ile konuş."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "Speak with Valerie aboard the Sovereign to learn how to use Dead Man's Sulphur.",
+      "tr": "Dead Man's Sulphur'un nasıl kullanılacağını öğrenmek için Sovereign'da Valerie ile konuş."
+    },
+    {
+      "context": "The Spirit Flame",
+      "en": "You retrieved the Allflame after defeating Fairgraves. Valerie might have a use for this.",
+      "tr": "Fairgraves'i yendikten sonra Allflame'i geri aldın. Valerie'nin bunu kullanacak bir yeri olabilir."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Quest Complete - Continue seeking out Covenites to assist Mora in defending Wraeclast against the Coven Queen.",
+      "tr": "Görev Tamamlandı - Wraeclast'ı Coven Queen'e karşı savunan Mora'ya yardım etmek için Covenite'ları aramaya devam et."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "You have defeated the Covenites and collected your Fates. Find the Area Boss, then call upon Mora in order to invoke the Fates you have collected.",
+      "tr": "Covenite'ları yendin ve Fate'lerini topladın. Bölge Bossunu bul, sonra topladığın Fate'leri çağırmak için Mora'ya seslen."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Find the Area Boss",
+      "tr": "Bölge Bossunu bul"
+    },
+    {
+      "context": "A Fate Foretold (map pin)",
+      "en": "Find the Area Boss and call upon Mora to invoke your Fates",
+      "tr": "Bölge Bossunu bul ve Fate'lerini çağırmak için Mora'ya seslen"
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "You have collected your first Fate. Seek out and defeat further Covenites in order to claim more Fates to invoke.",
+      "tr": "İlk Fate'ini topladın. Çağıracak daha fazla Fate kazanmak için başka Covenite'lar bul ve yen."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Find more Cauldrons",
+      "tr": "Daha fazla Cauldron bul"
+    },
+    {
+      "context": "A Fate Foretold (map pin)",
+      "en": "Find more Cauldrons and collect their Fates",
+      "tr": "Daha fazla Cauldron bul ve Fate'lerini topla"
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "You have defeated the Covenites surrounding the Cauldron. Select a Fate from the Cauldron to add to your collection.",
+      "tr": "Cauldron'u çevreleyen Covenite'ları yendin. Koleksiyonuna eklemek için Cauldron'dan bir Fate seç."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Select a Fate from the Cauldron",
+      "tr": "Cauldron'dan bir Fate seç"
+    },
+    {
+      "context": "A Fate Foretold (map pin)",
+      "en": "Approach the Cauldron to select a Fate",
+      "tr": "Bir Fate seçmek için Cauldron'a yaklaş"
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "You have found further Covenites surrounding a Cauldron. Defeat them.",
+      "tr": "Bir Cauldron'u çevreleyen yeni Covenite'lar buldun. Onları yen."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Defeat the Covenites",
+      "tr": "Covenite'ları yen"
+    },
+    {
+      "context": "A Fate Foretold (map pin)",
+      "en": "Defeat the Covenites surrounding the Cauldron",
+      "tr": "Cauldron'u çevreleyen Covenite'ları yen"
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Mora has tasked you with finding and defeating more Covenites. She promises power in return.",
+      "tr": "Mora, daha fazla Covenite bulup yenmeni istedi. Karşılığında güç vaat ediyor."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Find more Covenites",
+      "tr": "Daha fazla Covenite bul"
+    },
+    {
+      "context": "A Fate Foretold (map pin)",
+      "en": "Seek out more Covenites to defeat",
+      "tr": "Yenecek başka Covenite'lar ara"
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "A barrier blocks your way forward. Commune with Mora via the Bonfire to dispel it.",
+      "tr": "Bir bariyer yolunu kesiyor. Onu dağıtmak için Bonfire aracılığıyla Mora ile iletişim kur."
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "Commune with the Bonfire",
+      "tr": "Bonfire ile iletişim kur"
+    },
+    {
+      "context": "A Fate Foretold (map pin)",
+      "en": "Approach the Bonfire to speak with Mora",
+      "tr": "Mora ile konuşmak için Bonfire'a yaklaş"
+    },
+    {
+      "context": "A Fate Foretold",
+      "en": "A barrier blocks your way forward. Defeat the Covenites holding it in place.",
+      "tr": "Bir bariyer yolunu kesiyor. Onu yerinde tutan Covenite'ları yen."
+    }
+  ]
+}

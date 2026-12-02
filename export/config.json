@@ -11,6 +11,18 @@
         "Stereo_AudioFile",
         "HasStereo"
       ]
+    },
+    {
+      "name": "Quest",
+      "columns": ["Id", "Name", "Act"]
+    },
+    {
+      "name": "QuestStates",
+      "columns": ["Quest", "Order", "Text", "Message", "MapPinsTexts"]
+    },
+    {
+      "name": "NPCTalk",
+      "columns": ["NPCKey", "DialogueOption", "DialogueOption2", "NPCTextAudioKeys", "Script"]
     }
   ]
 }
