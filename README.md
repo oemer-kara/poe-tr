@@ -19,7 +19,92 @@ Path of Exile'ın hikaye diyaloglarını Türkçeye çeviren topluluk projesi. O
 
 Act 1'in tüm görevleri çevrildi: 9 hikaye görevi, Labirent ve Act 1'de başlayan lig görevleri.
 
-Henüz çevrilmemiş: diğer act'ler.
+### Act 2 — Forest Encampment
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Yeena | 18 | ✅ Tamamlandı |
+| Silk | 13 | ✅ Tamamlandı |
+| Greust | 16 | ✅ Tamamlandı |
+| Helena | 12 | ✅ Tamamlandı |
+| Eramir | 36 | ✅ Tamamlandı |
+| Alira | 18 | ✅ Tamamlandı |
+| Kraityn | 16 | ✅ Tamamlandı |
+| Oak | 18 | ✅ Tamamlandı |
+
+Görev adları (16), görev günlüğü (218) ve diyalog seçenekleri (61) de çevrildi.
+
+### Act 3 — Sarn Encampment
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Clarissa | 22 | ✅ Tamamlandı |
+| Maramoa | 28 | ✅ Tamamlandı |
+| Hargan | 26 | ✅ Tamamlandı |
+| Grigor | 22 | ✅ Tamamlandı |
+| Dialla | 14 | ✅ Tamamlandı |
+| Siosa | 15 | ✅ Tamamlandı |
+
+Görev adları (13), görev günlüğü (193) ve diyalog seçenekleri (57) de çevrildi.
+
+### Act 4 — Highgate
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Oyun | 25 | ✅ Tamamlandı |
+| Kira | 26 | ✅ Tamamlandı |
+| Tasuni | 35 | ✅ Tamamlandı |
+| Petarus ve Vanja | 26 | ✅ Tamamlandı |
+| Dialla | 36 | ✅ Tamamlandı |
+| Piety | 45 | ✅ Tamamlandı |
+| Malachai (boss + yazıtlar) | 15 | ✅ Tamamlandı |
+| Kaom (boss + oymalar) | 12 | ✅ Tamamlandı |
+| Daresso (boss + heykeller) | 11 | ✅ Tamamlandı |
+| Maligaro, Shavronne (boss) | 9 | ✅ Tamamlandı |
+| Voll (yazıt) | 1 | ✅ Tamamlandı |
+
+Görev adları (11), görev günlüğü (169) ve diyalog seçenekleri (40) de çevrildi.
+
+Ascent'teki Resonator notu (`resonator.json`) da çevrildi.
+
+### Act 5 — Overseer's Tower
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Lani | 18 | ✅ Tamamlandı |
+| Vilenta | 16 | ✅ Tamamlandı |
+| Bannon | 12 | ✅ Tamamlandı |
+| Utula (NPC + boss) | 15 | ✅ Tamamlandı |
+| Sin | 8 | ✅ Tamamlandı |
+| Avarius (boss) | 3 | ✅ Tamamlandı |
+| Lilly Roth | 2 | ✅ Tamamlandı |
+
+Görev adları (8), görev günlüğü (93) ve diyalog seçenekleri (39) de çevrildi.
+
+### Act 6 — Lioneye's Watch
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Sin | 26 | ✅ Tamamlandı |
+| Tarkleigh | 20 | ✅ Tamamlandı |
+| Bestel | 16 | ✅ Tamamlandı |
+| Nessa (deniz kızı + boss) | 11 | ✅ Tamamlandı |
+| Lilly Roth | 10 | ✅ Tamamlandı |
+| Weylam Roth | 6 | ✅ Tamamlandı |
+| Brine King (yazıtlar) | 5 | ✅ Tamamlandı |
+| Tukohama, Shavronne, Abberath, Ryslatha (boss + yazıtlar) | 6 | ✅ Tamamlandı |
+
+Görev adları (13), görev günlüğü (207) ve diyalog seçenekleri (49) de çevrildi. Act 6'da başlayan lig görevleri (Heist, Expedition, Breach) dahil.
+
+### Act 7 — Bridge Encampment
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Sin | 18 | ✅ Tamamlandı |
+| Eramir | 16 | ✅ Tamamlandı |
+| Helena | 16 | ✅ Tamamlandı |
+| Yeena | 14 | ✅ Tamamlandı |
+| Weylam Roth | 13 | ✅ Tamamlandı |
+| Silk (NPC + boss + yazıt) | 7 | ✅ Tamamlandı |
+| Arakaali, Ralakesh, Maligaro (yazıtlar) | 7 | ✅ Tamamlandı |
+
+Görev adları (12), görev günlüğü (163) ve diyalog seçenekleri (57) de çevrildi. Act 7'de başlayan lig görevleri (Incursion, Sanctum) dahil.
+
+Henüz çevrilmemiş: Act 8 ve sonrası.
 
 ## Proje Yapısı
 
@@ -103,6 +188,14 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Bestel**: Yaşlı, biraz kaçık bir denizci. Hikayeci, renkli konuşur.
   - **Nessa**: Nazik, şefkatli ama kararlı genç kadın.
   - **Tarkleigh**: Sert, dobra ama iyi kalpli eski kaçakçı.
+  - **Yeena**: Azmeri ruh bekçisi. Kısa, yalın cümleler; rüya ve ruh diliyle konuşur.
+  - **Silk**: Övüngen Azmeri hikâyeci. Kırık bir dille konuşur ("Sana hikâyem var"), kendini kahraman sayar.
+  - **Greust**: Kaba, kuşkucu Azmeri avcı. Kısa ve sert konuşur, yabancılara güvenmez.
+  - **Helena**: Eğitimli, iğneleyici eski Ebony Legion üyesi. Düzgün, biraz kuru mizahlı konuşur.
+  - **Eramir**: Oriath'tan sürülmüş yaşlı bilgin. Ölçülü, biraz kitabi; tarih ve Vaal konularında uzun anlatır.
+  - **Alira**: Baştan çıkarıcı, tehditkâr haydut lideri. "Canım", "şekerim" gibi hitaplarla tatlı tatlı tehdit eder.
+  - **Kraityn**: Sokak ağzıyla konuşan, hesapçı haydut. Argo ve bahçe benzetmeleri kullanır ("tüymek", "Eline sağlık").
+  - **Oak**: Kendini barış getiren kral sanan kibirli haydut. Ağdalı, ahlak dersi veren bir dil kullanır.
 - Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
 - Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun
