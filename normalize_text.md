@@ -1,4 +1,4 @@
-# Normalleştirme (turkish-humanify)
+# normalize_text (turkish-humanify)
 
 Mevcut çevirileri "makine çevirisi gibi" okunmaktan çıkarmak için act act yapılan düzeltme turu. **Act 1 bitti.** Act 2'den itibaren aynı yöntemle devam edilecek. Bu dosya bir sonraki oturumun (insan ya da yapay zekâ) hiçbir şey bilmeden işe başlayabilmesi için yazıldı.
 
