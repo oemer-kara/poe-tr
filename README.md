@@ -104,7 +104,19 @@ Görev adları (13), görev günlüğü (207) ve diyalog seçenekleri (49) de ç
 
 Görev adları (12), görev günlüğü (163) ve diyalog seçenekleri (57) de çevrildi. Act 7'de başlayan lig görevleri (Incursion, Sanctum) dahil.
 
-Henüz çevrilmemiş: Act 8 ve sonrası.
+### Act 8 — Sarn Encampment
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Hargan | 16 | ✅ Tamamlandı |
+| Sin | 14 | ✅ Tamamlandı |
+| Maramoa | 11 | ✅ Tamamlandı |
+| Clarissa | 10 | ✅ Tamamlandı |
+| Solaris, Lunaris (boss + yazıtlar) | 8 | ✅ Tamamlandı |
+| Yugul, Doedre (yazıt) | 2 | ✅ Tamamlandı |
+
+Görev adları (8), görev günlüğü (104) ve diyalog seçenekleri (35) de çevrildi. Quest eşyaları (Sun Orb, Moon Orb, Ankh of Eternity, Wings of Vastiri) oyundaki adlarıyla İngilizce kalır.
+
+Henüz çevrilmemiş: Act 9 ve sonrası.
 
 ## Proje Yapısı
 

@@ -1,0 +1,90 @@
+{
+  "npc": "Sin",
+  "act": 8,
+  "dialogues": [
+    {
+      "id": "SinDoedreQuest",
+      "topic": "Doedre Quest",
+      "en": "Doedre Darktongue is the insidious infection that threatens to make septic the great and terrible wound that is Sarn.\r\n\r\nHowever, any certainty that I had as to her exact whereabouts has been sundered by the sheer stench of her presence. We shall have to deduce her location from those who know the area best, these locals that cling to Sarn like hungry maggots.",
+      "tr": "Kara Dilli Doedre, Sarn'ın büyük ve korkunç yarasını çürütmekle tehdit eden sinsi bir enfeksiyondur.\r\n\r\nAncak nerede olduğuna dair bütün kesinliğim, varlığının pis kokusuyla paramparça oldu. Yerini bölgeyi en iyi bilenlerden çıkarmamız gerekecek: Sarn'a aç kurtçuklar gibi yapışmış şu yerlilerden."
+    },
+    {
+      "id": "SinDoedreReward",
+      "topic": "Doedre Reward",
+      "en": "Once more into the breach, and once more we return victorious. Although, I have to admit, I did not relish the sensation of imbibing that foul witch's soul. I felt decidedly... unclean.\r\n\r\nStill, our journey nears completion. To the north lies Highgate and the cessation of our efforts to extract the Dark Ember from my dearly departed Beast.\r\n\r\nAnd none too soon. Every hour Kitava's strength grows, and the longer he and the other gods dwell in this land, the less is humanity's chance of survival.",
+      "tr": "Yine gedikten içeri girdik, yine zaferle döndük. Yine de itiraf etmeliyim, o pis cadının ruhunu içmenin hissinden hiç hoşlanmadım. Kendimi apaçık... kirlenmiş hissettim.\r\n\r\nNeyse, yolculuğumuz sonuna yaklaşıyor. Kuzeyde Highgate ve ölmüş sevgili Canavarım'dan Dark Ember'ı çıkarma çabalarımızın sonu yatıyor.\r\n\r\nHem de hiç vakit kaybetmeden. Kitava'nın gücü her saat artıyor ve o ile diğer tanrılar bu diyarda ne kadar kalırsa insanlığın hayatta kalma şansı o kadar azalıyor."
+    },
+    {
+      "id": "SinOnSolaris",
+      "topic": "On Solaris",
+      "en": "If we are to see the dawn of a new era for humankind, the sun must be taught to behave herself.\r\n\r\nUpon that mighty span between Sarn's left hand and its right, Solaris burns to consume every single moment of existence. Sparing no thought for life and its needs, she would see the world parched barren before she yields to reason.\r\n\r\nThe sun must be allowed to set so that it may rise again as a blessing, not a curse.",
+      "tr": "İnsanlık için yeni bir çağın şafağını göreceksek güneşe terbiye öğretilmeli.\r\n\r\nSarn'ın sol eli ile sağ eli arasındaki o muazzam açıklıkta Solaris, varoluşun her anını yutmak için yanıyor. Yaşamı ve ihtiyaçlarını hiç düşünmeden, akla boyun eğmeden önce dünyayı kupkuru çorak bırakacak.\r\n\r\nGüneşin batmasına izin verilmeli ki bir lanet olarak değil, bir lütuf olarak yeniden doğabilsin."
+    },
+    {
+      "id": "SinOnSolarisOrigin",
+      "topic": "On Solaris Origin",
+      "en": "Self-loving Solaris. All the light in the world, yet blinded by her own pride.\r\n\r\nNot once did she pause to question the truth of her sister's betrayal. Instead, she gloated over her sister's transgressions, proclaiming herself greater and more honourable than Lunaris could ever be.\r\n\r\nI suppose one shouldn't be surprised when a sun deity takes the higher ground.",
+      "tr": "Kendine âşık Solaris. Dünyadaki bütün ışık onda, ama kendi kibriyle kör.\r\n\r\nKız kardeşinin ihanetinin doğruluğunu bir an bile sorgulamadı. Bunun yerine kız kardeşinin suçlarıyla övündü, kendini Lunaris'ten daha yüce ve daha onurlu ilan etti.\r\n\r\nBir güneş tanrıçası yüksek yere kurulunca şaşırmamak gerek sanırım."
+    },
+    {
+      "id": "SinOnLunaris",
+      "topic": "On Lunaris",
+      "en": "We approach the zenith of our divine hunt, upon the bridge that chokes the great, wet throat of Sarn.\r\n\r\nLunaris, in her cold fury, has forgotten that the warming sun of morning is as life-giving as the cooling damp of evening.\r\n\r\nThe empire Lunaris dreams of shall be lit by moon and twinkling stars, and life itself shall wither away in the perpetual night.",
+      "tr": "İlahi avımızın doruğuna yaklaşıyoruz, Sarn'ın koca, ıslak boğazını sıkan köprünün üzerinde.\r\n\r\nLunaris soğuk öfkesiyle sabahın ısıtan güneşinin, akşamın serinleten nemi kadar can verici olduğunu unutmuş.\r\n\r\nLunaris'in düşlediği imparatorluk ay ve parıldayan yıldızlarla aydınlanacak, sonsuz gecede hayatın kendisi kuruyup gidecek."
+    },
+    {
+      "id": "SinOnLunarisOrigin",
+      "topic": "On Lunaris Origin",
+      "en": "One of two sisters who ruled the most populous and powerful of the ancient Azmerian tribes. Solaris, was thought to guide the sun across the sky with threads of shimmering gold, whilst Lunaris saw to the wax and wane of moon with a sickle of purest silver. \r\n\r\nIt was a peaceful partnership, until the trickster, Tangmazu, happened upon their domain. In turning sister against sister he saw to the massacre of thousands whilst concealing the source of their futile feud beyond all reckoning.\r\n\r\nFeel no pity for the moon. She is a cold and distant fool, far less radiant than she would suppose.",
+      "tr": "En kalabalık ve en güçlü kadim Azmeri kabilesini yöneten iki kız kardeşten biri. Solaris'in güneşi gökte parıldayan altın iplerle yönlendirdiğine, Lunaris'in de ayın büyüyüp küçülmesini en saf gümüşten bir orakla yönettiğine inanılırdı. \r\n\r\nAralarındaki ortaklık huzurluydu, ta ki düzenbaz Tangmazu onların diyarına rastlayana kadar. Kız kardeşi kız kardeşe düşürüp binlerce kişinin katliamına yol açarken boşuna kavganın kaynağını da akla sığmayacak biçimde gizledi.\r\n\r\nAya acıma. O soğuk ve uzak bir budala, sandığından çok daha az parlak."
+    },
+    {
+      "id": "SinSolarisLunarisReward",
+      "topic": "Solaris Lunaris Reward",
+      "en": "Sun and Moon return to their rightful places, leaving our path now clear. Highgate lies ahead, Beast Slayer, and a debt that is long overdue. \r\n\r\nOn this road, there are the goddesses of Maraketh to be reckoned with, and they will not take kindly to our endeavour. Regardless, I must enter the corpse of my beloved Beast and wrest our sliver of hope from the life you so blindly took. \r\n\r\nThere is no prophecy nor portent, no epic nor allegory that can promise your survival in this great journey of ours. For despite your trappings, you remain most certainly, irrevocably, mortal.",
+      "tr": "Güneş ve Ay hak ettikleri yerlere döndü, yolumuz artık açık. Önümüzde Highgate var, Canavar Katili, ve çoktan gecikmiş bir borç. \r\n\r\nBu yolda Maraketh'in tanrıçalarıyla da hesaplaşmak gerekecek; girişimimizi hoş karşılamayacaklar. Ne olursa olsun, sevgili Canavarım'ın cesedine girip senin körü körüne aldığın hayattan umut kıymığımızı koparmalıyım. \r\n\r\nBu büyük yolculuğumuzda hayatta kalacağını vaat eden ne bir kehanet, ne bir alamet, ne bir destan, ne de bir alegori var. Çünkü tüm süslerine rağmen sen hâlâ, kesinlikle ve geri dönülmez biçimde, ölümlüsün."
+    },
+    {
+      "id": "SinYugulQuest",
+      "topic": "Yugul Quest",
+      "en": "In Izaro's grotesque little garden, you'll find an old friend of mine.\r\n\r\nThe yawning maw that is Yugul... but a self-portrait of what that pathetic creature has come to believe about the nature of fear. Those who look upon him see their own fears reflected in his horrifying visage.",
+      "tr": "Izaro'nun o korkunç küçük bahçesinde eski bir dostumu bulacaksın.\r\n\r\nYugul'un o esneyen ağzı... bu zavallı yaratığın korkunun doğası hakkında inandığı şeyin bir otoportresinden ibaret. Ona bakanlar kendi korkularını onun dehşet verici yüzünde görür."
+    },
+    {
+      "id": "SinOnYugulOrigin",
+      "topic": "On Yugul Origin",
+      "en": "Vaal scholars seemed compelled to answer all manner of strange and troubling questions. Yugul was one such scholar. Whilst plumbing the depths of humanity, he came to believe that there was no truer expression of humanity than pure terror.\r\n\r\nHe would induce terror in children and then capture their reactions within eldritch mirrors, devices of his own creation that could petrify fear for extended study.\r\n\r\nThrough his gallery of reflected terror, Yugul came to understand human nature so well that he was able to manipulate his way into the Vaal halls of leadership, and eventually grew so feared and renowned that he ascended into godhood.",
+      "tr": "Vaal bilginleri her türlü tuhaf ve rahatsız edici soruya cevap bulmaya mecbur görünürdü. Yugul da böyle bir bilgindi. İnsanlığın derinliklerini yoklarken insanlığın en gerçek ifadesinin saf dehşet olduğuna inandı.\r\n\r\nÇocuklarda dehşet uyandırır, sonra tepkilerini kendi icat ettiği ürkütücü aynalarda, korkuyu uzun süreli inceleme için taşlaştırabilen aygıtlarda yakalardı.\r\n\r\nYansıyan dehşet galerisi sayesinde insan doğasını o kadar iyi kavradı ki manipülasyonla Vaal'ın yönetim salonlarına sızdı ve sonunda o denli korkulan ve ünlenen biri olup tanrılığa yükseldi."
+    },
+    {
+      "id": "SinYugulReward",
+      "topic": "Yugul Reward",
+      "en": "Yugul was a cautionary tale. The only way to truly understand fear is to become it.",
+      "tr": "Yugul bir ibret hikâyesiydi. Korkuyu gerçekten anlamanın tek yolu onun olmaktır."
+    },
+    {
+      "id": "SinFinisher1_SolarisLunaris",
+      "topic": "Finisher 1 Solaris Lunaris",
+      "en": "Solaris! Lunaris!",
+      "tr": "Solaris! Lunaris!"
+    },
+    {
+      "id": "SinFinisher2_SolarisLunaris",
+      "topic": "Finisher 2 Solaris Lunaris",
+      "en": "Eclipse cold pride, flaming rage, and pass beyond this human age.",
+      "tr": "Soğuk gururu, alevli öfkeyi karartın; bu insan çağının ötesine geçin."
+    },
+    {
+      "id": "SinFinisher1_Yugul",
+      "topic": "Finisher 1 Yugul",
+      "en": "Yugul!",
+      "tr": "Yugul!"
+    },
+    {
+      "id": "SinFinisher2_Yugul",
+      "topic": "Finisher 2 Yugul",
+      "en": "In death the mirrors are thus shattered.",
+      "tr": "Ölümde aynalar böylece paramparça olur."
+    }
+  ]
+}

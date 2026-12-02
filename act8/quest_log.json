@@ -1,0 +1,530 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Quest Complete - You have completed the Eternal Labyrinth.",
+      "tr": "Görev Tamamlandı - Eternal Labyrinth'i tamamladın."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Quest Complete - You have completed the Merciless Labyrinth. But could there be yet more secrets to unlock?",
+      "tr": "Görev Tamamlandı - Merciless Labyrinth'i tamamladın. Ama açılacak daha fazla sır olabilir mi?"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Merciless Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Merciless Labyrinth'e girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Cruel Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Cruel Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Cruel Labyrinth.",
+      "tr": "Zalim Labirent'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Merciless Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Merciless Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Merciless Labyrinth.",
+      "tr": "Merciless Labyrinth'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Quest Complete - You have killed Doedre and Sin has harvested her soul. Hargan has rewarded you.",
+      "tr": "Görev Tamamlandı - Doedre'yi öldürdün ve Sin ruhunu hasat etti. Hargan seni ödüllendirdi."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Quest Complete - You have killed Doedre and Sin has harvested her soul. Talk to Hargan in town for a reward.",
+      "tr": "Görev Tamamlandı - Doedre'yi öldürdün ve Sin ruhunu hasat etti. Ödülün için kasabada Hargan ile konuş."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "You have killed Doedre and Sin has harvested her soul. Talk to Hargan in town for a reward.",
+      "tr": "Doedre'yi öldürdün ve Sin ruhunu hasat etti. Ödülün için kasabada Hargan ile konuş."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Talk to Hargan for your reward",
+      "tr": "Ödülün için Hargan ile konuş"
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Sin wants you to kill Doedre, so he can harvest her soul. She is in the Sewers next to town. Kill her.",
+      "tr": "Sin, ruhunu hasat edebilmek için Doedre'yi öldürmeni istiyor. Doedre kasabanın yanındaki Sewers'ta. Onu öldür."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Kill Doedre",
+      "tr": "Doedre'yi öldür"
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Sin wants you to kill Doedre, so he can harvest her soul. Find her in the Sewers next to town and kill her.",
+      "tr": "Sin, ruhunu hasat edebilmek için Doedre'yi öldürmeni istiyor. Onu kasabanın yanındaki Sewers'ta bul ve öldür."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Kill Doedre in the Sewers",
+      "tr": "Sewers'ta Doedre'yi öldür"
+    },
+    {
+      "context": "Essence of the Hag (map pin)",
+      "en": "Travel to the Sewers\nKill Doedre",
+      "tr": "Sewers'a git\nDoedre'yi öldür"
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Sin wants you to kill Doedre, so he can harvest her soul. Find someone in town who knows where she is.",
+      "tr": "Sin, ruhunu hasat edebilmek için Doedre'yi öldürmeni istiyor. Kasabada nerede olduğunu bilen birini bul."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Find and kill Doedre",
+      "tr": "Doedre'yi bul ve öldür"
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Find Sin at the Sarn Encampment and talk to him about Doedre Darktongue.",
+      "tr": "Sarn Encampment'ta Sin'i bul ve Kara Dilli Doedre hakkında konuş."
+    },
+    {
+      "context": "Essence of the Hag",
+      "en": "Meet Sin at the Sarn Encampment",
+      "tr": "Sarn Encampment'ta Sin ile buluş"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Quest Complete - You have killed Lunaris and gained access to Act 9.",
+      "tr": "Görev Tamamlandı - Lunaris'i öldürdün ve Act 9'a geçiş hakkı kazandın."
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "The exit to Act 9 is now open",
+      "tr": "Act 9'un çıkışı artık açık"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "You have used the Moon Orb to summon Lunaris. Kill her.",
+      "tr": "Moon Orb'u kullanarak Lunaris'i çağırdın. Onu öldür."
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Kill Solaris and Lunaris",
+      "tr": "Solaris'i ve Lunaris'i öldür"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Take the Moon Orb to the Harbour Bridge and summon Lunaris.",
+      "tr": "Moon Orb'u Harbour Bridge'e götür ve Lunaris'i çağır."
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Take the Sun and Moon Orbs to the Harbour Bridge",
+      "tr": "Sun Orb'u ve Moon Orb'u Harbour Bridge'e götür"
+    },
+    {
+      "context": "Lunar Eclipse (map pin)",
+      "en": "Take the Moon Orb to the Harbour Bridge",
+      "tr": "Moon Orb'u Harbour Bridge'e götür"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "You also need to find the Sun Orb in order to summon Lunaris.",
+      "tr": "Lunaris'i çağırmak için Sun Orb'u da bulman gerekiyor."
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Find the Sun Orb",
+      "tr": "Sun Orb'u bul"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "You have killed Dusk. Take the Moon Orb.",
+      "tr": "Dusk'ı öldürdün. Moon Orb'u al."
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Take the Moon Orb",
+      "tr": "Moon Orb'u al"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Kill Dusk, who is guarding the Moon Orb.",
+      "tr": "Moon Orb'u koruyan Dusk'ı öldür."
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Kill Dusk",
+      "tr": "Dusk'ı öldür"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Search the Lunaris Temple for the Moon Orb and use it to summon Lunaris herself.",
+      "tr": "Lunaris Temple'da Moon Orb'u ara ve onunla Lunaris'in kendisini çağır."
+    },
+    {
+      "context": "Lunar Eclipse (map pin)",
+      "en": "Find the Moon Orb",
+      "tr": "Moon Orb'u bul"
+    },
+    {
+      "context": "Lunar Eclipse (map pin)",
+      "en": "Travel to the Lunaris Temple\nFind the Moon Orb",
+      "tr": "Lunaris Temple'a git\nMoon Orb'u bul"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "You have found a way through the Sewers. Talk to Maramoa about the location of the Moon Orb.",
+      "tr": "Sewers'tan geçmenin bir yolunu buldun. Moon Orb'un yeri hakkında Maramoa ile konuş."
+    },
+    {
+      "context": "Lunar Eclipse (map pin)",
+      "en": "Talk to Maramoa",
+      "tr": "Maramoa ile konuş"
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Find a way through the Sewers so you can search for the Moon Orb.",
+      "tr": "Moon Orb'u aramaya çıkabilmek için Sewers'tan geçmenin bir yolunu bul."
+    },
+    {
+      "context": "Lunar Eclipse",
+      "en": "Find a way through the Sewers",
+      "tr": "Sewers'tan geçmenin bir yolunu bul"
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "Quest Complete - You have killed Solaris.",
+      "tr": "Görev Tamamlandı - Solaris'i öldürdün."
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "You have used the Sun Orb to summon Solaris. Kill her.",
+      "tr": "Sun Orb'u kullanarak Solaris'i çağırdın. Onu öldür."
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "Take the Sun Orb to the Harbour Bridge and summon Solaris.",
+      "tr": "Sun Orb'u Harbour Bridge'e götür ve Solaris'i çağır."
+    },
+    {
+      "context": "Solar Eclipse (map pin)",
+      "en": "Take the Sun Orb to the Harbour Bridge",
+      "tr": "Sun Orb'u Harbour Bridge'e götür"
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "You also need to find the Moon Orb in order to summon Solaris.",
+      "tr": "Solaris'i çağırmak için Moon Orb'u da bulman gerekiyor."
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "You have killed Dawn. Take the Sun Orb.",
+      "tr": "Dawn'ı öldürdün. Sun Orb'u al."
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "Take the Sun Orb",
+      "tr": "Sun Orb'u al"
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "Kill Dawn, who is guarding the Sun Orb.",
+      "tr": "Sun Orb'u koruyan Dawn'ı öldür."
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "Kill Dawn",
+      "tr": "Dawn'ı öldür"
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "Search the Solaris Temple for the Sun Orb and use it to summon Solaris herself.",
+      "tr": "Solaris Temple'da Sun Orb'u ara ve onunla Solaris'in kendisini çağır."
+    },
+    {
+      "context": "Solar Eclipse (map pin)",
+      "en": "Travel to the Solaris Temple\nFind the Sun Orb",
+      "tr": "Solaris Temple'a git\nSun Orb'u bul"
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "You have found a way through the Sewers. Talk to Maramoa about the location of the Sun Orb.",
+      "tr": "Sewers'tan geçmenin bir yolunu buldun. Sun Orb'un yeri hakkında Maramoa ile konuş."
+    },
+    {
+      "context": "Solar Eclipse",
+      "en": "Find a way through the Sewers so you can search for the Sun Orb.",
+      "tr": "Sun Orb'u aramaya çıkabilmek için Sewers'tan geçmenin bir yolunu bul."
+    },
+    {
+      "context": "Reflection of Terror",
+      "en": "Quest Complete - You have killed Yugul, Reflection of Terror. Hargan has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Dehşetin Yansıması Yugul'u öldürdün. Hargan seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Reflection of Terror",
+      "en": "Quest Complete - You have killed Yugul, Reflection of Terror. Hargan has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Dehşetin Yansıması Yugul'u öldürdün. Hargan seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Reflection of Terror",
+      "en": "You have killed Yugul, Reflection of Terror. Talk to Hargan for a reward.",
+      "tr": "Dehşetin Yansıması Yugul'u öldürdün. Ödülün için Hargan ile konuş."
+    },
+    {
+      "context": "Reflection of Terror",
+      "en": "Sin wants you to kill Yugul, Reflection of Terror, who can be found in the High Gardens.",
+      "tr": "Sin, High Gardens'ta bulunan Dehşetin Yansıması Yugul'u öldürmeni istiyor."
+    },
+    {
+      "context": "Reflection of Terror",
+      "en": "Kill Yugul",
+      "tr": "Yugul'u öldür"
+    },
+    {
+      "context": "Reflection of Terror (map pin)",
+      "en": "Travel to the High Gardens\nKill Yugul",
+      "tr": "High Gardens'a git\nYugul'u öldür"
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "Quest Complete - You have delivered the Wings of Vastiri to Hargan. He has rewarded you.",
+      "tr": "Görev Tamamlandı - Wings of Vastiri'yi Hargan'a teslim ettin. Seni ödüllendirdi."
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "Quest Complete - You have delivered the Wings of Vastiri to Hargan. Talk to him for a reward.",
+      "tr": "Görev Tamamlandı - Wings of Vastiri'yi Hargan'a teslim ettin. Ödülün için onunla konuş."
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "Deliver the Wings of Vastiri to Hargan in town for a reward.",
+      "tr": "Ödülün için Wings of Vastiri'yi kasabadaki Hargan'a teslim et."
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "Deliver the Wings of Vastiri to Hargan",
+      "tr": "Wings of Vastiri'yi Hargan'a teslim et"
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "You have killed Hector Titucius. Take the Wings of Vastiri and deliver them to Hargan.",
+      "tr": "Hector Titucius'u öldürdün. Wings of Vastiri'yi al ve Hargan'a götür."
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "Take the Wings of Vastiri",
+      "tr": "Wings of Vastiri'yi al"
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "You have found Hector Titucius in the Bath House. Kill him and take the Wings of Vastiri.",
+      "tr": "Hector Titucius'u Bath House'ta buldun. Onu öldür ve Wings of Vastiri'yi al."
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "Kill Hector Titucius",
+      "tr": "Hector Titucius'u öldür"
+    },
+    {
+      "context": "The Wings of Vastiri",
+      "en": "Hargan has asked you to retrieve the Wings of Vastiri from the Undying Hector Titucius in the Bath House.",
+      "tr": "Hargan, Wings of Vastiri'yi Bath House'taki Ölümsüz Hector Titucius'tan geri almanı istedi."
+    },
+    {
+      "context": "The Wings of Vastiri (map pin)",
+      "en": "Find the Wings of Vastiri",
+      "tr": "Wings of Vastiri'yi bul"
+    },
+    {
+      "context": "The Wings of Vastiri (map pin)",
+      "en": "Travel to the Bath House\nFind the Wings of Vastiri",
+      "tr": "Bath House'a git\nWings of Vastiri'yi bul"
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Quest Complete - You have killed Tolman. Clarissa has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Tolman'ı öldürdün. Clarissa seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Quest Complete - You have killed Tolman. Clarissa has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Tolman'ı öldürdün. Clarissa seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Love is Dead",
+      "en": "You have killed Tolman. Talk to Clarissa in town for a reward.",
+      "tr": "Tolman'ı öldürdün. Ödülün için kasabada Clarissa ile konuş."
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Talk to Clarissa in town",
+      "tr": "Kasabada Clarissa ile konuş"
+    },
+    {
+      "context": "Love is Dead (map pin)",
+      "en": "Talk to Clarissa in town for your reward",
+      "tr": "Ödülün için kasabada Clarissa ile konuş"
+    },
+    {
+      "context": "Love is Dead",
+      "en": "You have killed Tolman. Talk to Clarissa.",
+      "tr": "Tolman'ı öldürdün. Clarissa ile konuş."
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Talk to Clarissa",
+      "tr": "Clarissa ile konuş"
+    },
+    {
+      "context": "Love is Dead",
+      "en": "The Ankh of Eternity has empowered Tolman, who is still a zombie, and he is attacking you. Kill him.",
+      "tr": "Hâlâ zombi olan Tolman'ı Ankh of Eternity güçlendirdi ve sana saldırıyor. Onu öldür."
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Kill Tolman",
+      "tr": "Tolman'ı öldür"
+    },
+    {
+      "context": "Love is Dead",
+      "en": "The Ankh of Eternity is summoning Zombies near Clarissa. Kill them.",
+      "tr": "Ankh of Eternity, Clarissa'nın yakınında Zombiler çağırıyor. Onları öldür."
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Defeat the Zombies",
+      "tr": "Zombileri alt et"
+    },
+    {
+      "context": "Love is Dead",
+      "en": "You have found the Ankh of Eternity. Search the Quay for Clarissa and give it to her so she can revive Tolman.",
+      "tr": "Ankh of Eternity'yi buldun. Quay'de Clarissa'yı bul ve Tolman'ı diriltebilmesi için ona ver."
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Find Clarissa at the Quay",
+      "tr": "Quay'de Clarissa'yı bul"
+    },
+    {
+      "context": "Love is Dead (map pin)",
+      "en": "Find Clarissa at the Quay\nGive her the Ankh",
+      "tr": "Quay'de Clarissa'yı bul\nAnkh'ı ona ver"
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Search the Quay for the Ankh of Eternity and bring it to Clarissa so she can revive Tolman.",
+      "tr": "Quay'de Ankh of Eternity'yi ara ve Tolman'ı diriltebilmesi için Clarissa'ya götür."
+    },
+    {
+      "context": "Love is Dead (map pin)",
+      "en": "Find the Ankh of Eternity",
+      "tr": "Ankh of Eternity'yi bul"
+    },
+    {
+      "context": "Love is Dead",
+      "en": "Clarissa has asked you to find the Ankh of Eternity at the Quay, then bring it to her there so she can revive Tolman.",
+      "tr": "Clarissa, Quay'deki Ankh of Eternity'yi bulmanı, sonra onu Tolman'ı diriltebilmesi için orada kendisine getirmeni istedi."
+    },
+    {
+      "context": "Love is Dead (map pin)",
+      "en": "Travel to the Quay\nFind the Ankh of Eternity",
+      "tr": "Quay'e git\nAnkh of Eternity'yi bul"
+    },
+    {
+      "context": "The Gemling Legion",
+      "en": "Quest Complete - You have killed the Gemling Legionnaires. Maramoa has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Gemling lejyonerlerini öldürdün. Maramoa seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Gemling Legion",
+      "en": "Quest Complete - You have killed the Gemling Legionnaires. Maramoa has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Gemling lejyonerlerini öldürdün. Maramoa seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "The Gemling Legion",
+      "en": "You have killed the Gemling Legionnaires. Talk to Maramoa in town for a reward.",
+      "tr": "Gemling lejyonerlerini öldürdün. Ödülün için kasabada Maramoa ile konuş."
+    },
+    {
+      "context": "The Gemling Legion",
+      "en": "Talk to Maramoa for your reward",
+      "tr": "Ödülün için Maramoa ile konuş"
+    },
+    {
+      "context": "The Gemling Legion",
+      "en": "You have found the Gemling Legionnaires at the Grain Gate. Kill them.",
+      "tr": "Gemling lejyonerlerini Grain Gate'te buldun. Onları öldür."
+    },
+    {
+      "context": "The Gemling Legion",
+      "en": "Kill the Gemling Legionnaires",
+      "tr": "Gemling lejyonerlerini öldür"
+    },
+    {
+      "context": "The Gemling Legion",
+      "en": "Maramoa has asked you to kill the Gemling Legionnaires at the Grain Gate.",
+      "tr": "Maramoa, Grain Gate'teki Gemling lejyonerlerini öldürmeni istedi."
+    },
+    {
+      "context": "The Gemling Legion (map pin)",
+      "en": "Travel to the Grain Gate\nKill the Gemling Legionnaires",
+      "tr": "Grain Gate'e git\nGemling lejyonerlerini öldür"
+    }
+  ]
+}

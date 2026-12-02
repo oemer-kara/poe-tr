@@ -1,0 +1,102 @@
+{
+  "npc": "Hargan",
+  "act": 8,
+  "dialogues": [
+    {
+      "id": "HarganGreetingsA8",
+      "topic": "Greetings A8",
+      "en": "Good to see you're still soldiering on. With all these gods and past horrors wandering around Sarn, I don't assume anyone's alive and kicking these days.",
+      "tr": "Hâlâ ayakta olduğunu görmek güzel. Sarn'da dolaşan bunca tanrı ve eski kâbusla birlikte kimsenin sağ salim durduğunu varsaymıyorum artık."
+    },
+    {
+      "id": "HarganOnClarissaTolmanZombie",
+      "topic": "On Clarissa Tolman Zombie",
+      "en": "Quite the pretty pair, aren't they? Yes, pretty bloody disturbing.\r\n\r\nThat girl was once the sweetest lass I could name. Nowadays she's barking as batshite over that living corpse of hers. All it'd take is a quick, hard bash with a rock and Tolman would no longer be a problem. Tempting, don't you think?",
+      "tr": "Güzel çift, değil mi? Evet, kahrolası derecede tekinsiz.\r\n\r\nO kız bir zamanlar tanıdığım en tatlı kızdı. Şimdi o yürüyen cesedin başında zırdeli gibi havlıyor. Bir taşla hızlıca, sertçe bir vuruş yetecek, Tolman da artık dert olmaz. Cazip, değil mi sence?"
+    },
+    {
+      "id": "HarganDoedreQuest",
+      "topic": "Doedre Quest",
+      "en": "If Sarn wasn't mad enough, now we've got some whip-tongued hag cooking up a stinking curse in the sewers. Took her for my mother-in-law at first. But no, based on my meagre historical knowledge, I reckon we've a certain Doedre Darktongue to contend with.\r\n\r\nWhere in blazes she's hiding, I've no idea. So the only way we're going to catch this witch is by getting our hands, and possibly a lot more, well and truly dirty. By 'we', I mean 'you', of course. The sewers are no place for a simple businessman like me. \r\n\r\nDo us all a favour. Head into them sewers and track that old hag down. Get her to reveal herself and put her down. Hah... better your eyes than mine, eh?",
+      "tr": "Sarn yeterince delirmemiş gibi şimdi bir de lağımlarda kokuşmuş bir lanet pişiren kırbaç dilli bir cadaloz çıktı. Önce kaynanam sandım. Ama hayır, bildiğim kıt tarihe bakılırsa karşımızdaki Kara Dilli Doedre olmalı.\r\n\r\nAllah bilir nerede saklanıyor, benim fikrim yok. O cadıyı yakalamanın tek yolu elimizi, belki daha fazlasını da kirletmek. 'Biz' derken tabii 'sen' diyorum. Lağım benim gibi sade bir iş adamının yeri değil. \r\n\r\nHepimize bir iyilik yap. Şu lağımlara in, o koca cadalozun izini sür. Onu ortaya çıkar ve işini bitir. Hah... gözün benim gözümden iyidir, ha?"
+    },
+    {
+      "id": "HarganDoedreReward",
+      "topic": "Doedre Reward",
+      "en": "You'd suppose someone as crafty as Doedre would've kept her ugly head under wraps, soon as she saw you coming. I guess death robs us of many things, including our common sense. \r\n\r\nIn any case, thank you. The sewers can run clear now that there's no fetid witch clogging up the pipes.\r\n\r\nHere, have a little something to commemorate your fine clean-up job.",
+      "tr": "Doedre kadar kurnaz biri, seni görür görmez o çirkin kafasını saklar sanırdın. Galiba ölüm insandan çok şey alıyor, sağduyuyu da. \r\n\r\nNeyse, sağ ol. O kokuşmuş cadı boruları tıkamadığına göre lağımlar artık temiz akabilir.\r\n\r\nŞunu al, güzel temizlik işinin anısına küçük bir şey."
+    },
+    {
+      "id": "HarganOnHighGardens",
+      "topic": "On High Gardens",
+      "en": "If you're going to be in the antiquities business, it pays to take note of whatever history you can. High Gardens and the great Emperor Izaro, for instance. Have you heard of the Lord's Labyrinth? The High Gardens were designed by Izaro as a test run for his great work.\r\n\r\nHe turned his personal garden into a maze and filled it with all sorts of traps and nasty beasties. Convicted criminals were then given a choice. Death or the Garden. If they got through, an imperial pardon was theirs.\r\n\r\nWeren't no pardons on record as far as I could see. That's what happens when people have too much time and gold on their hands.",
+      "tr": "Antika işine girecekse insan, bildiği kadar tarihe kulak vermeli. Mesela High Gardens ve büyük İmparator Izaro. Lord'un Labirenti'ni duydun mu? High Gardens, Izaro'nun büyük eseri için denediği bir ön çalışmaydı.\r\n\r\nKendi bahçesini labirente çevirmiş, içini türlü tuzakla, pis yaratıkla doldurmuş. Mahkûm edilen suçlulara da bir seçenek sunulmuş: ölüm ya da Bahçe. Çıkabilenlere imparatorluk affı varmış.\r\n\r\nBen kayıtlarda tek bir af göremedim. Hem vakti hem altını bol insanlar böyle şeylere kalkışır işte."
+    },
+    {
+      "id": "HarganOnAnkh",
+      "topic": "On Ankh",
+      "en": "A word of caution. That ankh, it might have had some miraculous powers but I bet there's a nasty reason why Veruso hid the bloody thing away. I've tried to warn Clarissa, but her ears seem as dead as that boyfriend of hers.",
+      "tr": "Küçük bir uyarı. O ankh'ın mucizevi güçleri olabilir ama Veruso'nun o lanet şeyi saklamasının kötü bir sebebi olduğuna iddiaya girerim. Clarissa'yı uyarmaya çalıştım ama kulakları sevgilisi kadar ölmüş sanki."
+    },
+    {
+      "id": "HarganOnSolarisLunaris",
+      "topic": "On Solaris Lunaris",
+      "en": "Needing my eclectic expertise again, are we? Solaris and Lunaris got front and centre stage among them folks of the Eternal Empire. \r\n\r\nSolaris was thought to be the light of leadership, guiding and enlightening each emperor that sat the throne. In practice, most of them emperors turned out to be a bit dim, but then history and theology have never quite seen eye to eye.\r\n\r\nAs for Lunaris, a goddess of the moon and earth, the mother of dreams and inspiration. Doesn't sound like a bad lady until you consider that dreams harbour nightmares and that inspiration is just one notion shy of insanity.",
+      "tr": "Yine benim her yerden bilgime ihtiyacınız var, ha? Solaris ve Lunaris, Eternal Empire halkının gözünde en başta gelirdi. \r\n\r\nSolaris liderliğin ışığıydı, tahta oturan her imparatora yol gösterip onu aydınlatırdı sanılırdı. Gerçekte imparatorların çoğu biraz kıt çıktı ama tarihle tanrıbilim zaten hiç aynı fikirde olmadı.\r\n\r\nLunaris'e gelince, Ay'ın ve yerin tanrıçası, rüyaların ve ilhamın anası. Kulağa fena bir hanım gibi gelmiyor ama rüyaların kâbusları barındırdığını, ilhamın da delilikten bir fikir ötede durduğunu düşününce o kadar da değil."
+    },
+    {
+      "id": "HarganOnSolarisLunarisDead",
+      "topic": "On Solaris Lunaris Dead",
+      "en": "I'd thank the gods, but you seem to be taking them out at an alarming rate.\r\n\r\nNot that I'm complaining! In my experience, theocracy's never been great for entrepreneurs like me, unless you're in the holy relics business. It's too single-minded. Too orderly. Give me chaos any old day, for it is in chaos that opportunity is bred.\r\n\r\nSarn can get back to its usual state of mayhem and I can get back down to business. Everyone's a winner!",
+      "tr": "Tanrılara şükredecektim ama sen onları endişe verici bir hızla indiriyorsun.\r\n\r\nŞikâyet ettiğimden değil! Benim tecrübeme göre teokrasi benim gibi girişimcilere hiç iyi gelmedi, kutsal emanet işinde değilsen tabii. Fazla tek yönlü. Fazla düzenli. Bana her zaman kaos olsun, fırsat kaosta yetişir.\r\n\r\nSarn eski karmaşasına dönebilir, ben de işime. Herkes kazançlı!"
+    },
+    {
+      "id": "HarganOnSunMoonOrbs",
+      "topic": "On Sun Moon Orbs",
+      "en": "Powerful baubles them orbs are. As old as the Azmerians themselves, maybe even older. I've read all there is on them little beauties. The Sun Orb's said to contain all that has been, while its sister, the Moon Orb, holds all that will be. Past and future, packed up neat behind glass and thaumaturgy. Shudder to think what might happen if all that got out one day.",
+      "tr": "Güçlü şeyler o küreler. Azmerilerin kendisi kadar eski, belki daha da eski. O güzellerle ilgili okunacak ne varsa okudum. Sun Orb'un olmuş her şeyi, kardeşi Moon Orb'un da olacak her şeyi içinde tuttuğu söylenir. Geçmiş ve gelecek, cam ve thaumaturgy arkasında derli toplu paketlenmiş. Bunların bir gün dışarı çıkması hâlinde neler olacağını düşünmek bile ürpertiyor."
+    },
+    {
+      "id": "HarganOnGrigorGone",
+      "topic": "On Grigor Gone",
+      "en": "Grigor left without a single word to me, rude bugger, but I suspect his poetic soul has been drawn back home, to Ezomyr. A long journey, but a trek worth taking to find solace among one's own people. Of course, they'll get quite the shock when they see him. Let's hope familial love is as nearsighted as they say! \r\n\r\nThere're the fine tales Grigor will be able to tell them, of course. Come to think of it, now that Dominus has been knocked off his perch, there's nothing to stop the Ezomytes from learning a thing or two from Grigor's stories. They might even consider invading this jewel in Wraeclast's tarnished crown. I certainly hope they have just such an eye for opportunity... a man could make a tidy sum helping said invaders navigate Sarn and its many hazards.",
+      "tr": "Grigor bana tek kelime etmeden gitti, kaba herif. Ama şair ruhunun onu Ezomyr'e, memleketine çektiğinden şüpheleniyorum. Uzun yol ama insanın kendi halkı arasında teselli bulmak için çıkmaya değer. Tabii onu görünce şok geçirecekler. Umalım da aile sevgisi dedikleri kadar miyoptur! \r\n\r\nGrigor'un onlara anlatacak güzel hikâyeleri de var elbet. Düşününce, Dominus tahtından düştüğüne göre Ezomyrlilerin Grigor'un hikâyelerinden bir iki şey öğrenmesine engel yok. Hatta Wraeclast'ın lekelenmiş tacındaki bu mücevheri işgal etmeyi bile düşünebilirler. Umarım fırsatı kollama gözleri vardır... bu işgalcilere Sarn'ı ve sayısız tehlikesini aşmaları için yol göstermekle düzgün bir meblağ kazanılır."
+    },
+    {
+      "id": "HarganOnTitucius",
+      "topic": "On Titucius",
+      "en": "What little humanity General Titucius was born with, he traded in for strength. Went as far as to have Malachai replace his joints with virtue gems... mad bastard. Afterwards, Emperor Chitus charged Titucius with subduing the Maraketh, a job he took a little too much pleasure in, if you ask me.",
+      "tr": "General Titucius doğuştan gelen azıcık insanlığını da güç karşılığında takas etti. Malachai'ye eklemlerini erdem taşlarıyla değiştirtecek kadar ileri gitti... deli herif. Sonra İmparator Chitus, Titucius'a Marakethleri bastırma görevini verdi. Bana sorarsan işi biraz fazla zevkle yaptı."
+    },
+    {
+      "id": "HarganYugulQuest",
+      "topic": "Yugul Quest",
+      "en": "I heard tell of an ancient Vaal scholar who bore the name 'Yugul'. He'd conduct these grisly experiments in pursuit of some piece of nasty wisdom tucked into the nether regions of human terror. Practiced on young kiddies no less, scaring the living shite out of Vaal toddlers and then nabbing their fear within a hall of thaumaturgical mirrors.\r\n\r\nCould be the whole story's a crock, and here's where it gets even hazier. Seems old Yugul found something in that fear, enough to scare a whole swag of Vaal into worshipping him.\r\n\r\nHonestly, some people will worship anything for a bit of spiritual peace of mind.",
+      "tr": "'Yugul' adında kadim bir Vaal bilgini olduğunu duydum. İnsan korkusunun karanlık köşelerinde gizli bir pis bilgeliğin peşinde iğrenç deneyler yaparmış. Hem de küçük çocuklar üzerinde, Vaal çocuklarının ödünü patlatıp korkularını thaumaturgy aynalarından oluşan bir salonda yakalarmış.\r\n\r\nHikâyenin hepsi palavra olabilir, işin daha da bulanık kısmı şurada: Yugul o korkuda bir şey bulmuş olmalı, bir sürü Vaal'ı ona tapacak kadar korkutmaya yetecek bir şey.\r\n\r\nAçıkçası bazı insanlar azıcık ruh huzuru için her şeye tapar."
+    },
+    {
+      "id": "HarganYugulReward",
+      "topic": "Yugul Reward",
+      "en": "So it was that bloody scholar after all, was it? Sick bastard. Well, he's gone now, and I hope you made sure he suffered like those poor kids he tormented. I'd've toasted him nice and slow like a spitted pig, see how he'd like them apples stuffed in his mouth. \r\n\r\nHere, have something for keeping us safe from the divine undesirables in this world.",
+      "tr": "Demek o lanet bilgindi, ha? Hastalıklı herif. Neyse, gitti artık. Umarım eziyet ettiği zavallı çocuklar kadar acı çekmesini sağlamışsındır. Ben olsam onu şişteki domuz gibi yavaş yavaş kızartırdım, ağzındaki elmanın tadını görsün. \r\n\r\nAl, bu dünyadaki ilahi pisliklerden bizi korumanın karşılığı olarak bir şey."
+    },
+    {
+      "id": "HarganTituciusQuest",
+      "topic": "Titucius Quest",
+      "en": "Tell me something. Any chance you might be willing to join forces and turn a healthy profit with old Hargan? You ever heard of the Wings of Vastiri? Not just another damned artefact. This one was the highest symbol of office for the Maraketh, held by the \"Sekhema of Sekhemas\". History books say the Wings were last worn by Sekhema Asenath, the Golden Sekhema... the one who went and got herself murdered by Hector Titucius.\r\n \r\nThe only problem is that Titucius himself is up and guarding his pretties once more. Still, if you can recover those Wing of Vastiri then I'm confident I can sell them back to the Maraketh for a fair sum. They're a cultural icon after all, dripping with sentimental value.\r\n \r\nWhat do ya say?",
+      "tr": "Söylesene. Yaşlı Hargan'la güçlerini birleştirip hatrı sayılır bir kâr etmeye ne dersin? Wings of Vastiri'yi duydun mu? Sıradan, lanet bir eser değil. Maraketh'in \"Sekhemaların Sekhema'sı\"nın taşıdığı en yüce makam sembolü. Tarih kitapları Wings'in en son Altın Sekhema Asenath'ın taktığını söylüyor... Hector Titucius'un öldürdüğü kadın.\r\n \r\nTek sorun şu ki Titucius şimdi yine o güzelliklerinin başında nöbet tutuyor. Yine de Wings of Vastiri'yi getirebilirsen onları Maraketh'e makul bir fiyata geri satabileceğime eminim. Sonuçta bir kültür simgesi, duygusal değerinden damlıyor.\r\n \r\nNe dersin?"
+    },
+    {
+      "id": "HarganTituciusReward",
+      "topic": "Titucius Reward",
+      "en": "You found them! No easy feat, I'll bet. How's old Hector these days? Not so good after you crossed paths with him, am I right? I'll polish these wings up and get them back to their owners just as soon as my Maraketh friend can get her folks to pay the ransom... ahem, price, I mean. \r\n\r\nIn the meantime, take a little something from my stock as payment.",
+      "tr": "Buldun demek! Kolay iş değildir, bahse girerim. Yaşlı Hector nasıl bugünlerde? Seninle karşılaştıktan sonra pek iyi değildir, değil mi? Bu kanatları parlatıp sahiplerine geri götüreceğim, Maraketh'ten arkadaşım halkına fidyeyi... ehm, bedeli ödettirir ödettirmez. \r\n\r\nBu arada, ödeme olarak stoğumdan küçük bir şey al."
+    },
+    {
+      "id": "HarganOnWingsOfVastiri",
+      "topic": "On Wings Of Vastiri",
+      "en": "Well, they're forged from solid gold, I can tell you that much. But I suppose that's not really what you're asking about. \r\n\r\nThe wings are a treasured piece of the Maraketh heritage. Back when the tribes quit their squabblings and joined hands to battle the Eternal Empire, the wings were seen as a symbol of their unity. The Golden Sekhema wore them as she led the whole bloody Maraketh horde against Sarn. She was the single greatest hope for the Maraketh, was that Asenath. \r\n\r\nHector Titucius crushed both their hopes and their precious sekhema.",
+      "tr": "Katı altından dövülmüşler, bunu söyleyebilirim. Ama sen muhtemelen bunu sormuyorsun. \r\n\r\nKanatlar Maraketh mirasının baş tacı edilen bir parçası. Kabileler çekişmeyi bırakıp Eternal Empire'a karşı el ele verdiğinde kanatlar birliklerinin simgesi sayıldı. Altın Sekhema bütün Maraketh ordusunu Sarn'a karşı onlarla yönetti. Maraketh'in tek ve en büyük umuduydu o Asenath. \r\n\r\nHector Titucius onların hem umudunu hem de kıymetli sekhema'sını ezdi."
+    }
+  ]
+}

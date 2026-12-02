@@ -1,0 +1,66 @@
+{
+  "npc": "Clarissa",
+  "act": 8,
+  "dialogues": [
+    {
+      "id": "ClarissaGreetingsA8",
+      "topic": "Greetings A8",
+      "en": "Sarn is changing and so are we who live here.\r\n\r\nThere there, Tolman, don't you worry. I love you. I'll think of something.",
+      "tr": "Sarn değişiyor, burada yaşayan bizler de.\r\n\r\nTamam, tamam Tolman, merak etme. Seni seviyorum. Bir çaresini bulacağım."
+    },
+    {
+      "id": "ClarissaAnkhQuestTown",
+      "topic": "Ankh Quest Town",
+      "en": "Exile... you've helped me before. You can help me again, can't you? My hope waits for me to the east, tucked away in a shrine in the Quay.\r\n\r\nThe Ankh of Eternity. Veruso, Prima Imperialus, placed it there himself at the dawn of the Empire. If the legends are correct, the Ankh has powers over life and death... when paired with the correct Azmerian ritual.\r\n\r\nI've learned the ritual. All I need is the Ankh of Eternity and I know I can bring Tolman back... properly this time. \r\n \r\nWill you retrieve the artefact for us? I've tried but the creatures around the shrine... simply too dangerous.\r\n\r\nYes, yes, Tolman, I'm getting to that.\r\n\r\nI've already prepared a site for the ritual, out in the Quay. Please, meet us there with the Ankh so that I may yet breathe life into my dearest love.",
+      "tr": "Sürgün... daha önce de bana yardım etmiştin. Yine edebilirsin, değil mi? Umudum doğuda, Quay'deki bir tapınakta saklı.\r\n\r\nAnkh of Eternity. Prima Imperialus Veruso, İmparatorluğun doğuşunda onu oraya kendi eliyle koymuş. Efsaneler doğruysa Ankh'ın yaşam ve ölüm üzerinde gücü var... doğru Azmeri ritüeliyle birlikte kullanılırsa.\r\n\r\nRitüeli öğrendim. Tek eksiğim Ankh of Eternity ve Tolman'ı geri getirebileceğimi biliyorum... bu sefer doğru düzgün. \r\n \r\nBu eseri bizim için getirir misin? Ben denedim ama tapınağın çevresindeki yaratıklar... çok tehlikeli.\r\n\r\nEvet, evet Tolman, ona geliyorum.\r\n\r\nRitüel için Quay'de şimdiden bir yer hazırladım. Lütfen Ankh'la bizimle orada buluş, sevgilimin içine bir kez daha can üfleyebileyim."
+    },
+    {
+      "id": "ClarissaAnkhQuestQuay",
+      "topic": "Ankh Quest Quay",
+      "en": "Exile... you've helped me before. You can help me again, can't you?\r\n\r\nThe Ankh of Eternity. If the legends are correct, the Ankh has powers over life and death... when paired with the correct Azmerian ritual.\r\n\r\nI've learned the ritual. All I need is the Ankh of Eternity and I know I can bring Tolman back.\r\n\r\nWill you retrieve the artefact for us?",
+      "tr": "Sürgün... daha önce de bana yardım etmiştin. Yine edebilirsin, değil mi?\r\n\r\nAnkh of Eternity. Efsaneler doğruysa Ankh'ın yaşam ve ölüm üzerinde gücü var... doğru Azmeri ritüeliyle birlikte kullanılırsa.\r\n\r\nRitüeli öğrendim. Tek eksiğim Ankh of Eternity ve Tolman'ı geri getirebileceğimi biliyorum.\r\n\r\nBu eseri bizim için getirir misin?"
+    },
+    {
+      "id": "ClarissaAnkhReward",
+      "topic": "Ankh Reward",
+      "en": "Poor Tolman... he was never really with me, was he. Just the shell of a man I loved. Wherever he is now, I hope he is at peace, and that he can forgive me for not being able to let go. \r\n\r\nHere, take something, for at least helping me. And thank you, for... for everything.",
+      "tr": "Zavallı Tolman... aslında hiç yanımda değildi, öyle değil mi? Sevdiğim adamın yalnızca kabuğuydu. Şimdi nerede olursa olsun, umarım huzurdadır ve onu bırakamadığım için beni bağışlayabilir. \r\n\r\nAl şunu, hiç değilse yardım ettiğin için. Ve teşekkür ederim... her şey için."
+    },
+    {
+      "id": "ClarissaOnTolmanZombie",
+      "topic": "On Tolman Zombie",
+      "en": "You told me Tolman was gone. You were wrong! I found him... \r\n\r\nNo, Tolman, I never gave up on you. \r\n\r\nHis soul remains, flickering deep down inside.\r\n\r\nOh, Tolman, I know you're in pain, but it'll be over soon. I promise.",
+      "tr": "Bana Tolman'ın gittiğini söylemiştin. Yanılmışsın! Onu buldum... \r\n\r\nHayır Tolman, ben senden asla vazgeçmedim. \r\n\r\nRuhu hâlâ orada, derinlerde titreyip duruyor.\r\n\r\nAh Tolman, acı çektiğini biliyorum ama yakında bitecek. Söz veriyorum."
+    },
+    {
+      "id": "ClarissaOnAnkh",
+      "topic": "On Ankh",
+      "en": "As I understand it, the Ankh of Eternity was somehow able to return the dead to the full bloom of life. There was nothing necromantic about it, rather it was a source of true resurrection.\r\n\r\nHow it came to exist, I honestly don't know. A couple of inscriptions I read treated the ankh as some sort of gift to Veruso from the Vaal. But surely the Vaal were long gone by Veruso's time... weren't they?\r\n\r\nNo matter. Despite the vagaries of the Ankh's origins, Veruso used the Ankh to return his young wife from the death bed to the wedding bed. The accounts are unanimous on that point.\r\n\r\nAs it was for Veruso's love, so shall it be for mine.",
+      "tr": "Anladığım kadarıyla Ankh of Eternity ölüleri bir şekilde yaşamın tüm canlılığına döndürebiliyordu. İçinde ölü çağırmaya dair bir şey yoktu; gerçek bir dirilişin kaynağıydı.\r\n\r\nNasıl ortaya çıktığını açıkçası bilmiyorum. Okuduğum birkaç yazıtta ankh, Vaal'ın Veruso'ya armağanı gibi anlatılıyor. Ama Veruso'nun zamanında Vaal'ın çoktan yok olmuş olması gerekmez miydi... değil mi?\r\n\r\nNeyse. Ankh'ın kökeni belirsiz olsa da Veruso onunla genç karısını ölüm döşeğinden alıp gelin yatağına geri döndürmüş. Anlatımların hepsi bu noktada hemfikir.\r\n\r\nVeruso'nun aşkı için nasıl olduysa, benimki için de öyle olacak."
+    },
+    {
+      "id": "ClarissaOnTolmanZombieDead",
+      "topic": "On Tolman Zombie Dead",
+      "en": "How could I have been so stupid? Veruso didn't hide the ankh out of shame. He hid it out of fear, out of... oh my, what did the ankh really do to his wife? Everything I saw, that I read... lies to cover the truth of what Chiara had really become.\r\n\r\nAlright, I'll destroy the ankh. We've come a long way since Veruso's day so I'm thinking I can manage where he so sorely failed. At least that's something I know I can do right. \r\n\r\nI'll meet you back at the encampment soon. For now I need to... look, I'll just see you there. I promise.",
+      "tr": "Nasıl bu kadar aptal olabildim? Veruso ankh'ı utandığı için saklamamış. Korktuğu için saklamış, çünkü... aman Tanrım, ankh karısına gerçekte ne yapmıştı? Gördüğüm, okuduğum her şey Chiara'nın gerçekte neye dönüştüğünü örtmek için uydurulmuş yalanmış.\r\n\r\nPeki, ankh'ı yok edeceğim. Veruso'nun zamanından bu yana epey yol aldık, onun korkunç şekilde başaramadığını ben becerebilirim sanırım. En azından bunu doğru yapabileceğimi biliyorum. \r\n\r\nYakında kampta görüşürüz. Şimdilik benim... bak, seninle orada buluşuruz. Söz veriyorum."
+    },
+    {
+      "id": "ClarissaReceiveAnkh",
+      "topic": "Receive Ankh",
+      "en": "Give it to me, quickly! Finally, Tolman, we can be together as before.\r\n\r\nAlright... let's begin.\r\n\r\nSuffering will besiege us and yet love will prevail.\r\nPain will imprison us and yet love will prevail.\r\nGrief will engulf us and yet love will prevail.\r\nDeath will surely take us and love... will...\r\n\r\nNo... this isn't right. This is... oh, Tolman, please... forgive me.\r\n\r\nExile! Look out!",
+      "tr": "Ver onu bana, çabuk! Sonunda Tolman, eskisi gibi birlikte olabileceğiz.\r\n\r\nPekâlâ... başlayalım.\r\n\r\nAcı bizi kuşatacak ama aşk galip gelecek.\r\nIstırap bizi hapsedecek ama aşk galip gelecek.\r\nYas bizi boğacak ama aşk galip gelecek.\r\nÖlüm elbet bizi alacak ve aşk... olacak...\r\n\r\nHayır... bu doğru değil. Bu... ah Tolman, lütfen... beni affet.\r\n\r\nSürgün! Dikkat et!"
+    },
+    {
+      "id": "ClarissaOnVeruso",
+      "topic": "On Veruso",
+      "en": "By all accounts, Tarcus Veruso was a ruthless despot, a man to rival even the likes of Dominus. Yet his heart of stone contained one precious seam, his love for his wife, Chiara.\r\n\r\nSo when the poor young woman died giving birth to Veruso's son, the grieving emperor threw aside his great convictions and placed his last hope in thaumaturgy, in the Ankh of Eternity.\r\n\r\nPerhaps it was shame that drove Tarcus to lock the ankh away, to steal such hopes from his descendants. It was he who had asked his people to turn their backs on the ancient arts, so what right had he to enjoy that which he forbade? Love gave him that right.",
+      "tr": "Herkesin anlattığına göre Tarcus Veruso acımasız bir despottu, Dominus'la bile yarışabilecek biri. Yine de taş kalbinin içinde tek bir kıymetli damar vardı: karısı Chiara'ya duyduğu aşk.\r\n\r\nBu yüzden zavallı genç kadın Veruso'nun oğlunu doğururken ölünce yas tutan imparator büyük inançlarını bir kenara atıp son umudunu thaumaturgy'ye, Ankh of Eternity'ye bağladı.\r\n\r\nBelki Tarcus'u ankh'ı kilit altına almaya, bu umudu torunlarından çalmaya iten şey utançtı. Halkından kadim sanatlara sırt çevirmesini isteyen oydu; yasakladığı şeyden kendisi nasıl yararlanabilirdi? Aşk ona bu hakkı verdi."
+    },
+    {
+      "id": "ClarissaOnGrigorGone",
+      "topic": "On Grigor Gone",
+      "en": "My heart aches for Grigor. I know the battle in which he is engaged. It's like my own, a fight to make sense of life in a land that deems life to be worthless. \r\n\r\nI don't know where he's gone, but I do know he's looking to find himself, his true self, as we all must do in our own time.",
+      "tr": "Kalbim Grigor için sızlıyor. Verdiği savaşı biliyorum. Benimkine benziyor: yaşamı değersiz sayan bir diyarda yaşama bir anlam bulma savaşı. \r\n\r\nNereye gittiğini bilmiyorum ama kendini, gerçek benliğini aradığını biliyorum. Hepimiz zamanı gelince bunu yapmak zorundayız."
+    }
+  ]
+}
