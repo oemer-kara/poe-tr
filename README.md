@@ -202,6 +202,13 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Grigor**: Piety'nin deneylerinden sağ çıkmış, acı dilli Ezomyte şairi. Kaba ama şiirsel konuşur.
   - **Dialla**: Yüzyıllardır yaşayan deli Gemling Kraliçesi. Kopuk, tekrarlı, tuhaf cümlelerle konuşur ("Hamamböceği-Değil").
   - **Siosa**: Tabloya hapsolmuş nazik Karui bilgini. Kibar, kitabi ve biraz telaşlı konuşur.
+  - **Oyun**: Maraketh Sekhema'sı. Ağırbaşlı, hüküm verir gibi konuşur; kısa ve kesin cümleler kurar.
+  - **Kira**: Sert, kuşkucu Maraketh savaşçısı. Soğuk ve resmî konuşur, yabancıya güvenmez.
+  - **Tasuni**: Kâbus'la bağ kurmuş Maraketh keşifçisi. Alaycı, bilmece gibi ve biraz tiyatral konuşur.
+  - **Petarus ve Vanja**: Sarn'dan kaçmış çift. Birbirine laf sokan, günlük dille şakalaşan iki ses.
+  - **Piety**: Zehirli zekâlı, kibirli eski Tapınakçı. İğneleyici, aristokrat bir dille konuşur.
+  - **Malachai**: Kendini tanrı sanan kâbus ustası. Gösterişli, kendinden emin ve tehditkâr konuşur.
+  - **Daresso**: Aşkına adanmış gururlu gladyatör. Büyük sözlü, dramatik konuşur.
 - Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
 - Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun

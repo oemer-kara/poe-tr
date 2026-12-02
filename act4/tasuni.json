@@ -1,0 +1,216 @@
+{
+  "npc": "Tasuni",
+  "act": 4,
+  "dialogues": [
+    {
+      "id": "TasuniGreeting1",
+      "topic": "Introduction",
+      "en": "I understand that you like to be called a 'shadow'. An interesting thing about shadows: they are strongest in the day and are utterly consumed by the night.\r\n\r\nThere won't be much daylight where you are going.",
+      "tr": "Anladığım kadarıyla sana 'gölge' denmesinden hoşlanıyorsun. Gölgelerle ilgili ilginç bir şey var: gündüz en güçlü hâllerindedirler, gece ise tamamen yutulurlar.\r\n\r\nGittiğin yerde pek gün ışığı olmayacak."
+    },
+    {
+      "id": "TasuniGreeting2",
+      "topic": "Introduction",
+      "en": "Your holy mantle is stained with the blood of the countless, Templar. A sacrifice worthy of a God... just not to the god you had in mind.",
+      "tr": "Kutsal cübben sayısız insanın kanıyla lekelenmiş, Templar. Bir Tanrı'ya layık bir kurban... sadece aklındaki tanrıya değil."
+    },
+    {
+      "id": "TasuniGreeting3",
+      "topic": "Introduction",
+      "en": "Your path is as forked the viper's tongue, Ranger. Are you the hunting animal or are you the thinking, feeling woman? Yes, you love the wilderness, but that does not make you wild.",
+      "tr": "Yolun engerek dili kadar çatallı, Ranger. Sen avcı bir hayvan mısın, yoksa düşünen, hisseden kadın mı? Evet, yabanı seviyorsun, ama bu seni yabani yapmaz."
+    },
+    {
+      "id": "TasuniGreeting4",
+      "topic": "Introduction",
+      "en": "I stare into the eyes of madness, Witch. I see a hunger for power that Nightmare would most generously satiate, should you choose to ask it.",
+      "tr": "Deliliğin gözlerine bakıyorum, Witch. Güce karşı bir açlık görüyorum; istemeyi seçersen Kâbus'un seve seve doyuracağı bir açlık."
+    },
+    {
+      "id": "TasuniGreeting5",
+      "topic": "Introduction",
+      "en": "You have bled and you have murdered, Duelist. Why? For your precious glory? And where are you now? At the end of a world on the brink of extinction. Glorious!",
+      "tr": "Kan döktün, cinayet işledin, Duelist. Neden? O kıymetli şanın için mi? Peki şimdi neredesin? Yok olmanın eşiğindeki bir dünyanın sonunda. Ne şanlı!"
+    },
+    {
+      "id": "TasuniGreeting6",
+      "topic": "Introduction",
+      "en": "Kaom's Way took him down into the darkest of nightmares. Have you asked your Ancestors if that's really where the Karui Way leads?",
+      "tr": "Kaom'un Yolu onu kâbusların en karanlığına indirdi. Atalarına, Karui Yolu'nun gerçekten oraya çıkıp çıkmadığını sordun mu?"
+    },
+    {
+      "id": "TasuniGreeting7",
+      "topic": "Introduction",
+      "en": "There are few who understand the enormity of Nightmare. That kind of mind, that you and I both possess, are as rare as rhoa's teeth. All the answers, Scion, are in that beautiful skull of yours.",
+      "tr": "Kâbus'un enginliğini anlayan pek az kişi var. Senin de benim de sahip olduğumuz bu tür bir zihin, rhoa dişi kadar nadirdir. Bütün cevaplar, Scion, o güzel kafatasının içinde."
+    },
+    {
+      "id": "TasuniIntroduction",
+      "topic": "Introduction",
+      "en": "I am Tasuni, he who peers into the gloom, who hears the black hearts that thunder within the mountain deep.\r\n\r\nIf you seek enlightenment, find a torch. If you seek to understand the Nightmare, I can help feel your way through the darkness.",
+      "tr": "Ben Tasuni'yim; karanlığın içine bakan, dağın derinliklerinde gümleyen kara kalpleri duyan.\r\n\r\nAydınlanmak istiyorsan bir meşale bul. Kâbus'u anlamak istiyorsan karanlıkta yolunu el yordamıyla bulmana yardım edebilirim."
+    },
+    {
+      "id": "TasuniOnOyun",
+      "topic": "Oyun",
+      "en": "The Maraketh are stranded in the sandstorm of reflection and regret. We look to our Sekhema to lead us out, yet the sandstorm is all she knows.\r\n\r\nShe needs me, her eyes and ears in the darkness, but she will never comprehend my gifts.",
+      "tr": "Marakethler tefekkür ve pişmanlık kum fırtınasında mahsur kaldı. Bizi çıkarması için Sekhema'mıza bakıyoruz, ama onun bildiği tek şey kum fırtınası.\r\n\r\nBana, karanlıktaki gözüne ve kulağına ihtiyacı var, ama yeteneklerimi asla kavrayamayacak."
+    },
+    {
+      "id": "TasuniOnDialla",
+      "topic": "Dialla",
+      "en": "Dialla has the <i>{form} of a woman, yet the substance is one part corruption and nine parts death.\r\n\r\nOne day soon, you will see how lifeless she truly is.",
+      "tr": "Dialla'nın <i>{biçimi} bir kadınınki, ama özü bir ölçü yozlaşma, dokuz ölçü ölüm.\r\n\r\nYakında bir gün ne kadar cansız olduğunu göreceksin."
+    },
+    {
+      "id": "TasuniOnWitheredDialla",
+      "topic": "Dialla",
+      "en": "When a boil is fat with infection, it glistens with the lustre of false youth. Lance that boil and it weeps its corruption away and shrivels to nothing.\r\n\r\nWhether by purpose or desire, you are the physician who has revealed Dialla's truest nature.",
+      "tr": "Bir çıban iltihapla şiştiğinde sahte bir gençliğin parıltısıyla parlar. O çıbanı deş, yozlaşmasını akıtsın ve büzüşüp hiçliğe dönsün.\r\n\r\nİster bir amaçla ister bir arzuyla olsun, Dialla'nın gerçek doğasını ortaya çıkaran hekim sensin."
+    },
+    {
+      "id": "TasuniOnKira",
+      "topic": "Kira",
+      "en": "Kira rides more swiftly and strikes more truly than any other <i>{dekhara} here. If only she could learn to think as swiftly as she rides and speak as truly as she strikes.\r\n\r\nBetter and worse are judged not on the talents one prizes, but the talents one needs.",
+      "tr": "Kira buradaki tüm <i>{dekhara}lardan daha hızlı at sürer, daha isabetli vurur. Keşke at sürdüğü kadar hızlı düşünmeyi, vurduğu kadar isabetli konuşmayı da öğrenebilse.\r\n\r\nİyi ve kötü, insanın değer verdiği yeteneklere göre değil, ihtiyaç duyduğu yeteneklere göre ölçülür."
+    },
+    {
+      "id": "TasuniOnPetarusVanja",
+      "topic": "Petarus and Vanja",
+      "en": "Petarus and Vanja. Two mouths that speak from one mind.\r\n\r\nWhen together, they express some quite interesting thoughts. When apart, well... half a thought isn't really even a thought, is it?",
+      "tr": "Petarus ve Vanja. Tek bir akıldan konuşan iki ağız.\r\n\r\nBir aradayken oldukça ilginç düşünceler dile getiriyorlar. Ayrıyken, şey... yarım düşünce aslında düşünce bile sayılmaz, değil mi?"
+    },
+    {
+      "id": "TasuniOnVoll",
+      "topic": "Voll",
+      "en": "The Maraketh speak of his betrayal, but Voll did what he thought was necessary to destroy the Beast.\r\n\r\nNow he wanders the desiccation, tortured as much by his failure as by Nightmare.",
+      "tr": "Marakethler onun ihanetinden söz eder, ama Voll Canavar'ı yok etmek için gerekli olduğunu düşündüğü şeyi yaptı.\r\n\r\nŞimdi kuraklığın ortasında dolaşıyor; Kâbus'un olduğu kadar kendi başarısızlığının da işkencesini çekiyor."
+    },
+    {
+      "id": "TasuniOnVollDead",
+      "topic": "Voll",
+      "en": "In destroying Voll, you have avenged many a pretty, bloodied nose around here.\r\n\r\nWell done, you.",
+      "tr": "Voll'u yok ederek buralarda pek çok güzel, kanlı burnun intikamını aldın.\r\n\r\nAferin sana."
+    },
+    {
+      "id": "TasuniOnDaresso",
+      "topic": "Daresso",
+      "en": "Nightmare is not without sophistication.\r\n\r\nIn life, Daresso was tortured by frustration and shame. In death, Nightmare has erased his past and forged a dream world in which Daresso would remain contented and loved.\r\n\r\nWhat if Nightmare could do that for all of us? Would we really wish to destroy it then?",
+      "tr": "Kâbus inceliklerden yoksun değildir.\r\n\r\nDaresso hayattayken hüsran ve utançla kıvranırdı. Ölümde ise Kâbus onun geçmişini sildi ve Daresso'nun mutlu ve sevilen biri olarak kalacağı bir rüya dünyası kurdu.\r\n\r\nYa Kâbus bunu hepimiz için yapabilseydi? O zaman da onu gerçekten yok etmek ister miydik?"
+    },
+    {
+      "id": "TasuniOnDaressoDead",
+      "topic": "Daresso",
+      "en": "Daresso was always a good man at heart, chained to an eternity of love and triumph.\r\n\r\nYou set him free.",
+      "tr": "Daresso özünde hep iyi bir adamdı, sonsuz bir aşk ve zafere zincirlenmişti.\r\n\r\nOnu özgür bıraktın."
+    },
+    {
+      "id": "TasuniOnDeshret",
+      "topic": "Deshret",
+      "en": "The Red Sekhema was the woman who forged what it meant to be 'Maraketh', a people united, strong. Deshret lit fires in the hearts of women and loins of men. When she fell, so did the Maraketh. We've been falling ever since.",
+      "tr": "Kızıl Sekhema, 'Maraketh' olmanın, yani birlik olmuş, güçlü bir halk olmanın anlamını yoğuran kadındı. Deshret kadınların yüreklerinde ve erkeklerin kasıklarında ateş yaktı. O düştüğünde Marakethler de düştü. O günden beri düşüyoruz."
+    },
+    {
+      "id": "TasuniOnKaom",
+      "topic": "Kaom",
+      "en": "My understanding of Kaom, the man, is that he was a prisoner of his own delusions. Now? He is a prisoner of someone else's.\r\n\r\nThe power of Nightmare to manipulate the soul never ceases to impress me.\r\n\r\nThat could be you one day, should you continue to follow this dark and winding path.",
+      "tr": "Benim anladığım kadarıyla Kaom, yani adam, kendi sanrılarının tutsağıydı. Şimdi mi? Başka birininkilerin tutsağı.\r\n\r\nKâbus'un ruhu yönlendirme gücü beni etkilemekten vazgeçmiyor.\r\n\r\nBu karanlık ve dolambaçlı yolu izlemeye devam edersen bir gün sen de öyle olabilirsin."
+    },
+    {
+      "id": "TasuniOnKaomDead",
+      "topic": "Kaom",
+      "en": "Nightmare gave Kaom everything he ever dreamed of. How did it feel to make that dream die?",
+      "tr": "Kâbus, Kaom'a hayalini kurduğu her şeyi verdi. O hayali öldürmek nasıl hissettirdi?"
+    },
+    {
+      "id": "TasuniOnTheBeast",
+      "topic": "The Beast",
+      "en": "Beneath your feet, Creation shivers and writhes. It yearns for transformation like a worm in a cocoon that dreams of wings and freedom. A transformation that only the Beast can excite.\r\n\r\nA dark God of ancient sacrifice, a muse to the twisted and vile... the Beast, the Nightmare, the Darkness... names given to it by mortals that think with slugs bound in shells of bone.\r\n\r\nYet, one man knew the Beast's true name, understood its impenetrable nature.\r\n\r\nMalachai.",
+      "tr": "Ayaklarının altında Yaradılış titriyor ve kıvranıyor. Kozasında kanatların ve özgürlüğün düşünü kuran bir kurtçuk gibi dönüşüme özlem duyuyor. Ancak Canavar'ın uyandırabileceği bir dönüşüm.\r\n\r\nKadim kurbanların karanlık bir Tanrısı, çarpıkların ve iğrençlerin ilham perisi... Canavar, Kâbus, Karanlık... kemikten kabuklara hapsolmuş sümüklüböceklerle düşünen ölümlülerin ona verdiği adlar.\r\n\r\nAma bir adam Canavar'ın gerçek adını biliyordu, onun akıl almaz doğasını anlıyordu.\r\n\r\nMalachai."
+    },
+    {
+      "id": "TasuniOnGhasts",
+      "topic": "Ghasts",
+      "en": "Upon death, our bodies return to the ground. Those that are marked with darkness nourish the corruption. Those that were mighty in life are stolen away.\r\n\r\nThey are carved and crafted, manipulated with malevolent creativity into becoming Malachai's servants. Forged into Ghasts of pure Nightmare.",
+      "tr": "Öldüğümüzde bedenlerimiz toprağa döner. Karanlıkla damgalanmış olanlar yozlaşmayı besler. Hayattayken kudretli olanlar ise çalınıp götürülür.\r\n\r\nOyulur, biçimlendirilir, kötü niyetli bir yaratıcılıkla Malachai'nin hizmetkârları olmaya zorlanırlar. Saf Kâbus'tan Ghast'lara dönüştürülürler."
+    },
+    {
+      "id": "TasuniSealBroken",
+      "topic": "Deshret",
+      "en": "The gate is open, and now I hear her voice as clearly as if she were sitting right here with me.\r\n\r\nWords of a dead woman, reverberating up from the depths of Highgate. A spirit chained, yet not enslaved. Tortured, yet unbroken.\r\n\r\nThat dead woman is Deshret, and our Red Sekhema longs to return to the dust of her Vastiri. Free her, and I shall reward you as my gifts allow.",
+      "tr": "Kapı açık ve şimdi onun sesini sanki tam burada yanımda oturuyormuş gibi açıkça duyuyorum.\r\n\r\nÖlü bir kadının sözleri, Highgate'in derinliklerinden yankılanıyor. Zincirlenmiş ama köleleştirilmemiş bir ruh. İşkence görmüş ama kırılmamış.\r\n\r\nO ölü kadın Deshret ve Kızıl Sekhema'mız Vastiri'sinin tozuna dönmeyi özlüyor. Onu özgür bırak, ben de seni yeteneklerimin elverdiğince ödüllendireyim."
+    },
+    {
+      "id": "TasuniDeshretFreed",
+      "topic": "Deshret",
+      "en": "I felt it, <i>{saw} it... the storm of her release. Our Red Sekhema is free to mingle once more with the red earth of our birthplace.\r\n\r\nDeshret was the howling wind, the lash and bite of the driving dust. Our wild Vastiri is weakened by her absence no longer.\r\n\r\nYou've done yourself proud today, exile. Righted a wrong that we Maraketh have borne for far too long.\r\n\r\nAnd of course, as promised, you shall be rewarded.",
+      "tr": "Hissettim, <i>{gördüm}... kurtuluşunun fırtınasını. Kızıl Sekhema'mız doğduğumuz yerin kızıl toprağına yeniden karışmakta özgür.\r\n\r\nDeshret uluyan rüzgârdı, savrulan tozun kırbacı ve ısırığıydı. Yabani Vastiri'miz artık onun yokluğuyla zayıflamıyor.\r\n\r\nBugün kendinle gurur duyabilirsin, sürgün. Biz Marakethlerin çok uzun zamandır taşıdığı bir haksızlığı düzelttin.\r\n\r\nVe elbette, söz verdiğim gibi, ödüllendirileceksin."
+    },
+    {
+      "id": "TasuniOnMalachai",
+      "topic": "Malachai",
+      "en": "Malachai is what every Ghast aspires to be. The hands and eyes, the voice and mind of the Beast itself.\r\n\r\nI see him in my dreams, forming his designs, crafting his tools, refining the chaos of nightmare into a vision. A future that you and I would not recognise.\r\n\r\nThat neither you or I belong to unless, of course, we choose to accept the dark embrace.\r\n\r\nThis is Malachai's greatest work. An act of invention like none other. Should he succeed, he will awaken the Beast.\r\n\r\nWhat then? The Beast is not Death. Life will go on. A life like nothing we have seen before.",
+      "tr": "Malachai, her Ghast'ın olmayı arzuladığı şey. Canavar'ın bizzat elleri ve gözleri, sesi ve aklı.\r\n\r\nOnu rüyalarımda görüyorum; tasarılarını biçimlendiriyor, aletlerini yapıyor, kâbusun kaosunu bir vizyona dönüştürüyor. Senin de benim de tanıyamayacağımız bir gelecek.\r\n\r\nKaranlığın kucağını kabul etmeyi seçmedikçe, elbette, ne senin ne de benim ait olduğumuz bir gelecek.\r\n\r\nBu, Malachai'nin en büyük eseri. Eşi benzeri olmayan bir icat. Başarırsa Canavar'ı uyandıracak.\r\n\r\nPeki sonra? Canavar Ölüm değil. Hayat devam edecek. Daha önce gördüğümüz hiçbir şeye benzemeyen bir hayat."
+    },
+    {
+      "id": "TasuniOnCataclysm",
+      "topic": "Cataclysm",
+      "en": "Ghasts have no use for words. To speak in nightmare is to speak in emotion and image... in thought.\r\n\r\nI see and feel the darkness, and that is how I know that the cataclysm was no accident. Its images are far too rich with intention, far too steeped in satisfaction.\r\n\r\nMalachai's satisfaction. Malachai devastated my people, destroyed the Eternal Empire, for one reason. To put himself right where he is now, within the Black Heart of the Beast.",
+      "tr": "Ghast'ların sözcüklerle işi yoktur. Kâbus diliyle konuşmak duyguyla ve imgeyle... düşünceyle konuşmaktır.\r\n\r\nKaranlığı görüyor ve hissediyorum, Kıyamet'in bir kaza olmadığını da bu yüzden biliyorum. İmgeleri niyetle fazlasıyla dolu, tatminle fazlasıyla yoğrulmuş.\r\n\r\nMalachai'nin tatmini. Malachai halkımı mahvetti, Eternal Empire'ı yok etti, tek bir sebeple. Kendini tam şu an olduğu yere, Canavar'ın Kara Kalbi'nin içine yerleştirmek için."
+    },
+    {
+      "id": "TasuniOnGodlessThree",
+      "topic": "Malachai's Apprentices",
+      "en": "Malachai's apprentices. Shavronne of Umbra, Doedre Darktongue and Inquisitor Maligaro. You'll find no more devoted servants in all of Nightmare. In life, they were the three finest forgers of corruption in the Empire.\r\n\r\nI'm inclined to agree with Malachai on this one. It would have been such a waste to let them languish in death.\r\n\r\nPoor Deshret. Each had their wicked way with her, you see, their turn at trying to subsume Deshret into the collective corruption. Ingenious, they are. True artists. Had Deshret been in possession of an imagination, they might well have succeeded in creating a Ghast of her. Fortunately for us, Deshret never had such a faculty.",
+      "tr": "Malachai'nin çırakları. Umbralı Shavronne, Kara Dilli Doedre ve Engizisyoncu Maligaro. Bütün Kâbus'ta bundan daha sadık hizmetkâr bulamazsın. Hayattayken İmparatorluk'ta yozlaşmayı en ustaca işleyen üç kişiydiler.\r\n\r\nBu konuda Malachai'ye hak vermeye meyilliyim. Onları ölümde çürümeye bırakmak tam bir israf olurdu.\r\n\r\nZavallı Deshret. Görüyorsun, her biri onunla kendi hain usulünce uğraştı, sırayla Deshret'i ortak yozlaşmanın içine katmaya çalıştılar. Dahiler. Gerçek sanatçılar. Deshret'in bir hayal gücü olsaydı ondan bir Ghast yaratmayı pekâlâ başarabilirlerdi. Neyse ki Deshret'te hiçbir zaman böyle bir yeti olmadı."
+    },
+    {
+      "id": "TasuniOnGodlessThreeDead",
+      "topic": "Malachai's Apprentices",
+      "en": "If Deshret were able, she'd thank you for dispatching her tormentors, Malachai's wicked little trio. You'll have to content yourself with my thanks, instead. Deshret has been avenged, as is the way of the Maraketh. Tidiness helps one sleep at night, don't you think?",
+      "tr": "Deshret elinden gelseydi işkencecilerini, Malachai'nin o hain küçük üçlüsünü ortadan kaldırdığın için sana teşekkür ederdi. Onun yerine benim teşekkürümle yetinmen gerekecek. Deshret'in intikamı alındı, Marakethlerin usulü de budur. Ortalığı toparlamak insanın geceleri rahat uyumasını sağlar, sence de öyle değil mi?"
+    },
+    {
+      "id": "TasuniOnMalachaiDead1",
+      "topic": "Malachai",
+      "en": "It took a Shadow to destroy the darkness. The progeny of light, bound to obey the candle whether he likes it or not.\r\n\r\nI know that's not quite what you expected to hear but then the expected is not always what's needed. You have come to the end of the world, and now you need to return to the beginning. \r\n\r\nOriath. Upon the mountain high, a gateway has opened, one that shall lead you back home. Hurry, for as the death throes of the Beast soften and still, I see the gate beginning to close. \r\n\r\nFollow the light, for that's what Shadows do, don't they?",
+      "tr": "Karanlığı yok etmek bir Shadow'a kaldı. Işığın çocuğu, hoşuna gitse de gitmese de mumun sözünden çıkamaz.\r\n\r\nBiliyorum, duymayı beklediğin bu değildi, ama beklenen her zaman gereken değildir. Dünyanın sonuna geldin, şimdi başlangıca dönmen gerek. \r\n\r\nOriath. Yüce dağın tepesinde, seni yuvana geri götürecek bir geçit açıldı. Acele et, çünkü Canavar'ın can çekişmesi yatışıp dindikçe geçidin kapanmaya başladığını görüyorum. \r\n\r\nIşığı izle, Shadow'lar bunu yapar, değil mi?"
+    },
+    {
+      "id": "TasuniOnMalachaiDead2",
+      "topic": "Malachai",
+      "en": "Ah, Witch. I knew you would embrace the Beast. Yet I couldn't know that you would squeeze the very life from it. Honestly didn't think you had that much love in you.\r\n\r\nNow one thing remains to be seen. Your regard, your touch, your embrace... can mean only doom for the loved. Please, choose your loves wisely, Witch, lest you break poor Oriath's heart.\r\n\r\nYes, that's right. Oriath. Upon the mountain high, a gateway has opened, one that shall lead you back home. Hurry, for as the death throes of the Beast soften and still, I see the gate beginning to close. \r\n\r\nFollow your heart, Witch, no matter how dark it becomes.",
+      "tr": "Ah, Witch. Canavar'ı kucaklayacağını biliyordum. Ama ondan bütün canını sıkıp çıkaracağını bilemezdim. Doğrusu sende bu kadar sevgi olduğunu düşünmezdim.\r\n\r\nŞimdi görülmesi gereken tek bir şey kaldı. İlgin, dokunuşun, kucaklayışın... sevilen için yalnızca felaket demek. Lütfen sevdiklerini akıllıca seç, Witch, yoksa zavallı Oriath'ın kalbini kırarsın.\r\n\r\nEvet, doğru duydun. Oriath. Yüce dağın tepesinde, seni yuvana geri götürecek bir geçit açıldı. Acele et, çünkü Canavar'ın can çekişmesi yatışıp dindikçe geçidin kapanmaya başladığını görüyorum. \r\n\r\nNe kadar kararırsa kararsın, kalbinin peşinden git, Witch."
+    },
+    {
+      "id": "TasuniOnMalachaiDead3",
+      "topic": "Malachai",
+      "en": "You are a confusing creature, Duelist. Your heart beats for no one but yourself yet you have committed the greatest and most selfless of acts. Was it an act of the heart or merely... an act? \r\n\r\nRegardless, you may now stride heroically into the sunset, back to your grand arena.\r\n\r\nYes, in Oriath. Upon the mountain high, a gateway has opened, one that shall lead you back home. Hurry, for as the death throes of Beast soften and still, I see the gate beginning to close. \r\n\r\nEver pursue your glory, Duelist, lest you be forgotten.",
+      "tr": "Kafa karıştırıcı bir yaratıksın, Duelist. Kalbin kendinden başkası için atmıyor, ama yine de eylemlerin en büyüğünü ve en fedakârını gerçekleştirdin. Kalpten gelen bir eylem miydi, yoksa sadece... bir rol mü? \r\n\r\nNe olursa olsun, artık kahramanca gün batımına, o büyük arenana dönebilirsin.\r\n\r\nEvet, Oriath'a. Yüce dağın tepesinde, seni yuvana geri götürecek bir geçit açıldı. Acele et, çünkü Canavar'ın can çekişmesi yatışıp dindikçe geçidin kapanmaya başladığını görüyorum. \r\n\r\nŞanının peşinden hep koş, Duelist, yoksa unutulursun."
+    },
+    {
+      "id": "TasuniOnMalachaiDead4",
+      "topic": "Malachai",
+      "en": "You're going to tell me that you didn't kill the Beast, that it was simply your God acting through you. Please don't. I fear I might be ill upon your self-righteous toes.\r\n\r\nNo, Templar. You did this. The oh-so-ordinary man who shall be heralded as 'the chosen one' by the adoring sheep of Oriath.\r\n\r\nYes, Oriath. Upon the mountain high, a gateway has opened, one that shall lead you back to your flock. Hurry, for as the death throes of Beast soften and still, I see the gate beginning to close. \r\n\r\nContinue to believe in those lies, Templar. It brings out the best in you.",
+      "tr": "Bana Canavar'ı senin öldürmediğini, Tanrının senin aracılığınla hareket ettiğini söyleyeceksin. Lütfen söyleme. Korkarım kendini beğenmiş ayak parmaklarının üstüne kusabilirim.\r\n\r\nHayır, Templar. Bunu sen yaptın. Oriath'ın tapan koyunlarının 'seçilmiş kişi' diye müjdeleyeceği o pek sıradan adam.\r\n\r\nEvet, Oriath. Yüce dağın tepesinde, seni sürüne geri götürecek bir geçit açıldı. Acele et, çünkü Canavar'ın can çekişmesi yatışıp dindikçe geçidin kapanmaya başladığını görüyorum. \r\n\r\nO yalanlara inanmaya devam et, Templar. İçindeki en iyiyi ortaya çıkarıyor."
+    },
+    {
+      "id": "TasuniOnMalachaiDead5",
+      "topic": "Malachai",
+      "en": "For a lover of nature, Ranger, you surely know how to destroy it. Yes, you can argue, that the Beast was beyond nature, unnatural to its blackened core. I won't believe you though. It <i>{died} after all. Quite a natural thing to do, wouldn't you say?\r\n\r\nSomething to think about on your way back to Oriath, Ranger.\r\n\r\nYes, Oriath. Upon the mountain high, a gateway has opened, one that shall lead you back home. Hurry, for as the death throes of Beast soften and still, I see the gate beginning to close. \r\n\r\nContinue your wild ways, Ranger. They seem to come so... naturally.",
+      "tr": "Bir doğa aşığına göre, Ranger, onu yok etmeyi pek iyi biliyorsun. Evet, Canavar'ın doğanın ötesinde olduğunu, kararmış özüne kadar doğadışı olduğunu iddia edebilirsin. Ama sana inanmam. Ne de olsa <i>{öldü}. Oldukça doğal bir şey, sence de öyle değil mi?\r\n\r\nOriath'a dönüş yolunda düşünecek bir şey, Ranger.\r\n\r\nEvet, Oriath. Yüce dağın tepesinde, seni yuvana geri götürecek bir geçit açıldı. Acele et, çünkü Canavar'ın can çekişmesi yatışıp dindikçe geçidin kapanmaya başladığını görüyorum. \r\n\r\nYabani yollarına devam et, Ranger. Sana öyle... doğal geliyor ki."
+    },
+    {
+      "id": "TasuniOnMalachaiDead6",
+      "topic": "Malachai",
+      "en": "I'm sure your Ancestors are very proud of you, Marauder. Yet also rather... confused. For even the great and powerful Beast could not slay you! And if you can't be killed then how will you ever sit at your Ancestors' table?\r\n\r\nQuite a conundrum that. Something to mull over on your way back to Oriath.\r\n\r\nYes, Oriath. Upon the mountain high, a gateway has opened, one that shall lead you back to where it all began. Hurry, for as the death throes of Beast soften and still, I see the gate beginning to close. \r\n \r\nNo one ever said that the Karui Way was an easy way, Marauder.",
+      "tr": "Eminim Ataların seninle çok gurur duyuyordur, Marauder. Ama bir o kadar da... şaşkınlar. Çünkü büyük ve kudretli Canavar bile seni öldüremedi! Peki öldürülemiyorsan Atalarının sofrasına nasıl oturacaksın?\r\n\r\nTam bir bilmece. Oriath'a dönüş yolunda üzerinde kafa yoracağın bir şey.\r\n\r\nEvet, Oriath. Yüce dağın tepesinde, seni her şeyin başladığı yere geri götürecek bir geçit açıldı. Acele et, çünkü Canavar'ın can çekişmesi yatışıp dindikçe geçidin kapanmaya başladığını görüyorum. \r\n \r\nKimse Karui Yolu'nun kolay bir yol olduğunu söylemedi, Marauder."
+    },
+    {
+      "id": "TasuniOnMalachaiDead7",
+      "topic": "Malachai",
+      "en": "You had no idea who you were when you left Oriath, did you? A slave to the names others gave you. So you went ahead and forged yourself anew. Bane of Nightmare, Purger of Corruption.\r\n\r\nBut that leaves us with a rather tricky question, doesn't it? Who are you, when everything you have lived for is gone? Perhaps the answer awaits you in Oriath.\r\n\r\nYes, Oriath. Upon the mountain high, a gateway has opened, one that shall lead you back home. Hurry, for as the death throes of Beast soften and still, I see the gate beginning to close. \r\n \r\nSo many questions, Scion. Yet the answer is so often the same.",
+      "tr": "Oriath'tan ayrıldığında kim olduğuna dair hiçbir fikrin yoktu, değil mi? Başkalarının sana verdiği adların kölesiydin. Sen de gidip kendini yeniden yarattın. Kâbus'un Belası, Yozlaşmanın Arındırıcısı.\r\n\r\nAma bu bizi oldukça çetrefil bir soruyla baş başa bırakıyor, değil mi? Uğruna yaşadığın her şey yok olduğunda sen kimsin? Belki cevap seni Oriath'ta bekliyordur.\r\n\r\nEvet, Oriath. Yüce dağın tepesinde, seni yuvana geri götürecek bir geçit açıldı. Acele et, çünkü Canavar'ın can çekişmesi yatışıp dindikçe geçidin kapanmaya başladığını görüyorum. \r\n \r\nNe çok soru, Scion. Ama cevap çoğu zaman aynı."
+    }
+  ]
+}

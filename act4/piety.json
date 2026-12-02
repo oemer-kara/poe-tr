@@ -1,0 +1,276 @@
+{
+  "npc": "Piety",
+  "act": 4,
+  "dialogues": [
+    {
+      "id": "PietyCorruptIntro1",
+      "topic": "Boss fight",
+      "en": "Oh Duelist, you're so cute when you're bewildered.",
+      "tr": "Ah, Duelist, şaşkınken ne kadar tatlısın."
+    },
+    {
+      "id": "PietyCorruptIntro2",
+      "topic": "Boss fight",
+      "en": "Do you assassins offer a money back guarantee, Shadow?",
+      "tr": "Siz suikastçılar para iade garantisi veriyor musunuz, Shadow?"
+    },
+    {
+      "id": "PietyCorruptIntro3",
+      "topic": "Boss fight",
+      "en": "You see, heretic? My God takes good care of me.",
+      "tr": "Gördün mü, kâfir? Tanrım bana iyi bakıyor."
+    },
+    {
+      "id": "PietyCorruptIntro4",
+      "topic": "Boss fight",
+      "en": "Be happy for me, sister. It's not often we get to erase our failures.\r\n",
+      "tr": "Benim için sevin, kardeşim. Başarısızlıklarımızı silme fırsatı her gün ele geçmez.\r\n"
+    },
+    {
+      "id": "PietyCorruptIntro5",
+      "topic": "Boss fight",
+      "en": "You've done well, brute. But let's not get above ourselves.\r\n",
+      "tr": "İyi iş çıkardın, hödük. Ama haddimizi aşmayalım.\r\n"
+    },
+    {
+      "id": "PietyCorruptIntro6",
+      "topic": "Boss fight",
+      "en": "You see what happens when you hunt dreams, Ranger?",
+      "tr": "Düşlerin peşine düşünce ne olduğunu görüyor musun, Ranger?"
+    },
+    {
+      "id": "PietyCorruptIntro7",
+      "topic": "Boss fight",
+      "en": "Who is the wonder child now, Scion?",
+      "tr": "Şimdi harika çocuk kim, Scion?"
+    },
+    {
+      "id": "PietyCorruptUntransform1",
+      "topic": "Boss fight",
+      "en": "My beautiful champion. I knew I could rely on you.",
+      "tr": "Güzel şampiyonum. Sana güvenebileceğimi biliyordum."
+    },
+    {
+      "id": "PietyCorruptUntransform2",
+      "topic": "Boss fight",
+      "en": "Well done, assassin. Another satisfied customer.",
+      "tr": "Aferin, suikastçı. Bir memnun müşteri daha."
+    },
+    {
+      "id": "PietyCorruptUntransform3",
+      "topic": "Boss fight",
+      "en": "I may have misjudged that God of yours...",
+      "tr": "O Tanrın hakkında yanılmış olabilirim..."
+    },
+    {
+      "id": "PietyCorruptUntransform4",
+      "topic": "Boss fight",
+      "en": "Our mistakes can be our greatest achievements.",
+      "tr": "Hatalarımız en büyük başarılarımız olabilir."
+    },
+    {
+      "id": "PietyCorruptUntransform5",
+      "topic": "Boss fight",
+      "en": "Kaom wasn't half the man you are, Marauder.",
+      "tr": "Kaom senin yarın kadar adam değildi, Marauder."
+    },
+    {
+      "id": "PietyCorruptUntransform6",
+      "topic": "Boss fight",
+      "en": "You've just earned yourself some bigger prey, huntress.",
+      "tr": "Az önce kendine daha büyük bir av kazandın, avcı kız."
+    },
+    {
+      "id": "PietyCorruptUntransform7",
+      "topic": "Boss fight",
+      "en": "Let's not make this a habit. It really hurts.",
+      "tr": "Bunu alışkanlık hâline getirmeyelim. Gerçekten acıtıyor."
+    },
+    {
+      "id": "PietyLiberated1",
+      "topic": "Nightmare",
+      "en": "That's twice now that I've experienced a 'little death' with you, Duelist. This time it was just the rude awakening I needed.\r\n\r\nWhen we shared our 'moment' back in the Lunaris temple, part of me wishes I'd died at your feet as intended. The little girl within me that shies from darkness, from greatness.",
+      "tr": "Seninle ikinci kez bir 'küçük ölüm' yaşadım, Duelist. Bu sefer tam da ihtiyacım olan kaba uyanıştı.\r\n\r\nLunaris tapınağında o 'anı' paylaştığımızda, bir yanım planlandığı gibi ayaklarının dibinde ölmüş olmayı diliyor. İçimdeki, karanlıktan, büyüklükten çekinen o küçük kız."
+    },
+    {
+      "id": "PietyLiberated2",
+      "topic": "Nightmare",
+      "en": "Stay those mortal instruments of yours, Shadow. I've no wish to test my longevity, nor my sanity, a third time. \r\n\r\nWhen we shared our 'moment' back in the Lunaris, part of me wishes I'd died at your feet as intended. The little girl within me that shies from darkness, from greatness.",
+      "tr": "Şu ölümlü aletlerini indir, Shadow. Ne ömrümü ne de akıl sağlığımı üçüncü kez sınamaya hiç niyetim yok. \r\n\r\nLunaris'te o 'anı' paylaştığımızda, bir yanım planlandığı gibi ayaklarının dibinde ölmüş olmayı diliyor. İçimdeki, karanlıktan, büyüklükten çekinen o küçük kız."
+    },
+    {
+      "id": "PietyLiberated3",
+      "topic": "Nightmare",
+      "en": "Twice now you've baptised me in my own blood, Templar. So believe me when I tell you that I've had all the divine revelations that I can stand.\r\n\r\nWhen we shared our 'moment' back in the Lunaris, part of me wishes I'd died at your feet as intended. The little girl within me that shies from darkness, from greatness.",
+      "tr": "Beni iki kez kendi kanımla vaftiz ettin, Templar. O yüzden bunu söylediğimde bana inan: dayanabileceğim kadar ilahi vahiy aldım.\r\n\r\nLunaris'te o 'anı' paylaştığımızda, bir yanım planlandığı gibi ayaklarının dibinde ölmüş olmayı diliyor. İçimdeki, karanlıktan, büyüklükten çekinen o küçük kız."
+    },
+    {
+      "id": "PietyLiberated4",
+      "topic": "Nightmare",
+      "en": "That's twice I've underestimated you, sister. Twice now that your talents have proved to exceed even mine. So it looks like you'll be the one to finish what I so blindly started.\r\n\r\nPart of me wishes I'd died at your feet as was intended. The little girl within me that shies from darkness, from greatness.",
+      "tr": "Seni iki kez hafife aldım, kardeşim. Yeteneklerinin benimkileri bile aştığı iki kez kanıtlandı. Görünen o ki körü körüne başlattığım şeyi bitirecek olan sen olacaksın.\r\n\r\nBir yanım planlandığı gibi ayaklarının dibinde ölmüş olmayı diliyor. İçimdeki, karanlıktan, büyüklükten çekinen o küçük kız."
+    },
+    {
+      "id": "PietyLiberated5",
+      "topic": "Nightmare",
+      "en": "There comes a time when brute force is all that we have left. You've proved your worth to me, Karui, twice over. Time you proved it to Wraeclast.\r\n\r\nPart of me wishes I'd died at your feet as was intended. The little girl within me that shies from darkness, from greatness.",
+      "tr": "Elimizde kaba kuvvetten başka bir şeyin kalmadığı bir an gelir. Değerini bana iki kez kanıtladın, Karui. Artık Wraeclast'a kanıtlama vakti.\r\n\r\nBir yanım planlandığı gibi ayaklarının dibinde ölmüş olmayı diliyor. İçimdeki, karanlıktan, büyüklükten çekinen o küçük kız."
+    },
+    {
+      "id": "PietyLiberated6",
+      "topic": "Nightmare",
+      "en": "Listen carefully, Ranger, as this is something you will never hear from me again: I was wrong and you were right.\r\n\r\nPart of me wishes I'd died at your feet as was intended. The little girl within me that shies from darkness, from greatness.",
+      "tr": "İyi dinle, Ranger, çünkü bunu benden bir daha asla duymayacaksın: Ben yanıldım, sen haklıydın.\r\n\r\nBir yanım planlandığı gibi ayaklarının dibinde ölmüş olmayı diliyor. İçimdeki, karanlıktan, büyüklükten çekinen o küçük kız."
+    },
+    {
+      "id": "PietyLiberated7",
+      "topic": "Nightmare",
+      "en": "I was always told to respect my 'betters'. Not once did I ever consider taking that advice... until meeting you.\r\n\r\nPart of me wishes I'd died at your feet as was intended. The little girl within me that shies from darkness, from greatness.",
+      "tr": "Bana hep 'üstlerime' saygı göstermem söylendi. Bu tavsiyeye uymayı bir kez bile düşünmedim... seninle tanışana dek.\r\n\r\nBir yanım planlandığı gibi ayaklarının dibinde ölmüş olmayı diliyor. İçimdeki, karanlıktan, büyüklükten çekinen o küçük kız."
+    },
+    {
+      "id": "PietyLiberatedCommon",
+      "topic": "Malachai",
+      "en": "It was Malachai who reached out to me, who wrapped me in Nightmare... made me his slave.\r\n\r\nHe has shown me greatness beyond imagining, so much that I thought my mind would shatter under its weight. And although my mind remains intact, my dreams were not so fortunate.\r\n\r\nMalachai is in the Beast's black core right now, harnessing all that the Beast is, and will be. He will destroy this world and forge it anew in the divine image of Nightmare.\r\n\r\nYet as powerful as Malachai has become, he's neither unreachable nor invulnerable. He sacrificed much to become the Beast's prime servant, both in spirit and in flesh, yet three vital organs remain.\r\n\r\nHis heart, lungs and entrails, keepsakes of humanity lost. They will be our tickets into Malachai's private, little show. \r\n\r\nVenture deeper, deep into nightmare's abattoir. I'll follow when I'm able. You find me those organs and I'll get us into the Black Core.",
+      "tr": "Bana uzanan, beni Kâbus'a saran... beni kölesi yapan Malachai'ydi.\r\n\r\nBana hayal gücünün ötesinde bir büyüklük gösterdi; öyle ki aklımın onun ağırlığı altında paramparça olacağını sandım. Aklım sağlam kaldı ama düşlerim o kadar şanslı değildi.\r\n\r\nMalachai şu anda Canavar'ın kara çekirdeğinde, Canavar'ın olduğu ve olacağı her şeyi dizginliyor. Bu dünyayı yok edip Kâbus'un ilahi suretinde yeniden yaratacak.\r\n\r\nAma Malachai ne kadar güçlenmiş olursa olsun, ne erişilmez ne de yenilmez. Canavar'ın baş hizmetkârı olmak için hem ruhundan hem bedeninden çok şey feda etti, ama üç hayati organı hâlâ duruyor.\r\n\r\nKalbi, ciğerleri ve bağırsakları; yitirilmiş insanlığının hatıraları. Malachai'nin özel, küçük gösterisine giriş biletlerimiz onlar olacak. \r\n\r\nDaha derine, kâbusun mezbahasının derinliklerine in. Gücüm yettiğinde ardından geleceğim. Sen o organları bul, ben de bizi Black Core'a sokayım."
+    },
+    {
+      "id": "PietyGetOrgans",
+      "topic": "Malachai's Organs",
+      "en": "The Black Core is near. If the Beast were in any way human, we could think of the Black Core as the Beast's heart. I'm not even going to try to explain to you what it really is.\r\n\r\nNaturally, the Black Core is an 'invites only' party and we're not on the list. Yet I believe I have a way to correct that little oversight. Malachai gave up much of himself when he became the Beast's prime servant. Both in spirit and in flesh. Yet, in a moment of rare sentimentality, he kept a few pieces. Three vital organs, placed in the safe-keeping of his godless three; Inquisitor Maligaro, Shavronne of Umbra and Doedre Darktongue. No doubt you've heard of them on your travels.\r\n\r\nBring me those organs and, I promise, I shall get us into the Black Core.",
+      "tr": "Black Core yakın. Canavar herhangi bir şekilde insan olsaydı Black Core'u Canavar'ın kalbi olarak düşünebilirdik. Sana onun gerçekte ne olduğunu açıklamaya kalkışmayacağım bile.\r\n\r\nTabii ki Black Core 'yalnızca davetlilere açık' bir parti ve biz listede değiliz. Ama bu küçük ihmali düzeltmenin bir yolunu bildiğimi sanıyorum. Malachai, Canavar'ın baş hizmetkârı olduğunda kendinden çok şey verdi. Hem ruhundan hem bedeninden. Ama nadir bir duygusallık anında birkaç parçasını sakladı. Tanrısız üçlüsünün, yani Engizisyoncu Maligaro, Umbralı Shavronne ve Kara Dilli Doedre'nin muhafazasına bıraktığı üç hayati organ. Yolculuklarında onları duymuşsundur, eminim.\r\n\r\nO organları bana getir, söz veriyorum, bizi Black Core'a sokacağım."
+    },
+    {
+      "id": "PietyDeliveredOrgans1",
+      "topic": "Malachai's Organs",
+      "en": "You've come such a long way since we first met in Axiom prison. I was that close to snuffing you out, then and there, sister.\r\n\r\nBut now look at us! Working together to destroy the greatest terror that Wraeclast has ever known. If I were the crying type, it'd bring a tear to my eye.",
+      "tr": "Axiom Prison'da ilk karşılaştığımızdan bu yana ne kadar yol kat ettin. O an orada seni söndürmeme ramak kalmıştı, kardeşim.\r\n\r\nAma şimdi bize bak! Wraeclast'ın gördüğü en büyük dehşeti yok etmek için birlikte çalışıyoruz. Ağlayan tiplerden olsaydım gözlerim dolardı."
+    },
+    {
+      "id": "PietyDeliveredOrgans2",
+      "topic": "Malachai's Organs",
+      "en": "Fate has a sick sense of humour, doesn't it? When I saw you that day in Axiom Prison, I genuinely thought it'd be for the last time.\r\n\r\nYet here we are, the whore and the wonder child, committing a mutual act that will be felt for centuries to come.",
+      "tr": "Kaderin hastalıklı bir mizah anlayışı var, değil mi? O gün seni Axiom Prison'da gördüğümde gerçekten son kez göreceğimi sanmıştım.\r\n\r\nAma işte buradayız, fahişe ile harika çocuk, yüzyıllar boyunca hissedilecek ortak bir iş çeviriyoruz."
+    },
+    {
+      "id": "PietyDeliveredOrgans3",
+      "topic": "Malachai's Organs",
+      "en": "I remember when we first crossed paths in Axiom Prison.\r\n\r\nLogic dictated that you, a feral little girl of the wild, were to die under Brutus' bloody fists. You've proved logic wrong, time and again.\r\n\r\nNow here you are. Here we are. Defying logic one last time.",
+      "tr": "Yollarımızın Axiom Prison'da ilk kesiştiği anı hatırlıyorum.\r\n\r\nMantık, yabanın vahşi küçük kızı olan senin Brutus'un kanlı yumrukları altında ölmeni gerektiriyordu. Mantığı defalarca yanılttın.\r\n\r\nŞimdi işte buradasın. İşte buradayız. Mantığa son bir kez meydan okuyoruz."
+    },
+    {
+      "id": "PietyDeliveredOrgans4",
+      "topic": "Malachai's Organs",
+      "en": "You, my champion, have caused me more pain than any other man in my life.\r\n\r\nYet do you know from whence my true agony has originated? Not from the violence you have inflicted upon me. I'm a big girl. I can take it. No, it is having to look into those pretty eyes of yours across this chasm of creed that separates us.\r\n\r\nUntil this moment.",
+      "tr": "Sen, şampiyonum, hayatımdaki bütün erkeklerden daha çok acı verdin bana.\r\n\r\nAma asıl ızdırabımın nereden kaynaklandığını biliyor musun? Bana uyguladığın şiddetten değil. Ben büyük kızım. Kaldırabilirim. Hayır, asıl ızdırap, bizi ayıran bu inanç uçurumunun ötesinden o güzel gözlerine bakmak zorunda kalmaktı.\r\n\r\nBu ana kadar."
+    },
+    {
+      "id": "PietyDeliveredOrgans5",
+      "topic": "Malachai's Organs",
+      "en": "So tell me heretic, is yours a compassionate God? I doubt even He has room in his divine heart for such an unusually talented sinner as me. \r\n\r\nJust so that we're clear about this. I'm not doing this for Him, anyway.",
+      "tr": "Söyle bakalım, kâfir, seninki merhametli bir Tanrı mı? O'nun ilahi kalbinde bile benim gibi alışılmadık derecede yetenekli bir günahkâra yer olduğundan şüpheliyim. \r\n\r\nŞunu açıkça bilelim. Bunu zaten O'nun için yapmıyorum."
+    },
+    {
+      "id": "PietyDeliveredOrgans6",
+      "topic": "Malachai's Organs",
+      "en": "When I met you that first time in Axiom Prison, I thought you a mindless mountain of muscle.\r\n\r\nI was wrong about you, Karui. So very wrong.",
+      "tr": "Seninle Axiom Prison'da ilk karşılaştığımda seni akılsız bir kas yığını sanmıştım.\r\n\r\nSenin hakkında yanılmışım, Karui. Hem de ne kadar."
+    },
+    {
+      "id": "PietyDeliveredOrgans7",
+      "topic": "Malachai's Organs",
+      "en": "The moment I set eyes on you in Axiom that day, I knew you were something special.\r\n\r\nNever before had I seen such a perfect balance of physiology and thaumaturgy, Death and Nightmare.\r\n\r\nA perfect killer.",
+      "tr": "O gün Axiom'da gözüm sana ilişir ilişmez özel bir şey olduğunu anladım.\r\n\r\nDaha önce fizyoloji ile büyücülüğün, Ölüm ile Kâbus'un bu kadar kusursuz bir dengesini hiç görmemiştim.\r\n\r\nKusursuz bir katil."
+    },
+    {
+      "id": "PietyOnHelp",
+      "topic": "Malachai's Organs",
+      "en": "Before we walk this path together, it's important that you understand one thing about me.\r\n\r\nI don't regret a single thing that I've done. I set out to raise humanity up from the cloying mud of its fleshly ignorance. My mistake was not in the aspiration, but in the execution.\r\n\r\nNow I intend to correct that mistake.\r\n\r\nReally, I'm not helping you, exile. You're helping me.\r\n\r\nSo, have you found those juicy organs for me yet?",
+      "tr": "Bu yolda birlikte yürümeden önce benim hakkımda bir şeyi anlaman önemli.\r\n\r\nYaptığım hiçbir şeyden pişman değilim. İnsanlığı bedensel cehaletinin yapışkan çamurundan yukarı kaldırmak için yola çıktım. Hatam hedefte değil, uygulamadaydı.\r\n\r\nŞimdi o hatayı düzeltmeye niyetliyim.\r\n\r\nAslında ben sana yardım etmiyorum, sürgün. Sen bana yardım ediyorsun.\r\n\r\nPeki, o sulu organları benim için bulabildin mi?"
+    },
+    {
+      "id": "PietyOnGodlessThree",
+      "topic": "The Godless Three",
+      "en": "Malachai chose his three most loyal servants to guard those precious innards. His Godless Three. Inquisitor Maligaro, Shavronne of Umbra, and Doedre Darktongue.\r\n\r\nIf the history books are accurate, High Templar Voll burned Maligaro and Doedre at the stake on his way to lay siege to Sarn. He didn't have to worry himself with Shavronne. Brutus had already sorted her out.\r\n\r\nYet slaves of nightmare seem to be shackled just as tightly to life as they are to the Beast. I, of course, am living proof of that.\r\n\r\nDon't worry yourself with that little detail, though. Shackles are made to be unlocked.",
+      "tr": "Malachai o kıymetli bağırsakları korumak için en sadık üç hizmetkârını seçti. Tanrısız Üçlü. Engizisyoncu Maligaro, Umbralı Shavronne ve Kara Dilli Doedre.\r\n\r\nTarih kitapları doğruysa Yüce Tapınakçı Voll, Sarn'ı kuşatmaya giderken Maligaro ile Doedre'yi kazıkta yaktı. Shavronne için kafa yormasına gerek kalmadı. Brutus onun işini zaten görmüştü.\r\n\r\nAma görünen o ki kâbusun köleleri Canavar'a olduğu kadar hayata da sımsıkı zincirli. Ben de elbette bunun canlı kanıtıyım.\r\n\r\nYine de o küçük ayrıntıya kafanı takma. Zincirler çözülmek için yapılır."
+    },
+    {
+      "id": "PietyDelivered1Organ",
+      "topic": "Malachai's Organs",
+      "en": "You work fast!\r\n\r\nYou know, it is no mere 'freak of nightmare' that fashioned that monstrous version of myself, the one you so kindly despatched.\r\n\r\nThe Godless Three took great pains in getting me looking... 'just so'. They were none too gentle about it either.\r\n\r\nSo no need to play softly with the remaining two. Treat kindness with kindness.",
+      "tr": "Hızlı çalışıyorsun!\r\n\r\nBiliyor musun, benim o canavarca hâlimi, senin o kadar nazikçe gönderdiğin hâlimi biçimlendiren sıradan bir 'kâbus ucubeliği' değildi.\r\n\r\nTanrısız Üçlü beni... 'tam istedikleri gibi' görünür kılmak için çok uğraştı. Üstelik bu konuda hiç de nazik değillerdi.\r\n\r\nO yüzden kalan ikisine yumuşak davranmana gerek yok. İyiliğe iyilikle karşılık ver."
+    },
+    {
+      "id": "PietyDelivered2Organ",
+      "topic": "Malachai's Organs",
+      "en": "Good! Two down, one to go.\r\n\r\nYou know, prior to meeting Maligaro, Shavronne and Doedre, I rather admired them. Their work, their accomplishments... sheer genius! As it turns out, genius is something better appreciated from afar.\r\n\r\nSo let's remove this one, last genius from the vicinity, shall we?",
+      "tr": "Güzel! İki gitti, bir kaldı.\r\n\r\nBiliyor musun, Maligaro, Shavronne ve Doedre ile tanışmadan önce onlara epey hayrandım. İşleri, başarıları... tam bir deha! Meğer deha uzaktan takdir edilmesi daha iyi olan bir şeymiş.\r\n\r\nO hâlde bu son dehayı da ortalıktan kaldıralım, ne dersin?"
+    },
+    {
+      "id": "PietyDelivered3OrganCommon",
+      "topic": "Malachai's Organs",
+      "en": "Excellent work! \r\n\r\nNow Malachai awaits us within that Black Core, blissful in his ignorance as he puts the finishing touches on his Awakening Engine.\r\n\r\nIt's time we showed him a few finishing touches of our own.\r\n\r\nWould you care to do the honours?",
+      "tr": "Harika iş! \r\n\r\nŞimdi Malachai, Uyandırma Makinesi'ne son rötuşları yaparken cehaletinin mutluluğu içinde o Black Core'da bizi bekliyor.\r\n\r\nArtık ona bizim de birkaç son rötuşumuzu gösterme vakti.\r\n\r\nŞerefi sana bırakayım mı?"
+    },
+    {
+      "id": "PietyOnMalachai",
+      "topic": "Malachai",
+      "en": "Malachai knew exactly what he was doing when he created the Rapture.\r\n\r\nHis primary concern... get inside the Beast and take up the reins of true power. And his second objective... incite a Cataclysm that would wipe the very thought of resistance from this land. \r\n\r\nThe Beast is the source of all thaumaturgy, the one power in this world that transforms 'what is real' into 'what is imagined'.\r\n\r\nThe entire world is now at the mercy of one man's vision. It won't be the future I imagined, and it won't be the future you imagined, either. While he remains within the Black Core, the only imagination that matters... is Malachai's.",
+      "tr": "Malachai, Rapture'ı yarattığında tam olarak ne yaptığını biliyordu.\r\n\r\nBirinci kaygısı... Canavar'ın içine girip gerçek gücün dizginlerini ele almak. İkinci hedefi ise... bu topraklardan direniş düşüncesini bile silip atacak bir Kıyamet başlatmak. \r\n\r\nCanavar bütün büyücülüğün kaynağı, bu dünyada 'gerçek olanı' 'hayal edilene' dönüştüren tek güç.\r\n\r\nBütün dünya artık tek bir adamın vizyonunun insafına kalmış durumda. Bu ne benim hayal ettiğim gelecek olacak ne de senin hayal ettiğin. O Black Core'da kaldığı sürece önemli olan tek hayal gücü... Malachai'ninki."
+    },
+    {
+      "id": "PietyMalachaiDeath1",
+      "topic": "Boss fight",
+      "en": "This is what I get for trying to be a bloody hero. An honest death... the only redemption I was ever likely to get. You know, it's a question that's always haunted me... whose will be the last face I see. I like the answer. Go, my pretty champion. I want that fine arse of yours to be the last thing I see.",
+      "tr": "Lanet bir kahraman olmaya çalışmanın bedeli bu. Dürüst bir ölüm... umabileceğim tek kurtuluş. Biliyor musun, hep aklımı kurcalayan bir soru vardı... göreceğim son yüz kimin olacak. Cevabı beğendim. Git, güzel şampiyonum. Son gördüğüm şeyin o güzel kıçın olmasını istiyorum."
+    },
+    {
+      "id": "PietyMalachaiDeath2",
+      "topic": "Boss fight",
+      "en": "This is what I get for trying to be a bloody hero. Just before you murdered me in the Lunaris, Shadow, I thought you were about to steal my destiny from me. As it turns out, you gave me back my freedom. So go on, shadow boy, and do what you do best. Murder Malachai.",
+      "tr": "Lanet bir kahraman olmaya çalışmanın bedeli bu. Lunaris'te beni öldürmeden hemen önce, Shadow, kaderimi elimden çalacağını sanmıştım. Meğer bana özgürlüğümü geri vermişsin. Hadi bakalım, gölge oğlan, en iyi yaptığın şeyi yap. Malachai'yi öldür."
+    },
+    {
+      "id": "PietyMalachaiDeath3",
+      "topic": "Boss fight",
+      "en": "This is what I get for trying to be a bloody saviour. I've seen, felt... been things that you can't imagine, heretic, and I don't regret a damned moment of it. So go. Finish what we started. And when I find out if this God of yours is real or not, I'll be sure to let you know.",
+      "tr": "Lanet bir kurtarıcı olmaya çalışmanın bedeli bu. Senin hayal bile edemeyeceğin şeyler gördüm, hissettim... oldum, kâfir, ve bir anından bile pişman değilim. O yüzden git. Başladığımız işi bitir. O Tanrın gerçek mi değil mi öğrendiğimde sana mutlaka haber veririm."
+    },
+    {
+      "id": "PietyMalachaiDeath4",
+      "topic": "Boss fight",
+      "en": "This is what I get for trying to be a bloody hero. Who'd have thought you'd be so suited to the role? I was convinced I'd made a fatal mistake in sparing your life in Axiom Prison. Fatal, yes, but a mistake? No. Go now, sister. It's up to you to teach Malachai the true definition of Nightmare. \r\n",
+      "tr": "Lanet bir kahraman olmaya çalışmanın bedeli bu. Bu role bu kadar uygun olacağın kimin aklına gelirdi? Axiom Prison'da seni bağışlayarak ölümcül bir hata yaptığıma emindim. Ölümcül, evet, ama hata mı? Hayır. Git şimdi, kardeşim. Malachai'ye Kâbus'un gerçek tanımını öğretmek sana kaldı. \r\n"
+    },
+    {
+      "id": "PietyMalachaiDeath5",
+      "topic": "Boss fight",
+      "en": "This is what I get for trying to be a bloody hero. I was so sure that I was creating a prouder world, and I thought the Karui beneath such a future. I was wrong. Leave me, Marauder. I've got some explaining to do... to my Ancestors. You go and honour Malachai's head with a place on your belt.",
+      "tr": "Lanet bir kahraman olmaya çalışmanın bedeli bu. Daha gururlu bir dünya yarattığımdan o kadar emindim ki Karuileri böyle bir geleceğe layık görmedim. Yanılmışım. Bırak beni, Marauder. Atalarıma... açıklamam gereken şeyler var. Sen git de Malachai'nin kafasına kemerinde bir yer vererek onu onurlandır."
+    },
+    {
+      "id": "PietyMalachaiDeath6",
+      "topic": "Boss fight",
+      "en": "You... you were born for this. But you've always known that, haven't you. I've strived my whole life to make something better, of the world, of myself. You have simply lived, and the irony is, that's all that either of us ever needed to do. So go, finish the hunt, Ranger. Do what comes so naturally to you.",
+      "tr": "Sen... sen bunun için doğmuşsun. Ama bunu hep biliyordun, değil mi? Ben bütün hayatım boyunca dünyadan da kendimden de daha iyi bir şey yaratmaya çabaladım. Sen ise sadece yaşadın ve işin ironisi, ikimizin de tek yapması gereken buydu. O yüzden git, avı bitir, Ranger. Sana bu kadar doğal geleni yap."
+    },
+    {
+      "id": "PietyMalachaiDeath7",
+      "topic": "Boss fight",
+      "en": "This is what I get for trying to be a bloody hero. Not that long ago, you represented all that I hated. But there you stand, possessing the one thing I have always dreamed of. A chance to change the world. Go on then. I've played my part. I asked the difficult questions. Now it's up to you to get the answers.",
+      "tr": "Lanet bir kahraman olmaya çalışmanın bedeli bu. Çok değil, kısa bir süre önce nefret ettiğim her şeyi temsil ediyordun. Ama işte orada duruyorsun, hep hayalini kurduğum tek şeye sahip olarak. Dünyayı değiştirme şansına. Hadi o zaman. Ben rolümü oynadım. Zor soruları ben sordum. Cevapları bulmak artık sana kaldı."
+    },
+    {
+      "id": "PietyBreakFree1",
+      "topic": "Boss fight",
+      "en": "Now, exile!",
+      "tr": "Şimdi, sürgün!"
+    },
+    {
+      "id": "PietyEnthrall",
+      "topic": "Boss fight",
+      "en": "Kill me!",
+      "tr": "Öldür beni!"
+    }
+  ]
+}

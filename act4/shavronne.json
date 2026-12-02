@@ -1,0 +1,24 @@
+{
+  "npc": "Shavronne",
+  "act": 4,
+  "dialogues": [
+    {
+      "id": "ShavronneFightIntroRandom",
+      "topic": "Boss fight",
+      "en": "Now you are simply gorgeous!",
+      "tr": "İşte şimdi tek kelimeyle muhteşemsin!"
+    },
+    {
+      "id": "ShavronneFightIntro2",
+      "topic": "Boss fight",
+      "en": "You will make such lovely material!",
+      "tr": "Ne güzel bir malzeme olacaksın!"
+    },
+    {
+      "id": "ShavronneFightIntro3",
+      "topic": "Boss fight",
+      "en": "I shall preserve your beauty for eternity!",
+      "tr": "Güzelliğini sonsuza dek koruyacağım!"
+    }
+  ]
+}

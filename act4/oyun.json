@@ -1,0 +1,156 @@
+{
+  "npc": "Oyun",
+  "act": 4,
+  "dialogues": [
+    {
+      "id": "OyunIntroduction1",
+      "topic": "Introduction",
+      "en": "It is the path of blood and glory that leads you to our gate. We Maraketh understand this path, yet we fight for our tribe, our <i>{akhara}.\r\n\r\nYou fight only for yourself, care only for yourself. That is your strength. Love breeds fear. You have no such weakness, and that is why you will kill the Beast within the mountain. Lady Dialla has told me this.\r\n\r\nShe has much faith in you, Duelist. The question is... can we Maraketh share in her faith?",
+      "tr": "Seni kapımıza getiren, kan ve şan yolu. Biz Marakethler bu yolu anlarız, ama kabilemiz, <i>{akhara}mız için savaşırız.\r\n\r\nSen yalnızca kendin için savaşıyor, yalnızca kendini umursuyorsun. Gücün de bu. Sevgi korku doğurur. Sende böyle bir zaaf yok ve dağın içindeki Canavar'ı bu yüzden sen öldüreceksin. Leydi Dialla bana böyle söyledi.\r\n\r\nSana çok güveniyor, Duelist. Soru şu... biz Marakethler onun bu güvenine ortak olabilir miyiz?"
+    },
+    {
+      "id": "OyunIntroduction2",
+      "topic": "Introduction",
+      "en": "You walk to us upon the backs of the murdered. Though we are both forged upon the battlefield, we Maraketh are not like you.\r\n\r\nWe fight for survival. You fight for ambition, and that is why you will understand the Beast within the mountain better than we do. That is why you will kill it. Lady Dialla has told me this.\r\n\r\nShe has much faith in you, Shadow. The question is... can we Maraketh share in her faith?",
+      "tr": "Bize öldürülenlerin sırtlarına basarak geliyorsun. İkimiz de savaş meydanında dövülmüş olsak da biz Marakethler sana benzemeyiz.\r\n\r\nBiz hayatta kalmak için savaşırız. Sen hırs için savaşıyorsun ve dağın içindeki Canavar'ı bu yüzden bizden iyi anlayacaksın. Bu yüzden onu sen öldüreceksin. Leydi Dialla bana böyle söyledi.\r\n\r\nSana çok güveniyor, Shadow. Soru şu... biz Marakethler onun bu güvenine ortak olabilir miyiz?"
+    },
+    {
+      "id": "OyunIntroduction3",
+      "topic": "Introduction",
+      "en": "Whether it is our gods or your god who have brought you to Highgate, the consequence is the same.\r\n\r\nYou believe blindly in the divine, and a blind man is never lost in the darkness. You will kill the Beast within the mountain. Lady Dialla has told me this.\r\n\r\nShe has much faith in you, Templar. The question is... can we Maraketh share in her faith?",
+      "tr": "Seni Highgate'e getiren ister bizim tanrılarımız olsun ister senin tanrın, sonuç aynı.\r\n\r\nSen ilahi olana körü körüne inanıyorsun ve kör bir adam karanlıkta asla kaybolmaz. Dağın içindeki Canavar'ı sen öldüreceksin. Leydi Dialla bana böyle söyledi.\r\n\r\nSana çok güveniyor, Templar. Soru şu... biz Marakethler onun bu güvenine ortak olabilir miyiz?"
+    },
+    {
+      "id": "OyunIntroduction4",
+      "topic": "Introduction",
+      "en": "You come to us, a woman like us, and yet nothing like us.\r\n\r\nWhile we cloak ourselves in tradition and war, you cloak yourself in thaumaturgy and fear, and that is why you will kill the Beast within the mountain. Lady Dialla has told me this.\r\n\r\nShe has much faith in you, Witch. The question is... can we Maraketh share in her faith?",
+      "tr": "Bize geliyorsun; bizim gibi bir kadınsın, ama bize hiç benzemiyorsun.\r\n\r\nBiz geleneğe ve savaşa bürünürken sen büyücülüğe ve korkuya bürünüyorsun ve dağın içindeki Canavar'ı bu yüzden sen öldüreceksin. Leydi Dialla bana böyle söyledi.\r\n\r\nSana çok güveniyor, Witch. Soru şu... biz Marakethler onun bu güvenine ortak olabilir miyiz?"
+    },
+    {
+      "id": "OyunIntroduction5",
+      "topic": "Introduction",
+      "en": "There was a time when Maraketh and Karui fought side by side against the forces of corruption.\r\n\r\nIt would appear that the time has come to finish what we started together. With our help, you will kill the Beast within the mountain. Lady Dialla has told me this.\r\n\r\nShe has much faith in you, Marauder. The question is... can we Maraketh share in her faith?",
+      "tr": "Bir zamanlar Marakethler ve Karuiler yozlaşmanın güçlerine karşı omuz omuza savaşmıştı.\r\n\r\nGörünen o ki birlikte başladığımız işi bitirmenin vakti geldi. Bizim yardımımızla dağın içindeki Canavar'ı sen öldüreceksin. Leydi Dialla bana böyle söyledi.\r\n\r\nSana çok güveniyor, Marauder. Soru şu... biz Marakethler onun bu güvenine ortak olabilir miyiz?"
+    },
+    {
+      "id": "OyunIntroduction6",
+      "topic": "Introduction",
+      "en": "Although we two were born lands and cultures apart, I recognise a woman in kind. A woman who fights not only for her own survival, but for the survival of the wilderness she calls home.\r\n\r\nYet, you are not bound like us, to the thoughts and habits of tradition. That is why you will kill the Beast within the mountain. Lady Dialla has told me this.\r\n\r\nShe has much faith in you, Ranger. The question is... can we Maraketh share in her faith?",
+      "tr": "İkimiz birbirinden çok uzak topraklarda, çok farklı kültürlerde doğmuş olsak da kendime benzer bir kadını tanırım. Yalnızca kendi hayatta kalışı için değil, yuvası bildiği yabanın hayatta kalışı için de savaşan bir kadın.\r\n\r\nAma sen bizim gibi geleneğin düşüncelerine ve alışkanlıklarına bağlı değilsin. Dağın içindeki Canavar'ı bu yüzden sen öldüreceksin. Leydi Dialla bana böyle söyledi.\r\n\r\nSana çok güveniyor, Ranger. Soru şu... biz Marakethler onun bu güvenine ortak olabilir miyiz?"
+    },
+    {
+      "id": "OyunIntroduction7",
+      "topic": "Introduction",
+      "en": "I see a woman before me, a woman strong of body and mind. You have the bearing of a <i>{sekhema}, the poise of a warrior, yet... when I look into your eyes, I see nothing that I know.\r\n\r\nThat is good. It takes the unknown to destroy the unknowable. That is why you will kill the Beast within the mountain. Lady Dialla has told me this.\r\n\r\nShe has much faith in you, Scion. The question is... can we Maraketh share in her faith?",
+      "tr": "Karşımda bir kadın görüyorum, bedeni de aklı da güçlü bir kadın. Bir <i>{sekhema}nın duruşuna, bir savaşçının vakarına sahipsin, ama... gözlerine baktığımda tanıdığım hiçbir şey görmüyorum.\r\n\r\nBu iyi. Bilinemeyeni yok etmek için bilinmeyen gerekir. Dağın içindeki Canavar'ı bu yüzden sen öldüreceksin. Leydi Dialla bana böyle söyledi.\r\n\r\nSana çok güveniyor, Scion. Soru şu... biz Marakethler onun bu güvenine ortak olabilir miyiz?"
+    },
+    {
+      "id": "OyunBannerQuest",
+      "topic": "The Red Banner",
+      "en": "Sekhema Deshret sealed the Mines, trapped the Nightmare within its black den.\r\n\r\nThe Beast should never have been imprisoned. The Beast should have been destroyed, yet, for all her ferocity, it seemed that Deshret lacked the courage to do so.\r\n\r\nAnd now, after two centuries guarding this hole in the ground, this <i>{akhara} lacks the strength. But you are not Deshret, and you are not one of us. You will succeed where we have failed.\r\n\r\nDeshret's Banner will break the Seal and open the Mines. It was taken from her when she fell to Voll, the Brittle Emperor.\r\n\r\nTake the stairs to the south-west, descend to the Dried Lake. You shall have no trouble finding the Brittle Emperor. You'll smell him before you see him.\r\n\r\nBring Deshret's Banner home, and you will be free to pass into the darkness as you wish.",
+      "tr": "Sekhema Deshret Mines'ı mühürledi, Kâbus'u kara inine hapsetti.\r\n\r\nCanavar asla hapsedilmemeliydi. Canavar yok edilmeliydi, ama tüm yırtıcılığına rağmen Deshret'in buna cesareti yetmemiş gibi görünüyor.\r\n\r\nVe şimdi, yerdeki bu deliği iki yüzyıl boyunca bekledikten sonra, bu <i>{akhara}nın buna gücü yetmiyor. Ama sen Deshret değilsin ve bizden biri de değilsin. Bizim başaramadığımızı sen başaracaksın.\r\n\r\nDeshret's Banner Mühür'ü kırıp Mines'ı açacak. Sancak, Kırılgan İmparator Voll'a yenik düştüğünde ondan alındı.\r\n\r\nGüneybatıdaki merdivenleri al, Dried Lake'e in. Kırılgan İmparator'u bulmakta zorlanmayacaksın. Onu görmeden önce kokusunu alacaksın.\r\n\r\nDeshret's Banner'ı eve getir, sonra karanlığa dilediğin gibi girmekte özgür olacaksın."
+    },
+    {
+      "id": "OyunShownBanner",
+      "topic": "The Red Banner",
+      "en": "The wind carries the welcome aroma of shattered bones. It is good to see that you know how to fell even the monarchs of Nightmare.\r\n\r\nOnce you mount Deshret's Banner upon the Mines' entrance, Deshret's seal will be broken, and the darkness will become your hunting ground.",
+      "tr": "Rüzgâr, kırılmış kemiklerin hoş kokusunu taşıyor. Kâbus'un hükümdarlarını bile devirmeyi bildiğini görmek güzel.\r\n\r\nDeshret's Banner'ı Mines'ın girişine diktiğinde Deshret'in mührü kırılacak ve karanlık senin av sahan olacak."
+    },
+    {
+      "id": "OyunSealBroken",
+      "topic": "The Red Banner",
+      "en": "The gate is open, and the darkness calls. Good hunting, Curse-breaker.",
+      "tr": "Kapı açık ve karanlık çağırıyor. İyi avlar, Lanetkıran."
+    },
+    {
+      "id": "OyunOnPetarusVanja",
+      "topic": "Petarus and Vanja",
+      "en": "I will make allies of whomever I deem useful. We have observed the actions of both blackguard and exile, and it is Petarus and Vanja who give meaning to those actions.\r\n\r\nThis <i>{akhara} has not mixed with other than its own for over two hundred years. The outside world has now discovered us, so it is time that we discovered it.",
+      "tr": "İşime yarayacağını düşündüğüm herkesle müttefik olurum. Hem Blackguard'ın hem de sürgünün davranışlarını gözlemledik. O davranışlara anlam katan ise Petarus ile Vanja.\r\n\r\nBu <i>{akhara}, iki yüz yılı aşkın bir süredir kendinden olmayanlarla karışmadı. Dış dünya artık bizi keşfetti, o hâlde biz de onu keşfetmenin vakti geldi."
+    },
+    {
+      "id": "OyunOnKira",
+      "topic": "Kira",
+      "en": "Kira has the blood of Deshret in her veins and the bonds of Deshret in her mind.\r\n\r\nHer loyalty to her <i>{akhara} is admirable. Her loyalty to the past is not.",
+      "tr": "Kira'nın damarlarında Deshret'in kanı, zihninde ise Deshret'in zincirleri var.\r\n\r\n<i>{akhara}sına sadakati takdire değer. Geçmişe sadakati ise değil."
+    },
+    {
+      "id": "OyunOnTasuni",
+      "topic": "Tasuni",
+      "en": "Tasuni has been corrupted since the day he was born.\r\n\r\nMaraketh tradition would have it that such a warped child be left upon the moonlit plain for the gods to adopt. Tasuni was not taken by the gods that night.\r\n\r\nSuch a thing has never happened before in our <i>{akhara}. Now we know why.\r\n\r\nTasuni is a man caught between two worlds. Our world of light, and the Beast's world of darkness. He is our scout in the black, and without him, Nightmare would remain beyond our understanding.\r\n\r\nAnd an enemy you cannot know is an enemy you cannot fight.",
+      "tr": "Tasuni doğduğu günden beri yozlaşmış.\r\n\r\nMaraketh geleneğine göre böylesine çarpık bir çocuk, tanrılar evlat edinsin diye ay ışığındaki ovaya bırakılır. O gece tanrılar Tasuni'yi almadı.\r\n\r\nBöyle bir şey <i>{akhara}mızda daha önce hiç yaşanmamıştı. Artık nedenini biliyoruz.\r\n\r\nTasuni iki dünya arasında kalmış bir adam. Bizim ışık dünyamız ile Canavar'ın karanlık dünyası. O, karanlıktaki keşifçimiz; o olmasa Kâbus anlayışımızın ötesinde kalırdı.\r\n\r\nVe tanıyamadığın bir düşmanla savaşamazsın."
+    },
+    {
+      "id": "OyunOnDialla",
+      "topic": "Dialla",
+      "en": "Dialla wishes the Beast dead. But why? Why would a nightmare wish to kill a nightmare?\r\n\r\nA question of great interest, yet little importance. It does not matter why the sun rises and sets, as long as it continues to do so.",
+      "tr": "Dialla, Canavar'ın ölmesini istiyor. Ama neden? Bir kâbus neden bir kâbusu öldürmek istesin?\r\n\r\nÇok ilginç ama pek de önemli olmayan bir soru. Güneş doğup batmaya devam ettiği sürece neden doğup battığının bir önemi yok."
+    },
+    {
+      "id": "OyunOnDeshret",
+      "topic": "Deshret",
+      "en": "The Maraketh once stood united under Deshret's Banner. That was before the plagues, the tempests... the corruption.\r\n\r\nDeshret rode here with this <i>{akhara}, the Kiyato, to put an end to the Beast's curse. And upon the very threshold of the darkness she faltered.\r\n\r\nPerhaps she saw that King Kaom had gone there before her and not returned. Or perhaps the nightmare simply overcame Deshret's seemingly indomitable courage.\r\n\r\nEither way, she chose not to ride into the mountain, to slay the Beast. She closed and sealed the Mines and committed this <i>{akhara} to Highgate's guardianship.\r\n\r\nThe tempests, the plagues... they passed. Of their own accord, or because of Deshret's seal, we do not know.\r\n\r\nBut what I do know is this. When Deshret vowed to watch over these Mines, she simply traded one curse for another.",
+      "tr": "Marakethler bir zamanlar Deshret'in Sancağı altında birlik olmuştu. Bu, vebalardan, fırtınalardan... yozlaşmadan önceydi.\r\n\r\nDeshret, Canavar'ın lanetine son vermek için bu <i>{akhara}yla, Kiyato'yla buraya geldi. Ve karanlığın tam eşiğinde tereddüt etti.\r\n\r\nBelki de Kral Kaom'un ondan önce oraya gidip dönmediğini gördü. Ya da belki kâbus, Deshret'in yenilmez görünen cesaretini alt etti.\r\n\r\nNe olursa olsun, dağa girip Canavar'ı öldürmemeyi seçti. Mines'ı kapatıp mühürledi ve bu <i>{akhara}yı Highgate'in bekçiliğine adadı.\r\n\r\nFırtınalar, vebalar... geçip gittiler. Kendiliğinden mi, yoksa Deshret'in mührü sayesinde mi, bilmiyoruz.\r\n\r\nAma şunu biliyorum. Deshret bu Mines'ı gözetmeye yemin ettiğinde bir laneti başka bir lanetle takas etmiş oldu."
+    },
+    {
+      "id": "OyunOnVoll",
+      "topic": "Voll",
+      "en": "Voll and his 'unmen' have dipped their fleshless claws into the lifeblood of the Maraketh since the day this <i>{akhara} tethered its rhoa here.\r\n\r\nSuch is the way with men of war. Remove their tongues, yet still they thirst for blood. Remove their bellies, yet still they hunger for battle. Remove their manhood, yet still they lust for conquest.",
+      "tr": "Voll ve onun 'insanlıktan çıkmışları', bu <i>{akhara}nın rhoalarını buraya bağladığı günden beri etsiz pençelerini Marakethlerin can kanına daldırıyor.\r\n\r\nSavaş adamları böyledir. Dillerini kesersin, yine de kana susarlar. Karınlarını kesersin, yine de savaşa açlık duyarlar. Erkekliklerini kesersin, yine de fetih için yanıp tutuşurlar."
+    },
+    {
+      "id": "OyunDeshretQuest",
+      "topic": "Deshret",
+      "en": "Yes, Tasuni has informed me of Deshret's existence within the Mines, but has been unable to tell me how she comes to be there. Another troubling hole in our knowledge of Nightmare.\r\n\r\nRegardless of her origins, I will not risk my <i>{dekhara} in an attempt to free her. Even were she still flesh and blood, I would decide the same.\r\n\r\nShe is our Sekhema no longer, and we have fulfilled our duty to her memory many times over. Kira will not agree, yet her revolt will rise only as words. I am her Sekhema and she will not cross me.\r\n\r\nSo, free Deshret if the opportunity arises. It is only right that she be allowed to return to the dust of the Vastiri, but it would be wrong if any should follow her there.",
+      "tr": "Evet, Tasuni bana Deshret'in Mines'ın içinde olduğunu bildirdi ama oraya nasıl geldiğini söyleyemedi. Kâbus hakkındaki bilgimizde tedirgin edici bir boşluk daha.\r\n\r\nKökeni ne olursa olsun, onu kurtarmak için <i>{dekhara}mı tehlikeye atmayacağım. Hâlâ etten kemikten olsaydı bile aynı kararı verirdim.\r\n\r\nArtık bizim Sekhema'mız değil ve onun hatırasına karşı görevimizi defalarca yerine getirdik. Kira buna katılmayacak, ama isyanı sözden öteye geçmeyecek. Ben onun Sekhema'sıyım ve bana karşı gelmeyecek.\r\n\r\nYani fırsat çıkarsa Deshret'i özgür bırak. Vastiri'nin tozuna dönmesine izin verilmesi doğru olur, ama birinin onun peşinden oraya gitmesi yanlış olur."
+    },
+    {
+      "id": "OyunDeshretFreed",
+      "topic": "Deshret",
+      "en": "Thank you for doing Deshret so great an honour. Your generosity shall be remembered.",
+      "tr": "Deshret'e bu büyük onuru verdiğin için teşekkür ederim. Cömertliğin unutulmayacak."
+    },
+    {
+      "id": "OyunOnKaom1",
+      "topic": "Kaom",
+      "en": "We read the land, learn its stories. Kaom and his warriors entered those Mines some twenty years before Deshret sealed the Mines and bound our <i>{akhara} to this mountain.\r\n\r\nNeither soil nor stone speak of Kaom's return. Perhaps he is dead, or perhaps he merely wishes he was. After Voll, anything seems possible.",
+      "tr": "Toprağı okur, hikâyelerini öğreniriz. Kaom ve savaşçıları, Deshret'in Mines'ı mühürleyip <i>{akhara}mızı bu dağa bağlamasından yirmi yıl kadar önce o Mines'a girdi.\r\n\r\nNe toprak ne taş, Kaom'un dönüşünden söz ediyor. Belki ölmüştür, belki de ölmüş olmayı diliyordur. Voll'dan sonra her şey mümkün görünüyor."
+    },
+    {
+      "id": "OyunOnKaom2",
+      "topic": "Kaom",
+      "en": "We read the land, learn its stories. Kaom and his warriors entered those Mines some twenty years before Deshret sealed them and bound our <i>{akhara} to this mountain.\r\n\r\nNeither soil nor stone speak of Kaom's return. Now we know why. He became a monarch of Nightmare, like Voll before him. It seems the Beast has uses for those with a talent for conquest.",
+      "tr": "Toprağı okur, hikâyelerini öğreniriz. Kaom ve savaşçıları, Deshret'in onları mühürleyip <i>{akhara}mızı bu dağa bağlamasından yirmi yıl kadar önce o Mines'a girdi.\r\n\r\nNe toprak ne taş, Kaom'un dönüşünden söz ediyor. Artık nedenini biliyoruz. Kendisinden önceki Voll gibi Kâbus'un bir hükümdarı oldu. Görünen o ki Canavar'ın fetih yeteneği olanlarla işi var."
+    },
+    {
+      "id": "OyunOnKaomDead",
+      "topic": "Kaom",
+      "en": "I am told that you have put King Kaom down to his final rest.\r\n\r\nCurse-breaker, and now the Murderer of Legends. Great names hatch upon you like ticks on a rhoa.",
+      "tr": "Bana Kral Kaom'u son uykusuna yatırdığını söylediler.\r\n\r\nLanetkıran, şimdi de Efsane Katili. Büyük adlar üzerine bir rhoanın sırtındaki keneler gibi yapışıyor."
+    },
+    {
+      "id": "OyunOnDaresso",
+      "topic": "Daresso",
+      "en": "Daresso? Yes, Petarus has spoken of him. The disturbing question is this:\r\n\r\nHow does a man who, by all accounts, has been dead for over a hundred years end up as a Nightmare monarch in the bowels of Highgate?\r\n\r\nUnlike Kaom, there is utterly no trace of his passing, and we have scouted every footstep of this mountain and its surrounds. There is no other entrance. No physical entrance.\r\n\r\nDeshret, and now this... Daresso. Yes, most disturbing.",
+      "tr": "Daresso mu? Evet, Petarus ondan bahsetti. Rahatsız edici soru şu:\r\n\r\nHerkesin dediğine göre yüz yılı aşkın süredir ölü olan bir adam nasıl olur da Highgate'in bağırsaklarında bir Kâbus hükümdarı olur?\r\n\r\nKaom'un aksine geçtiğine dair hiçbir iz yok ve bu dağın ve çevresinin her adımını keşfettik. Başka bir giriş yok. Fiziksel bir giriş yok.\r\n\r\nDeshret, şimdi de bu... Daresso. Evet, son derece rahatsız edici."
+    },
+    {
+      "id": "OyunOnDiallaMissing",
+      "topic": "Dialla",
+      "en": "Dialla said but one thing to me before descending into the Mines: \"My love awaits.\"\r\n\r\nI know not why, but those three words frightened me more than any I have heard in my lifetime.",
+      "tr": "Dialla, Mines'a inmeden önce bana tek bir şey söyledi: \"Aşkım bekliyor.\"\r\n\r\nNedenini bilmiyorum ama o üç kelime beni ömrüm boyunca duyduğum her sözden daha çok korkuttu."
+    },
+    {
+      "id": "OyunOnWitheredDialla",
+      "topic": "Dialla",
+      "en": "Dialla's hopes may be crushed, but ours still thrive... in you, Curse-breaker.\r\n\r\nFrom what Tasuni tells me, the Beast's innards are now yours to penetrate. Dialla has served her purpose. Now comes the time for you to serve yours.\r\n\r\nFind this Malachai that Dialla mutters about so incessantly. If my understanding is true, then he is the mind of the Beast. Kill him, and the body of Nightmare will die with him.",
+      "tr": "Dialla'nın umutları ezilmiş olabilir ama bizimkiler hâlâ yaşıyor... sende, Lanetkıran.\r\n\r\nTasuni'nin anlattığına göre Canavar'ın bağırsakları artık içine dalman için açık. Dialla amacına hizmet etti. Şimdi sıra senin amacına hizmet etmende.\r\n\r\nDialla'nın durmadan mırıldandığı bu Malachai'yi bul. Eğer doğru anladıysam o, Canavar'ın zihni. Onu öldürürsen Kâbus'un bedeni de onunla birlikte ölecek."
+    },
+    {
+      "id": "OyunOnMalachaiDead",
+      "topic": "Malachai",
+      "en": "I was right to have faith in you, Curse-breaker.\r\n\r\nYou have succeeded where we have failed. You have slain a creature that was thought to live forever in the minds of those who came before you.\r\n\r\nVoll, Daresso, Kaom, Deshret... the greatest champions Wraeclast has seen in the last three hundred years. You stood where they fell. Now you are the champion of champions, and Wraeclast should bow at your feet in gratitude.\r\n\r\nYou certainly have my gratitude, and that of my <i>{akhara}. We have been exiled from our land by fear and misguided duty. Now we may return, to ride where we will, live how we wish.\r\n\r\nCurse-breaker, Giver of Freedom... we thank you.",
+      "tr": "Sana güvenmekte haklıymışım, Lanetkıran.\r\n\r\nBizim başaramadığımızı başardın. Senden öncekilerin zihninde sonsuza dek yaşayacağı düşünülen bir yaratığı öldürdün.\r\n\r\nVoll, Daresso, Kaom, Deshret... Wraeclast'ın son üç yüz yılda gördüğü en büyük şampiyonlar. Onların düştüğü yerde sen ayakta kaldın. Artık şampiyonların şampiyonusun ve Wraeclast minnetle ayaklarına kapanmalı.\r\n\r\nMinnetim kesinlikle senin, <i>{akhara}mın minneti de. Korku ve yanlış bir görev anlayışı yüzünden kendi topraklarımızdan sürgün edilmiştik. Artık dönebilir, dilediğimiz yere at sürebilir, dilediğimiz gibi yaşayabiliriz.\r\n\r\nLanetkıran, Özgürlük Veren... sana teşekkür ederiz."
+    }
+  ]
+}

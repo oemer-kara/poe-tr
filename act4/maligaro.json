@@ -1,0 +1,42 @@
+{
+  "npc": "Maligaro",
+  "act": 4,
+  "dialogues": [
+    {
+      "id": "MaligaroFightIntroRandom",
+      "topic": "Boss fight",
+      "en": "Exquisite!",
+      "tr": "Nefis!"
+    },
+    {
+      "id": "MaligaroFightIntro2",
+      "topic": "Boss fight",
+      "en": "Dissection time!",
+      "tr": "Diseksiyon vakti!"
+    },
+    {
+      "id": "MaligaroFightIntro3",
+      "topic": "Boss fight",
+      "en": "A body... to kill for!",
+      "tr": "Uğruna öldürülecek... bir beden!"
+    },
+    {
+      "id": "MaligaroDeathRandom",
+      "topic": "Boss fight",
+      "en": "You have murdered... an artist...",
+      "tr": "Bir sanatçıyı... öldürdün..."
+    },
+    {
+      "id": "MaligaroDeath2",
+      "topic": "Boss fight",
+      "en": "I could have made you... into a wonder...",
+      "tr": "Seni... bir harikaya dönüştürebilirdim..."
+    },
+    {
+      "id": "MaligaroDeath3",
+      "topic": "Boss fight",
+      "en": "You are the greatest form... I never sculpted...",
+      "tr": "Sen hiç yontamadığım... en büyük formsun..."
+    }
+  ]
+}

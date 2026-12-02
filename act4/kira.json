@@ -1,0 +1,162 @@
+{
+  "npc": "Kira",
+  "act": 4,
+  "dialogues": [
+    {
+      "id": "KiraIntroduction",
+      "topic": "Introduction",
+      "en": "We opened the gates to you for two reasons only. Dominus and Piety. They made themselves our enemies. You made them dead.\r\n\r\nNow Oyun believes there is a third reason. The Beast is our enemy. Perhaps you can make it dead as well?",
+      "tr": "Kapıları sana yalnızca iki sebepten açtık. Dominus ve Piety. Onlar kendilerini düşmanımız yaptı. Sen de onları ölü yaptın.\r\n\r\nŞimdi Oyun üçüncü bir sebep olduğuna inanıyor. Canavar düşmanımız. Belki onu da ölü yapabilirsin?"
+    },
+    {
+      "id": "KiraFirstMeeting1",
+      "topic": "Introduction",
+      "en": "I have seen the look in Piety's eyes. I see the look in your eyes, Witch. It is not as different as I had hoped.\r\n\r\nNo matter. The knife in your hand is better than the spear in the rack.",
+      "tr": "Piety'nin gözlerindeki bakışı gördüm. Senin gözlerindeki bakışı da görüyorum, Witch. Umduğum kadar farklı değil.\r\n\r\nNeyse. Elindeki bıçak, raftaki mızraktan iyidir."
+    },
+    {
+      "id": "KiraFirstMeeting2",
+      "topic": "Introduction",
+      "en": "This land is a wounded animal, its torn flesh infected by Nightmare. Before you put this animal out of its misery, be sure, Ranger, to give thought to those who live on its back.",
+      "tr": "Bu topraklar, yırtık eti Kâbus'un enfekte ettiği yaralı bir hayvan. Bu hayvanı acısından kurtarmadan önce, Ranger, sırtında yaşayanları da düşünmeyi unutma."
+    },
+    {
+      "id": "KiraFirstMeeting3",
+      "topic": "Introduction",
+      "en": "Dominus was High Templar in Oriath, was he not? Your God needs to be more careful when He chooses His servants.\r\n\r\nThen again, perhaps He learns from His mistakes. We shall see.",
+      "tr": "Dominus, Oriath'ta Yüce Tapınakçı'ydı, değil mi? Tanrın hizmetkârlarını seçerken daha dikkatli olmalı.\r\n\r\nGerçi belki de hatalarından ders alıyordur. Göreceğiz."
+    },
+    {
+      "id": "KiraFirstMeeting4",
+      "topic": "Introduction",
+      "en": "We Maraketh are tied to our <i>{akhara}, our tribe. You are a man who has cut his ties, Shadow. A man without restraint can achieve the greatest of deeds... and the worst.\r\n\r\nPerhaps it is time to allow yourself to be lashed to something greater than simply <i>{you}.",
+      "tr": "Biz Marakethler <i>{akhara}mıza, kabilemize bağlıyızdır. Sen bağlarını koparmış bir adamsın, Shadow. Dizginsiz bir adam en büyük işleri başarabilir... ve en kötülerini de.\r\n\r\nBelki de artık kendini sadece <i>{kendinden} daha büyük bir şeye bağlamanın vakti gelmiştir."
+    },
+    {
+      "id": "KiraFirstMeeting5",
+      "topic": "Introduction",
+      "en": "Pride is a common flaw in men. We Maraketh beat such sickness out of our boys. Do you know why, Duelist? If left unchecked, pride becomes a plague.\r\n\r\nThere is a cure, of course. It's called 'devotion'.",
+      "tr": "Kibir, erkeklerde sık görülen bir kusurdur. Biz Marakethler bu hastalığı oğlanlarımızdan dayakla çıkarırız. Neden biliyor musun, Duelist? Dizginlenmezse kibir bir vebaya dönüşür.\r\n\r\nElbette bir çaresi var. Adı 'adanmışlık'."
+    },
+    {
+      "id": "KiraFirstMeeting6",
+      "topic": "Introduction",
+      "en": "The Maraketh and the Karui have fought side by side in the past. And side by side, we were lied to and used. History must not be allowed to repeat.\r\n\r\nLet us share only the truth, Marauder, so that we may wipe our memories clean.",
+      "tr": "Marakethler ve Karuiler geçmişte omuz omuza savaştı. Omuz omuza da kandırılıp kullanıldık. Tarihin tekerrür etmesine izin verilmemeli.\r\n\r\nAramızda yalnızca gerçeği paylaşalım, Marauder, hafızalarımızı temizleyebilelim diye."
+    },
+    {
+      "id": "KiraFirstMeeting7",
+      "topic": "Introduction",
+      "en": "We Maraketh have a saying, Scion. \"Only the night can understand the darkness. Only the sun can bring about the dawn.\"",
+      "tr": "Biz Marakethlerin bir sözü vardır, Scion. \"Karanlığı yalnızca gece anlayabilir. Şafağı yalnızca güneş getirebilir.\""
+    },
+    {
+      "id": "KiraOnMinesOpen",
+      "topic": "The Mines",
+      "en": "Deshret's banner flies at the Mines' entrance and now the darkness gapes, hungry and expectant.\r\n\r\nOur Red Sekhema sealed that gate for a reason. Not simply to prevent the Beast from reaching out, but to hinder those fools who would disturb its slumber.\r\n\r\nAnd here you are, about to be swallowed by that darkness. Let us hope the Beast doesn't notice your passing.",
+      "tr": "Deshret'in sancağı Mines'ın girişinde dalgalanıyor, karanlık ise şimdi aç ve sabırsız, ağzını açmış bekliyor.\r\n\r\nKızıl Sekhema'mız o kapıyı bir sebeple mühürledi. Yalnızca Canavar'ın dışarı uzanmasını önlemek için değil, onun uykusunu bozmaya kalkacak ahmaklara engel olmak için de.\r\n\r\nVe işte buradasın, o karanlığa yutulmak üzere. Umalım da Canavar geçişini fark etmesin."
+    },
+    {
+      "id": "KiraOnTrading",
+      "topic": "Trading",
+      "en": "Oyun has ordered me to help you, to trade with you.\r\n\r\nI have risked much to gather weapons and armour for this <i>{akhara}. I've scavenged on the fringes of Voll's encampment, and scouted the Dead City.\r\n\r\nLet us see if you can offer any value in return.",
+      "tr": "Oyun sana yardım etmemi, seninle ticaret yapmamı emretti.\r\n\r\nBu <i>{akhara} için silah ve zırh toplarken çok şeyi göze aldım. Voll'un ordugâhının çeperlerinde artık topladım, Dead City'de keşfe çıktım.\r\n\r\nBakalım karşılığında değerli bir şey sunabilecek misin."
+    },
+    {
+      "id": "KiraOnVoll",
+      "topic": "Voll",
+      "en": "I've led many a war party against Voll and his unmen, and I've seen too many of my <i>{dekhara} die. I shall look for your return, but I shall not expect it.",
+      "tr": "Voll'a ve onun insanlıktan çıkmışlarına karşı nice savaş birliğine önderlik ettim ve <i>{dekhara}mdan çok fazlasının öldüğünü gördüm. Dönüşünü gözleyeceğim ama beklemeyeceğim."
+    },
+    {
+      "id": "KiraOnVollDead",
+      "topic": "Voll",
+      "en": "Hundreds of our <i>{dekhara} have fallen to Voll and his legion throughout the years. They died defending their <i>{akhara}.\r\n\r\nNow Voll is gone, killed by an outsider. You bask in the glory, exile, while I honour the dead.",
+      "tr": "Yıllar boyunca yüzlerce <i>{dekhara}mız Voll'a ve lejyonuna kurban gitti. <i>{akhara}larını savunurken öldüler.\r\n\r\nŞimdi Voll yok, bir yabancı tarafından öldürüldü. Sen şanın tadını çıkar, sürgün, ben de ölüleri onurlandırayım."
+    },
+    {
+      "id": "KiraOnPetarusVanja",
+      "topic": "Petarus and Vanja",
+      "en": "As we give strength to the outside, we grow weaker on the inside. First, there was Petarus and Vanja. Now there is you.\r\n\r\nIt shows how little faith Oyun has in us, in her own <i>{akhara}, that she would treat blackguards and exiles with such admiration.",
+      "tr": "Dışarıdakilere güç verdikçe içeride zayıflıyoruz. Önce Petarus ve Vanja vardı. Şimdi de sen.\r\n\r\nBlackguard'lara ve sürgünlere böylesine hayranlıkla davranması, Oyun'un bize, kendi <i>{akhara}sına ne kadar az güvendiğini gösteriyor."
+    },
+    {
+      "id": "KiraOnOyun",
+      "topic": "Oyun",
+      "en": "Oyun is my <I>{sekhema}, my commander. I am her <i>{dekhara}, her warrior. I defend this <i>{akhara} as Oyun sees fit.\r\n\r\nWhether Oyun <i>{is} fit to see what is best for this tribe... it is not for me to say.",
+      "tr": "Oyun benim <I>{sekhema}m, komutanım. Ben onun <i>{dekhara}sı, savaşçısıyım. Bu <i>{akhara}yı Oyun nasıl uygun görürse öyle savunurum.\r\n\r\nOyun'un bu kabile için neyin en iyisi olduğunu görmeye uygun <i>{olup olmadığına} gelince... onu söylemek bana düşmez."
+    },
+    {
+      "id": "KiraOnTasuni",
+      "topic": "Tasuni",
+      "en": "My mother gave Tasuni to the gods. The gods gave him back, and I thank them for it, every day.\r\n\r\nGiven the choice, I would never have chosen Tasuni as my brother, but then, family is not about what you want, it is about what you need.",
+      "tr": "Annem Tasuni'yi tanrılara verdi. Tanrılar onu geri verdi ve bunun için onlara her gün şükrediyorum.\r\n\r\nSeçme şansım olsaydı Tasuni'yi asla kardeşim olarak seçmezdim, ama aile, ne istediğinle değil neye ihtiyacın olduğuyla ilgilidir."
+    },
+    {
+      "id": "KiraOnDeshret",
+      "topic": "Deshret",
+      "en": "Deshret lies shackled in the darkness, while I, her blood, am shackled by duty to remain here. Oyun has decreed it. \r\n\r\nWill it be you then who frees Deshret from her dishonour? Perhaps you will, perhaps you won't. Either way, it is Deshret's fate to suffer at the mercy of injustice.",
+      "tr": "Deshret karanlıkta zincirli yatıyor; onun kanından olan ben de görevim gereği burada kalmaya zincirliyim. Oyun böyle buyurdu. \r\n\r\nDeshret'i bu onursuzluktan kurtaracak olan sen mi olacaksın peki? Belki evet, belki hayır. Nasıl olursa olsun, Deshret'in kaderi adaletsizliğin insafına kalıp acı çekmek."
+    },
+    {
+      "id": "KiraOnDeshretFreed",
+      "topic": "Deshret",
+      "en": "Deshret has ascended and returned, as we all must, to the dust of Vastiri. The Red Sekhema's dishonour has passed, and for that, outsider, I will always be grateful.\r\n\r\nYet honour lies not in <i>{whether} an act is committed. Honour lies in <i>{how} an act is committed. What does it say of the Maraketh when we are forbidden to attend to our own?\r\n\r\nWhat does it say of Oyun and her belief in her own blood, our own honour?",
+      "tr": "Deshret yükseldi ve hepimizin döneceği gibi Vastiri'nin tozuna döndü. Kızıl Sekhema'nın onursuzluğu sona erdi ve bunun için, yabancı, sana her zaman minnettar olacağım.\r\n\r\nAma onur, bir işin <i>{yapılıp yapılmamasında} değildir. Onur, bir işin <i>{nasıl} yapıldığındadır. Kendi ölülerimizin başında bulunmamız yasaklanınca bu, Marakethler hakkında ne söyler?\r\n\r\nOyun'un kendi kanına, kendi onurumuza olan inancı hakkında ne söyler?"
+    },
+    {
+      "id": "KiraOnDialla",
+      "topic": "Dialla",
+      "en": "\"When a woman forgets how to die, a woman forgets how to live.\"\r\n\r\nDeshret said that to her <i>{dekhara} on the day she killed Titucius, Scourge of the Maraketh.\r\n\r\n<i>{I} say this of Dialla: When a woman knows nothing of life, how can she care for the living?",
+      "tr": "\"Bir kadın nasıl öleceğini unutunca nasıl yaşayacağını da unutur.\"\r\n\r\nDeshret bunu, Marakethlerin Belası Titucius'u öldürdüğü gün <i>{dekhara}sına söylemişti.\r\n\r\nDialla için de <i>{ben} şunu söylüyorum: Hayata dair hiçbir şey bilmeyen bir kadın, yaşayanları nasıl umursayabilir?"
+    },
+    {
+      "id": "KiraOnWitheredDialla",
+      "topic": "Dialla",
+      "en": "The Gemling Queen has given of that black life of hers... for what? To wound and wake the Beast that should have been slaughtered in its sleep.\r\n\r\nDialla's path would lead us into Cataclysm. Follow your own path from now on.",
+      "tr": "Gemling Kraliçesi o kara hayatından verdi... ne için? Uykusunda boğazlanması gereken Canavar'ı yaralayıp uyandırmak için.\r\n\r\nDialla'nın yolu bizi Kıyamet'e götürür. Bundan sonra kendi yolundan git."
+    },
+    {
+      "id": "KiraOnMalachaiDead1",
+      "topic": "Malachai",
+      "en": "What cannot be understood should be feared. It is the first rule that a child learns.\r\n\r\nThere is no shame in my saying this: I fear you, Witch.",
+      "tr": "Anlaşılamayandan korkulmalı. Bir çocuğun öğrendiği ilk kural budur.\r\n\r\nBunu söylemekte utanılacak bir şey yok: Senden korkuyorum, Witch."
+    },
+    {
+      "id": "KiraOnMalachaiDead2",
+      "topic": "Malachai",
+      "en": "You have slain the Nightmare for your own reasons, Shadow.\r\n\r\nIt worries me that I don't know what those reasons are. It would worry me even more if <i>{you} didn't know either.",
+      "tr": "Kâbus'u kendi sebeplerin için öldürdün, Shadow.\r\n\r\nO sebeplerin ne olduğunu bilmemek beni kaygılandırıyor. <i>{Senin} de bilmiyor olman beni daha da kaygılandırırdı."
+    },
+    {
+      "id": "KiraOnMalachaiDead3",
+      "topic": "Malachai",
+      "en": "What do we call you now? Saviour? Messiah?\r\n\r\nJust remember this, Templar. Your 'Faith' didn't kill the Nightmare. You did.",
+      "tr": "Sana artık ne diyelim? Kurtarıcı mı? Mesih mi?\r\n\r\nYalnız şunu unutma, Templar. Kâbus'u senin 'İnanç'ın öldürmedi. Sen öldürdün."
+    },
+    {
+      "id": "KiraOnMalachaiDead4",
+      "topic": "Malachai",
+      "en": "A predator is defined by its prey.\r\n\r\nNow that your prey is dead, great hunter, what will become of you?",
+      "tr": "Bir avcıyı avı tanımlar.\r\n\r\nŞimdi avın öldüğüne göre, büyük avcı, sana ne olacak?"
+    },
+    {
+      "id": "KiraOnMalachaiDead5",
+      "topic": "Malachai",
+      "en": "The Beast is dead, and Wraeclast owes you its life. Is this the grand ending you were hoping for, Duelist?\r\n\r\nYes, you must be very proud of yourself.",
+      "tr": "Canavar öldü ve Wraeclast hayatını sana borçlu. Umduğun görkemli son bu muydu, Duelist?\r\n\r\nEvet, kendinle çok gurur duyuyor olmalısın."
+    },
+    {
+      "id": "KiraOnMalachaiDead6",
+      "topic": "Malachai",
+      "en": "I've never met a man more able, more ready, to take life and crush it in his hand.\r\n\r\nIs there anything else you can do? If not, this land has something more it needs to worry about.",
+      "tr": "Hayatı alıp avucunda ezmeye senden daha yetenekli, daha hazır bir adamla hiç karşılaşmadım.\r\n\r\nYapabildiğin başka bir şey var mı? Yoksa bu toprakların kaygılanması gereken bir şey daha var demektir."
+    },
+    {
+      "id": "KiraOnMalachaiDead7",
+      "topic": "Malachai",
+      "en": "The Nightmare is gone and my <i>{akhara} is free to return to the plains.\r\n\r\nWe thank you, Lady of Oriath... but do not mistake our gratitude for debt.",
+      "tr": "Kâbus gitti ve <i>{akhara}m ovalara dönmekte özgür.\r\n\r\nSana teşekkür ederiz, Oriath'ın Leydisi... ama minnetimizi borç sanma."
+    }
+  ]
+}

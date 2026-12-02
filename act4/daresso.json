@@ -1,0 +1,72 @@
+{
+  "npc": "Daresso",
+  "act": 4,
+  "dialogues": [
+    {
+      "id": "DaressoStatue1",
+      "topic": "Read",
+      "en": "At age thirteen, carving knife in hand, I killed beasts for the amusement of the filthy. At fifteen, they thought me worthy to fight a fellow man.\r\n\r\nA butcher he was, twice as big and twice as stupid as I. I butchered the butcher and many like him, earned my way, kill by kill, out of the offal pit and into the Grand Arena.\r\n\r\nI thought I would find wealth and glory in the arena. I was wrong. I found something far more precious. My Lady Merveil.",
+      "tr": "On üç yaşında, elimde oyma bıçağı, pisliklerin eğlencesi için hayvan öldürürdüm. On beşimde beni bir insanla dövüşmeye layık gördüler.\r\n\r\nBir kasaptı o, benden iki kat iri, iki kat da aptal. Onu da, onun gibi nicelerini de doğradım; öldürdükçe yolumu kazanıp sakatat çukurundan Grand Arena'ya çıktım.\r\n\r\nArenada servet ve şan bulacağımı sanıyordum. Yanılmıştım. Çok daha kıymetli bir şey buldum: Leydim Merveil'i."
+    },
+    {
+      "id": "DaressoStatue2",
+      "topic": "Read",
+      "en": "I knelt in the sand of the Grand Arena, awaiting the killing blow. I raised my eyes to look upon my death.\r\n\r\nInstead, I saw her. Merveil. Her beautiful eyes met mine, and I knew that she saw me too. I turned my opponent's strike and killed the man with his own dagger. \r\n\r\nFighting had always been about survival. The primal instinct to kill or be killed. Now the fight became about something else. Love.",
+      "tr": "Grand Arena'nın kumunda diz çökmüş, öldürücü darbeyi bekliyordum. Ölümüme bakmak için gözlerimi kaldırdım.\r\n\r\nBunun yerine onu gördüm. Merveil'i. Güzel gözleri benimkilerle buluştu ve onun da beni gördüğünü anladım. Rakibimin darbesini savuşturdum ve adamı kendi hançeriyle öldürdüm. \r\n\r\nDövüş hep hayatta kalmaktan ibaretti. Öldür ya da öl diyen ilkel içgüdü. Artık dövüş bambaşka bir şeyin uğruna yapılıyordu. Aşk."
+    },
+    {
+      "id": "DaressoStatue3",
+      "topic": "Read",
+      "en": "The previous King of Swords was a giant of a man, both faster and stronger than I. Yet I needed only look up at my Lady Merveil to know that I had no choice. I could not die this day.\r\n\r\nI made him shiver under every parry, striking with all my might, so that my arms felt they might snap with every impact. All the while, I studied his face, watching for that moment when he began to doubt. It took an hour, but finally it was there.\r\n\r\nBurning with pain, empty with exhaustion, I stepped inside his faltering swing and I slit the giant's throat.\r\n\r\nI did not take my victory bow. I knelt in the sand, looked to Merveil, and cried out for my Lady's hand in marriage.\r\n\r\nFrom that day forth, I wore the Crown of Swords upon my head and a ring of eternal love upon my finger.",
+      "tr": "Önceki Kılıç Kralı dev gibi bir adamdı, benden hem hızlı hem güçlü. Ama başka çarem olmadığını anlamak için Leydim Merveil'e başımı kaldırıp bakmam yetti. O gün ölemezdim.\r\n\r\nHer savuşturmada onu titrettim; var gücümle vurdum, her darbede kollarım kopacakmış gibi geldi. Bütün bu süre boyunca yüzünü inceledim, şüpheye düştüğü o anı kolladım. Bir saat sürdü ama sonunda o an geldi.\r\n\r\nAcıyla yanarak, yorgunluktan bomboş hâlde, onun sendeleyen savuruşunun içine adım attım ve devin boğazını kestim.\r\n\r\nZafer selamımı vermedim. Kumda diz çöktüm, Merveil'e baktım ve Leydimden benimle evlenmesini haykırarak istedim.\r\n\r\nO günden sonra başımda Kılıçların Tacı'nı, parmağımda sonsuz aşkın yüzüğünü taşıdım."
+    },
+    {
+      "id": "Daresso1Intro",
+      "topic": "Boss fight",
+      "en": "I am Daresso, the Sword King. It was here, in the pits of Theopolis that I made my name, killing rabid dogs and wild boars before I could even be considered a man. In this so glorious of arenas, I care nothing for your past, only your future... and for that, you will have to fight!",
+      "tr": "Ben Daresso, Kılıç Kral. Adımı burada, Theopolis'in çukurlarında, daha adam sayılmadan kuduz köpekleri ve yaban domuzlarını öldürerek duyurdum. Bu en şanlı arenada geçmişin umurumda değil, yalnızca geleceğin... ve onun için savaşmak zorundasın!"
+    },
+    {
+      "id": "Daresso1Combat",
+      "topic": "Boss fight",
+      "en": "People of the gutters, steel your bellies, for the slaughter is at hand!",
+      "tr": "Ey kaldırımların halkı, midenizi sağlam tutun, çünkü katliam yaklaştı!"
+    },
+    {
+      "id": "Daresso1Complete",
+      "topic": "Boss fight",
+      "en": "An adequate performance, challenger, if a little messy. Yet Barkhul and his stinking flock were simply an audition. Let us see how you fare in the Grand Arena of Theopolis!",
+      "tr": "Yeterli bir performans, meydan okuyan, biraz dağınık olsa da. Ama Barkhul ve onun kokuşmuş sürüsü yalnızca bir seçmeydi. Bakalım Theopolis'in Grand Arena'sında nasıl iş çıkaracaksın!"
+    },
+    {
+      "id": "Daresso2Intro",
+      "topic": "Boss fight",
+      "en": "Welcome to the Grand Arena of Theopolis. It is here that I first laid eyes upon my true purpose, my lady Merveil. It is our inspiration that defines us. What do you fight for, Gladiator? Hundreds of warriors tried to lay claim to the same title as I, but I defeated them all. Victory goes not to the able, but to the ambitious.",
+      "tr": "Theopolis'in Grand Arena'sına hoş geldin. Gerçek amacımı, leydim Merveil'i ilk kez burada gördüm. Bizi tanımlayan, ilham kaynağımızdır. Sen ne için savaşıyorsun, Gladyatör? Yüzlerce savaşçı benimle aynı unvanı almaya çalıştı, ama hepsini yendim. Zafer yeteneklinin değil, hırslının olur."
+    },
+    {
+      "id": "Daresso2Combat",
+      "topic": "Boss fight",
+      "en": "Die a death worthy of applause, Gladiator!",
+      "tr": "Alkışa layık bir ölümle öl, Gladyatör!"
+    },
+    {
+      "id": "Daresso2Complete",
+      "topic": "Boss fight",
+      "en": "A battle worthy of song! The way you fight reminds me of how it feels to be possessed with the ideal of victory. Is your passion enough to claim a crown? We shall see.",
+      "tr": "Şarkılara konu olacak bir savaş! Dövüşüşün bana zafer idealiyle kendinden geçmenin nasıl bir his olduğunu hatırlatıyor. Tutkun bir tacı almaya yeter mi? Göreceğiz."
+    },
+    {
+      "id": "Daresso3Intro",
+      "topic": "Boss fight",
+      "en": "A King of Swords is nothing if he cannot defend his crown.",
+      "tr": "Tacını koruyamayan bir Kılıç Kralı hiçbir şeydir."
+    },
+    {
+      "id": "DaressoDeath",
+      "topic": "Boss fight",
+      "en": "Sing for me, Merveil. Sing of glory and love...",
+      "tr": "Benim için şarkı söyle, Merveil. Şandan ve aşktan söyle..."
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Quest Complete - You have entered the Black Core and killed Malachai.",
+      "tr": "Görev Tamamlandı - Black Core'a girdin ve Malachai'yi öldürdün."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Quest Complete - You have entered the Black Core and killed Malachai. Now talk to Tasuni in Highgate.",
+      "tr": "Görev Tamamlandı - Black Core'a girdin ve Malachai'yi öldürdün. Şimdi Highgate'te Tasuni ile konuş."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Talk to Tasuni",
+      "tr": "Tasuni ile konuş"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Piety has helped you gain access to Malachai's inner sanctum, the Black Core. Kill him to destroy the Beast.",
+      "tr": "Piety, Malachai'nin iç mabedi Black Core'a girmene yardım etti. Canavar'ı yok etmek için onu öldür."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai",
+      "tr": "Malachai'yi öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's three guardians, Maligaro, Doedre, and Shavronne, to access the Black Core.",
+      "tr": "Black Core'a girmek için Malachai'nin üç muhafızını, Maligaro, Doedre ve Shavronne'u öldür."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's three guardians",
+      "tr": "Malachai'nin üç muhafızını öldür"
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Kill Doedre\nKill Maligaro\nKill Shavronne",
+      "tr": "Doedre'yi öldür\nMaligaro'yu öldür\nShavronne'u öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardians, Doedre and Shavronne, to access the Black Core.",
+      "tr": "Black Core'a girmek için Malachai'nin kalan muhafızlarını, Doedre ve Shavronne'u öldür."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardians",
+      "tr": "Malachai'nin kalan muhafızlarını öldür"
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Kill Doedre\nKill Shavronne",
+      "tr": "Doedre'yi öldür\nShavronne'u öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardians, Doedre and Maligaro, to access the Black Core.",
+      "tr": "Black Core'a girmek için Malachai'nin kalan muhafızlarını, Doedre ve Maligaro'yu öldür."
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Kill Doedre\nKill Maligaro",
+      "tr": "Doedre'yi öldür\nMaligaro'yu öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardians, Maligaro and Shavronne, to access the Black Core.",
+      "tr": "Black Core'a girmek için Malachai'nin kalan muhafızlarını, Maligaro ve Shavronne'u öldür."
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Kill Maligaro\nKill Shavronne",
+      "tr": "Maligaro'yu öldür\nShavronne'u öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardian, Doedre, to access the Black Core.",
+      "tr": "Black Core'a girmek için Malachai'nin kalan muhafızı Doedre'yi öldür."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardian",
+      "tr": "Malachai'nin kalan muhafızını öldür"
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Kill Doedre to access the Black Core",
+      "tr": "Black Core'a girmek için Doedre'yi öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardian, Shavronne, to access the Black Core.",
+      "tr": "Black Core'a girmek için Malachai'nin kalan muhafızı Shavronne'u öldür."
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Kill Shavronne to access the Black Core",
+      "tr": "Black Core'a girmek için Shavronne'u öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Malachai's remaining guardian, Maligaro, to access the Black Core.",
+      "tr": "Black Core'a girmek için Malachai'nin kalan muhafızı Maligaro'yu öldür."
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Kill Maligaro to access the Black Core",
+      "tr": "Black Core'a girmek için Maligaro'yu öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "You have killed all three of Malachai's guardians. Enter the Black Core and kill Malachai.",
+      "tr": "Malachai'nin üç muhafızını da öldürdün. Black Core'a gir ve Malachai'yi öldür."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Enter the Black Core",
+      "tr": "Black Core'a gir"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Piety has used Malachai's organs to gain access to the Black Core and offered to help fight him. Go inside and kill Malachai.",
+      "tr": "Piety, Malachai'nin organlarını kullanarak Black Core'un yolunu açtı ve onunla savaşmana yardım etmeyi teklif etti. İçeri gir ve Malachai'yi öldür."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Piety has revealed that Malachai is in control of the Beast, and is residing in the Black Core. Find your way inside and kill him.",
+      "tr": "Piety, Malachai'nin Canavar'ı kontrol ettiğini ve Black Core'da bulunduğunu açıkladı. İçeri girmenin bir yolunu bul ve onu öldür."
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Find a way into the Black Core",
+      "tr": "Black Core'a girmenin bir yolunu bul"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Piety seems to have reverted to her human form and wants to parley. Talk to her in the Belly of the Beast.",
+      "tr": "Piety insan hâline geri dönmüş gibi görünüyor ve konuşmak istiyor. Belly of the Beast'te onunla konuş."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Talk to Piety",
+      "tr": "Piety ile konuş"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "A nightmarish Piety blocks your way through the Belly of the Beast. Kill her and continue on your way to kill the Beast from within.",
+      "tr": "Kâbus'a dönüşmüş bir Piety, Belly of the Beast'te yolunu kesiyor. Onu öldür ve Canavar'ı içeriden öldürmek için yoluna devam et."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Kill Piety",
+      "tr": "Piety'yi öldür"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "The Rapture Device has drained Dialla of much of her life force and failed to kill the Beast. However, it has opened a gaping wound in its exterior. Travel inside the Beast and kill it from within.",
+      "tr": "Rapture Device, Dialla'nın yaşam gücünün büyük kısmını emdi ve Canavar'ı öldüremedi. Ancak Canavar'ın dış yüzeyinde kocaman bir yara açtı. Canavar'ın içine gir ve onu içeriden öldür."
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Destroy the Beast within",
+      "tr": "Canavar'ı içeriden yok et"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Enter the Belly of the Beast",
+      "tr": "Belly of the Beast'e gir"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Dialla requires two special power sources to activate the Rapture Device and kill the Beast. Find the Eye of Fury and the Eye of Desire and give them to her.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırıp Canavar'ı öldürmesi için iki özel güç kaynağına ihtiyacı var. Eye of Fury ve Eye of Desire'ı bulup ona ver."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Find the Eyes of Fury and Desire",
+      "tr": "Eye of Fury ve Eye of Desire'ı bul"
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Power the Rapture Device with the gems from Kaom and Daresso",
+      "tr": "Rapture Device'ı Kaom ve Daresso'dan alınan taşlarla çalıştır"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "You have found the Rapture Device deep within the Crystal Veins. Talk to Dialla there.",
+      "tr": "Rapture Device'ı Crystal Veins'in derinliklerinde buldun. Orada Dialla ile konuş."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Talk to Dialla",
+      "tr": "Dialla ile konuş"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Dialla has asked you find the Rapture Device and use it to kill the Beast. Find it deep within the Mines.",
+      "tr": "Dialla senden Rapture Device'ı bulup Canavar'ı onunla öldürmeni istedi. Onu Mines'ın derinliklerinde bul."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Find the Rapture Device",
+      "tr": "Rapture Device'ı bul"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "You have used Deshret's Banner to break her Seal, which was blocking all access to the Mines. Talk to Dialla for more information about her quest.",
+      "tr": "Mines'a girişi tamamen kapatan Deshret'in Mührünü Deshret's Banner ile kırdın. Görevi hakkında daha fazla bilgi için Dialla ile konuş."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Dialla wants you to destroy the Beast slumbering within the Mines. However, the entrance has been long sealed by Sekhema Deshret. Find a way to break her Seal and gain access to the Mines.",
+      "tr": "Dialla, Mines'ın içinde uyuyan Canavar'ı yok etmeni istiyor. Ancak giriş uzun zaman önce Sekhema Deshret tarafından mühürlendi. Mührünü kırıp Mines'a girmenin bir yolunu bul."
+    },
+    {
+      "context": "The Eternal Nightmare (map pin)",
+      "en": "Find a way into the mountain",
+      "tr": "Dağın içine girmenin bir yolunu bul"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Dialla wants you to destroy the darkness in the mountain. Talk to Oyun for advice.",
+      "tr": "Dialla dağdaki karanlığı yok etmeni istiyor. Tavsiye için Oyun ile konuş."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Talk to Oyun",
+      "tr": "Oyun ile konuş"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "You have reached Highgate, an encampment occupied by the Maraketh. Dialla is here waiting for you. Talk to her and see what she wants.",
+      "tr": "Marakethlerin yaşadığı bir yerleşim olan Highgate'e ulaştın. Dialla burada seni bekliyor. Onunla konuş ve ne istediğini öğren."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Dialla has asked you to go to Highgate, north of the Aqueduct. Travel there to learn more.",
+      "tr": "Dialla senden Aqueduct'ın kuzeyindeki Highgate'e gitmeni istedi. Daha fazlasını öğrenmek için oraya git."
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Go to Highgate",
+      "tr": "Highgate'e git"
+    },
+    {
+      "context": "The Eternal Nightmare",
+      "en": "Dialla is waiting for you on the Aqueduct. Talk to her and see what she wants.",
+      "tr": "Dialla seni Aqueduct'ta bekliyor. Onunla konuş ve ne istediğini öğren."
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Quest Complete - You have slain Voll and used Deshret's Banner to break her Seal and reopen the Mines. Oyun has rewarded you.",
+      "tr": "Görev Tamamlandı - Voll'u öldürdün ve Deshret's Banner ile Deshret'in Mührünü kırıp Mines'ı yeniden açtın. Oyun seni ödüllendirdi."
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Quest Complete - You have slain Voll and used Deshret's Banner to break her Seal and reopen the Mines. Talk to Oyun in town for a reward.",
+      "tr": "Görev Tamamlandı - Voll'u öldürdün ve Deshret's Banner ile Deshret'in Mührünü kırıp Mines'ı yeniden açtın. Ödülün için kasabada Oyun ile konuş."
+    },
+    {
+      "context": "Breaking the Seal (map pin)",
+      "en": "Talk to Oyun for your reward",
+      "tr": "Ödülün için Oyun ile konuş"
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "You have used Deshret's Banner to break her Seal and gain access to the Mines. Talk to Oyun in town for a reward.",
+      "tr": "Deshret's Banner ile Deshret'in Mührünü kırıp Mines'a girişi açtın. Ödülün için kasabada Oyun ile konuş."
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Talk to Oyun for a reward",
+      "tr": "Ödül için Oyun ile konuş"
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Use Deshret's Banner in town to break her Seal and gain access to the Mines.",
+      "tr": "Deshret'in Mührünü kırıp Mines'a girmek için kasabada Deshret's Banner'ı kullan."
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Use the Banner to break Deshret's Seal",
+      "tr": "Deshret'in Mührünü kırmak için Sancak'ı kullan"
+    },
+    {
+      "context": "Breaking the Seal (map pin)",
+      "en": "Use Deshret's Banner on the Seal to open the Mines",
+      "tr": "Mines'ı açmak için Deshret's Banner'ı Mühür üzerinde kullan"
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Take Deshret's Banner from the Dried Lake. It can be used in town to break Deshret's Seal and gain access to the Mines.",
+      "tr": "Deshret's Banner'ı Dried Lake'ten al. Kasabada Deshret'in Mührünü kırıp Mines'a girmek için kullanılabilir."
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Take Deshret's Banner",
+      "tr": "Deshret's Banner'ı al"
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Slay Voll and take Deshret's Banner. It can be used in town to break Deshret's Seal and gain access to the Mines.",
+      "tr": "Voll'u öldür ve Deshret's Banner'ı al. Kasabada Deshret'in Mührünü kırıp Mines'a girmek için kullanılabilir."
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Kill Voll",
+      "tr": "Voll'u öldür"
+    },
+    {
+      "context": "Breaking the Seal (map pin)",
+      "en": "Kill Voll and take Deshret's Banner",
+      "tr": "Voll'u öldür ve Deshret's Banner'ı al"
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Find Deshret's Banner in the Dried Lake, then use it in town to break Deshret's Seal and gain access to the Mines.",
+      "tr": "Deshret's Banner'ı Dried Lake'te bul, sonra kasabada Deshret'in Mührünü kırıp Mines'a girmek için kullan."
+    },
+    {
+      "context": "Breaking the Seal",
+      "en": "Find Deshret's Banner",
+      "tr": "Deshret's Banner'ı bul"
+    },
+    {
+      "context": "Breaking the Seal (map pin)",
+      "en": "Find Deshret's Banner in the Dried Lake",
+      "tr": "Deshret's Banner'ı Dried Lake'te bul"
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Quest Complete - You have killed Kaom and delivered the Eye of Fury to Dialla. She has rewarded you.",
+      "tr": "Görev Tamamlandı - Kaom'u öldürdün ve Eye of Fury'yi Dialla'ya teslim ettin. Dialla seni ödüllendirdi."
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Quest Complete - You have killed Kaom and delivered the Eye of Fury to Dialla. Talk to her in town for a reward.",
+      "tr": "Görev Tamamlandı - Kaom'u öldürdün ve Eye of Fury'yi Dialla'ya teslim ettin. Ödülün için kasabada onunla konuş."
+    },
+    {
+      "context": "The King of Fury (map pin)",
+      "en": "Talk to Dialla in town for a reward",
+      "tr": "Ödül için kasabada Dialla ile konuş"
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Quest Complete - You have killed Kaom and delivered the Eye of Fury to Dialla. Once you have delivered both Eyes, she will reward you.",
+      "tr": "Görev Tamamlandı - Kaom'u öldürdün ve Eye of Fury'yi Dialla'ya teslim ettin. İki Eye'ı da teslim ettiğinde seni ödüllendirecek."
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Dialla requires the Eye of Fury to activate the Rapture Device. Deliver it to her in the Mines.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Fury'ye ihtiyacı var. Onu Mines'ta Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Deliver the Eye of Fury to Dialla",
+      "tr": "Eye of Fury'yi Dialla'ya teslim et"
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Dialla requires the Eye of Fury to activate the Rapture Device. Take it and deliver it to Dialla in the Mines.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Fury'ye ihtiyacı var. Onu al ve Mines'ta Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Take the Eye of Fury",
+      "tr": "Eye of Fury'yi al"
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Dialla requires the Eye of Fury to activate the Rapture Device, but it is guarded by King Kaom. Kill him and deliver the Eye to Dialla.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Fury'ye ihtiyacı var, ama onu Kral Kaom koruyor. Onu öldür ve Eye'ı Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Kill Kaom",
+      "tr": "Kaom'u öldür"
+    },
+    {
+      "context": "The King of Fury",
+      "en": "Dialla requires the Eye of Fury to activate the Rapture Device, but it is guarded by King Kaom. Take it from him and deliver it to Dialla.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Fury'ye ihtiyacı var, ama onu Kral Kaom koruyor. Onu elinden al ve Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Fury (map pin)",
+      "en": "Find Kaom and the Eye of Fury",
+      "tr": "Kaom'u ve Eye of Fury'yi bul"
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Quest Complete - You have killed Daresso and delivered the Eye of Desire to Dialla. She has rewarded you.",
+      "tr": "Görev Tamamlandı - Daresso'yu öldürdün ve Eye of Desire'ı Dialla'ya teslim ettin. Dialla seni ödüllendirdi."
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Quest Complete - You have killed Daresso and delivered the Eye of Desire to Dialla. Talk to her in town for a reward.",
+      "tr": "Görev Tamamlandı - Daresso'yu öldürdün ve Eye of Desire'ı Dialla'ya teslim ettin. Ödülün için kasabada onunla konuş."
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Quest Complete - You have killed Daresso and delivered the Eye of Desire to Dialla. Once you have delivered both Eyes, she will reward you.",
+      "tr": "Görev Tamamlandı - Daresso'yu öldürdün ve Eye of Desire'ı Dialla'ya teslim ettin. İki Eye'ı da teslim ettiğinde seni ödüllendirecek."
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Dialla requires the Eye of Desire to activate the Rapture Device. Deliver it to her in the Mines.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Desire'a ihtiyacı var. Onu Mines'ta Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Deliver the Eye of Desire to Dialla",
+      "tr": "Eye of Desire'ı Dialla'ya teslim et"
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Dialla requires the Eye of Desire to activate the Rapture Device. Take it and deliver it to Dialla in the Mines.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Desire'a ihtiyacı var. Onu al ve Mines'ta Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Take the Eye of Desire",
+      "tr": "Eye of Desire'ı al"
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Dialla requires the Eye of Desire to activate the Rapture Device, but it is guarded by Daresso, King of Swords. Kill him and deliver the Eye to Dialla.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Desire'a ihtiyacı var, ama onu Kılıçların Kralı Daresso koruyor. Onu öldür ve Eye'ı Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Kill Daresso",
+      "tr": "Daresso'yu öldür"
+    },
+    {
+      "context": "The King of Desire",
+      "en": "Dialla requires the Eye of Desire to activate the Rapture Device, but it is guarded by Daresso, King of Swords. Take it from him and deliver it to Dialla.",
+      "tr": "Dialla'nın Rapture Device'ı çalıştırmak için Eye of Desire'a ihtiyacı var, ama onu Kılıçların Kralı Daresso koruyor. Onu elinden al ve Dialla'ya teslim et."
+    },
+    {
+      "context": "The King of Desire (map pin)",
+      "en": "Find Daresso and the Eye of Desire",
+      "tr": "Daresso'yu ve Eye of Desire'ı bul"
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Quest Complete - You have found Malachai's three organs and delivered them to Piety.",
+      "tr": "Görev Tamamlandı - Malachai'nin üç organını buldun ve Piety'ye teslim ettin."
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Piety requires three of Malachai's organs to gain access to the Black Core. Deliver the remaining organs to her.",
+      "tr": "Piety'nin Black Core'a girmek için Malachai'nin üç organına ihtiyacı var. Kalan organları ona teslim et."
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Deliver the organs to Piety",
+      "tr": "Organları Piety'ye teslim et"
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Piety requires three of Malachai's organs to gain access to the Black Core. Find the remaining organ and deliver it to her.",
+      "tr": "Piety'nin Black Core'a girmek için Malachai'nin üç organına ihtiyacı var. Kalan organı bul ve ona teslim et."
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Find the remaining organ",
+      "tr": "Kalan organı bul"
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Piety requires three of Malachai's organs to gain access to the Black Core. Deliver the remaining organ to her.",
+      "tr": "Piety'nin Black Core'a girmek için Malachai'nin üç organına ihtiyacı var. Kalan organı ona teslim et."
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Deliver the organ to Piety",
+      "tr": "Organı Piety'ye teslim et"
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Piety requires three of Malachai's organs to gain access to the Black Core. Find the two remaining organs and deliver them to her.",
+      "tr": "Piety'nin Black Core'a girmek için Malachai'nin üç organına ihtiyacı var. Kalan iki organı bul ve ona teslim et."
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Find the remaining organs",
+      "tr": "Kalan organları bul"
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Piety requires three of Malachai's organs to gain access to the Black Core. Find them and deliver them to her.",
+      "tr": "Piety'nin Black Core'a girmek için Malachai'nin üç organına ihtiyacı var. Onları bul ve ona teslim et."
+    },
+    {
+      "context": "Corpus Malachus",
+      "en": "Find Malachai's organs",
+      "tr": "Malachai'nin organlarını bul"
+    },
+    {
+      "context": "An Indomitable Spirit",
+      "en": "Quest Complete - You have freed the ancient spirit of Sekhema Deshret and received {0} from Tasuni.",
+      "tr": "Görev Tamamlandı - Sekhema Deshret'in kadim ruhunu özgür bıraktın ve Tasuni'den {0} aldın."
+    },
+    {
+      "context": "An Indomitable Spirit",
+      "en": "Quest Complete - You have freed the ancient spirit of Sekhema Deshret and received a Skill Book from Tasuni. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Sekhema Deshret'in kadim ruhunu özgür bıraktın ve Tasuni'den bir Yetenek Kitabı aldın. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "An Indomitable Spirit",
+      "en": "Quest Complete - You have freed the ancient spirit of Sekhema Deshret. Talk to Tasuni in town for a reward.",
+      "tr": "Görev Tamamlandı - Sekhema Deshret'in kadim ruhunu özgür bıraktın. Ödül için kasabada Tasuni ile konuş."
+    },
+    {
+      "context": "An Indomitable Spirit (map pin)",
+      "en": "Talk to Tasuni in town for your reward",
+      "tr": "Ödülün için kasabada Tasuni ile konuş"
+    },
+    {
+      "context": "An Indomitable Spirit",
+      "en": "You have found Deshret's spirit trapped in the Mines under Highgate. Free it and Tasuni will reward you.",
+      "tr": "Deshret'in ruhunu Highgate'in altındaki Mines'ta hapsolmuş hâlde buldun. Onu özgür bırak, Tasuni seni ödüllendirecek."
+    },
+    {
+      "context": "An Indomitable Spirit",
+      "en": "Free Deshret's spirit",
+      "tr": "Deshret'in ruhunu özgür bırak"
+    },
+    {
+      "context": "An Indomitable Spirit",
+      "en": "Tasuni can hear the spirit of Deshret calling to him, and wants you to help her. Find her spirit in the Mines and free it.",
+      "tr": "Tasuni, Deshret'in ruhunun kendisine seslendiğini duyuyor ve ona yardım etmeni istiyor. Ruhunu Mines'ta bul ve özgür bırak."
+    },
+    {
+      "context": "An Indomitable Spirit",
+      "en": "Find Deshret's spirit",
+      "tr": "Deshret'in ruhunu bul"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "You have climbed the Ascent of Mt. Veruso and activated the Resonator device. Now enter the portal back to Oriath.",
+      "tr": "Mt. Veruso'nun Ascent'ine tırmandın ve Resonator cihazını çalıştırdın. Şimdi Oriath'a geri dönen portala gir."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Enter the portal to Oriath",
+      "tr": "Oriath portalına gir"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "You have climbed the Ascent of Mt. Veruso and found the Resonator device. Activate it to open a portal back to Oriath.",
+      "tr": "Mt. Veruso'nun Ascent'ine tırmandın ve Resonator cihazını buldun. Oriath'a geri dönen bir portal açmak için onu çalıştır."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Activate the Resonator",
+      "tr": "Resonator'ı çalıştır"
+    },
+    {
+      "context": "Return to Oriath (map pin)",
+      "en": "Activate the Resonator and travel back to Oriath",
+      "tr": "Resonator'ı çalıştır ve Oriath'a geri dön"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Climb the Ascent of Mt. Veruso to find the portal back to Oriath.",
+      "tr": "Oriath'a geri dönen portalı bulmak için Mt. Veruso'nun Ascent'ine tırman."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Climb the mountain",
+      "tr": "Dağa tırman"
+    },
+    {
+      "context": "Return to Oriath (map pin)",
+      "en": "Climb the Ascent to find the portal back to Oriath",
+      "tr": "Oriath'a geri dönen portalı bulmak için Ascent'e tırman"
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "Access the Ascent from the eastern side of Highgate, and climb Mt. Veruso to find the portal back to Oriath.",
+      "tr": "Ascent'e Highgate'in doğu tarafından gir ve Oriath'a geri dönen portalı bulmak için Mt. Veruso'ya tırman."
+    },
+    {
+      "context": "Return to Oriath",
+      "en": "The exit to the Ascent is now open",
+      "tr": "Ascent'e çıkış artık açık"
+    },
+    {
+      "context": "Return to Oriath (map pin)",
+      "en": "Access the Ascent from the eastern side of Highgate",
+      "tr": "Ascent'e Highgate'in doğu tarafından gir"
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Quest Complete - You have found some Voltaxic Sulphite for Niko and gained access to his Mine Encampment.",
+      "tr": "Görev Tamamlandı - Niko için biraz Voltaxic Sulphite buldun ve onun Mine Encampment'ına erişim kazandın."
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Talk to Niko at the Mine Encampment.",
+      "tr": "Mine Encampment'ta Niko ile konuş."
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Talk to Niko",
+      "tr": "Niko ile konuş"
+    },
+    {
+      "context": "Niko's Fuel (map pin)",
+      "en": "Talk to Niko at the Mine Encampment",
+      "tr": "Mine Encampment'ta Niko ile konuş"
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Visit Niko's Mine Encampment from a waypoint or by talking to him.",
+      "tr": "Niko'nun Mine Encampment'ına bir waypoint'ten ya da onunla konuşarak git."
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Visit Niko's Mine Encampment",
+      "tr": "Niko'nun Mine Encampment'ına git"
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Talk to Niko about the Voltaxic Sulphite you have found.",
+      "tr": "Bulduğun Voltaxic Sulphite hakkında Niko ile konuş."
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Collect Voltaxic Sulphite for Niko.",
+      "tr": "Niko için Voltaxic Sulphite topla."
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Collect Voltaxic Sulphite",
+      "tr": "Voltaxic Sulphite topla"
+    },
+    {
+      "context": "Niko's Fuel (map pin)",
+      "en": "Collect Voltaxic Sulphite ({0}/{1})",
+      "tr": "Voltaxic Sulphite topla ({0}/{1})"
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Niko wants you to find a vein of Voltaxic Sulphite. Search the Mines under Highgate for some.",
+      "tr": "Niko bir Voltaxic Sulphite damarı bulmanı istiyor. Highgate'in altındaki Mines'ta ara."
+    },
+    {
+      "context": "Niko's Fuel",
+      "en": "Find some Voltaxic Sulphite",
+      "tr": "Biraz Voltaxic Sulphite bul"
+    },
+    {
+      "context": "Niko's Fuel (map pin)",
+      "en": "Search the Mines for a vein of Voltaxic Sulphite",
+      "tr": "Mines'ta bir Voltaxic Sulphite damarı ara"
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Quest Complete - You have successfully delved into the Azurite Mine.",
+      "tr": "Görev Tamamlandı - Azurite Mine'ın derinliklerine başarıyla indin."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Talk to Niko at the Mine Encampment about the Azurite.",
+      "tr": "Azurite hakkında Mine Encampment'ta Niko ile konuş."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Collect enough Azurite to craft some mining supplies.",
+      "tr": "Biraz maden malzemesi üretmeye yetecek kadar Azurite topla."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Collect Azurite",
+      "tr": "Azurite topla"
+    },
+    {
+      "context": "Niko's Mine (map pin)",
+      "en": "Collect Azurite ({0}/{1})",
+      "tr": "Azurite topla ({0}/{1})"
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Defeat the monsters to collect the Azurite.",
+      "tr": "Azurite'ı toplamak için canavarları yen."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Defeat the monsters",
+      "tr": "Canavarları yen"
+    },
+    {
+      "context": "Niko's Mine (map pin)",
+      "en": "Defeat the monsters to collect the Azurite",
+      "tr": "Azurite'ı toplamak için canavarları yen"
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Activate the Azurite Vein near the Crawler.",
+      "tr": "Crawler'ın yanındaki Azurite Vein'i çalıştır."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Collect the Azurite",
+      "tr": "Azurite'ı topla"
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Follow the Crawler to the next Azurite Vein.",
+      "tr": "Bir sonraki Azurite Vein'e kadar Crawler'ı takip et."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Follow the Crawler",
+      "tr": "Crawler'ı takip et"
+    },
+    {
+      "context": "Niko's Mine (map pin)",
+      "en": "Follow the Crawler to find an Azurite Vein",
+      "tr": "Bir Azurite Vein bulmak için Crawler'ı takip et"
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Activate the Crawler and direct it to the next Azurite Vein.",
+      "tr": "Crawler'ı çalıştır ve onu bir sonraki Azurite Vein'e yönlendir."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Activate the Crawler",
+      "tr": "Crawler'ı çalıştır"
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Talk to Niko in the Azurite Mine.",
+      "tr": "Azurite Mine'da Niko ile konuş."
+    },
+    {
+      "context": "Niko's Mine (map pin)",
+      "en": "Talk to Niko in the Azurite Mine",
+      "tr": "Azurite Mine'da Niko ile konuş"
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Enter the Azurite Mine from the Mine Encampment.",
+      "tr": "Azurite Mine'a Mine Encampment'tan gir."
+    },
+    {
+      "context": "Niko's Mine",
+      "en": "Enter the Azurite Mine",
+      "tr": "Azurite Mine'a gir"
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Quest Complete - You have successfully used dynamite to destroy a fractured wall and gained access to the treasure behind it.",
+      "tr": "Görev Tamamlandı - Dinamitle bir Fractured Wall'u başarıyla yıktın ve ardındaki hazineye ulaştın."
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Find a fractured wall within the Azurite Mine and use dynamite to destroy it.",
+      "tr": "Azurite Mine'da bir Fractured Wall bul ve dinamitle yık."
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Use dynamite on a Fractured Wall",
+      "tr": "Bir Fractured Wall üzerinde dinamit kullan"
+    },
+    {
+      "context": "Niko's Explosives (map pin)",
+      "en": "Use dynamite to destroy a Fractured Wall",
+      "tr": "Bir Fractured Wall'u dinamitle yık"
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Talk to Niko about your dynamite and flares.",
+      "tr": "Dinamitin ve işaret fişeklerin hakkında Niko ile konuş."
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Spend Azurite at the Voltaxic Generator to craft a dynamite at the Mine Encampment.",
+      "tr": "Mine Encampment'taki Voltaxic Generator'da Azurite harcayarak bir dinamit üret."
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Craft a dynamite at the Generator",
+      "tr": "Generator'da bir dinamit üret"
+    },
+    {
+      "context": "Niko's Explosives (map pin)",
+      "en": "Use the Voltaxic Generator to craft a dynamite",
+      "tr": "Voltaxic Generator ile bir dinamit üret"
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Spend Azurite at the Voltaxic Generator to craft two flares at the Mine Encampment.",
+      "tr": "Mine Encampment'taki Voltaxic Generator'da Azurite harcayarak iki işaret fişeği üret."
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Craft two flares at the Generator",
+      "tr": "Generator'da iki işaret fişeği üret"
+    },
+    {
+      "context": "Niko's Explosives (map pin)",
+      "en": "Use the Voltaxic Generator to craft two flares",
+      "tr": "Voltaxic Generator ile iki işaret fişeği üret"
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Spend Azurite at the Voltaxic Generator to craft two flares and a dynamite at the Mine Encampment.",
+      "tr": "Mine Encampment'taki Voltaxic Generator'da Azurite harcayarak iki işaret fişeği ve bir dinamit üret."
+    },
+    {
+      "context": "Niko's Explosives",
+      "en": "Craft two flares and a dynamite at the Generator",
+      "tr": "Generator'da iki işaret fişeği ve bir dinamit üret"
+    },
+    {
+      "context": "Niko's Explosives (map pin)",
+      "en": "Use the Voltaxic Generator to craft two flares and a dynamite",
+      "tr": "Voltaxic Generator ile iki işaret fişeği ve bir dinamit üret"
+    }
+  ]
+}
