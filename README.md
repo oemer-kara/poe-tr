@@ -154,6 +154,41 @@ Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşu
 
 Hikâye boyunca karşılaşılan, daha önce çevrilmemiş 400 kadar tekil metin (1.874 diyalog satırı birlikte): boss replikleri (Brutus, Gravicius, Dominus, Piety, Izaro, Jamanra, Darnaw), Lab sınav tabletleri, Karui taşları, Beach Encampment sürgün belgeleri, Sarn Kütüphanesi kitapları, Vaal mektupları, vitray pencereler, Tutorial NPC ve Tane, Weylam, Helena, Divinia, Fairgraves, Lilly, Rigwald, Victario gibi NPC'lerin kalan satırları. Dosyalar `*_extra.json`, `lore.json` ve NPC adlarıyla ilgili act klasörlerinde. Lig, Atlas, MTX ve tekrar eden savaş çığlıkları çevrilmedi.
 
+### Lig Mekanikleri
+
+<!-- leagues:start -->
+| Lig | Diyalog | Durum |
+|-----|---------|-------|
+| `mercenaries` | 0 / 3015 | ⏳ Bekliyor |
+| `heist` | 0 / 2630 | ⏳ Bekliyor |
+| `betrayal` | 11 / 2404 | 🚧 Devam ediyor |
+| `maven` | 0 / 2170 | ⏳ Bekliyor |
+| `cosmetic` | 13 / 1990 | 🚧 Devam ediyor |
+| `atlas` | 2 / 1794 | 🚧 Devam ediyor |
+| `settlers-of-kalguur` | 17 / 1478 | 🚧 Devam ediyor |
+| `trial-of-the-ancestors` | 0 / 1445 | ⏳ Bekliyor |
+| `ultimatum` | 1 / 1015 | 🚧 Devam ediyor |
+| `deepwater` | 0 / 827 | ⏳ Bekliyor |
+| `expedition` | 0 / 807 | ⏳ Bekliyor |
+| `breach` | 0 / 627 | ⏳ Bekliyor |
+| `augury` | 0 / 519 | ⏳ Bekliyor |
+| `mirage` | 1 / 414 | 🚧 Devam ediyor |
+| `synthesis` | 10 / 415 | 🚧 Devam ediyor |
+| `affliction` | 0 / 323 | ⏳ Bekliyor |
+| `legion` | 0 / 318 | ⏳ Bekliyor |
+| `unsorted-boss-shouts` | 0 / 237 | ⏳ Bekliyor |
+| `delve` | 0 / 191 | ⏳ Bekliyor |
+| `delirium` | 0 / 168 | ⏳ Bekliyor |
+| `necropolis` | 0 / 166 | ⏳ Bekliyor |
+| `harvest` | 0 / 104 | ⏳ Bekliyor |
+| `blight` | 0 / 72 | ⏳ Bekliyor |
+| `incursion` | 0 / 62 | ⏳ Bekliyor |
+| `bestiary` | 0 / 46 | ⏳ Bekliyor |
+| `abyss` | 0 / 3 | ⏳ Bekliyor |
+<!-- leagues:end -->
+
+Tablo `node tools/extract_league.mjs` ile güncellenir. Çalışma şekli aşağıdaki Lig Mekanikleri bölümünde.
+
 ## Lig Mekanikleri
 
 Lig diyalogları act yapısına benzer şekilde `leagues/<lig>/<konuşmacı>.json` altında tutulur (aynı `{npc, league, dialogues}` formatı, `patch_dat.mjs` hepsini otomatik yükler). Durum ve yapılacaklar listesi: [`leagues/TODO.md`](leagues/TODO.md).
@@ -277,7 +312,7 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Avarius**: Innocence'a teslim olmuş Yüce Tapınakçı. Kısa, ürpertici, kendinden geçmiş konuşur.
   - **Lilly Roth**: Kaba, işine bakan kaptan. Kısa ve sert konuşur.
   - **Weylam Roth**: Kaba, küfürbaz hayalet korsan. Kısa, hırçın cümleler; denizci ağzı ("yiğidim", "ahbap") ve sövgüyle konuşur.
-  - **Irasha**: Geleneklere bağlı, sert ve dobra Maraketh savaşçısı. Erkeklere ve yabancılara kuşkuyla bakar; kısa, keskin, bazen küfürlü konuşur.
+  - **Irasha**: Geleneklere bağlı, sert ve dobra Maraketh savaşçısı. Erkeklere ve yabancılara kuşkuyla bakar; kısa, keskin, bazen küfürlü konuşur.
   - **Johan**: Kalguurlu Kralın Eli, Kingsmarch Hazinedarı. Ölçülü, nazik, resmî ama sıcak; düzgün cümleler kurar.
   - **Tane**: Azatlı, kuşkucu simyacı. Soğuk, kitabi ve felsefi konuşur; acı geçmişine kuru bir sesle değinir.
   - **Raulf**: Meridian Free Traders loncasından neşeli işe alım memuru. Konuşkan, ticari, biraz kendini beğenmiş.

@@ -119,6 +119,15 @@ function main() {
   ].join('\n');
   mkdirSync(join(root, 'leagues'), { recursive: true });
   writeFileSync(join(root, 'leagues', 'TODO.md'), md);
+
+  // README progress table sits between the leagues markers; its line endings are kept.
+  const readme = join(root, 'README.md');
+  const text = readFileSync(readme, 'utf-8');
+  const nl = text.includes('\r\n') ? '\r\n' : '\n';
+  const status = (x) => (!x.todo ? '✅ Tamamlandı' : x.todo < x.total ? '🚧 Devam ediyor' : '⏳ Bekliyor');
+  const table = ['| Lig | Diyalog | Durum |', '|-----|---------|-------|',
+    ...lines.map((x) => `| \`${x.l}\` | ${x.total - x.todo} / ${x.total} | ${status(x)} |`)].join(nl);
+  writeFileSync(readme, text.replace(/<!-- leagues:start -->[\s\S]*?<!-- leagues:end -->/, `<!-- leagues:start -->${nl}${table}${nl}<!-- leagues:end -->`));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) main();
