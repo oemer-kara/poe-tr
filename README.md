@@ -136,7 +136,7 @@ Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çe
 | Bannon | 10 | ✅ Tamamlandı |
 | Vilenta (boss) | 13 | ✅ Tamamlandı |
 
-Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çevrildi. Lig satırları da çevrildi: Divinia (Sanctum), Jun, Loyal Companion ve Kitava'ya ait metinler (Utula'nın kitabı, Avarius'un şiiri, Kitava Heykeli). Quest eşyaları (Staff of Avarius, Teardrop, Elixir of Allure) İngilizce kalır.
+Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çevrildi. Lig satırları da çevrildi: Sanctum (Divinia, Lycia), Jun, Zana ve Venarius (Ossuary anıları), Weylam, Loyal Companion ve Kitava'ya ait metinler (Utula'nın kitabı, Avarius'un şiiri, Kitava Heykeli). Quest eşyaları (Staff of Avarius, Teardrop, Elixir of Allure) İngilizce kalır.
 
 Henüz çevrilmemiş: Epilog ve sonrası.
 

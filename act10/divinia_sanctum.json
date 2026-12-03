@@ -1,0 +1,576 @@
+{
+  "npc": "Divinia (Sanctum)",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "DiviniaFellshrineRuinsIntroductionIfNotForestEncampment",
+      "topic": "Divinia Fellshrine Ruins Introduction If Not Forest Encampment",
+      "en": "It's wonderful to see a fellow explorer! What a stroke of good luck. My name is Divinia – I am a Templar academic and relic enthusiast. I have stumbled upon an abandoned Templar enclave beneath the Fellshrine Ruins, not far from here. Will you join me in uncovering its secrets?",
+      "tr": "Bir keşif arkadaşı görmek harika! Ne şans. Adım Divinia, bir Templar akademisyeniyim ve kalıntı meraklısıyım. Buradan çok uzakta olmayan Fellshrine Ruins'in altında terk edilmiş bir Templar yerleşkesine rastladım. Sırlarını ortaya çıkarmak için bana katılır mısın?"
+    },
+    {
+      "id": "DiviniaFellshrineRuinsIntroductionIfForestEncampment",
+      "topic": "Divinia Fellshrine Ruins Introduction If Forest Encampment",
+      "en": "This may be a grim place, but it's an important historical site. We're not far from the Sanctum now. Let's make our way there.",
+      "tr": "Burası kasvetli olabilir ama önemli bir tarihî alan. Artık Sanctum'a pek uzak değiliz. Oraya gidelim."
+    },
+    {
+      "id": "DiviniaOnFellshrineRuinsWhileFollowingPlayer",
+      "topic": "Divinia On Fellshrine Ruins While Following Player",
+      "en": "This place is truly something to behold. History took place here, in these very wetlands. Archbishop Geofri, Maligaro the Inquisitor... They were real people, accomplishing real things that stood the test of time. It's like history is coming to life, and we are witnessing it firsthand.",
+      "tr": "Burası gerçekten görülmeye değer. Tarih tam da bu bataklıklarda yaşandı. Başpiskopos Geofri, Engizisyoncu Maligaro... Onlar gerçek insanlardı, zamana dayanan gerçek işler başardılar. Sanki tarih canlanıyor ve biz onu ilk elden izliyoruz."
+    },
+    {
+      "id": "DiviniaFellshrineRuinsSanctumSighted",
+      "topic": "Divinia Fellshrine Ruins Sanctum Sighted",
+      "en": "That's it! The Sanctum. I can't believe we're here at last. We should make our way inside.",
+      "tr": "İşte bu! Sanctum. Sonunda burada olduğumuza inanamıyorum. İçeri girelim."
+    },
+    {
+      "id": "DiviniaFellshrineRuinsEntranceBarrierBroken",
+      "topic": "Divinia Fellshrine Ruins Entrance Barrier Broken",
+      "en": "Let's delve into history, shall we?",
+      "tr": "Tarihin derinliklerine dalalım mı?"
+    },
+    {
+      "id": "DiviniaSanctumEntranceCommentOnSanctum",
+      "topic": "Divinia Sanctum Entrance Comment On Sanctum",
+      "en": "This place is... well, decrepit. But it's a bastion of knowledge. Ancient Templars once walked these very halls. Who knows what we'll find...",
+      "tr": "Burası... şey, harap. Ama bir bilgi kalesi. Kadim Templar'lar bu salonlarda yürürdü. Kim bilir ne bulacağız..."
+    },
+    {
+      "id": "DiviniaSanctumEntranceCommentOnSanctumAlternate",
+      "topic": "Divinia Sanctum Entrance Comment On Sanctum Alternate",
+      "en": "It's a little odd that this place seems so... 'lived-in'. I thought it was abandoned, and lost to living memory. ",
+      "tr": "Burasının bu kadar... 'yaşanmış' görünmesi biraz tuhaf. Terk edildiğini, yaşayanların belleğinden silindiğini sanıyordum."
+    },
+    {
+      "id": "DiviniaSanctumEntranceCommentOnRelics",
+      "topic": "Divinia Sanctum Entrance Comment On Relics",
+      "en": "What really excites me is the possibility of finding relics here. I mean, think of the historical and archaeological implications! We might glean true insight into ancient Templar history... a lot can be inferred from their burial practices, their scripture, their artefacts. We might even unearth the truth about why this Sanctum is here at all.",
+      "tr": "Beni asıl heyecanlandıran, burada relic bulma ihtimali. Düşün, tarihî ve arkeolojik sonuçlarını! Kadim Templar tarihine dair gerçek bir kavrayış edinebiliriz... gömme âdetlerinden, kutsal metinlerinden, eserlerinden çok şey çıkarılabilir. Bu Sanctum'un neden burada olduğuna dair gerçeği bile gün yüzüne çıkarabiliriz."
+    },
+    {
+      "id": "DiviniaSanctumEntranceRelicDeviceSighted",
+      "topic": "Divinia Sanctum Entrance Relic Device Sighted",
+      "en": "This chantry... It must be a Templar device of some kind. There are engraved hollows within it, seemingly intended for artefacts. If you arrange relics on the chantry, you may invoke some kind of holy power.",
+      "tr": "Bu şapel... Bir tür Templar aygıtı olmalı. İçinde eserler için tasarlanmış gibi görünen oyma çukurlar var. Relic'leri şapele dizersen bir tür kutsal gücü uyandırabilirsin."
+    },
+    {
+      "id": "DiviniaSanctumEntranceRelicDeviceQuestComplete",
+      "topic": "Divinia Sanctum Entrance Relic Device Quest Complete",
+      "en": "Here, take this relic I found. It may prove useful.",
+      "tr": "Al, bulduğum şu relic'i al. İşine yarayabilir."
+    },
+    {
+      "id": "DiviniaSanctumEntranceRelicDeviceQuestCompleteAlternate",
+      "topic": "Divinia Sanctum Entrance Relic Device Quest Complete Alternate",
+      "en": "You're... faintly glowing? And rather less dusty. Seems like you really are drawing on something sacred.",
+      "tr": "Sen... hafifçe parlıyor musun? Hem de çok daha az tozlusun. Görünen o ki gerçekten kutsal bir şeyden güç çekiyorsun."
+    },
+    {
+      "id": "DiviniaSanctumEntranceOnTemplars",
+      "topic": "Divinia Sanctum Entrance On Templars",
+      "en": "I couldn't imagine renouncing a path of righteousness. I spent decades rifling through papyrus in the Archives, and being here is like seeing it all come to life.",
+      "tr": "Doğruluk yolundan vazgeçmeyi hayal bile edemem. Arşivlerde papirüs karıştırarak on yıllar geçirdim ve burada olmak hepsinin canlanmasını görmek gibi."
+    },
+    {
+      "id": "DiviniaSanctumEntranceOnTemplars_Alternate",
+      "topic": "Divinia Sanctum Entrance On Templars_Alternate",
+      "en": "I couldn't imagine renouncing a path of righteousness. I spent decades rifling through papyrus in the Archives, and being here is like seeing it all come to life.",
+      "tr": "Doğruluk yolundan vazgeçmeyi hayal bile edemem. Arşivlerde papirüs karıştırarak on yıllar geçirdim ve burada olmak hepsinin canlanmasını görmek gibi."
+    },
+    {
+      "id": "DiviniaSanctumEntranceOnTemplars_AlternateAlternate",
+      "topic": "Divinia Sanctum Entrance On Templars_Alternate Alternate",
+      "en": "I couldn't imagine renouncing a path of righteousness. I spent decades rifling through papyrus in the Archives, and being here is like seeing it all come to life.",
+      "tr": "Doğruluk yolundan vazgeçmeyi hayal bile edemem. Arşivlerde papirüs karıştırarak on yıllar geçirdim ve burada olmak hepsinin canlanmasını görmek gibi."
+    },
+    {
+      "id": "DiviniaSanctumEntranceOnSanctum",
+      "topic": "Divinia Sanctum Entrance On Sanctum",
+      "en": "I'm so happy to be here... though this place does send shivers down my spine. I'm glad you're here – the very thought of fighting turns my stomach.",
+      "tr": "Burada olduğuma çok sevindim... gerçi burası omurgamdan aşağı ürperti yolluyor. Senin burada olmana sevindim; savaş düşüncesi bile midemi bulandırıyor."
+    },
+    {
+      "id": "DiviniaSanctumEntranceOnFellshrine",
+      "topic": "Divinia Sanctum Entrance On Fellshrine",
+      "en": "It's strange to think that we're beneath the Fellshrine Ruins themselves; a vital part of Wraeclastian history, where heroism and atrocities took place.",
+      "tr": "Fellshrine Ruins'in tam altında olduğumuzu düşünmek tuhaf; Wraeclast tarihinin hayati bir parçası, kahramanlıkların ve vahşetlerin yaşandığı yer."
+    },
+    {
+      "id": "DiviniaSanctumEntranceOnGeofri",
+      "topic": "Divinia Sanctum Entrance On Geofri",
+      "en": "I still remember where I was when I read about the fate of Archbishop Geofri. I wouldn't wish it upon anyone.",
+      "tr": "Başpiskopos Geofri'nin akıbetini okuduğum zaman nerede olduğumu hâlâ hatırlıyorum. Kimseye reva görmem."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchasedRandom",
+      "topic": "Divinia Merchant Minor Boon Purchased Random",
+      "en": "This should help... a bit.",
+      "tr": "Bu biraz yardımcı olmalı..."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased2",
+      "topic": "Divinia Merchant Minor Boon Purchased2",
+      "en": "This should help... a bit.",
+      "tr": "Bu biraz yardımcı olmalı..."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased3",
+      "topic": "Divinia Merchant Minor Boon Purchased3",
+      "en": "This should help... a bit.",
+      "tr": "Bu biraz yardımcı olmalı..."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased4",
+      "topic": "Divinia Merchant Minor Boon Purchased4",
+      "en": "One step closer.",
+      "tr": "Bir adım daha yakın."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased5",
+      "topic": "Divinia Merchant Minor Boon Purchased5",
+      "en": "One step closer.",
+      "tr": "Bir adım daha yakın."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased6",
+      "topic": "Divinia Merchant Minor Boon Purchased6",
+      "en": "One step closer.",
+      "tr": "Bir adım daha yakın."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased7",
+      "topic": "Divinia Merchant Minor Boon Purchased7",
+      "en": "One step closer.",
+      "tr": "Bir adım daha yakın."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased8",
+      "topic": "Divinia Merchant Minor Boon Purchased8",
+      "en": "Every little bit helps.",
+      "tr": "Her küçük şey yardım eder."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased9",
+      "topic": "Divinia Merchant Minor Boon Purchased9",
+      "en": "Every little bit helps.",
+      "tr": "Her küçük şey yardım eder."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased10",
+      "topic": "Divinia Merchant Minor Boon Purchased10",
+      "en": "Every little bit helps.",
+      "tr": "Her küçük şey yardım eder."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased11",
+      "topic": "Divinia Merchant Minor Boon Purchased11",
+      "en": "Every little bit helps.",
+      "tr": "Her küçük şey yardım eder."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased12",
+      "topic": "Divinia Merchant Minor Boon Purchased12",
+      "en": "Good luck.",
+      "tr": "Bol şans."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased13",
+      "topic": "Divinia Merchant Minor Boon Purchased13",
+      "en": "Good luck.",
+      "tr": "Bol şans."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonPurchased14",
+      "topic": "Divinia Merchant Minor Boon Purchased14",
+      "en": "Good luck.",
+      "tr": "Bol şans."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchasedRandom",
+      "topic": "Divinia Merchant Major Boon Purchased Random",
+      "en": "An awe-inspiring power.",
+      "tr": "Hayranlık uyandıran bir güç."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased2",
+      "topic": "Divinia Merchant Major Boon Purchased2",
+      "en": "An awe-inspiring power.",
+      "tr": "Hayranlık uyandıran bir güç."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased3",
+      "topic": "Divinia Merchant Major Boon Purchased3",
+      "en": "An awe-inspiring power.",
+      "tr": "Hayranlık uyandıran bir güç."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased4",
+      "topic": "Divinia Merchant Major Boon Purchased4",
+      "en": "An awe-inspiring power.",
+      "tr": "Hayranlık uyandıran bir güç."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased5",
+      "topic": "Divinia Merchant Major Boon Purchased5",
+      "en": "Truly, a gift.",
+      "tr": "Gerçekten bir armağan."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased6",
+      "topic": "Divinia Merchant Major Boon Purchased6",
+      "en": "Truly, a gift.",
+      "tr": "Gerçekten bir armağan."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased7",
+      "topic": "Divinia Merchant Major Boon Purchased7",
+      "en": "Truly, a gift.",
+      "tr": "Gerçekten bir armağan."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased8",
+      "topic": "Divinia Merchant Major Boon Purchased8",
+      "en": "Blessed by divine forces.",
+      "tr": "İlahi güçlerce kutsanmış."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased9",
+      "topic": "Divinia Merchant Major Boon Purchased9",
+      "en": "Blessed by divine forces.",
+      "tr": "İlahi güçlerce kutsanmış."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased10",
+      "topic": "Divinia Merchant Major Boon Purchased10",
+      "en": "Blessed by divine forces.",
+      "tr": "İlahi güçlerce kutsanmış."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased11",
+      "topic": "Divinia Merchant Major Boon Purchased11",
+      "en": "Miraculous.",
+      "tr": "Mucizevi."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased12",
+      "topic": "Divinia Merchant Major Boon Purchased12",
+      "en": "Miraculous.",
+      "tr": "Mucizevi."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased13",
+      "topic": "Divinia Merchant Major Boon Purchased13",
+      "en": "Miraculous.",
+      "tr": "Mucizevi."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonPurchased14",
+      "topic": "Divinia Merchant Major Boon Purchased14",
+      "en": "Miraculous.",
+      "tr": "Mucizevi."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchasedRandom",
+      "topic": "Divinia Merchant Relic Purchased Random",
+      "en": "A fine choice.",
+      "tr": "Güzel bir seçim."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased2",
+      "topic": "Divinia Merchant Relic Purchased2",
+      "en": "A fine choice.",
+      "tr": "Güzel bir seçim."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased3",
+      "topic": "Divinia Merchant Relic Purchased3",
+      "en": "A fine choice.",
+      "tr": "Güzel bir seçim."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased4",
+      "topic": "Divinia Merchant Relic Purchased4",
+      "en": "May it serve you well.",
+      "tr": "Sana iyi hizmet etsin."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased5",
+      "topic": "Divinia Merchant Relic Purchased5",
+      "en": "May it serve you well.",
+      "tr": "Sana iyi hizmet etsin."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased6",
+      "topic": "Divinia Merchant Relic Purchased6",
+      "en": "May it serve you well.",
+      "tr": "Sana iyi hizmet etsin."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased7",
+      "topic": "Divinia Merchant Relic Purchased7",
+      "en": "See how it shines in the light?",
+      "tr": "Işıkta nasıl parlıyor, görüyor musun?"
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased8",
+      "topic": "Divinia Merchant Relic Purchased8",
+      "en": "See how it shines in the light?",
+      "tr": "Işıkta nasıl parlıyor, görüyor musun?"
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased9",
+      "topic": "Divinia Merchant Relic Purchased9",
+      "en": "See how it shines in the light?",
+      "tr": "Işıkta nasıl parlıyor, görüyor musun?"
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased10",
+      "topic": "Divinia Merchant Relic Purchased10",
+      "en": "See how it shines in the light?",
+      "tr": "Işıkta nasıl parlıyor, görüyor musun?"
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased11",
+      "topic": "Divinia Merchant Relic Purchased11",
+      "en": "Use it wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased12",
+      "topic": "Divinia Merchant Relic Purchased12",
+      "en": "Use it wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "DiviniaMerchantRelicPurchased13",
+      "topic": "Divinia Merchant Relic Purchased13",
+      "en": "Use it wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonAffectingMerchant_A1",
+      "topic": "Divinia Merchant Major Boon Affecting Merchant_A1",
+      "en": "I'm having a good day, so the prices are better than usual.",
+      "tr": "Bugün keyfim yerinde, o yüzden fiyatlar her zamankinden iyi."
+    },
+    {
+      "id": "DiviniaMerchantMajorBoonAffectingMerchant_A2",
+      "topic": "Divinia Merchant Major Boon Affecting Merchant_A2",
+      "en": "I'm having a good day, so the prices are better than usual.",
+      "tr": "Bugün keyfim yerinde, o yüzden fiyatlar her zamankinden iyi."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonAffectingMerchant_A1",
+      "topic": "Divinia Merchant Minor Boon Affecting Merchant_A1",
+      "en": "I'll give you a better price than usual today.",
+      "tr": "Bugün sana her zamankinden iyi bir fiyat vereceğim."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonAffectingMerchant_A2",
+      "topic": "Divinia Merchant Minor Boon Affecting Merchant_A2",
+      "en": "I'll give you a better price than usual today.",
+      "tr": "Bugün sana her zamankinden iyi bir fiyat vereceğim."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonAffectingMerchant_B1",
+      "topic": "Divinia Merchant Minor Boon Affecting Merchant_B1",
+      "en": "I almost feel compelled to give you these for free. But not quite.",
+      "tr": "Bunları sana neredeyse bedavaya vermek zorunda hissediyorum. Ama tam değil."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonAffectingMerchant_B2",
+      "topic": "Divinia Merchant Minor Boon Affecting Merchant_B2",
+      "en": "I almost feel compelled to give you these for free. But not quite.",
+      "tr": "Bunları sana neredeyse bedavaya vermek zorunda hissediyorum. Ama tam değil."
+    },
+    {
+      "id": "DiviniaMerchantMinorBoonAffectingMerchant_B3",
+      "topic": "Divinia Merchant Minor Boon Affecting Merchant_B3",
+      "en": "I almost feel compelled to give you these for free. But not quite.",
+      "tr": "Bunları sana neredeyse bedavaya vermek zorunda hissediyorum. Ama tam değil."
+    },
+    {
+      "id": "DiviniaMerchantMinorAfflictionAffectingMerchant_A1",
+      "topic": "Divinia Merchant Minor Affliction Affecting Merchant_A1",
+      "en": "Um... There's an extra surcharge today. You got blood on my clothes.",
+      "tr": "Şey... Bugün ek bir ücret var. Kıyafetlerime kan bulaştırdın."
+    },
+    {
+      "id": "DiviniaMerchantMinorAfflictionAffectingMerchant_A2",
+      "topic": "Divinia Merchant Minor Affliction Affecting Merchant_A2",
+      "en": "Um... There's an extra surcharge today. You got blood on my clothes.",
+      "tr": "Şey... Bugün ek bir ücret var. Kıyafetlerime kan bulaştırdın."
+    },
+    {
+      "id": "DiviniaMerchantMajorAfflictionAffectingMerchant_A1",
+      "topic": "Divinia Merchant Major Affliction Affecting Merchant_A1",
+      "en": "You expect me to sell you this ancient relic... for that price? Dream on!",
+      "tr": "Bu kadim relic'i bana o fiyata satmamı mı bekliyorsun?! Hayal et!"
+    },
+    {
+      "id": "DiviniaMerchantMajorAfflictionAffectingMerchant_A2",
+      "topic": "Divinia Merchant Major Affliction Affecting Merchant_A2",
+      "en": "You expect me to sell you this ancient relic... for that price? Dream on!",
+      "tr": "Bu kadim relic'i bana o fiyata satmamı mı bekliyorsun?! Hayal et!"
+    },
+    {
+      "id": "DiviniaMerchantMajorAfflictionAffectingMerchant_B1",
+      "topic": "Divinia Merchant Major Affliction Affecting Merchant_B1",
+      "en": "You've got to be joking!",
+      "tr": "Şaka yapıyor olmalısın!"
+    },
+    {
+      "id": "DiviniaMerchantMajorAfflictionAffectingMerchant_B2",
+      "topic": "Divinia Merchant Major Affliction Affecting Merchant_B2",
+      "en": "You've got to be joking!",
+      "tr": "Şaka yapıyor olmalısın!"
+    },
+    {
+      "id": "DiviniaUniqueRelic",
+      "topic": "Divinia Unique Relic",
+      "en": "A truly miraculous find.",
+      "tr": "Gerçekten mucizevi bir buluş."
+    },
+    {
+      "id": "DiviniaUniqueRelicAlternate",
+      "topic": "Divinia Unique Relic Alternate",
+      "en": "A truly miraculous find.",
+      "tr": "Gerçekten mucizevi bir buluş."
+    },
+    {
+      "id": "DiviniaBoonsAutoTriggered",
+      "topic": "Divinia Boons Auto Triggered",
+      "en": "You seem to be suffused with some form of beneficial magic. It will likely prove useful in this dark place. Though the magic doesn't seem to be of Templar origin... I wonder where it comes from?",
+      "tr": "Sanki bir tür yararlı büyüyle kuşatılmış görünüyorsun. Bu karanlık yerde işine yarayacaktır. Gerçi büyü Templar kökenli gibi görünmüyor... nereden geldiğini merak ediyorum."
+    },
+    {
+      "id": "DiviniaAfterFloorBoss1",
+      "topic": "Divinia After Floor Boss1",
+      "en": "You fought animated stonework and lived to tell the tale... and you heard a woman's voice speaking through it? This reeks of lithomancy, and powerful arcane forces. Tread carefully here, exile.",
+      "tr": "Canlandırılmış taş işçiliğiyle savaşıp sağ çıktın ve içinden bir kadının sesinin konuştuğunu duydun, öyle mi? Bu litomansi ve güçlü gizemli güçler kokuyor. Dikkatli ol sürgün."
+    },
+    {
+      "id": "DiviniaAfterFloorBoss2",
+      "topic": "Divinia After Floor Boss2",
+      "en": "The woman spoke to you again through the monstrosities you defeated? It seems as if they were her creations. She's likely experimenting with necromancy as well as lithomancy. It seems no coincidence that this is a Templar site, and necromancy is often practised by powerful Templar heretics. This woman was likely formerly a Templar, experimenting with unholy magic and delving into arcane secrets best left untouched.",
+      "tr": "Kadın yendiğin canavarlar aracılığıyla seninle yine mi konuştu? Sanki onlar onun yaratıklarıymış. Muhtemelen litomansinin yanı sıra necromancy ile de deneyler yapıyor. Bunun bir Templar alanı olması ve necromancy'nin güçlü Templar sapkınlarınca sık uygulanması tesadüf olamaz. Bu kadın muhtemelen eskiden Templar'dı, kutsal olmayan büyülerle deney yapıyor ve dokunulmaması gereken gizemli sırlara dalıyor."
+    },
+    {
+      "id": "DiviniaAfterFloorBoss3",
+      "topic": "Divinia After Floor Boss3",
+      "en": "You heard her voice again, through the undead horror you did battle with? This confirms my suspicions – there is undoubtedly necromancy at work here. Something big is coming, no doubt something vile and unholy. Stay vigilant, exile. Be on your guard.",
+      "tr": "Savaştığın ölümsüz dehşet aracılığıyla yine sesini mi duydun? Bu şüphelerimi doğruluyor: burada kesinlikle necromancy iş başında. Büyük bir şey geliyor, hiç şüphesiz iğrenç ve kutsal olmayan bir şey. Uyanık ol sürgün. Kendini koru."
+    },
+    {
+      "id": "DiviniaPreLycia",
+      "topic": "Divinia Pre Lycia",
+      "en": "I have been exploring the surrounding halls, albeit with caution. I can't put my finger on it, but there is a powerful sense that something is 'not quite right' on this floor. The way in which the crypts are positioned seems unorthodox, and the creatures I encounter are vicious and agitated. It's almost like they're guarding something... protecting something...",
+      "tr": "Çevredeki salonları dikkatle de olsa araştırıyorum. Parmağımı basamıyorum ama bu katta bir şeyin 'tam yerinde olmadığına' dair güçlü bir his var. Mezar odalarının konumlanışı alışılmadık görünüyor, karşılaştığım yaratıklar vahşi ve tedirgin. Sanki bir şeyi koruyorlar... bir şeyi savunuyorlar..."
+    },
+    {
+      "id": "DiviniaLyciaFoughtButNotDefeated",
+      "topic": "Divinia Lycia Fought But Not Defeated",
+      "en": "You found and faced Lycia herself? This confirms that she has a physical form – I wondered if she might be some kind of spirit or dark incorporeal entity, but this is clearly not the case. If she has been experimenting with necromancy, this may not be the last we'll see of her. She could have discovered some arcane secret that grants her extended life. Face her again, exile. Cut off her head this time!",
+      "tr": "Lycia'nın kendisini bulup onunla yüzleştin mi? Bu, bir bedeni olduğunu doğruluyor; bir tür ruh ya da karanlık, cisimsiz bir varlık olabileceğini düşünmüştüm ama belli ki öyle değil. Necromancy ile deney yapıyorsa onu son kez görmemiş olabiliriz. Uzun bir yaşam sağlayan gizemli bir sır keşfetmiş olabilir. Onunla tekrar yüzleş sürgün. Bu sefer kafasını kes!"
+    },
+    {
+      "id": "DiviniaLyciaFoughtAndDefeatedPreTransformation",
+      "topic": "Divinia Lycia Fought And Defeated Pre Transformation",
+      "en": "You defeated Lycia? Brilliantly done, exile.\r\n\r\nThe Sanctum seems unaffected, and her presence is still endemic. She might truly have discovered the secret of immortality. We need to find out more. I'll keep researching, exile, and you keep exploring. We'll uncover the truth of all this.",
+      "tr": "Lycia'yı yendin mi? Harika iş çıkardın sürgün.\r\n\r\nSanctum etkilenmemiş görünüyor ve varlığı hâlâ yaygın. Gerçekten ölümsüzlüğün sırrını bulmuş olabilir. Daha fazlasını öğrenmeliyiz. Ben araştırmaya devam edeceğim sürgün, sen de keşfe devam et. Bütün bunların gerçeğini ortaya çıkaracağız."
+    },
+    {
+      "id": "DiviniaLyciaFoughtButNotDefeatedTransformationNotSeen",
+      "topic": "Divinia Lycia Fought But Not Defeated Transformation Not Seen",
+      "en": "So, it's true. Lycia has returned, despite being defeated. From your account, she's stronger this time, too. Try to find her and face her again. Vile magic is at work here, and we cannot allow it to run rampant.",
+      "tr": "Demek doğru. Lycia yenilmesine rağmen geri döndü. Anlattığına göre bu sefer daha da güçlü. Onu bulup yeniden yüzleşmeye çalış. Burada iğrenç bir büyü iş başında ve başıboş dolaşmasına izin veremeyiz."
+    },
+    {
+      "id": "DiviniaLyciaFoughtButNotDefeatedTransformationSeen",
+      "topic": "Divinia Lycia Fought But Not Defeated Transformation Seen",
+      "en": "Lycia transformed? And she called out the name Beidat... You have to get back to her, exile. You must stop her at all costs. I fear that something truly unholy is at work here, something that may endanger all of Wraeclast. I must get back to my research, and let you know more when I'm certain.",
+      "tr": "Lycia dönüştü mü? Üstelik Beidat adını mı haykırdı... Ona geri dönmelisin sürgün. Her ne pahasına olursa olsun onu durdurmalısın. Burada gerçekten kutsal olmayan bir şeyin, belki bütün Wraeclast'ı tehlikeye atabilecek bir şeyin iş başında olmasından korkuyorum. Araştırmama dönmeliyim ve emin olduğumda sana daha fazlasını söylerim."
+    },
+    {
+      "id": "DiviniaLyciaFoughtAndDefeatedPostTransformation",
+      "topic": "Divinia Lycia Fought And Defeated Post Transformation",
+      "en": "Lycia transforming and calling out the name Beidat confirms my worst fears. In my research of her occult activities, I found mention of a ravenous horde of horrific demons that exist in some other form of reality, constantly trying to reach us to consume us. It's a secret known only to the line of High Templars and their keepers of the forbidden. They sought means of power to resist them, should the day come that they find a way into our world... but she must have reached out to the Scourge and made a deal...",
+      "tr": "Lycia'nın dönüşmesi ve Beidat adını haykırması en kötü korkularımı doğruluyor. Onun okült faaliyetlerini araştırırken, başka bir gerçeklik biçiminde var olan ve sürekli bize ulaşıp bizi yutmaya çalışan korkunç iblislerden oluşan aç bir sürüden söz edildiğini buldum. Bu, yalnızca Yüce Templar soyunun ve yasak olanın bekçilerinin bildiği bir sır. Dünyamıza bir yol buldukları gün onlara direnecek güç araçları aradılar... ama o, Scourge'a uzanıp bir anlaşma yapmış olmalı..."
+    },
+    {
+      "id": "DiviniaOnLyciaMandatoryAfterLyciaFinalDefeat",
+      "topic": "Divinia On Lycia Mandatory After Lycia Final Defeat",
+      "en": "In a sense, what happened to Lycia is sad. She chose an unholy path out of spite, knowing the Templar preachings to be riddled with fallacies. And she chose immortality out of a desire to not be forgotten, enduring centuries of isolation as a result. She is not blameless, but Beidat was the true culprit. That self-proclaimed 'archangel,' that <i>{fiend}, enticed Lycia into the deal that prolonged her life, and used her to gain a foothold in Wraeclast. I shudder to think of what will happen if he garners more power.\r\n\r\nThese ever-changing halls are still permeated with Lycia's magic. She is not gone. She still has dominion over this place. I implore you to keep exploring the Sanctum, and killing Lycia too, if you have the fortitude to. We will never know the specifics of her deal with Beidat, but if she manages to open the door to this world, the Scourge will bring horror to every living person on Wraeclast. She is truly immortal, so all we can do is delay her, but every time she is slain, you buy us time to work on a more permanent solution.",
+      "tr": "Bir bakıma Lycia'ya olanlar üzücü. Templar vaazlarının yanılgılarla dolu olduğunu bilerek, inatla kutsal olmayan bir yolu seçti. Unutulmak istemediği için ölümsüzlüğü seçti ve sonucunda yüzyıllarca yalnızlığa katlandı. Masum değil ama gerçek suçlu Beidat'tı. Şu kendinden 'başmelek' olan <i>{iblis}, Lycia'yı ömrünü uzatan anlaşmaya çekti ve onu Wraeclast'ta bir dayanak noktası edinmek için kullandı. Daha fazla güç kazanırsa ne olacağını düşünmek bile beni ürpertiyor.\r\n\r\nSürekli değişen bu salonlar hâlâ Lycia'nın büyüsüyle dolu. O gitmedi. Burası üzerindeki hâkimiyeti sürüyor. Sanctum'u keşfetmeye devam etmeni ve cesaretin varsa Lycia'yı da öldürmeni rica ediyorum. Beidat'la yaptığı anlaşmanın ayrıntılarını asla bilemeyeceğiz ama bu dünyaya açılan kapıyı açmayı başarırsa Scourge, Wraeclast'taki her yaşayana dehşet getirecek. O gerçekten ölümsüz, yani yapabileceğimiz tek şey onu geciktirmek, ama her öldürüldüğünde daha kalıcı bir çözüm üzerinde çalışmamız için bize zaman kazandırıyorsun."
+    },
+    {
+      "id": "DiviniaOnTheScourge",
+      "topic": "Divinia On The Scourge",
+      "en": "I have only seen mention of the Scourge in the most forbidden texts of my order. The High Templars kept the secret to themselves. There are demons all around us, eternally trying to enter our world. If they manage to manifest themselves here more than temporarily, they will ravage Wraeclast and consume every living thing. Needless to say, we cannot let that happen.",
+      "tr": "Scourge'dan yalnızca tarikatımın en yasak metinlerinde söz edildiğini gördüm. Yüce Templar'lar sırrı kendilerine sakladı. Etrafımızda ebediyen dünyamıza girmeye çalışan iblisler var. Burada geçici olmaktan fazla beliriş gösterebilirlerse Wraeclast'ı harap edip her canlıyı yutacaklar. Söylemeye gerek yok, buna izin veremeyiz."
+    },
+    {
+      "id": "DiviniaOnBeidat",
+      "topic": "Divinia On Beidat",
+      "en": "Beidat is one of three Demon Lords of the Scourge. The forbidden texts contain very little information about him outside the collected writings of heretics and the visions of blind seers throughout history, but I do know that he and his ilk are the most 'like us,' in that they think, speak, and can communicate. K'Tash and Ghorr, the other two Demon Lords, are far too unlike us to ever be capable of making a deal with someone like Lycia... or us. If it was only Beidat, we might possibly save ourselves by offering Wraeclast as a continent of slaves to serve him, but the other two can never be reasoned with.",
+      "tr": "Beidat, Scourge'un üç İblis Lordu'ndan biri. Yasak metinlerde onun hakkında, heretiklerin derlenmiş yazıları ve tarih boyunca kör kâhinlerin görüleri dışında çok az bilgi var, ama ben ve onun gibilerin en çok 'bize benzeyen' olduğunu, yani düşünebildiklerini, konuşabildiklerini ve iletişim kurabildiklerini biliyorum. Diğer iki İblis Lordu K'Tash ve Ghorr bize o kadar uzak ki Lycia gibi biriyle... ya da bizimle anlaşma yapmaları imkânsız. Sadece Beidat olsaydı Wraeclast'ı ona hizmet edecek bir köleler kıtası olarak sunarak kendimizi kurtarabilirdik ama diğer ikisiyle akıl yoluyla asla anlaşılamaz."
+    },
+    {
+      "id": "DiviniaOnK'TashTheHateShepherd",
+      "topic": "Divinia On K'Tash The Hate Shepherd",
+      "en": "Very little is known about K'Tash and its ilk. All I have is a written record from a madwoman who mysteriously disappeared from a Templar jail cell a few years ago. She said the name K'Tash, and she ranted about the demons not thinking, because many don't even have heads, and that something else does the thinking for them. I shudder at the prospect of such impossible beings.",
+      "tr": "K'Tash ve benzerleri hakkında çok az şey biliniyor. Elimde yalnızca birkaç yıl önce bir Templar hücresinden gizemli biçimde kaybolan çılgın bir kadının yazılı kaydı var. K'Tash adını söyledi ve iblislerin düşünmediğini, çünkü çoğunun kafası bile olmadığını, onlar adına düşünen başka bir şey olduğunu sayıkladı. Böyle imkânsız varlıklar fikri bile beni ürpertiyor."
+    },
+    {
+      "id": "DiviniaOnGhorrTheGraspingMaw",
+      "topic": "Divinia On Ghorr The Grasping Maw",
+      "en": "They eat. They consume. That is all that they do. They will not show mercy, and they will never relent.",
+      "tr": "Yerler. Tüketirler. Yaptıkları tek şey bu. Merhamet göstermezler ve asla yılmazlar."
+    },
+    {
+      "id": "DiviniaAirlockAltar",
+      "topic": "Divinia Airlock Altar",
+      "en": "Do you see that altar? It is capable of changing your relationship with the Sanctum's mystical properties. Here's a relic I found while exploring its depths. Go on, place it in the altar, see what happens.",
+      "tr": "Şu altarı görüyor musun? Sanctum'un mistik özellikleriyle ilişkini değiştirebiliyor. İşte derinliklerini keşfederken bulduğum bir relic. Hadi, altara yerleştir, ne olacağına bak."
+    },
+    {
+      "id": "DiviniaAirlockRelicReaction",
+      "topic": "Divinia Airlock Relic Reaction",
+      "en": "I can see the energies shifting around you. The relic worked! Keep an eye out for more of them, especially the oldest ones, original artefacts from the time of the very founding of our religion. The Templars built this place to hide them... among other things.",
+      "tr": "Etrafındaki enerjilerin değiştiğini görebiliyorum. Relic işe yaradı! Daha fazlasını, özellikle de en eski olanları, dinimizin kuruluş zamanından kalma özgün eserleri ara. Templar'lar burayı onları saklamak için inşa etti... başka şeylerin yanı sıra."
+    },
+    {
+      "id": "Divinia322BraomAndUzar",
+      "topic": "Divinia322 Braom And Uzar",
+      "en": "Braom and Uzar were Lycia's creations. They, too, will resurrect after a time. While they're down, I'll be able to get past them into the Cathedral. There are certain rituals I want to perform over various relics and lines of power there. I've tried this many times before, but maybe it'll finally succeed... that's what I tell myself every time...",
+      "tr": "Braom ve Uzar, Lycia'nın yaratıklarıydı. Onlar da bir süre sonra dirilecek. Yere serilmişken onları geçip Cathedral'e girebilirim. Orada çeşitli relic'ler ve güç hatları üzerinde yapmak istediğim bazı ritüeller var. Bunu daha önce çok kez denedim ama belki sonunda başarır... Her seferinde kendime bunu söylüyorum..."
+    },
+    {
+      "id": "Divinia322Xenathar",
+      "topic": "Divinia322 Xenathar",
+      "en": "With Xenathar temporarily down, we can get into the Necropolis proper. Using what I've learned in the Mortinomicon, I'm going to try to sanctify and purify certain wellsprings of dark energy that can be found within. It's just a matter of finding the correct ritual...",
+      "tr": "Xenathar geçici olarak yere serildiğine göre asıl Necropolis'e girebiliriz. Mortinomicon'da öğrendiklerimi kullanarak, içinde bulunan bazı karanlık enerji pınarlarını kutsayıp arındırmaya çalışacağım. Mesele doğru ritüeli bulmak..."
+    },
+    {
+      "id": "Divinia322AboutLycia1",
+      "topic": "Divinia322 About Lycia1",
+      "en": "From what I've been able to determine, Lycia made a pact with some dark benefactor from beyond this world. She's been here for centuries, drawing people in and gathering a particular type of energy from unsuspecting explorers. Once she has enough, she'll attempt to bring her benefactor into Wraeclast. I have my suspicions about who, or what, it might be...",
+      "tr": "Belirleyebildiğim kadarıyla Lycia, bu dünyanın ötesinden karanlık bir hamiyle anlaşma yapmış. Yüzyıllardır burada, insanları çekip şüphe duymayan kaşiflerden belirli bir enerji türü topluyor. Yeterince topladığında hamisini Wraeclast'a getirmeye çalışacak. Bunun kim ya da ne olduğuna dair şüphelerim var..."
+    },
+    {
+      "id": "Divinia322PreLycia",
+      "topic": "Divinia322 Pre Lycia",
+      "en": "You've almost cleared the way to Lycia herself. I'll prepare my incantations and rituals. If you manage to reach her, I'll be attacking the energies of the black pact directly while you fight her. We don't need to find a permanent solution... if I can manage to disable the Sanctum's immortality even for just a few moments, then Lycia's death will be permanent. That's assuming you can actually defeat her, of course.",
+      "tr": "Lycia'ya giden yolu neredeyse temizledin. Dualarımı ve ritüellerimi hazırlayacağım. Ona ulaşırsan sen onunla savaşırken ben kara anlaşmanın enerjilerine doğrudan saldıracağım. Kalıcı bir çözüm bulmamız gerekmiyor... Sanctum'un ölümsüzlüğünü birkaç anlığına bile kapatabilirsem Lycia'nın ölümü kalıcı olacak. Tabii onu gerçekten yenebilirsen."
+    },
+    {
+      "id": "Divinia322LyciaDefeat",
+      "topic": "Divinia322 Lycia Defeat",
+      "en": "I'm sorry, exile... my latest iteration of rituals didn't work. The Sanctum seems unaffected, and Lycia's presence is still endemic. She'll be back. I'll keep researching. We'll figure this out before she manages to open Wraeclast to invasion... hopefully.",
+      "tr": "Üzgünüm sürgün... ritüellerimin son denemesi işe yaramadı. Sanctum etkilenmemiş görünüyor ve Lycia'nın varlığı hâlâ yaygın. Geri dönecek. Araştırmaya devam edeceğim. Wraeclast'ı istilaya açmayı başarmadan bunu çözeceğiz... umarım."
+    }
+  ]
+}

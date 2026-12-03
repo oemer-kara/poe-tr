@@ -1,0 +1,42 @@
+{
+  "npc": "Zana ve Venarius (Ossuary anıları)",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "ZanaSynthMemoryOssuaryA",
+      "topic": "Zana Synth Memory Ossuary A",
+      "en": "Centuries of my predecessors line these walls. It is supposedly the ultimate honour to rest with them, but I have my doubts.",
+      "tr": "Yüzyıllardır selefim olanlar bu duvarları dolduruyor. Onlarla birlikte yatmak en büyük onur sayılıyor ama şüphelerim var."
+    },
+    {
+      "id": "ZanaSynthMemoryOssuaryB",
+      "topic": "Zana Synth Memory Ossuary B",
+      "en": "How would anyone know which bones are mine? How would anyone know that I am even here? Because I recognise none of these remains myself...",
+      "tr": "Hangi kemiklerin benim olduğunu kim bilebilir? Burada olduğumu bile kim bilebilir? Çünkü bu kalıntıların hiçbirini tanımıyorum..."
+    },
+    {
+      "id": "ZanaSynthMemoryOssuaryC",
+      "topic": "Zana Synth Memory Ossuary C",
+      "en": "Confronting one's mortality is always troubling, isn't it? I believe Venarius would not be so humble as the owner of this memory.",
+      "tr": "Ölümlülüğümüzle yüzleşmek hep rahatsız edicidir, değil mi? Bu anının sahibi Venarius'un böyle alçakgönüllü olmayacağına inanıyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryOssuaryA",
+      "topic": "Venarius Synth Memory Ossuary A",
+      "en": "Centuries of my predecessors line these walls. It is the ultimate honour to rest with them, supposedly, but I have my doubts.",
+      "tr": "Yüzyıllardır selefim olanlar bu duvarları dolduruyor. Onlarla birlikte yatmak, söylendiğine göre, en büyük onur ama şüphelerim var."
+    },
+    {
+      "id": "VenariusSynthMemoryOssuaryB",
+      "topic": "Venarius Synth Memory Ossuary B",
+      "en": "How would anyone know which bones are mine? How would anyone know that I am even here? Because I recognise none of these remains myself...",
+      "tr": "Hangi kemiklerin benim olduğunu kim bilebilir? Burada olduğumu bile kim bilebilir? Çünkü bu kalıntıların hiçbirini tanımıyorum..."
+    },
+    {
+      "id": "VenariusSynthMemoryOssuaryC",
+      "topic": "Venarius Synth Memory Ossuary C",
+      "en": "I can relate to that feeling, exile.",
+      "tr": "Bu duyguyu anlıyorum, sürgün."
+    }
+  ]
+}

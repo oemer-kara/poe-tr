@@ -1,0 +1,906 @@
+{
+  "npc": "Lycia",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "LyciaCombatSlashRandom",
+      "topic": "Lycia Combat Slash Random",
+      "en": "I will rend your flesh asunder!",
+      "tr": "Etini paramparça edeceğim!"
+    },
+    {
+      "id": "LyciaCombatSlash2",
+      "topic": "Lycia Combat Slash2",
+      "en": "I will rend your flesh asunder!",
+      "tr": "Etini paramparça edeceğim!"
+    },
+    {
+      "id": "LyciaCombatSlash3",
+      "topic": "Lycia Combat Slash3",
+      "en": "I will rend your flesh asunder!",
+      "tr": "Etini paramparça edeceğim!"
+    },
+    {
+      "id": "LyciaCombatSlash4",
+      "topic": "Lycia Combat Slash4",
+      "en": "I will rend your flesh asunder!",
+      "tr": "Etini paramparça edeceğim!"
+    },
+    {
+      "id": "LyciaCombatTeleportRandom",
+      "topic": "Lycia Combat Teleport Random",
+      "en": "You shall not evade me!",
+      "tr": "Benden kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatTeleport2",
+      "topic": "Lycia Combat Teleport2",
+      "en": "You shall not evade me!",
+      "tr": "Benden kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatTeleport3",
+      "topic": "Lycia Combat Teleport3",
+      "en": "You shall not evade me!",
+      "tr": "Benden kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatTeleport4",
+      "topic": "Lycia Combat Teleport4",
+      "en": "You shall not evade me!",
+      "tr": "Benden kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatBeamRandom",
+      "topic": "Lycia Combat Beam Random",
+      "en": "You cannot escape Beidat's gaze!",
+      "tr": "Beidat'ın bakışından kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatBeam2",
+      "topic": "Lycia Combat Beam2",
+      "en": "You cannot escape Beidat's gaze!",
+      "tr": "Beidat'ın bakışından kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatBeam3",
+      "topic": "Lycia Combat Beam3",
+      "en": "You cannot escape Beidat's gaze!",
+      "tr": "Beidat'ın bakışından kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatBeam4",
+      "topic": "Lycia Combat Beam4",
+      "en": "You cannot escape Beidat's gaze!",
+      "tr": "Beidat'ın bakışından kaçamazsın!"
+    },
+    {
+      "id": "LyciaCombatStatueRandom",
+      "topic": "Lycia Combat Statue Random",
+      "en": "Rise, my servant!",
+      "tr": "Kalk, hizmetkârım!"
+    },
+    {
+      "id": "LyciaCombatStatue2",
+      "topic": "Lycia Combat Statue2",
+      "en": "Rise, my servant!",
+      "tr": "Kalk, hizmetkârım!"
+    },
+    {
+      "id": "LyciaCombatStatue3",
+      "topic": "Lycia Combat Statue3",
+      "en": "Rise, my servant!",
+      "tr": "Kalk, hizmetkârım!"
+    },
+    {
+      "id": "LyciaCombatStatue4",
+      "topic": "Lycia Combat Statue4",
+      "en": "Rise, my servant!",
+      "tr": "Kalk, hizmetkârım!"
+    },
+    {
+      "id": "LyciaCombatStatue5",
+      "topic": "Lycia Combat Statue5",
+      "en": "Rise, my servant!",
+      "tr": "Kalk, hizmetkârım!"
+    },
+    {
+      "id": "LyciaCombatEscapeRandom",
+      "topic": "Lycia Combat Escape Random",
+      "en": "Impressive, adventurer, but I need more from you. Return when you are stronger.",
+      "tr": "Etkileyici, maceracı, ama senden daha fazlasına ihtiyacım var. Daha güçlü olduğunda dön."
+    },
+    {
+      "id": "LyciaCombatTransformationRandom",
+      "topic": "Lycia Combat Transformation Random",
+      "en": "The moment is nigh. The ritual is nearly complete. Give me your all!",
+      "tr": "An yakın. Ritüel neredeyse tamam. Bana her şeyini ver!"
+    },
+    {
+      "id": "LyciaCombatTransformation2",
+      "topic": "Lycia Combat Transformation2",
+      "en": "Yes! The blood moon rises! Beidat, give me your power!",
+      "tr": "Evet! Kan ayı yükseliyor! Beidat, bana gücünü ver!"
+    },
+    {
+      "id": "LyciaCombatTransformation3",
+      "topic": "Lycia Combat Transformation3",
+      "en": "Yes! The blood moon rises! Beidat, give me your power!",
+      "tr": "Evet! Kan ayı yükseliyor! Beidat, bana gücünü ver!"
+    },
+    {
+      "id": "LyciaTransformedCombatVortexesRandom",
+      "topic": "Lycia Transformed Combat Vortexes Random",
+      "en": "Swift death!",
+      "tr": "Hızlı ölüm!"
+    },
+    {
+      "id": "LyciaTransformedCombatVortexes2",
+      "topic": "Lycia Transformed Combat Vortexes2",
+      "en": "Swift death!",
+      "tr": "Hızlı ölüm!"
+    },
+    {
+      "id": "LyciaTransformedCombatVortexes3",
+      "topic": "Lycia Transformed Combat Vortexes3",
+      "en": "Swift death!",
+      "tr": "Hızlı ölüm!"
+    },
+    {
+      "id": "LyciaTransformedCombatBlastRandom",
+      "topic": "Lycia Transformed Combat Blast Random",
+      "en": "Inevitable!",
+      "tr": "Kaçınılmaz!"
+    },
+    {
+      "id": "LyciaTransformedCombatBlast2",
+      "topic": "Lycia Transformed Combat Blast2",
+      "en": "Inevitable!",
+      "tr": "Kaçınılmaz!"
+    },
+    {
+      "id": "LyciaTransformedCombatBlast3",
+      "topic": "Lycia Transformed Combat Blast3",
+      "en": "Inevitable!",
+      "tr": "Kaçınılmaz!"
+    },
+    {
+      "id": "LyciaTransformedCombatBlast4",
+      "topic": "Lycia Transformed Combat Blast4",
+      "en": "Inevitable!",
+      "tr": "Kaçınılmaz!"
+    },
+    {
+      "id": "LyciaTransformedCombatDashRandom",
+      "topic": "Lycia Transformed Combat Dash Random",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "LyciaTransformedCombatDash2",
+      "topic": "Lycia Transformed Combat Dash2",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "LyciaTransformedCombatDash3",
+      "topic": "Lycia Transformed Combat Dash3",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "LyciaTransformedCombatDash4",
+      "topic": "Lycia Transformed Combat Dash4",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "LyciaTransformedCombatEnterWavesRandom",
+      "topic": "Lycia Transformed Combat Enter Waves Random",
+      "en": "I will bathe this world in blood!",
+      "tr": "Bu dünyayı kana boğacağım!"
+    },
+    {
+      "id": "LyciaTransformedCombatEnterWaves2",
+      "topic": "Lycia Transformed Combat Enter Waves2",
+      "en": "I will bathe this world in blood!",
+      "tr": "Bu dünyayı kana boğacağım!"
+    },
+    {
+      "id": "LyciaTransformedCombatEnterWaves3",
+      "topic": "Lycia Transformed Combat Enter Waves3",
+      "en": "I will bathe this world in blood!",
+      "tr": "Bu dünyayı kana boğacağım!"
+    },
+    {
+      "id": "LyciaTransformedCombatExitWavesRandom",
+      "topic": "Lycia Transformed Combat Exit Waves Random",
+      "en": "Impressive, but futile.",
+      "tr": "Etkileyici ama boşuna."
+    },
+    {
+      "id": "LyciaTransformedCombatExitWaves2",
+      "topic": "Lycia Transformed Combat Exit Waves2",
+      "en": "Impressive, but futile.",
+      "tr": "Etkileyici ama boşuna."
+    },
+    {
+      "id": "LyciaTransformedCombatExitWaves3",
+      "topic": "Lycia Transformed Combat Exit Waves3",
+      "en": "Impressive, but futile.",
+      "tr": "Etkileyici ama boşuna."
+    },
+    {
+      "id": "LyciaTransformedCombatExitWaves4",
+      "topic": "Lycia Transformed Combat Exit Waves4",
+      "en": "Impressive, but futile.",
+      "tr": "Etkileyici ama boşuna."
+    },
+    {
+      "id": "LyciaTransformedCombatSpecialRandom",
+      "topic": "Lycia Transformed Combat Special Random",
+      "en": "You... will... know... pain!",
+      "tr": "Acıyı... tadacaksın...!"
+    },
+    {
+      "id": "LyciaTransformedCombatSpecial2",
+      "topic": "Lycia Transformed Combat Special2",
+      "en": "You... will... know... pain!",
+      "tr": "Acıyı... tadacaksın...!"
+    },
+    {
+      "id": "LyciaTransformedCombatDeathFirstRandom",
+      "topic": "Lycia Transformed Combat Death First Random",
+      "en": "You have accomplished nothing... I have achieved eternal life...",
+      "tr": "Hiçbir şey başaramadın... Ben sonsuz yaşama ulaştım..."
+    },
+    {
+      "id": "LyciaTransformedCombatDeathRandom",
+      "topic": "Lycia Transformed Combat Death Random",
+      "en": "You are only delaying the inevitable.",
+      "tr": "Sadece kaçınılmazı geciktiriyorsun."
+    },
+    {
+      "id": "LyciaTransformedCombatDeath2",
+      "topic": "Lycia Transformed Combat Death2",
+      "en": "I cannot die. You know this.",
+      "tr": "Ölemem. Bunu biliyorsun."
+    },
+    {
+      "id": "LyciaTransformedCombatDeath3",
+      "topic": "Lycia Transformed Combat Death3",
+      "en": "Beidat beckons just beyond the door...",
+      "tr": "Beidat kapının hemen ardında çağırıyor..."
+    },
+    {
+      "id": "LyciaTransformedCombatDeath4",
+      "topic": "Lycia Transformed Combat Death4",
+      "en": "You've accomplished nothing.",
+      "tr": "Hiçbir şey başarmadın."
+    },
+    {
+      "id": "LyciaTransformedCombatDeath5",
+      "topic": "Lycia Transformed Combat Death5",
+      "en": "*laughter*",
+      "tr": "*kahkaha*"
+    },
+    {
+      "id": "LyciaCombatIntroRepeatRandom",
+      "topic": "Lycia Combat Intro Repeat Random",
+      "en": "I have an eternity. You are only wasting your own meagre time.",
+      "tr": "Benim sonsuzluğum var. Sen sadece kendi cüzi zamanını boşa harcıyorsun."
+    },
+    {
+      "id": "LyciaCombatIntroRepeat2",
+      "topic": "Lycia Combat Intro Repeat2",
+      "en": "I have an eternity. You are only wasting your own meagre time.",
+      "tr": "Benim sonsuzluğum var. Sen sadece kendi cüzi zamanını boşa harcıyorsun."
+    },
+    {
+      "id": "LyciaCombatIntroRepeat3",
+      "topic": "Lycia Combat Intro Repeat3",
+      "en": "Yes, let us spar once more.",
+      "tr": "Evet, bir kez daha çarpışalım."
+    },
+    {
+      "id": "LyciaCombatIntroRepeat4",
+      "topic": "Lycia Combat Intro Repeat4",
+      "en": "Yes, let us spar once more.",
+      "tr": "Evet, bir kez daha çarpışalım."
+    },
+    {
+      "id": "LyciaCombatIntroRepeat5",
+      "topic": "Lycia Combat Intro Repeat5",
+      "en": "I do so enjoy torturing you.",
+      "tr": "Sana işkence etmekten çok zevk alıyorum."
+    },
+    {
+      "id": "LyciaCombatIntroRepeat6",
+      "topic": "Lycia Combat Intro Repeat6",
+      "en": "I do so enjoy torturing you.",
+      "tr": "Sana işkence etmekten çok zevk alıyorum."
+    },
+    {
+      "id": "LyciaCombatIntroRepeat7",
+      "topic": "Lycia Combat Intro Repeat7",
+      "en": "Stop interrupting my work!",
+      "tr": "Çalışmamı bölmeyi bırak!"
+    },
+    {
+      "id": "LyciaCombatIntroRepeat8",
+      "topic": "Lycia Combat Intro Repeat8",
+      "en": "Stop interrupting my work!",
+      "tr": "Çalışmamı bölmeyi bırak!"
+    },
+    {
+      "id": "LyciaCombatIntroRepeat9",
+      "topic": "Lycia Combat Intro Repeat9",
+      "en": "You advance my plans every time you return here.",
+      "tr": "Buraya her dönüşünde planlarımı ilerletiyorsun."
+    },
+    {
+      "id": "LyciaCombatIntroRepeat10",
+      "topic": "Lycia Combat Intro Repeat10",
+      "en": "You advance my plans every time you return here.",
+      "tr": "Buraya her dönüşünde planlarımı ilerletiyorsun."
+    },
+    {
+      "id": "LyciaCombatTransformRepeatRandom",
+      "topic": "Lycia Combat Transform Repeat Random",
+      "en": "Beidat, give me your power!",
+      "tr": "Beidat, bana gücünü ver!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat2",
+      "topic": "Lycia Combat Transform Repeat2",
+      "en": "Beidat, give me your power!",
+      "tr": "Beidat, bana gücünü ver!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat3",
+      "topic": "Lycia Combat Transform Repeat3",
+      "en": "The Scourge will consume this world of sinners!",
+      "tr": "Scourge bu günahkârlar dünyasını yutacak!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat4",
+      "topic": "Lycia Combat Transform Repeat4",
+      "en": "The Scourge will consume this world of sinners!",
+      "tr": "Scourge bu günahkârlar dünyasını yutacak!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat5",
+      "topic": "Lycia Combat Transform Repeat5",
+      "en": "None are innocent. All will be consumed!",
+      "tr": "Hiç kimse masum değil. Hepsi yutulacak!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat6",
+      "topic": "Lycia Combat Transform Repeat6",
+      "en": "None are innocent. All will be consumed!",
+      "tr": "Hiç kimse masum değil. Hepsi yutulacak!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat7",
+      "topic": "Lycia Combat Transform Repeat7",
+      "en": "Beidat, take my flesh!",
+      "tr": "Beidat, etimi al!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat8",
+      "topic": "Lycia Combat Transform Repeat8",
+      "en": "Beidat, take my flesh!",
+      "tr": "Beidat, etimi al!"
+    },
+    {
+      "id": "LyciaCombatTransformRepeat9",
+      "topic": "Lycia Combat Transform Repeat9",
+      "en": "I have such sights to show you...",
+      "tr": "Sana göstereceğim öyle manzaralar var ki..."
+    },
+    {
+      "id": "LyciaCombatTransformRepeat10",
+      "topic": "Lycia Combat Transform Repeat10",
+      "en": "I have such sights to show you...",
+      "tr": "Sana göstereceğim öyle manzaralar var ki..."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeathRandom",
+      "topic": "Lycia God Voice Player Death Random",
+      "en": "Too weak-willed to defeat the denizens of the Sanctum?",
+      "tr": "Sanctum'un sakinlerini yenemeyecek kadar iradesiz misin?"
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath2",
+      "topic": "Lycia God Voice Player Death2",
+      "en": "Too weak-willed to defeat the denizens of the Sanctum?",
+      "tr": "Sanctum'un sakinlerini yenemeyecek kadar iradesiz misin?"
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath3",
+      "topic": "Lycia God Voice Player Death3",
+      "en": "Too weak-willed to defeat the denizens of the Sanctum?",
+      "tr": "Sanctum'un sakinlerini yenemeyecek kadar iradesiz misin?"
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath4",
+      "topic": "Lycia God Voice Player Death4",
+      "en": "Come now, adventurer. Get up and try again.",
+      "tr": "Hadi maceracı. Kalk ve yeniden dene."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath5",
+      "topic": "Lycia God Voice Player Death5",
+      "en": "Come now, adventurer. Get up and try again.",
+      "tr": "Hadi maceracı. Kalk ve yeniden dene."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath6",
+      "topic": "Lycia God Voice Player Death6",
+      "en": "Come now, adventurer. Get up and try again.",
+      "tr": "Hadi maceracı. Kalk ve yeniden dene."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath7",
+      "topic": "Lycia God Voice Player Death7",
+      "en": "For those like us, death is merely a hindrance. Not an end – a new beginning.",
+      "tr": "Bizim gibiler için ölüm sadece bir engel. Son değil, yeni bir başlangıç."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath8",
+      "topic": "Lycia God Voice Player Death8",
+      "en": "For those like us, death is merely a hindrance. Not an end – a new beginning.",
+      "tr": "Bizim gibiler için ölüm sadece bir engel. Son değil, yeni bir başlangıç."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath9",
+      "topic": "Lycia God Voice Player Death9",
+      "en": "For those like us, death is merely a hindrance. Not an end – a new beginning.",
+      "tr": "Bizim gibiler için ölüm sadece bir engel. Son değil, yeni bir başlangıç."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath10",
+      "topic": "Lycia God Voice Player Death10",
+      "en": "Determination leads to mastery.",
+      "tr": "Azim ustalığa götürür."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath11",
+      "topic": "Lycia God Voice Player Death11",
+      "en": "Determination leads to mastery.",
+      "tr": "Azim ustalığa götürür."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath12",
+      "topic": "Lycia God Voice Player Death12",
+      "en": "Determination leads to mastery.",
+      "tr": "Azim ustalığa götürür."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath13",
+      "topic": "Lycia God Voice Player Death13",
+      "en": "Your struggles are pitiful... but so amusing.",
+      "tr": "Çabaların acınası... ama çok eğlenceli."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath14",
+      "topic": "Lycia God Voice Player Death14",
+      "en": "Your struggles are pitiful... but so amusing.",
+      "tr": "Çabaların acınası... ama çok eğlenceli."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath15",
+      "topic": "Lycia God Voice Player Death15",
+      "en": "Your struggles are pitiful... but so amusing.",
+      "tr": "Çabaların acınası... ama çok eğlenceli."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath16",
+      "topic": "Lycia God Voice Player Death16",
+      "en": "Wisdom is the offspring of suffering and time.",
+      "tr": "Bilgelik, acının ve zamanın çocuğudur."
+    },
+    {
+      "id": "LyciaGodVoicePlayerDeath17",
+      "topic": "Lycia God Voice Player Death17",
+      "en": "Wisdom is the offspring of suffering and time.",
+      "tr": "Bilgelik, acının ve zamanın çocuğudur."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrainedRandom",
+      "topic": "Lycia God Voice Player Resolve Drained Random",
+      "en": "It seems you lack the fortitude to continue. No matter. Keep going anyway.",
+      "tr": "Devam edecek dayanıklılığın yok gibi. Önemli değil. Yine de devam et."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained2",
+      "topic": "Lycia God Voice Player Resolve Drained2",
+      "en": "It seems you lack the fortitude to continue. No matter. Keep going anyway.",
+      "tr": "Devam edecek dayanıklılığın yok gibi. Önemli değil. Yine de devam et."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained3",
+      "topic": "Lycia God Voice Player Resolve Drained3",
+      "en": "I thought you had the mettle to endure. Perhaps I was mistaken.",
+      "tr": "Dayanacak cesaretin olduğunu sanmıştım. Belki yanılmışım."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained4",
+      "topic": "Lycia God Voice Player Resolve Drained4",
+      "en": "I thought you had the mettle to endure. Perhaps I was mistaken.",
+      "tr": "Dayanacak cesaretin olduğunu sanmıştım. Belki yanılmışım."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained5",
+      "topic": "Lycia God Voice Player Resolve Drained5",
+      "en": "You don't understand, do you? You defile this place, so it rises against you. This is my domain.",
+      "tr": "Anlamıyorsun, değil mi? Burayı kirletiyorsun, o yüzden sana karşı yükseliyor. Burası benim diyarım."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained6",
+      "topic": "Lycia God Voice Player Resolve Drained6",
+      "en": "You don't understand, do you? You defile this place, so it rises against you. This is my domain.",
+      "tr": "Anlamıyorsun, değil mi? Burayı kirletiyorsun, o yüzden sana karşı yükseliyor. Burası benim diyarım."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained7",
+      "topic": "Lycia God Voice Player Resolve Drained7",
+      "en": "You don't understand, do you? You defile this place, so it rises against you. This is my domain.",
+      "tr": "Anlamıyorsun, değil mi? Burayı kirletiyorsun, o yüzden sana karşı yükseliyor. Burası benim diyarım."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained8",
+      "topic": "Lycia God Voice Player Resolve Drained8",
+      "en": "Hmm. Maybe you're not the one, after all...",
+      "tr": "Hmm. Belki de sen o değilsin..."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained9",
+      "topic": "Lycia God Voice Player Resolve Drained9",
+      "en": "Hmm. Maybe you're not the one, after all...",
+      "tr": "Hmm. Belki de sen o değilsin..."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained10",
+      "topic": "Lycia God Voice Player Resolve Drained10",
+      "en": "Feeling a little uninspired, are we? I expected more from you.",
+      "tr": "Biraz ilhamsız hissediyoruz galiba? Senden daha fazlasını bekliyordum."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained11",
+      "topic": "Lycia God Voice Player Resolve Drained11",
+      "en": "Feeling a little uninspired, are we? I expected more from you.",
+      "tr": "Biraz ilhamsız hissediyoruz galiba? Senden daha fazlasını bekliyordum."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained12",
+      "topic": "Lycia God Voice Player Resolve Drained12",
+      "en": "Feeling a little uninspired, are we? I expected more from you.",
+      "tr": "Biraz ilhamsız hissediyoruz galiba? Senden daha fazlasını bekliyordum."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained13",
+      "topic": "Lycia God Voice Player Resolve Drained13",
+      "en": "The Templars would shudder at your incompetence. I shudder at theirs.",
+      "tr": "Templar'lar beceriksizliğine titrerdi. Ben de onlarınkine titriyorum."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained14",
+      "topic": "Lycia God Voice Player Resolve Drained14",
+      "en": "The Templars would shudder at your incompetence. I shudder at theirs.",
+      "tr": "Templar'lar beceriksizliğine titrerdi. Ben de onlarınkine titriyorum."
+    },
+    {
+      "id": "LyciaGodVoicePlayerResolveDrained15",
+      "topic": "Lycia God Voice Player Resolve Drained15",
+      "en": "The Templars would shudder at your incompetence. I shudder at theirs.",
+      "tr": "Templar'lar beceriksizliğine titrerdi. Ben de onlarınkine titriyorum."
+    },
+    {
+      "id": "LyciaGodVoiceGargoyeFightStartRandom",
+      "topic": "Lycia God Voice Gargoye Fight Start Random",
+      "en": "Varakath, slay them!",
+      "tr": "Varakath, öldür onları!"
+    },
+    {
+      "id": "LyciaGodVoiceGargoyleSkillRandom",
+      "topic": "Lycia God Voice Gargoyle Skill Random",
+      "en": "I command the waxen one. You shall fall!",
+      "tr": "Mumdan yapılmış olana ben komuta ediyorum. Düşeceksin!"
+    },
+    {
+      "id": "LyciaGodVoiceGargoyleSkill2",
+      "topic": "Lycia God Voice Gargoyle Skill2",
+      "en": "I command the waxen one. You shall fall!",
+      "tr": "Mumdan yapılmış olana ben komuta ediyorum. Düşeceksin!"
+    },
+    {
+      "id": "LyciaGodVoiceGargoyleSkill3",
+      "topic": "Lycia God Voice Gargoyle Skill3",
+      "en": "Your will is weak. It's almost endearing.",
+      "tr": "İraden zayıf. Neredeyse sevimli."
+    },
+    {
+      "id": "LyciaGodVoiceGargoyleSkill4",
+      "topic": "Lycia God Voice Gargoyle Skill4",
+      "en": "Your will is weak. It's almost endearing.",
+      "tr": "İraden zayıf. Neredeyse sevimli."
+    },
+    {
+      "id": "LyciaGodVoiceGargoyleSkill5",
+      "topic": "Lycia God Voice Gargoyle Skill5",
+      "en": "My underling will deal with you...",
+      "tr": "Astım seninle ilgilenecek..."
+    },
+    {
+      "id": "LyciaGodVoiceGargoyleSkill6",
+      "topic": "Lycia God Voice Gargoyle Skill6",
+      "en": "My underling will deal with you...",
+      "tr": "Astım seninle ilgilenecek..."
+    },
+    {
+      "id": "LyciaGodVoiceGargoyleSkill7",
+      "topic": "Lycia God Voice Gargoyle Skill7",
+      "en": "My underling will deal with you...",
+      "tr": "Astım seninle ilgilenecek..."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsFightStartRandom",
+      "topic": "Lycia God Voice Sentinels Fight Start Random",
+      "en": "Bow to my sycophants.",
+      "tr": "Dalkavuklarıma eğil."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsFightStart2",
+      "topic": "Lycia God Voice Sentinels Fight Start2",
+      "en": "Bow to my sycophants.",
+      "tr": "Dalkavuklarıma eğil."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsOneDeadRandom",
+      "topic": "Lycia God Voice Sentinels One Dead Random",
+      "en": "These are flesh vessels... Just like you.",
+      "tr": "Bunlar et kaplar... Tıpkı senin gibi."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsOneDead2",
+      "topic": "Lycia God Voice Sentinels One Dead2",
+      "en": "These are flesh vessels... Just like you.",
+      "tr": "Bunlar et kaplar... Tıpkı senin gibi."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsOneDead3",
+      "topic": "Lycia God Voice Sentinels One Dead3",
+      "en": "These are flesh vessels... Just like you.",
+      "tr": "Bunlar et kaplar... Tıpkı senin gibi."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsOneDead4",
+      "topic": "Lycia God Voice Sentinels One Dead4",
+      "en": "You seek to challenge death by staring it in the face? How pathetic.",
+      "tr": "Ölüme yüzüne bakarak meydan okumak mı istiyorsun? Ne acınası."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsOneDead5",
+      "topic": "Lycia God Voice Sentinels One Dead5",
+      "en": "You seek to challenge death by staring it in the face? How pathetic.",
+      "tr": "Ölüme yüzüne bakarak meydan okumak mı istiyorsun? Ne acınası."
+    },
+    {
+      "id": "LyciaGodVoiceSentinelsOneDead6",
+      "topic": "Lycia God Voice Sentinels One Dead6",
+      "en": "You seek to challenge death by staring it in the face? How pathetic.",
+      "tr": "Ölüme yüzüne bakarak meydan okumak mı istiyorsun? Ne acınası."
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightStartRandom",
+      "topic": "Lycia God Voice Reaper Fight Start Random",
+      "en": "You have invoked the wrath of a powerful entity. Perish!",
+      "tr": "Güçlü bir varlığın gazabını çağırdın. Yok ol!"
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightStart2",
+      "topic": "Lycia God Voice Reaper Fight Start2",
+      "en": "You have invoked the wrath of a powerful entity. Perish!",
+      "tr": "Güçlü bir varlığın gazabını çağırdın. Yok ol!"
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightStart3",
+      "topic": "Lycia God Voice Reaper Fight Start3",
+      "en": "You have invoked the wrath of a powerful entity. Perish!",
+      "tr": "Güçlü bir varlığın gazabını çağırdın. Yok ol!"
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightOverRandom",
+      "topic": "Lycia God Voice Reaper Fight Over Random",
+      "en": "You have challenged my legion, but you will succumb.",
+      "tr": "Lejyonuma meydan okudun ama yenileceksin."
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightOver2",
+      "topic": "Lycia God Voice Reaper Fight Over2",
+      "en": "You have challenged my legion, but you will succumb.",
+      "tr": "Lejyonuma meydan okudun ama yenileceksin."
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightOver3",
+      "topic": "Lycia God Voice Reaper Fight Over3",
+      "en": "You have challenged my legion, but you will succumb.",
+      "tr": "Lejyonuma meydan okudun ama yenileceksin."
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightOver4",
+      "topic": "Lycia God Voice Reaper Fight Over4",
+      "en": "Do not seek dominion over death, or you will be enslaved.",
+      "tr": "Ölüm üzerinde hâkimiyet arama, yoksa köleleştirilirsin."
+    },
+    {
+      "id": "LyciaGodVoiceReaperFightOver5",
+      "topic": "Lycia God Voice Reaper Fight Over5",
+      "en": "Do not seek dominion over death, or you will be enslaved.",
+      "tr": "Ölüm üzerinde hâkimiyet arama, yoksa köleleştirilirsin."
+    },
+    {
+      "id": "LyciaGodVoiceDiscoverPactRandom",
+      "topic": "Lycia God Voice Discover Pact Random",
+      "en": "Yes, adventurer... let's make a deal...",
+      "tr": "Evet, maceracı... bir anlaşma yapalım..."
+    },
+    {
+      "id": "LyciaGodVoiceTakePactRandom",
+      "topic": "Lycia God Voice Take Pact Random",
+      "en": "You stare into the abyss, and the abyss stares back...",
+      "tr": "Uçuruma bakıyorsun ve uçurum da sana bakıyor..."
+    },
+    {
+      "id": "LyciaGodVoiceTakePact2",
+      "topic": "Lycia God Voice Take Pact2",
+      "en": "You stare into the abyss, and the abyss stares back...",
+      "tr": "Uçuruma bakıyorsun ve uçurum da sana bakıyor..."
+    },
+    {
+      "id": "LyciaGodVoiceTakePact3",
+      "topic": "Lycia God Voice Take Pact3",
+      "en": "You stare into the abyss, and the abyss stares back...",
+      "tr": "Uçuruma bakıyorsun ve uçurum da sana bakıyor..."
+    },
+    {
+      "id": "LyciaGodVoiceTakePact4",
+      "topic": "Lycia God Voice Take Pact4",
+      "en": "Feed the beast all that it desires...",
+      "tr": "Canavarı istediği her şeyle besle..."
+    },
+    {
+      "id": "LyciaGodVoiceTakePact5",
+      "topic": "Lycia God Voice Take Pact5",
+      "en": "Feed the beast all that it desires...",
+      "tr": "Canavarı istediği her şeyle besle..."
+    },
+    {
+      "id": "LyciaGodVoiceTakePact6",
+      "topic": "Lycia God Voice Take Pact6",
+      "en": "Another human tempted by power? A mortal after my own heart.",
+      "tr": "Güce kapılan bir insan daha mı? Tam benim gönlümden bir fani."
+    },
+    {
+      "id": "LyciaGodVoiceTakePact7",
+      "topic": "Lycia God Voice Take Pact7",
+      "en": "Another human tempted by power? A mortal after my own heart.",
+      "tr": "Güce kapılan bir insan daha mı? Tam benim gönlümden bir fani."
+    },
+    {
+      "id": "LyciaGodVoiceFireBeamRandom",
+      "topic": "Lycia God Voice Fire Beam Random",
+      "en": "Playing with fire will get you burned...",
+      "tr": "Ateşle oynayan yanar..."
+    },
+    {
+      "id": "LyciaGodVoiceFireBeam2",
+      "topic": "Lycia God Voice Fire Beam2",
+      "en": "Playing with fire will get you burned...",
+      "tr": "Ateşle oynayan yanar..."
+    },
+    {
+      "id": "LyciaGodVoiceInteractDeferralRandom",
+      "topic": "Lycia God Voice Interact Deferral Random",
+      "en": "Let's see how strong your resolve truly is...",
+      "tr": "Kararlılığın gerçekte ne kadar güçlü, görelim..."
+    },
+    {
+      "id": "LyciaGodVoiceInteractDeferral2",
+      "topic": "Lycia God Voice Interact Deferral2",
+      "en": "Let's see how strong your resolve truly is...",
+      "tr": "Kararlılığın gerçekte ne kadar güçlü, görelim..."
+    },
+    {
+      "id": "LyciaGodVoiceInteractDeferral3",
+      "topic": "Lycia God Voice Interact Deferral3",
+      "en": "A sacrifice today is a blessing tomorrow.",
+      "tr": "Bugünkü fedakârlık yarının nimetidir."
+    },
+    {
+      "id": "LyciaGodVoiceInteractDeferral4",
+      "topic": "Lycia God Voice Interact Deferral4",
+      "en": "A sacrifice today is a blessing tomorrow.",
+      "tr": "Bugünkü fedakârlık yarının nimetidir."
+    },
+    {
+      "id": "LyciaGodVoiceInteractDeferral5",
+      "topic": "Lycia God Voice Interact Deferral5",
+      "en": "The future is bright for those who wait.",
+      "tr": "Bekleyenlerin geleceği parlaktır."
+    },
+    {
+      "id": "LyciaGodVoiceInteractDeferral6",
+      "topic": "Lycia God Voice Interact Deferral6",
+      "en": "The future is bright for those who wait.",
+      "tr": "Bekleyenlerin geleceği parlaktır."
+    },
+    {
+      "id": "LyciaGodVoiceInteractDeferral7",
+      "topic": "Lycia God Voice Interact Deferral7",
+      "en": "The future is bright for those who wait.",
+      "tr": "Bekleyenlerin geleceği parlaktır."
+    },
+    {
+      "id": "LyciaCombatIntroRandom",
+      "topic": "Lycia Combat Intro Random",
+      "en": "It is irritating that you have progressed so far into my domain, but not surprising. I have seen many mortals undone by curiosity – for how better to ensnare them? Sure enough, now you find yourself in a predicament from which you cannot extricate yourself.\r\n\r\nYou have blithely wandered this prison for far too long. It is time for you to meet your end.",
+      "tr": "Diyarımda bu kadar ilerlemiş olman can sıkıcı ama şaşırtıcı değil. Merakları yüzünden yıkılan çok fani gördüm; onları tuzağa düşürmenin bundan daha iyi yolu var mı? Gördüğün gibi, şimdi kendini kurtaramayacağın bir çıkmazdasın.\r\n\r\nBu hapishanede fazla uzun süredir kayıtsızca dolaşıyorsun. Sonunla tanışma vakti geldi."
+    },
+    {
+      "id": "Lycia_Glyph_01",
+      "topic": "Lycia_Glyph_01",
+      "en": "When I was young, I never questioned our faith. We pile the bones of former Templars in massive ossuaries that fill the spaces under the earth. Each one is hallowed, we are told. Each one is sacred. Yet as I stood there on that broken day, gazing at the bones I was supposed to join, I realised that I had no idea who any of these people were. Lip service. Meaningless. So many have been forgotten, but I will be remembered.",
+      "tr": "Gençken inancımızı hiç sorgulamadım. Eski Templar'ların kemiklerini yerin altındaki boşlukları dolduran devasa kemikliklere yığarız. Her biri kutsaldır, deriz. Her biri mukaddestir. Ama o kırık günde orada durup katılmam gereken kemiklere bakarken bu insanların hiçbirinin kim olduğunu bilmediğimi fark ettim. Lafta kalan saygı. Anlamsız. Pek çoğu unutuldu ama ben hatırlanacağım."
+    },
+    {
+      "id": "Lycia_Glyph_02",
+      "topic": "Lycia_Glyph_02",
+      "en": "Their hypocrisy knows no bounds. I will see their destruction. All I must do is outlive them... Just like I'll outlive the adventurers who roam these halls.",
+      "tr": "Riyakârlıklarının sınırı yok. Yıkımlarını göreceğim. Tek yapmam gereken onlardan uzun yaşamak... Tıpkı bu salonlarda dolaşan maceracılardan uzun yaşayacağım gibi."
+    },
+    {
+      "id": "Lycia_Glyph_03",
+      "topic": "Lycia_Glyph_03",
+      "en": "Time passes at an infuriatingly slow pace. There were no changes to demarcate it, so I began to create my own.\r\n\r\nI built stone forms, animated them and made them talk. I raised a legion of undead – partly out of ennui, partly to see if I could. My creations are painfully dim, but to have them is better than enduring the passage of time without change.\r\n\r\nI've lost count of the number of skeletons I've prised apart. I've even bottled fresh blood, harvested from curious adventurers...",
+      "tr": "Zaman çileden çıkaracak kadar yavaş geçiyor. Onu ayıracak hiçbir değişiklik yoktu, ben de kendiminkini yaratmaya başladım.\r\n\r\nTaştan biçimler yaptım, onları canlandırdım ve konuşturdum. Kısmen can sıkıntısından, kısmen yapabilir miyim diye bir ölümsüz lejyonu diriltim. Yarattıklarım acınacak kadar kıt, ama onlara sahip olmak, zamanın akışına değişimsiz katlanmaktan iyi.\r\n\r\nAyırdığım iskeletlerin sayısını unuttum. Meraklı maceracılardan topladığım taze kanı bile şişeledim..."
+    },
+    {
+      "id": "Lycia_Glyph_04",
+      "topic": "Lycia_Glyph_04",
+      "en": "My eternity passed unnoticed within the Sanctum. I knew I needed to amass great power in order to harvest the will of my prey. I commanded nascent energy, raw and shapeless, and over centuries, I gave it form. I opened gateways in the wilderness of Wraeclast – and even better, I managed to lure my quarry through them. Like rodents to rhoas, they were drawn into my domain... and not one has survived.",
+      "tr": "Sonsuzluğum Sanctum'da fark edilmeden geçti. Avımın iradesini biçmek için büyük güç biriktirmem gerektiğini biliyordum. Ham ve biçimsiz, filizlenen enerjiye komuta ettim ve yüzyıllar içinde ona biçim verdim. Wraeclast'ın vahşi doğasında geçitler açtım; daha da iyisi, avımı onlardan geçirmeyi başardım. Kemirgenlerin rhoa'lara çekilmesi gibi diyarıma çekildiler... ve hiçbiri sağ kalmadı."
+    },
+    {
+      "id": "Lycia_Glyph_05",
+      "topic": "Lycia_Glyph_05",
+      "en": "Leaving the Sanctum is a tempting prospect, but where better to ensnare hapless adventurers? There is ample treasure here, and glory for those who seek it. Better still, the glory-seekers provide entertainment. The more tenacity they have, the more fun it is... and the more sustenance they provide.",
+      "tr": "Sanctum'dan çıkmak cazip bir ihtimal ama çaresiz maceracıları tuzağa düşürmek için bundan iyi yer nerede? Burada bol hazine var ve peşinden gidenlere şan var. Daha da iyisi, şan avcıları eğlence sağlıyor. Ne kadar inatçıysalar o kadar eğlenceli... ve o kadar besin sağlıyorlar."
+    },
+    {
+      "id": "Lycia_Glyph_06",
+      "topic": "Lycia_Glyph_06",
+      "en": "Knowledge is a far greater power than gold, for money cannot buy eternity.",
+      "tr": "Bilgi altından çok daha büyük bir güçtür, çünkü para sonsuzluğu satın alamaz."
+    },
+    {
+      "id": "Lycia_Glyph_07",
+      "topic": "Lycia_Glyph_07",
+      "en": "I bargained with an entity far greater than the Templars, far greater than myself, far greater than any of the civilisations that have risen and fallen throughout Wraeclast. It blessed me immeasurably and cursed me insufferably. And, in a sense, it was a companion... almost a comfort. The adventurers will never understand the true price of having dominion over the Sanctum, nor of immortality. It is isolation. This is where the true torture lies.",
+      "tr": "Templar'lardan çok daha büyük, benden çok daha büyük, Wraeclast'ta yükselip düşmüş medeniyetlerin hepsinden çok daha büyük bir varlıkla pazarlık yaptım. Beni ölçüsüzce kutsadı ve dayanılmaz biçimde lanetledi. Bir bakıma bir yoldaştı... neredeyse bir teselli. Maceracılar Sanctum'a hükmetmenin ve ölümsüzlüğün gerçek bedelini asla anlamayacak. O bedel yalnızlık. Gerçek işkence burada yatıyor."
+    },
+    {
+      "id": "Lycia_Glyph_08",
+      "topic": "Lycia_Glyph_08",
+      "en": "Beidat is a cruel master. He calls himself the Archangel of Death, but there is nothing angelic about him. He is a demon-lord, and bargaining with him was like parting with my very soul. If only he had taken my emotions... It would have made eternity pass unnoticed.",
+      "tr": "Beidat zalim bir efendi. Kendine Ölümün Başmeleği diyor ama onda meleksi hiçbir şey yok. O bir iblis lordu ve onunla pazarlık yapmak ruhumdan ayrılmak gibiydi. Keşke duygularımı alsaydı... Sonsuzluk fark edilmeden geçerdi."
+    },
+    {
+      "id": "Lycia_Glyph_09",
+      "topic": "Lycia_Glyph_09",
+      "en": "I learned a forbidden Templar secret: there are no records of the deceased. They are not 'hallowed, forever, together', like the priests told us as children. They are simply discarded, thrust away into crypts and buried haphazardly in the earth. The dead are simply... forgotten.\r\n\r\nI wanted to be remembered, so I sought to become what they feared. I sought to live forever. I chased heresy and the unholy power of the demons... I raised the dead, and eventually, cheated death itself. It came at an inexorable cost – and, as fate would have it, I paid with my life. Perhaps there is an irony in this.",
+      "tr": "Yasak bir Templar sırrını öğrendim: ölülerin hiçbir kaydı yok. Çocukken rahiplerin bize söylediği gibi 'kutsal, sonsuza dek, birlikte' değiller. Basitçe atılıyorlar, mezarlıklara tıkılıp toprağa gelişigüzel gömülüyorlar. Ölüler basitçe... unutuluyor.\r\n\r\nHatırlanmak istedim, bu yüzden onların korktuğu şey olmaya çalıştım. Sonsuza dek yaşamayı denedim. Sapkınlığın ve iblislerin kutsal olmayan gücünün peşinden koştum... Ölüleri diriltim ve sonunda ölümün kendisini aldattım. Bu, önlenemez bir bedelle geldi ve kader böyle gerektirdiğinden hayatımla ödedim. Belki bunda bir ironi var."
+    }
+  ]
+}
