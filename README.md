@@ -154,6 +154,17 @@ Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşu
 
 Hikâye boyunca karşılaşılan, daha önce çevrilmemiş 400 kadar tekil metin (1.874 diyalog satırı birlikte): boss replikleri (Brutus, Gravicius, Dominus, Piety, Izaro, Jamanra, Darnaw), Lab sınav tabletleri, Karui taşları, Beach Encampment sürgün belgeleri, Sarn Kütüphanesi kitapları, Vaal mektupları, vitray pencereler, Tutorial NPC ve Tane, Weylam, Helena, Divinia, Fairgraves, Lilly, Rigwald, Victario gibi NPC'lerin kalan satırları. Dosyalar `*_extra.json`, `lore.json` ve NPC adlarıyla ilgili act klasörlerinde. Lig, Atlas, MTX ve tekrar eden savaş çığlıkları çevrilmedi.
 
+## Lig Mekanikleri
+
+Lig diyalogları act yapısına benzer şekilde `leagues/<lig>/<konuşmacı>.json` altında tutulur (aynı `{npc, league, dialogues}` formatı, `patch_dat.mjs` hepsini otomatik yükler). Durum ve yapılacaklar listesi: [`leagues/TODO.md`](leagues/TODO.md).
+
+```
+node tools/extract_league.mjs            # durum tablosu, leagues/TODO.md'yi yeniler
+node tools/extract_league.mjs heist      # sıradaki ligin iskeletini yazar (tr: "")
+```
+
+Yeni sohbette "sıradaki ligi çevir" demek yeterli: TODO.md'deki ilk işaretsiz lig alınır, iskelet çıkarılır, `tr` alanları doldurulur (act kurallarıyla aynı: etiketler korunur, tekrar eden metinlerde aynı çeviri), `npm test` ve `patch_dat.mjs` çalıştırılır. Lig görev ve diyalog seçenekleri (Quest, NPCTalk) henüz dışa aktarılmadı; kapsam dışı. Çevrilmeyecekler: MTX/kozmetik sesler (`cosmetic`) en sona, `[DNT]` satırları hiç.
+
 ## Proje Yapısı
 
 ```
@@ -167,6 +178,7 @@ act1/
 tools/
   patch_dat.mjs    # Çeviri patcher — datc64 binary dosyalarını yamar
   extract_act.mjs  # Bir act'in görev ve seçenek metinlerini çeviri dosyalarına çıkarır
+  extract_league.mjs # Lig durumu, TODO listesi ve çeviri iskeletleri
 export/
   config.json      # pathofexile-dat export ayarları
 ```

@@ -102,7 +102,10 @@ async function main() {
     if (!plans.has(table)) plans.set(table, { byId: new Map(), byText: new Map(), columns: new Set() });
     return plans.get(table);
   };
-  for (const dir of readdirSync(root).filter((d) => /^act\d+$/.test(d))) {
+  const leagueDirs = existsSync(join(root, 'leagues'))
+    ? readdirSync(join(root, 'leagues'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `leagues/${e.name}`)
+    : [];
+  for (const dir of [...readdirSync(root).filter((d) => /^act\d+$/.test(d)), ...leagueDirs]) {
     for (const file of readdirSync(join(root, dir)).filter((f) => f.endsWith('.json'))) {
       const data = JSON.parse(readFileSync(join(root, dir, file), 'utf-8'));
       if (data.dialogues) {
