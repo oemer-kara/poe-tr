@@ -1,0 +1,228 @@
+{
+  "npc": "Flavia",
+  "league": "affliction",
+  "dialogues": [
+    {
+      "id": "PrimalistWildGreeting",
+      "topic": "Primalist Wild Greeting",
+      "en": "Greetings. You may approach.",
+      "tr": "Selam. Yaklaşabilirsin."
+    },
+    {
+      "id": "PrimalistIntroduction",
+      "topic": "Primalist Introduction",
+      "en": "Share my fire, if you wish. It is rare that wanderers into this Wildwood survive long enough to hold a conversation, and rarer still that Sacred Wisps guide their path.",
+      "tr": "İstersen ateşimi paylaş. Bu Wildwood'a düşen gezginlerin sohbet edecek kadar uzun yaşaması nadirdir, Sacred Wisp'lerin yollarına rehberlik etmesi daha da nadir."
+    },
+    {
+      "id": "PrimalistAboutLearning",
+      "topic": "Primalist About Learning",
+      "en": "I can teach you, if you are so inclined. Sacred Wisps have chosen to light your way. Who am I to disagree with the Draíocht?",
+      "tr": "İstersen sana öğretebilirim. Sacred Wisp'ler yolunu aydınlatmayı seçmiş. Ben Draíocht'a karşı gelen kim oluyorum?"
+    },
+    {
+      "id": "PrimalistPrimalistFromNone",
+      "topic": "Primalist Primalist From None",
+      "en": "Yours will be a path of ferocity and struggle.",
+      "tr": "Senin yolun ihtişam ve mücadele yolu olacak."
+    },
+    {
+      "id": "PrimalistPrimalistFromMaji",
+      "topic": "Primalist Primalist From Maji",
+      "en": "I respect the path of the Maji, but it is not for hunters like us.",
+      "tr": "Maji'nin yoluna saygı duyuyorum ama bizim gibi avcılara göre değil."
+    },
+    {
+      "id": "PrimalistPrimalistFromWarlock",
+      "topic": "Primalist Primalist From Warlock",
+      "en": "I respect the path of the Warlock, but the dead deserve to be eaten, not enslaved.",
+      "tr": "Warlock'un yoluna saygı duyuyorum ama ölüler köle edilmek için değil, yenmek için var."
+    },
+    {
+      "id": "PrimalistPurchased1",
+      "topic": "Primalist Purchased 1",
+      "en": "Predators retain some of their ferocity in death, meaning that ferocity can be borrowed.",
+      "tr": "Yırtıcılar ölürken ihtişamlarının bir kısmını korur, yani o ihtişam ödünç alınabilir."
+    },
+    {
+      "id": "PrimalistPurchased2",
+      "topic": "Primalist Purchased 2",
+      "en": "The predator's strike is swift and lethal.",
+      "tr": "Yırtıcının vuruşu hızlı ve ölümcüldür."
+    },
+    {
+      "id": "PrimalistPurchased3",
+      "topic": "Primalist Purchased 3",
+      "en": "Keep what you kill.",
+      "tr": "Öldürdüğünü sakla."
+    },
+    {
+      "id": "PrimalistReturnLater",
+      "topic": "Primalist Return Later",
+      "en": "Continue to struggle and grow. When you are ready, I will have more to teach you.",
+      "tr": "Mücadele etmeye ve büyümeye devam et. Hazır olduğunda öğreteceğim daha çok şey olacak."
+    },
+    {
+      "id": "PrimalistGiveQuestOne",
+      "topic": "Primalist Give Quest One",
+      "en": "Climbing the hierarchy of the wilds will not be easy. A great many Nameless creatures crawl the Wildwood, existing in perpetual agony and sorrow. They are dangerous, and they deserve mercy, so they shall be your prey. When you have completed your hunt, return to me, and we will train together.",
+      "tr": "Vahşi hiyerarşide tırmanmak kolay olmayacak. Wildwood'da sonsuz acı ve kederle yaşayan pek çok Nameless yaratık dolaşıyor. Tehlikeliler ve merhameti hak ediyorlar, o yüzden senin avın olacaklar. Avını bitirince bana dön, birlikte çalışırız."
+    },
+    {
+      "id": "PrimalistReturnQuestOne",
+      "topic": "Primalist Return Quest One",
+      "en": "I sense the Primal energy growing within you. Yes, you are ready to learn.",
+      "tr": "İçinde Primal enerjinin büyüdüğünü hissediyorum. Evet, öğrenmeye hazırsın."
+    },
+    {
+      "id": "PrimalistGiveQuestTwo",
+      "topic": "Primalist Give Quest Two",
+      "en": "You are becoming more than you were. The Sacred Wisps tell me that you are ready to continue the fight toward the summit of the natural order. Seek the most dangerous of the Nameless, the crow most foul, the Black Mórrigan. It is a brutal beast, driven mad and enraged by its affliction. Evade its strikes, or don the heaviest armour you can find. When you have finished this hunt, return to me, and we will run the Wildwood together.",
+      "tr": "Eskisinden fazlası oluyorsun. Sacred Wisp'ler doğal düzenin zirvesine doğru savaşa devam etmeye hazır olduğunu söylüyor. Nameless'ın en tehlikelisini, en kötü kuzgunu, Black Mórrigan'ı ara. Hastalığıyla çılgına dönmüş, öfkelenmiş, vahşi bir canavar. Saldırılarından kaç ya da bulabildiğin en ağır zırhı giy. Bu avı bitirince bana dön, Wildwood'u birlikte koşarız."
+    },
+    {
+      "id": "PrimalistReturnQuestTwo",
+      "topic": "Primalist Return Quest Two",
+      "en": "You have defeated the Black Mórrigan! I can see it in the way the Wisps dance around you. The beast will return, for it is merely a silhouette, a shadow cast by an afflicted piece of the Draíocht's essence, but the battle is no less meaningful.",
+      "tr": "Black Mórrigan'ı yendin! Wisp'lerin çevrende dans edişinden görebiliyorum. Canavar geri dönecek, çünkü o sadece bir siluet, Draíocht'un hastalıklı bir öz parçasının düşürdüğü gölge, ama savaşın anlamı yine de azalmıyor."
+    },
+    {
+      "id": "PrimalistGiveKingQuest",
+      "topic": "Primalist Give King Quest",
+      "en": "It is time. You are ready for your final struggle. To achieve the summit, you must hunt the most powerful creature in the Wildwood. That would be <i>{me}, but I would not be able to fight you with my full ferocity, because I have begun to consider you a friend. The fight must be real. It must truly be life-or-death. There is only one I know that can give you this final challenge: the King in the Mists. When you have defeated him, return to me, and I will teach you my final lesson.",
+      "tr": "Vakit geldi. Son mücadelene hazırsın. Zirveye ulaşmak için Wildwood'un en güçlü yaratığını avlamalısın. O da <i>{ben} olurdum, ama seni dost saymaya başladığım için sana bütün ihtişamımla karşı koyamazdım. Dövüş gerçek olmalı. Gerçekten ölüm kalım meselesi olmalı. Sana bu son meydan okumayı verebilecek tek kişiyi biliyorum: King in the Mists. Onu yenince bana dön, sana son dersimi vereceğim."
+    },
+    {
+      "id": "PrimalistReturnKingQuest",
+      "topic": "Primalist Return King Quest",
+      "en": "The Wildwood echoed with your defeat of the King in the Mists! The final lesson is simple: you make your own lessons. All I can give you is clarity: <i>{you} are the apex hunter now. There is none in this realm that can stand against you, and it is your role to run wild, free, and dangerous through the mists.",
+      "tr": "Wildwood, King in the Mists'i yenişinle yankılandı! Son ders basit: kendi derslerini kendin yazarsın. Verebileceğim tek şey berraklık: artık zirvedeki avcı <i>{sensin}. Bu diyarda sana karşı duracak kimse yok ve sisin içinde vahşi, özgür ve tehlikeli koşmak senin rolün."
+    },
+    {
+      "id": "PrimalistGossipReplaced",
+      "topic": "Primalist Gossip Replaced",
+      "en": "We will still encounter one another, my friend, but my time has passed, and I will gradually become less... I do not think death awaits me at the end of my path, merely a slow fading, until eventually those that knew me will wonder at how long it has been since they last saw me. They will share tales of the good times and the bad, as if they will never see me again, for time will put to rest all their concerns before our paths recross. This is not farewell. It is merely... goodbye for now.",
+      "tr": "Yine karşılaşacağız dostum ama benim zamanım geçti ve gitgide... Yolumun sonunda ölümün beklediğini sanmıyorum, sadece yavaş bir solma, sonunda beni tanıyanlar son kez ne zaman gördüklerini merak edene kadar. İyi günlerin, kötü günlerin hikâyelerini bir daha beni görmeyecekmiş gibi anlatacaklar, çünkü yollarımız yeniden kesişmeden zaman bütün kaygılarını yatıştıracak. Bu veda değil. Sadece... şimdilik hoşça kal."
+    },
+    {
+      "id": "PrimalistGossipHerRole",
+      "topic": "Primalist Gossip Her Role",
+      "en": "In this forest, we are what we do. I hunt to eat, and I eat to live. Is it not the same for all living creatures? There is only one difference: I am the apex. I alone am unpursued. Even the King in the Mists has hunters, like the Breaker of Oaths, or the Warden of Eaves, with their human egos and inflated sense of importance. Not I. I am nothing but a carved stone occupying a key position in the foundation of nature. When I pass on, there will be another.",
+      "tr": "Bu ormanda yaptığımız şeyiz. Yemek için avlanırım, yaşamak için yerim. Bütün canlılar için aynı değil mi? Tek bir fark var: ben zirvedeyim. Kovalanmayan tek ben varım. King in the Mists'in bile Breaker of Oaths ya da Warden of Eaves gibi, insan egoları ve şişirilmiş önem duygularıyla avcıları var. Benim yok. Ben doğanın temelinde kilit bir yere yerleştirilmiş oyma bir taştan başka bir şey değilim. Ben gidince bir başkası gelecek."
+    },
+    {
+      "id": "PrimalistGossipTheWildwood",
+      "topic": "Primalist Gossip The Wildwood",
+      "en": "This realm is not what it seems, but I imagine you have already guessed that. Here, what is real and what is meant may blur together. That is why names have power here, not from the words themselves, but from the concepts evoked. To define a thing is to influence that thing... though I suspect you have a similar danger in your world, since you carry upon you the faintest of scents—one among many—that reminds me of the Draíocht.",
+      "tr": "Bu diyar göründüğü gibi değil ama sanırım bunu zaten tahmin ettin. Burada gerçek olanla kastedilen birbirine karışabilir. İsimlerin burada gücü olmasının sebebi bu, sözcüklerin kendisinden değil, çağrıştırdıkları kavramlardan. Bir şeyi tanımlamak o şeyi etkilemektir... gerçi senin dünyanda da benzer bir tehlike olduğundan şüpheleniyorum, çünkü üzerinde, pek çok kokunun arasında, bana Draíocht'u hatırlatan belli belirsiz bir koku taşıyorsun."
+    },
+    {
+      "id": "PrimalistGossipTheDraoicht",
+      "topic": "Primalist Gossip The Draoicht",
+      "en": "You might call her a goddess. I might call them Sisters Three. Others might call them the collective will of nature itself. We may all be right. They exist within this Wildwood, or perhaps they <i>{are} the Wildwood. To create this realm, the Draíocht gave so many pieces of themselves so widely and so deeply, that little remained. Fragments in every tree, every rock, and every animal. A voice, sometimes, to a chosen few... or so I've been told, by travellers through these lands.",
+      "tr": "Ona tanrıça diyebilirsin. Ben onlara Sisters Three diyebilirim. Başkaları doğanın kolektif iradesi diyebilir. Hepimiz haklı olabiliriz. Bu Wildwood'un içinde varlar, ya da belki <i>{onlar} Wildwood'un kendisi. Bu diyarı yaratmak için Draíocht kendinden öyle çok parça verdi ki, geriye pek az şey kaldı. Her ağaçta, her kayada, her hayvanda parçalar. Bazen seçilmiş birkaç kişiye bir ses... en azından bu topraklardan geçen yolcular bana öyle söyledi."
+    },
+    {
+      "id": "PrimalistGossipTravelers",
+      "topic": "Primalist Gossip Travelers",
+      "en": "There were many who walked these paths in the early seasons. The mists were once far more welcoming, and brought warmth and light that both your realm and ours would otherwise lack. That was a very long time ago, more seasons than I can number. Travellers, they were, for this was never their destination, merely a route on the path to somewhere else, the same as a dream lies betwixt sleep and waking.",
+      "tr": "İlk mevsimlerde bu yollarda yürüyen çok kişi vardı. Sis bir zamanlar çok daha misafirperverdi ve hem sizin diyarınızın hem bizimkinin yoksun kalacağı sıcaklık ve ışık getirirdi. Bu çok uzun zaman önceydi, sayabileceğimden çok mevsim. Yolculardı onlar, çünkü burası hiçbir zaman varış noktaları değil, başka bir yere giden yolda bir güzergâhtı, uyku ile uyanıklık arasında yatan bir rüya gibi."
+    },
+    {
+      "id": "PrimalistGossipTheSun",
+      "topic": "Primalist Gossip The Sun",
+      "en": "Your realm has an enormous sphere of fire hanging overhead? I've been told this tale before, except that travellers in the early seasons spoke of that fire being absent behind some... impenetrable veil of ash and mist obscuring your 'sky'... another fantastical absurdity that features prominently in your folklore. This place was a refuge for them in a time of cold and bitter struggle, they said. They ate of the fruit and washed themselves in the rivers, joyous to be alive for what little time they could stay.",
+      "tr": "Diyarının tepesinde asılı devasa bir ateş küresi mi var? Bu hikâyeyi daha önce de duydum, ama ilk mevsimlerdeki yolcular o ateşin, 'gökyüzünüzü' kaplayan geçilmez bir kül ve sis perdesinin ardında kaybolduğundan bahsediyordu... bu da halk hikâyelerinizde önemli yer tutan fantastik bir saçmalık. Bu yerin onlar için soğuk ve acı bir mücadele zamanında sığınak olduğunu söylediler. Meyvelerinden yediler, ırmaklarda yıkandılar, kalabildikleri kısacık süre için yaşıyor olmanın sevincini yaşadılar."
+    },
+    {
+      "id": "PrimalistGossipTheSky",
+      "topic": "Primalist Gossip The Sky",
+      "en": "I just can't picture it! Sometimes your people claim this 'sky' is a vast dome of blue, but sometimes your people claim it's dark, and other times it's a riot of colours caused by the 'Sun?' And there's a silver sphere up there, too, that contrasts the fiery one. The Sun and the Moon... for some reason, I get the feeling that they despise each other... so opposite, yet sharing the same heights, the same light and adoration... brings a sad tear to my eye, though I know not why. That closeness should bring love and cooperation, not hatred and jealousy...\r\n\r\nHere I go, making up my own tall tales. You'll have to forgive me for my flight of fancy. Such imaginings are dangerous in the Wildwood.",
+      "tr": "Bir türlü gözümün önüne getiremiyorum! Halkın bazen bu 'gökyüzünün' devasa mavi bir kubbe olduğunu söylüyor, bazen karanlık olduğunu, bazen de 'Güneş' dedikleri şeyin yarattığı bir renk cümbüşü olduğunu. Orada bir de gümüş bir küre var, ateşli olanın tam tersi. Güneş ve Ay... nedense birbirlerinden nefret ettiklerini hissediyorum... bu kadar zıt, ama aynı yükseklikleri, aynı ışığı ve hayranlığı paylaşıyorlar... sebebini bilmesem de gözümü yaşartıyor. Bu yakınlık nefreti ve kıskançlığı değil, sevgiyi ve iş birliğini getirmeli...\r\n\r\nİşte yine kendi masallarımı uyduruyorum. Hayal uçuşumu bağışla. Böyle hayaller Wildwood'da tehlikelidir."
+    },
+    {
+      "id": "PrimalistGossipWildwoodsOrigin",
+      "topic": "Primalist Gossip Wildwoods Origin",
+      "en": "It was so long ago now, the memories are hazy, much like the mists I first remember. I have always run this forest, even before there were paths. I may have even forged many of those paths myself, with repeated footfalls over the timeless cycle of seasons. The forest was young, then, and so was I. There were far more of the Maji, too, if you've met any of them. In some ways, this realm was lovingly crafted for them by the Draíocht. In some ways, the Maji built this realm for the Draíocht out of loving devotion. It might be that devotion that drew the King in the Mists here... belief is the only power in all of creation that can make real that which is not.",
+      "tr": "Çok uzun zaman önceydi, anılar bulanık, tıpkı hatırladığım ilk sisler gibi. Ben bu ormanı hep koşturdum, daha yollar yokken bile. O yolların birçoğunu belki ben açtım, mevsimlerin zamansız döngüsünde tekrarlanan ayak izleriyle. Orman gençti o zaman, ben de. Maji de çok daha fazlaydı, eğer biriyle karşılaştıysan. Bir bakıma bu diyar Draíocht tarafından onlar için sevgiyle yaratıldı. Bir bakıma Maji bu diyarı Draíocht için sevgi dolu bağlılıkla inşa etti. King in the Mists'i buraya çeken belki bu bağlılıktı... inanç, yaratılışın tamamında olmayanı gerçek yapabilen tek güç."
+    },
+    {
+      "id": "PrimalistGossipKingInTheMists",
+      "topic": "Primalist Gossip King In The Mists",
+      "en": "I've no quarrel with him. He gives me a very wide berth, and I don't hunt him down, purely because it's not my place to interfere. He and the Maji have fought over this realm for countless seasons. I think neither side knows the pain of the other. The Maji are fighting to protect their home, but the King in the Mists comes from a far worse place than this. He is a breed of creature the Maji cannot comprehend... his actions appear to be hostile and evil, but it is merely the way of life from whence he comes. Would you hate a mouse for eating fallen seeds? You might, if you were the bush that considers those seeds your children.",
+      "tr": "Onunla bir kavgam yok. Bana çok geniş bir pay bırakıyor, ben de karışmak bana düşmediği için onu avlamıyorum. O ve Maji bu diyar için sayısız mevsimdir savaşıyor. Bence iki taraf da diğerinin acısını bilmiyor. Maji evini korumak için savaşıyor ama King in the Mists çok daha kötü bir yerden geliyor. Maji'nin kavrayamadığı bir canlı türü o... eylemleri düşmanca ve kötü görünüyor ama geldiği yerin yaşam biçimi bu. Düşen tohumları yediği için bir fareden nefret eder miydin? O tohumları çocukları sayan çalı olsan belki ederdin."
+    },
+    {
+      "id": "PrimalistGossipAffliction",
+      "topic": "Primalist Gossip Affliction",
+      "en": "The King in the Mists has not brought darkness to the Wildwood. The forest still grows, so the light is still there, we just can't see it. It's something else entirely, something new. It is... <i>{unlight}. He seeks to change the nature of this place so that more like him may escape their state of dreamlike nothingness. My hunts have sometimes taken me to the border between here and there. His world is in the opposite direction of yours, with the Wildwood betwixt...\r\n\r\nThe realm from whence he hails is one of silhouettes, the barely seen rear of the stage upon which the play of life conducts itself, with nary a thought for the shadows cast. It is the realm of the Nameless, those things which not only have no name, but which cannot be. Theirs is a perspective of endless agony and sorrow. They cannot have children in the violet unlight of that realm, and thus their progeny are consigned to the same fate of nameless nonexistence. Their numbers grow without end, comprising all the things that can never be, and the quiet roar of silence becomes more and more deafening as they clamour in fear and pain for release. My heart goes out to them, but there is nothing anyone can do. If I could name them, I would... but how do I name something I can't think of?",
+      "tr": "King in the Mists, Wildwood'a karanlık getirmedi. Orman hâlâ büyüyor, yani ışık hâlâ orada, sadece göremiyoruz. Bambaşka, yeni bir şey. <i>{Işıksızlık}. Buranın doğasını değiştirmek istiyor ki onun gibilerden daha fazlası rüya gibi hiçlik hâlinden kaçabilsin. Avlarım beni bazen burayla orası arasındaki sınıra götürdü. Onun dünyası seninkinin tersi yönde, Wildwood ikisinin arasında...\r\n\r\nGeldiği diyar siluetlerin diyarı, yaşamın oyununun sahnesinin zar zor görünen arka tarafı, düşen gölgeleri hiç umursamadan. Nameless'ın diyarı bu, sadece adı olmayan değil, var olamayan şeylerin. Onların bakış açısı sonsuz acı ve keder. O diyarın mor ışıksızlığında çocuk yapamıyorlar, bu yüzden soyları da isimsiz yokluğun aynı kaderine mahkûm. Sayıları sonsuza dek artıyor, asla var olamayacak her şeyi kapsıyor ve sessizliğin sessiz kükremesi, korku ve acı içinde kurtuluş için bağırdıkça daha da çınlıyor. Yüreğim onlarla ama kimsenin yapabileceği bir şey yok. Onlara isim verebilsem verirdim... ama aklıma gelmeyen şeye nasıl isim veririm?"
+    },
+    {
+      "id": "PrimalistGossipTheNameless",
+      "topic": "Primalist Gossip The Nameless",
+      "en": "The Nameless were brought here long ago, when a traveller accidentally named the Porcelain Queen, causing her to become real. Her kingdom in your world is gone now—I know not how or why—but a few of her shadow children escaped back into the Wildwood, and then multiplied in number through the march of seasons. They lament eternal, sorrow without end, a pain they carried from their existence before, now made all the sharper by the loss of their mother. I give them mercy when I can, like I would for any other wounded animal.",
+      "tr": "Nameless buraya çok önce getirildi, bir yolcu yanlışlıkla Porcelain Queen'e isim verip onu gerçek kıldığında. Senin dünyandaki krallığı artık yok, nasıl ya da neden olduğunu bilmiyorum, ama gölge çocuklarından birkaçı Wildwood'a kaçmayı başardı ve mevsimler geçtikçe çoğaldı. Sonsuz yas tutuyorlar, daha önceki varoluşlarından taşıdıkları sonu olmayan bir keder, annelerini kaybedince daha da keskinleşmiş. Yaralı bir hayvana yapacağım gibi, elimden geldiğinde onlara merhamet gösteriyorum."
+    },
+    {
+      "id": "PrimalistGossipThePorcelainQueen",
+      "topic": "Primalist Gossip The Porcelain Queen",
+      "en": "The King in the Mists was not the first to escape the realm of nameless nothingness. A great many seasons ago, a curious young man walked the Wildwood on his journey elsewhere. He stopped at a waterfall, and engaged in a flight of fancy, naming creatures that he imagined might exist unseen among the trees. He just so happened to picture a powerful mother from the shadow realm, and he foolishly gave her a name—it is not 'The Porcelain Queen,' mind you. That's just a title, a few safe words to refer to her in a roundabout manner.\r\n\r\nThe traveller moved on, but <i>{she} emerged, and brought her countless children with her. That young man was nobody important, and he surely died long ago, but his idle imaginings and his casual Naming led to a tale of untold tragedy and pain that is still playing out even now. When the denizens of the Wildwood tell you not to use True Names, they mean it.",
+      "tr": "King in the Mists isimsiz hiçlik diyarından kaçan ilk kişi değildi. Çok mevsim önce meraklı genç bir adam başka yere giden yolculuğunda Wildwood'dan geçiyordu. Bir şelalede durdu ve hayal gücüne kapılıp ağaçlar arasında görünmeden var olabileceğini düşündüğü yaratıklara isimler verdi. Tesadüfen gölge diyarından güçlü bir anne hayal etti ve ahmakça ona bir isim verdi. 'Porcelain Queen' değil bu, sakın yanlış anlama. O sadece bir unvan, ondan dolaylı yoldan söz etmek için birkaç güvenli sözcük.\r\n\r\nYolcu yoluna devam etti ama <i>{o} ortaya çıktı ve sayısız çocuğunu da getirdi. O genç adam önemli biri değildi, eminim çoktan öldü, ama boş hayalleri ve rastgele İsim verişi, şu an bile devam eden anlatılmamış bir trajedi ve acı hikâyesine yol açtı. Wildwood sakinleri sana Gerçek İsimleri kullanma dediğinde ciddiler."
+    },
+    {
+      "id": "PrimalistGossipTheMaji",
+      "topic": "Primalist Gossip The Maji",
+      "en": "This was supposed to be a sacred realm of peace and prosperity for the Maji, and then, too, for the rest of their people from your world. The Wildwood was meant to be a gift. A subtle sorrow creeps upon my heart when I think about what this place was supposed to be, but never achieved. Perhaps the Draíocht gave too much of themselves... or perhaps nature simply has a way of growing and changing beyond anyone's control. It is still possible that the Maji recover in numbers and strength and reclaim the forest, but if they don't, such is the cycle of life and death. It is not my place to interfere.",
+      "tr": "Burası Maji için, sonra da sizin dünyanızdan gelen halkları için barış ve refah içinde kutsal bir diyar olmalıydı. Wildwood bir armağan olmalıydı. Burası ne olmalıydı da hiçbir zaman olamadı diye düşününce yüreğime ince bir keder çöküyor. Belki Draíocht kendinden çok fazla verdi... ya da belki doğa kimsenin denetleyemeyeceği şekilde büyüyüp değişir. Maji'nin sayıca ve güç olarak toparlanıp ormanı geri alması hâlâ mümkün, ama olmazsa yaşam ve ölümün döngüsü böyledir. Karışmak bana düşmez."
+    },
+    {
+      "id": "PrimalistGossipEinhar",
+      "topic": "Primalist Gossip Einhar",
+      "en": "<i>{You} know Einhar? He was actually the first person I ever met. My earliest memory is of running alongside him on a hunt, though I know not when it began, or from whence we hailed. Like waking from a dream, and falling into one, both... and you know what else? He somehow knew my name, my real name, that I've never told anyone. He said he loved me, and I knew he meant it. All things considered, it's a treasure of a first memory to have.",
+      "tr": "<i>{Sen} Einhar'ı tanıyor musun? Aslında tanıştığım ilk kişi oydu. En eski anım onunla bir avda koşmak, ama ne zaman başladığını ya da nereden geldiğimizi bilmiyorum. Hem uyanmak hem rüyaya dalmak gibi... ve biliyor musun? Bir şekilde adımı biliyordu, gerçek adımı, kimseye söylemediğim. Beni sevdiğini söyledi ve bunu içtenlikle söylediğini biliyordum. Her şey düşünülünce, ilk anı olarak bir hazine."
+    },
+    {
+      "id": "PrimalistGossipWarden",
+      "topic": "Primalist Gossip Warden",
+      "en": "She does what she believes is best. That is the only true path for an individual that possesses free will. That's the heart of the Wildwood, laid plain: free will. If I were to help, I would be interfering. I hope she emerges triumphant, I do, but... the victory must be hers.",
+      "tr": "O en iyisi olduğuna inandığını yapıyor. Özgür iradeye sahip bir birey için tek gerçek yol bu. Wildwood'un kalbi bu, açıkça ortada: özgür irade. Yardım etsem karışmış olurum. Zaferle çıkmasını umuyorum, gerçekten, ama... zafer onun olmalı."
+    },
+    {
+      "id": "PrimalistGossipBreaker",
+      "topic": "Primalist Gossip Breaker",
+      "en": "He does what he believes is best. That is all any thinking creature can do. I do not approve of his use of the dead, as prey should be eaten, not enslaved, but... even the natural order has a shadow. I cannot begrudge the darkness, lest I begrudge the light.",
+      "tr": "O en iyisi olduğuna inandığını yapıyor. Düşünen her yaratığın yapabileceği tek şey bu. Ölüleri kullanmasını onaylamıyorum, çünkü av yenmeli, köle edilmemeli ama... doğal düzenin bile bir gölgesi var. Karanlığa kin besleyemem, yoksa ışığa da beslerim."
+    },
+    {
+      "id": "PrimalistGossipBanshee",
+      "topic": "Primalist Gossip Banshee",
+      "en": "I have long wondered where that being fits into the natural order. I have come to believe that she is the manifestation of the pain of the Nameless, those countless multitudes forever silently screaming in their realm of shadowed nonexistence. Someone must have Named her long ago, but we may never know what she was called... and until we do, she can never truly be banished.",
+      "tr": "O varlığın doğal düzende nereye oturduğunu uzun zamandır merak ediyorum. Onun Nameless'ın, gölgeli yokluk diyarlarında sessizce çığlık atan sayısız kalabalığın acısının cisimleşmiş hâli olduğuna inanmaya başladım. Biri ona çok önce İsim vermiş olmalı ama ne dendiğini hiç bilemeyebiliriz... ve bilene kadar tamamen sürgün edilemez."
+    },
+    {
+      "id": "PrimalistGossipSistersShrine",
+      "topic": "Primalist Gossip Sisters Shrine",
+      "en": "I've seen those ancient statues of the two sisters fighting each other. I don't know who they were, but being near them makes me feel... haunted...",
+      "tr": "İki kız kardeşin birbiriyle savaştığı o eski heykelleri gördüm. Kim olduklarını bilmiyorum ama yakınlarında olmak bana... tedirgin ediyor..."
+    },
+    {
+      "id": "PrimalistGossipRavenTrickster",
+      "topic": "Primalist Gossip Raven Trickster",
+      "en": "The Draíocht once gave the people of your world a special kind of wood, one which grows at the dark borders of this realm and the next... an Unnamed heartwood, of a kind that even the Trickster had no power over...",
+      "tr": "Draíocht bir zamanlar senin dünyanın halkına özel bir ağaç verdi, bu diyarın ve sonraki diyarın karanlık sınırlarında yetişen... Trickster'ın bile hâkim olamadığı, İsimsiz bir öz odun..."
+    },
+    {
+      "id": "PrimalistGossipTheGoddess",
+      "topic": "Primalist Gossip The Goddess",
+      "en": "There are many names for the Draíocht, and for the spirits and beings that comprise it. Just like nature itself, it's difficult to distinguish the parts from the whole.",
+      "tr": "Draíocht'un ve onu oluşturan ruhların, varlıkların pek çok adı var. Tıpkı doğanın kendisi gibi, parçaları bütünden ayırmak zor."
+    },
+    {
+      "id": "PrimalistGossipTrueName",
+      "topic": "Primalist Gossip True Name",
+      "en": "By the way, my friend... my name is Flavia. It is good to truly meet you.",
+      "tr": "Bu arada dostum... adım Flavia. Seninle gerçekten tanıştığıma sevindim."
+    }
+  ]
+}

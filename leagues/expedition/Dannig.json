@@ -1,0 +1,588 @@
+{
+  "npc": "Dannig",
+  "league": "expedition",
+  "dialogues": [
+    {
+      "id": "DannigOnExpeditionMap",
+      "topic": "Dannig On Expedition Map",
+      "en": "Our expeditions are a private matter of honour. Let's discuss this in your hideout instead.",
+      "tr": "Seferlerimiz özel bir şeref meselesi. Bunu senin sığınağında konuşalım."
+    },
+    {
+      "id": "DannigTrailerLookingAtExpedition",
+      "topic": "Dannig Trailer Looking At Expedition",
+      "en": "The translation's tough on this one. This expedition's Remembrancer was clearly a novice. Prosaic lists of landmarks passed on the trek... notable hills, rivers, a mountain range... he goes on at great length about the battles, though. Pages and pages of arbalest bolts 'finding purchase in the necks and hearts of exotically dressed shamblers.' Young men were still the same bloodthirsty whelps thousands of years ago, it seems.\r\n\r\nMight be a Vaal site from that description, though he doesn't go into detail about their clothing. The use of arbalests hints at Black Scythe work. There are a few locations that might fit the details from this logbook. What do you think?",
+      "tr": "Bu sefer çevirisi zor. Seferin Remembrancer'ı belli ki acemiymiş. Yürüyüşte geçilen yer işaretlerinin düzyazı listesi... dikkat çekici tepeler, nehirler, bir dağ silsilesi... ama savaşlardan uzun uzun söz ediyor. Sayfalarca arbalet okları 'egzotik giyinmiş yürüyen ölülerin boynuna ve kalbine saplandı.' Genç erkekler binlerce yıl önce de aynı kana susamış yavrularmış, anlaşılan.\r\n\r\nTarife bakılırsa bir Vaal mekânı olabilir ama giysilerinden ayrıntılı söz etmiyor. Arbalet kullanımı Black Scythe işine işaret ediyor. Bu seyir defterindeki ayrıntılara uyabilecek birkaç yer var. Ne dersin?"
+    },
+    {
+      "id": "DannigIntroGeneralWitch",
+      "topic": "Dannig Intro General Witch",
+      "en": "You're naught but skin and bones, exile, but you've made it this far. Clearly, you must have some talent. Care to lend your skills to a matter of honour?",
+      "tr": "Bir deri bir kemiksin, sürgün, ama buraya kadar geldin. Belli ki bir yeteneğin var. Bir şeref meselesine yeteneklerini katmak ister misin?"
+    },
+    {
+      "id": "DannigIntroGeneralScion",
+      "topic": "Dannig Intro General Scion",
+      "en": "You're naught but skin and bones, exile, but you've made it this far. Clearly, you must have some talent. Care to lend your skills to a matter of honour?",
+      "tr": "Bir deri bir kemiksin, sürgün, ama buraya kadar geldin. Belli ki bir yeteneğin var. Bir şeref meselesine yeteneklerini katmak ister misin?"
+    },
+    {
+      "id": "DannigIntroGeneralRanger",
+      "topic": "Dannig Intro General Ranger",
+      "en": "You're naught but skin and bones, exile, but you've made it this far. Clearly, you must have some talent. Care to lend your skills to a matter of honour?",
+      "tr": "Bir deri bir kemiksin, sürgün, ama buraya kadar geldin. Belli ki bir yeteneğin var. Bir şeref meselesine yeteneklerini katmak ister misin?"
+    },
+    {
+      "id": "DannigIntroGeneralDuelist",
+      "topic": "Dannig Intro General Duelist",
+      "en": "You're naught but skin and bones, exile, but you've made it this far. Clearly, you must have some talent. Care to lend your skills to a matter of honour?",
+      "tr": "Bir deri bir kemiksin, sürgün, ama buraya kadar geldin. Belli ki bir yeteneğin var. Bir şeref meselesine yeteneklerini katmak ister misin?"
+    },
+    {
+      "id": "DannigIntroGeneralShadow",
+      "topic": "Dannig Intro General Shadow",
+      "en": "You're naught but skin and bones, exile, but you've made it this far. Clearly, you must have some talent. Care to lend your skills to a matter of honour?",
+      "tr": "Bir deri bir kemiksin, sürgün, ama buraya kadar geldin. Belli ki bir yeteneğin var. Bir şeref meselesine yeteneklerini katmak ister misin?"
+    },
+    {
+      "id": "DannigIntroGeneralTemplar",
+      "topic": "Dannig Intro General Templar",
+      "en": "You're naught but skin and bones, exile, but you've made it this far. Clearly, you must have some talent. Care to lend your skills to a matter of honour?",
+      "tr": "Bir deri bir kemiksin, sürgün, ama buraya kadar geldin. Belli ki bir yeteneğin var. Bir şeref meselesine yeteneklerini katmak ister misin?"
+    },
+    {
+      "id": "DannigIntroMarauder",
+      "topic": "Dannig Intro Marauder",
+      "en": "Ah, a fellow warrior! You and I must share tales of ancestral bravery around a campfire! But first, I have a request. A matter of honour. I believe it is something you are well-suited for.",
+      "tr": "Ah, bir savaşçı dost! Seninle bir kamp ateşinin başında atalarımızın cesaret hikâyelerini paylaşmalıyız! Ama önce bir ricam var. Bir şeref meselesi. Buna uygun olduğuna inanıyorum."
+    },
+    {
+      "id": "DannigNotHelping",
+      "topic": "Dannig Not Helping",
+      "en": "Time to earn your keep. You handle the fighting.",
+      "tr": "Ekmeğini kazanma vakti. Dövüş senden."
+    },
+    {
+      "id": "DannigApproachShoutRandom",
+      "topic": "Dannig Approach Shout Random",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigApproachShout2",
+      "topic": "Dannig Approach Shout 2",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigApproachShout3",
+      "topic": "Dannig Approach Shout 3",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigExplainsExchanging",
+      "topic": "Dannig Explains Exchanging",
+      "en": "Some relics are more important than others. If you've found anything from the Knights of the Sun, I'll take those in exchange for what the others trade for.",
+      "tr": "Bazı kalıntılar diğerlerinden daha önemlidir. Knights of the Sun'dan bir şey bulduysan, diğerlerinin karşılığında takas ettiklerime karşılık onları alırım."
+    },
+    {
+      "id": "DannigExplainsExchangingAlternate",
+      "topic": "Dannig Explains Exchanging Alternate",
+      "en": "My quest is to investigate the Knights of the Sun and acquire their relics. I'm willing to trade other less important relics for theirs.",
+      "tr": "Görevim Knights of the Sun'ı araştırıp kalıntılarını elde etmek. Onlarınkiyle takas etmek için daha az önemli kalıntıları vermeye hazırım."
+    },
+    {
+      "id": "DanningRerollInventoryRandom",
+      "topic": "Danning Reroll Inventory Random",
+      "en": "Let's see what else I've got...",
+      "tr": "Başka neyim var bakalım..."
+    },
+    {
+      "id": "DanningRerollInventory2",
+      "topic": "Danning Reroll Inventory 2",
+      "en": "Let's see what else I've got...",
+      "tr": "Başka neyim var bakalım..."
+    },
+    {
+      "id": "DanningRerollInventory3",
+      "topic": "Danning Reroll Inventory 3",
+      "en": "Let's see what else I've got...",
+      "tr": "Başka neyim var bakalım..."
+    },
+    {
+      "id": "DanningRerollInventory4",
+      "topic": "Danning Reroll Inventory 4",
+      "en": "I can scrounge up a few more options.",
+      "tr": "Birkaç seçenek daha bulabilirim."
+    },
+    {
+      "id": "DanningRerollInventory5",
+      "topic": "Danning Reroll Inventory 5",
+      "en": "I can scrounge up a few more options.",
+      "tr": "Birkaç seçenek daha bulabilirim."
+    },
+    {
+      "id": "DanningRerollInventory6",
+      "topic": "Danning Reroll Inventory 6",
+      "en": "I can scrounge up a few more options.",
+      "tr": "Birkaç seçenek daha bulabilirim."
+    },
+    {
+      "id": "DanningRerollInventory7",
+      "topic": "Danning Reroll Inventory 7",
+      "en": "Interested in something else, are you?",
+      "tr": "Başka bir şeyle mi ilgileniyorsun?"
+    },
+    {
+      "id": "DanningRerollInventory8",
+      "topic": "Danning Reroll Inventory 8",
+      "en": "Interested in something else, are you?",
+      "tr": "Başka bir şeyle mi ilgileniyorsun?"
+    },
+    {
+      "id": "DanningRerollInventory9",
+      "topic": "Danning Reroll Inventory 9",
+      "en": "Interested in something else, are you?",
+      "tr": "Başka bir şeyle mi ilgileniyorsun?"
+    },
+    {
+      "id": "DannigOlrothFightTombOpened",
+      "topic": "Dannig Olroth Fight Tomb Opened",
+      "en": "The Triskelion Flame lies beneath! I can feel its power!",
+      "tr": "Triskelion Flame aşağıda! Gücünü hissedebiliyorum!"
+    },
+    {
+      "id": "DannigOlrothFightFlameSeen",
+      "topic": "Dannig Olroth Fight Flame Seen",
+      "en": "That's it! We've finally found it!",
+      "tr": "İşte bu! Sonunda bulduk!"
+    },
+    {
+      "id": "DannigOlrothAwakens",
+      "topic": "Dannig Olroth Awakens",
+      "en": "Exile! He stirs!",
+      "tr": "Sürgün! Kımıldıyor!"
+    },
+    {
+      "id": "DannigOlrothDefeatedFirst",
+      "topic": "Dannig Olroth Defeated First",
+      "en": "While he's down, let's take the Flame!",
+      "tr": "O yerdeyken Flame'i alalım!"
+    },
+    {
+      "id": "DannigOlrothDamageFlameFirst",
+      "topic": "Dannig Olroth Damage Flame First",
+      "en": "We cannot defeat him directly. Use explosives to damage the Flame!",
+      "tr": "Onu doğrudan yenemeyiz. Flame'e zarar vermek için patlayıcı kullan!"
+    },
+    {
+      "id": "DannigOlrothDefeatedSecond",
+      "topic": "Dannig Olroth Defeated Second",
+      "en": "It's still not over!",
+      "tr": "Hâlâ bitmedi!"
+    },
+    {
+      "id": "DannigOlrothDefeatedDamageFlameSecond",
+      "topic": "Dannig Olroth Defeated Damage Flame Second",
+      "en": "Use the explosives again! Damage the Triskelion Flame!",
+      "tr": "Patlayıcıları yine kullan! Triskelion Flame'e zarar ver!"
+    },
+    {
+      "id": "DannigOlrothFightEnd",
+      "topic": "Dannig Olroth Fight End",
+      "en": "The Flame has been destroyed... but at least Olroth can finally rest.",
+      "tr": "Flame yok edildi... ama en azından Olroth sonunda dinlenebilir."
+    },
+    {
+      "id": "DannigOlrothFightEpilogueCommentary",
+      "topic": "Dannig Olroth Fight Epilogue Commentary",
+      "en": "Don't tell the others we destroyed the Flame. They'll lose hope. This quest is about the journey, not the destination.",
+      "tr": "Diğerlerine Flame'i yok ettiğimizi söyleme. Umutlarını kaybederler. Bu görev varış noktasından çok yolculuğu anlatıyor."
+    },
+    {
+      "id": "DanningHowAboutYourHideout",
+      "topic": "Danning How About Your Hideout",
+      "en": "We're looking for a safe and secluded base of operations. If you have a hideout, that would be ideal. We can plan our expeditions from there.",
+      "tr": "Güvenli ve ücra bir üs arıyoruz. Bir sığınağın varsa en ideali o olur. Seferlerimizi oradan planlayabiliriz."
+    },
+    {
+      "id": "DannigReinvitedToHideout",
+      "topic": "Dannig Reinvited To Hideout",
+      "en": "You're quite fickle, but fair enough.",
+      "tr": "Epey kararsızsın ama haklısın."
+    },
+    {
+      "id": "DannigLogbookKnightsOfTheSun",
+      "topic": "Dannig Logbook Knights Of The Sun",
+      "en": "Remembrancers attached to the Knights of the Sun were often overly poetic. Does anyone actually know what a 'dale' is? This one's used it <i>{three times} to describe a valley, a clearing, and a meadow. Be specific, chronicler! I've deciphered all I can from this logbook. This one's up to you, exile.",
+      "tr": "Knights of the Sun'a bağlı Remembrancer'lar çoğu zaman aşırı şiirseldi. 'Dale' ne demek, gerçekten bilen var mı? Bu adam <i>{üç kez} kullanmış; bir vadi, bir açıklık, bir çayır için. Net ol, kayıtçı! Bu seyir defterinden çıkarabildiğimin hepsini çıkardım. Gerisi sende, sürgün."
+    },
+    {
+      "id": "DannigLogbookBlackScytheMercenaries",
+      "topic": "Dannig Logbook Black Scythe Mercenaries",
+      "en": "You can always tell a Black Scythe logbook. Full of martial details and exquisite descriptions of violent combat, strategic decisions, and Vorana's murderous grace on the battlefield. Fairly short on useful logistical markers, though. Your guess is as good as mine, exile.",
+      "tr": "Black Scythe seyir defterini hep ayırt edersin. Askerî ayrıntılar, şiddetli çatışmanın enfes betimlemeleri, stratejik kararlar ve Vorana'nın savaş alanındaki ölümcül zarafetiyle dolu. Ama kullanışlı lojistik işaretler pek yok. Benim tahminimle senin tahminin aynı, sürgün."
+    },
+    {
+      "id": "DannigLogbookDruidsOfTheBrokenCircle",
+      "topic": "Dannig Logbook Druids Of The Broken Circle",
+      "en": "This is quietly disturbing, but logbooks written by the Druid Remembrancers often describe natural terrain by what it <i>{was}, as well as what it <i>{might one day be}. I find these logbooks the most accurate to the landscape we see today. They couldn't actually see the future by looking into the past, could they? They were simply experts on nature. Yes, science shrouded in mysticism... an excuse that reassures my soul. Shall we test their guesses, exile?",
+      "tr": "Bu sessizce tedirgin edici ama Druid Remembrancer'ların seyir defterleri doğal araziyi çoğu zaman <i>{ne olduğuyla} değil, bir gün <i>{ne olabileceğiyle} de anlatır. Bu defterleri bugün gördüğümüz manzaraya en uygun buluyorum. Geçmişe bakarak geleceği görmeleri mümkün olamaz, değil mi? Sadece doğa uzmanlarıydılar. Evet, mistisizme sarılmış bilim... ruhumu rahatlatan bir bahane. Onların tahminlerini sınayalım mı, sürgün?"
+    },
+    {
+      "id": "DannigLogbookOrderOfTheChalice",
+      "topic": "Dannig Logbook Order Of The Chalice",
+      "en": "Uhtred and his priests had their own secret agendas. Hard to decipher overly religious logbook text that might not even be truthful. Not knocking religion, just their bombastic choice of words. Everything's 'pure' and 'starlit' and 'gleaming.' Makes piecing together a trail an exercise in frustration. There's at least one Order of the Chalice site mentioned. What shall we pursue, exile?",
+      "tr": "Uhtred ve rahiplerinin kendi gizli gündemleri vardı. Aşırı dinî ve belki doğru bile olmayan seyir defteri metnini çözmek zor. Dine laf etmiyorum, sadece şişirilmiş sözcük tercihlerine. Her şey 'saf', 'yıldızlı' ve 'parıldayan.' Bir iz sürmeyi bir sinir bozucu egzersize çeviriyor. En az bir Order of the Chalice mekânı anılıyor. Neyin peşine düşelim, sürgün?"
+    },
+    {
+      "id": "DannigLogbookMaraketh",
+      "topic": "Dannig Logbook Maraketh",
+      "en": "I don't know much about the Maraketh, but this logbook's landmarks might have us treading on one of their ancient sites. I think we can get away with it if we're quick. It's up to you, exile.",
+      "tr": "Maraketh hakkında pek bir şey bilmiyorum ama bu seyir defterindeki işaretler bizi onların kadim mekânlarından birine götürebilir. Hızlı olursak yanımıza kâr kalır sanırım. Karar senin, sürgün."
+    },
+    {
+      "id": "DannigLogbookVaal",
+      "topic": "Dannig Logbook Vaal",
+      "en": "I'm not a treasure-seeker by nature, but this one tempts even me. The logbook describes mountains of gold found in Vaal cities filled with colourfully dressed shamblers. Mountains of gold. Mountains... of gold... Do you think they're still there? Let's find out. Unless you want to travel to other less interesting sites for some reason...",
+      "tr": "Doğuştan hazine avcısı değilim ama bu beni bile cezbediyor. Seyir defteri, renkli giyimli yürüyen ölülerle dolu Vaal şehirlerinde bulunan altın dağlarını anlatıyor. Altın dağları. Dağlar... altından... Sence hâlâ orada mı? Öğrenelim. Başka ilginç olmayan yerlere gitmek istemiyorsan tabii..."
+    },
+    {
+      "id": "DannigLogbookKarui",
+      "topic": "Dannig Logbook Karui",
+      "en": "This expedition might take us through a Karui site. Now those are an honourable people I'd very much like to get to know. I've spent my life in search of renown, so their Way intrigues me. Shall we learn all we can, exile?",
+      "tr": "Bu sefer bizi bir Karui mekânından geçirebilir. Onlar tanımayı çok isteyeceğim onurlu bir halk. Ömrümü şan peşinde geçirdim, o yüzden onların Yolu ilgimi çekiyor. Öğrenebileceğimiz her şeyi öğrenelim mi, sürgün?"
+    },
+    {
+      "id": "DannigLogbookEternalEmpire",
+      "topic": "Dannig Logbook Eternal Empire",
+      "en": "I'm intrigued by this Eternal Empire. I'd call them not quite Eternal since they're all dead now, but since so many of them are still walking around as shamblers, perhaps they were aptly named. Care to explore one of their ancient sites, exile?",
+      "tr": "Bu Eternal Empire ilgimi çekiyor. Hepsi şimdi ölü olduğu için pek Eternal demem ama çoğu hâlâ yürüyen ölü olarak dolaştığına göre belki adları yerindeydi. Kadim mekânlarından birini keşfetmek ister misin, sürgün?"
+    },
+    {
+      "id": "DannigLogbookOriathan",
+      "topic": "Dannig Logbook Oriathan",
+      "en": "The Oriathans haven't been very friendly to us. This expedition might take us through one of their sites, and I've half a mind to desecrate a bit extra on purpose. Interested in some destruction, exile?",
+      "tr": "Oriathlılar bize pek dostça davranmadı. Bu sefer bizi onlardan birinin mekânından geçirebilir ve yarı yarıya fazladan biraz tahrip etmeyi kafama koydum. Biraz yıkım ilgini çeker mi, sürgün?"
+    },
+    {
+      "id": "DannigLogbookSiren",
+      "topic": "Dannig Logbook Siren",
+      "en": "The terrain clues from this logbook could potentially take us to a location once inhabited by Sirens. Sounds like a myth to me, but myths usually contain a kernel of truth. Perhaps I'll stuff my ears to avoid their supposedly enchanting songs. We could then investigate and see the truth for ourselves. What do you say, exile?",
+      "tr": "Bu seyir defterinin arazi ipuçları bizi bir zamanlar Siren'lerin yaşadığı bir yere götürebilir. Bana efsane gibi geliyor ama efsanelerde genelde bir doğruluk payı olur. Belki sözde büyüleyici şarkılarından kaçınmak için kulaklarımı tıkarım. Sonra gidip gerçeği kendi gözümüzle görürüz. Ne dersin, sürgün?"
+    },
+    {
+      "id": "DannigLogbookMonkeyTribe",
+      "topic": "Dannig Logbook Monkey Tribe",
+      "en": "If I'm translating this logbook correctly, they seem to have met a tribe of... monkeys?... that could communicate with hand signs. They were capable of trade, and even had their own statues of deities unknown. I've been continually astounded by Wraeclast's wonders and dangers, but this one still seems a bit unbelievable to me. Shall we investigate this claim, exile?",
+      "tr": "Bu seyir defterini doğru çeviriyorsam, el işaretleriyle iletişim kurabilen bir... maymun?... kabilesiyle karşılaşmışlar. Takas yapabiliyorlar, hatta bilinmeyen tanrılarının kendi heykelleri bile var. Wraeclast'in harikaları ve tehlikeleri beni sürekli şaşırttı ama bu hâlâ biraz inanılmaz geliyor. Bu iddiayı araştıralım mı, sürgün?"
+    },
+    {
+      "id": "DannigLogbookLostMen",
+      "topic": "Dannig Logbook Lost Men",
+      "en": "I'm not sure I understand what I'm translating. At least one of the locations mentioned in this logbook belonged to a tribe of 'men of no name' who worshipped the bones of a specific kind of long-dead beast whose description makes no sense to me. Your continent is strange. Interested in exploring that area, exile?",
+      "tr": "Çevirdiğimi anladığımdan emin değilim. Bu seyir defterinde anılan yerlerden en az biri, tarifi bana hiç mantıklı gelmeyen, çoktan ölmüş belirli bir canavar türünün kemiklerine tapan 'adsız adamlar' kabilesine aitmiş. Kıtan tuhaf. O bölgeyi keşfetmek ister misin, sürgün?"
+    },
+    {
+      "id": "DannigLogbookVaalPlusBlackScythe",
+      "topic": "Dannig Logbook Vaal Plus Black Scythe",
+      "en": "The translation's tough on this one. The expedition's Remembrancer was clearly a novice. Prosaic lists of landmarks passed on the trek... notable hills, rivers, a mountain range... he goes on at great length about the battles, though. Pages and pages of arbalest bolts 'finding purchase in the necks and hearts of exotically dressed shamblers.' Young men were still the same bloodthirsty whelps thousands of years ago, it seems.\r\n\r\nMight be a Vaal site from that description, though he doesn't go into detail about their clothing. The use of arbalests hints at Black Scythe work. There are a few locations that might fit the details from this logbook. What do you think?",
+      "tr": "Bu sefer çevirisi zor. Seferin Remembrancer'ı belli ki acemiymiş. Yürüyüşte geçilen yer işaretlerinin düzyazı listesi... dikkat çekici tepeler, nehirler, bir dağ silsilesi... ama savaşlardan uzun uzun söz ediyor. Sayfalarca arbalet okları 'egzotik giyinmiş yürüyen ölülerin boynuna ve kalbine saplandı.' Genç erkekler binlerce yıl önce de aynı kana susamış yavrularmış, anlaşılan.\r\n\r\nTarife bakılırsa bir Vaal mekânı olabilir ama giysilerinden ayrıntılı söz etmiyor. Arbalet kullanımı Black Scythe işine işaret ediyor. Bu seyir defterindeki ayrıntılara uyabilecek birkaç yer var. Ne dersin?"
+    },
+    {
+      "id": "DannigLogbookVaalPlusKnights",
+      "topic": "Dannig Logbook Vaal Plus Knights",
+      "en": "It was the Knights of the Sun that first explored the cursed cities of the Vaal. This logbook was from those early days, right after they arrived on Wraeclast and found that empire glorious, shining... and filled with shamblers. I can't imagine what horrific event might have caused the death of an entire civilisation all at once. Not sure I want to know.\r\n\r\nShall we follow in their footsteps, exile?",
+      "tr": "Vaal'ın lanetli şehirlerini ilk keşfeden Knights of the Sun oldu. Bu seyir defteri o ilk günlerden, Wraeclast'e varıp o imparatorluğu şanlı, parlak... ve yürüyen ölülerle dolu bulduklarında. Koca bir medeniyetin bir anda ölmesine hangi korkunç olay yol açmış olabilir, hayal edemiyorum. Bilmek isteyip istemediğimden de emin değilim.\r\n\r\nİzlerini takip edelim mi, sürgün?"
+    },
+    {
+      "id": "DannigLogbookVaalPlusOrder",
+      "topic": "Dannig Logbook Vaal Plus Order",
+      "en": "This logbook has some fairly detailed discussion of Uhtred's declaration that virtue gems were unclean and not to be touched. These gems were often seen on—or <i>{in}—the shambling dead inhabiting the silent Vaal empire, and the connection was clear. Strange that my people learned that lesson so quickly, but you... well, you know gems better than I do. What shall we do, exile?",
+      "tr": "Bu seyir defteri, Uhtred'in virtue gem'lerin kirli olduğu ve dokunulmaması gerektiği ilanını epey ayrıntılı tartışıyor. Bu taşlar sessiz Vaal imparatorluğunda dolaşan yürüyen ölülerin üzerinde, ya da <i>{içinde}, sıkça görülüyordu ve bağlantı açıktı. Halkımın bu dersi bu kadar çabuk öğrenmesi tuhaf ama sen... taşları benden iyi bilirsin. Ne yapalım, sürgün?"
+    },
+    {
+      "id": "DannigLogbookVaalPlusDruids",
+      "topic": "Dannig Logbook Vaal Plus Druids",
+      "en": "This logbook... I don't think I can repeat what I've read. The Druids of the Broken Circle claimed to have the ability to look into the past, so of course they tried to understand the fate of the Vaal Empire that lay dead and empty across Wraeclast. This logbook...\r\n\r\nNo. I can face fear. If you give the word, we'll go, exile.",
+      "tr": "Bu seyir defteri... okuduklarımı tekrar edebileceğimi sanmıyorum. Broken Circle Druid'leri geçmişe bakabildiklerini iddia ederdi, tabii ki Wraeclast'in dört bir yanında ölü ve boş yatan Vaal İmparatorluğu'nun kaderini anlamaya çalıştılar. Bu seyir defteri...\r\n\r\nHayır. Korkuyla yüzleşebilirim. Sen söyle, gidelim, sürgün."
+    },
+    {
+      "id": "DannigLogbookGeneric",
+      "topic": "Dannig Logbook Generic",
+      "en": "The landmarks described in this logbook don't match anything particularly notable on our current maps. The terrain has changed too much over the centuries. At best, I'm making guesses here. Do you care to pick a destination?",
+      "tr": "Bu seyir defterinde anlatılan işaretler mevcut haritalarımızdaki dikkat çekici hiçbir şeyle uyuşmuyor. Arazi yüzyıllar içinde çok değişmiş. En iyi ihtimalle burada tahmin yürütüyorum. Bir varış noktası seçmek ister misin?"
+    },
+    {
+      "id": "DannigLogbookOlroth",
+      "topic": "Dannig Logbook Olroth",
+      "en": "This is incredible! We may have finally found it! This logbook contains various final notes from a Remembrancer trying to desperately piece together where their greatest leader might have gone. From the text, it seems as if one of these sites might contain the final resting place of Olroth himself!\r\n\r\nCare to tread into legend with me, exile?",
+      "tr": "İnanılmaz! Sonunda bulmuş olabiliriz! Bu seyir defteri, en büyük liderlerinin nereye gitmiş olabileceğini çaresizce çözmeye çalışan bir Remembrancer'ın son notlarını içeriyor. Metne göre bu mekânlardan biri Olroth'un son dinlenme yeri olabilir!\r\n\r\nBenimle efsaneye adım atmak ister misin, sürgün?"
+    },
+    {
+      "id": "DannigLogbookVorana",
+      "topic": "Dannig Logbook Vorana",
+      "en": "It seems a novice Remembrancer followed Vorana's path of carnage during her last stand. We could retrace the steps through the terrain he describes, and perhaps find her final resting place.\r\n\r\nIf I'm honest, I'm a little hesitant to do so. She was a fearsome warrior in life, by all accounts. In death, she may be beyond even your talents. The choice is yours, exile.",
+      "tr": "Anlaşılan acemi bir Remembrancer, Vorana'nın son direnişindeki kıyım yolunu izlemiş. Tarif ettiği arazide adımlarını geri izleyebilir, belki son dinlenme yerini bulabiliriz.\r\n\r\nDürüst olayım, bunu yapmaya biraz çekiniyorum. Anlatılanlara göre hayatta korkunç bir savaşçıydı. Ölümde senin yeteneklerinin bile ötesinde olabilir. Seçim senin, sürgün."
+    },
+    {
+      "id": "DannigLogbookMedved",
+      "topic": "Dannig Logbook Medved",
+      "en": "Of the four great heroes, Medved was the most mysterious. His nature-mystics maintained many guarded sanctuaries in the wild. Even if he lost his senses thanks to Wraeclast's darkness, he may still have used those havens for evil ends. This logbook's details could lead us to his suspected location. It's up to you, exile.",
+      "tr": "Dört büyük kahramanın arasında Medved en gizemli olanıydı. Doğa mistikleri vahşi doğada pek çok korunaklı sığınak tutardı. Wraeclast'in karanlığı yüzünden aklını yitirmiş olsa bile o sığınakları kötü amaçlarla kullanmış olabilir. Bu seyir defterinin ayrıntıları bizi şüphelendiğimiz yerine götürebilir. Karar senin, sürgün."
+    },
+    {
+      "id": "DannigLogbookUhtred",
+      "topic": "Dannig Logbook Uhtred",
+      "en": "In the final days of our people's history here, the Prime Remembrancer fled with the remaining survivors in a desperate bid to escape the coming doom. This is his logbook, exile! Apparently, the Order of the Chalice found something... some unknown artefact... All he knew was that even the oldest men recognised its power and built a shrine around it.\r\n\r\nIt was to that shrine that Uhtred fled to escape Vorana's wrath. The survivors expected to meet him there, but the writing stops just short of the destination. Shall we retrace their steps?",
+      "tr": "Halkımızın buradaki tarihinin son günlerinde, Prime Remembrancer kalan hayatta kalanlarla yaklaşan sondan kaçmak için umutsuz bir girişimle kaçtı. Bu onun seyir defteri, sürgün! Görünüşe göre Order of the Chalice bir şey buldu... bilinmeyen bir eser... Tek bildiği, en yaşlı adamların bile gücünü tanıyıp etrafına bir türbe inşa ettiğiydi.\r\n\r\nUhtred, Vorana'nın gazabından kaçmak için bu türbeye sığındı. Hayatta kalanlar onunla orada buluşmayı bekliyordu ama yazı varış noktasından hemen önce kesiliyor. İzlerini takip edelim mi?"
+    },
+    {
+      "id": "DannigGossipOrigin",
+      "topic": "Dannig Gossip Origin",
+      "en": "We are of the Kalguur. Ours is an existence spent scrabbling in the muck and mire of mortal life in search of scraps of renown. Some find it on the battlefield. Some find it in service. Others volunteer to sail to the edge of the known world on an impossible quest. The choices we make determine what we are, and what we become echoes into legend.",
+      "tr": "Biz Kalguur'uz. Bizim varoluşumuz ölümlü hayatın çamurunda ve bataklığında şan kırıntıları aramakla geçer. Kimi onu savaş alanında bulur. Kimi hizmette. Kimileri imkânsız bir görev için bilinen dünyanın kenarına yelken açmaya gönüllü olur. Yaptığımız seçimler ne olduğumuzu belirler ve olduğumuz şey efsaneye yankılanır."
+    },
+    {
+      "id": "DannigGossipRunes",
+      "topic": "Dannig Gossip Runes",
+      "en": "The runes on our armour essentially capture and shape starlight. Sounds poetic, but don't be fooled. The smiths of the Kalguur turned these runes towards killing work long ago, as soon as they discovered that they could compel arrows to find their mark and blades to bite deeper. The greatest smiths became known as artificers, and produced work of singular genius. There weren't many such relics, but there didn't need to be.",
+      "tr": "Zırhımızdaki rünler esasen yıldız ışığını yakalayıp biçimlendiriyor. Şiirsel geliyor ama aldanma. Kalguur demircileri bu rünleri çok önce, okları hedefe yönlendirebildiklerini ve bıçakların daha derin ısırabildiğini keşfettikleri anda öldürme işine çevirdi. En büyük demirciler artificer olarak tanındı ve eşsiz dehayla işler üretti. Öyle çok kalıntı yoktu ama olması da gerekmiyordu."
+    },
+    {
+      "id": "DannigGossipTriskelionFlame",
+      "topic": "Dannig Gossip Triskelion Flame",
+      "en": "The most powerful artefact in our known tales was brought to this continent by the first expedition thousands of years ago. The songs tell of it incinerating evil, purifying tainted fields, and warding off those of ill intent. We could certainly use a relic like that now, in these troubled times... but to find it, we'll have to retrace the steps of those long ago souls. Only they can tell us the Triskelion Flame's unknown fate.",
+      "tr": "Bilinen hikâyelerimizin en güçlü eseri, binlerce yıl önce ilk seferle bu kıtaya getirildi. Şarkılar onun kötülüğü yaktığını, lekeli tarlaları arındırdığını ve kötü niyetlileri uzak tuttuğunu anlatır. Bu sıkıntılı zamanlarda şu an böyle bir kalıntıya kesinlikle ihtiyacımız olurdu... ama onu bulmak için çok eski ruhların adımlarını geri izlememiz gerekecek. Triskelion Flame'in bilinmeyen kaderini yalnızca onlar söyleyebilir."
+    },
+    {
+      "id": "DannigGossipGems",
+      "topic": "Dannig Gossip Gems",
+      "en": "I believe that <i>{you} believe that these coloured gems give you power, exile. I've handled one of them, even tried to 'activate it' the way that local Tarkleigh described, but it didn't do a damn thing. Call me a skeptic, but to me, it seems like the power was inside you all along.",
+      "tr": "<i>{Senin} bu renkli taşların sana güç verdiğine inandığına inanıyorum, sürgün. Birini elime aldım, hatta yerel Tarkleigh'in anlattığı gibi 'etkinleştirmeyi' bile denedim ama hiçbir şey olmadı. Şüpheci de dersin ama bana kalırsa güç baştan beri içindeymiş."
+    },
+    {
+      "id": "DannigGossipGods",
+      "topic": "Dannig Gossip Gods",
+      "en": "I've never heard of this 'gods' thing before setting foot here, but I know of at least one... <i>{man}... who would fancy himself a god. Best we not mention Divinity to those back home.",
+      "tr": "Buraya adım atmadan önce 'tanrılar' diye bir şey duymamıştım ama kendini tanrı sanacak en az bir... <i>{adam} biliyorum. Evdekilere Tanrısallıktan söz etmesek iyi olur."
+    },
+    {
+      "id": "DannigGossipTheKing",
+      "topic": "Dannig Gossip The King",
+      "en": "I'll not speak on the matter of that... <i>{man}.",
+      "tr": "O... <i>{adam} meselesi hakkında konuşmayacağım."
+    },
+    {
+      "id": "DannigSagaBeforeArrival",
+      "topic": "Dannig Saga Before Arrival",
+      "en": "It was impossible to decipher the true meaning of the omen, but none could deny that it had happened. The land shook, the night-clouds fled, the people quavered and hid, startrails arced across the sky to set fire to our forests where they fell, and a crimson sun rose on the horizon. Such was the power of the glow, the half moon became full and ruddy.",
+      "tr": "Alametin gerçek anlamını çözmek imkânsızdı ama kimse bunun olduğunu inkâr edemezdi. Toprak sarsıldı, gece bulutları kaçtı, halk titreyip saklandı, yıldız izleri gökyüzünde kavis çizip düştükleri yerde ormanlarımızı yaktı ve ufukta kızıl bir güneş doğdu. Parıltının gücü öyle büyüktü ki yarım ay dolunay ve kırmızı oldu."
+    },
+    {
+      "id": "DannigSagaTheJourneyI",
+      "topic": "Dannig Saga The Journey I",
+      "en": "Something wondrous and terrible had happened, so King Cadigan the Third commissioned an expedition toward that horizon, led by our greatest warriors and carrying the Triskelion Flame for protection. Bound to the Flame by duty, I signed on as Prime Remembrancer. We departed within the month.",
+      "tr": "Harika ve korkunç bir şey olmuştu, bu yüzden Kral Üçüncü Cadigan o ufka doğru bir sefer görevlendirdi; en büyük savaşçılarımız önderlik edecek, korunmak için Triskelion Flame'i taşıyacaktı. Görevle Flame'e bağlı olarak Prime Remembrancer olarak katıldım. Ay içinde yola çıktık."
+    },
+    {
+      "id": "DannigSagaTheJourneyII",
+      "topic": "Dannig Saga The Journey II",
+      "en": "The lost journey across unruly and angry seas took nearly two seasons, during which we rarely saw the sky through the clouds of black beset by crimson lightning. We could not drink the rain, nor eat the fish, until the Flame cleansed the water and purified the meat. Even then, the sustenance was hollow. Our supplies were depleted and our men hungry by the time land emerged in the distance.",
+      "tr": "Asi ve öfkeli denizlerde kayıp yolculuk neredeyse iki mevsim sürdü, bu sürede kızıl yıldırımlarla kuşatılmış kara bulutların arasından gökyüzünü nadiren gördük. Flame suyu arındırıp eti temizleyene kadar yağmuru içemedik, balığı yiyemedik. Sonra bile besin boştu. Ufukta kara belirdiğinde erzaklarımız tükenmiş, adamlarımız açtı."
+    },
+    {
+      "id": "DannigSagaArrivalI",
+      "topic": "Dannig Saga Arrival I",
+      "en": "The first foot set upon this land was crushed by unseen jaws beneath the sand. Omens are rarely so clear. We carved a grisly path across the dunes, driving back creatures of the water, only to find ghastly horrors shambling between the trees. Every step came with a cost in blood.",
+      "tr": "Bu toprağa ilk basan ayak, kumun altında görünmeyen çeneler tarafından ezildi. Alametler nadiren bu kadar açıktır. Kum tepelerinde korkunç bir yol açtık, su yaratıklarını geri sürdük, ağaçların arasında dolaşan iğrenç dehşetlerle karşılaştık. Her adım kana mal oldu."
+    },
+    {
+      "id": "DannigSagaArrivalII",
+      "topic": "Dannig Saga Arrival II",
+      "en": "On the seventh night, the grim clouds finally parted for a time, and our blessed stars emerged. Olroth staked the Triskelion Flame in the centre of our fortifications. The barrier rites complete, we gained some small measure of safety. From there, everything stemmed, like a bloom under the embrace of a tree.",
+      "tr": "Yedinci gece kasvetli bulutlar nihayet bir süre aralandı ve kutsal yıldızlarımız belirdi. Olroth, Triskelion Flame'i tahkimatımızın ortasına dikti. Bariyer ayinleri tamamlanınca küçük bir güvenlik elde ettik. Oradan her şey, bir ağacın kucağındaki çiçek gibi filizlendi."
+    },
+    {
+      "id": "DannigSagaArrivalIII",
+      "topic": "Dannig Saga Arrival III",
+      "en": "As the Knights of the Sun moved further inland, we found the remnants of a tremendous empire to rival that of our homeland. Countless bodies lay charred, but countless others refused to rest. Many were adorned in glittering gems that drew the eye and called to us. Those abominations that still walked often bore the gems within their very limbs. Seeing this, Uhtred declared such crystals unclean. None among us wished to argue.",
+      "tr": "Knights of the Sun içerilere ilerledikçe, anavatanımızınkine rakip muazzam bir imparatorluğun kalıntılarını bulduk. Sayısız ceset kömürleşmişti ama sayısız diğeri dinlenmeyi reddediyordu. Çoğu gözü çeken, bizi çağıran parıldayan taşlarla süslüydü. Hâlâ yürüyen o iğrençlikler sıklıkla taşları uzuvlarının içinde taşıyordu. Bunu gören Uhtred bu tür kristalleri kirli ilan etti. Aramızda kimse tartışmak istemedi."
+    },
+    {
+      "id": "DannigSagaArrivalIV",
+      "topic": "Dannig Saga Arrival IV",
+      "en": "Vast mountains of gold lay throughout the dead empire, often guarded by the most dangerous and most opulently dressed of the undying. Even in their monstrous state, these nobles and priests lurked near the treasures, unwilling to give up that which had meant more to them than their own lives. They had not died in the streets like those attempting to flee. They had locked and barricaded their temples, sealing themselves in their own tombs.",
+      "tr": "Ölü imparatorluğun dört bir yanında geniş altın dağları uzanıyordu, çoğunlukla ölümsüzlerin en tehlikeli ve en gösterişli giyinenlerince korunuyordu. Canavar hâlindeyken bile bu soylular ve rahipler hazinelerin yakınında pusuya yatıyor, kendi hayatlarından daha çok önem verdikleri şeyden vazgeçmek istemiyordu. Kaçmaya çalışanlar gibi sokaklarda ölmemişlerdi. Tapınaklarını kilitleyip barikat kurarak kendi mezarlarına kendilerini mühürlemişlerdi."
+    },
+    {
+      "id": "DannigSagaArrivalV",
+      "topic": "Dannig Saga Arrival V",
+      "en": "The nobles of Utzaal had opened their own waterways and purposely drowned themselves, not as a mercy, but to spite would-be looters. This had been an empire ruled by madmen. They were successful in their spite, for we could not drain the deadly waters. Their treasures would remain lost for all time. The other cities, however, proved a slow and steady source of wealth beyond imagination.",
+      "tr": "Utzaal soyluları kendi su yollarını açıp kasten kendilerini boğmuştu; merhametten değil, olası yağmacılara inat. Bu, delilerin yönettiği bir imparatorluktu. İnatlarında başarılı oldular, çünkü ölümcül suları boşaltamadık. Hazineleri sonsuza dek kayıp kalacaktı. Diğer şehirler ise hayal edilemez servetin yavaş ve istikrarlı bir kaynağı oldu."
+    },
+    {
+      "id": "DannigSagaColonisationI",
+      "topic": "Dannig Saga Colonisation I",
+      "en": "King Cadigan the Third considered this new land and its treasures an open bounty. The craftsmen arrived first, soon followed by ships brimming with merchants and freemen. The women and children naturally followed, and, by the third year, the first village charter was established. All was prosperous so long as the Triskelion Flame burned bright, but there were soon too many of us to remain fully within the grace of its protection.",
+      "tr": "Kral Üçüncü Cadigan bu yeni toprağı ve hazinelerini açık bir ganimet saydı. Önce zanaatkârlar geldi, kısa süre sonra tüccarlar ve özgür adamlarla dolu gemiler. Kadınlar ve çocuklar doğal olarak ardından geldi ve üçüncü yıla gelindiğinde ilk köy fermanı çıkarıldı. Triskelion Flame parlak yandıkça her şey refah içindeydi ama çok geçmeden korumasının lütfu içinde tamamen kalamayacak kadar çoğaldık."
+    },
+    {
+      "id": "DannigSagaColonisationII",
+      "topic": "Dannig Saga Colonisation II",
+      "en": "The mercenaries of the Black Scythe, under Vorana, developed strategies for defense and culling that expanded what territory we could protect. Distance was key. Wielding crossbows and remaining behind sturdy walls, her men could savage horrors one at a time, ripping them to shreds until they no longer moved. We had the audacity to believe we could master this forsaken continent through such simple and mundane means. Ten more villages were established that year.",
+      "tr": "Vorana komutasındaki Black Scythe paralı askerleri, koruyabildiğimiz toprağı genişleten savunma ve temizlik stratejileri geliştirdi. Mesafe anahtardı. Arbaletlerle ve sağlam duvarların arkasında kalarak adamları dehşetleri teker teker acımasızca parçalayıp hareket etmez hâle getirebiliyordu. Bu Tanrı'nın unuttuğu kıtaya böylesine basit ve sıradan yollarla hâkim olabileceğimize inanma cüretini gösterdik. O yıl on köy daha kuruldu."
+    },
+    {
+      "id": "DannigSagaColonisationIII",
+      "topic": "Dannig Saga Colonisation III",
+      "en": "Trade began with island-men and mountain-men along distant routes, although we shared no language and could not understand one another. I recorded some of the island-men's songs for future deciphering, and I met survivors of the fallen empire among the mountain-men.",
+      "tr": "Uzak güzergâhlarda ada halkıyla ve dağ halkıyla ticaret başladı, ortak dilimiz olmasa da ve birbirimizi anlayamasak da. Ada halkının bazı şarkılarını ileride çözmek için kaydettim ve dağ halkı arasında çöken imparatorluğun hayatta kalanlarıyla tanıştım."
+    },
+    {
+      "id": "DannigSagaColonisationIV",
+      "topic": "Dannig Saga Colonisation IV",
+      "en": "To the last, the scant survivors of the fallen empire bore none of the gems we had seen on the shambling dead. When I drew the shape of a gem in the dirt, a great panic arose, and we were banished from the mountains. Upon hearing of this, King Cadigan the Third officially banned the crystals, and none were procured nor shipped to the homeland.",
+      "tr": "Çöken imparatorluğun az sayıdaki hayatta kalanı, yürüyen ölülerde gördüğümüz taşlardan hiçbirini taşımıyordu. Yerde bir taş şekli çizdiğimde büyük bir panik çıktı ve dağlardan kovulduk. Bunu duyan Kral Üçüncü Cadigan kristalleri resmen yasakladı ve hiçbiri anavatana tedarik edilmedi ya da gönderilmedi."
+    },
+    {
+      "id": "DannigSagaDarknessDescendsI",
+      "topic": "Dannig Saga Darkness Descends I",
+      "en": "By the time King Cadigan the Fourth came to power in the homeland, we numbered too many villages to fully count. Dissidents, pariahs, religious factions, and lost-men had all come to build new lives in a new land, and had no wish to report to the Knights. It was these outlying enclaves that suffered the first of the new horrors, often in silence, unwilling to admit to outsiders they were facing dangers they could not defeat on their own.",
+      "tr": "Kral Dördüncü Cadigan anavatanda iktidara geldiğinde köylerimizin sayısı tam sayılamayacak kadar çoktu. Muhalifler, dışlanmışlar, dinî hizipler ve kayıp adamların hepsi yeni bir toprakta yeni hayatlar kurmaya gelmişti ve Knights'a rapor vermeyi istemiyordu. Yeni dehşetlerin ilkini çeken bu uzak yerleşimlerdi; çoğu zaman sessizce, tek başlarına yenemeyecekleri tehlikelerle yüzleştiklerini yabancılara kabul etmeyi reddederek."
+    },
+    {
+      "id": "DannigSagaDarknessDescendsII",
+      "topic": "Dannig Saga Darkness Descends II",
+      "en": "Each man or woman that fell on the fringes became another shambling creature lurking in the night. The curse of the land had not been lifted by the Triskelion Flame, merely held at bay. The deaths of our people strengthened the curse.",
+      "tr": "Kenarda düşen her adam ya da kadın, geceleri pusuya yatan yürüyen bir yaratık daha oldu. Toprağın laneti Triskelion Flame ile kaldırılmamış, sadece uzak tutulmuştu. Halkımızın ölümleri laneti güçlendirdi."
+    },
+    {
+      "id": "DannigSagaDarknessDescendsIII",
+      "topic": "Dannig Saga Darkness Descends III",
+      "en": "Medved's nature-mystics announced that they had found a breath or a vapor that left a man upon his death, visible only when that man died near one of the forbidden gems, and only as the vapor was drawn to it. Medved declared that all men must possess some essence as yet not understood. For this, Uhtred declared him a blasphemer, and was set to banish his order to the fringes. Medved paid a great sum to avert this exile, and the matter was settled.",
+      "tr": "Medved'in doğa mistikleri, bir adam öldüğünde ondan çıkan bir nefes ya da buhar bulduklarını duyurdu; yalnızca o adam yasak taşlardan birinin yakınında ölürse ve buhar ona çekilirken görülebiliyordu. Medved, her insanın henüz anlaşılmamış bir özü olması gerektiğini ilan etti. Bunun için Uhtred onu kâfir ilan etti ve tarikatını kenar bölgelere sürmeye hazırlandı. Medved bu sürgünü engellemek için büyük bir meblağ ödedi ve mesele kapandı."
+    },
+    {
+      "id": "DannigSagaDarknessDescendsIV",
+      "topic": "Dannig Saga Darkness Descends IV",
+      "en": "In the winter of that year, caravans and runners sent to the fringes no longer returned. Olroth took the Knights of the Sun through the cold forests and hills to seek them. It was found that the men of the fringes had lost a great many of their number, and were beset by horrors never before seen.",
+      "tr": "O yılın kışında kenar bölgelere gönderilen kervanlar ve haberciler artık dönmüyordu. Olroth, Knights of the Sun'ı soğuk ormanlardan ve tepelerden geçirip onları aradı. Kenardaki adamların sayısının büyük bölümünü kaybettiği ve daha önce görülmemiş dehşetlerle kuşatıldığı görüldü."
+    },
+    {
+      "id": "DannigSagaDarknessDescendsV",
+      "topic": "Dannig Saga Darkness Descends V",
+      "en": "Olroth and his Knights evacuated the fringes and set fire to the forests there. From the southern rivers to the northern sands, a vast line of flame burned. None would speak of the reason for this drastic action. Upon his return, Olroth expanded the influence of the Triskelion Flame, although the starlight barrier would be far weaker over such a vast territory. It was necessary to protect the villages. Olroth the Gallant retreated into seclusion often, and became known as Olroth the Grim.",
+      "tr": "Olroth ve Knights kenar bölgeleri tahliye edip oradaki ormanları ateşe verdi. Güney nehirlerinden kuzey kumlarına dek uzun bir alev hattı yandı. Bu sert eylemin sebebini kimse söylemedi. Döndüğünde Olroth, Triskelion Flame'in etkisini genişletti; yıldız ışığı bariyeri bu kadar geniş bir bölgede çok daha zayıf olacak olsa da. Köyleri korumak gerekliydi. Yiğit Olroth sık sık inzivaya çekildi ve Acımasız Olroth olarak anılır oldu."
+    },
+    {
+      "id": "DannigSagaOlrothsJournalI",
+      "topic": "Dannig Saga Olroths Journal I",
+      "en": "What fell spring this is! Upon the dark of the moon, the Empty-Eyed Fiend has taken another of our number. This one was a young woman slated to begin warrior training upon her Second Passage. Many fell to the horrors of this accursed land in the early days, but I believed we had mastered the darkness with our purification rituals.\r\n\r\nI was mistaken. Growing unpoisoned food is not the same as securing safety from the nightbreeds. It is as if the very land itself is learning from our victories, twisting creatures in new ways that subvert our defences. ",
+      "tr": "Ne uğursuz bir bahar bu! Ayın karanlığında Boş Gözlü Canavar sayımızdan bir kişiyi daha aldı. Bu, genç bir kadındı, İkinci Geçiş'inde savaşçı eğitimine başlayacaktı. İlk günlerde birçoğu bu lanetli diyarın dehşetlerine kurban gitti ama arınma ayinlerimizle karanlığa hâkim olduğumuzu sanıyordum.\r\n\r\nYanılmışım. Zehirsiz yiyecek yetiştirmek, gece soylarından güvende olmakla aynı şey değil. Sanki toprağın kendisi zaferlerimizden öğreniyor, yaratıkları savunmalarımızı alt etmeyecek şekilde yeni biçimlerde bükerek."
+    },
+    {
+      "id": "DannigSagaOlrothsJournalII",
+      "topic": "Dannig Saga Olroths Journal II",
+      "en": "A new war tactic has been crafted by Medved and his nature-mystics, a strategy formerly forbidden by their beliefs. He observed the capability of the horrors here to rapidly grow and change, and he suggested that our mistake lay in the incompleteness of our task.\r\n\r\nWhen we culled all but the hardiest of the twisted Vorniculia, the ones that remained spawned more of their ilk with inherited lethality. To ensure a true victory and protect our burgeoning towns, we must eliminate whole breeds from existence. We must amputate a piece of nature entirely. Anything less only serves to draw ever tighter the vise of doom.",
+      "tr": "Medved ve doğa mistikleri yeni bir savaş taktiği geliştirdi; daha önce inançlarının yasakladığı bir strateji. Buradaki dehşetlerin hızla büyüyüp değişme yeteneğini gözlemledi ve hatamızın görevimizin eksik kalmasında yattığını öne sürdü.\r\n\r\nBükülmüş Vorniculia'nın en dayanıklıları dışında hepsini temizlediğimizde, geriye kalanlar kalıtsal ölümcüllükle kendi türlerinden daha fazlasını üretti. Gerçek bir zaferi sağlamak ve gelişen kasabalarımızı korumak için bütün türleri varoluştan silmeliyiz. Doğanın bir parçasını tamamen kesip atmalıyız. Daha azı yalnızca kıyamet mengenesini daha da sıkar."
+    },
+    {
+      "id": "DannigSagaOlrothsJournalIII",
+      "topic": "Dannig Saga Olroths Journal III",
+      "en": "The Vorniculia are slain to the last, and will stain this land with their noxious poisons no more. There are countless other nightbreeds lurking in the shadows of this accursed land, but a small victory is still a victory. The skill of my knights and of Vorana's men was great enough that no lives were lost in the burning of forest and heath. There is no cause for mourning this rare day.\r\n\r\nMy thoughts turn to my unfinished duty. The Empty-Eyed Fiend is the only one of its kind I have seen. I must ensure it, too, vanishes from this world at the behest of torch and blade.",
+      "tr": "Vorniculia son kişisine dek öldürüldü ve artık bu toprağı zehirli zehirleriyle lekelemeyecek. Bu lanetli diyarın gölgelerinde pusuya yatan sayısız başka gece türü var ama küçük bir zafer de zaferdir. Şövalyelerimin ve Vorana'nın adamlarının becerisi, orman ve çalılığı yakarken kimsenin ölmemesine yetecek kadar büyüktü. Bu nadir gün için yas tutmaya gerek yok.\r\n\r\nDüşüncelerim tamamlanmamış görevime dönüyor. Boş Gözlü Canavar, gördüğüm türünün tek örneği. Onun da meşale ve kılıç emriyle bu dünyadan yok olmasını sağlamalıyım."
+    },
+    {
+      "id": "DannigSagaOlrothsJournalIV",
+      "topic": "Dannig Saga Olroths Journal IV",
+      "en": "Half of the Knights of the Sun lie strewn across the hills and trails of the hunt for the Empty-Eyed Fiend. I scored a direct blow with my sword against its neck, but the wound did not bleed. It is not a living thing. It feasts with its countless arm-teeth not to survive by eating, but to enjoy the screams of its victims. I saw this in the twin voids set in its rotting face. It... smiled at me... as it bit my squire in half. \r\n\r\nMortal flame found no purchase. Mortal weaponry drew no blood. I am driven to consider the forbidden. Medved and his nature-mystics cast aside their primary virtue to make survival here possible, and now I must do the same. The mountain-men warned us against the gems of power, but now I believe there is no choice...",
+      "tr": "Knights of the Sun'ın yarısı Boş Gözlü Canavar'ın avında tepelere ve patikalara saçıldı. Kılıcımla boynuna doğrudan bir darbe indirdim ama yara kanamadı. Yaşayan bir şey değil. Sayısız kol-dişiyle hayatta kalmak için yemek yemiyor, kurbanlarının çığlıklarından zevk alıyor. Bunu çürüyen yüzüne yerleşmiş ikiz boşluklarda gördüm. Bana... gülümsedi... yaverimi ikiye ısırırken.\r\n\r\nÖlümlü alev tutunamadı. Ölümlü silah kan akıtmadı. Yasak olanı düşünmeye sürükleniyorum. Medved ve doğa mistikleri burada hayatta kalmayı mümkün kılmak için temel erdemlerini bir kenara bıraktı, şimdi ben de aynısını yapmalıyım. Dağ halkı bizi güç taşlarına karşı uyarmıştı ama artık seçeneğimiz olmadığına inanıyorum..."
+    },
+    {
+      "id": "DannigSagaOlrothsJournalV",
+      "topic": "Dannig Saga Olroths Journal V",
+      "en": "Exhilarating! Enthralling! I journeyed into the night alone, a forbidden gem embedded in the pommel of my formerly useless sword. This time, I returned with the head of the Fiend, still grinning in final death, but now conquered. The gem blazed with the light of my fury, casting forth a beam of starlight that turned a missed slice into a cutting lethal blow.\r\n\r\nWe have been fools to deny this power. Too many of our people have suffered for this mistake. When the morning glow hits the treetops, I will command the surviving Knights of the Sun to search for more of the forbidden gems. It is time to conquer this land and make it safe for all time.",
+      "tr": "Heyecan verici! Büyüleyici! Geceye tek başıma çıktım, bir zamanlar işe yaramaz kılıcımın kabzasına yasak bir taş gömülüydü. Bu sefer Canavar'ın başıyla döndüm, hâlâ son ölümde sırıtıyor ama artık fethedilmiş. Taş öfkemin ışığıyla alev aldı, ıskalayan bir darbeyi ölümcül bir kesiğe çeviren bir yıldız ışığı hüzmesi saçarak.\r\n\r\nBu güce karşı çıkmakla budalalık ettik. Çok fazla halkımız bu hata yüzünden acı çekti. Sabah parıltısı ağaç tepelerine vurduğunda hayatta kalan Knights of the Sun'a daha fazla yasak taş aramalarını emredeceğim. Bu toprağı fethedip sonsuza dek herkes için güvenli hâle getirme zamanı."
+    },
+    {
+      "id": "DannigSagaTheBrokenCircleI",
+      "topic": "Dannig Saga The Broken Circle I",
+      "en": "The summer that the Knights of the Sun began affixing the forbidden gems to their weapons and armour, Medved of the Druids of the Circle went among the people. \"The future-past has become clouded. Scrying pools in this land often remain tainted with crimson fog, but this is something new. The night that Olroth departed alone, I could no longer see the past. Thus, the future is unknown.\" Thereafter, his order became known as the Druids of the Broken Circle.",
+      "tr": "Knights of the Sun'ın yasak taşları silahlarına ve zırhlarına takmaya başladığı yaz, Circle Druid'lerinden Medved halkın arasına çıktı. \"Gelecek-geçmiş bulanıklaştı. Bu topraktaki kehanet havuzları genellikle kızıl bir sisle lekeli kalır ama bu yeni bir şey. Olroth'un yalnız ayrıldığı gece artık geçmişi göremedim. Dolayısıyla gelecek bilinmiyor.\" Ondan sonra tarikatı Broken Circle Druid'leri olarak anıldı."
+    },
+    {
+      "id": "DannigSagaTheBrokenCircleII",
+      "topic": "Dannig Saga The Broken Circle II",
+      "en": "A hooded woman spoke to Medved in the square, under the pike that held the head of the Empty-Eyed Fiend. \"Have you lost your faith, then, High Druid?\"\r\n\r\nMedved replied, \"A man that does not study the past cannot escape repeating it, but a man that cannot study the past has no future at all. The Circle has been Broken.\"\r\n\r\nThe woman then lifted her hood and revealed herself as Vorana, leader of the Black Scythe. She replied, \"Take up arms, then, and we shall fight our way across the gap between past and future.\"\r\n\r\nMedved accepted her gift of two axes, and began training his order for battle. The two axes had gems fixed along the handles which offered tremendous power.",
+      "tr": "Kapüşonlu bir kadın Medved'le meydanda, Boş Gözlü Canavar'ın başını taşıyan mızrağın altında konuştu. \"O zaman inancını mı kaybettin, Yüce Druid?\"\r\n\r\nMedved cevap verdi: \"Geçmişi incelemeyen bir adam onu tekrarlamaktan kaçamaz ama geçmişi inceleyemeyen bir adamın hiçbir geleceği yoktur. Circle Kırıldı.\"\r\n\r\nKadın başlığını kaldırıp Black Scythe'ın lideri Vorana olduğunu ortaya çıkardı. Cevap verdi: \"O zaman silaha sarıl ve geçmişle gelecek arasındaki boşluktan savaşarak geçelim.\"\r\n\r\nMedved onun iki balta armağanını kabul etti ve tarikatını savaşa hazırlamaya başladı. İki baltanın saplarına büyük güç sunan taşlar sabitlenmişti."
+    },
+    {
+      "id": "DannigSagaTheBrokenCircleIII",
+      "topic": "Dannig Saga The Broken Circle III",
+      "en": "The Druids of the Broken Circle and the mercenaries of the Black Scythe marshalled their forces near the fringes, aiding the Knights of the Sun, who had lost half of their number in the hunt for the Empty-Eyed Fiend. The starlight barrier was extended and weak, but the newly empowered warriors used the might of the gems to hold the night-stalking horrors at bay. A stalemate held for a number of seasons, during which many great heroes rose to prominence for their deeds. Annest, daughter of Medved and Vorana, was sent back to the homeland to be raised in safety. Olroth's son, nearing his First Passage, went with her as her guardian.",
+      "tr": "Broken Circle Druid'leri ve Black Scythe paralı askerleri, Boş Gözlü Canavar'ın avında sayısının yarısını kaybeden Knights of the Sun'a yardım ederek güçlerini kenar bölgelerin yakınında topladı. Yıldız ışığı bariyeri genişletilmiş ve zayıftı ama yeni güçlenen savaşçılar taşların gücüyle gece avcısı dehşetleri geri tuttu. Birkaç mevsim boyunca bir çıkmaz sürdü, bu sürede pek çok büyük kahraman yaptıklarıyla öne çıktı. Medved ve Vorana'nın kızı Annest, güvenle yetiştirilmek üzere anavatana geri gönderildi. Olroth'un oğlu, İlk Geçiş'ine yaklaşırken onun koruyucusu olarak onunla gitti."
+    },
+    {
+      "id": "DannigSagaTheBrokenCircleIV",
+      "topic": "Dannig Saga The Broken Circle IV",
+      "en": "Dread swept through the ranks when the unthinkable happened: a leader arose among the twisted horrors, capable of intelligent deeds and direction. Creatures began striking where the starlight barrier was weakest, or where the patrols did not cross. Possessed by some horrible notion he would not share, Medved sent a messenger into the dark. The messenger was allowed to return alive with a parchment. The words written on it seemed to confirm Medved's fears, and he travelled into the night to challenge the new leader of the enemy. He did not return.",
+      "tr": "Akıl almaz olay gerçekleşince saflara korku yayıldı: bükülmüş dehşetlerin arasında zekice eylemler ve yönlendirmeler yapabilen bir lider ortaya çıktı. Yaratıklar yıldız ışığı bariyerinin en zayıf olduğu yerlere ya da devriyelerin geçmediği yerlere vurmaya başladı. Paylaşmayacağı korkunç bir fikre saplanan Medved karanlığa bir haberci gönderdi. Haberciye bir parşömenle canlı dönmesine izin verildi. Üzerindeki sözler Medved'in korkularını doğruluyor gibiydi ve düşmanın yeni liderine meydan okumak için geceye çıktı. Dönmedi."
+    },
+    {
+      "id": "DannigSagaThePriesthoodI",
+      "topic": "Dannig Saga The Priesthood I",
+      "en": "The priests had eyes and ears everywhere by the season of Medved's disappearance. High Priest Uhtred suspected treachery, and kept initiates silently observing the comings and goings of other leaders. They found that, after each day spent tirelessly fighting to utter exhaustion, Olroth the Grim would return to his seclusion. Then, after some time, he would leave through another door, stealing into the night without being observed. In these excursions, his eyes were closed, as if he were asleep.",
+      "tr": "Medved'in kaybolduğu mevsimde rahiplerin her yerde gözü kulağı vardı. Yüce Rahip Uhtred ihanetten şüphelendi ve diğer liderlerin gelip gidişlerini sessizce gözlemleyen müritler tuttu. Her gün bitkin düşene dek yorulmadan savaştıktan sonra Acımasız Olroth'un inzivasına döndüğünü buldular. Sonra bir süre sonra başka bir kapıdan çıkıyor, gözlenmeden geceye süzülüyordu. Bu gezilerde gözleri kapalıydı, sanki uyuyormuş gibi."
+    },
+    {
+      "id": "DannigSagaThePriesthoodII",
+      "topic": "Dannig Saga The Priesthood II",
+      "en": "Uhtred made many devious plans, during which he sent his son Owen to the homeland to avoid retribution. A week after the harvest, in the cold of evening, a dozen priests awaited Olroth outside his keep. They used daggers of the sacrament to stab Olroth in his sleepwalking state. He was wounded seventy-one times, and fell. Vorana entered like a black wind and removed the heads of the twelve in one stroke.",
+      "tr": "Uhtred çeşitli sinsi planlar yaptı ve bu sırada karşılık görmemek için oğlu Owen'i anavatana gönderdi. Hasattan bir hafta sonra, akşamın soğuğunda on iki rahip Olroth'u kalesinin dışında bekledi. Kutsal hançerlerle uyurgezer hâlindeki Olroth'u bıçakladılar. Yetmiş bir kez yaralandı ve yere yığıldı. Vorana kara bir rüzgâr gibi girip on ikisinin başını tek hamlede kesti."
+    },
+    {
+      "id": "DannigSagaThePriesthoodIII",
+      "topic": "Dannig Saga The Priesthood III",
+      "en": "Olroth was laid upon a bier and attended with medicines, bandages, and herbs. The people roared for the blood of the priesthood, but Uhtred claimed no knowledge of these twelve traitors. The greatest leader of the people lay at the edge of death. They encased him in glass to keep his breath from escaping.",
+      "tr": "Olroth bir tabuta yatırıldı ve ilaçlar, sargılar ve otlarla bakıldı. Halk rahiplerin kanını istedi ama Uhtred bu on iki hainden haberi olmadığını söyledi. Halkın en büyük lideri ölümün eşiğinde yatıyordu. Nefesi kaçmasın diye onu cam bir kutuya kapattılar."
+    },
+    {
+      "id": "DannigSagaThePriesthoodIV",
+      "topic": "Dannig Saga The Priesthood IV",
+      "en": "A hooded woman spoke to Uhtred in the square, under the pike that held the head of the Empty-Eyed Fiend. \"Why do you suppose your priests assaulted Olroth?\"\r\n\r\nUhtred replied, \"Why do you suppose Olroth was stealing into the darkness? He is the new leader of the twisted horrors. By day, he fights for us, and by night, for them.\"\r\n\r\nThe woman then lifted her hood and revealed herself as Vorana, leader of the Black Scythe. She replied, \"For these words, I should kill you where you stand.\"\r\n\r\nA scythe to his throat, Uhtred replied, \"Kill me in one week if you wish it. If the enemy becomes disorganised and listless while Olroth lies in glass, then you will know the truth of my words.\"\r\n\r\nVorana promised, \"I will feed you to the head of the Empty-Eyed Fiend, here, if you are wrong.\"\r\n\r\nThen she departed. The enemy did not become disorganised or listless that week, and Uhtred went into hiding at an ancient site of power.",
+      "tr": "Kapüşonlu bir kadın Uhtred'le meydanda, Boş Gözlü Canavar'ın başını taşıyan mızrağın altında konuştu. \"Rahiplerin Olroth'a neden saldırdı sence?\"\r\n\r\nUhtred cevap verdi: \"Olroth karanlığa neden gizlice gidiyordu sence? Bükülmüş dehşetlerin yeni lideri o. Gündüz bizim için, gece onlar için savaşıyor.\"\r\n\r\nKadın başlığını kaldırıp Black Scythe'ın lideri Vorana olduğunu ortaya çıkardı. Cevap verdi: \"Bu sözler için seni olduğun yerde öldürmeliyim.\"\r\n\r\nBoğazına bir tırpan dayalıyken Uhtred cevap verdi: \"İstersen bir hafta sonra öldür. Olroth camın içinde yatarken düşman dağınık ve isteksiz hâle gelirse sözlerimin gerçeğini anlarsın.\"\r\n\r\nVorana söz verdi: \"Yanılırsan seni buradaki Boş Gözlü Canavar'ın başına yem ederim.\"\r\n\r\nSonra gitti. Düşman o hafta dağınık ya da isteksiz olmadı ve Uhtred kadim bir güç mekânında saklandı."
+    },
+    {
+      "id": "DannigSagaTheLastToFallI",
+      "topic": "Dannig Saga The Last To Fall I",
+      "en": "The week Vorana made her oath, a new leader among the horrors arose. It wielded two axes, and sought the heroes that had made names for themselves, challenging them to personal combat. It slew forty-two, one each night. When Vorana faced this abomination, she understood it was her beloved Medved, but could not believe it. She ordered a full retreat, and refused to answer the challenge. Two villages were destroyed.",
+      "tr": "Vorana'nın yemin ettiği hafta, dehşetlerin arasında yeni bir lider yükseldi. İki balta taşıyor ve kendilerine isim yapmış kahramanları arıyor, onlara teke tek dövüş için meydan okuyordu. Her gece birini, kırk iki kişiyi öldürdü. Vorana bu iğrençlikle yüzleştiğinde sevgili Medved'i olduğunu anladı ama inanamadı. Tam bir geri çekilme emri verdi ve meydan okumaya cevap vermeyi reddetti. İki köy yıkıldı."
+    },
+    {
+      "id": "DannigSagaTheLastToFallII",
+      "topic": "Dannig Saga The Last To Fall II",
+      "en": "Understanding that Uhtred had been right in speaking ill of great men, she sent a runner to speak with him. A plan was devised to entreat the Triskelion Flame and draw back the starlight barrier. It could safely protect a few villages completely, rather than the entire region weakly. All the surviving people were evacuated to the core lands, and Vorana found the proper rites in Olroth's journal to adjust the Flame. This, she sent to Uhtred by messenger.",
+      "tr": "Uhtred'in büyük adamlar hakkında kötü konuşmakta haklı olduğunu anlayan Vorana ona konuşmak için bir koşucu gönderdi. Triskelion Flame'e yalvarıp yıldız ışığı bariyerini geri çekmek için bir plan yapıldı. Bütün bölgeyi zayıfça değil, birkaç köyü güvenle tamamen koruyabilecekti. Hayatta kalan herkes çekirdek topraklara tahliye edildi ve Vorana, Flame'i ayarlamak için gerekli ayinleri Olroth'un günlüğünde buldu. Bunu habercisiyle Uhtred'e gönderdi."
+    },
+    {
+      "id": "DannigSagaTheLastToFallIII",
+      "topic": "Dannig Saga The Last To Fall III",
+      "en": "The core villages were crowded to full, and the beleaguered warriors of the Knights of the Sun, the Black Scythe, and the Broken Circle had all drawn back. The starlight barrier did not retreat. Instead, it vanished. In haste, Vorana went to the Triskelion Flame's altar, but found it missing. The ships in the harbour had all been burned and sunk as well, save one, which had departed.\r\n\r\nTo the people, she shouted, \"Uhtred the Traitor has taken the Flame!\"\r\n\r\nThe people wailed in despair as the horrors closed in from all sides. Without the starlight barrier, there was no protection. The core villages became a fortress tomb, defended by wall and by iron, but inescapable. Many of us retreated to Olroth's resting place, only to find his glass case shattered. He has arisen, and we must believe he is out in the dark fighting to save us, no matter what Uhtred the Traitor claimed.",
+      "tr": "Çekirdek köyler tıka basa doldu ve Knights of the Sun, Black Scythe ve Broken Circle'ın kuşatılmış savaşçıları geri çekilmişti. Yıldız ışığı bariyeri geri çekilmedi. Bunun yerine kayboldu. Aceleyle Vorana Triskelion Flame'in sunağına gitti ama onu kayıp buldu. Limandaki gemilerin hepsi de yakılıp batırılmıştı, biri hariç, o ayrılmıştı.\r\n\r\nHalka bağırdı: \"Hain Uhtred Flame'i aldı!\"\r\n\r\nDehşetler her yönden yaklaşırken halk umutsuzlukla feryat etti. Yıldız ışığı bariyeri olmadan koruma yoktu. Çekirdek köyler duvar ve demirle korunan ama kaçılamaz bir kale mezarı oldu. Birçoğumuz Olroth'un dinlenme yerine çekildi ama cam kutusunun parçalandığını gördük. Kalkmıştı ve Hain Uhtred'in iddia ettiği ne olursa olsun, karanlıkta bizi kurtarmak için savaştığına inanmalıyız."
+    },
+    {
+      "id": "DannigSagaTheLastToFallIV",
+      "topic": "Dannig Saga The Last To Fall IV",
+      "en": "Vorana sent messengers to the island-men and the mountain-men for aid, but their fate was unknown. The defenders were valiant, but new food could not be purified without the Flame. Famine set in, and the seasons refused to slow their passing. Thin and wasting away, Vorana realised that waiting meant death. She knew there was a way to increase her power, so she performed the forbidden rite and placed gems inside her own flesh.",
+      "tr": "Vorana yardım için ada halkına ve dağ halkına haberciler gönderdi ama kaderleri bilinmiyordu. Savunucular yiğitti ama Flame olmadan yeni yiyecek arındırılamıyordu. Kıtlık başladı ve mevsimler geçişlerini yavaşlatmayı reddetti. Zayıflayıp eriyen Vorana beklemenin ölüm demek olduğunu anladı. Gücünü artırmanın bir yolu olduğunu biliyordu, bu yüzden yasak ayini yaptı ve taşları kendi etinin içine yerleştirdi."
+    },
+    {
+      "id": "DannigSagaTheLastToFallV",
+      "topic": "Dannig Saga The Last To Fall V",
+      "en": "She arose, then, and went out from the walls, reaping death among the night-horrors with each vast swing of her scythes. They could not stand against her might. She called to us, \"I will not rest until every single abomination lies dead!\"\r\n\r\nSome among us believe she can personally slay every monster in this forsaken land herself. Others are not so idealistic. If Vorana should not return, there is still one way out, one we dared not risk before, hidden under the earth and older than the oldest men... We must keep hope alive. This is not the end of our people in this land. Night falls, but there will be a dawn. ",
+      "tr": "Sonra kalktı ve duvarlardan çıkıp tırpanlarının her geniş savuruşuyla gece dehşetleri arasında ölüm biçti. Onun gücüne karşı duramadılar. Bize seslendi: \"Her iğrençlik ölü yatana dek dinlenmeyeceğim!\"\r\n\r\nAramızda bazıları onun bu lanetli diyardaki her canavarı tek başına öldürebileceğine inanıyor. Diğerleri bu kadar idealist değil. Vorana dönmezse hâlâ bir çıkış yolu var, daha önce riske atmaya cesaret edemediğimiz, yerin altında gizli ve en yaşlı adamlardan bile eski... Umudu canlı tutmalıyız. Bu halkımızın bu topraklardaki sonu değil. Gece çöküyor ama bir şafak olacak."
+    }
+  ]
+}

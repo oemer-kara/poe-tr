@@ -1,0 +1,42 @@
+{
+  "npc": "Ailith_Cine",
+  "league": "breach",
+  "dialogues": [
+    {
+      "id": "Ailith_Wild_EnterBackRoom",
+      "topic": "Ailith_Wild_Enter Back Room",
+      "en": "They're all... me...",
+      "tr": "Hepsi... ben..."
+    },
+    {
+      "id": "Ailith_Wild_ChayulaConvoOne",
+      "topic": "Ailith_Wild_Chayula Convo One",
+      "en": "What... what is this?!",
+      "tr": "Bu... bu da ne?!"
+    },
+    {
+      "id": "Ailith_Wild_ChayulaConvoTwo",
+      "topic": "Ailith_Wild_Chayula Convo Two",
+      "en": "I am a fool... you've betrayed me! I'm nothing but a Hiveborn abomination, a mindless pawn, like <i>{them!}",
+      "tr": "Budalayım... bana ihanet ettin! Ben sadece bir Hiveborn canavarıyım, akılsız bir piyon, <i>{onlar} gibi!"
+    },
+    {
+      "id": "Ailith_Wild_ChayulaConvoThree",
+      "topic": "Ailith_Wild_Chayula Convo Three",
+      "en": "You had no right!",
+      "tr": "Hakkın yoktu!"
+    },
+    {
+      "id": "Ailith_Wild_ChayulaConvoFour",
+      "topic": "Ailith_Wild_Chayula Convo Four",
+      "en": "Not anymore. I reject you. I reject this perverse existence!",
+      "tr": "Artık değil. Seni reddediyorum. Bu sapkın varoluşu reddediyorum!"
+    },
+    {
+      "id": "Ailith_Wild_ChayulaConvoFive",
+      "topic": "Ailith_Wild_Chayula Convo Five",
+      "en": "I will remember! I <i>{must remember!}",
+      "tr": "Hatırlayacağım! <i>{Hatırlamalıyım!}"
+    }
+  ]
+}

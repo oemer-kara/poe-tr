@@ -1,0 +1,696 @@
+{
+  "npc": "Valerie_Wild",
+  "league": "deepwater",
+  "dialogues": [
+    {
+      "id": "Val_Wild_IntroCallout",
+      "topic": "Val_Wild_Intro Callout",
+      "en": "You there! Parley! Let's talk!",
+      "tr": "Hey sen! Pazarlık! Konuşalım!"
+    },
+    {
+      "id": "Val_Introduction_WildEnd",
+      "topic": "Val_Introduction_Wild End",
+      "en": " If you're so inclined, climb aboard! If not, bugger off. I'll just grab the next rowdy exile.",
+      "tr": "İstersen gemiye bin! İstemezsen defol. Başka bir azgın sürgünü bulurum."
+    },
+    {
+      "id": "Val_Wild_Tut_PlayerReturns",
+      "topic": "Val_Wild_Tut_Player Returns",
+      "en": "Find more charts like that one, and we'll be swimmin' in Sulphur soon enough.",
+      "tr": "Bunun gibi daha çok harita bul, yakında Sulphur'a gömülürüz."
+    },
+    {
+      "id": "Val_Tut_PostFirstDive_WildEnd",
+      "topic": "Val_Tut_Post First Dive_Wild End",
+      "en": "Meet me belowdecks and I'll show ya.",
+      "tr": "Güverte altında buluş, göstereyim."
+    },
+    {
+      "id": "Val_Wild_Tut_ApproachVesper",
+      "topic": "Val_Wild_Tut_Approach Vesper",
+      "en": "It's alright, Vesper. Don't waste your strength.",
+      "tr": "Önemli değil, Vesper. Gücünü harcama."
+    },
+    {
+      "id": "Val_AllflameReturned_WildEnd",
+      "topic": "Val_Allflame Returned_Wild End",
+      "en": "Let's take the Allflame belowdecks and hope it does some good for Vesper.",
+      "tr": "Allflame'i güverte altına götürelim, umarım Vesper'a iyi gelir."
+    },
+    {
+      "id": "Val_AllflameReleased_WildEnd",
+      "topic": "Val_Allflame Released_Wild End",
+      "en": "Here goes.",
+      "tr": "Başlıyoruz."
+    },
+    {
+      "id": "Valerie_Banter_Tagg_Random",
+      "topic": "Valerie_Banter_Tagg_Random",
+      "en": "Did you get into the food supply again? You smell like a bloody fishmonger!",
+      "tr": "Yine yiyecek stoğuna mı daldın? Lanet balıkçı gibi kokuyorsun!"
+    },
+    {
+      "id": "Valerie_Banter_Tagg_2",
+      "topic": "Valerie_Banter_Tagg_2",
+      "en": "Whaddaya think, Tagg? Are they up for it? ... Guess we'll find out, won't we?",
+      "tr": "Ne dersin Tagg? Hazırlar mı? ... Göreceğiz, değil mi?"
+    },
+    {
+      "id": "Valerie_Banter_Tagg_3",
+      "topic": "Valerie_Banter_Tagg_3",
+      "en": "Where you been, Tagg? Up to no good again?",
+      "tr": "Nerelerdeydin Tagg? Yine bir halt mı karıştırdın?"
+    },
+    {
+      "id": "Valerie_Banter_Tagg_4",
+      "topic": "Valerie_Banter_Tagg_4",
+      "en": "Don't worry, Tagg. Everyone knows <i>{you're} the true First Mate.",
+      "tr": "Merak etme Tagg. Herkes gerçek İkinci Kaptan'ın <i>{sen} olduğunu biliyor."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_Random",
+      "topic": "Val_Wild_Bathosphere Activate Chart_Random",
+      "en": "In you go!",
+      "tr": "İçeri gir!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_2",
+      "topic": "Val_Wild_Bathosphere Activate Chart_2",
+      "en": "In you go!",
+      "tr": "İçeri gir!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_3",
+      "topic": "Val_Wild_Bathosphere Activate Chart_3",
+      "en": "In you go!",
+      "tr": "İçeri gir!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_4",
+      "topic": "Val_Wild_Bathosphere Activate Chart_4",
+      "en": "This should be fun.",
+      "tr": "Bu eğlenceli olacak."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_5",
+      "topic": "Val_Wild_Bathosphere Activate Chart_5",
+      "en": "This should be fun.",
+      "tr": "Bu eğlenceli olacak."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_6",
+      "topic": "Val_Wild_Bathosphere Activate Chart_6",
+      "en": "This should be fun.",
+      "tr": "Bu eğlenceli olacak."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_7",
+      "topic": "Val_Wild_Bathosphere Activate Chart_7",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_8",
+      "topic": "Val_Wild_Bathosphere Activate Chart_8",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_9",
+      "topic": "Val_Wild_Bathosphere Activate Chart_9",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_10",
+      "topic": "Val_Wild_Bathosphere Activate Chart_10",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_11",
+      "topic": "Val_Wild_Bathosphere Activate Chart_11",
+      "en": "Vesper? Load 'em up!",
+      "tr": "Vesper? Yükle şunları!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_12",
+      "topic": "Val_Wild_Bathosphere Activate Chart_12",
+      "en": "Vesper? Load 'em up!",
+      "tr": "Vesper? Yükle şunları!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateChart_13",
+      "topic": "Val_Wild_Bathosphere Activate Chart_13",
+      "en": "Vesper? Load 'em up!",
+      "tr": "Vesper? Yükle şunları!"
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_Random",
+      "topic": "Val_Wild_Chart Success_Random",
+      "en": "Bloody good haul!",
+      "tr": "Lanet iyi bir av!"
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_2",
+      "topic": "Val_Wild_Chart Success_2",
+      "en": "Bloody good haul!",
+      "tr": "Lanet iyi bir av!"
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_3",
+      "topic": "Val_Wild_Chart Success_3",
+      "en": "Bloody good haul!",
+      "tr": "Lanet iyi bir av!"
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_4",
+      "topic": "Val_Wild_Chart Success_4",
+      "en": "First mate does it again!",
+      "tr": "İkinci Kaptan yine yaptı!"
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_5",
+      "topic": "Val_Wild_Chart Success_5",
+      "en": "First mate does it again!",
+      "tr": "İkinci Kaptan yine yaptı!"
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_6",
+      "topic": "Val_Wild_Chart Success_6",
+      "en": "First mate does it again!",
+      "tr": "İkinci Kaptan yine yaptı!"
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_7",
+      "topic": "Val_Wild_Chart Success_7",
+      "en": "One step closer to rich.",
+      "tr": "Zenginliğe bir adım daha."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_8",
+      "topic": "Val_Wild_Chart Success_8",
+      "en": "One step closer to rich.",
+      "tr": "Zenginliğe bir adım daha."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_9",
+      "topic": "Val_Wild_Chart Success_9",
+      "en": "One step closer to rich.",
+      "tr": "Zenginliğe bir adım daha."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_10",
+      "topic": "Val_Wild_Chart Success_10",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_11",
+      "topic": "Val_Wild_Chart Success_11",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_12",
+      "topic": "Val_Wild_Chart Success_12",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_13",
+      "topic": "Val_Wild_Chart Success_13",
+      "en": "Thought you bought it for sure.",
+      "tr": "Kesin gittin sanmıştım."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_14",
+      "topic": "Val_Wild_Chart Success_14",
+      "en": "Thought you bought it for sure.",
+      "tr": "Kesin gittin sanmıştım."
+    },
+    {
+      "id": "Val_Wild_ChartSuccess_15",
+      "topic": "Val_Wild_Chart Success_15",
+      "en": "Thought you bought it for sure.",
+      "tr": "Kesin gittin sanmıştım."
+    },
+    {
+      "id": "Val_Wild_ChartFail_Random",
+      "topic": "Val_Wild_Chart Fail_Random",
+      "en": "We're gonna need a little more Dead Man's Sulphur next time...",
+      "tr": "Bir dahaki sefere biraz daha Dead Man's Sulphur lazım olacak..."
+    },
+    {
+      "id": "Val_Wild_ChartFail_2",
+      "topic": "Val_Wild_Chart Fail_2",
+      "en": "We're gonna need a little more Dead Man's Sulphur next time...",
+      "tr": "Bir dahaki sefere biraz daha Dead Man's Sulphur lazım olacak..."
+    },
+    {
+      "id": "Val_Wild_ChartFail_3",
+      "topic": "Val_Wild_Chart Fail_3",
+      "en": "We're gonna need a little more Dead Man's Sulphur next time...",
+      "tr": "Bir dahaki sefere biraz daha Dead Man's Sulphur lazım olacak..."
+    },
+    {
+      "id": "Val_Wild_ChartFail_4",
+      "topic": "Val_Wild_Chart Fail_4",
+      "en": "What are you playin' at? You hardly found any Dead Man's Sulphur!",
+      "tr": "Ne oynuyorsun? Neredeyse hiç Dead Man's Sulphur bulamamışsın!"
+    },
+    {
+      "id": "Val_Wild_ChartFail_5",
+      "topic": "Val_Wild_Chart Fail_5",
+      "en": "What are you playin' at? You hardly found any Dead Man's Sulphur!",
+      "tr": "Ne oynuyorsun? Neredeyse hiç Dead Man's Sulphur bulamamışsın!"
+    },
+    {
+      "id": "Val_Wild_ChartFail_6",
+      "topic": "Val_Wild_Chart Fail_6",
+      "en": "What are you playin' at? You hardly found any Dead Man's Sulphur!",
+      "tr": "Ne oynuyorsun? Neredeyse hiç Dead Man's Sulphur bulamamışsın!"
+    },
+    {
+      "id": "Val_Wild_ChartFail_7",
+      "topic": "Val_Wild_Chart Fail_7",
+      "en": "That's it? What'd you do down there?",
+      "tr": "Hepsi bu mu? Orada ne yaptın?"
+    },
+    {
+      "id": "Val_Wild_ChartFail_8",
+      "topic": "Val_Wild_Chart Fail_8",
+      "en": "That's it? What'd you do down there?",
+      "tr": "Hepsi bu mu? Orada ne yaptın?"
+    },
+    {
+      "id": "Val_Wild_ChartFail_9",
+      "topic": "Val_Wild_Chart Fail_9",
+      "en": "That's it? What'd you do down there?",
+      "tr": "Hepsi bu mu? Orada ne yaptın?"
+    },
+    {
+      "id": "Val_Wild_ChartFail_10",
+      "topic": "Val_Wild_Chart Fail_10",
+      "en": "Ah, well, some days you're the hook, some days you're the fish.",
+      "tr": "Ah, şey, bazen kanca sensin, bazen balık."
+    },
+    {
+      "id": "Val_Wild_ChartFail_11",
+      "topic": "Val_Wild_Chart Fail_11",
+      "en": "Ah, well, some days you're the hook, some days you're the fish.",
+      "tr": "Ah, şey, bazen kanca sensin, bazen balık."
+    },
+    {
+      "id": "Val_Wild_ChartFail_12",
+      "topic": "Val_Wild_Chart Fail_12",
+      "en": "Ah, well, some days you're the hook, some days you're the fish.",
+      "tr": "Ah, şey, bazen kanca sensin, bazen balık."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_Random",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_Random",
+      "en": "In you go!",
+      "tr": "İçeri gir!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_2",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_2",
+      "en": "In you go!",
+      "tr": "İçeri gir!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_3",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_3",
+      "en": "In you go!",
+      "tr": "İçeri gir!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_4",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_4",
+      "en": "This should be fun.",
+      "tr": "Bu eğlenceli olacak."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_5",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_5",
+      "en": "This should be fun.",
+      "tr": "Bu eğlenceli olacak."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_6",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_6",
+      "en": "This should be fun.",
+      "tr": "Bu eğlenceli olacak."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_7",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_7",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_8",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_8",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_9",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_9",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_10",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_10",
+      "en": "Patched it up alright... I think.",
+      "tr": "İyi yamandı... sanırım."
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_11",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_11",
+      "en": "Vesper? Load 'em up!",
+      "tr": "Vesper? Yükle şunları!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_12",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_12",
+      "en": "Vesper? Load 'em up!",
+      "tr": "Vesper? Yükle şunları!"
+    },
+    {
+      "id": "Val_Wild_BathosphereActivateVoyage_13",
+      "topic": "Val_Wild_Bathosphere Activate Voyage_13",
+      "en": "Vesper? Load 'em up!",
+      "tr": "Vesper? Yükle şunları!"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_Random",
+      "topic": "Val_Wild_Voyage Success_Random",
+      "en": "Yes! We did it!",
+      "tr": "Evet! Başardık!"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_2",
+      "topic": "Val_Wild_Voyage Success_2",
+      "en": "Yes! We did it!",
+      "tr": "Evet! Başardık!"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_3",
+      "topic": "Val_Wild_Voyage Success_3",
+      "en": "Yes! We did it!",
+      "tr": "Evet! Başardık!"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_4",
+      "topic": "Val_Wild_Voyage Success_4",
+      "en": "That was a grand ol' adventure, wasn't it?",
+      "tr": "Muhteşem bir maceraydı, değil mi?"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_5",
+      "topic": "Val_Wild_Voyage Success_5",
+      "en": "That was a grand ol' adventure!",
+      "tr": "Muhteşem bir maceraydı!"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_6",
+      "topic": "Val_Wild_Voyage Success_6",
+      "en": "That was a grand ol' adventure, wasn't it?",
+      "tr": "Muhteşem bir maceraydı, değil mi?"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_7",
+      "topic": "Val_Wild_Voyage Success_7",
+      "en": "Captain Valerie does it again! And her First Mate, of course.",
+      "tr": "Kaptan Valerie yine yaptı! Ve İkinci Kaptanı da tabii."
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_8",
+      "topic": "Val_Wild_Voyage Success_8",
+      "en": "Captain Valerie does it again! And her First Mate, of course.",
+      "tr": "Kaptan Valerie yine yaptı! Ve İkinci Kaptanı da tabii."
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_9",
+      "topic": "Val_Wild_Voyage Success_9",
+      "en": "Captain Valerie does it again! And her First Mate, of course.",
+      "tr": "Kaptan Valerie yine yaptı! Ve İkinci Kaptanı da tabii."
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_10",
+      "topic": "Val_Wild_Voyage Success_10",
+      "en": "We'll be sailing with Brinehook after all's said and done!",
+      "tr": "Her şey söylenip yapıldıktan sonra Brinehook'la yelken açacağız!"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_11",
+      "topic": "Val_Wild_Voyage Success_11",
+      "en": "We'll be sailing with Brinehook after all's said and done!",
+      "tr": "Her şey söylenip yapıldıktan sonra Brinehook'la yelken açacağız!"
+    },
+    {
+      "id": "Val_Wild_VoyageSuccess_12",
+      "topic": "Val_Wild_Voyage Success_12",
+      "en": "We'll be sailing with Brinehook after all's said and done!",
+      "tr": "Her şey söylenip yapıldıktan sonra Brinehook'la yelken açacağız!"
+    },
+    {
+      "id": "Val_Wild_VoyageFail_Random",
+      "topic": "Val_Wild_Voyage Fail_Random",
+      "en": "Oh... well... can't win 'em all.",
+      "tr": "Ah... şey... hepsini kazanamazsın."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_2",
+      "topic": "Val_Wild_Voyage Fail_2",
+      "en": "Oh... well... can't win 'em all.",
+      "tr": "Ah... şey... hepsini kazanamazsın."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_3",
+      "topic": "Val_Wild_Voyage Fail_3",
+      "en": "Oh... well... can't win 'em all.",
+      "tr": "Ah... şey... hepsini kazanamazsın."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_4",
+      "topic": "Val_Wild_Voyage Fail_4",
+      "en": "Bloody knew it.",
+      "tr": "Biliyordum lan."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_5",
+      "topic": "Val_Wild_Voyage Fail_5",
+      "en": "Bloody knew it.",
+      "tr": "Biliyordum lan."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_6",
+      "topic": "Val_Wild_Voyage Fail_6",
+      "en": "Bloody knew it.",
+      "tr": "Biliyordum lan."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_7",
+      "topic": "Val_Wild_Voyage Fail_7",
+      "en": "That's that.",
+      "tr": "İşte bu kadar."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_8",
+      "topic": "Val_Wild_Voyage Fail_8",
+      "en": "That's that.",
+      "tr": "İşte bu kadar."
+    },
+    {
+      "id": "Val_Wild_VoyageFail_9",
+      "topic": "Val_Wild_Voyage Fail_9",
+      "en": "That's that.",
+      "tr": "İşte bu kadar."
+    },
+    {
+      "id": "Val_Wild_ApproachVesperFirst",
+      "topic": "Val_Wild_Approach Vesper First",
+      "en": "Back off! That's Vesper. His body, at least. Don't you get any... ideas.",
+      "tr": "Geri çekil! Bu Vesper. En azından bedeni. Aklına bir şey gelmesin."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_Random",
+      "topic": "Val_Wild_Place Chart_Random",
+      "en": "Where no pirate has gone before..",
+      "tr": "Hiçbir korsanın gitmediği yere.."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_2",
+      "topic": "Val_Wild_Place Chart_2",
+      "en": "Where no pirate has gone before..",
+      "tr": "Hiçbir korsanın gitmediği yere.."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_3",
+      "topic": "Val_Wild_Place Chart_3",
+      "en": "Where no pirate has gone before..",
+      "tr": "Hiçbir korsanın gitmediği yere.."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_4",
+      "topic": "Val_Wild_Place Chart_4",
+      "en": "I've a good feeling about this one.",
+      "tr": "Bu sefer içimde iyi bir his var."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_5",
+      "topic": "Val_Wild_Place Chart_5",
+      "en": "I've a good feeling about this one.",
+      "tr": "Bu sefer içimde iyi bir his var."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_6",
+      "topic": "Val_Wild_Place Chart_6",
+      "en": "I've a good feeling about this one.",
+      "tr": "Bu sefer içimde iyi bir his var."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_7",
+      "topic": "Val_Wild_Place Chart_7",
+      "en": "Maybe this'll be the one.",
+      "tr": "Belki bu sefer olur."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_8",
+      "topic": "Val_Wild_Place Chart_8",
+      "en": "Maybe this'll be the one.",
+      "tr": "Belki bu sefer olur."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_9",
+      "topic": "Val_Wild_Place Chart_9",
+      "en": "Maybe this'll be the one.",
+      "tr": "Belki bu sefer olur."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_10",
+      "topic": "Val_Wild_Place Chart_10",
+      "en": "Hang in there, Vesper. We're on it.",
+      "tr": "Dayan Vesper. Üzerindeyiz."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_11",
+      "topic": "Val_Wild_Place Chart_11",
+      "en": "Hang in there, Vesper. We're on it.",
+      "tr": "Dayan Vesper. Üzerindeyiz."
+    },
+    {
+      "id": "Val_Wild_PlaceChart_12",
+      "topic": "Val_Wild_Place Chart_12",
+      "en": "Hang in there, Vesper. We're on it.",
+      "tr": "Dayan Vesper. Üzerindeyiz."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_Random",
+      "topic": "Val_Wild_Place Chart Boss_Random",
+      "en": "Time to face Velka head on...",
+      "tr": "Velka'yla yüz yüze gelme vakti..."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_2",
+      "topic": "Val_Wild_Place Chart Boss_2",
+      "en": "Time to face Velka head on...",
+      "tr": "Velka'yla yüz yüze gelme vakti..."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_3",
+      "topic": "Val_Wild_Place Chart Boss_3",
+      "en": "Time to face Velka head on...",
+      "tr": "Velka'yla yüz yüze gelme vakti..."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_4",
+      "topic": "Val_Wild_Place Chart Boss_4",
+      "en": "'Bout that time, inninit?",
+      "tr": "Tam zamanı, değil mi?"
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_5",
+      "topic": "Val_Wild_Place Chart Boss_5",
+      "en": "'Bout that time, inninit?",
+      "tr": "Tam zamanı, değil mi?"
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_6",
+      "topic": "Val_Wild_Place Chart Boss_6",
+      "en": "'Bout that time, inninit?",
+      "tr": "Tam zamanı, değil mi?"
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_7",
+      "topic": "Val_Wild_Place Chart Boss_7",
+      "en": "Here we go then.",
+      "tr": "Hadi o zaman."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_8",
+      "topic": "Val_Wild_Place Chart Boss_8",
+      "en": "Here we go then.",
+      "tr": "Hadi o zaman."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_9",
+      "topic": "Val_Wild_Place Chart Boss_9",
+      "en": "Here we go then.",
+      "tr": "Hadi o zaman."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_10",
+      "topic": "Val_Wild_Place Chart Boss_10",
+      "en": "If this is it, well, it's been fun.",
+      "tr": "Eğer bu sonsa, şey, eğlenceliydi."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_11",
+      "topic": "Val_Wild_Place Chart Boss_11",
+      "en": "If this is it, well, it's been fun.",
+      "tr": "Eğer bu sonsa, şey, eğlenceliydi."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_12",
+      "topic": "Val_Wild_Place Chart Boss_12",
+      "en": "If this is it, well, it's been fun.",
+      "tr": "Eğer bu sonsa, şey, eğlenceliydi."
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_13",
+      "topic": "Val_Wild_Place Chart Boss_13",
+      "en": "You sure you're ready to take on Velka?",
+      "tr": "Velka'yla başa çıkmaya hazır olduğundan emin misin?"
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_14",
+      "topic": "Val_Wild_Place Chart Boss_14",
+      "en": "You sure you're ready to take on Velka?",
+      "tr": "Velka'yla başa çıkmaya hazır olduğundan emin misin?"
+    },
+    {
+      "id": "Val_Wild_PlaceChartBoss_15",
+      "topic": "Val_Wild_Place Chart Boss_15",
+      "en": "You sure you're ready to take on Velka?",
+      "tr": "Velka'yla başa çıkmaya hazır olduğundan emin misin?"
+    },
+    {
+      "id": "Val_Wild_PostOnWallOfWater",
+      "topic": "Val_Wild_Post On Wall Of Water",
+      "en": "I'll meet you belowdecks. We won't let Velka get away with this.",
+      "tr": "Güverte altında buluşuruz. Velka bunu yanına bırakmayacak."
+    },
+    {
+      "id": "Val_Wild_PostDefeatVelka",
+      "topic": "Val_Wild_Post Defeat Velka",
+      "en": "Hurry back to the ocean floor. It's time we took that sea-witch down!",
+      "tr": "Acele et okyanus tabanına dön. O deniz cadısını indirme vakti!"
+    }
+  ]
+}

@@ -1,0 +1,600 @@
+{
+  "npc": "CovenQueen",
+  "league": "augury",
+  "dialogues": [
+    {
+      "id": "CovenQueen_PreEmerge_Random",
+      "topic": "Coven Queen_Pre Emerge_Random",
+      "en": "You have done well... the veil is pierced.",
+      "tr": "İyi iş çıkardın... peçe delindi."
+    },
+    {
+      "id": "CovenQueen_PreEmerge_2",
+      "topic": "Coven Queen_Pre Emerge_2",
+      "en": "At last, I am untethered... my flesh restored...",
+      "tr": "Sonunda bağlarım çözüldü... bedenim geri geldi..."
+    },
+    {
+      "id": "CovenQueen_Emerge_FirstTime_Random",
+      "topic": "Coven Queen_Emerge_First Time_Random",
+      "en": "You look upon the Coven Queen!",
+      "tr": "Coven Queen'e bakıyorsun!"
+    },
+    {
+      "id": "CovenQueen_Emerge_FirstTime_2",
+      "topic": "Coven Queen_Emerge_First Time_2",
+      "en": "Now... behold your Coven Queen!",
+      "tr": "Şimdi... bak Coven Queen'ine!"
+    },
+    {
+      "id": "CovenQueen_Emerge_Subsequent_Random",
+      "topic": "Coven Queen_Emerge_Subsequent_Random",
+      "en": "The everdark of Umbra... comes for you!",
+      "tr": "Umbra'nın ebedi karanlığı... sana geliyor!"
+    },
+    {
+      "id": "CovenQueen_Emerge_Subsequent_2",
+      "topic": "Coven Queen_Emerge_Subsequent_2",
+      "en": "The First Coven calls!",
+      "tr": "Birinci Coven çağırıyor!"
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_Random",
+      "topic": "Coven Queen_Arena Swap_Random",
+      "en": "Shift the paradigm...",
+      "tr": "Paradigmayı kaydır..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_2",
+      "topic": "Coven Queen_Arena Swap_2",
+      "en": "Shift the paradigm...",
+      "tr": "Paradigmayı kaydır..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_3",
+      "topic": "Coven Queen_Arena Swap_3",
+      "en": "Shift the paradigm...",
+      "tr": "Paradigmayı kaydır..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_4",
+      "topic": "Coven Queen_Arena Swap_4",
+      "en": "Reality... unravels...",
+      "tr": "Gerçeklik... çözülüyor..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_5",
+      "topic": "Coven Queen_Arena Swap_5",
+      "en": "Reality... unravels...",
+      "tr": "Gerçeklik... çözülüyor..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_6",
+      "topic": "Coven Queen_Arena Swap_6",
+      "en": "Reality... unravels...",
+      "tr": "Gerçeklik... çözülüyor..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_7",
+      "topic": "Coven Queen_Arena Swap_7",
+      "en": "Fate... is malleable...",
+      "tr": "Kader... şekil alır..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_8",
+      "topic": "Coven Queen_Arena Swap_8",
+      "en": "Fate... is malleable...",
+      "tr": "Kader... şekil alır..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwap_9",
+      "topic": "Coven Queen_Arena Swap_9",
+      "en": "Fate... is malleable...",
+      "tr": "Kader... şekil alır..."
+    },
+    {
+      "id": "CovenQueen_ArenaSwapTwo_Random",
+      "topic": "Coven Queen_Arena Swap Two_Random",
+      "en": "Your corpse shall feed the soil!",
+      "tr": "Cesedin toprağı besleyecek!"
+    },
+    {
+      "id": "CovenQueen_ArenaSwapTwo_2",
+      "topic": "Coven Queen_Arena Swap Two_2",
+      "en": "Your corpse shall feed the soil!",
+      "tr": "Cesedin toprağı besleyecek!"
+    },
+    {
+      "id": "CovenQueen_ArenaSwapTwo_3",
+      "topic": "Coven Queen_Arena Swap Two_3",
+      "en": "The pendulum swings... but never falls!",
+      "tr": "Sarkaç sallanır... ama asla düşmez!"
+    },
+    {
+      "id": "CovenQueen_ArenaSwapTwo_4",
+      "topic": "Coven Queen_Arena Swap Two_4",
+      "en": "The pendulum swings... but never falls!",
+      "tr": "Sarkaç sallanır... ama asla düşmez!"
+    },
+    {
+      "id": "CovenQueen_ArenaSwapTwo_5",
+      "topic": "Coven Queen_Arena Swap Two_5",
+      "en": "Site of the First Coven... soon to be your tomb!",
+      "tr": "Birinci Coven'in yeri... yakında senin mezarın!"
+    },
+    {
+      "id": "CovenQueen_ArenaSwapTwo_6",
+      "topic": "Coven Queen_Arena Swap Two_6",
+      "en": "Site of the First Coven... soon to be your tomb!",
+      "tr": "Birinci Coven'in yeri... yakında senin mezarın!"
+    },
+    {
+      "id": "CovenQueen_PortalOutFirst",
+      "topic": "Coven Queen_Portal Out First",
+      "en": "You are strong, exile... stronger than most. But the everdark hides many secrets. Allow me to show you!",
+      "tr": "Güçlüsün, sürgün... çoğundan güçlü. Ama ebedi karanlık pek çok sır saklar. İzin ver, göstereyim!"
+    },
+    {
+      "id": "CovenQueen_PortalOutSecond",
+      "topic": "Coven Queen_Portal Out Second",
+      "en": "Such impudence! If you wish to die... then let it be where the First Coven was formed.",
+      "tr": "Ne cüret! Ölmek istiyorsan... Birinci Coven'in kurulduğu yerde olsun."
+    },
+    {
+      "id": "CovenQueen_SummonMiniboss_Random",
+      "topic": "Coven Queen_Summon Miniboss_Random",
+      "en": "Serve your Queen!",
+      "tr": "Kraliçene hizmet edin!"
+    },
+    {
+      "id": "CovenQueen_SummonMiniboss_2",
+      "topic": "Coven Queen_Summon Miniboss_2",
+      "en": "Serve your Queen!",
+      "tr": "Kraliçene hizmet edin!"
+    },
+    {
+      "id": "CovenQueen_SummonMiniboss_3",
+      "topic": "Coven Queen_Summon Miniboss_3",
+      "en": "Serve your Queen!",
+      "tr": "Kraliçene hizmet edin!"
+    },
+    {
+      "id": "CovenQueen_SummonMiniboss_4",
+      "topic": "Coven Queen_Summon Miniboss_4",
+      "en": "Come to me!",
+      "tr": "Bana gelin!"
+    },
+    {
+      "id": "CovenQueen_SummonMiniboss_5",
+      "topic": "Coven Queen_Summon Miniboss_5",
+      "en": "Come to me!",
+      "tr": "Bana gelin!"
+    },
+    {
+      "id": "CovenQueen_SummonMiniboss_6",
+      "topic": "Coven Queen_Summon Miniboss_6",
+      "en": "Come to me!",
+      "tr": "Bana gelin!"
+    },
+    {
+      "id": "CovenQueen_CrowBlastPillar_Random",
+      "topic": "Coven Queen_Crow Blast Pillar_Random",
+      "en": "Birds of prey!",
+      "tr": "Yırtıcı kuşlar!"
+    },
+    {
+      "id": "CovenQueen_CrowBlastPillar_2",
+      "topic": "Coven Queen_Crow Blast Pillar_2",
+      "en": "Birds of prey!",
+      "tr": "Yırtıcı kuşlar!"
+    },
+    {
+      "id": "CovenQueen_CrowBlastPillar_3",
+      "topic": "Coven Queen_Crow Blast Pillar_3",
+      "en": "Birds of prey!",
+      "tr": "Yırtıcı kuşlar!"
+    },
+    {
+      "id": "CovenQueen_CrowBlastPillar_4",
+      "topic": "Coven Queen_Crow Blast Pillar_4",
+      "en": "Feast on their bones! ",
+      "tr": "Kemiklerinde şölen yapın!"
+    },
+    {
+      "id": "CovenQueen_CrowBlastPillar_5",
+      "topic": "Coven Queen_Crow Blast Pillar_5",
+      "en": "Feast on their bones! ",
+      "tr": "Kemiklerinde şölen yapın!"
+    },
+    {
+      "id": "CovenQueen_CrowBlastPillar_6",
+      "topic": "Coven Queen_Crow Blast Pillar_6",
+      "en": "Feast on their bones! ",
+      "tr": "Kemiklerinde şölen yapın!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_Random",
+      "topic": "Coven Queen_Chasing Warp_Random",
+      "en": "As the crow flies!",
+      "tr": "Kuzgunun uçtuğu gibi!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_2",
+      "topic": "Coven Queen_Chasing Warp_2",
+      "en": "As the crow flies!",
+      "tr": "Kuzgunun uçtuğu gibi!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_3",
+      "topic": "Coven Queen_Chasing Warp_3",
+      "en": "As the crow flies!",
+      "tr": "Kuzgunun uçtuğu gibi!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_4",
+      "topic": "Coven Queen_Chasing Warp_4",
+      "en": "As the crow flies!",
+      "tr": "Kuzgunun uçtuğu gibi!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_5",
+      "topic": "Coven Queen_Chasing Warp_5",
+      "en": "Night falls!",
+      "tr": "Gece çöküyor!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_6",
+      "topic": "Coven Queen_Chasing Warp_6",
+      "en": "Night falls!",
+      "tr": "Gece çöküyor!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_7",
+      "topic": "Coven Queen_Chasing Warp_7",
+      "en": "Night falls!",
+      "tr": "Gece çöküyor!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_8",
+      "topic": "Coven Queen_Chasing Warp_8",
+      "en": "Night falls!",
+      "tr": "Gece çöküyor!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_9",
+      "topic": "Coven Queen_Chasing Warp_9",
+      "en": "The dark of night!",
+      "tr": "Gecenin karanlığı!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_10",
+      "topic": "Coven Queen_Chasing Warp_10",
+      "en": "The dark of night!",
+      "tr": "Gecenin karanlığı!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_11",
+      "topic": "Coven Queen_Chasing Warp_11",
+      "en": "The dark of night!",
+      "tr": "Gecenin karanlığı!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_12",
+      "topic": "Coven Queen_Chasing Warp_12",
+      "en": "The dark of night!",
+      "tr": "Gecenin karanlığı!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_13",
+      "topic": "Coven Queen_Chasing Warp_13",
+      "en": "Enveloping dark!",
+      "tr": "Saran karanlık!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_14",
+      "topic": "Coven Queen_Chasing Warp_14",
+      "en": "Enveloping dark!",
+      "tr": "Saran karanlık!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_15",
+      "topic": "Coven Queen_Chasing Warp_15",
+      "en": "Enveloping dark!",
+      "tr": "Saran karanlık!"
+    },
+    {
+      "id": "CovenQueen_ChasingWarp_16",
+      "topic": "Coven Queen_Chasing Warp_16",
+      "en": "Enveloping dark!",
+      "tr": "Saran karanlık!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_Random",
+      "topic": "Coven Queen_Crow Peck_Random",
+      "en": "Peck out their eyes!",
+      "tr": "Gözlerini oyun!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_2",
+      "topic": "Coven Queen_Crow Peck_2",
+      "en": "Peck out their eyes!",
+      "tr": "Gözlerini oyun!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_3",
+      "topic": "Coven Queen_Crow Peck_3",
+      "en": "Peck out their eyes!",
+      "tr": "Gözlerini oyun!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_4",
+      "topic": "Coven Queen_Crow Peck_4",
+      "en": "The might of Umbra!",
+      "tr": "Umbra'nın gücü!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_5",
+      "topic": "Coven Queen_Crow Peck_5",
+      "en": "The might of Umbra!",
+      "tr": "Umbra'nın gücü!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_6",
+      "topic": "Coven Queen_Crow Peck_6",
+      "en": "The might of Umbra!",
+      "tr": "Umbra'nın gücü!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_7",
+      "topic": "Coven Queen_Crow Peck_7",
+      "en": "Craven fool! ",
+      "tr": "Korkak budala!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_8",
+      "topic": "Coven Queen_Crow Peck_8",
+      "en": "Craven fool! ",
+      "tr": "Korkak budala!"
+    },
+    {
+      "id": "CovenQueen_CrowPeck_9",
+      "topic": "Coven Queen_Crow Peck_9",
+      "en": "Craven fool! ",
+      "tr": "Korkak budala!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_Random",
+      "topic": "Coven Queen_Blood Whip_Random",
+      "en": "Exsanguinate!",
+      "tr": "Kanını boşalt!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_2",
+      "topic": "Coven Queen_Blood Whip_2",
+      "en": "Exsanguinate!",
+      "tr": "Kanını boşalt!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_3",
+      "topic": "Coven Queen_Blood Whip_3",
+      "en": "Exsanguinate!",
+      "tr": "Kanını boşalt!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_4",
+      "topic": "Coven Queen_Blood Whip_4",
+      "en": "Rivers of blood!",
+      "tr": "Kan nehirleri!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_5",
+      "topic": "Coven Queen_Blood Whip_5",
+      "en": "Rivers of blood!",
+      "tr": "Kan nehirleri!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_6",
+      "topic": "Coven Queen_Blood Whip_6",
+      "en": "Rivers of blood!",
+      "tr": "Kan nehirleri!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_7",
+      "topic": "Coven Queen_Blood Whip_7",
+      "en": "Tendrils of blood!",
+      "tr": "Kan filizleri!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_8",
+      "topic": "Coven Queen_Blood Whip_8",
+      "en": "Tendrils of blood!",
+      "tr": "Kan filizleri!"
+    },
+    {
+      "id": "CovenQueen_BloodWhip_9",
+      "topic": "Coven Queen_Blood Whip_9",
+      "en": "Tendrils of blood!",
+      "tr": "Kan filizleri!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_Random",
+      "topic": "Coven Queen_Corpse Fissures_Random",
+      "en": "Reality splinters!",
+      "tr": "Gerçeklik parçalanıyor!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_2",
+      "topic": "Coven Queen_Corpse Fissures_2",
+      "en": "Reality splinters!",
+      "tr": "Gerçeklik parçalanıyor!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_3",
+      "topic": "Coven Queen_Corpse Fissures_3",
+      "en": "Reality splinters!",
+      "tr": "Gerçeklik parçalanıyor!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_4",
+      "topic": "Coven Queen_Corpse Fissures_4",
+      "en": "They rise again!",
+      "tr": "Yeniden doğrulurlar!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_5",
+      "topic": "Coven Queen_Corpse Fissures_5",
+      "en": "They rise again!",
+      "tr": "Yeniden doğrulurlar!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_6",
+      "topic": "Coven Queen_Corpse Fissures_6",
+      "en": "They rise again!",
+      "tr": "Yeniden doğrulurlar!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_7",
+      "topic": "Coven Queen_Corpse Fissures_7",
+      "en": "Rot in the soil!",
+      "tr": "Toprakta çürü!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_8",
+      "topic": "Coven Queen_Corpse Fissures_8",
+      "en": "Rot in the soil!",
+      "tr": "Toprakta çürü!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_9",
+      "topic": "Coven Queen_Corpse Fissures_9",
+      "en": "Rot in the soil!",
+      "tr": "Toprakta çürü!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_10",
+      "topic": "Coven Queen_Corpse Fissures_10",
+      "en": "Gravewalker! ",
+      "tr": "Gravewalker!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_11",
+      "topic": "Coven Queen_Corpse Fissures_11",
+      "en": "Gravewalker! ",
+      "tr": "Gravewalker!"
+    },
+    {
+      "id": "CovenQueen_CorpseFissures_12",
+      "topic": "Coven Queen_Corpse Fissures_12",
+      "en": "Gravewalker! ",
+      "tr": "Gravewalker!"
+    },
+    {
+      "id": "CovenQueen_CurseBlastWhip_Random",
+      "topic": "Coven Queen_Curse Blast Whip_Random",
+      "en": "Affliction!",
+      "tr": "Musibet!"
+    },
+    {
+      "id": "CovenQueen_CurseBlastWhip_2",
+      "topic": "Coven Queen_Curse Blast Whip_2",
+      "en": "Affliction!",
+      "tr": "Musibet!"
+    },
+    {
+      "id": "CovenQueen_CurseBlastWhip_3",
+      "topic": "Coven Queen_Curse Blast Whip_3",
+      "en": "Affliction!",
+      "tr": "Musibet!"
+    },
+    {
+      "id": "CovenQueen_CurseBlastWhip_4",
+      "topic": "Coven Queen_Curse Blast Whip_4",
+      "en": "Ruination!",
+      "tr": "Yıkım!"
+    },
+    {
+      "id": "CovenQueen_CurseBlastWhip_5",
+      "topic": "Coven Queen_Curse Blast Whip_5",
+      "en": "Ruination!",
+      "tr": "Yıkım!"
+    },
+    {
+      "id": "CovenQueen_CurseBlastWhip_6",
+      "topic": "Coven Queen_Curse Blast Whip_6",
+      "en": "Ruination!",
+      "tr": "Yıkım!"
+    },
+    {
+      "id": "CovenQueen_IceSpikeFissures_Random",
+      "topic": "Coven Queen_Ice Spike Fissures_Random",
+      "en": "Chilled to the bone!",
+      "tr": "Iliklerine kadar donmuş!"
+    },
+    {
+      "id": "CovenQueen_IceSpikeFissures_2",
+      "topic": "Coven Queen_Ice Spike Fissures_2",
+      "en": "Chilled to the bone!",
+      "tr": "Iliklerine kadar donmuş!"
+    },
+    {
+      "id": "CovenQueen_IceSpikeFissures_3",
+      "topic": "Coven Queen_Ice Spike Fissures_3",
+      "en": "Chilled to the bone!",
+      "tr": "Iliklerine kadar donmuş!"
+    },
+    {
+      "id": "CovenQueen_IceSpikeFissures_4",
+      "topic": "Coven Queen_Ice Spike Fissures_4",
+      "en": "Black frost!",
+      "tr": "Kara don!"
+    },
+    {
+      "id": "CovenQueen_IceSpikeFissures_5",
+      "topic": "Coven Queen_Ice Spike Fissures_5",
+      "en": "Black frost!",
+      "tr": "Kara don!"
+    },
+    {
+      "id": "CovenQueen_IceSpikeFissures_6",
+      "topic": "Coven Queen_Ice Spike Fissures_6",
+      "en": "Black frost!",
+      "tr": "Kara don!"
+    },
+    {
+      "id": "CovenQueen_LightningBlast_Random",
+      "topic": "Coven Queen_Lightning Blast_Random",
+      "en": "Death surrounds you!",
+      "tr": "Ölüm seni çevreliyor!"
+    },
+    {
+      "id": "CovenQueen_LightningBlast_2",
+      "topic": "Coven Queen_Lightning Blast_2",
+      "en": "Death surrounds you!",
+      "tr": "Ölüm seni çevreliyor!"
+    },
+    {
+      "id": "CovenQueen_LightningBlast_3",
+      "topic": "Coven Queen_Lightning Blast_3",
+      "en": "Death surrounds you!",
+      "tr": "Ölüm seni çevreliyor!"
+    },
+    {
+      "id": "CovenQueen_LightningBlast_4",
+      "topic": "Coven Queen_Lightning Blast_4",
+      "en": "There can be no escape!",
+      "tr": "Kaçış yok!"
+    },
+    {
+      "id": "CovenQueen_LightningBlast_5",
+      "topic": "Coven Queen_Lightning Blast_5",
+      "en": "There can be no escape!",
+      "tr": "Kaçış yok!"
+    },
+    {
+      "id": "CovenQueen_LightningBlast_6",
+      "topic": "Coven Queen_Lightning Blast_6",
+      "en": "There can be no escape!",
+      "tr": "Kaçış yok!"
+    }
+  ]
+}

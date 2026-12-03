@@ -1,0 +1,540 @@
+{
+  "npc": "GwennenWild",
+  "league": "expedition",
+  "dialogues": [
+    {
+      "id": "GwennenTutorialPlayerPlacesFirstExplosive",
+      "topic": "Gwennen Tutorial Player Places First Explosive",
+      "en": "Try to go as far as you can with the detonation cord.",
+      "tr": "Fitil kablosuyla gidebildiğin kadar uzağa gitmeye çalış."
+    },
+    {
+      "id": "GwennenTutorialPlayerWalksTooFarAway",
+      "topic": "Gwennen Tutorial Player Walks Too Far Away",
+      "en": "Not that far!",
+      "tr": "O kadar uzağa değil!"
+    },
+    {
+      "id": "GwennenTutorialPlayerPlacesSecondExplosive",
+      "topic": "Gwennen Tutorial Player Places Second Explosive",
+      "en": "Further! Keep going. Away from me.",
+      "tr": "Daha uzağa! Devam et. Benden uzağa."
+    },
+    {
+      "id": "GwennenTutorialPlayerPlacesThirdExplosive",
+      "topic": "Gwennen Tutorial Player Places Third Explosive",
+      "en": "All placed. Shall we light it up?",
+      "tr": "Hepsi yerleştirildi. Ateşleyelim mi?"
+    },
+    {
+      "id": "GwennenTutorialDetonating",
+      "topic": "Gwennen Tutorial Detonating",
+      "en": "I should also mention... this might unearth monsters!",
+      "tr": "Şunu da söylemeliyim... bu canavarları ortaya çıkarabilir!"
+    },
+    {
+      "id": "GwennenTutorialMonstersAppearing",
+      "topic": "Gwennen Tutorial Monsters Appearing",
+      "en": "You can take 'em!",
+      "tr": "Onları halledersin!"
+    },
+    {
+      "id": "GwennenTutorialMoreMonstersAppearing",
+      "topic": "Gwennen Tutorial More Monsters Appearing",
+      "en": "Go get 'em, local!",
+      "tr": "Hadi yerli, al onları!"
+    },
+    {
+      "id": "GwennenTutorialAllMonstersDead",
+      "topic": "Gwennen Tutorial All Monsters Dead",
+      "en": "You did it?... you did it! Most of the locals I grab for this job don't last long.",
+      "tr": "Başardın mı?... başardın! Bu iş için yakaladığım yerlilerin çoğu uzun dayanmaz."
+    },
+    {
+      "id": "GwennenTutorialPartingShoutForTutorialTwo",
+      "topic": "Gwennen Tutorial Parting Shout For Tutorial Two",
+      "en": "If you see Tujen, tell him I sent you!",
+      "tr": "Tujen'i görürsen seni benim gönderdiğimi söyle!"
+    },
+    {
+      "id": "GwennenTutorialPartingShout",
+      "topic": "Gwennen Tutorial Parting Shout",
+      "en": "I'll finish up here. See you again soon!",
+      "tr": "Burada ben bitiririm. Yakında yine görüşürüz!"
+    },
+    {
+      "id": "GwennenTutorialTwoShout",
+      "topic": "Gwennen Tutorial Two Shout",
+      "en": "Found something special for you here, local!",
+      "tr": "Burada senin için özel bir şey buldum, yerli!"
+    },
+    {
+      "id": "GwennenTutorialPlayerPlacesExplosiveNotNearRemnant",
+      "topic": "Gwennen Tutorial Player Places Explosive Not Near Remnant",
+      "en": "Place an explosive near the remnant!",
+      "tr": "Kalıntının yakınına bir patlayıcı koy!"
+    },
+    {
+      "id": "GwennenTutorialTwoFailure",
+      "topic": "Gwennen Tutorial Two Failure",
+      "en": "This placement of explosives won't scratch that remnant at all! Oh well, we'll try again later.",
+      "tr": "Patlayıcıların bu yerleşimi o kalıntıya bir çizik bile atmaz! Neyse, sonra yine deneriz."
+    },
+    {
+      "id": "GwennenTutorialPlayerPlacesExplosiveNearRemnant",
+      "topic": "Gwennen Tutorial Player Places Explosive Near Remnant",
+      "en": "Good, that'll do it.",
+      "tr": "İyi, bu iş görür."
+    },
+    {
+      "id": "GwennenTutorialEnragedMonstersAppearing",
+      "topic": "Gwennen Tutorial Enraged Monsters Appearing",
+      "en": "I should also mention... this might enrage the monsters!",
+      "tr": "Şunu da söylemeliyim... bu canavarları çıldırtabilir!"
+    },
+    {
+      "id": "GwennenTutorialTwoAllMonstersDead",
+      "topic": "Gwennen Tutorial Two All Monsters Dead",
+      "en": "There you go, exile! Destroying remnants is a risky endeavour but you can clearly handle it.",
+      "tr": "İşte bu, sürgün! Kalıntıları yok etmek riskli bir iş ama belli ki altından kalkıyorsun."
+    },
+    {
+      "id": "GwennenTutorialTwoTalkAfter",
+      "topic": "Gwennen Tutorial Two Talk After",
+      "en": "So it seems destroying ancient remnants alters everything we subsequently unearth, treasures and monsters both. It's a gamble, and you know I'm always up for that. So long as you're ready to handle the consequences... with violence.",
+      "tr": "Demek kadim kalıntıları yok etmek, sonra çıkardığımız her şeyi, hem hazineleri hem canavarları değiştiriyor. Bu bir kumar ve bilirsin, ben her zaman varım. Sonuçlarıyla başa çıkmaya hazır olduğun sürece... şiddetle."
+    },
+    {
+      "id": "GwennenDetonatingRandom",
+      "topic": "Gwennen Detonating Random",
+      "en": "I've got this!",
+      "tr": "Bende bu!"
+    },
+    {
+      "id": "GwennenDetonating2",
+      "topic": "Gwennen Detonating 2",
+      "en": "I've got this!",
+      "tr": "Bende bu!"
+    },
+    {
+      "id": "GwennenDetonating3",
+      "topic": "Gwennen Detonating 3",
+      "en": "I've got this!",
+      "tr": "Bende bu!"
+    },
+    {
+      "id": "GwennenOrderHirelingDetonateRandom",
+      "topic": "Gwennen Order Hireling Detonate Random",
+      "en": "Hit it!",
+      "tr": "Vur şuna!"
+    },
+    {
+      "id": "GwennenOrderHirelingDetonate2",
+      "topic": "Gwennen Order Hireling Detonate 2",
+      "en": "Hit it!",
+      "tr": "Vur şuna!"
+    },
+    {
+      "id": "GwennenOrderHirelingDetonate3",
+      "topic": "Gwennen Order Hireling Detonate 3",
+      "en": "Hit it!",
+      "tr": "Vur şuna!"
+    },
+    {
+      "id": "GwennenBombPlacedGenericRandom",
+      "topic": "Gwennen Bomb Placed Generic Random",
+      "en": "Lucky guess.",
+      "tr": "Şanslı tahmin."
+    },
+    {
+      "id": "GwennenBombPlacedGeneric2",
+      "topic": "Gwennen Bomb Placed Generic 2",
+      "en": "Lucky guess.",
+      "tr": "Şanslı tahmin."
+    },
+    {
+      "id": "GwennenBombPlacedGeneric3",
+      "topic": "Gwennen Bomb Placed Generic 3",
+      "en": "Lucky guess.",
+      "tr": "Şanslı tahmin."
+    },
+    {
+      "id": "GwennenBombPlacedMonstersRandom",
+      "topic": "Gwennen Bomb Placed Monsters Random",
+      "en": "In for a fight, then.",
+      "tr": "O zaman dövüşe."
+    },
+    {
+      "id": "GwennenBombPlacedMonsters2",
+      "topic": "Gwennen Bomb Placed Monsters 2",
+      "en": "In for a fight, then.",
+      "tr": "O zaman dövüşe."
+    },
+    {
+      "id": "GwennenBombPlacedMonsters3",
+      "topic": "Gwennen Bomb Placed Monsters 3",
+      "en": "In for a fight, then.",
+      "tr": "O zaman dövüşe."
+    },
+    {
+      "id": "GwennenBombPlacedMonsters4",
+      "topic": "Gwennen Bomb Placed Monsters 4",
+      "en": "Are you waking the dead on purpose?",
+      "tr": "Ölüleri bilerek mi uyandırıyorsun?"
+    },
+    {
+      "id": "GwennenBombPlacedMonsters5",
+      "topic": "Gwennen Bomb Placed Monsters 5",
+      "en": "Are you waking the dead on purpose?",
+      "tr": "Ölüleri bilerek mi uyandırıyorsun?"
+    },
+    {
+      "id": "GwennenBombPlacedMonsters6",
+      "topic": "Gwennen Bomb Placed Monsters 6",
+      "en": "Are you waking the dead on purpose?",
+      "tr": "Ölüleri bilerek mi uyandırıyorsun?"
+    },
+    {
+      "id": "GwennenBombPlacedMonsters7",
+      "topic": "Gwennen Bomb Placed Monsters 7",
+      "en": "Here we go...",
+      "tr": "İşte başlıyoruz..."
+    },
+    {
+      "id": "GwennenBombPlacedMonsters8",
+      "topic": "Gwennen Bomb Placed Monsters 8",
+      "en": "Here we go...",
+      "tr": "İşte başlıyoruz..."
+    },
+    {
+      "id": "GwennenBombPlacedMonsters9",
+      "topic": "Gwennen Bomb Placed Monsters 9",
+      "en": "Here we go...",
+      "tr": "İşte başlıyoruz..."
+    },
+    {
+      "id": "GwennenBombPlacedRiskRandom",
+      "topic": "Gwennen Bomb Placed Risk Random",
+      "en": "Yes! Add some spice!",
+      "tr": "Evet! Biraz baharat kat!"
+    },
+    {
+      "id": "GwennenBombPlacedRisk2",
+      "topic": "Gwennen Bomb Placed Risk 2",
+      "en": "Yes! Add some spice!",
+      "tr": "Evet! Biraz baharat kat!"
+    },
+    {
+      "id": "GwennenBombPlacedRisk3",
+      "topic": "Gwennen Bomb Placed Risk 3",
+      "en": "Yes! Add some spice!",
+      "tr": "Evet! Biraz baharat kat!"
+    },
+    {
+      "id": "GwennenBombPlacedRisk4",
+      "topic": "Gwennen Bomb Placed Risk 4",
+      "en": "Gambling with our lives? Hahaha!",
+      "tr": "Hayatlarımızla kumar mı? Hahaha!"
+    },
+    {
+      "id": "GwennenBombPlacedRisk5",
+      "topic": "Gwennen Bomb Placed Risk 5",
+      "en": "Gambling with our lives? Haha!",
+      "tr": "Hayatlarımızla kumar mı? Haha!"
+    },
+    {
+      "id": "GwennenBombPlacedRisk6",
+      "topic": "Gwennen Bomb Placed Risk 6",
+      "en": "Gambling with our lives! Haha!",
+      "tr": "Hayatlarımızla kumar! Haha!"
+    },
+    {
+      "id": "GwennenBombPlacedRisk7",
+      "topic": "Gwennen Bomb Placed Risk 7",
+      "en": "I always love a good risk.",
+      "tr": "İyi bir riski her zaman severim."
+    },
+    {
+      "id": "GwennenBombPlacedRisk8",
+      "topic": "Gwennen Bomb Placed Risk 8",
+      "en": "I always love a good risk.",
+      "tr": "İyi bir riski her zaman severim."
+    },
+    {
+      "id": "GwennenBombPlacedRisk9",
+      "topic": "Gwennen Bomb Placed Risk 9",
+      "en": "I always love a good risk.",
+      "tr": "İyi bir riski her zaman severim."
+    },
+    {
+      "id": "GwennenBombPlacedTreasureRandom",
+      "topic": "Gwennen Bomb Placed Treasure Random",
+      "en": "I'm never against treasure.",
+      "tr": "Hazineye asla karşı değilim."
+    },
+    {
+      "id": "GwennenBombPlacedTreasure2",
+      "topic": "Gwennen Bomb Placed Treasure 2",
+      "en": "I'm never against treasure.",
+      "tr": "Hazineye asla karşı değilim."
+    },
+    {
+      "id": "GwennenBombPlacedTreasure3",
+      "topic": "Gwennen Bomb Placed Treasure 3",
+      "en": "I'm never against treasure.",
+      "tr": "Hazineye asla karşı değilim."
+    },
+    {
+      "id": "GwennenBombPlacedTreasure4",
+      "topic": "Gwennen Bomb Placed Treasure 4",
+      "en": "There could be anything in that treasure!",
+      "tr": "O hazinenin içinde her şey olabilir!"
+    },
+    {
+      "id": "GwennenBombPlacedTreasure5",
+      "topic": "Gwennen Bomb Placed Treasure 5",
+      "en": "There could be anything in that treasure!",
+      "tr": "O hazinenin içinde her şey olabilir!"
+    },
+    {
+      "id": "GwennenBombPlacedTreasure6",
+      "topic": "Gwennen Bomb Placed Treasure 6",
+      "en": "There could be anything in that treasure!",
+      "tr": "O hazinenin içinde her şey olabilir!"
+    },
+    {
+      "id": "GwennenBombPlacedTreasure7",
+      "topic": "Gwennen Bomb Placed Treasure 7",
+      "en": "Jackpot!",
+      "tr": "Büyük ikramiye!"
+    },
+    {
+      "id": "GwennenBombPlacedTreasure8",
+      "topic": "Gwennen Bomb Placed Treasure 8",
+      "en": "Jackpot!",
+      "tr": "Büyük ikramiye!"
+    },
+    {
+      "id": "GwennenBombPlacedTreasure9",
+      "topic": "Gwennen Bomb Placed Treasure 9",
+      "en": "Jackpot!",
+      "tr": "Büyük ikramiye!"
+    },
+    {
+      "id": "GwennenAllBombsPlacedRandom",
+      "topic": "Gwennen All Bombs Placed Random",
+      "en": "Ready!",
+      "tr": "Hazır!"
+    },
+    {
+      "id": "GwennenAllBombsPlaced2",
+      "topic": "Gwennen All Bombs Placed 2",
+      "en": "Ready.",
+      "tr": "Hazır."
+    },
+    {
+      "id": "GwennenAllBombsPlaced3",
+      "topic": "Gwennen All Bombs Placed 3",
+      "en": "Ready!",
+      "tr": "Hazır!"
+    },
+    {
+      "id": "GwennenAllBombsPlaced4",
+      "topic": "Gwennen All Bombs Placed 4",
+      "en": "Give the order!",
+      "tr": "Emri ver!"
+    },
+    {
+      "id": "GwennenAllBombsPlaced5",
+      "topic": "Gwennen All Bombs Placed 5",
+      "en": "Give the order!",
+      "tr": "Emri ver!"
+    },
+    {
+      "id": "GwennenAllBombsPlaced6",
+      "topic": "Gwennen All Bombs Placed 6",
+      "en": "Give the order!",
+      "tr": "Emri ver!"
+    },
+    {
+      "id": "GwennenAllBombsPlaced7",
+      "topic": "Gwennen All Bombs Placed 7",
+      "en": "Bracing!",
+      "tr": "Hazırlan!"
+    },
+    {
+      "id": "GwennenAllBombsPlaced8",
+      "topic": "Gwennen All Bombs Placed 8",
+      "en": "Bracing!",
+      "tr": "Hazırlan!"
+    },
+    {
+      "id": "GwennenAllBombsPlaced9",
+      "topic": "Gwennen All Bombs Placed 9",
+      "en": "Bracing!",
+      "tr": "Hazırlan!"
+    },
+    {
+      "id": "GwennenCombatLineRandom",
+      "topic": "Gwennen Combat Line Random",
+      "en": "Luck aid me!",
+      "tr": "Şans bana yardım et!"
+    },
+    {
+      "id": "GwennenCombatLine2",
+      "topic": "Gwennen Combat Line 2",
+      "en": "Luck aid me!",
+      "tr": "Şans bana yardım et!"
+    },
+    {
+      "id": "GwennenCombatLine3",
+      "topic": "Gwennen Combat Line 3",
+      "en": "Luck aid me!",
+      "tr": "Şans bana yardım et!"
+    },
+    {
+      "id": "GwennenCombatLine4",
+      "topic": "Gwennen Combat Line 4",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "GwennenCombatLine5",
+      "topic": "Gwennen Combat Line 5",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "GwennenCombatLine6",
+      "topic": "Gwennen Combat Line 6",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "GwennenCombatLine7",
+      "topic": "Gwennen Combat Line 7",
+      "en": "Not today!",
+      "tr": "Bugün değil!"
+    },
+    {
+      "id": "GwennenCombatLine8",
+      "topic": "Gwennen Combat Line 8",
+      "en": "Not today!",
+      "tr": "Bugün değil!"
+    },
+    {
+      "id": "GwennenCombatLine9",
+      "topic": "Gwennen Combat Line 9",
+      "en": "Not today!",
+      "tr": "Bugün değil!"
+    },
+    {
+      "id": "GwennenCombatLine10",
+      "topic": "Gwennen Combat Line 10",
+      "en": "For the Kalguur!",
+      "tr": "Kalguur için!"
+    },
+    {
+      "id": "GwennenCombatLine11",
+      "topic": "Gwennen Combat Line 11",
+      "en": "For the Kalguur!",
+      "tr": "Kalguur için!"
+    },
+    {
+      "id": "GwennenCombatLine12",
+      "topic": "Gwennen Combat Line 12",
+      "en": "For the Kalguur!",
+      "tr": "Kalguur için!"
+    },
+    {
+      "id": "GwennenCombatLine13",
+      "topic": "Gwennen Combat Line 13",
+      "en": "Not a chance!",
+      "tr": "Şansı yok!"
+    },
+    {
+      "id": "GwennenCombatLine14",
+      "topic": "Gwennen Combat Line 14",
+      "en": "Not a chance!",
+      "tr": "Şansı yok!"
+    },
+    {
+      "id": "GwennenCombatLine15",
+      "topic": "Gwennen Combat Line 15",
+      "en": "Not a chance!",
+      "tr": "Şansı yok!"
+    },
+    {
+      "id": "GwennenEncounterCompleteRandom",
+      "topic": "Gwennen Encounter Complete Random",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "GwennenEncounterComplete2",
+      "topic": "Gwennen Encounter Complete 2",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "GwennenEncounterComplete3",
+      "topic": "Gwennen Encounter Complete 3",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "GwennenEncounterComplete4",
+      "topic": "Gwennen Encounter Complete 4",
+      "en": "Not today!",
+      "tr": "Bugün değil!"
+    },
+    {
+      "id": "GwennenEncounterComplete5",
+      "topic": "Gwennen Encounter Complete 5",
+      "en": "Not today!",
+      "tr": "Bugün değil!"
+    },
+    {
+      "id": "GwennenEncounterComplete6",
+      "topic": "Gwennen Encounter Complete 6",
+      "en": "Not today!",
+      "tr": "Bugün değil!"
+    },
+    {
+      "id": "GwennenEncounterComplete7",
+      "topic": "Gwennen Encounter Complete 7",
+      "en": "For the Kalguur!",
+      "tr": "Kalguur için!"
+    },
+    {
+      "id": "GwennenEncounterComplete8",
+      "topic": "Gwennen Encounter Complete 8",
+      "en": "For the Kalguur!",
+      "tr": "Kalguur için!"
+    },
+    {
+      "id": "GwennenEncounterComplete9",
+      "topic": "Gwennen Encounter Complete 9",
+      "en": "For the Kalguur!",
+      "tr": "Kalguur için!"
+    },
+    {
+      "id": "GwennenEncounterComplete10",
+      "topic": "Gwennen Encounter Complete 10",
+      "en": "Not a chance!",
+      "tr": "Şansı yok!"
+    },
+    {
+      "id": "GwennenEncounterComplete11",
+      "topic": "Gwennen Encounter Complete 11",
+      "en": "Not a chance!",
+      "tr": "Şansı yok!"
+    },
+    {
+      "id": "GwennenEncounterComplete12",
+      "topic": "Gwennen Encounter Complete 12",
+      "en": "Not a chance!",
+      "tr": "Şansı yok!"
+    }
+  ]
+}

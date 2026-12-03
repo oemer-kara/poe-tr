@@ -1,0 +1,432 @@
+{
+  "npc": "Varashta_Wish",
+  "league": "mirage",
+  "dialogues": [
+    {
+      "id": "Varashta_Wish_Generic_Random",
+      "topic": "Varashta_Wish_Generic_Random",
+      "en": "Your wish has been granted.",
+      "tr": "Dileğin yerine geldi."
+    },
+    {
+      "id": "Varashta_Wish_Generic_2",
+      "topic": "Varashta_Wish_Generic_2",
+      "en": "Your wish has been granted.",
+      "tr": "Dileğin yerine geldi."
+    },
+    {
+      "id": "Varashta_Wish_Generic_3",
+      "topic": "Varashta_Wish_Generic_3",
+      "en": "Your wish has been granted.",
+      "tr": "Dileğin yerine geldi."
+    },
+    {
+      "id": "Varashta_Wish_Generic_4",
+      "topic": "Varashta_Wish_Generic_4",
+      "en": "So be it.",
+      "tr": "Öyle olsun."
+    },
+    {
+      "id": "Varashta_Wish_Generic_5",
+      "topic": "Varashta_Wish_Generic_5",
+      "en": "So be it.",
+      "tr": "Öyle olsun."
+    },
+    {
+      "id": "Varashta_Wish_Generic_6",
+      "topic": "Varashta_Wish_Generic_6",
+      "en": "So be it.",
+      "tr": "Öyle olsun."
+    },
+    {
+      "id": "Varashta_Wish_Generic_7",
+      "topic": "Varashta_Wish_Generic_7",
+      "en": "Your heart's desire.",
+      "tr": "Kalbinin arzusu."
+    },
+    {
+      "id": "Varashta_Wish_Generic_8",
+      "topic": "Varashta_Wish_Generic_8",
+      "en": "Your heart's desire.",
+      "tr": "Kalbinin arzusu."
+    },
+    {
+      "id": "Varashta_Wish_Generic_9",
+      "topic": "Varashta_Wish_Generic_9",
+      "en": "Your heart's desire.",
+      "tr": "Kalbinin arzusu."
+    },
+    {
+      "id": "Varashta_Wish_Generic_10",
+      "topic": "Varashta_Wish_Generic_10",
+      "en": "An interesting choice.",
+      "tr": "İlginç bir seçim."
+    },
+    {
+      "id": "Varashta_Wish_Generic_11",
+      "topic": "Varashta_Wish_Generic_11",
+      "en": "An interesting choice.",
+      "tr": "İlginç bir seçim."
+    },
+    {
+      "id": "Varashta_Wish_Generic_12",
+      "topic": "Varashta_Wish_Generic_12",
+      "en": "An interesting choice.",
+      "tr": "İlginç bir seçim."
+    },
+    {
+      "id": "Varashta_Wish_Generic_13",
+      "topic": "Varashta_Wish_Generic_13",
+      "en": "Let's see how that turns out for you.",
+      "tr": "Bakalım bu senin için nasıl sonuçlanacak."
+    },
+    {
+      "id": "Varashta_Wish_Generic_14",
+      "topic": "Varashta_Wish_Generic_14",
+      "en": "Let's see how that turns out for you.",
+      "tr": "Bakalım bu senin için nasıl sonuçlanacak."
+    },
+    {
+      "id": "Varashta_Wish_Generic_15",
+      "topic": "Varashta_Wish_Generic_15",
+      "en": "Let's see how that turns out for you.",
+      "tr": "Bakalım bu senin için nasıl sonuçlanacak."
+    },
+    {
+      "id": "Varashta_Wish_Generic_16",
+      "topic": "Varashta_Wish_Generic_16",
+      "en": "Destroy the enemy.",
+      "tr": "Düşmanı yok et."
+    },
+    {
+      "id": "Varashta_Wish_Generic_17",
+      "topic": "Varashta_Wish_Generic_17",
+      "en": "Destroy the enemy.",
+      "tr": "Düşmanı yok et."
+    },
+    {
+      "id": "Varashta_Wish_Generic_18",
+      "topic": "Varashta_Wish_Generic_18",
+      "en": "Destroy the enemy.",
+      "tr": "Düşmanı yok et."
+    },
+    {
+      "id": "Varashta_Wish_Generic_19",
+      "topic": "Varashta_Wish_Generic_19",
+      "en": "Do what you must, jingakh.",
+      "tr": "Gerekeni yap, jingakh."
+    },
+    {
+      "id": "Varashta_Wish_Generic_20",
+      "topic": "Varashta_Wish_Generic_20",
+      "en": "Do what you must, jingakh.",
+      "tr": "Gerekeni yap, jingakh."
+    },
+    {
+      "id": "Varashta_Wish_Generic_21",
+      "topic": "Varashta_Wish_Generic_21",
+      "en": "Do what you must, jingakh.",
+      "tr": "Gerekeni yap, jingakh."
+    },
+    {
+      "id": "Varashta_Wish_Nemeses",
+      "topic": "Varashta_Wish_Nemeses",
+      "en": "Champions shall rise to meet your challenge.",
+      "tr": "Şampiyonlar meydan okumanı karşılamak için yükselecek."
+    },
+    {
+      "id": "Varashta_Wish_RevivingMonsters",
+      "topic": "Varashta_Wish_Reviving Monsters",
+      "en": "There is always another battle.",
+      "tr": "Her zaman bir savaş daha vardır."
+    },
+    {
+      "id": "Varashta_Wish_UniqueStrongbox",
+      "topic": "Varashta_Wish_Unique Strongbox",
+      "en": "Treasures from the past await.",
+      "tr": "Geçmişin hazineleri bekliyor."
+    },
+    {
+      "id": "Varashta_Wish_MoreCurrency",
+      "topic": "Varashta_Wish_More Currency",
+      "en": "Ah, a wish for riches.",
+      "tr": "Ah, bir zenginlik dileği."
+    },
+    {
+      "id": "Varashta_Wish_MoreDivCards",
+      "topic": "Varashta_Wish_More Div Cards",
+      "en": "Prophecy and desire are one and the same.",
+      "tr": "Kehanet ve arzu aynı şeydir."
+    },
+    {
+      "id": "Varashta_Wish_MoreScarabs",
+      "topic": "Varashta_Wish_More Scarabs",
+      "en": "Seize control of your destiny.",
+      "tr": "Kaderini ele geçir."
+    },
+    {
+      "id": "Varashta_Wish_MoreMapDrops",
+      "topic": "Varashta_Wish_More Map Drops",
+      "en": "You wish to travel and see unknown lands...",
+      "tr": "Seyahat edip bilinmeyen diyarları görmek istiyorsun..."
+    },
+    {
+      "id": "Varashta_Wish_MoreRarity",
+      "topic": "Varashta_Wish_More Rarity",
+      "en": "Not all treasure is silver and gold.",
+      "tr": "Her hazine gümüş ve altın değildir."
+    },
+    {
+      "id": "Varashta_Wish_GoldFind",
+      "topic": "Varashta_Wish_Gold Find",
+      "en": "The most common wish...",
+      "tr": "En yaygın dilek..."
+    },
+    {
+      "id": "Varashta_Wish_StandaloneBosses",
+      "topic": "Varashta_Wish_Standalone Bosses",
+      "en": "You wish to challenge yourself by facing powerful foes...",
+      "tr": "Güçlü düşmanlarla yüzleşerek kendine meydan okumak istiyorsun..."
+    },
+    {
+      "id": "Varashta_Wish_DjinnsChestBronze",
+      "topic": "Varashta_Wish_Djinns Chest Bronze",
+      "en": "Some crave the lustre of jewels...",
+      "tr": "Kimileri mücevherlerin parıltısını arzular..."
+    },
+    {
+      "id": "Varashta_Wish_DjinnsChestSilver",
+      "topic": "Varashta_Wish_Djinns Chest Silver",
+      "en": "Precious stones beyond compare.",
+      "tr": "Eşi benzeri olmayan değerli taşlar."
+    },
+    {
+      "id": "Varashta_Wish_DjinnsChestGold",
+      "topic": "Varashta_Wish_Djinns Chest Gold",
+      "en": "The glitter of jewels, a waterfall of precious colour...",
+      "tr": "Mücevherlerin ışıltısı, değerli renklerden bir şelale..."
+    },
+    {
+      "id": "Varashta_Wish_MasterworkWeaponChest",
+      "topic": "Varashta_Wish_Masterwork Weapon Chest",
+      "en": "An exquisite weapon shall be yours.",
+      "tr": "Enfes bir silah senin olacak."
+    },
+    {
+      "id": "Varashta_Wish_MasterworkArmourChest",
+      "topic": "Varashta_Wish_Masterwork Armour Chest",
+      "en": "The finest armour...",
+      "tr": "En iyi zırh..."
+    },
+    {
+      "id": "Varashta_Wish_ZarokhPacks",
+      "topic": "Varashta_Wish_Zarokh Packs",
+      "en": "Let us face the minions of Zarokh.",
+      "tr": "Zarokh'un uşaklarıyla yüzleşelim."
+    },
+    {
+      "id": "Varashta_Wish_AtlasPacks",
+      "topic": "Varashta_Wish_Atlas Packs",
+      "en": "The dream becomes real...",
+      "tr": "Rüya gerçek oluyor..."
+    },
+    {
+      "id": "Varashta_Wish_BossReplacement",
+      "topic": "Varashta_Wish_Boss Replacement",
+      "en": "I hope you know what you are doing...",
+      "tr": "Umarım ne yaptığını biliyorsundur..."
+    },
+    {
+      "id": "Varashta_Wish_GoldFountain",
+      "topic": "Varashta_Wish_Gold Fountain",
+      "en": "Dance among the raining coins.",
+      "tr": "Yağan paraların arasında dans et."
+    },
+    {
+      "id": "Varashta_Wish_RandomScarabMods",
+      "topic": "Varashta_Wish_Random Scarab Mods",
+      "en": "Face an uncertain path.",
+      "tr": "Belirsiz bir yolla yüzleş."
+    },
+    {
+      "id": "Varashta_Wish_MonstersChilledHindered",
+      "topic": "Varashta_Wish_Monsters Chilled Hindered",
+      "en": "Their fear of you will chill them to the bone.",
+      "tr": "Sana duydukları korku onları iliklerine kadar donduracak."
+    },
+    {
+      "id": "Varashta_Wish_GoldenVolatiles",
+      "topic": "Varashta_Wish_Golden Volatiles",
+      "en": "You enjoy the chase, I see...",
+      "tr": "Kovalamacadan hoşlanıyorsun, anlıyorum..."
+    },
+    {
+      "id": "Varashta_Wish_FaridunMiniboss",
+      "topic": "Varashta_Wish_Faridun Miniboss",
+      "en": "Face the enemy.",
+      "tr": "Düşmanla yüzleş."
+    },
+    {
+      "id": "Varashta_Wish_NamelessSeer",
+      "topic": "Varashta_Wish_Nameless Seer",
+      "en": "A gift, from the mists.",
+      "tr": "Sislerden bir armağan."
+    },
+    {
+      "id": "Varashta_Wish_ReflectingMist",
+      "topic": "Varashta_Wish_Reflecting Mist",
+      "en": "A mirror shows only that which you already possess.",
+      "tr": "Ayna sadece zaten sahip olduğunu gösterir."
+    },
+    {
+      "id": "Varashta_Wish_PlayersCannotDie",
+      "topic": "Varashta_Wish_Players Cannot Die",
+      "en": "A wish for immortality? A tale as old as time.",
+      "tr": "Ölümsüzlük dileği mi? Zaman kadar eski bir hikâye."
+    },
+    {
+      "id": "Varashta_Wish_ExperienceGain",
+      "topic": "Varashta_Wish_Experience Gain",
+      "en": "The pursuit of wisdom never ends.",
+      "tr": "Bilgelik arayışı hiç bitmez."
+    },
+    {
+      "id": "Varashta_Wish_PlayersExplodeOnKill",
+      "topic": "Varashta_Wish_Players Explode On Kill",
+      "en": "May your enemies fall before you.",
+      "tr": "Düşmanların önünde düşsün."
+    },
+    {
+      "id": "Varashta_Wish_PlayersAdrenalineOnslaught",
+      "topic": "Varashta_Wish_Players Adrenaline Onslaught",
+      "en": "The greatest haste shall be yours.",
+      "tr": "En büyük hız senin olacak."
+    },
+    {
+      "id": "Varashta_Wish_PlayersSoulEater",
+      "topic": "Varashta_Wish_Players Soul Eater",
+      "en": "To face evil, become evil.",
+      "tr": "Kötülükle yüzleşmek için kötülük ol."
+    },
+    {
+      "id": "Varashta_Wish_FrogPacks_Random",
+      "topic": "Varashta_Wish_Frog Packs_Random",
+      "en": "What? Why? You could have anything, and you wish for <i>{frogs?} Alright.",
+      "tr": "Ne? Neden? Her şeyi isteyebilirdin ve <i>{kurbağa} mı istiyorsun? Peki."
+    },
+    {
+      "id": "Varashta_Wish_FrogPacks_2",
+      "topic": "Varashta_Wish_Frog Packs_2",
+      "en": "The frogs of today are nothing like the terrors of my era...",
+      "tr": "Bugünün kurbağaları benim çağımın dehşetleriyle kıyaslanmaz..."
+    },
+    {
+      "id": "Varashta_Wish_Fisherman",
+      "topic": "Varashta_Wish_Fisherman",
+      "en": "He who masters the art of fishing is wise indeed.",
+      "tr": "Balıkçılık sanatında ustalaşan gerçekten bilgedir."
+    },
+    {
+      "id": "Varashta_Wish_Scrolls",
+      "topic": "Varashta_Wish_Scrolls",
+      "en": "There is worth to be found even in the most humble of discoveries.",
+      "tr": "En mütevazı keşiflerde bile değer bulunur."
+    },
+    {
+      "id": "Varashta_Wish_RainJewels",
+      "topic": "Varashta_Wish_Rain Jewels",
+      "en": "That which is precious shall rip free from its confines.",
+      "tr": "Değerli olan sınırlarından kopup çıkacak."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_ArmourCache",
+      "topic": "Varashta_Wish_Cmpgn_Armour Cache",
+      "en": "You shall be graced by metal and leather.",
+      "tr": "Metal ve deri seni kutsayacak."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_BindingOrb",
+      "topic": "Varashta_Wish_Cmpgn_Binding Orb",
+      "en": "Not all bindings are a curse.",
+      "tr": "Her bağlama bir lanet değildir."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_BootCache",
+      "topic": "Varashta_Wish_Cmpgn_Boot Cache",
+      "en": "Good boots win wars. Remember that.",
+      "tr": "İyi çizmeler savaş kazandırır. Bunu unutma."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_ChromaticOrbs",
+      "topic": "Varashta_Wish_Cmpgn_Chromatic Orbs",
+      "en": "A geomantic wish. Curious.",
+      "tr": "Geomantik bir dilek. Merak uyandırıcı."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_FiveLinkArmour",
+      "topic": "Varashta_Wish_Cmpgn_Five Link Armour",
+      "en": "Everything is connected...",
+      "tr": "Her şey birbirine bağlı..."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_GlovesCache",
+      "topic": "Varashta_Wish_Cmpgn_Gloves Cache",
+      "en": "Gloves were crucial in my era.",
+      "tr": "Benim çağımda eldivenler hayati önem taşırdı."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_HelmetCache",
+      "topic": "Varashta_Wish_Cmpgn_Helmet Cache",
+      "en": "Even the greatest warrior needs a good helmet.",
+      "tr": "En büyük savaşçının bile iyi bir miğfere ihtiyacı var."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_JewellryCache",
+      "topic": "Varashta_Wish_Cmpgn_Jewellry Cache",
+      "en": "Glittering fineries await you.",
+      "tr": "Işıltılı süsler seni bekliyor."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_MeleeWeaponCache",
+      "topic": "Varashta_Wish_Cmpgn_Melee Weapon Cache",
+      "en": "The finest weapons, carved by masters.",
+      "tr": "Ustaların oyduğu en güzel silahlar."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_RangedWeaponCache",
+      "topic": "Varashta_Wish_Cmpgn_Ranged Weapon Cache",
+      "en": "Elegantly carved bows shall be yours.",
+      "tr": "Zarifçe oyulmuş yaylar senin olacak."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_ShieldCache",
+      "topic": "Varashta_Wish_Cmpgn_Shield Cache",
+      "en": "A shield is the strongest fortress.",
+      "tr": "Kalkan en güçlü kaledir."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_UniqueArmour",
+      "topic": "Varashta_Wish_Cmpgn_Unique Armour",
+      "en": "Heroes long dead are still with us.",
+      "tr": "Çoktan ölmüş kahramanlar hâlâ aramızda."
+    },
+    {
+      "id": "Varashta_Wish_Cmpgn_UniqueWeapon",
+      "topic": "Varashta_Wish_Cmpgn_Unique Weapon",
+      "en": "The legacy of heroes carries on.",
+      "tr": "Kahramanların mirası sürüyor."
+    },
+    {
+      "id": "Varashta_Wish_ReplacePacksBetrayal",
+      "topic": "Varashta_Wish_Replace Packs Betrayal",
+      "en": "The Mastermind moves against us.",
+      "tr": "Mastermind bize karşı harekete geçti."
+    },
+    {
+      "id": "Varashta_Wish_ReplacePacksGilded",
+      "topic": "Varashta_Wish_Replace Packs Gilded",
+      "en": "Their flesh rips and tears, but they spill gold, not blood.",
+      "tr": "Etleri yırtılıp parçalanıyor ama kan değil altın akıtıyorlar."
+    }
+  ]
+}

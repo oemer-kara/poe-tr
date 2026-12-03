@@ -1,0 +1,156 @@
+{
+  "npc": "Varashta",
+  "league": "mirage",
+  "dialogues": [
+    {
+      "id": "Varashta_Tutorial_01",
+      "topic": "Varashta_Tutorial_01",
+      "en": "Finally! I have been attempting to project myself to the surface for centuries... I see you have slain the defiler that was drawing power out of this <i>{djinn.} I thank you. \r\n\r\nI am Varashta, once a Sekhema of the Maraketh. A powerful evil seeks freedom, and I must make sure that does not happen. Fight for me! If not for glory, then for yourself. Zarokh, the Grand Djinn of Time, is siphoning these <i>{djinn} to project his power into the world. The Mirage you are about to face is his doing. I have learned to exert some... <i>{influence...} over his manipulations. Tell me what you wish for...",
+      "tr": "Sonunda! Yüzyıllardır kendimi yüzeye yansıtmaya çalışıyordum... bu <i>{djinn}'den güç çeken lekeleyiciyi öldürdüğünü görüyorum. Sağ ol.\r\n\r\nBen Varashta, bir zamanlar Maraketh'in Sekhema'sı. Güçlü bir kötülük özgürlüğüne kavuşmak istiyor ve bunun olmamasını sağlamalıyım. Benim için savaş! Şan için değilse bile kendin için. Zaman'ın Büyük Djinn'i Zarokh, bu <i>{djinn}'leri emerek gücünü dünyaya yansıtıyor. Karşılaşacağın Mirage onun eseri. Onun oyunları üzerinde biraz... <i>{etki} kurmayı öğrendim. Ne dilediğini söyle..."
+    },
+    {
+      "id": "Varashta_Tutorial_02",
+      "topic": "Varashta_Tutorial_02",
+      "en": "His Mirage is bound to this place by an Astral Chain. Enter the Mirage. Break the Astral Chain, then return to me.",
+      "tr": "Onun Mirage'ı bu yere bir Astral Chain ile bağlı. Mirage'a gir. Astral Chain'i kır, sonra bana dön."
+    },
+    {
+      "id": "Varashta_MirageBeatenFirst",
+      "topic": "Varashta_Mirage Beaten First",
+      "en": "You have done well. Zarokh's link to this place has been broken, so I can now free this trapped <i>{djinn}... but I, too, will soon fade from this place. I am trapped alongside Zarokh, and I can only infiltrate his projections, not create them myself... you will have to fight the Afarud on your own.",
+      "tr": "İyi iş çıkardın. Zarokh'un bu yerle bağı koptu, artık hapsolmuş bu <i>{djinn}'i serbest bırakabilirim... ama ben de yakında buradan silineceğim. Zarokh'la birlikte hapsolmuşum ve yalnızca onun yansımalarına sızabiliyorum, kendim yaratamıyorum... Afarud'la tek başına savaşman gerekecek."
+    },
+    {
+      "id": "Varashta_AfarudGossip",
+      "topic": "Varashta_Afarud Gossip",
+      "en": "I hold no ill will toward the Faridun, but the Afarud disgust me. They are the pariahs of the outcasts. The rejected of the rejected. The violent, the sadists, and the evil. For generations, they have made plague and darkness their tools. They steal what is ours, and commit unspeakable acts... but only on the fringes, in the dark places.\r\n\r\nThey know the Maraketh would slaughter them otherwise... which is why it is very concerning that the Afarud would make such overt moves now, after all this time. For some reason, they now seek to free Zarokh, the accursed Grand Djinn of Time... they are not loyal to him. They are led by another, someone who remains hidden in the shadows...",
+      "tr": "Faridun'a kin beslemiyorum ama Afarud'dan iğreniyorum. Sürgünlerin sürgünleri. Reddedilenlerin reddedilenleri. Şiddet düşkünleri, sadistler ve kötüler. Nesillerdir veba ve karanlığı araçları yaptılar. Bizim olanı çalıyor, anlatılamayacak şeyler yapıyorlar... ama yalnızca kıyıda, karanlık yerlerde.\r\n\r\nAksi takdirde Maraketh'in onları kıracağını biliyorlar... bu yüzden bunca zaman sonra Afarud'un bu kadar açıktan hamle yapması çok endişe verici. Nedense şimdi lanetli Zaman'ın Büyük Djinn'i Zarokh'u serbest bırakmak istiyorlar... ona sadık değiller. Gölgelerde saklanan başka biri onları yönetiyor..."
+    },
+    {
+      "id": "Varashta_ZarokhGossip",
+      "topic": "Varashta_Zarokh Gossip",
+      "en": "Zarokh is my eternal nemesis, and my only companion. He and I have been trapped together for a time incomprehensible. Yes, we hate each other, but we are also the only two thinking beings in the halls of the Trial, save when an aspirant makes an attempt.\r\n\r\nLong ago, he sought to betray me, and caged me in a prison of Time. To save the Vastiri from him, I bound him to a <i>{barya} in the lowest level... and here we are, thousands of years later. He still struggles for freedom, and I still strive to stop him. I am sure we are both quite mad by now, but it's hard to tell, isn't it?",
+      "tr": "Zarokh benim ebedi düşmanım ve tek yoldaşım. O ve ben anlaşılmaz bir süredir birlikte hapsolduk. Evet, birbirimizden nefret ediyoruz ama Trial'ın salonlarında düşünen tek iki varlık da biziz, bir aday girişimde bulunmadıkça.\r\n\r\nÇok önce bana ihanet etmeye kalktı ve beni Zaman'dan bir hapishaneye kapattı. Vastiri'yi ondan kurtarmak için onu en alt kattaki bir <i>{barya}'ya bağladım... ve binlerce yıl sonra hâlâ buradayız. O hâlâ özgürlük için çabalıyor, ben de hâlâ onu durdurmaya çalışıyorum. Eminim ikimiz de şimdiye kadar epey delirdik ama bunu anlamak zor, değil mi?"
+    },
+    {
+      "id": "Varashta_PrisonOfTime",
+      "topic": "Varashta_Prison Of Time",
+      "en": "There are no bars. No chains. Yet, I am caged all the same. Freedom is mere steps away, but my foot is moving slower than a glacier. He left my mind unslowed to torture me, but that was his greatest mistake. I have had a very <i>{long} time to focus on tapping into his power, and now I can undermine him...",
+      "tr": "Parmaklık yok. Zincir yok. Yine de kafesteyim. Özgürlük birkaç adım ötede ama ayağım buzuldan yavaş ilerliyor. Zihnimi yavaşlatmadan bıraktı, bana işkence olsun diye, ama en büyük hatası buydu. Onun gücüne el atmaya odaklanmak için çok <i>{uzun} vaktim oldu ve şimdi onu baltalayabiliyorum..."
+    },
+    {
+      "id": "Varashta_OnTrialOfTheSekhemas",
+      "topic": "Varashta_On Trial Of The Sekhemas",
+      "en": "Oh, the Trial of the Sekhemas? It is a Maraketh tradition that you need not concern yourself with. We built it, Zarokh and I... together... long ago...",
+      "tr": "Ha, Sekhema'nın Trial'ı mı? Seni ilgilendirmeyen bir Maraketh geleneği. Onu biz inşa ettik, Zarokh ve ben... birlikte... çok önce..."
+    },
+    {
+      "id": "Varashta_OnSaresh",
+      "topic": "Varashta_On Saresh",
+      "en": "Ah, so the Afarud's secret leader is Saresh, the Necromancer of Weeping Black! I was already bound to the Trial of the Sekhemas by his era. I know only what aspirants and <i>{djinn} have told me.\r\n\r\nHe was a Walker of the White Sands, rejected even by the Faridun, though I know not why. Ahkeli's Order found him, recruited him, and put his unique talents to work... but even they could not stomach his... <i>{interests}. Eventually, they banished him, and he sought refuge in a desert region. He became a Necromancer and built an army of the dead, and eventually waged war on us. Orbala was crowned Garukhan for uniting the <i>{akharas} and defeating him. The Afarud must have stolen him away after... perhaps Orbala's victory was not complete...",
+      "tr": "Ha, demek Afarud'un gizli lideri Saresh, Weeping Black'in Necromancer'ı! Onun döneminde ben zaten Sekhema'nın Trial'ına bağlıydım. Sadece adayların ve <i>{djinn}'lerin anlattıklarını biliyorum.\r\n\r\nO White Sands'in Yürüyücüsüydü, Faridun'dan bile reddedilmiş, nedenini bilmesem de. Ahkeli'nin Tarikatı onu buldu, devşirdi ve eşsiz yeteneklerini işe koştu... ama onlar bile onun... <i>{ilgi alanlarına} dayanamadı. Sonunda onu sürgün ettiler ve bir çöl bölgesine sığındı. Necromancer oldu, ölülerden bir ordu kurdu ve sonunda bize savaş açtı. Orbala, <i>{akhara}'ları birleştirip onu yendiği için Garukhan olarak taç giydi. Afarud onu sonradan çalıp götürmüş olmalı... belki Orbala'nın zaferi tam değildi..."
+    },
+    {
+      "id": "Varashta_OnSareshTwo",
+      "topic": "Varashta_On Saresh Two",
+      "en": "You have won a great victory, but I am still concerned. Saresh was partly a <i>{djinn}, and partly undead? This is... impossible... the ritual of binding cannot be enacted on living flesh. It must be something like a coin, a sword, or a painting... unless... yes...that must be it. His undead body <i>{isn't} a living thing, so the ritual must still work. How does one kill that which cannot die?\r\n\r\nHe will return... I have no doubt...",
+      "tr": "Büyük bir zafer kazandın ama hâlâ endişeliyim. Saresh kısmen <i>{djinn}, kısmen ölümsüz müydü? Bu... imkânsız... bağlama ritüeli yaşayan ete uygulanamaz. Bir madeni para, bir kılıç ya da bir resim gibi bir şey olmalı... yoksa... evet... öyle olmalı. Ölümsüz bedeni yaşayan bir şey <i>{değil}, yani ritüel yine de işliyor. Ölemeyeni nasıl öldürürsün?\r\n\r\nGeri dönecek... bundan şüphem yok..."
+    },
+    {
+      "id": "Varashta_OnWinterSekhema",
+      "topic": "Varashta_On Winter Sekhema",
+      "en": "Do they still call me the Winter Sekhema? I am always surprised at the lasting memory of my people. We survived the Winter of the World so long ago that the Vastiri has endured two or three entire eras since. There was a time of warming, of rains, of lush rivers and forests... then the slow growth of the sands and the salt flats... the passing of my beloved mastodons... and now the deserts, too, begin to change. It is subtle, and visible only to one who watches, like me, but I feel it in the air. Though it may take another thousand years, the rains will return. This is my wisdom for you: if you wait long enough, all things change.",
+      "tr": "Hâlâ bana Winter Sekhema diyorlar mı? Halkımın kalıcı hafızası beni hep şaşırtır. Dünyanın Kışı'ndan o kadar uzun zaman önce kurtulduk ki Vastiri o zamandan beri iki üç koca çağ geçirdi. Isınma, yağmur, gür nehirler ve ormanlar vardı... sonra kumların ve tuz düzlüklerinin yavaş büyümesi... sevgili mastodonlarımın yok oluşu... ve şimdi çöller de değişmeye başlıyor. İnce bir değişim, yalnızca benim gibi izleyen birine görünür ama havada hissediyorum. Bir bin yıl daha sürse de yağmurlar dönecek. Sana tavsiyem şu: yeterince beklersen her şey değişir."
+    },
+    {
+      "id": "Varashta_OnWinterOfTheWorld",
+      "topic": "Varashta_On Winter Of The World",
+      "en": "You would not believe it now, but the Vastiri was once a land of snow, ice, and eternal gloom. We were a people clad completely in pale furs, meant to keep us warm and blend in with the snow. Kulemak himself once gazed directly at me, but led his army past. He had no idea I was kneeling there in the drift, glaring right back at him. I would have given my life to leap out and slit his rotting throat... but he'd have just risen from another body. Cowardly <i>{ji-tat!} ",
+      "tr": "Şimdi inanmazsın ama Vastiri bir zamanlar kar, buz ve ebedi kasvet diyarıydı. Bizi sıcak tutması ve karda gizlemesi için baştan aşağı soluk kürklere sarınmış bir halktık. Kulemak bir keresinde doğrudan bana baktı ama ordusunu yanımdan geçirdi. Orada kar yığınında diz çöküp ona sertçe baktığımdan haberi yoktu. Atlayıp çürümüş boğazını kesmek için canımı verirdim... ama başka bir bedenden dirilirdi. Korkak <i>{ji-tat!}"
+    },
+    {
+      "id": "Varashta_OnKulemak",
+      "topic": "Varashta_On Kulemak",
+      "en": "I'm not certain what happened. Last I heard about it, some sort of alliance had a plan to confront Kulemak. That was... some time ago... I'm not sure how long. I'm sure you would not be here if it had failed, so there is that.",
+      "tr": "Ne olduğundan emin değilim. Son duyduğumda bir tür ittifak Kulemak'la yüzleşmeyi planlıyordu. O... bir süre önceydi... ne kadar önce, bilmiyorum. Başarısız olsaydı burada olmazdın, en azından bu var."
+    },
+    {
+      "id": "Varashta_OnDjinn",
+      "topic": "Varashta_On Djinn",
+      "en": "After returning from a journey to the islands of the south, and learning from the <i>{hatungo} there, I created the basis for what you now know as <i>{djinn}. My daughter, Rashi, was the first... though I have not seen her since she founded the <i>{sel khari}... she chose to do this. Those that agree to the ritual know far less pain. My people have long sentenced criminals to a time as <i>{djinn}.... these are the minor <i>{djinn} the Afarud wish to torture and exploit. Criminals, yes, but they're <i>{our} criminals.",
+      "tr": "Güneydeki adalara yolculuktan dönüp oradaki <i>{hatungo}'lardan öğrendikten sonra, bugün <i>{djinn} olarak bildiğin şeyin temelini attım. Kızım Rashi ilk olandı... ama <i>{sel khari}'yi kurduğundan beri onu görmedim... bunu kendi seçti. Ritüeli kabul edenler çok daha az acı çeker. Halkım uzun zamandır suçluları bir süre <i>{djinn} olarak cezalandırıyor... Afarud'un işkence edip sömürmek istediği küçük <i>{djinn}'ler bunlar. Suçlular, evet, ama <i>{bizim} suçlularımız."
+    },
+    {
+      "id": "Varashta_OnSentencedCriminals",
+      "topic": "Varashta_On Sentenced Criminals",
+      "en": "I created the binding ritual to improve our lives, to give those who wished to serve the chance to aid future generations. I am still saddened by how quickly it became a tool of punishment, even in my own eyes. It was I who first sentenced criminals... traitors and fools in my own <i>{akhara}. Navira, Ruzhan, Kelari... I regret ever walking that path. I would take it back, if I could, but it's too late for that.",
+      "tr": "Bağlama ritüelini hayatlarımızı iyileştirmek, hizmet etmek isteyenlere gelecek nesillere yardım etme şansı vermek için yarattım. Bunun ne kadar çabuk bir ceza aracına dönüştüğüne, kendi gözümde bile hâlâ üzülüyorum. Suçluları ilk cezalandıran bendim... kendi <i>{akhara}'mdaki hainler ve budalalar. Navira, Ruzhan, Kelari... o yola girdiğime pişmanım. Elimde olsa geri alırdım ama artık çok geç."
+    },
+    {
+      "id": "Varashta_OnMirages",
+      "topic": "Varashta_On Mirages",
+      "en": "From what I observed, Zarokh is trying to... how do I explain this? If Time is a river, he is hooking his chains into it, and trying to pull it down another path... a path in which he was never bound in a <i>{barya}, perhaps. If he can exert enough force, chain enough of our history, he may succeed... but, until then, his Mirages are not real. They are pale shadows of the land and the creatures within... but not the people.",
+      "tr": "Gözlemlediğim kadarıyla Zarokh şunu yapmaya çalışıyor... nasıl anlatsam? Zaman bir nehirse, zincirlerini ona takıp başka bir yöne çekmeye çalışıyor... belki de hiç bir <i>{barya}'ya bağlanmadığı bir yola. Yeterli kuvveti uygulayabilirse, tarihimizin yeterli kısmını zincirleyebilirse başarabilir... ama o zamana kadar Mirage'ları gerçek değil. Toprağın ve içindeki yaratıkların soluk gölgeleri... insanlarınki değil."
+    },
+    {
+      "id": "Varashta_UniqueComment_SareshsDarkness",
+      "topic": "Varashta_Unique Comment_Sareshs Darkness",
+      "en": "That disgusting toothy belt you are wearing... Saresh has done something to it. Desecrated it. His Afarud are a sect bathed in plague and rot, and they have made it their own. I am wary of you, that you choose to master similar arts... but I suppose it is intent that matters, not the tool.",
+      "tr": "Taktığın o iğrenç dişli kemer... Saresh ona bir şey yapmış. Lekelemiş. Afarud, veba ve çürümeye bulanmış bir tarikat ve onu kendilerine mal etmişler. Benzer sanatlarda ustalaşmayı seçmenden çekiniyorum ama sanırım önemli olan niyet, alet değil."
+    },
+    {
+      "id": "Varashta_UniqueComment_SoleraisRadiance",
+      "topic": "Varashta_Unique Comment_Solerais Radiance",
+      "en": "Could it be? You are wearing the belt of one of the greatest warriors of all time! I did not witness her feats, as I was trapped by then, but even I have heard of the great Solerai! Just picture it. The blazing glare of a furious goddess, the Sun herself, fighting amongst mortals! Sometimes, I fill with pride for what my people have accomplished. We <i>{will} persevere!",
+      "tr": "Olabilir mi? Tüm zamanların en büyük savaşçılarından birinin kemerini takıyorsun! Onun başarılarına tanık olmadım, çünkü o zaman zaten hapistim, ama ben bile büyük Solerai'yi duydum! Bir düşün. Öfkeli bir tanrıçanın alev alev bakışı, Güneş'in kendisi, ölümlülerin arasında savaşıyor! Bazen halkımın başardıklarından gurur duyuyorum. Biz <i>{dayanacağız}!"
+    },
+    {
+      "id": "Varashta_UniqueComment_FlameOfHope",
+      "topic": "Varashta_Unique Comment_Flame Of Hope",
+      "en": "Where did you get that bow? I feared it lost forever! In the depths of the Winter of the World, fire was our light in the darkness, our constant companion... and our weapon. Can you picture our burning arrows setting ablaze an entire swarm of undead? There is no more glorious sight. I have no use for it now, so you may wield my bow, with my blessing. May it slaughter our enemies.",
+      "tr": "O yayı nereden buldun? Sonsuza dek kayboldu sanıyordum! Dünyanın Kışı'nın dibinde ateş karanlıkta ışığımız, sürekli yoldaşımız... ve silahımızdı. Yanan oklarımızın koca bir ölümsüz sürüsünü ateşe verdiğini gözünün önüne getirebiliyor musun? Bundan şanlı bir manzara yok. Artık işime yaramaz, yayımı benim hayır duamla kullanabilirsin. Düşmanlarımızı kırsın."
+    },
+    {
+      "id": "Varashta_UniqueComment_BaneOfHope",
+      "topic": "Varashta_Unique Comment_Bane Of Hope",
+      "en": " What have they done to my bow?! No wonder it went missing all those years ago... they must have stolen it, and desecrated it. Hmm... I should be furious, but I must admit, as a warrior... it still seems to be a fairly effective weapon. Fire is not the lifeline it once was, so perhaps my bow will serve you well in its new form. Turn the dogs' own desecration against them!",
+      "tr": "Yayıma ne yapmışlar?! Yıllar önce kaybolmasına şaşmamalı... çalıp lekelemiş olmalılar. Hmm... öfkelenmem lazım ama itiraf etmeliyim, bir savaşçı olarak... hâlâ epey etkili bir silah gibi görünüyor. Ateş artık eskisi kadar can damarı değil, belki yayım yeni biçiminde sana iyi hizmet eder. İtlerin kendi lekelemesini onlara karşı çevir!"
+    },
+    {
+      "id": "Varashta_UniqueComment_Fleshrender",
+      "topic": "Varashta_Unique Comment_Fleshrender",
+      "en": "What is this abomination you wield? Skysunder was lost long ago... the Afarud must have stolen it! It is a weapon of evil now, rusted into half-life by Kulemak's blood. There is something bound to it, some small grain of his essence... it hates you, <i>{jingakh}. It hates all things that live. You should not use it. You will regret it... someday.",
+      "tr": "Elinde tuttuğun bu iğrençlik de ne? Skysunder çok önce kaybolmuştu... Afarud çalmış olmalı! Artık kötülük silahı, Kulemak'ın kanıyla yarı canlı hâle gelene dek paslanmış. Ona bağlı bir şey var, onun özünden küçük bir tohum... senden nefret ediyor, <i>{jingakh}. Yaşayan her şeyden nefret ediyor. Kullanmamalısın. Bir gün pişman olacaksın."
+    },
+    {
+      "id": "Varashta_UniqueComment_Skysunder",
+      "topic": "Varashta_Unique Comment_Skysunder",
+      "en": "Do you know what wonder you wield? Skysunder was the very weapon that ended the Winter of the World! On that day, I was watching through Zarokh's web of filaments... only to see the eternal gloom, the sky as I had always known it, obliterated by a wave of gold fire from the distant horizon! The Sun blazed down, my first moment understanding its light, and I knew that the world would never be the same. My tired soul burns anew, just seeing this blade!",
+      "tr": "Elindeki harikanın ne olduğunu biliyor musun? Skysunder, Dünyanın Kışı'nı bitiren silahtı! O gün Zarokh'un iplik ağından izliyordum... ve bütün hayatım boyunca bildiğim ebedi kasvetin, gökyüzünün, uzak ufuktan gelen altın bir ateş dalgasıyla silinişini gördüm! Güneş parladı, ışığını ilk kez o an anladım ve dünyanın bir daha asla aynı olmayacağını biliyordum. Bu bıçağı görünce bile yorgun ruhum yeniden yanıyor!"
+    },
+    {
+      "id": "Varashta_UniqueComment_DesecratedChalice",
+      "topic": "Varashta_Unique Comment_Desecrated Chalice",
+      "en": "What foulness is this? This Desecrated Chalice you carry... the Afarud must be slaughtered to the last man for this injustice! This was the personal chalice of my daughter, Rashi. They've turned it into a mockery! There must be blood! Get that out of my sight!",
+      "tr": "Bu ne pislik? Taşıdığın bu Desecrated Chalice... Bu haksızlık için Afarud son adamına kadar kırılmalı! Bu kızım Rashi'nin kişisel kadehiydi. Onu alay konusu yapmışlar! Kan akmalı! Çek şunu gözümün önünden!"
+    },
+    {
+      "id": "Varashta_UniqueComment_SacredChalice",
+      "topic": "Varashta_Unique Comment_Sacred Chalice",
+      "en": "You carry the Sacred Chalice of the <i>{sel khari!} My daughter crafted this, in days long past... I can still feel a part of her carried within it. I have not seen her in thousands of years, though I know she still endures, as the Grand Water Djinn... thank you, <i>{jingakh}, for this small reminder of hope. ",
+      "tr": "<i>{Sel khari}'nin Sacred Chalice'ini taşıyorsun! Bunu kızım yaptı, çok eskiden... içinde bir parçasını hâlâ hissedebiliyorum. Onu binlerce yıldır görmedim, ama Büyük Su Djinn'i olarak hâlâ yaşadığını biliyorum... sağ ol, <i>{jingakh}, bu küçük umut hatırlatması için."
+    },
+    {
+      "id": "Varashta_UniqueComment_KhatalsWeeping",
+      "topic": "Varashta_Unique Comment_Khatals Weeping",
+      "en": "That amulet you wear was once known as Khatal's Geyser. The drop of Sacred Water within has been putrefied... my heart grows heavy thinking about it. And that crude engraving... yes, it is true. Khatal was Faridun. We needed every warrior we could possibly arm... and every scrap of power we possessed. He was a male <i>{daiyata}, a tale-teller, if you can believe it. The times demanded it.",
+      "tr": "Taktığın o muska eskiden Khatal's Geyser diye bilinirdi. İçindeki bir damla Sacred Water çürütülmüş... düşününce yüreğim ağırlaşıyor. Ve şu kaba oyma... evet, doğru. Khatal Faridun'du. Silahlandırabildiğimiz her savaşçıya ve sahip olduğumuz her güç kırıntısına ihtiyacımız vardı. Erkek bir <i>{daiyata}'ydı, inanırsan bir hikâye anlatıcısı. Zamanlar bunu gerektiriyordu."
+    },
+    {
+      "id": "Varashta_UniqueComment_KhatalsGeyser",
+      "topic": "Varashta_Unique Comment_Khatals Geyser",
+      "en": "Ah, that beautiful amulet you're wearing! You see there? It holds a drop of Sacred Water, from the Pools of Khatal themselves, no doubt. He was an ugly man, Khatal, with a face only a <i>{nasimac} warrior could have loved, but I have never known a more willful soul. It warms my heart to see that he is remembered. There was a time I even considered - but no... he wasn't allowed to have children... not even a Sekhema could change that.",
+      "tr": "Ha, o güzel muska! Orada, bir damla Sacred Water taşıyor, kuşkusuz Khatal'ın Havuzları'ndan. Khatal çirkin bir adamdı, yüzünü ancak bir <i>{nasimac} savaşçısı sevebilirdi, ama onun kadar iradeli bir ruh tanımadım. Hatırlanıyor olması yüreğimi ısıtıyor. Hatta bir zamanlar şunu düşündüm... ama hayır... çocuk sahibi olmasına izin yoktu... Sekhema bile bunu değiştiremezdi."
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "npc": "WildBreachBoss",
+  "league": "breach",
+  "dialogues": [
+    {
+      "id": "VruunBoss_Combo_Random",
+      "topic": "Vruun Boss_Combo_Random",
+      "en": "Countless vessels... with one will!",
+      "tr": "Sayısız kap... tek iradeyle!"
+    },
+    {
+      "id": "VruunBoss_Combo_2",
+      "topic": "Vruun Boss_Combo_2",
+      "en": "Expendable... one and all!",
+      "tr": "Harcanabilir... hepsi!"
+    },
+    {
+      "id": "VruunBoss_Combo_3",
+      "topic": "Vruun Boss_Combo_3",
+      "en": "Meaningless fodder...",
+      "tr": "Anlamsız yem..."
+    },
+    {
+      "id": "VruunBoss_Combo_4",
+      "topic": "Vruun Boss_Combo_4",
+      "en": "They will serve...",
+      "tr": "Hizmet edecekler..."
+    },
+    {
+      "id": "VruunBoss_Combo_5",
+      "topic": "Vruun Boss_Combo_5",
+      "en": "They will serve...",
+      "tr": "Hizmet edecekler..."
+    },
+    {
+      "id": "VruunBoss_Combo_6",
+      "topic": "Vruun Boss_Combo_6",
+      "en": "They will serve...",
+      "tr": "Hizmet edecekler..."
+    },
+    {
+      "id": "VruunBoss_Death_Random",
+      "topic": "Vruun Boss_Death_Random",
+      "en": "The cycle... resumes...",
+      "tr": "Döngü... yeniden başlıyor..."
+    },
+    {
+      "id": "VruunBoss_Death_2",
+      "topic": "Vruun Boss_Death_2",
+      "en": "We persist...",
+      "tr": "Sürüyoruz..."
+    },
+    {
+      "id": "VruunBoss_Death_3",
+      "topic": "Vruun Boss_Death_3",
+      "en": "The void... consumes...",
+      "tr": "Boşluk... yutuyor..."
+    },
+    {
+      "id": "VruunBoss_Emerge_Random",
+      "topic": "Vruun Boss_Emerge_Random",
+      "en": "The Hiveborn march!",
+      "tr": "Hiveborn yürüyor!"
+    },
+    {
+      "id": "VruunBoss_Emerge_2",
+      "topic": "Vruun Boss_Emerge_2",
+      "en": "The Hiveborn come!",
+      "tr": "Hiveborn geliyor!"
+    },
+    {
+      "id": "VruunBoss_Emerge_3",
+      "topic": "Vruun Boss_Emerge_3",
+      "en": "Hiveborn, with me!",
+      "tr": "Hiveborn, benimle!"
+    },
+    {
+      "id": "VruunBoss_Emerge_4",
+      "topic": "Vruun Boss_Emerge_4",
+      "en": "We are endless....",
+      "tr": "Biz sonsuzuz...."
+    },
+    {
+      "id": "VruunBoss_EmergeFast_Random",
+      "topic": "Vruun Boss_Emerge Fast_Random",
+      "en": "The Hiveborn march!",
+      "tr": "Hiveborn yürüyor!"
+    },
+    {
+      "id": "VruunBoss_EmergeFast_2",
+      "topic": "Vruun Boss_Emerge Fast_2",
+      "en": "The Hiveborn come!",
+      "tr": "Hiveborn geliyor!"
+    },
+    {
+      "id": "VruunBoss_EmergeFast_3",
+      "topic": "Vruun Boss_Emerge Fast_3",
+      "en": "Hiveborn, with me!",
+      "tr": "Hiveborn, benimle!"
+    },
+    {
+      "id": "VruunBoss_EmergeFast_4",
+      "topic": "Vruun Boss_Emerge Fast_4",
+      "en": "We are endless....",
+      "tr": "Biz sonsuzuz...."
+    },
+    {
+      "id": "VruunBoss_EmergeFast_5",
+      "topic": "Vruun Boss_Emerge Fast_5",
+      "en": "Hiveborn, with me!",
+      "tr": "Hiveborn, benimle!"
+    },
+    {
+      "id": "VruunBoss_GroundSlam_Random",
+      "topic": "Vruun Boss_Ground Slam_Random",
+      "en": "Crushed beneath!",
+      "tr": "Altında ezildi!"
+    },
+    {
+      "id": "VruunBoss_GroundSlam_2",
+      "topic": "Vruun Boss_Ground Slam_2",
+      "en": "Crushed beneath!",
+      "tr": "Altında ezildi!"
+    },
+    {
+      "id": "VruunBoss_GroundSlam_3",
+      "topic": "Vruun Boss_Ground Slam_3",
+      "en": "Multiplicity!",
+      "tr": "Çokluk!"
+    },
+    {
+      "id": "VruunBoss_GroundSlam_4",
+      "topic": "Vruun Boss_Ground Slam_4",
+      "en": "Multiplicity!",
+      "tr": "Çokluk!"
+    },
+    {
+      "id": "VruunBoss_GroundSlam_5",
+      "topic": "Vruun Boss_Ground Slam_5",
+      "en": "We are many!",
+      "tr": "Biz çokuz!"
+    },
+    {
+      "id": "VruunBoss_GroundSlam_6",
+      "topic": "Vruun Boss_Ground Slam_6",
+      "en": "We are many!",
+      "tr": "Biz çokuz!"
+    },
+    {
+      "id": "VruunBoss_GroundSlam_7",
+      "topic": "Vruun Boss_Ground Slam_7",
+      "en": "We are many!",
+      "tr": "Biz çokuz!"
+    },
+    {
+      "id": "VruunBoss_Knockdown_Random",
+      "topic": "Vruun Boss_Knockdown_Random",
+      "en": "A brief failure...",
+      "tr": "Kısa bir başarısızlık..."
+    },
+    {
+      "id": "VruunBoss_Knockdown_2",
+      "topic": "Vruun Boss_Knockdown_2",
+      "en": "This vessel is lacking...",
+      "tr": "Bu kapta eksik var..."
+    },
+    {
+      "id": "VruunBoss_Knockdown_3",
+      "topic": "Vruun Boss_Knockdown_3",
+      "en": "This vessel is lacking...",
+      "tr": "Bu kapta eksik var..."
+    },
+    {
+      "id": "VruunBoss_Knockdown_4",
+      "topic": "Vruun Boss_Knockdown_4",
+      "en": "This vessel is lacking...",
+      "tr": "Bu kapta eksik var..."
+    },
+    {
+      "id": "VruunBoss_LeapSlam_Random",
+      "topic": "Vruun Boss_Leap Slam_Random",
+      "en": "Collapse inward!",
+      "tr": "İçe çök!"
+    },
+    {
+      "id": "VruunBoss_LeapSlam_2",
+      "topic": "Vruun Boss_Leap Slam_2",
+      "en": "Swarm as one!",
+      "tr": "Bir olarak sürü!"
+    },
+    {
+      "id": "VruunBoss_LeapSlam_3",
+      "topic": "Vruun Boss_Leap Slam_3",
+      "en": "Swarm as one!",
+      "tr": "Bir olarak sürü!"
+    },
+    {
+      "id": "VruunBoss_LeapSlam_4",
+      "topic": "Vruun Boss_Leap Slam_4",
+      "en": "Swarm as one!",
+      "tr": "Bir olarak sürü!"
+    },
+    {
+      "id": "VruunBoss_Warcry_Random",
+      "topic": "Vruun Boss_Warcry_Random",
+      "en": "End in rupture!",
+      "tr": "Yarılarak son bul!"
+    },
+    {
+      "id": "VruunBoss_Warcry_2",
+      "topic": "Vruun Boss_Warcry_2",
+      "en": "End in rupture!",
+      "tr": "Yarılarak son bul!"
+    },
+    {
+      "id": "VruunBoss_Warcry_3",
+      "topic": "Vruun Boss_Warcry_3",
+      "en": "End in rupture!",
+      "tr": "Yarılarak son bul!"
+    },
+    {
+      "id": "VruunBoss_Warcry_4",
+      "topic": "Vruun Boss_Warcry_4",
+      "en": "In death, obedience!",
+      "tr": "Ölümde itaat!"
+    },
+    {
+      "id": "VruunBoss_Warcry_5",
+      "topic": "Vruun Boss_Warcry_5",
+      "en": "In death, obedience!",
+      "tr": "Ölümde itaat!"
+    }
+  ]
+}

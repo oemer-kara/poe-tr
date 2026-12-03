@@ -1,0 +1,234 @@
+{
+  "npc": "Greeneyes",
+  "league": "affliction",
+  "dialogues": [
+    {
+      "id": "WardenWildGreeting",
+      "topic": "Warden Wild Greeting",
+      "en": "Approach, traveller. A good fire should be shared.",
+      "tr": "Yaklaş, yolcu. İyi bir ateş paylaşılmalı."
+    },
+    {
+      "id": "WardenIntroduction",
+      "topic": "Warden Introduction",
+      "en": "Keep your name your own, traveller. In this realm, we are many steps removed from the cold truths of dirt and sky. Names have power here. You may address me by what I do, rather than my name. And you... the Sacred Wisps have chosen to aid you. Curious...",
+      "tr": "Adını sakla, yolcu. Bu diyarda toprağın ve göğün soğuk gerçeklerinden birkaç adım uzaktayız. Burada isimlerin gücü var. Bana adımla değil, yaptığımla seslenebilirsin. Ve sen... Sacred Wisp'ler sana yardım etmeyi seçmiş. Merak uyandırıcı..."
+    },
+    {
+      "id": "WardenAboutLearning",
+      "topic": "Warden About Learning",
+      "en": "I am forbidden from teaching our ways to outsiders, especially ones that sully their spirits with virtue gems... but we have all made compromises in the battle against evil, have we not? And the Sacred Wisps do not seem to fear you. You may be worthy of the secrets of the Maji.",
+      "tr": "Yollarımızı yabancılara öğretmem yasak, özellikle de ruhlarını virtue gem'lerle kirletenlere... ama kötülüğe karşı savaşta hepimiz taviz verdik, değil mi? Ve Sacred Wisp'ler senden korkmuyor gibi. Maji'nin sırlarına layık olabilirsin."
+    },
+    {
+      "id": "WardenBecomeWardenFromNone",
+      "topic": "Warden Become Warden From None",
+      "en": "Courage and righteousness shall be your guide.",
+      "tr": "Cesaret ve doğruluk sana rehber olsun."
+    },
+    {
+      "id": "WardenBecomeWardenFromPrimal",
+      "topic": "Warden Become Warden From Primal",
+      "en": "I'm glad you've decided to leave the sidelines.",
+      "tr": "Kenarda durmaktan vazgeçmene sevindim."
+    },
+    {
+      "id": "WardenBecomeWardenFromBreaker",
+      "topic": "Warden Become Warden From Breaker",
+      "en": "Even the darkest of hearts can be redeemed.",
+      "tr": "En karanlık kalp bile kurtulabilir."
+    },
+    {
+      "id": "WardenPurchased1",
+      "topic": "Warden Purchased 1",
+      "en": "The Wildwood lends its aid.",
+      "tr": "Wildwood yardım ediyor."
+    },
+    {
+      "id": "WardenPurchased2",
+      "topic": "Warden Purchased 2",
+      "en": "The secrets of the forest.",
+      "tr": "Ormanın sırları."
+    },
+    {
+      "id": "WardenPurchased3",
+      "topic": "Warden Purchased 3",
+      "en": "Tools against evil.",
+      "tr": "Kötülüğe karşı araçlar."
+    },
+    {
+      "id": "WardenReturnToMeLater",
+      "topic": "Warden Return To Me Later",
+      "en": "Continue to battle against the darkness. Practice what I have taught you. When you are ready, we will train further.",
+      "tr": "Karanlığa karşı savaşmaya devam et. Öğrettiklerimi uygula. Hazır olduğunda daha fazla eğitim alırız."
+    },
+    {
+      "id": "WardenGiveQuestOne",
+      "topic": "Warden Give Quest One",
+      "en": "If you truly wish to become a Warden of the Maji, then you must understand that the battle against evil is never simple. We must protect the entire Wildwood, even its most fundamental denizens, and sometimes that means pruning diseased branches. Seek out afflicted treants, rescue the Vivid Wisps that they have captured. When you have completed your work, return to me, and I will teach you further.",
+      "tr": "Gerçekten Maji'nin Warden'ı olmak istiyorsan, kötülüğe karşı savaşın asla basit olmadığını anlamalısın. Bütün Wildwood'u, en temel sakinlerine kadar korumak zorundayız ve bazen bu, hastalıklı dalları budamak demek. Hastalıklı treant'leri ara, yakaladıkları Vivid Wisp'leri kurtar. İşini bitirince bana dön, sana daha fazlasını öğretirim."
+    },
+    {
+      "id": "WardenReturnQuestOne",
+      "topic": "Warden Return Quest One",
+      "en": "You carry an aura of vivid energy about you. You are ready to learn more.",
+      "tr": "Etrafında bir Vivid enerji havası var. Daha fazlasını öğrenmeye hazırsın."
+    },
+    {
+      "id": "WardenGiveQuestTwo",
+      "topic": "Warden Give Quest Two",
+      "en": "You have earned my trust, but the struggle against evil never ends. Among the Draíocht, there are a number of sacred trees, and some of them have become afflicted despite my best efforts. The spirits of those diseased Bíles seek to bring an untimely winter out of pure spite against their original purpose. As before, we must destroy a small afflicted part of the Wildwood to save the rest of it. Find the trio, disrupt their efforts, and then return to me. You will know them by their bone-white bark.",
+      "tr": "Güvenimi kazandın ama kötülüğe karşı mücadele hiç bitmez. Draíocht'un içinde birkaç kutsal ağaç var ve elimden gelen her şeye rağmen bazıları hastalandı. O hastalıklı Bíle'lerin ruhları, asıl amaçlarına duydukları kinden zamansız bir kış getirmek istiyor. Daha önce olduğu gibi, geri kalanını kurtarmak için Wildwood'un hastalıklı küçük bir parçasını yok etmeliyiz. Üçlüyü bul, çabalarını boz, sonra bana dön. Onları kemik beyazı kabuklarından tanıyacaksın."
+    },
+    {
+      "id": "WardenReturnQuestTwo",
+      "topic": "Warden Return Quest Two",
+      "en": "The Wildwood is already warming in the wake of your victory over the Bíles. You are worthy of further education in our ways.",
+      "tr": "Bíle'leri yendikten sonra Wildwood şimdiden ısınıyor. Yollarımız konusunda daha fazla eğitime layıksın."
+    },
+    {
+      "id": "WardenGiveKingQuest",
+      "topic": "Warden Give King Quest",
+      "en": "I have been loathe to assign you this most deadly task, but now I know that you are ready. I cannot leave my post here at the border of our two realms, but I am seething to put right the injustice that saps the soul of our Wildwood. You have the strength. You have our teachings. Find the King in the Mists and deal him a lethal blow. It will not win the war outright... but it will give us time to heal the Wildwood faster than the affliction grows.",
+      "tr": "Bu en ölümcül görevi sana vermekten çekindim ama şimdi hazır olduğunu biliyorum. İki diyarımızın sınırındaki bu nöbetten ayrılamam ama Wildwood'umuzun ruhunu kurutan haksızlığı düzeltmek için içim içimi yiyor. Gücün var. Öğretilerimiz var. King in the Mists'i bul ve ona ölümcül bir darbe indir. Savaşı doğrudan kazandırmaz... ama bize Wildwood'u hastalığın büyümesinden hızlı iyileştirecek zaman verir."
+    },
+    {
+      "id": "WardenReturnKingQuest",
+      "topic": "Warden Return King Quest",
+      "en": "I felt it, the moment you felled the King in the Mists. The Draíocht sang of your victory. He <i>{will} return... but not for some time, and we will have peace in the meantime. I will teach you the last of the secrets of the Maji, and you will be a bearer of our traditions. You have earned our trust.",
+      "tr": "Hissettim, King in the Mists'i devirdiğin an. Draíocht zaferini şarkıya döktü. <i>{Geri} dönecek... ama bir süre değil ve bu arada barışımız olacak. Sana Maji'nin son sırlarını öğreteceğim ve geleneklerimizin taşıyıcısı olacaksın. Güvenimizi kazandın."
+    },
+    {
+      "id": "WardenGossipHerRole",
+      "topic": "Warden Gossip Her Role",
+      "en": "I patrol the border of the Wildwood. That is my role, to be the Warden of Eaves. I was not the first, and I will hopefully not be the last. I do my best to protect travellers who wander through, and I slay any Nameless or afflicted beasts that try to enter your realm.",
+      "tr": "Wildwood'un sınırında nöbet tutuyorum. Rolüm bu, Warden of Eaves olmak. İlk ben değildim ve umarım son da olmayacağım. Buradan geçen yolcuları korumak için elimden geleni yapıyorum, diyarınıza girmeye çalışan Nameless'ı ya da hasta canavarları öldürüyorum."
+    },
+    {
+      "id": "WardenGossipTheOldWorld",
+      "topic": "Warden Gossip The Old World",
+      "en": "I have learned much from travellers 'twixt our worlds. My people originally came from your realm, you know. Sometimes, my battles took me to the border of the other side, and I continue to marvel at the absurdities and wonders I saw. The 'sky' made me dizzy, inspired, and fearful all at once. The 'Sun' was beautiful, and I have never felt another warmth quite like it. I could do without your 'mosquitoes,' though. The Raven Trickster must have created those. The Draíocht would never have been so cruel.",
+      "tr": "İki dünyamız arasındaki yolculardan çok şey öğrendim. Halkım aslında senin diyarından geldi, biliyor musun. Bazen savaşlarım beni öbür tarafın sınırına götürdü ve gördüğüm saçmalıklara ve harikalara hâlâ hayret ediyorum. 'Gökyüzü' beni aynı anda başım döndürdü, ilham verdi, korkuttu. 'Güneş' güzeldi ve onun gibi başka bir sıcaklık hiç hissetmedim. Ama 'sivrisineklerinizi' çıkarabilirim. Bunları Raven Trickster yaratmış olmalı. Draíocht asla bu kadar zalim olmazdı."
+    },
+    {
+      "id": "WardenGossipPrimalHuntress",
+      "topic": "Warden Gossip Primal Huntress",
+      "en": "Ugh! The Breaker of Oaths, I understand. He is motivated by his morals, however misguided they may be. The Primal Huntress, on the other hand, lives without apparent meaning or purpose. We could sorely use her strength against the King in the Mists, but she refuses to aid us. What kind of woman stands by while evil overtakes her home?",
+      "tr": "Of! Breaker of Oaths'ı anlıyorum. Ahlakıyla hareket ediyor, ne kadar yanlış yönde olsa da. Primal Huntress ise görünürde anlam ve amaç olmadan yaşıyor. King in the Mists'e karşı gücüne çok ihtiyacımız var ama yardım etmeyi reddediyor. Evi kötülük tarafından ele geçirilirken seyirci kalan kadın nasıl bir kadın?"
+    },
+    {
+      "id": "WardenGossipBreakerOfOaths",
+      "topic": "Warden Gossip Breaker Of Oaths",
+      "en": "Let us not speak on the Breaker of Oaths. His title makes it clear what he is: a traitor. He was raised a Maji, like me, but he chose to abandon his vows and embrace forbidden and evil magics. He seeks to fell the King in the Mists, which I <i>{can} approve of, but after that... I don't trust him. The enemy of my enemy is only my friend <i>{for now}.",
+      "tr": "Breaker of Oaths'tan söz etmeyelim. Unvanı ne olduğunu açıkça gösteriyor: bir hain. Benim gibi Maji olarak yetişti ama yeminlerini bırakıp yasak ve kötü büyüleri benimsedi. King in the Mists'i devirmek istiyor, buna <i>{onay} verebilirim, ama ondan sonrası için... ona güvenmiyorum. Düşmanımın düşmanı yalnızca <i>{şimdilik} dostum."
+    },
+    {
+      "id": "WardenGossipTheWildwood",
+      "topic": "Warden Gossip The Wildwood",
+      "en": "Deep in the mists of history, the Draíocht created this forest for us, in an act fueled by our devotion. We Maji were the chosen strongest, and we were to prepare this place for the rest of our people. The Wildwood was meant to provide refuge from a winter without end, and from a land full of dangers. Unfortunately, something else came here, too—from the <i>{other} side, the unseen reflection opposite the mortal world. Shadowy creatures slipped in through a dark crack... and there is one, above all, who aggressively pursues the spread of his dark and malevolent religion.\r\n\r\nThe Maji have waged a cold and bitter war against the King in the Mists for countless generations. When my parents passed, only two of us remained near the border we share with your realm... and the other of my kind broke his oath long ago. The rest of the Maji are far deeper in the Wildwood, and I know not how they fare, for I must stay at my post.",
+      "tr": "Tarihin sislerinde, Draíocht bu ormanı bizim için yarattı, bağlılığımızın körüklediği bir eylemle. Biz Maji seçilmiş en güçlülerdik ve bu yeri geri kalan halkımız için hazırlayacaktık. Wildwood, sonsuz bir kıştan ve tehlikelerle dolu bir diyardan sığınak sağlayacaktı. Ne yazık ki buraya başka bir şey de geldi, ölümlü dünyanın karşısındaki görünmez yansıma olan <i>{öbür} taraftan. Gölgeli yaratıklar karanlık bir çatlaktan sızdı... ve içlerinden biri, her şeyden önce, karanlık ve kötü niyetli dininin yayılmasını saldırganca sürdürüyor.\r\n\r\nMaji, King in the Mists'e karşı sayısız nesildir soğuk ve acı bir savaş yürütüyor. Ailem öldüğünde, senin diyarınla paylaştığımız sınırın yakınında yalnızca ikimiz kalmıştık... ve öbür hemcinsim yeminini çok önce bozdu. Maji'nin geri kalanı Wildwood'un çok daha derinlerinde ve nasıl olduklarını bilmiyorum, çünkü nöbetimde kalmak zorundayım."
+    },
+    {
+      "id": "WardenGossipTheDraoicht",
+      "topic": "Warden Gossip The Draoicht",
+      "en": "The Draíocht was once a goddess that protected our people in your realm. There were three aspects of her, what we call the Three Sisters: the Mhacha, the Catha, and the Mórrigan. The Mhacha represented nature itself; the land, the trees, the animals, and the men and women, too. You are surrounded by her compassion at this very moment. Persuaded by the Mhacha, the Sisters Three gave of themselves, imbuing every part of nature—living or not—with some of their essence. The Draíocht is the result of that ultimate gift. They gave so much that nothing remained of themselves. They gave <i>{so much}, they are all around us. Inside me, and inside you, too. I can feel their will even now, and I know that I am exactly where I need to be.",
+      "tr": "Draíocht bir zamanlar senin diyarında halkımızı koruyan bir tanrıçaydı. Onun üç yüzü vardı, bizim Three Sisters dediğimiz: Mhacha, Catha ve Mórrigan. Mhacha doğanın kendisini temsil ederdi; toprağı, ağaçları, hayvanları, erkek ve kadınları da. Şu an bile onun şefkatiyle çevrilisin. Mhacha'nın ikna etmesiyle Sisters Three kendilerinden verdiler, doğanın her parçasına, canlı ya da değil, özlerinden bir şey kattılar. Draíocht bu nihai armağanın sonucu. Öyle çok verdiler ki kendilerinden geriye bir şey kalmadı. <i>{O kadar çok} verdiler ki hepimizin etrafındalar. İçimde, içinde de. İradelerini şu an bile hissedebiliyorum ve tam olmam gereken yerde olduğumu biliyorum."
+    },
+    {
+      "id": "WardenGossipTheGoddess",
+      "topic": "Warden Gossip The Goddess",
+      "en": "The original goddess, the one comprised by the Sisters Three, is fairly unknown now. Her name has been lost to time. I've always wondered what it was. Who she was. Her sacrifice is the only reason I exist at all. It's a sacrifice I intend to honour.",
+      "tr": "Sisters Three'den oluşan asıl tanrıça artık pek bilinmiyor. Adı zamana karıştı. Ne olduğunu hep merak etmişimdir. Kim olduğunu. Onun fedakârlığı, var olmamın tek sebebi. Onurlandırmaya niyetli olduğum bir fedakârlık."
+    },
+    {
+      "id": "WardenGossipTheCatha",
+      "topic": "Warden Gossip The Catha",
+      "en": "The second aspect of the original Goddess, the aspect known as the Catha, was the eternal battlefield betwixt good and evil. It represented the juxtaposition of summer and winter, and light and darkness. Where there is evil, there shall be good. This balance means that there is always hope.",
+      "tr": "Asıl Tanrıça'nın ikinci yüzü, Catha olarak bilinen, iyi ile kötü arasındaki ebedi savaş alanıydı. Yaz ile kışın, ışık ile karanlığın yan yana oluşunu temsil ederdi. Kötülüğün olduğu yerde iyilik de olur. Bu denge, her zaman umut olduğu anlamına gelir."
+    },
+    {
+      "id": "WardenGossipTheMorrigan",
+      "topic": "Warden Gossip The Morrigan",
+      "en": "The third aspect of the original Goddess, the aspect known as the Mórrigan, was the guiding crow, the call to battle, and the bravery in the hearts of the Maji. She flew high above our people, showing us the way. Where her wings beat, the mists parted, opening new paths toward the future.",
+      "tr": "Asıl Tanrıça'nın üçüncü yüzü, Mórrigan olarak bilinen, yol gösteren kuzgun, savaşa çağrı ve Maji'nin yüreklerindeki cesaretti. Halkımızın çok yukarısında uçar, bize yolu gösterirdi. Kanatları çırptığı yerde sis aralanır, geleceğe yeni yollar açardı."
+    },
+    {
+      "id": "WardenGossipTheKingInTheMists",
+      "topic": "Warden Gossip The King In The Mists",
+      "en": "For generations, the Maji have fought against the King in the Mists. My own mother and father were slain in battle against him. We are meant to be impartial and fight selflessly against evil, but how can I possibly feel nothing? He has wounded my family in ways that can never be forgiven. One day, I <i>{will} find a way to take his head.",
+      "tr": "Nesillerdir Maji, King in the Mists'e karşı savaşıyor. Annem ve babam ona karşı savaşta öldü. Tarafsız olmamız ve kötülüğe karşı fedakârca savaşmamız gerekir, ama hiçbir şey hissetmemem nasıl mümkün olur? Ailemi asla affedilemeyecek şekilde yaraladı. Bir gün başını almanın bir yolunu <i>{bulacağım}."
+    },
+    {
+      "id": "WardenGossipTheCultists",
+      "topic": "Warden Gossip The Cultists",
+      "en": "The King in the Mists seeks dominion. In service of that goal, he has employed a deceitful religion. Travellers along the border are in danger, yes, but not necessarily at risk of death. Worse. He seeks their devotion. He seeks their belief. I know not what he says to them, or how he convinces them, but his ranks swell with each passing season. They are fools, all of them. Can they not feel the Draíocht all around them? Why worship a false idol?",
+      "tr": "King in the Mists hâkimiyet istiyor. Bu amaç için hileli bir din kullandı. Sınırdaki yolcular tehlikede, evet, ama mutlaka ölüm tehlikesinde değil. Daha kötüsü. Onların bağlılığını istiyor. İnançlarını istiyor. Onlara ne söylediğini ya da nasıl ikna ettiğini bilmiyorum ama saflarını her mevsim büyütüyor. Hepsi budala. Etraflarındaki Draíocht'u hissedemiyorlar mı? Neden sahte bir puta tapıyorlar?"
+    },
+    {
+      "id": "WardenGossipTheBanshee",
+      "topic": "Warden Gossip The Banshee",
+      "en": "If you see her, <i>{run}. Her wail is an omen, and her touch means certain death. She is the most evil of the Nameless, but, fortunately for us, she is quite mindless in her rage. If she were cold and calculating like the King in the Mists, we would all be doomed...",
+      "tr": "Onu görürsen <i>{kaç}. Çığlığı bir alamet, dokunuşu kesin ölüm. Nameless'ın en kötüsü ama şükür ki öfkesinde oldukça akılsız. King in the Mists gibi soğuk ve hesapçı olsaydı hepimiz mahvolurduk..."
+    },
+    {
+      "id": "WardenGossipTheMaji",
+      "topic": "Warden Gossip The Maji",
+      "en": "We are merely the vanguard for the rest of our people, who still reside in the old world, waiting for the Wildwood to be purged of evil. We are the strongest and the brightest, chosen by the Draíocht long ago for this righteous purpose. There are many Maji deeper in this realm, though less than there were. I am the only one that ventures this close to the border 'twixt our realms.",
+      "tr": "Biz sadece diğer halkımızın öncü kuvvetiyiz, onlar hâlâ eski dünyada, Wildwood'un kötülükten arındırılmasını bekliyor. Biz en güçlü ve en parlağız, Draíocht tarafından çok önce bu doğru amaç için seçildik. Bu diyarın derinlerinde pek çok Maji var ama eskisinden az. Diyarlarımız arasındaki sınıra bu kadar yaklaşan tek kişi benim."
+    },
+    {
+      "id": "WardenGossipTheNameless",
+      "topic": "Warden Gossip The Nameless",
+      "en": "I know not what they are, nor do I care. They are shadows that plague the Wildwood with disease, pain, and suffering. They must be destroyed, lest the rot spread. The Maji have fought them back since the very beginning, and we will continue to do so as long as we draw breath.",
+      "tr": "Ne olduklarını bilmiyorum, umurumda da değil. Wildwood'u hastalık, acı ve ıstırapla kasıp kavuran gölgeler. Çürüme yayılmadan yok edilmeleri gerek. Maji, en başından beri onları geri püskürttü ve nefes aldığımız sürece de böyle yapmaya devam edeceğiz."
+    },
+    {
+      "id": "WardenGossipTheAffliction",
+      "topic": "Warden Gossip The Affliction",
+      "en": "The King in the Mists has brought a creeping darkness to this place, making it unsafe for travellers and denizens alike. I cannot save every wanderer, so those who find themselves here are in grave danger. The heart of evil must be ripped out if light is to return to the Wildwood.",
+      "tr": "King in the Mists buraya sinsi bir karanlık getirdi ve yolcular için de sakinler için de güvensiz kıldı. Her gezgini kurtaramam, o yüzden kendini burada bulanlar büyük tehlikede. Wildwood'a ışığın dönmesi için kötülüğün kalbi sökülüp atılmalı."
+    },
+    {
+      "id": "WardenGossipVirtueGems",
+      "topic": "Warden Gossip Virtue Gems",
+      "en": "The Draíocht forbid us from touching 'virtue gems'... though, it is still possible to employ them, if one is willing to blur the lines of right and wrong in the battle against evil. So long as a Maji does not touch a virtue gem, but merely places it in a geomantic socket on their armour, the pain can be endured for the sake of victory. I did see a young man directly touch a gem with his bare hand, once... I will never make that mistake myself.",
+      "tr": "Draíocht, 'virtue gem'lere dokunmamızı yasakladı... ama kötülüğe karşı savaşta doğru ile yanlışın sınırını bulandırmaya razıysan, onları kullanmak yine de mümkün. Bir Maji bir virtue gem'e dokunmayıp sadece zırhındaki jeomantik yuvaya yerleştirdiği sürece, zafer uğruna acıya katlanılabilir. Bir keresinde genç bir adamın çıplak eliyle bir gem'e doğrudan dokunduğunu gördüm... Ben o hatayı asla yapmayacağım."
+    },
+    {
+      "id": "WardenGossipNaming",
+      "topic": "Warden Gossip Naming",
+      "en": "Remember this, if you ever have children: name them. Bless them with that peace. It is the first thing that parents do for their children for a reason. Without a name, they are vulnerable to the changelings, at risk of being snatched away to that realm of shadows, out of jealousy and hate for those beings that are gifted with True Names... a child snatched before their naming is an opportunity for one of the Nameless to escape into being.",
+      "tr": "Hiç çocuğun olursa bunu unutma: onlara isim ver. Onları o huzurla kutsa. Ebeveynlerin çocukları için yaptığı ilk şeyin bir nedeni var. İsimsiz olanlar, Gerçek İsim armağanını alan varlıklara duyulan kıskançlık ve nefretten, gölge diyarına kapılıp götürülme riskiyle, değiştirilmiş çocuklara karşı savunmasızdır... isim verilmeden kapılan bir çocuk, Nameless'tan birinin var olmaya kaçması için bir fırsattır."
+    },
+    {
+      "id": "WardenGossipTime",
+      "topic": "Warden Gossip Time",
+      "en": "I know enough of my people's past to know that Time used to work differently for us. Here in the Wildwood, we do not have your 'days' and 'nights.' We have only the seasons, a cycle that loops back on itself without marching forward. We do age, but here, what is believed and pictured has more sway than any other force. I have never known anyone who died of old age, for it is not possible to properly imagine being dead. We have nothing to fear but injury and illness... which is why the King in the Mist's affliction of disease and darkness has troubled us so. Even if he was not trying to bring through more of his kind, we would be enemies.",
+      "tr": "Halkımın geçmişinden, zamanın bizim için eskiden farklı işlediğini bilecek kadar şey biliyorum. Burada, Wildwood'da sizin 'gün' ve 'gece'niz yok. Sadece mevsimler var, ileri yürümeden kendi üzerine kıvrılan bir döngü. Yaşlanıyoruz ama burada inanılan ve hayal edilen her güçten fazla etkili. Yaşlılıktan ölen birini hiç tanımadım, çünkü ölü olmayı doğru dürüst hayal etmek mümkün değil. Yaralanma ve hastalıktan başka korkacak bir şeyimiz yok... King in the Mists'in hastalık ve karanlık musibetinin bizi bu kadar rahatsız etmesinin sebebi bu. Kendi türünden daha fazlasını getirmeye çalışmasa bile düşman olurduk."
+    },
+    {
+      "id": "WardenGossipTwoSisters",
+      "topic": "Warden Gossip Two Sisters",
+      "en": "Those statues of the two sisters are somewhat misleading. They are not fighting each other. They are merely representations of battle and bravery. The Catha and the Mórrigan were two aspects of the original Goddess. It's an easy mistake to make, now that time has worn away all context.",
+      "tr": "O iki kız kardeşin heykelleri biraz yanıltıcı. Birbirleriyle dövüşmüyorlar. Sadece savaşın ve cesaretin temsilleri. Catha ve Mórrigan, Asıl Tanrıça'nın iki yüzüydü. Zaman bütün bağlamı aşındırdığına göre bu hatayı yapmak kolay."
+    },
+    {
+      "id": "WardenGossipRavenTrickster",
+      "topic": "Warden Gossip Raven Trickster",
+      "en": "The Raven Trickster has few worshippers in the Wildwood. Give them no heed. He was long ago... taken care of.",
+      "tr": "Raven Trickster'ın Wildwood'da pek az tapanı var. Aldırma onlara. O çok önce... halledildi."
+    },
+    {
+      "id": "WardenGossipGoddessShrine",
+      "topic": "Warden Gossip Goddess Shrine",
+      "en": "The original Goddess is still worshiped by our ancestors in the old world. I am not surprised that you found a shrine to her here.",
+      "tr": "Asıl Tanrıça'ya eski dünyadaki atalarımız hâlâ tapıyor. Burada ona ait bir türbe bulmana şaşırmadım."
+    },
+    {
+      "id": "WardenTellsHerName",
+      "topic": "Warden Tells Her Name",
+      "en": "Now that you are a full-fledged Warden of the Maji, I can truly meet you. My people call me Greeneyes. Greeneyes Ryann. I look forward to fighting alongside you.",
+      "tr": "Artık tam teşekküllü bir Maji Warden'ı olduğuna göre seninle gerçekten tanışabilirim. Halkım bana Greeneyes der. Greeneyes Ryann. Seninle yan yana savaşmayı iple çekiyorum."
+    }
+  ]
+}

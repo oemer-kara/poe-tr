@@ -1,0 +1,1476 @@
+{
+  "npc": "Gwennen",
+  "league": "expedition",
+  "dialogues": [
+    {
+      "id": "GamblerCurrencyVeryLowMagicRarityEquipment",
+      "topic": "Gambler Currency Very Low Magic Rarity Equipment",
+      "en": "No risk, no reward.",
+      "tr": "Risk yoksa ödül yok."
+    },
+    {
+      "id": "GamblerCurrencyVeryLowRareRarityEquipment",
+      "topic": "Gambler Currency Very Low Rare Rarity Equipment",
+      "en": "That might be useful?",
+      "tr": "İşe yarayabilir mi bu?"
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentOne",
+      "topic": "Gambler Currency Unique Comment One",
+      "en": "It's not nothing, at least!",
+      "tr": "En azından hiç değil!"
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentTwo",
+      "topic": "Gambler Currency Unique Comment Two",
+      "en": "That's something!",
+      "tr": "Bu bir şey!"
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentThree",
+      "topic": "Gambler Currency Unique Comment Three",
+      "en": "That looks intriguing!",
+      "tr": "Bu ilginç görünüyor!"
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentFour",
+      "topic": "Gambler Currency Unique Comment Four",
+      "en": "You believed, and your belief paid off!",
+      "tr": "İnandın ve inancın karşılığını aldı!"
+    },
+    {
+      "id": "GamblerCurrencyVeryLowDivineUniqueCommentOne",
+      "topic": "Gambler Currency Very Low Divine Unique Comment One",
+      "en": "Wow! I don't know what to make of that at all! But at least you got it cheap!",
+      "tr": "Vay! Buna ne diyeceğimi hiç bilmiyorum! Ama en azından ucuza aldın!"
+    },
+    {
+      "id": "GamblerCurrencyVeryLowHeadhunter",
+      "topic": "Gambler Currency Very Low Headhunter",
+      "en": "Congratulations! You hit the jackpot! I always knew you'd get lucky!",
+      "tr": "Tebrikler! Büyük ikramiyeyi vurdun! Şanslı çıkacağını hep biliyordum!"
+    },
+    {
+      "id": "GamblerCurrencyVeryLowEquipmentSpecialLow",
+      "topic": "Gambler Currency Very Low Equipment Special Low",
+      "en": "Curious... at least you didn't pay much for it.",
+      "tr": "İlginç... en azından fazla ödemedin."
+    },
+    {
+      "id": "GamblerCurrencyVeryLowEquipmentSpecialMid",
+      "topic": "Gambler Currency Very Low Equipment Special Mid",
+      "en": "A decent payoff, I'd say.",
+      "tr": "Bence gayet iyi bir karşılık."
+    },
+    {
+      "id": "GamblerCurrencyVeryLowEquipmentSpecialHigh",
+      "topic": "Gambler Currency Very Low Equipment Special High",
+      "en": "Quite the interesting piece of equipment, that! And it came cheap!",
+      "tr": "İlginç bir ekipman bu! Üstelik ucuza geldi!"
+    },
+    {
+      "id": "GamblerCurrencyLowMagicRarityEquipment",
+      "topic": "Gambler Currency Low Magic Rarity Equipment",
+      "en": "You get what you pay for, I suppose!",
+      "tr": "Ödediğin kadarını alırsın herhalde!"
+    },
+    {
+      "id": "GamblerCurrencyLowRareRarityEquipment",
+      "topic": "Gambler Currency Low Rare Rarity Equipment",
+      "en": "At least it's pretty.",
+      "tr": "En azından güzel."
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentFive",
+      "topic": "Gambler Currency Unique Comment Five",
+      "en": "Hmm. Might be useful in certain situations.",
+      "tr": "Hmm. Bazı durumlarda işe yarayabilir."
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentSix",
+      "topic": "Gambler Currency Unique Comment Six",
+      "en": "A decent prize!",
+      "tr": "Gayet iyi bir ödül!"
+    },
+    {
+      "id": "GamblerCurrencyLowDivineUniqueCommentTwo",
+      "topic": "Gambler Currency Low Divine Unique Comment Two",
+      "en": "Glad you've taken that off my hands. I don't like it.",
+      "tr": "Bunu elimden aldığına sevindim. Hoşlanmıyorum."
+    },
+    {
+      "id": "GamblerCurrencyLowHeadhunter",
+      "topic": "Gambler Currency Low Headhunter",
+      "en": "Amazing! I really should have charged more for that one!",
+      "tr": "Müthiş! Buna gerçekten daha çok para istemeliydim!"
+    },
+    {
+      "id": "GamblerCurrencyLowEquipmentSpecialLow",
+      "topic": "Gambler Currency Low Equipment Special Low",
+      "en": "Low risk, strange equipment. Just another day of gambling.",
+      "tr": "Düşük risk, tuhaf ekipman. Sıradan bir kumar günü."
+    },
+    {
+      "id": "GamblerCurrencyLowEquipmentSpecialMid",
+      "topic": "Gambler Currency Low Equipment Special Mid",
+      "en": "How intriguing! And it didn't cost you much, either.",
+      "tr": "Ne ilginç! Üstelik sana pek pahalıya da gelmedi."
+    },
+    {
+      "id": "GamblerCurrencyLowEquipmentSpecialHigh",
+      "topic": "Gambler Currency Low Equipment Special High",
+      "en": "Now that's a decent payoff!",
+      "tr": "İşte bu gayet iyi bir karşılık!"
+    },
+    {
+      "id": "GamblerCurrencyMediumMagicRarityEquipment",
+      "topic": "Gambler Currency Medium Magic Rarity Equipment",
+      "en": "Better luck next time.",
+      "tr": "Bir dahaki sefere şansın açılır."
+    },
+    {
+      "id": "GamblerCurrencyMediumRareRarityEquipment",
+      "topic": "Gambler Currency Medium Rare Rarity Equipment",
+      "en": "You never know with that kind of equipment. Maybe somebody will trade you for it.",
+      "tr": "Böyle ekipmanlarla bilemezsin. Belki biri onu senle takas eder."
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentSeven",
+      "topic": "Gambler Currency Unique Comment Seven",
+      "en": "I'm not sensing excitement from you on this one.",
+      "tr": "Bu sefer senden bir heyecan sezmiyorum."
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentEight",
+      "topic": "Gambler Currency Unique Comment Eight",
+      "en": "That looks very nice.",
+      "tr": "Bu çok güzel görünüyor."
+    },
+    {
+      "id": "GamblerCurrencyMediumDivineUniqueCommentThree",
+      "topic": "Gambler Currency Medium Divine Unique Comment Three",
+      "en": "Artefacts related to these 'gods' of yours make me wary...",
+      "tr": "Şu 'tanrılar'ınla ilgili eserler beni tedirgin ediyor..."
+    },
+    {
+      "id": "GamblerCurrencyMediumHeadhunter",
+      "topic": "Gambler Currency Medium Headhunter",
+      "en": "Yes! You did it! Luck favours you this day!",
+      "tr": "Evet! Başardın! Bugün şans senden yana!"
+    },
+    {
+      "id": "GamblerCurrencyMediumEquipmentSpecialLow",
+      "topic": "Gambler Currency Medium Equipment Special Low",
+      "en": "Wraeclast has such strange equipment...",
+      "tr": "Wraeclast'in ekipmanları ne kadar tuhaf..."
+    },
+    {
+      "id": "GamblerCurrencyMediumEquipmentSpecialMid",
+      "topic": "Gambler Currency Medium Equipment Special Mid",
+      "en": "Looks like your belief in luck paid off.",
+      "tr": "Şansa inancın karşılığını almış gibi."
+    },
+    {
+      "id": "GamblerCurrencyMediumEquipmentSpecialHigh",
+      "topic": "Gambler Currency Medium Equipment Special High",
+      "en": "You're getting good at gambling!",
+      "tr": "Kumarda iyileşiyorsun!"
+    },
+    {
+      "id": "GamblerCurrencyHighMagicRarityEquipment",
+      "topic": "Gambler Currency High Magic Rarity Equipment",
+      "en": "Ouch.",
+      "tr": "Ay."
+    },
+    {
+      "id": "GamblerCurrencyHighRareRarityEquipment",
+      "topic": "Gambler Currency High Rare Rarity Equipment",
+      "en": "You really must believe harder.",
+      "tr": "Gerçekten daha çok inanmalısın."
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentNine",
+      "topic": "Gambler Currency Unique Comment Nine",
+      "en": "...neat.",
+      "tr": "...şahane."
+    },
+    {
+      "id": "GamblerCurrencyUniqueCommentTen",
+      "topic": "Gambler Currency Unique Comment Ten",
+      "en": "Hmm. Expensive risk you took, but this might be... something?",
+      "tr": "Pahalı bir risk aldın ama bu... bir şey olabilir mi?"
+    },
+    {
+      "id": "GamblerCurrencyHighDivineUniqueCommentFour",
+      "topic": "Gambler Currency High Divine Unique Comment Four",
+      "en": "Are you sure this 'divine' gear is worth what you paid for it?",
+      "tr": "Bu 'ilahi' teçhizatın ödediğin paraya değdiğinden emin misin?"
+    },
+    {
+      "id": "GamblerCurrencyHighHeadhunter",
+      "topic": "Gambler Currency High Headhunter",
+      "en": "That seems rather useful, to put it mildly!",
+      "tr": "Bu epey işe yarar görünüyor, en hafif tabirle!"
+    },
+    {
+      "id": "GamblerCurrencyHighEquipmentSpecialLow",
+      "topic": "Gambler Currency High Equipment Special Low",
+      "en": "Strange equipment at high prices. That's the beauty of gambling.",
+      "tr": "Yüksek fiyatla tuhaf ekipman. Kumarın güzelliği bu."
+    },
+    {
+      "id": "GamblerCurrencyHighEquipmentSpecialMid",
+      "topic": "Gambler Currency High Equipment Special Mid",
+      "en": "Not bad for the risk you took.",
+      "tr": "Aldığın risk için fena değil."
+    },
+    {
+      "id": "GamblerCurrencyHighEquipmentSpecialHigh",
+      "topic": "Gambler Currency High Equipment Special High",
+      "en": "High risk, high reward!",
+      "tr": "Yüksek risk, yüksek ödül!"
+    },
+    {
+      "id": "GamblerCurrencyVeryHighHeadhunter",
+      "topic": "Gambler Currency Very High Headhunter",
+      "en": "Did you just squeal with joy?",
+      "tr": "Sevinçten çığlık mı attın az önce?"
+    },
+    {
+      "id": "GamblerCurrencyVeryHighRareLeatherBeltWithLife",
+      "topic": "Gambler Currency Very High Rare Leather Belt With Life",
+      "en": "You didn't believe hard enough. Better luck next time.",
+      "tr": "Yeterince inanmadın. Bir dahaki sefere şansın açılır."
+    },
+    {
+      "id": "GwennenTutorialShout",
+      "topic": "Gwennen Tutorial Shout",
+      "en": "You there! Local! Come here!",
+      "tr": "Sen! Yerli! Gel buraya!"
+    },
+    {
+      "id": "GwennenTutorialIntro",
+      "topic": "Gwennen Tutorial Intro",
+      "en": "I bet a yokel like yourself would be eager to see some explosions. Nevermind why we're blowing things up just yet. We'll get to that.\r\n\r\nI've gone ahead and marked the locations of likely treasures and dangers. Consider me magnanimous. You can choose what we uncover, since I'm eager to see what kind of luck you possess. I'll wait back here. As far back as possible.\r\n\r\nLay out a chain of devices. We'll make a mighty fine display.",
+      "tr": "Senin gibi bir köylünün birkaç patlamayı görmeye can atacağına bahse girerim. Neden bir şeyleri havaya uçurduğumuzu şimdilik boş ver. Ona geleceğiz.\r\n\r\nMuhtemel hazineleri ve tehlikeleri işaretlemeye zahmet ettim. Beni cömert say. Neyi açığa çıkaracağımızı sen seçebilirsin, çünkü nasıl bir şansın olduğunu görmeye can atıyorum. Ben burada, geride bekleyeceğim. Olabildiğince geride.\r\n\r\nBir cihaz zinciri diz. Muhteşem bir gösteri yapacağız."
+    },
+    {
+      "id": "GwennenTutorialTalkAfter",
+      "topic": "Gwennen Tutorial Talk After",
+      "en": "Hah, yes, I could have been more up front about the danger... but you see, people don't take the job when I mention that the upturned ground is full of deadly creatures. It's a mighty awful land you've got here, local. A wonder anyone survives at all. Though that does speak to why I'm here in the first place... but you'll have to ask Dannig about that, if you find him.\r\n\r\nBy the way, if you enjoy a bit of risk, I've got a few things I've unearthed that might be of interest to you...",
+      "tr": "Hah, evet, tehlike konusunda daha açık olabilirdim... ama görüyorsun, devrilen toprağın ölümcül yaratıklarla dolu olduğunu söylediğimde insanlar işi kabul etmiyor. Buradaki diyarın epey berbat, yerli. Hayatta kalan olması bile bir mucize. Gerçi bu, ilk başta neden burada olduğumu da açıklıyor... ama onu Dannig'e sormalısın, onu bulursan.\r\n\r\nBu arada biraz risk seviyorsan, ilgini çekebilecek birkaç şey çıkardım..."
+    },
+    {
+      "id": "GwennenTutorialTwoIntro",
+      "topic": "Gwennen Tutorial Two Intro",
+      "en": "Remnants of ancient civilisations abound on this continent. Apparently, some of the remnants still hold mysterious influences. It's a bit of a risk to destroy one and release its energies, but the reward could be worth it.\r\n\r\nEverything unearthed after a remnant is destroyed comes up a little different. Why don't you place an explosive device near that one over there? Let's see what happens.",
+      "tr": "Bu kıtada kadim medeniyetlerin kalıntıları bolca var. Görünüşe göre bazı kalıntılar hâlâ gizemli etkiler taşıyor. Birini yok edip enerjilerini serbest bırakmak biraz riskli ama ödül buna değebilir.\r\n\r\nBir kalıntı yok edildikten sonra çıkarılan her şey biraz farklı çıkıyor. Şuradakinin yakınına bir patlayıcı koysana? Bakalım ne olacak."
+    },
+    {
+      "id": "GwennenIntroWitch",
+      "topic": "Gwennen Intro Witch",
+      "en": "Now that we've a chance to talk without explosives and monsters around us... I'm Gwennen. Luck is my game. But it's no game. It's deadly serious. You have to believe you're going to win, or you won't. That's the nature of this life, understand? It is what you make of it. So when you gamble with me, know that it's your fault if you lose. You just didn't believe hard enough.",
+      "tr": "Artık etrafımızda patlayıcılar ve canavarlar yokken konuşma fırsatımız olduğuna göre... Ben Gwennen. Şans benim oyunum. Ama bu bir oyun değil. Ölümüne ciddi. Kazanacağına inanmak zorundasın, yoksa kazanamazsın. Bu hayatın doğası bu, anladın mı? Ondan ne yaparsan o olur. Yani benimle kumar oynarken kaybedersen suç senin. Yeterince sıkı inanmadın."
+    },
+    {
+      "id": "GwennenIntroScion",
+      "topic": "Gwennen Intro Scion",
+      "en": "Now that we've a chance to talk without explosives and monsters around us... I'm Gwennen. Luck is my game. But it's no game. It's deadly serious. You have to believe you're going to win, or you won't. That's the nature of this life, understand? It is what you make of it. So when you gamble with me, know that it's your fault if you lose. You just didn't believe hard enough.",
+      "tr": "Artık etrafımızda patlayıcılar ve canavarlar yokken konuşma fırsatımız olduğuna göre... Ben Gwennen. Şans benim oyunum. Ama bu bir oyun değil. Ölümüne ciddi. Kazanacağına inanmak zorundasın, yoksa kazanamazsın. Bu hayatın doğası bu, anladın mı? Ondan ne yaparsan o olur. Yani benimle kumar oynarken kaybedersen suç senin. Yeterince sıkı inanmadın."
+    },
+    {
+      "id": "GwennenIntroRanger",
+      "topic": "Gwennen Intro Ranger",
+      "en": "You're a woman of ironclad determination. I can tell. I'm Gwennen. I've got something I fervently believe in as well, but my religion is luck. I've run headlong into danger because it was what <i>{I} wanted to do, any orders be damned, and I bet it's the same for you. When your actions and beliefs align, you can do anything. Even win at gambling. Which I bet you'll do. Care to try your luck?",
+      "tr": "Sağlam bir azmin olan bir kadınsın. Anlayabiliyorum. Ben Gwennen. Benim de ateşle inandığım bir şey var ama dinim şans. Emir ne olursa olsun, <i>{ben} istediğim için kendimi tehlikeye attım ve eminim sen de öylesin. Eylemlerin ve inançların aynı hizada olduğunda her şeyi yapabilirsin. Kumar kazanmak dahil. Ki kazanacağına bahse girerim. Şansını denemek ister misin?"
+    },
+    {
+      "id": "GwennenIntroDuelist",
+      "topic": "Gwennen Intro Duelist",
+      "en": "Now that we've a chance to talk without explosives and monsters around us... I'm Gwennen. Luck is my game. But it's no game. It's deadly serious. You have to believe you're going to win, or you won't. That's the nature of this life, understand? It is what you make of it. So when you gamble with me, know that it's your fault if you lose. You just didn't believe hard enough.",
+      "tr": "Artık etrafımızda patlayıcılar ve canavarlar yokken konuşma fırsatımız olduğuna göre... Ben Gwennen. Şans benim oyunum. Ama bu bir oyun değil. Ölümüne ciddi. Kazanacağına inanmak zorundasın, yoksa kazanamazsın. Bu hayatın doğası bu, anladın mı? Ondan ne yaparsan o olur. Yani benimle kumar oynarken kaybedersen suç senin. Yeterince sıkı inanmadın."
+    },
+    {
+      "id": "GwennenIntroShadow",
+      "topic": "Gwennen Intro Shadow",
+      "en": "Now that we've a chance to talk without explosives and monsters around us... I'm Gwennen. Luck is my game. But it's no game. It's deadly serious. You have to believe you're going to win, or you won't. That's the nature of this life, understand? It is what you make of it. So when you gamble with me, know that it's your fault if you lose. You just didn't believe hard enough.",
+      "tr": "Artık etrafımızda patlayıcılar ve canavarlar yokken konuşma fırsatımız olduğuna göre... Ben Gwennen. Şans benim oyunum. Ama bu bir oyun değil. Ölümüne ciddi. Kazanacağına inanmak zorundasın, yoksa kazanamazsın. Bu hayatın doğası bu, anladın mı? Ondan ne yaparsan o olur. Yani benimle kumar oynarken kaybedersen suç senin. Yeterince sıkı inanmadın."
+    },
+    {
+      "id": "GwennenIntroTemplar",
+      "topic": "Gwennen Intro Templar",
+      "en": "I can recognise a man of faith on any continent. I'm Gwennen. I'm dedicated to a cause, like you, but my religion is luck. I've gotten through deadly situations I had no right surviving simply because I <i>{knew} I would. I assume it's the same for you and your prayers. This life is what we make of it. I bet I'm going to lose on our transactions, since you're going to pray while you gamble. I don't consider it cheating. I consider it admirable. We'll get on just fine.",
+      "tr": "İnançlı bir adamı her kıtada tanırım. Ben Gwennen. Senin gibi bir davaya adanmışım ama benim dinim şans. Hayatta kalmaya hakkım olmayan ölümcül durumlardan sırf hayatta kalacağımı <i>{bildiğim} için çıktım. Senin ve dualarının için de aynı olduğunu varsayıyorum. Bu hayat, ondan ne yaparsak o. Bahse girerim bizim alışverişimizi kaybedeceğim, çünkü sen kumar oynarken dua edeceksin. Bunu hile saymıyorum. Takdire şayan buluyorum. Gayet iyi anlaşacağız."
+    },
+    {
+      "id": "GwennenIntroMarauder",
+      "topic": "Gwennen Intro Marauder",
+      "en": "Now that we've a chance to talk without explosives and monsters around us... I'm Gwennen. Luck is my game. But it's no game. It's deadly serious. You have to believe you're going to win, or you won't. That's the nature of this life, understand? It is what you make of it. So when you gamble with me, know that it's your fault if you lose. You just didn't believe hard enough.",
+      "tr": "Artık etrafımızda patlayıcılar ve canavarlar yokken konuşma fırsatımız olduğuna göre... Ben Gwennen. Şans benim oyunum. Ama bu bir oyun değil. Ölümüne ciddi. Kazanacağına inanmak zorundasın, yoksa kazanamazsın. Bu hayatın doğası bu, anladın mı? Ondan ne yaparsan o olur. Yani benimle kumar oynarken kaybedersen suç senin. Yeterince sıkı inanmadın."
+    },
+    {
+      "id": "GwennenRerollInventoryRandom",
+      "topic": "Gwennen Reroll Inventory Random",
+      "en": "I've got a few more.",
+      "tr": "Birkaç tane daha var."
+    },
+    {
+      "id": "GwennenRerollInventory2",
+      "topic": "Gwennen Reroll Inventory 2",
+      "en": "I've got a few more.",
+      "tr": "Birkaç tane daha var."
+    },
+    {
+      "id": "GwennenRerollInventory3",
+      "topic": "Gwennen Reroll Inventory 3",
+      "en": "I've got a few more.",
+      "tr": "Birkaç tane daha var."
+    },
+    {
+      "id": "GwennenRerollInventory4",
+      "topic": "Gwennen Reroll Inventory 4",
+      "en": "Maybe I'll just shuffle these around and tell you they're different.",
+      "tr": "Belki bunları karıştırıp farklı olduklarını söylerim."
+    },
+    {
+      "id": "GwennenRerollInventory5",
+      "topic": "Gwennen Reroll Inventory 5",
+      "en": "Maybe I'll just shuffle these around and tell you they're different.",
+      "tr": "Belki bunları karıştırıp farklı olduklarını söylerim."
+    },
+    {
+      "id": "GwennenRerollInventory6",
+      "topic": "Gwennen Reroll Inventory 6",
+      "en": "Maybe I'll just shuffle these around and tell you they're different.",
+      "tr": "Belki bunları karıştırıp farklı olduklarını söylerim."
+    },
+    {
+      "id": "GwennenRerollInventory7",
+      "topic": "Gwennen Reroll Inventory 7",
+      "en": "What else do I have? Hmm...",
+      "tr": "Başka neyim var? Hmm..."
+    },
+    {
+      "id": "GwennenRerollInventory8",
+      "topic": "Gwennen Reroll Inventory 8",
+      "en": "What else do I have? Hmm...",
+      "tr": "Başka neyim var? Hmm..."
+    },
+    {
+      "id": "GwennenRerollInventory9",
+      "topic": "Gwennen Reroll Inventory 9",
+      "en": "What else do I have? Hmm...",
+      "tr": "Başka neyim var? Hmm..."
+    },
+    {
+      "id": "GwennenRerollInventory10",
+      "topic": "Gwennen Reroll Inventory 10",
+      "en": "How about these?",
+      "tr": "Bunlara ne dersin?"
+    },
+    {
+      "id": "GwennenRerollInventory11",
+      "topic": "Gwennen Reroll Inventory 11",
+      "en": "How about these?",
+      "tr": "Bunlara ne dersin?"
+    },
+    {
+      "id": "GwennenRerollInventory12",
+      "topic": "Gwennen Reroll Inventory 12",
+      "en": "How about these?",
+      "tr": "Bunlara ne dersin?"
+    },
+    {
+      "id": "GwennenRerollInventory13",
+      "topic": "Gwennen Reroll Inventory 13",
+      "en": "How about these?",
+      "tr": "Bunlara ne dersin?"
+    },
+    {
+      "id": "GwennenRerollInventory14",
+      "topic": "Gwennen Reroll Inventory 14",
+      "en": "Here's some new ones.",
+      "tr": "İşte yeni birkaç tane."
+    },
+    {
+      "id": "GwennenRerollInventory15",
+      "topic": "Gwennen Reroll Inventory 15",
+      "en": "Here's some new ones.",
+      "tr": "İşte yeni birkaç tane."
+    },
+    {
+      "id": "GwennenRerollInventory16",
+      "topic": "Gwennen Reroll Inventory 16",
+      "en": "Here's some new ones.",
+      "tr": "İşte yeni birkaç tane."
+    },
+    {
+      "id": "GwennenRerollInventory17",
+      "topic": "Gwennen Reroll Inventory 17",
+      "en": "Looking for something in particular?",
+      "tr": "Özellikle bir şey mi arıyorsun?"
+    },
+    {
+      "id": "GwennenRerollInventory18",
+      "topic": "Gwennen Reroll Inventory 18",
+      "en": "Looking for something in particular?",
+      "tr": "Özellikle bir şey mi arıyorsun?"
+    },
+    {
+      "id": "GwennenRerollInventory19",
+      "topic": "Gwennen Reroll Inventory 19",
+      "en": "Looking for something in particular?",
+      "tr": "Özellikle bir şey mi arıyorsun?"
+    },
+    {
+      "id": "GwennenRerollInventory20",
+      "topic": "Gwennen Reroll Inventory 20",
+      "en": "Looking for something in particular?",
+      "tr": "Özellikle bir şey mi arıyorsun?"
+    },
+    {
+      "id": "GwennenRerollInventory21",
+      "topic": "Gwennen Reroll Inventory 21",
+      "en": "Here's another pack-full.",
+      "tr": "İşte bir paket dolusu daha."
+    },
+    {
+      "id": "GwennenRerollInventory22",
+      "topic": "Gwennen Reroll Inventory 22",
+      "en": "Here's another pack-full.",
+      "tr": "İşte bir paket dolusu daha."
+    },
+    {
+      "id": "GwennenRerollInventory23",
+      "topic": "Gwennen Reroll Inventory 23",
+      "en": "Here's another pack-full.",
+      "tr": "İşte bir paket dolusu daha."
+    },
+    {
+      "id": "GwennenRerollInventory24",
+      "topic": "Gwennen Reroll Inventory 24",
+      "en": "Here's another pack-full.",
+      "tr": "İşte bir paket dolusu daha."
+    },
+    {
+      "id": "GwennenRerollInventory25",
+      "topic": "Gwennen Reroll Inventory 25",
+      "en": "I've always got more!",
+      "tr": "Hep daha fazlası var!"
+    },
+    {
+      "id": "GwennenRerollInventory26",
+      "topic": "Gwennen Reroll Inventory 26",
+      "en": "I've always got more!",
+      "tr": "Hep daha fazlası var!"
+    },
+    {
+      "id": "GwennenRerollInventory27",
+      "topic": "Gwennen Reroll Inventory 27",
+      "en": "I've always got more!",
+      "tr": "Hep daha fazlası var!"
+    },
+    {
+      "id": "GwennenRerollInventory28",
+      "topic": "Gwennen Reroll Inventory 28",
+      "en": "I've always got more!",
+      "tr": "Hep daha fazlası var!"
+    },
+    {
+      "id": "GwennenApproachShoutRandom",
+      "topic": "Gwennen Approach Shout Random",
+      "en": "Hello again, local!",
+      "tr": "Yine merhaba, yerli!"
+    },
+    {
+      "id": "GwennenApproachShout2",
+      "topic": "Gwennen Approach Shout 2",
+      "en": "Hello again, local!",
+      "tr": "Yine merhaba, yerli!"
+    },
+    {
+      "id": "GwennenApproachShout3",
+      "topic": "Gwennen Approach Shout 3",
+      "en": "Hello again, local!",
+      "tr": "Yine merhaba, yerli!"
+    },
+    {
+      "id": "GwennenApproachShout4",
+      "topic": "Gwennen Approach Shout 4",
+      "en": "It's my lucky day!",
+      "tr": "Bugün şanslı günüm!"
+    },
+    {
+      "id": "GwennenApproachShout5",
+      "topic": "Gwennen Approach Shout 5",
+      "en": "It's my lucky day!",
+      "tr": "Bugün şanslı günüm!"
+    },
+    {
+      "id": "GwennenApproachShout6",
+      "topic": "Gwennen Approach Shout 6",
+      "en": "It's my lucky day!",
+      "tr": "Bugün şanslı günüm!"
+    },
+    {
+      "id": "GwennenApproachShout7",
+      "topic": "Gwennen Approach Shout 7",
+      "en": "Finally! Come on!",
+      "tr": "Sonunda! Hadi ama!"
+    },
+    {
+      "id": "GwennenApproachShout8",
+      "topic": "Gwennen Approach Shout 8",
+      "en": "Finally! Come on!",
+      "tr": "Sonunda! Hadi ama!"
+    },
+    {
+      "id": "GwennenApproachShout9",
+      "topic": "Gwennen Approach Shout 9",
+      "en": "Finally! Come on!",
+      "tr": "Sonunda! Hadi ama!"
+    },
+    {
+      "id": "GwennenGossipTujen",
+      "topic": "Gwennen Gossip Tujen",
+      "en": "We've campaigned together for many years. It's taken a great toll on him, but he soldiers on. I don't know how he remains so cheery, honestly. If he loses another limb, he'll be more metal than man...",
+      "tr": "Yıllardır birlikte sefer yapıyoruz. Ona ağır bir bedel ödetti ama savaşmaya devam ediyor. Gerçekten nasıl bu kadar neşeli kaldığını bilmiyorum. Bir uzvunu daha kaybederse adamdan çok metal olacak..."
+    },
+    {
+      "id": "GwennenGossipRog",
+      "topic": "Gwennen Gossip Rog",
+      "en": "He's a sweetheart. Have you seen the figurines he carves? The four of us use them to play this delightfully strange game he came up with. I love it because there are so many dice rolls, and, well, you know me.",
+      "tr": "Tatlı biri. Oyduğu figürleri gördün mü? Dördümüz onlarla onun icat ettiği bu keyifli tuhaf oyunu oynuyoruz. Çok zar atıldığı için seviyorum, ve şey, beni tanırsın."
+    },
+    {
+      "id": "GwennenGossipDannig",
+      "topic": "Gwennen Gossip Dannig",
+      "en": "Our intrepid leader believes in a world better than the one that truly is. He doesn't see you and me, exile. He sees heroes. He sees grandiose myths and world-changing bravery. Don't dispel those notions. I want to live in the world he sees, even if I know it isn't real.",
+      "tr": "Yılmaz liderimiz gerçekte olandan daha iyi bir dünyaya inanıyor. Seni ve beni görmüyor, sürgün. Kahramanlar görüyor. İhtişamlı mitler ve dünyayı değiştiren cesaret görüyor. O fikirleri dağıtma. Onun gördüğü dünyada yaşamak istiyorum, gerçek olmadığını bilsem bile."
+    },
+    {
+      "id": "GwennenGossipLuckOne",
+      "topic": "Gwennen Gossip Luck One",
+      "en": "During the failed rebellion, I once called out with all my heart. An arrow was arcing through the air. My arm was pinned, and I knew I couldn't get out of the way in time. I was a dead woman. But Luck answered my earnest request. Another arrow, also on a murderous path, hit the first <i>{in midair}, and both were diverted, landing on either side of me instead! That was the first time I knew that Chance itself was a real force in this world.",
+      "tr": "Başarısız isyan sırasında bir keresinde bütün kalbimle haykırdım. Havada bir ok kavis çiziyordu. Kolum sıkışmıştı ve zamanında kaçamayacağımı biliyordum. Ölü kadındım. Ama Şans samimi isteğime cevap verdi. Başka bir ok, o da ölümcül bir yolda, ilkine <i>{havada} çarptı ve ikisi de yön değiştirip iki yanıma düştü! Şansın bu dünyada gerçek bir güç olduğunu ilk o zaman anladım."
+    },
+    {
+      "id": "GwennenGossipFailedRebellion",
+      "topic": "Gwennen Gossip Failed Rebellion",
+      "en": "I didn't say that. You must have misheard.",
+      "tr": "Bunu ben demedim. Yanlış duymuş olmalısın."
+    },
+    {
+      "id": "GwennenGossipLuckTwo",
+      "topic": "Gwennen Gossip Luck Two",
+      "en": "During... an unspecified war... I once called out with all my heart. An arrow was arcing through the air. My arm was pinned, and I knew I couldn't get out of the way in time. I was a dead woman. But Luck answered my earnest request. Another arrow, also on a murderous path, hit the first <i>{in midair}, and both were diverted, landing on either side of me instead! That was the first time I knew that Chance itself was a real force in this world.",
+      "tr": "Belirtilmemiş bir... savaş sırasında bir keresinde bütün kalbimle haykırdım. Havada bir ok kavis çiziyordu. Kolum sıkışmıştı ve zamanında kaçamayacağımı biliyordum. Ölü kadındım. Ama Şans samimi isteğime cevap verdi. Başka bir ok, o da ölümcül bir yolda, ilkine <i>{havada} çarptı ve ikisi de yön değiştirip iki yanıma düştü! Şansın bu dünyada gerçek bir güç olduğunu ilk o zaman anladım."
+    },
+    {
+      "id": "GwennenGossipTheKing",
+      "topic": "Gwennen Gossip The King",
+      "en": "You're pushing your luck with questions like that, exile. Don't waste it. You'll need every scrap of fortune you can get when the time comes.",
+      "tr": "Böyle sorularla şansını zorluyorsun, sürgün. Harcama onu. Zamanı geldiğinde bulabileceğin her şans kırıntısına ihtiyacın olacak."
+    },
+    {
+      "id": "GwennenGossipGods",
+      "topic": "Gwennen Gossip Gods",
+      "en": "Never heard of 'gods,' but I know I wouldn't put my faith in them even if they came to my doorstep with an army. I've already solidified my beliefs where they belong.",
+      "tr": "'Tanrı'lar diye bir şey hiç duymadım ama kapıma bir orduyla gelseler de inancımı onlara bağlamazdım. İnançlarımı zaten doğru yerde sağlamlaştırdım."
+    },
+    {
+      "id": "GwennenGossipDruidsOfTheBrokenCircle",
+      "topic": "Gwennen Gossip Druids Of The Broken Circle",
+      "en": "I am honour-bound to discover the fate of Medved and the Druids of the Broken Circle. They believed they could see into the future by peering into the past. Hypothetically, that's a power I'd very much like to have, for reasons of chance and profit... but I'm not sure I want it to be true. If Medved and his nature-mystics were right and Time truly is a circle, aren't we all doomed to repeat our lives over and over for eternity? If that is the truth, then there is no luck. No chance, no human will. All life is just a stageplay repeating over and over. I don't think I like that notion.",
+      "tr": "Medved ve Broken Circle Druid'lerinin kaderini keşfetmeye şerefimle bağlıyım. Geçmişe bakarak geleceği görebildiklerine inanıyorlardı. Teorik olarak, şans ve kâr sebebiyle çok istediğim bir güç bu... ama doğru olmasını isteyip istemediğimden emin değilim. Medved ve doğa mistikleri haklıysa ve Zaman gerçekten bir daireyse, hepimiz sonsuza dek hayatlarımızı tekrar tekrar yaşamaya mahkûm değil miyiz? Gerçek buysa şans diye bir şey yok. Rastlantı yok, insan iradesi yok. Bütün hayat tekrar tekrar oynanan bir oyun. Bu düşünceden pek hoşlanmıyorum."
+    },
+    {
+      "id": "GwennenGossipMedved",
+      "topic": "Gwennen Gossip Medved",
+      "en": "His final fate was unknown, but I do know he cast off his peaceful ways and trained with two powerful axes after he arrived here. We're not fools. We see that the dead rise here on Wraeclast. If Medved is still out there, he'll be extremely dangerous. Conserve your luck, and use it against him if you find him.",
+      "tr": "Son kaderi bilinmiyordu ama buraya geldikten sonra barışçıl yollarını bırakıp iki güçlü baltayla eğitim aldığını biliyorum. Biz budala değiliz. Burada, Wraeclast'te ölülerin kalktığını görüyoruz. Medved hâlâ oradaysa son derece tehlikeli olacak. Şansını sakla ve bulursan ona karşı kullan."
+    },
+    {
+      "id": "GwennenGossipMedvedStoryFound",
+      "topic": "Gwennen Gossip Medved Story Found",
+      "en": "So the Druids lost the ability to see into the past after Olroth began using Wraeclast's forbidden gems... how strange... and Medved headed off into the dark of night to challenge the leader of the creatures to a one-on-one battle, no doubt. Honourable, but foolish. There's more to this story, exile. I hope you can find it.",
+      "tr": "Demek Olroth, Wraeclast'in yasak taşlarını kullanmaya başladıktan sonra Druid'ler geçmişi görme yeteneğini kaybetti... ne garip... ve Medved, kuşkusuz yaratıkların liderine birebir dövüşte meydan okumak için gecenin karanlığına yöneldi. Şerefli ama aptalca. Bu hikâyede daha fazlası var, sürgün. Umarım bulabilirsin."
+    },
+    {
+      "id": "GwennenGossipMedvedDefeatedStoryNotComplete",
+      "topic": "Gwennen Gossip Medved Defeated Story Not Complete",
+      "en": "You have put Medved to rest after all this time. Thank you. I am descended from Annest, the daughter that he sent away before the end, so I could never leave here without ensuring my ancestor's peace. That is one more step toward freedom.",
+      "tr": "Bunca zaman sonra Medved'i dinlendirdin. Teşekkürler. Ben, sonundan önce uzağa gönderdiği kızı Annest'in soyundanım, bu yüzden atamın huzurunu sağlamadan buradan ayrılamazdım. Bu özgürlüğe bir adım daha."
+    },
+    {
+      "id": "GwennenGossipMedvedDefeatedStoryComplete",
+      "topic": "Gwennen Gossip Medved Defeated Story Complete",
+      "en": "The tale is now complete. Medved was a noble and well-intentioned hero, but the darkness of Wraeclast corrupted him and turned him toward madness. Now that he has been put to rest, I am free. Once we find the Triskelion Flame, I can return home.\r\n\r\nI must thank you for this. I am descended from Annest, the daughter that Medved sent away before the end, so his actions mark the honour of my lineage. When we return home, I will end the tale at his journey into the night to challenge evil's unseen leader. The Kalguur will know that he died in combat trying to save his people. The rest does not need to be told.",
+      "tr": "Hikâye şimdi tamam. Medved asil ve iyi niyetli bir kahramandı ama Wraeclast'in karanlığı onu yozlaştırıp delilik yoluna sürdü. Şimdi dinlendiğine göre özgürüm. Triskelion Flame'i bulduğumuzda eve dönebilirim.\r\n\r\nBunun için sana teşekkür etmeliyim. Ben, Medved'in sondan önce uzağa gönderdiği kızı Annest'in soyundanım, bu yüzden onun eylemleri soyumun onurunu belirler. Eve döndüğümüzde hikâyeyi, kötülüğün görünmez liderine meydan okumak için geceye çıkışıyla bitireceğim. Kalguur onun halkını kurtarmaya çalışırken savaşta öldüğünü bilecek. Gerisinin anlatılmasına gerek yok."
+    },
+    {
+      "id": "GwennenSettlersIdleConvo_Random",
+      "topic": "Gwennen Settlers Idle Convo_Random",
+      "en": "What could he possibly want with Wraeclast?",
+      "tr": "Wraeclast'ten ne isteyebilir ki?"
+    },
+    {
+      "id": "GwennenSettlersIdleConvo_2",
+      "topic": "Gwennen Settlers Idle Convo_2",
+      "en": "What could he possibly want with Wraeclast?",
+      "tr": "Wraeclast'ten ne isteyebilir ki?"
+    },
+    {
+      "id": "GwennenSettlersIdleConvo_3",
+      "topic": "Gwennen Settlers Idle Convo_3",
+      "en": "What could he possibly want with Wraeclast?",
+      "tr": "Wraeclast'ten ne isteyebilir ki?"
+    },
+    {
+      "id": "GwennenSettlersIdleConvo_4",
+      "topic": "Gwennen Settlers Idle Convo_4",
+      "en": "Whatever he's after, we have to stop him...",
+      "tr": "Peşinde olduğu şey her ne ise, onu durdurmalıyız..."
+    },
+    {
+      "id": "GwennenSettlersIdleConvo_5",
+      "topic": "Gwennen Settlers Idle Convo_5",
+      "en": "Whatever he's after, we have to stop him...",
+      "tr": "Peşinde olduğu şey her ne ise, onu durdurmalıyız..."
+    },
+    {
+      "id": "GwennenSettlersConvoWithIslaOne",
+      "topic": "Gwennen Settlers Convo With Isla One",
+      "en": "All your inventions need, Isla, is a little luck.",
+      "tr": "Bütün icatlarının ihtiyacı olan, Isla, biraz şans."
+    },
+    {
+      "id": "GwennenSettlersConvoWithIslaTwo",
+      "topic": "Gwennen Settlers Convo With Isla Two",
+      "en": "The greatest outcomes stem from the smallest moments.",
+      "tr": "En büyük sonuçlar en küçük anlardan doğar."
+    },
+    {
+      "id": "GwennenSettlersOnKingsmarchEarly",
+      "topic": "Gwennen Settlers On Kingsmarch Early",
+      "en": "I'm all for the <i>{idea} of Kingsmarch. I just don't like... the name. For now, I'll support it from afar. ",
+      "tr": "Kingsmarch <i>{fikrine} sonuna dek varım. Sadece... adını sevmiyorum. Şimdilik uzaktan destekleyeceğim."
+    },
+    {
+      "id": "GwennenSettlersOnKingsmarchLater",
+      "topic": "Gwennen Settlers On Kingsmarch Later",
+      "en": "You've built quite the town. I've visited, now and again. I try to keep out of the public eye.",
+      "tr": "Epey bir kasaba kurmuşsun. Arada bir uğradım. Halkın gözünden uzak durmaya çalışıyorum."
+    },
+    {
+      "id": "GwennenSettlersOnJohan",
+      "topic": "Gwennen Settlers On Johan",
+      "en": "Johan's here?! On Wraeclast?! Then the game is afoot once more...",
+      "tr": "Johan burada mı?! Wraeclast'te mi?! O zaman oyun yeniden başladı..."
+    },
+    {
+      "id": "GwennenSettlersOnMiddengard",
+      "topic": "Gwennen Settlers On Middengard",
+      "en": "It's a beautiful continent. A harsh, beautiful continent. Mountainous... well, volcanic. The most verdant valleys and sparkling waterfalls you'll ever see. It's the people... the people are amazing, for the most part. Heroes. Scholars. Determined. Not in the grand sense you might hear in songs. Real people, doing their best. We tried. We really did...",
+      "tr": "Güzel bir kıta. Sert, güzel bir kıta. Dağlık... şey, volkanik. Göreceğin en yemyeşil vadiler ve en pırıl pırıl şelaleler. İnsanlar... insanlar harika, çoğunlukla. Kahramanlar. Âlimler. Kararlılar. Şarkılarda duyacağın büyük anlamda değil. Gerçek insanlar, ellerinden geleni yapıyorlar. Biz denedik. Gerçekten denedik..."
+    },
+    {
+      "id": "GwennenSettlersOnRebellion",
+      "topic": "Gwennen Settlers On Rebellion",
+      "en": "Johan mentioned he's keeping an eye out for 'another' rebellion, did he? It's a sign of our sheer distance from home, that he would dare mention one happened in the first place. The bards do not dare sing of the good folk that gave everything... gave their <i>{lives...}\r\n\r\nI'm sorry, I shouldn't drag you into this. It's dangerous for you to even know about it.",
+      "tr": "Johan 'bir' isyana daha göz kulak olduğunu söyledi, öyle mi? Eve ne kadar uzak olduğumuzun işareti, ilk başta bir isyanın olduğunu söylemeye cesaret etmesi. Ozanlar her şeyini veren, hayatlarını veren iyi insanları şarkıya dökmeye cesaret edemez. <i>{Hayatlarını...}\r\n\r\nÜzgünüm, seni buna sürüklememeliyim. Bunu bilmen bile senin için tehlikeli."
+    },
+    {
+      "id": "GwennenSettlersIntroInKingsmarch",
+      "topic": "Gwennen Settlers Intro In Kingsmarch",
+      "en": "Oh, don't mind me, just... visiting Rog. You wouldn't mind keeping this between you and me, would you? I'd rather not have Johan know I was here.",
+      "tr": "Ah, bana aldırma, sadece... Rog'u ziyaret ediyorum. Bunu seninle benim aramda tutmanın bir sakıncası yok, değil mi? Johan'ın burada olduğumu bilmesini istemem."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_Random",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_Random",
+      "en": "I could reshape this with a little work.",
+      "tr": "Bunu biraz uğraşla yeniden şekillendirebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_2",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_2",
+      "en": "I could reshape this with a little work.",
+      "tr": "Bunu biraz uğraşla yeniden şekillendirebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_3",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_3",
+      "en": "I could reshape this with a little work.",
+      "tr": "Bunu biraz uğraşla yeniden şekillendirebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_4",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_4",
+      "en": "Let's try something different with the front end.",
+      "tr": "Ön kısımda farklı bir şey deneyelim."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_5",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_5",
+      "en": "Let's try something different with the front end.",
+      "tr": "Ön kısımda farklı bir şey deneyelim."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_6",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_6",
+      "en": "Let's try something different with the front end.",
+      "tr": "Ön kısımda farklı bir şey deneyelim."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_7",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_7",
+      "en": "You've got it all wrong! Let me take a look.",
+      "tr": "Hepsini yanlış yapmışsın! Bir bakayım."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_8",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_8",
+      "en": "You've got it all wrong! Let me take a look.",
+      "tr": "Hepsini yanlış yapmışsın! Bir bakayım."
+    },
+    {
+      "id": "GwennenCraft_RerollPrefixMods_9",
+      "topic": "Gwennen Craft_Reroll Prefix Mods_9",
+      "en": "You've got it all wrong! Let me take a look.",
+      "tr": "Hepsini yanlış yapmışsın! Bir bakayım."
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_Random",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_Random",
+      "en": "Pretty sure you've got it wrong. Want to know what I see?",
+      "tr": "Eminim yanlış yaptın. Ne gördüğümü öğrenmek ister misin?"
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_2",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_2",
+      "en": "Pretty sure you've got it wrong. Want to know what I see?",
+      "tr": "Eminim yanlış yaptın. Ne gördüğümü öğrenmek ister misin?"
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_3",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_3",
+      "en": "Pretty sure you've got it wrong. Want to know what I see?",
+      "tr": "Eminim yanlış yaptın. Ne gördüğümü öğrenmek ister misin?"
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_4",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_4",
+      "en": "The handle's misaligned. I could fix that.",
+      "tr": "Sap hizasız. Bunu düzeltebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_5",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_5",
+      "en": "The handle's misaligned. I could fix that.",
+      "tr": "Sap hizasız. Bunu düzeltebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_6",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_6",
+      "en": "The handle's misaligned. I could fix that.",
+      "tr": "Sap hizasız. Bunu düzeltebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_7",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_7",
+      "en": "It's got a rather unlucky flaw, but I can take care of that.",
+      "tr": "Biraz şanssız bir kusuru var ama onu halledebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_8",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_8",
+      "en": "It's got a rather unlucky flaw, but I can take care of that.",
+      "tr": "Biraz şanssız bir kusuru var ama onu halledebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollSuffixMods_9",
+      "topic": "Gwennen Craft_Reroll Suffix Mods_9",
+      "en": "It's got a rather unlucky flaw, but I can take care of that.",
+      "tr": "Biraz şanssız bir kusuru var ama onu halledebilirim."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_Random",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_Random",
+      "en": "Let me take a shot at it with my enchanted die.",
+      "tr": "Büyülü zarımla bir şans vereyim."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_2",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_2",
+      "en": "Let me take a shot at it with my enchanted die.",
+      "tr": "Büyülü zarımla bir şans vereyim."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_3",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_3",
+      "en": "Let me take a shot at it with my enchanted die.",
+      "tr": "Büyülü zarımla bir şans vereyim."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_4",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_4",
+      "en": "We can disrupt this one a bit. Take a chance.",
+      "tr": "Bunu biraz bozabiliriz. Bir şans ver."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_5",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_5",
+      "en": "We can disrupt this one a bit. Take a chance.",
+      "tr": "Bunu biraz bozabiliriz. Bir şans ver."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_6",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_6",
+      "en": "We can disrupt this one a bit. Take a chance.",
+      "tr": "Bunu biraz bozabiliriz. Bir şans ver."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_7",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_7",
+      "en": "I've got a different take on this one.",
+      "tr": "Buna farklı bir bakışım var."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_8",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_8",
+      "en": "I've got a different take on this one.",
+      "tr": "Buna farklı bir bakışım var."
+    },
+    {
+      "id": "GwennenCraft_RerollValueSingleMod_9",
+      "topic": "Gwennen Craft_Reroll Value Single Mod_9",
+      "en": "I've got a different take on this one.",
+      "tr": "Buna farklı bir bakışım var."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_Random",
+      "topic": "Gwennen Craft_Reroll Values Prefix_Random",
+      "en": "You're not holding it right! Want me to show you?",
+      "tr": "Doğru tutmuyorsun! Göstereyim mi?"
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_2",
+      "topic": "Gwennen Craft_Reroll Values Prefix_2",
+      "en": "You're not holding it right! Want me to show you?",
+      "tr": "Doğru tutmuyorsun! Göstereyim mi?"
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_3",
+      "topic": "Gwennen Craft_Reroll Values Prefix_3",
+      "en": "You're not holding it right! Want me to show you?",
+      "tr": "Doğru tutmuyorsun! Göstereyim mi?"
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_4",
+      "topic": "Gwennen Craft_Reroll Values Prefix_4",
+      "en": "I think you've slightly misread the strength of this weapon.",
+      "tr": "Bu silahın gücünü biraz yanlış okumuşsun sanırım."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_5",
+      "topic": "Gwennen Craft_Reroll Values Prefix_5",
+      "en": "I think you've slightly misread the strength of this weapon.",
+      "tr": "Bu silahın gücünü biraz yanlış okumuşsun sanırım."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_6",
+      "topic": "Gwennen Craft_Reroll Values Prefix_6",
+      "en": "I think you've slightly misread the strength of this weapon.",
+      "tr": "Bu silahın gücünü biraz yanlış okumuşsun sanırım."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_7",
+      "topic": "Gwennen Craft_Reroll Values Prefix_7",
+      "en": "There's always room for a gamble.",
+      "tr": "Her zaman bir kumara yer var."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_8",
+      "topic": "Gwennen Craft_Reroll Values Prefix_8",
+      "en": "There's always room for a gamble.",
+      "tr": "Her zaman bir kumara yer var."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesPrefix_9",
+      "topic": "Gwennen Craft_Reroll Values Prefix_9",
+      "en": "There's always room for a gamble.",
+      "tr": "Her zaman bir kumara yer var."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_Random",
+      "topic": "Gwennen Craft_Reroll Values Suffix_Random",
+      "en": "Care to take a risk? It could pay off.",
+      "tr": "Risk almak ister misin? Karşılığını verebilir."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_2",
+      "topic": "Gwennen Craft_Reroll Values Suffix_2",
+      "en": "Care to take a risk? It could pay off.",
+      "tr": "Risk almak ister misin? Karşılığını verebilir."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_3",
+      "topic": "Gwennen Craft_Reroll Values Suffix_3",
+      "en": "Care to take a risk? It could pay off.",
+      "tr": "Risk almak ister misin? Karşılığını verebilir."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_4",
+      "topic": "Gwennen Craft_Reroll Values Suffix_4",
+      "en": "This one needs some more work.",
+      "tr": "Buna biraz daha işlem lazım."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_5",
+      "topic": "Gwennen Craft_Reroll Values Suffix_5",
+      "en": "This one needs some more work.",
+      "tr": "Buna biraz daha işlem lazım."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_6",
+      "topic": "Gwennen Craft_Reroll Values Suffix_6",
+      "en": "This one needs some more work.",
+      "tr": "Buna biraz daha işlem lazım."
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_7",
+      "topic": "Gwennen Craft_Reroll Values Suffix_7",
+      "en": "There's room for improvement around... there, see?",
+      "tr": "Etrafında geliştirme alanı var... şurada, gördün mü?"
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_8",
+      "topic": "Gwennen Craft_Reroll Values Suffix_8",
+      "en": "There's room for improvement around... there, see?",
+      "tr": "Etrafında geliştirme alanı var... şurada, gördün mü?"
+    },
+    {
+      "id": "GwennenCraft_RerollValuesSuffix_9",
+      "topic": "Gwennen Craft_Reroll Values Suffix_9",
+      "en": "There's room for improvement around... there, see?",
+      "tr": "Etrafında geliştirme alanı var... şurada, gördün mü?"
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_Random",
+      "topic": "Gwennen Craft_Add Prefix Mod_Random",
+      "en": "What, you don't see that? Here, I'll get my lens. It's easy to miss.",
+      "tr": "Ne, görmüyor musun? Dur, merceğimi alayım. Kaçırması kolay."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_2",
+      "topic": "Gwennen Craft_Add Prefix Mod_2",
+      "en": "What, you don't see that? Here, I'll get my lens. It's easy to miss.",
+      "tr": "Ne, görmüyor musun? Dur, merceğimi alayım. Kaçırması kolay."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_3",
+      "topic": "Gwennen Craft_Add Prefix Mod_3",
+      "en": "What, you don't see that? Here, I'll get my lens. It's easy to miss.",
+      "tr": "Ne, görmüyor musun? Dur, merceğimi alayım. Kaçırması kolay."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_4",
+      "topic": "Gwennen Craft_Add Prefix Mod_4",
+      "en": "I'm pretty sure you've miscounted this weapon's aspects.",
+      "tr": "Eminim bu silahın özelliklerini yanlış saymışsın."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_5",
+      "topic": "Gwennen Craft_Add Prefix Mod_5",
+      "en": "I'm pretty sure you've miscounted this weapon's aspects.",
+      "tr": "Eminim bu silahın özelliklerini yanlış saymışsın."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_6",
+      "topic": "Gwennen Craft_Add Prefix Mod_6",
+      "en": "I'm pretty sure you've miscounted this weapon's aspects.",
+      "tr": "Eminim bu silahın özelliklerini yanlış saymışsın."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_7",
+      "topic": "Gwennen Craft_Add Prefix Mod_7",
+      "en": "Hmm, there might be one more aspect we could coax out of this.",
+      "tr": "Hmm, bundan çıkarabileceğimiz bir özellik daha olabilir."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_8",
+      "topic": "Gwennen Craft_Add Prefix Mod_8",
+      "en": "Hmm, there might be one more aspect we could coax out of this.",
+      "tr": "Hmm, bundan çıkarabileceğimiz bir özellik daha olabilir."
+    },
+    {
+      "id": "GwennenCraft_AddPrefixMod_9",
+      "topic": "Gwennen Craft_Add Prefix Mod_9",
+      "en": "Hmm, there might be one more aspect we could coax out of this.",
+      "tr": "Hmm, bundan çıkarabileceğimiz bir özellik daha olabilir."
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_Random",
+      "topic": "Gwennen Craft_Add Suffix Mod_Random",
+      "en": "Care to take a risk on a new aspect?",
+      "tr": "Yeni bir özellik için risk almak ister misin?"
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_2",
+      "topic": "Gwennen Craft_Add Suffix Mod_2",
+      "en": "Care to take a risk on a new aspect?",
+      "tr": "Yeni bir özellik için risk almak ister misin?"
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_3",
+      "topic": "Gwennen Craft_Add Suffix Mod_3",
+      "en": "Care to take a risk on a new aspect?",
+      "tr": "Yeni bir özellik için risk almak ister misin?"
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_4",
+      "topic": "Gwennen Craft_Add Suffix Mod_4",
+      "en": "We could add one more aspect to this.",
+      "tr": "Buna bir özellik daha ekleyebiliriz."
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_5",
+      "topic": "Gwennen Craft_Add Suffix Mod_5",
+      "en": "We could add one more aspect to this.",
+      "tr": "Buna bir özellik daha ekleyebiliriz."
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_6",
+      "topic": "Gwennen Craft_Add Suffix Mod_6",
+      "en": "We could add one more aspect to this.",
+      "tr": "Buna bir özellik daha ekleyebiliriz."
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_7",
+      "topic": "Gwennen Craft_Add Suffix Mod_7",
+      "en": "I think I see an aspect lurking inside, waiting to emerge...",
+      "tr": "Sanırım içeride çıkmak için bekleyen bir özellik görüyorum..."
+    },
+    {
+      "id": "GwennenCraft_AddSuffixMod_8",
+      "topic": "Gwennen Craft_Add Suffix Mod_8",
+      "en": "I think I see an aspect lurking inside, waiting to emerge...",
+      "tr": "Sanırım içeride çıkmak için bekleyen bir özellik görüyorum..."
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_Random",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_Random",
+      "en": "A small rune of nullification would improve this.",
+      "tr": "Küçük bir etkisizleştirme rünü bunu iyileştirir."
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_2",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_2",
+      "en": "A small rune of nullification would improve this.",
+      "tr": "Küçük bir etkisizleştirme rünü bunu iyileştirir."
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_3",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_3",
+      "en": "A small rune of nullification would improve this.",
+      "tr": "Küçük bir etkisizleştirme rünü bunu iyileştirir."
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_4",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_4",
+      "en": "How about I grind this a bit more?",
+      "tr": "Bunu biraz daha bilesem?"
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_5",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_5",
+      "en": "How about I grind this a bit more?",
+      "tr": "Bunu biraz daha bilesem?"
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_6",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_6",
+      "en": "How about I grind this a bit more?",
+      "tr": "Bunu biraz daha bilesem?"
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_7",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_7",
+      "en": "There's certainly room for improvement. That aspect in particular is rather weak.",
+      "tr": "Kesinlikle geliştirme alanı var. Özellikle şu özellik oldukça zayıf."
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_8",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_8",
+      "en": "There's certainly room for improvement. That aspect in particular is rather weak.",
+      "tr": "Kesinlikle geliştirme alanı var. Özellikle şu özellik oldukça zayıf."
+    },
+    {
+      "id": "GwennenCraft_RemoveModLowestTier_9",
+      "topic": "Gwennen Craft_Remove Mod Lowest Tier_9",
+      "en": "There's certainly room for improvement. That aspect in particular is rather weak.",
+      "tr": "Kesinlikle geliştirme alanı var. Özellikle şu özellik oldukça zayıf."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_Random",
+      "topic": "Gwennen Craft_Remove All Prefixes_Random",
+      "en": "Let's just snap this thing in half and start over.",
+      "tr": "Şunu ikiye bölüp baştan başlayalım."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_2",
+      "topic": "Gwennen Craft_Remove All Prefixes_2",
+      "en": "Let's just snap this thing in half and start over.",
+      "tr": "Şunu ikiye bölüp baştan başlayalım."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_3",
+      "topic": "Gwennen Craft_Remove All Prefixes_3",
+      "en": "Let's just snap this thing in half and start over.",
+      "tr": "Şunu ikiye bölüp baştan başlayalım."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_4",
+      "topic": "Gwennen Craft_Remove All Prefixes_4",
+      "en": "We've mucked it up. What do you think?",
+      "tr": "Berbat ettik. Ne dersin?"
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_5",
+      "topic": "Gwennen Craft_Remove All Prefixes_5",
+      "en": "We've mucked it up. What do you think?",
+      "tr": "Berbat ettik. Ne dersin?"
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_6",
+      "topic": "Gwennen Craft_Remove All Prefixes_6",
+      "en": "Oh well. Start again, shall we?",
+      "tr": "Neyse. Baştan başlayalım mı?"
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_7",
+      "topic": "Gwennen Craft_Remove All Prefixes_7",
+      "en": "Oh well. Start again, shall we?",
+      "tr": "Neyse. Baştan başlayalım mı?"
+    },
+    {
+      "id": "GwennenCraft_RemoveAllPrefixes_8",
+      "topic": "Gwennen Craft_Remove All Prefixes_8",
+      "en": "Oh well. Start again, shall we?",
+      "tr": "Neyse. Baştan başlayalım mı?"
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_Random",
+      "topic": "Gwennen Craft_Remove All Suffixes_Random",
+      "en": "We should replace the handle entirely. Start fresh.",
+      "tr": "Sapı tamamen değiştirmeliyiz. Sıfırdan başla."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_2",
+      "topic": "Gwennen Craft_Remove All Suffixes_2",
+      "en": "We should replace the handle entirely. Start fresh.",
+      "tr": "Sapı tamamen değiştirmeliyiz. Sıfırdan başla."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_3",
+      "topic": "Gwennen Craft_Remove All Suffixes_3",
+      "en": "We should replace the handle entirely. Start fresh.",
+      "tr": "Sapı tamamen değiştirmeliyiz. Sıfırdan başla."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_4",
+      "topic": "Gwennen Craft_Remove All Suffixes_4",
+      "en": "I think we can do better with some of these aspects.",
+      "tr": "Bu özelliklerden bazılarıyla daha iyisini yapabiliriz sanırım."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_5",
+      "topic": "Gwennen Craft_Remove All Suffixes_5",
+      "en": "I think we can do better with some of these aspects.",
+      "tr": "Bu özelliklerden bazılarıyla daha iyisini yapabiliriz sanırım."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_6",
+      "topic": "Gwennen Craft_Remove All Suffixes_6",
+      "en": "I think we can do better with some of these aspects.",
+      "tr": "Bu özelliklerden bazılarıyla daha iyisini yapabiliriz sanırım."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_7",
+      "topic": "Gwennen Craft_Remove All Suffixes_7",
+      "en": "Let's clear out this bad luck.",
+      "tr": "Bu kötü şansı temizleyelim."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_8",
+      "topic": "Gwennen Craft_Remove All Suffixes_8",
+      "en": "Let's clear out this bad luck.",
+      "tr": "Bu kötü şansı temizleyelim."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_9",
+      "topic": "Gwennen Craft_Remove All Suffixes_9",
+      "en": "Let's clear out this bad luck.",
+      "tr": "Bu kötü şansı temizleyelim."
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_10",
+      "topic": "Gwennen Craft_Remove All Suffixes_10",
+      "en": "You don't mind if I switch this out for a fresh one, do you?",
+      "tr": "Bunu yenisiyle değiştirmemde bir sakınca var mı?"
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_11",
+      "topic": "Gwennen Craft_Remove All Suffixes_11",
+      "en": "You don't mind if I switch this out for a fresh one, do you?",
+      "tr": "Bunu yenisiyle değiştirmemde bir sakınca var mı?"
+    },
+    {
+      "id": "GwennenCraft_RemoveAllSuffixes_12",
+      "topic": "Gwennen Craft_Remove All Suffixes_12",
+      "en": "You don't mind if I switch this out for a fresh one, do you?",
+      "tr": "Bunu yenisiyle değiştirmemde bir sakınca var mı?"
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_Random",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_Random",
+      "en": "It's stronger than it looks. I'll show you.",
+      "tr": "Göründüğünden güçlü. Göstereyim."
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_2",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_2",
+      "en": "It's stronger than it looks. I'll show you.",
+      "tr": "Göründüğünden güçlü. Göstereyim."
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_3",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_3",
+      "en": "One of these aspects is hiding its true potential!",
+      "tr": "Bu özelliklerden biri gerçek potansiyelini saklıyor!"
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_4",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_4",
+      "en": "One of these aspects is hiding its true potential!",
+      "tr": "Bu özelliklerden biri gerçek potansiyelini saklıyor!"
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_5",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_5",
+      "en": "One of these aspects is hiding its true potential!",
+      "tr": "Bu özelliklerden biri gerçek potansiyelini saklıyor!"
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_6",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_6",
+      "en": "Let's give this one a closer look.",
+      "tr": "Buna daha yakından bakalım."
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_7",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_7",
+      "en": "Let's give this one a closer look.",
+      "tr": "Buna daha yakından bakalım."
+    },
+    {
+      "id": "GwennenCraft_UpgradeRandomModOneTier_8",
+      "topic": "Gwennen Craft_Upgrade Random Mod One Tier_8",
+      "en": "Let's give this one a closer look.",
+      "tr": "Buna daha yakından bakalım."
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_Random",
+      "topic": "Gwennen Craft_Fill All Empty Slots_Random",
+      "en": "Let's go for broke.",
+      "tr": "Ya hep ya hiç."
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_2",
+      "topic": "Gwennen Craft_Fill All Empty Slots_2",
+      "en": "Let's go for broke.",
+      "tr": "Ya hep ya hiç."
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_3",
+      "topic": "Gwennen Craft_Fill All Empty Slots_3",
+      "en": "Shall we risk whatever's left?",
+      "tr": "Kalanı da riske atalım mı?"
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_4",
+      "topic": "Gwennen Craft_Fill All Empty Slots_4",
+      "en": "Shall we risk whatever's left?",
+      "tr": "Kalanı da riske atalım mı?"
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_5",
+      "topic": "Gwennen Craft_Fill All Empty Slots_5",
+      "en": "Shall we risk whatever's left?",
+      "tr": "Kalanı da riske atalım mı?"
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_6",
+      "topic": "Gwennen Craft_Fill All Empty Slots_6",
+      "en": "There's a big opportunity here.",
+      "tr": "Burada büyük bir fırsat var."
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_7",
+      "topic": "Gwennen Craft_Fill All Empty Slots_7",
+      "en": "There's a big opportunity here.",
+      "tr": "Burada büyük bir fırsat var."
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_8",
+      "topic": "Gwennen Craft_Fill All Empty Slots_8",
+      "en": "There's a big opportunity here.",
+      "tr": "Burada büyük bir fırsat var."
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_9",
+      "topic": "Gwennen Craft_Fill All Empty Slots_9",
+      "en": "In a gambling mood?",
+      "tr": "Kumar havasında mısın?"
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_10",
+      "topic": "Gwennen Craft_Fill All Empty Slots_10",
+      "en": "In a gambling mood?",
+      "tr": "Kumar havasında mısın?"
+    },
+    {
+      "id": "GwennenCraft_FillAllEmptySlots_11",
+      "topic": "Gwennen Craft_Fill All Empty Slots_11",
+      "en": "In a gambling mood?",
+      "tr": "Kumar havasında mısın?"
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_Random",
+      "topic": "Gwennen Craft_Add Mod Make Rare_Random",
+      "en": "This one has a hidden side. I could show you.",
+      "tr": "Bunun gizli bir tarafı var. Gösterebilirim."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_2",
+      "topic": "Gwennen Craft_Add Mod Make Rare_2",
+      "en": "This one has a hidden side. I could show you.",
+      "tr": "Bunun gizli bir tarafı var. Gösterebilirim."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_3",
+      "topic": "Gwennen Craft_Add Mod Make Rare_3",
+      "en": "This one has a hidden side. I could show you.",
+      "tr": "Bunun gizli bir tarafı var. Gösterebilirim."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_4",
+      "topic": "Gwennen Craft_Add Mod Make Rare_4",
+      "en": "A sliver of Verisium would do wonders for this...",
+      "tr": "Buna bir parça Verisium harikalar yaratırdı..."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_5",
+      "topic": "Gwennen Craft_Add Mod Make Rare_5",
+      "en": "A sliver of Verisium would do wonders for this...",
+      "tr": "Buna bir parça Verisium harikalar yaratırdı..."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_6",
+      "topic": "Gwennen Craft_Add Mod Make Rare_6",
+      "en": "A sliver of Verisium would do wonders for this...",
+      "tr": "Buna bir parça Verisium harikalar yaratırdı..."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_7",
+      "topic": "Gwennen Craft_Add Mod Make Rare_7",
+      "en": "I believe this weapon can still be augmented.",
+      "tr": "Bu silahın hâlâ geliştirilebileceğine inanıyorum."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_8",
+      "topic": "Gwennen Craft_Add Mod Make Rare_8",
+      "en": "I believe this weapon can still be augmented.",
+      "tr": "Bu silahın hâlâ geliştirilebileceğine inanıyorum."
+    },
+    {
+      "id": "GwennenCraft_AddModMakeRare_9",
+      "topic": "Gwennen Craft_Add Mod Make Rare_9",
+      "en": "I believe this weapon can still be augmented.",
+      "tr": "Bu silahın hâlâ geliştirilebileceğine inanıyorum."
+    },
+    {
+      "id": "GwennenCraft_Extras_Random",
+      "topic": "Gwennen Craft_Extras_Random",
+      "en": "Care to try your luck?",
+      "tr": "Şansını denemek ister misin?"
+    },
+    {
+      "id": "GwennenCraft_Extras_2",
+      "topic": "Gwennen Craft_Extras_2",
+      "en": "Care to try your luck?",
+      "tr": "Şansını denemek ister misin?"
+    },
+    {
+      "id": "GwennenCraft_Extras_3",
+      "topic": "Gwennen Craft_Extras_3",
+      "en": "Care to try your luck?",
+      "tr": "Şansını denemek ister misin?"
+    },
+    {
+      "id": "GwennenCraft_Extras_4",
+      "topic": "Gwennen Craft_Extras_4",
+      "en": "I know what I'd do if I were you.",
+      "tr": "Senin yerinde olsam ne yapacağımı biliyorum."
+    },
+    {
+      "id": "GwennenCraft_Extras_5",
+      "topic": "Gwennen Craft_Extras_5",
+      "en": "I know what I'd do if I were you.",
+      "tr": "Senin yerinde olsam ne yapacağımı biliyorum."
+    },
+    {
+      "id": "GwennenCraft_Extras_6",
+      "topic": "Gwennen Craft_Extras_6",
+      "en": "I know what I'd do if I were you.",
+      "tr": "Senin yerinde olsam ne yapacağımı biliyorum."
+    },
+    {
+      "id": "GwennenCraft_Extras_7",
+      "topic": "Gwennen Craft_Extras_7",
+      "en": "This is half art, half gambling.",
+      "tr": "Bu yarı sanat, yarı kumar."
+    },
+    {
+      "id": "GwennenCraft_Extras_8",
+      "topic": "Gwennen Craft_Extras_8",
+      "en": "This is half art, half gambling.",
+      "tr": "Bu yarı sanat, yarı kumar."
+    },
+    {
+      "id": "GwennenCraft_Extras_9",
+      "topic": "Gwennen Craft_Extras_9",
+      "en": "This is half art, half gambling.",
+      "tr": "Bu yarı sanat, yarı kumar."
+    },
+    {
+      "id": "GwennenCraft_Extras_10",
+      "topic": "Gwennen Craft_Extras_10",
+      "en": "Don't play it safe. Go big or go home!",
+      "tr": "Güvenli oynama. Ya büyük git ya eve git!"
+    },
+    {
+      "id": "GwennenCraft_Extras_11",
+      "topic": "Gwennen Craft_Extras_11",
+      "en": "Don't play it safe. Go big or go home!",
+      "tr": "Güvenli oynama. Ya büyük git ya eve git!"
+    },
+    {
+      "id": "GwennenCraft_Extras_12",
+      "topic": "Gwennen Craft_Extras_12",
+      "en": "Don't play it safe. Go big or go home!",
+      "tr": "Güvenli oynama. Ya büyük git ya eve git!"
+    }
+  ]
+}

@@ -1,0 +1,1764 @@
+{
+  "npc": "Vesper_Wild",
+  "league": "deepwater",
+  "dialogues": [
+    {
+      "id": "Vesper_EnterBelowDecks_Random",
+      "topic": "Vesper_Enter Below Decks_Random",
+      "en": "Got some Dead Man's Sulphur for me?",
+      "tr": "Bana biraz Dead Man's Sulphur getirdin mi?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_2",
+      "topic": "Vesper_Enter Below Decks_2",
+      "en": "Got some Dead Man's Sulphur for me?",
+      "tr": "Bana biraz Dead Man's Sulphur getirdin mi?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_3",
+      "topic": "Vesper_Enter Below Decks_3",
+      "en": "Got some Dead Man's Sulphur for me?",
+      "tr": "Bana biraz Dead Man's Sulphur getirdin mi?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_4",
+      "topic": "Vesper_Enter Below Decks_4",
+      "en": "Ah, it's you.",
+      "tr": "Ah, sensin."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_5",
+      "topic": "Vesper_Enter Below Decks_5",
+      "en": "Ah, it's you.",
+      "tr": "Ah, sensin."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_6",
+      "topic": "Vesper_Enter Below Decks_6",
+      "en": "Ah, it's you.",
+      "tr": "Ah, sensin."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_7",
+      "topic": "Vesper_Enter Below Decks_7",
+      "en": "Nice of you to join me.",
+      "tr": "Bana katılman ne hoş."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_8",
+      "topic": "Vesper_Enter Below Decks_8",
+      "en": "Nice of you to join me.",
+      "tr": "Bana katılman ne hoş."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_9",
+      "topic": "Vesper_Enter Below Decks_9",
+      "en": "Nice of you to join me.",
+      "tr": "Bana katılman ne hoş."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_10",
+      "topic": "Vesper_Enter Below Decks_10",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_11",
+      "topic": "Vesper_Enter Below Decks_11",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_12",
+      "topic": "Vesper_Enter Below Decks_12",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_13",
+      "topic": "Vesper_Enter Below Decks_13",
+      "en": "Not dead yet, I see.",
+      "tr": "Henüz ölmemişsin, görüyorum."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_14",
+      "topic": "Vesper_Enter Below Decks_14",
+      "en": "Not dead yet, I see.",
+      "tr": "Henüz ölmemişsin, görüyorum."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_15",
+      "topic": "Vesper_Enter Below Decks_15",
+      "en": "How ya been?",
+      "tr": "Nasılsın?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_16",
+      "topic": "Vesper_Enter Below Decks_16",
+      "en": "How ya been?",
+      "tr": "Nasılsın?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_17",
+      "topic": "Vesper_Enter Below Decks_17",
+      "en": "How ya been?",
+      "tr": "Nasılsın?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_18",
+      "topic": "Vesper_Enter Below Decks_18",
+      "en": "How's the sea treatin' ya?",
+      "tr": "Deniz sana nasıl davranıyor?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_19",
+      "topic": "Vesper_Enter Below Decks_19",
+      "en": "How's the sea treatin' ya?",
+      "tr": "Deniz sana nasıl davranıyor?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_20",
+      "topic": "Vesper_Enter Below Decks_20",
+      "en": "How's the sea treatin' ya?",
+      "tr": "Deniz sana nasıl davranıyor?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_21",
+      "topic": "Vesper_Enter Below Decks_21",
+      "en": "Ah, the sea's a fickle mistress, isn't she?",
+      "tr": "Ah, deniz kaprisli bir metres, değil mi?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_22",
+      "topic": "Vesper_Enter Below Decks_22",
+      "en": "The sea's a fickle mistress, isn't she?",
+      "tr": "Deniz kaprisli bir metres, değil mi?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_23",
+      "topic": "Vesper_Enter Below Decks_23",
+      "en": "The sea's a fickle mistress, isn't she?",
+      "tr": "Deniz kaprisli bir metres, değil mi?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_24",
+      "topic": "Vesper_Enter Below Decks_24",
+      "en": "Back for more?",
+      "tr": "Daha fazlası için mi geldin?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_25",
+      "topic": "Vesper_Enter Below Decks_25",
+      "en": "Back for more?",
+      "tr": "Daha fazlası için mi geldin?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_26",
+      "topic": "Vesper_Enter Below Decks_26",
+      "en": "Back for more?",
+      "tr": "Daha fazlası için mi geldin?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_27",
+      "topic": "Vesper_Enter Below Decks_27",
+      "en": "That Sulphur I smell?",
+      "tr": "O Sulphur kokusu mu bu?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_28",
+      "topic": "Vesper_Enter Below Decks_28",
+      "en": "That Sulphur I smell?",
+      "tr": "O Sulphur kokusu mu bu?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_29",
+      "topic": "Vesper_Enter Below Decks_29",
+      "en": "Is that Sulphur I smell?",
+      "tr": "Sulphur kokusu mu alıyorum?"
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_30",
+      "topic": "Vesper_Enter Below Decks_30",
+      "en": "Look who it is.",
+      "tr": "Bak kimler gelmiş."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_31",
+      "topic": "Vesper_Enter Below Decks_31",
+      "en": "Look who it is.",
+      "tr": "Bak kimler gelmiş."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_32",
+      "topic": "Vesper_Enter Below Decks_32",
+      "en": "Look who it is.",
+      "tr": "Bak kimler gelmiş."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_33",
+      "topic": "Vesper_Enter Below Decks_33",
+      "en": "Fair winds.",
+      "tr": "Rüzgâr arkandan olsun."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_34",
+      "topic": "Vesper_Enter Below Decks_34",
+      "en": "Fair winds.",
+      "tr": "Rüzgâr arkandan olsun."
+    },
+    {
+      "id": "Vesper_EnterBelowDecks_35",
+      "topic": "Vesper_Enter Below Decks_35",
+      "en": "Fair winds.",
+      "tr": "Rüzgâr arkandan olsun."
+    },
+    {
+      "id": "Vesper_GenericCrafting_Random",
+      "topic": "Vesper_Generic Crafting_Random",
+      "en": "Freshly minted.",
+      "tr": "Taptaze çıktı."
+    },
+    {
+      "id": "Vesper_GenericCrafting_2",
+      "topic": "Vesper_Generic Crafting_2",
+      "en": "Freshly minted.",
+      "tr": "Taptaze çıktı."
+    },
+    {
+      "id": "Vesper_GenericCrafting_3",
+      "topic": "Vesper_Generic Crafting_3",
+      "en": "Freshly minted.",
+      "tr": "Taptaze çıktı."
+    },
+    {
+      "id": "Vesper_GenericCrafting_4",
+      "topic": "Vesper_Generic Crafting_4",
+      "en": "That'll serve you well.",
+      "tr": "Sana iyi hizmet eder."
+    },
+    {
+      "id": "Vesper_GenericCrafting_5",
+      "topic": "Vesper_Generic Crafting_5",
+      "en": "That'll serve you well.",
+      "tr": "Sana iyi hizmet eder."
+    },
+    {
+      "id": "Vesper_GenericCrafting_6",
+      "topic": "Vesper_Generic Crafting_6",
+      "en": "That'll serve you well.",
+      "tr": "Sana iyi hizmet eder."
+    },
+    {
+      "id": "Vesper_GenericCrafting_7",
+      "topic": "Vesper_Generic Crafting_7",
+      "en": "Fine work, that.",
+      "tr": "İyi iş bu."
+    },
+    {
+      "id": "Vesper_GenericCrafting_8",
+      "topic": "Vesper_Generic Crafting_8",
+      "en": "Fine work, that.",
+      "tr": "İyi iş bu."
+    },
+    {
+      "id": "Vesper_GenericCrafting_9",
+      "topic": "Vesper_Generic Crafting_9",
+      "en": "Fine work, that.",
+      "tr": "İyi iş bu."
+    },
+    {
+      "id": "Vesper_GenericCrafting_10",
+      "topic": "Vesper_Generic Crafting_10",
+      "en": "Done and dusted.",
+      "tr": "Bitti, hallolmuş."
+    },
+    {
+      "id": "Vesper_GenericCrafting_11",
+      "topic": "Vesper_Generic Crafting_11",
+      "en": "Done and dusted.",
+      "tr": "Bitti, hallolmuş."
+    },
+    {
+      "id": "Vesper_GenericCrafting_12",
+      "topic": "Vesper_Generic Crafting_12",
+      "en": "Done and dusted.",
+      "tr": "Bitti, hallolmuş."
+    },
+    {
+      "id": "Vesper_GenericCrafting_13",
+      "topic": "Vesper_Generic Crafting_13",
+      "en": "Job done.",
+      "tr": "İş tamam."
+    },
+    {
+      "id": "Vesper_GenericCrafting_14",
+      "topic": "Vesper_Generic Crafting_14",
+      "en": "Job done.",
+      "tr": "İş tamam."
+    },
+    {
+      "id": "Vesper_GenericCrafting_15",
+      "topic": "Vesper_Generic Crafting_15",
+      "en": "Job done.",
+      "tr": "İş tamam."
+    },
+    {
+      "id": "Vesper_GenericCrafting_16",
+      "topic": "Vesper_Generic Crafting_16",
+      "en": "As requested.",
+      "tr": "İstediğin gibi."
+    },
+    {
+      "id": "Vesper_GenericCrafting_17",
+      "topic": "Vesper_Generic Crafting_17",
+      "en": "As requested.",
+      "tr": "İstediğin gibi."
+    },
+    {
+      "id": "Vesper_GenericCrafting_18",
+      "topic": "Vesper_Generic Crafting_18",
+      "en": "As requested.",
+      "tr": "İstediğin gibi."
+    },
+    {
+      "id": "Vesper_GenericCrafting_19",
+      "topic": "Vesper_Generic Crafting_19",
+      "en": "Happy?",
+      "tr": "Memnun musun?"
+    },
+    {
+      "id": "Vesper_GenericCrafting_20",
+      "topic": "Vesper_Generic Crafting_20",
+      "en": "Happy?",
+      "tr": "Memnun musun?"
+    },
+    {
+      "id": "Vesper_GenericCrafting_21",
+      "topic": "Vesper_Generic Crafting_21",
+      "en": "Happy?",
+      "tr": "Memnun musun?"
+    },
+    {
+      "id": "Vesper_GenericCrafting_22",
+      "topic": "Vesper_Generic Crafting_22",
+      "en": "All done.",
+      "tr": "Hepsi bitti."
+    },
+    {
+      "id": "Vesper_GenericCrafting_23",
+      "topic": "Vesper_Generic Crafting_23",
+      "en": "All done.",
+      "tr": "Hepsi bitti."
+    },
+    {
+      "id": "Vesper_GenericCrafting_24",
+      "topic": "Vesper_Generic Crafting_24",
+      "en": "All done.",
+      "tr": "Hepsi bitti."
+    },
+    {
+      "id": "Vesper_GenericCrafting_25",
+      "topic": "Vesper_Generic Crafting_25",
+      "en": "Easy.",
+      "tr": "Kolay."
+    },
+    {
+      "id": "Vesper_GenericCrafting_26",
+      "topic": "Vesper_Generic Crafting_26",
+      "en": "Ha! Easy.",
+      "tr": "Ha! Kolay."
+    },
+    {
+      "id": "Vesper_GenericCrafting_27",
+      "topic": "Vesper_Generic Crafting_27",
+      "en": "Easy.",
+      "tr": "Kolay."
+    },
+    {
+      "id": "Vesper_GenericCrafting_28",
+      "topic": "Vesper_Generic Crafting_28",
+      "en": "A fresh coat o' paint.",
+      "tr": "Taze bir boya katı."
+    },
+    {
+      "id": "Vesper_GenericCrafting_29",
+      "topic": "Vesper_Generic Crafting_29",
+      "en": "A fresh coat o' paint.",
+      "tr": "Taze bir boya katı."
+    },
+    {
+      "id": "Vesper_GenericCrafting_30",
+      "topic": "Vesper_Generic Crafting_30",
+      "en": "A fresh coat o' paint.",
+      "tr": "Taze bir boya katı."
+    },
+    {
+      "id": "Vesper_GenericCrafting_31",
+      "topic": "Vesper_Generic Crafting_31",
+      "en": "Good as new. Better, even.",
+      "tr": "Yeni gibi. Hatta daha iyi."
+    },
+    {
+      "id": "Vesper_GenericCrafting_32",
+      "topic": "Vesper_Generic Crafting_32",
+      "en": "Good as new. Better, even.",
+      "tr": "Yeni gibi. Hatta daha iyi."
+    },
+    {
+      "id": "Vesper_GenericCrafting_33",
+      "topic": "Vesper_Generic Crafting_33",
+      "en": "Good as new. Better, even.",
+      "tr": "Yeni gibi. Hatta daha iyi."
+    },
+    {
+      "id": "Vesper_GenericCrafting_34",
+      "topic": "Vesper_Generic Crafting_34",
+      "en": "Not bad at all.",
+      "tr": "Hiç fena değil."
+    },
+    {
+      "id": "Vesper_GenericCrafting_35",
+      "topic": "Vesper_Generic Crafting_35",
+      "en": "Not bad at all.",
+      "tr": "Hiç fena değil."
+    },
+    {
+      "id": "Vesper_GenericCrafting_36",
+      "topic": "Vesper_Generic Crafting_36",
+      "en": "Not bad at all.",
+      "tr": "Hiç fena değil."
+    },
+    {
+      "id": "Vesper_GenericCrafting_37",
+      "topic": "Vesper_Generic Crafting_37",
+      "en": "Good stuff.",
+      "tr": "İyi şey."
+    },
+    {
+      "id": "Vesper_GenericCrafting_38",
+      "topic": "Vesper_Generic Crafting_38",
+      "en": "Good stuff.",
+      "tr": "İyi şey."
+    },
+    {
+      "id": "Vesper_GenericCrafting_39",
+      "topic": "Vesper_Generic Crafting_39",
+      "en": "Good stuff.",
+      "tr": "İyi şey."
+    },
+    {
+      "id": "Vesper_GenericCrafting_40",
+      "topic": "Vesper_Generic Crafting_40",
+      "en": "Go on, take one.",
+      "tr": "Hadi, bir tane al."
+    },
+    {
+      "id": "Vesper_GenericCrafting_41",
+      "topic": "Vesper_Generic Crafting_41",
+      "en": "Go on, take one.",
+      "tr": "Hadi, bir tane al."
+    },
+    {
+      "id": "Vesper_GenericCrafting_42",
+      "topic": "Vesper_Generic Crafting_42",
+      "en": "Go on, take one.",
+      "tr": "Hadi, bir tane al."
+    },
+    {
+      "id": "Vesper_GenericCrafting_43",
+      "topic": "Vesper_Generic Crafting_43",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Vesper_GenericCrafting_44",
+      "topic": "Vesper_Generic Crafting_44",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Vesper_GenericCrafting_45",
+      "topic": "Vesper_Generic Crafting_45",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Vesper_GenericCrafting_46",
+      "topic": "Vesper_Generic Crafting_46",
+      "en": "I tried my best. Take your pick!",
+      "tr": "Elimden geleni yaptım. Seç bakalım!"
+    },
+    {
+      "id": "Vesper_GenericCrafting_47",
+      "topic": "Vesper_Generic Crafting_47",
+      "en": "I tried my best. Take your pick!",
+      "tr": "Elimden geleni yaptım. Seç bakalım!"
+    },
+    {
+      "id": "Vesper_GenericCrafting_48",
+      "topic": "Vesper_Generic Crafting_48",
+      "en": "I tried my best. Take your pick!",
+      "tr": "Elimden geleni yaptım. Seç bakalım!"
+    },
+    {
+      "id": "Vesper_GenericCrafting_49",
+      "topic": "Vesper_Generic Crafting_49",
+      "en": "You've a choice to make.",
+      "tr": "Yapacak bir seçimin var."
+    },
+    {
+      "id": "Vesper_GenericCrafting_50",
+      "topic": "Vesper_Generic Crafting_50",
+      "en": "You've a choice to make.",
+      "tr": "Yapacak bir seçimin var."
+    },
+    {
+      "id": "Vesper_GenericCrafting_51",
+      "topic": "Vesper_Generic Crafting_51",
+      "en": "You've a choice to make.",
+      "tr": "Yapacak bir seçimin var."
+    },
+    {
+      "id": "Vesper_GenericCrafting_52",
+      "topic": "Vesper_Generic Crafting_52",
+      "en": "Choose wisely.",
+      "tr": "Akıllıca seç."
+    },
+    {
+      "id": "Vesper_GenericCrafting_53",
+      "topic": "Vesper_Generic Crafting_53",
+      "en": "Choose wisely.",
+      "tr": "Akıllıca seç."
+    },
+    {
+      "id": "Vesper_GenericCrafting_54",
+      "topic": "Vesper_Generic Crafting_54",
+      "en": "Choose wisely.",
+      "tr": "Akıllıca seç."
+    },
+    {
+      "id": "Vesper_GenericCrafting_55",
+      "topic": "Vesper_Generic Crafting_55",
+      "en": "Don't waste it, now.",
+      "tr": "Boşa harcama sakın."
+    },
+    {
+      "id": "Vesper_GenericCrafting_56",
+      "topic": "Vesper_Generic Crafting_56",
+      "en": "Haha! Don't waste it, now.",
+      "tr": "Haha! Boşa harcama sakın."
+    },
+    {
+      "id": "Vesper_GenericCrafting_57",
+      "topic": "Vesper_Generic Crafting_57",
+      "en": "Don't waste it, now.",
+      "tr": "Boşa harcama sakın."
+    },
+    {
+      "id": "Vesper_CraftAmulet_Random",
+      "topic": "Vesper_Craft Amulet_Random",
+      "en": "Has a certain charm to it.",
+      "tr": "Kendine göre bir çekiciliği var."
+    },
+    {
+      "id": "Vesper_CraftAmulet_2",
+      "topic": "Vesper_Craft Amulet_2",
+      "en": "Hm. Has a certain charm to it.",
+      "tr": "Hm. Kendine göre bir çekiciliği var."
+    },
+    {
+      "id": "Vesper_CraftAmulet_3",
+      "topic": "Vesper_Craft Amulet_3",
+      "en": "Has a certain charm to it.",
+      "tr": "Kendine göre bir çekiciliği var."
+    },
+    {
+      "id": "Vesper_CraftAmulet_4",
+      "topic": "Vesper_Craft Amulet_4",
+      "en": "Keep that one close to the chest.",
+      "tr": "O yüzüğü göğsüne yakın tut."
+    },
+    {
+      "id": "Vesper_CraftAmulet_5",
+      "topic": "Vesper_Craft Amulet_5",
+      "en": "Keep that one close to the chest.",
+      "tr": "O yüzüğü göğsüne yakın tut."
+    },
+    {
+      "id": "Vesper_CraftAmulet_6",
+      "topic": "Vesper_Craft Amulet_6",
+      "en": "Keep that one close to the chest.",
+      "tr": "O yüzüğü göğsüne yakın tut."
+    },
+    {
+      "id": "Vesper_CraftRing_Random",
+      "topic": "Vesper_Craft Ring_Random",
+      "en": "Don't expect me to put it on your finger for ya.",
+      "tr": "Parmağına takmamı bekleme."
+    },
+    {
+      "id": "Vesper_CraftRing_2",
+      "topic": "Vesper_Craft Ring_2",
+      "en": "Don't expect me to put it on your finger for ya.",
+      "tr": "Parmağına takmamı bekleme."
+    },
+    {
+      "id": "Vesper_CraftRing_3",
+      "topic": "Vesper_Craft Ring_3",
+      "en": "Don't expect me to put it on your finger for ya.",
+      "tr": "Parmağına takmamı bekleme."
+    },
+    {
+      "id": "Vesper_CraftRing_4",
+      "topic": "Vesper_Craft Ring_4",
+      "en": "Hope it fits.",
+      "tr": "Umarım oturur."
+    },
+    {
+      "id": "Vesper_CraftRing_5",
+      "topic": "Vesper_Craft Ring_5",
+      "en": "Hope it fits.",
+      "tr": "Umarım oturur."
+    },
+    {
+      "id": "Vesper_CraftRing_6",
+      "topic": "Vesper_Craft Ring_6",
+      "en": "Hope it fits.",
+      "tr": "Umarım oturur."
+    },
+    {
+      "id": "Vesper_CraftClaw_Random",
+      "topic": "Vesper_Craft Claw_Random",
+      "en": "Get up close and personal.",
+      "tr": "Yakın ve kişisel ol."
+    },
+    {
+      "id": "Vesper_CraftClaw_2",
+      "topic": "Vesper_Craft Claw_2",
+      "en": "Get up close and personal.",
+      "tr": "Yakın ve kişisel ol."
+    },
+    {
+      "id": "Vesper_CraftClaw_3",
+      "topic": "Vesper_Craft Claw_3",
+      "en": "Get up close and personal.",
+      "tr": "Yakın ve kişisel ol."
+    },
+    {
+      "id": "Vesper_CraftClaw_4",
+      "topic": "Vesper_Craft Claw_4",
+      "en": "Cut 'em to ribbons.",
+      "tr": "Şeritler hâline getir."
+    },
+    {
+      "id": "Vesper_CraftClaw_5",
+      "topic": "Vesper_Craft Claw_5",
+      "en": "Cut 'em to ribbons.",
+      "tr": "Şeritler hâline getir."
+    },
+    {
+      "id": "Vesper_CraftClaw_6",
+      "topic": "Vesper_Craft Claw_6",
+      "en": "Cut 'em to ribbons.",
+      "tr": "Şeritler hâline getir."
+    },
+    {
+      "id": "Vesper_CraftDagger_Random",
+      "topic": "Vesper_Craft Dagger_Random",
+      "en": "Sink it deep.",
+      "tr": "Derine batır."
+    },
+    {
+      "id": "Vesper_CraftDagger_2",
+      "topic": "Vesper_Craft Dagger_2",
+      "en": "Sink it deep.",
+      "tr": "Derine batır."
+    },
+    {
+      "id": "Vesper_CraftDagger_3",
+      "topic": "Vesper_Craft Dagger_3",
+      "en": "Sink it deep.",
+      "tr": "Derine batır."
+    },
+    {
+      "id": "Vesper_CraftDagger_4",
+      "topic": "Vesper_Craft Dagger_4",
+      "en": "Give 'em a good shanking.",
+      "tr": "İyi bir bıçaklama yap."
+    },
+    {
+      "id": "Vesper_CraftDagger_5",
+      "topic": "Vesper_Craft Dagger_5",
+      "en": "Give 'em a good shanking.",
+      "tr": "İyi bir bıçaklama yap."
+    },
+    {
+      "id": "Vesper_CraftDagger_6",
+      "topic": "Vesper_Craft Dagger_6",
+      "en": "Give 'em a good shanking.",
+      "tr": "İyi bir bıçaklama yap."
+    },
+    {
+      "id": "Vesper_CraftWand_Random",
+      "topic": "Vesper_Craft Wand_Random",
+      "en": "For when a blade just won't cut it.",
+      "tr": "Bıçağın yetmediği yerler için."
+    },
+    {
+      "id": "Vesper_CraftWand_2",
+      "topic": "Vesper_Craft Wand_2",
+      "en": "For when a blade just won't cut it.",
+      "tr": "Bıçağın yetmediği yerler için."
+    },
+    {
+      "id": "Vesper_CraftWand_3",
+      "topic": "Vesper_Craft Wand_3",
+      "en": "For when a blade just won't cut it.",
+      "tr": "Bıçağın yetmediği yerler için."
+    },
+    {
+      "id": "Vesper_CraftWand_4",
+      "topic": "Vesper_Craft Wand_4",
+      "en": "You'll be slingin' spells with the best of 'em.",
+      "tr": "En iyilerle birlikte büyü yağdıracaksın."
+    },
+    {
+      "id": "Vesper_CraftWand_5",
+      "topic": "Vesper_Craft Wand_5",
+      "en": "You'll be slingin' spells with the best of 'em.",
+      "tr": "En iyilerle birlikte büyü yağdıracaksın."
+    },
+    {
+      "id": "Vesper_CraftWand_6",
+      "topic": "Vesper_Craft Wand_6",
+      "en": "You'll be slingin' spells with the best of 'em.",
+      "tr": "En iyilerle birlikte büyü yağdıracaksın."
+    },
+    {
+      "id": "Vesper_CraftSword_Random",
+      "topic": "Vesper_Craft Sword_Random",
+      "en": "Ah. A fine blade.",
+      "tr": "Ah. Güzel bir kılıç."
+    },
+    {
+      "id": "Vesper_CraftSword_2",
+      "topic": "Vesper_Craft Sword_2",
+      "en": "A fine blade.",
+      "tr": "Güzel bir kılıç."
+    },
+    {
+      "id": "Vesper_CraftSword_3",
+      "topic": "Vesper_Craft Sword_3",
+      "en": "A fine blade.",
+      "tr": "Güzel bir kılıç."
+    },
+    {
+      "id": "Vesper_CraftSword_4",
+      "topic": "Vesper_Craft Sword_4",
+      "en": "A sword to carve up your enemies.",
+      "tr": "Düşmanlarını doğrayacak bir kılıç."
+    },
+    {
+      "id": "Vesper_CraftSword_5",
+      "topic": "Vesper_Craft Sword_5",
+      "en": "A sword to carve up your enemies.",
+      "tr": "Düşmanlarını doğrayacak bir kılıç."
+    },
+    {
+      "id": "Vesper_CraftSword_6",
+      "topic": "Vesper_Craft Sword_6",
+      "en": "A sword to carve up your enemies.",
+      "tr": "Düşmanlarını doğrayacak bir kılıç."
+    },
+    {
+      "id": "Vesper_CraftAxe_Random",
+      "topic": "Vesper_Craft Axe_Random",
+      "en": "The last thing they'll ever see.",
+      "tr": "Görecekleri son şey."
+    },
+    {
+      "id": "Vesper_CraftAxe_2",
+      "topic": "Vesper_Craft Axe_2",
+      "en": "The last thing they'll ever see.",
+      "tr": "Görecekleri son şey."
+    },
+    {
+      "id": "Vesper_CraftAxe_3",
+      "topic": "Vesper_Craft Axe_3",
+      "en": "The last thing they'll ever see.",
+      "tr": "Görecekleri son şey."
+    },
+    {
+      "id": "Vesper_CraftAxe_4",
+      "topic": "Vesper_Craft Axe_4",
+      "en": "Kill a Templar or two for me.",
+      "tr": "Benim için bir iki Tapınakçı öldür."
+    },
+    {
+      "id": "Vesper_CraftAxe_5",
+      "topic": "Vesper_Craft Axe_5",
+      "en": "Kill a Templar or two for me.",
+      "tr": "Benim için bir iki Tapınakçı öldür."
+    },
+    {
+      "id": "Vesper_CraftAxe_6",
+      "topic": "Vesper_Craft Axe_6",
+      "en": "Kill a Templar or two for me.",
+      "tr": "Benim için bir iki Tapınakçı öldür."
+    },
+    {
+      "id": "Vesper_CraftBow_Random",
+      "topic": "Vesper_Craft Bow_Random",
+      "en": "Never was much of a marksman.",
+      "tr": "Hiç iyi nişancı olmadım."
+    },
+    {
+      "id": "Vesper_CraftBow_2",
+      "topic": "Vesper_Craft Bow_2",
+      "en": "Never was much of a marksman.",
+      "tr": "Hiç iyi nişancı olmadım."
+    },
+    {
+      "id": "Vesper_CraftBow_3",
+      "topic": "Vesper_Craft Bow_3",
+      "en": "Never was much of a marksman.",
+      "tr": "Hiç iyi nişancı olmadım."
+    },
+    {
+      "id": "Vesper_CraftBow_4",
+      "topic": "Vesper_Craft Bow_4",
+      "en": "Let's hope your aim is true.",
+      "tr": "Umarım nişanın doğrudur."
+    },
+    {
+      "id": "Vesper_CraftBow_5",
+      "topic": "Vesper_Craft Bow_5",
+      "en": "Let's hope your aim is true.",
+      "tr": "Umarım nişanın doğrudur."
+    },
+    {
+      "id": "Vesper_CraftBow_6",
+      "topic": "Vesper_Craft Bow_6",
+      "en": "Let's hope your aim is true.",
+      "tr": "Umarım nişanın doğrudur."
+    },
+    {
+      "id": "Vesper_CraftStaff_Random",
+      "topic": "Vesper_Craft Staff_Random",
+      "en": "More reach than a damned tentacle.",
+      "tr": "Lanet bir dokunaçtan bile uzun menzilli."
+    },
+    {
+      "id": "Vesper_CraftStaff_2",
+      "topic": "Vesper_Craft Staff_2",
+      "en": "More reach than a damned tentacle.",
+      "tr": "Lanet bir dokunaçtan bile uzun menzilli."
+    },
+    {
+      "id": "Vesper_CraftStaff_3",
+      "topic": "Vesper_Craft Staff_3",
+      "en": "More reach than a damned tentacle.",
+      "tr": "Lanet bir dokunaçtan bile uzun menzilli."
+    },
+    {
+      "id": "Vesper_CraftMace_Random",
+      "topic": "Vesper_Craft Mace_Random",
+      "en": "For turning your foes to mincemeat.",
+      "tr": "Düşmanlarını kıyma yapmak için."
+    },
+    {
+      "id": "Vesper_CraftMace_2",
+      "topic": "Vesper_Craft Mace_2",
+      "en": "For turning your foes to mincemeat.",
+      "tr": "Düşmanlarını kıyma yapmak için."
+    },
+    {
+      "id": "Vesper_CraftMace_3",
+      "topic": "Vesper_Craft Mace_3",
+      "en": "For turning your foes to mincemeat.",
+      "tr": "Düşmanlarını kıyma yapmak için."
+    },
+    {
+      "id": "Vesper_CraftMace_4",
+      "topic": "Vesper_Craft Mace_4",
+      "en": "Wouldn't wanna be struck by <i>{that.}",
+      "tr": "<i>{Onun} tarafından vurulmak istemezsin."
+    },
+    {
+      "id": "Vesper_CraftMace_5",
+      "topic": "Vesper_Craft Mace_5",
+      "en": "Wouldn't wanna be struck by <i>{that.}",
+      "tr": "<i>{Onun} tarafından vurulmak istemezsin."
+    },
+    {
+      "id": "Vesper_CraftMace_6",
+      "topic": "Vesper_Craft Mace_6",
+      "en": "Wouldn't wanna be struck by <i>{that.}",
+      "tr": "<i>{Onun} tarafından vurulmak istemezsin."
+    },
+    {
+      "id": "Vesper_CraftQuiver_Random",
+      "topic": "Vesper_Craft Quiver_Random",
+      "en": "May your arrow find its mark.",
+      "tr": "Okun hedefini bulsun."
+    },
+    {
+      "id": "Vesper_CraftQuiver_2",
+      "topic": "Vesper_Craft Quiver_2",
+      "en": "May your arrow find its mark.",
+      "tr": "Okun hedefini bulsun."
+    },
+    {
+      "id": "Vesper_CraftQuiver_3",
+      "topic": "Vesper_Craft Quiver_3",
+      "en": "May your arrow find its mark.",
+      "tr": "Okun hedefini bulsun."
+    },
+    {
+      "id": "Vesper_CraftQuiver_4",
+      "topic": "Vesper_Craft Quiver_4",
+      "en": "Another string to your bow.",
+      "tr": "Yayına bir kiriş daha."
+    },
+    {
+      "id": "Vesper_CraftQuiver_5",
+      "topic": "Vesper_Craft Quiver_5",
+      "en": "Another string to your bow.",
+      "tr": "Yayına bir kiriş daha."
+    },
+    {
+      "id": "Vesper_CraftQuiver_6",
+      "topic": "Vesper_Craft Quiver_6",
+      "en": "Another string to your bow.",
+      "tr": "Yayına bir kiriş daha."
+    },
+    {
+      "id": "Vesper_CraftBelt_Random",
+      "topic": "Vesper_Craft Belt_Random",
+      "en": "Good for more than just keepin' your pants up.",
+      "tr": "Pantolonunu tutmaktan fazlasına yarar."
+    },
+    {
+      "id": "Vesper_CraftBelt_2",
+      "topic": "Vesper_Craft Belt_2",
+      "en": "Good for more than just keepin' your pants up.",
+      "tr": "Pantolonunu tutmaktan fazlasına yarar."
+    },
+    {
+      "id": "Vesper_CraftBelt_3",
+      "topic": "Vesper_Craft Belt_3",
+      "en": "Good for more than just keepin' your pants up, eh?",
+      "tr": "Pantolonunu tutmaktan fazlasına yarar, değil mi?"
+    },
+    {
+      "id": "Vesper_CraftBelt_4",
+      "topic": "Vesper_Craft Belt_4",
+      "en": "Buckle up.",
+      "tr": "Kemerini bağla."
+    },
+    {
+      "id": "Vesper_CraftBelt_5",
+      "topic": "Vesper_Craft Belt_5",
+      "en": "Buckle up.",
+      "tr": "Kemerini bağla."
+    },
+    {
+      "id": "Vesper_CraftBelt_6",
+      "topic": "Vesper_Craft Belt_6",
+      "en": "Buckle up.",
+      "tr": "Kemerini bağla."
+    },
+    {
+      "id": "Vesper_CraftGloves_Random",
+      "topic": "Vesper_Craft Gloves_Random",
+      "en": "Wouldn't wanna break a fingernail, now.",
+      "tr": "Tırnağını kırmak istemezsin şimdi."
+    },
+    {
+      "id": "Vesper_CraftGloves_2",
+      "topic": "Vesper_Craft Gloves_2",
+      "en": "Wouldn't wanna break a fingernail, now.",
+      "tr": "Tırnağını kırmak istemezsin şimdi."
+    },
+    {
+      "id": "Vesper_CraftGloves_3",
+      "topic": "Vesper_Craft Gloves_3",
+      "en": "Wouldn't wanna break a fingernail, now.",
+      "tr": "Tırnağını kırmak istemezsin şimdi."
+    },
+    {
+      "id": "Vesper_CraftGloves_4",
+      "topic": "Vesper_Craft Gloves_4",
+      "en": "For a firm grip.",
+      "tr": "Sağlam bir kavrayış için."
+    },
+    {
+      "id": "Vesper_CraftGloves_5",
+      "topic": "Vesper_Craft Gloves_5",
+      "en": "For a firm grip.",
+      "tr": "Sağlam bir kavrayış için."
+    },
+    {
+      "id": "Vesper_CraftGloves_6",
+      "topic": "Vesper_Craft Gloves_6",
+      "en": "For a firm grip.",
+      "tr": "Sağlam bir kavrayış için."
+    },
+    {
+      "id": "Vesper_Boots_Random",
+      "topic": "Vesper_Boots_Random",
+      "en": "Good for venturing off the beaten path.",
+      "tr": "Ana yoldan sapmak için iyi."
+    },
+    {
+      "id": "Vesper_Boots_2",
+      "topic": "Vesper_Boots_2",
+      "en": "Good for venturing off the beaten path.",
+      "tr": "Ana yoldan sapmak için iyi."
+    },
+    {
+      "id": "Vesper_Boots_3",
+      "topic": "Vesper_Boots_3",
+      "en": "Good for venturing off the beaten path.",
+      "tr": "Ana yoldan sapmak için iyi."
+    },
+    {
+      "id": "Vesper_Boots_4",
+      "topic": "Vesper_Boots_4",
+      "en": "You'll go far in those.",
+      "tr": "Bunlarla uzağa gidersin."
+    },
+    {
+      "id": "Vesper_Boots_5",
+      "topic": "Vesper_Boots_5",
+      "en": "You'll go far in those.",
+      "tr": "Bunlarla uzağa gidersin."
+    },
+    {
+      "id": "Vesper_Boots_6",
+      "topic": "Vesper_Boots_6",
+      "en": "You'll go far in those.",
+      "tr": "Bunlarla uzağa gidersin."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_Random",
+      "topic": "Vesper_Craft Body Armour_Random",
+      "en": "You'll find it hard to die in that.",
+      "tr": "Bunun içinde ölmek zor olacak."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_2",
+      "topic": "Vesper_Craft Body Armour_2",
+      "en": "You'll find it hard to die in that.",
+      "tr": "Bunun içinde ölmek zor olacak."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_3",
+      "topic": "Vesper_Craft Body Armour_3",
+      "en": "You'll find it hard to die in that.",
+      "tr": "Bunun içinde ölmek zor olacak."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_4",
+      "topic": "Vesper_Craft Body Armour_4",
+      "en": "No blade'll breach that... I hope.",
+      "tr": "Hiçbir bıçak bunu delemez... umarım."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_5",
+      "topic": "Vesper_Craft Body Armour_5",
+      "en": "No blade'll breach that... I hope.",
+      "tr": "Hiçbir bıçak bunu delemez... umarım."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_6",
+      "topic": "Vesper_Craft Body Armour_6",
+      "en": "No blade'll breach that... I hope.",
+      "tr": "Hiçbir bıçak bunu delemez... umarım."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_7",
+      "topic": "Vesper_Craft Body Armour_7",
+      "en": "Remember... I'm no tailor.",
+      "tr": "Unutma... ben terzi değilim."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_8",
+      "topic": "Vesper_Craft Body Armour_8",
+      "en": "Remember... I'm no tailor.",
+      "tr": "Unutma... ben terzi değilim."
+    },
+    {
+      "id": "Vesper_CraftBodyArmour_9",
+      "topic": "Vesper_Craft Body Armour_9",
+      "en": "Remember... I'm no tailor.",
+      "tr": "Unutma... ben terzi değilim."
+    },
+    {
+      "id": "Vesper_CraftHelmet_Random",
+      "topic": "Vesper_Craft Helmet_Random",
+      "en": "Gotta protect your head.",
+      "tr": "Başını korumalısın."
+    },
+    {
+      "id": "Vesper_CraftHelmet_2",
+      "topic": "Vesper_Craft Helmet_2",
+      "en": "Gotta protect your head.",
+      "tr": "Başını korumalısın."
+    },
+    {
+      "id": "Vesper_CraftHelmet_3",
+      "topic": "Vesper_Craft Helmet_3",
+      "en": "Gotta protect your head.",
+      "tr": "Başını korumalısın."
+    },
+    {
+      "id": "Vesper_CraftHelmet_4",
+      "topic": "Vesper_Craft Helmet_4",
+      "en": "No need to keep your head down now.",
+      "tr": "Artık başını eğmene gerek yok."
+    },
+    {
+      "id": "Vesper_CraftHelmet_5",
+      "topic": "Vesper_Craft Helmet_5",
+      "en": "No need to keep your head down now.",
+      "tr": "Artık başını eğmene gerek yok."
+    },
+    {
+      "id": "Vesper_CraftHelmet_6",
+      "topic": "Vesper_Craft Helmet_6",
+      "en": "No need to keep your head down now.",
+      "tr": "Artık başını eğmene gerek yok."
+    },
+    {
+      "id": "Vesper_CraftShield_Random",
+      "topic": "Vesper_Craft Shield_Random",
+      "en": "To protect what needs protectin'.",
+      "tr": "Korunması gerekeni korumak için."
+    },
+    {
+      "id": "Vesper_CraftShield_2",
+      "topic": "Vesper_Craft Shield_2",
+      "en": "To protect what needs protectin'.",
+      "tr": "Korunması gerekeni korumak için."
+    },
+    {
+      "id": "Vesper_CraftShield_3",
+      "topic": "Vesper_Craft Shield_3",
+      "en": "To protect what needs protectin'.",
+      "tr": "Korunması gerekeni korumak için."
+    },
+    {
+      "id": "Vesper_CraftShield_4",
+      "topic": "Vesper_Craft Shield_4",
+      "en": "Let's see them get through that.",
+      "tr": "Bakalım bundan nasıl geçecekler."
+    },
+    {
+      "id": "Vesper_CraftShield_5",
+      "topic": "Vesper_Craft Shield_5",
+      "en": "Let's see them get through that.",
+      "tr": "Bakalım bundan nasıl geçecekler."
+    },
+    {
+      "id": "Vesper_CraftShield_6",
+      "topic": "Vesper_Craft Shield_6",
+      "en": "Let's see them get through that.",
+      "tr": "Bakalım bundan nasıl geçecekler."
+    },
+    {
+      "id": "Vesper_CraftSceptre_Random",
+      "topic": "Vesper_Craft Sceptre_Random",
+      "en": "Bash their heads in.",
+      "tr": "Kafalarını ez."
+    },
+    {
+      "id": "Vesper_CraftSceptre_2",
+      "topic": "Vesper_Craft Sceptre_2",
+      "en": "Bash their heads in.",
+      "tr": "Kafalarını ez."
+    },
+    {
+      "id": "Vesper_CraftSceptre_3",
+      "topic": "Vesper_Craft Sceptre_3",
+      "en": "Ahaha! Bash their heads in.",
+      "tr": "Ahaha! Kafalarını ez."
+    },
+    {
+      "id": "Vesper_CraftSceptre_4",
+      "topic": "Vesper_Craft Sceptre_4",
+      "en": "Should make short work of your foes.",
+      "tr": "Düşmanlarını kısa sürede halletmeli."
+    },
+    {
+      "id": "Vesper_CraftSceptre_5",
+      "topic": "Vesper_Craft Sceptre_5",
+      "en": "Should make short work of your foes.",
+      "tr": "Düşmanlarını kısa sürede halletmeli."
+    },
+    {
+      "id": "Vesper_CraftSceptre_6",
+      "topic": "Vesper_Craft Sceptre_6",
+      "en": "Should make short work of your foes.",
+      "tr": "Düşmanlarını kısa sürede halletmeli."
+    },
+    {
+      "id": "Vesper_CraftMap_Random",
+      "topic": "Vesper_Craft Map_Random",
+      "en": "As they say... X marks the spot.",
+      "tr": "Dedikleri gibi... X yeri işaretler."
+    },
+    {
+      "id": "Vesper_CraftMap_2",
+      "topic": "Vesper_Craft Map_2",
+      "en": "As they say... X marks the spot.",
+      "tr": "Dedikleri gibi... X yeri işaretler."
+    },
+    {
+      "id": "Vesper_CraftMap_3",
+      "topic": "Vesper_Craft Map_3",
+      "en": "As they say... X marks the spot.",
+      "tr": "Dedikleri gibi... X yeri işaretler."
+    },
+    {
+      "id": "Vesper_CraftMap_4",
+      "topic": "Vesper_Craft Map_4",
+      "en": "A map to where, I wonder?",
+      "tr": "Nereye giden bir harita acaba?"
+    },
+    {
+      "id": "Vesper_CraftMap_5",
+      "topic": "Vesper_Craft Map_5",
+      "en": "A map to where, I wonder?",
+      "tr": "Nereye giden bir harita acaba?"
+    },
+    {
+      "id": "Vesper_CraftMap_6",
+      "topic": "Vesper_Craft Map_6",
+      "en": "A map to where, I wonder?",
+      "tr": "Nereye giden bir harita acaba?"
+    },
+    {
+      "id": "Vesper_CraftJewel_Random",
+      "topic": "Vesper_Craft Jewel_Random",
+      "en": "A right pearl, that is.",
+      "tr": "Gerçek bir inci bu."
+    },
+    {
+      "id": "Vesper_CraftJewel_2",
+      "topic": "Vesper_Craft Jewel_2",
+      "en": "A right pearl, that is.",
+      "tr": "Gerçek bir inci bu."
+    },
+    {
+      "id": "Vesper_CraftJewel_3",
+      "topic": "Vesper_Craft Jewel_3",
+      "en": "Ah, a right pearl, that is.",
+      "tr": "Ah, gerçek bir inci bu."
+    },
+    {
+      "id": "Vesper_CraftJewel_4",
+      "topic": "Vesper_Craft Jewel_4",
+      "en": "Ah! Nice and shiny.",
+      "tr": "Ah! Güzel ve parlak."
+    },
+    {
+      "id": "Vesper_CraftJewel_5",
+      "topic": "Vesper_Craft Jewel_5",
+      "en": "Nice and shiny.",
+      "tr": "Güzel ve parlak."
+    },
+    {
+      "id": "Vesper_CraftJewel_6",
+      "topic": "Vesper_Craft Jewel_6",
+      "en": "Nice and shiny.",
+      "tr": "Güzel ve parlak."
+    },
+    {
+      "id": "Vesper_CraftBlueprints_Random",
+      "topic": "Vesper_Craft Blueprints_Random",
+      "en": "Ah, I see you've met that schemin' bunch of troublemakers. Thieves after my own heart.",
+      "tr": "Ah, o entrikacı baş belası takımla tanışmışsın. Kalbime göre hırsızlar."
+    },
+    {
+      "id": "Vesper_CraftBlueprints_2",
+      "topic": "Vesper_Craft Blueprints_2",
+      "en": "Ah, I see you've met that schemin' bunch of troublemakers. Thieves after my own heart.",
+      "tr": "Ah, o entrikacı baş belası takımla tanışmışsın. Kalbime göre hırsızlar."
+    },
+    {
+      "id": "Vesper_CraftBlueprints_3",
+      "topic": "Vesper_Craft Blueprints_3",
+      "en": "Ah, I see you've met that schemin' bunch of troublemakers. Thieves after my own heart.",
+      "tr": "Ah, o entrikacı baş belası takımla tanışmışsın. Kalbime göre hırsızlar."
+    },
+    {
+      "id": "Vesper_CraftDivine_Random",
+      "topic": "Vesper_Craft Divine_Random",
+      "en": "We're that rich, are we?",
+      "tr": "O kadar zenginiz demek?"
+    },
+    {
+      "id": "Vesper_CraftDivine_2",
+      "topic": "Vesper_Craft Divine_2",
+      "en": "We're that rich, are we?",
+      "tr": "O kadar zenginiz demek?"
+    },
+    {
+      "id": "Vesper_CraftDivine_3",
+      "topic": "Vesper_Craft Divine_3",
+      "en": "Ha! We're that rich, are we?",
+      "tr": "Ha! O kadar zenginiz demek?"
+    },
+    {
+      "id": "Vesper_CraftCrusadersExalted_Random",
+      "topic": "Vesper_Craft Crusaders Exalted_Random",
+      "en": "Ugh. Bloody Templars.",
+      "tr": "Öf. Lanet Tapınakçılar."
+    },
+    {
+      "id": "Vesper_CraftCrusadersExalted_2",
+      "topic": "Vesper_Craft Crusaders Exalted_2",
+      "en": "Ugh. Bloody Templars.",
+      "tr": "Öf. Lanet Tapınakçılar."
+    },
+    {
+      "id": "Vesper_CraftCrusadersExalted_3",
+      "topic": "Vesper_Craft Crusaders Exalted_3",
+      "en": "Tsk. Bloody Templars.",
+      "tr": "Tsk. Lanet Tapınakçılar."
+    },
+    {
+      "id": "Vesper_CraftFracturing_Random",
+      "topic": "Vesper_Craft Fracturing_Random",
+      "en": "What's life without a bit o' risk?",
+      "tr": "Biraz risk olmayan hayat nedir ki?"
+    },
+    {
+      "id": "Vesper_CraftFracturing_2",
+      "topic": "Vesper_Craft Fracturing_2",
+      "en": "What's life without a bit o' risk?",
+      "tr": "Biraz risk olmayan hayat nedir ki?"
+    },
+    {
+      "id": "Vesper_CraftFracturing_3",
+      "topic": "Vesper_Craft Fracturing_3",
+      "en": "What's life without a bit o' risk?",
+      "tr": "Biraz risk olmayan hayat nedir ki?"
+    },
+    {
+      "id": "Vesper_CraftVeiledChaos_Random",
+      "topic": "Vesper_Craft Veiled Chaos_Random",
+      "en": "Now where have I seen that one before?",
+      "tr": "Bunu daha önce nerede görmüştüm?"
+    },
+    {
+      "id": "Vesper_CraftVeiledChaos_2",
+      "topic": "Vesper_Craft Veiled Chaos_2",
+      "en": "Now where have I seen that one before?",
+      "tr": "Bunu daha önce nerede görmüştüm?"
+    },
+    {
+      "id": "Vesper_CraftVeiledChaos_3",
+      "topic": "Vesper_Craft Veiled Chaos_3",
+      "en": "Now where have I seen that one before?",
+      "tr": "Bunu daha önce nerede görmüştüm?"
+    },
+    {
+      "id": "Vesper_CraftEssenceMisery_Random",
+      "topic": "Vesper_Craft Essence Misery_Random",
+      "en": "Turn your misery to joy.",
+      "tr": "Sefaletini sevince çevir."
+    },
+    {
+      "id": "Vesper_CraftEssenceMisery_2",
+      "topic": "Vesper_Craft Essence Misery_2",
+      "en": "Turn your misery to joy.",
+      "tr": "Sefaletini sevince çevir."
+    },
+    {
+      "id": "Vesper_CraftEssenceMisery_3",
+      "topic": "Vesper_Craft Essence Misery_3",
+      "en": "Turn your misery to joy.",
+      "tr": "Sefaletini sevince çevir."
+    },
+    {
+      "id": "Vesper_CraftEssenceHysteria_Random",
+      "topic": "Vesper_Craft Essence Hysteria_Random",
+      "en": "Don't lose your head, now.",
+      "tr": "Aklını kaçırma şimdi."
+    },
+    {
+      "id": "Vesper_CraftEssenceHysteria_2",
+      "topic": "Vesper_Craft Essence Hysteria_2",
+      "en": "Don't lose your head, now.",
+      "tr": "Aklını kaçırma şimdi."
+    },
+    {
+      "id": "Vesper_CraftEssenceHysteria_3",
+      "topic": "Vesper_Craft Essence Hysteria_3",
+      "en": "Don't lose your head, now.",
+      "tr": "Aklını kaçırma şimdi."
+    },
+    {
+      "id": "Vesper_CraftEssenceHorror_Random",
+      "topic": "Vesper_Craft Essence Horror_Random",
+      "en": "Feelin' dangerous?",
+      "tr": "Tehlikeli mi hissediyorsun?"
+    },
+    {
+      "id": "Vesper_CraftEssenceHorror_2",
+      "topic": "Vesper_Craft Essence Horror_2",
+      "en": "Feelin' dangerous?",
+      "tr": "Tehlikeli mi hissediyorsun?"
+    },
+    {
+      "id": "Vesper_CraftEssenceHorror_3",
+      "topic": "Vesper_Craft Essence Horror_3",
+      "en": "Feelin' dangerous?",
+      "tr": "Tehlikeli mi hissediyorsun?"
+    },
+    {
+      "id": "Vesper_CraftEssenceInsanity_Random",
+      "topic": "Vesper_Craft Essence Insanity_Random",
+      "en": "You'd better not go crazy on me.",
+      "tr": "Bana deli olmasan iyi edersin."
+    },
+    {
+      "id": "Vesper_CraftEssenceInsanity_2",
+      "topic": "Vesper_Craft Essence Insanity_2",
+      "en": "You'd better not go crazy on me.",
+      "tr": "Bana deli olmasan iyi edersin."
+    },
+    {
+      "id": "Vesper_CraftEssenceInsanity_3",
+      "topic": "Vesper_Craft Essence Insanity_3",
+      "en": "You'd better not go crazy on me.",
+      "tr": "Bana deli olmasan iyi edersin."
+    },
+    {
+      "id": "Vesper_CraftEssenceDelirium_Random",
+      "topic": "Vesper_Craft Essence Delirium_Random",
+      "en": "Add a little chaos to the mix.",
+      "tr": "Karışıma biraz kaos kat."
+    },
+    {
+      "id": "Vesper_CraftEssenceDelirium_2",
+      "topic": "Vesper_Craft Essence Delirium_2",
+      "en": "Add a little chaos to the mix.",
+      "tr": "Karışıma biraz kaos kat."
+    },
+    {
+      "id": "Vesper_CraftEssenceDelirium_3",
+      "topic": "Vesper_Craft Essence Delirium_3",
+      "en": "Add a little chaos to the mix.",
+      "tr": "Karışıma biraz kaos kat."
+    },
+    {
+      "id": "Vesper_CraftEssenceDelirium_4",
+      "topic": "Vesper_Craft Essence Delirium_4",
+      "en": "Let's cause some chaos.",
+      "tr": "Biraz kaos çıkaralım."
+    },
+    {
+      "id": "Vesper_CraftEssenceDelirium_5",
+      "topic": "Vesper_Craft Essence Delirium_5",
+      "en": "Let's cause some chaos.",
+      "tr": "Biraz kaos çıkaralım."
+    },
+    {
+      "id": "Vesper_CraftEssenceDelirium_6",
+      "topic": "Vesper_Craft Essence Delirium_6",
+      "en": "Let's cause some chaos.",
+      "tr": "Biraz kaos çıkaralım."
+    },
+    {
+      "id": "Vesper_CraftDucat_Random",
+      "topic": "Vesper_Craft Ducat_Random",
+      "en": "A cursed ducat? Well, not like things can get any worse. Let's see what happens.",
+      "tr": "Lanetli bir dukat mı? Şey, işler daha kötü olamaz zaten. Bakalım ne olacak."
+    },
+    {
+      "id": "Vesper_CraftDucat_2",
+      "topic": "Vesper_Craft Ducat_2",
+      "en": "A cursed ducat? Hmm. Not like things can get any worse. Let's see what happens.",
+      "tr": "Lanetli bir dukat mı? Hmm. İşler daha kötü olamaz zaten. Bakalım ne olacak."
+    },
+    {
+      "id": "Vesper_CraftUpgrade_One",
+      "topic": "Vesper_Craft Upgrade_One",
+      "en": "That'll blow a fell wind.",
+      "tr": "Bu uğursuz bir rüzgâr estirir."
+    },
+    {
+      "id": "Vesper_CraftUpgrade_Two",
+      "topic": "Vesper_Craft Upgrade_Two",
+      "en": "Aah, smells... cleaner, at least.",
+      "tr": "Aah, en azından daha... temiz kokuyor."
+    },
+    {
+      "id": "Vesper_CraftUpgrade_Three",
+      "topic": "Vesper_Craft Upgrade_Three",
+      "en": "Feels like pouring part of myself in it...",
+      "tr": "Sanki kendimden bir parça döküyormuşum gibi..."
+    },
+    {
+      "id": "Vesper_CraftUpgrade_Four",
+      "topic": "Vesper_Craft Upgrade_Four",
+      "en": "Haha, I don't pretend to understand this one.",
+      "tr": "Haha, bunu anlıyormuş gibi yapmayacağım."
+    },
+    {
+      "id": "Vesper_CraftUpgrade_Five",
+      "topic": "Vesper_Craft Upgrade_Five",
+      "en": "Oh, I <i>{knew} this shite was heretical. Those damn hypocrite Templars.",
+      "tr": "Ah, bu pisliğin sapkınlık olduğunu <i>{biliyordum.} O lanet ikiyüzlü Tapınakçılar."
+    },
+    {
+      "id": "Vesper_CraftingFire",
+      "topic": "Vesper_Crafting Fire",
+      "en": "That'll burn something fierce.",
+      "tr": "Bu müthiş yakar."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_Random",
+      "topic": "Vesper_On Embarking Chart_Random",
+      "en": "Good luck down there.",
+      "tr": "Orada bol şans."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_2",
+      "topic": "Vesper_On Embarking Chart_2",
+      "en": "Good luck down there.",
+      "tr": "Orada bol şans."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_3",
+      "topic": "Vesper_On Embarking Chart_3",
+      "en": "Good luck down there.",
+      "tr": "Orada bol şans."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_4",
+      "topic": "Vesper_On Embarking Chart_4",
+      "en": "Make sure you come back in one piece.",
+      "tr": "Tek parça dönmeye bak."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_5",
+      "topic": "Vesper_On Embarking Chart_5",
+      "en": "Make sure you come back in one piece.",
+      "tr": "Tek parça dönmeye bak."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_6",
+      "topic": "Vesper_On Embarking Chart_6",
+      "en": "Make sure you come back in one piece.",
+      "tr": "Tek parça dönmeye bak."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_7",
+      "topic": "Vesper_On Embarking Chart_7",
+      "en": "Bring some more Sulphur back, will ya?",
+      "tr": "Biraz daha Sulphur getir, tamam mı?"
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_8",
+      "topic": "Vesper_On Embarking Chart_8",
+      "en": "Bring some more Sulphur back, will ya?",
+      "tr": "Biraz daha Sulphur getir, tamam mı?"
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_9",
+      "topic": "Vesper_On Embarking Chart_9",
+      "en": "Bring some more Sulphur back, will ya?",
+      "tr": "Biraz daha Sulphur getir, tamam mı?"
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_10",
+      "topic": "Vesper_On Embarking Chart_10",
+      "en": "See you on the other side.",
+      "tr": "Öbür tarafta görüşürüz."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_11",
+      "topic": "Vesper_On Embarking Chart_11",
+      "en": "See you on the other side.",
+      "tr": "Öbür tarafta görüşürüz."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_12",
+      "topic": "Vesper_On Embarking Chart_12",
+      "en": "See you on the other side.",
+      "tr": "Öbür tarafta görüşürüz."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_13",
+      "topic": "Vesper_On Embarking Chart_13",
+      "en": "Have a nice swim.",
+      "tr": "İyi yüzmeler."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_14",
+      "topic": "Vesper_On Embarking Chart_14",
+      "en": "Have a nice swim.",
+      "tr": "İyi yüzmeler."
+    },
+    {
+      "id": "Vesper_OnEmbarkingChart_15",
+      "topic": "Vesper_On Embarking Chart_15",
+      "en": "Have a nice swim.",
+      "tr": "İyi yüzmeler."
+    },
+    {
+      "id": "Vesper_PostOnVelkaFound_Wild",
+      "topic": "Vesper_Post On Velka Found_Wild",
+      "en": "There... I've done everything I can. It's all up to you now.",
+      "tr": "İşte... elimden gelen her şeyi yaptım. Şimdi hepsi sana kalmış."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_Random",
+      "topic": "Vesper_Open Craft Menu_Random",
+      "en": "What are we after this time?",
+      "tr": "Bu sefer ne peşindeyiz?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_2",
+      "topic": "Vesper_Open Craft Menu_2",
+      "en": "What are we after this time?",
+      "tr": "Bu sefer ne peşindeyiz?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_3",
+      "topic": "Vesper_Open Craft Menu_3",
+      "en": "What are we after this time?",
+      "tr": "Bu sefer ne peşindeyiz?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_4",
+      "topic": "Vesper_Open Craft Menu_4",
+      "en": "What are we after this time?",
+      "tr": "Bu sefer ne peşindeyiz?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_5",
+      "topic": "Vesper_Open Craft Menu_5",
+      "en": "What are we after this time?",
+      "tr": "Bu sefer ne peşindeyiz?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_6",
+      "topic": "Vesper_Open Craft Menu_6",
+      "en": "Got something in mind?",
+      "tr": "Aklında bir şey var mı?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_7",
+      "topic": "Vesper_Open Craft Menu_7",
+      "en": "Got something in mind?",
+      "tr": "Aklında bir şey var mı?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_8",
+      "topic": "Vesper_Open Craft Menu_8",
+      "en": "Got something in mind?",
+      "tr": "Aklında bir şey var mı?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_9",
+      "topic": "Vesper_Open Craft Menu_9",
+      "en": "Got something in mind?",
+      "tr": "Aklında bir şey var mı?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_10",
+      "topic": "Vesper_Open Craft Menu_10",
+      "en": "Got something in mind?",
+      "tr": "Aklında bir şey var mı?"
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_11",
+      "topic": "Vesper_Open Craft Menu_11",
+      "en": "I'll do what I can to help.",
+      "tr": "Yardım etmek için elimden geleni yapacağım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_12",
+      "topic": "Vesper_Open Craft Menu_12",
+      "en": "I'll do what I can to help.",
+      "tr": "Yardım etmek için elimden geleni yapacağım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_13",
+      "topic": "Vesper_Open Craft Menu_13",
+      "en": "I'll do what I can to help.",
+      "tr": "Yardım etmek için elimden geleni yapacağım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_14",
+      "topic": "Vesper_Open Craft Menu_14",
+      "en": "I'll do what I can to help.",
+      "tr": "Yardım etmek için elimden geleni yapacağım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_15",
+      "topic": "Vesper_Open Craft Menu_15",
+      "en": "I'll do what I can to help.",
+      "tr": "Yardım etmek için elimden geleni yapacağım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_16",
+      "topic": "Vesper_Open Craft Menu_16",
+      "en": "Want something? Just say the word.",
+      "tr": "Bir şey mi istiyorsun? Söylemen yeter."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_17",
+      "topic": "Vesper_Open Craft Menu_17",
+      "en": "Want something? Just say the word.",
+      "tr": "Bir şey mi istiyorsun? Söylemen yeter."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_18",
+      "topic": "Vesper_Open Craft Menu_18",
+      "en": "Want something? Just say the word.",
+      "tr": "Bir şey mi istiyorsun? Söylemen yeter."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_19",
+      "topic": "Vesper_Open Craft Menu_19",
+      "en": "Want something? Just say the word.",
+      "tr": "Bir şey mi istiyorsun? Söylemen yeter."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_20",
+      "topic": "Vesper_Open Craft Menu_20",
+      "en": "Reckon I can rustle something up to your liking.",
+      "tr": "Hoşuna gidecek bir şey hazırlayabilirim sanırım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_21",
+      "topic": "Vesper_Open Craft Menu_21",
+      "en": "Reckon I can rustle something up to your liking.",
+      "tr": "Hoşuna gidecek bir şey hazırlayabilirim sanırım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_22",
+      "topic": "Vesper_Open Craft Menu_22",
+      "en": "Reckon I can rustle something up to your liking.",
+      "tr": "Hoşuna gidecek bir şey hazırlayabilirim sanırım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_23",
+      "topic": "Vesper_Open Craft Menu_23",
+      "en": "Reckon I can rustle something up to your liking.",
+      "tr": "Hoşuna gidecek bir şey hazırlayabilirim sanırım."
+    },
+    {
+      "id": "Vesper_OpenCraftMenu_24",
+      "topic": "Vesper_Open Craft Menu_24",
+      "en": "Reckon I can rustle something up to your liking.",
+      "tr": "Hoşuna gidecek bir şey hazırlayabilirim sanırım."
+    }
+  ]
+}

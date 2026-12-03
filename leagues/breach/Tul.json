@@ -1,0 +1,444 @@
+{
+  "npc": "Tul",
+  "league": "breach",
+  "dialogues": [
+    {
+      "id": "EshTul_Tul_Emerge_One",
+      "topic": "Esh Tul_Tul_Emerge_One",
+      "en": "Wake. They are here.",
+      "tr": "Uyan. Geldiler."
+    },
+    {
+      "id": "EshTul_Tul_Emerge_Three",
+      "topic": "Esh Tul_Tul_Emerge_Three",
+      "en": "Hah! Pathetic. I shall bury them!",
+      "tr": "Hah! Zavallılar. Onları gömeceğim!"
+    },
+    {
+      "id": "EshTul_Tul_EmergeShort",
+      "topic": "Esh Tul_Tul_Emerge Short",
+      "en": "Chilling sorrow beckons!",
+      "tr": "Dondurucu keder çağırıyor!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_FinalA_One",
+      "topic": "Esh_Skill_Chest Summon_Final A_One",
+      "en": "Ruin...",
+      "tr": "Yıkım..."
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_FinalB_Two",
+      "topic": "Esh_Skill_Chest Summon_Final B_Two",
+      "en": "... births...",
+      "tr": "... doğurur..."
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_FinalC_One",
+      "topic": "Esh_Skill_Chest Summon_Final C_One",
+      "en": "Essence...",
+      "tr": "Öz..."
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_FinalA_One",
+      "topic": "Esh_Skill_Energy Corrupt_Final A_One",
+      "en": "Roots coil...",
+      "tr": "Kökler sarılıyor..."
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_FinalB_Two",
+      "topic": "Esh_Skill_Energy Corrupt_Final B_Two",
+      "en": "... we hunger!",
+      "tr": "... açız!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalA_One",
+      "topic": "Esh_Skill_Hand Beam_Final A_One",
+      "en": "Death...",
+      "tr": "Ölüm..."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalB_One",
+      "topic": "Esh_Skill_Hand Beam_Final B_One",
+      "en": "In all things...",
+      "tr": "Her şeyde..."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalC_Two",
+      "topic": "Esh_Skill_Hand Beam_Final C_Two",
+      "en": "... are...",
+      "tr": "... -dir..."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalD_One",
+      "topic": "Esh_Skill_Hand Beam_Final D_One",
+      "en": "We... ",
+      "tr": "Biz..."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalD_Three",
+      "topic": "Esh_Skill_Hand Beam_Final D_Three",
+      "en": "... without...",
+      "tr": "... olmadan..."
+    },
+    {
+      "id": "EshTul_KnockdownFinal_A_Two",
+      "topic": "Esh Tul_Knockdown Final_A_Two",
+      "en": "... we do not fall!",
+      "tr": "... düşmeyiz!"
+    },
+    {
+      "id": "EshTul_KnockdownFinal_B_Two",
+      "topic": "Esh Tul_Knockdown Final_B_Two",
+      "en": "... we rise!",
+      "tr": "... yükseliriz!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_FinalA_One",
+      "topic": "Esh_Skill_Spider Dash_Final A_One",
+      "en": "Burst...",
+      "tr": "Patla..."
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_FinalB_One",
+      "topic": "Esh_Skill_Spider Dash_Final B_One",
+      "en": "Rend...",
+      "tr": "Yırt..."
+    },
+    {
+      "id": "EshTul_Death_One",
+      "topic": "Esh Tul_Death_One",
+      "en": "Ugh... another failure...",
+      "tr": "Ugh... bir başarısızlık daha..."
+    },
+    {
+      "id": "EshTul_PlayerKill_A_Two_Random",
+      "topic": "Esh Tul_Player Kill_A_Two_Random",
+      "en": "Open the skull. Extract it.",
+      "tr": "Kafatasını aç. Çıkar onu."
+    },
+    {
+      "id": "EshTul_PlayerKill_A_Two_2",
+      "topic": "Esh Tul_Player Kill_A_Two_2",
+      "en": "Open the skull. Extract it.",
+      "tr": "Kafatasını aç. Çıkar onu."
+    },
+    {
+      "id": "EshTul_PlayerKill_A_Two_3",
+      "topic": "Esh Tul_Player Kill_A_Two_3",
+      "en": "Open the skull. Extract it.",
+      "tr": "Kafatasını aç. Çıkar onu."
+    },
+    {
+      "id": "EshTul_PlayerKill_B_Two_Random",
+      "topic": "Esh Tul_Player Kill_B_Two_Random",
+      "en": "Perhaps.",
+      "tr": "Belki."
+    },
+    {
+      "id": "EshTul_PlayerKill_B_Two_2",
+      "topic": "Esh Tul_Player Kill_B_Two_2",
+      "en": "Perhaps.",
+      "tr": "Belki."
+    },
+    {
+      "id": "EshTul_PlayerKill_C_One_Random",
+      "topic": "Esh Tul_Player Kill_C_One_Random",
+      "en": "I will preserve this one.",
+      "tr": "Bunu koruyacağım."
+    },
+    {
+      "id": "EshTul_PlayerKill_C_One_2",
+      "topic": "Esh Tul_Player Kill_C_One_2",
+      "en": "I will preserve this one.",
+      "tr": "Bunu koruyacağım."
+    },
+    {
+      "id": "EshTul_PlayerKill_C_One_3",
+      "topic": "Esh Tul_Player Kill_C_One_3",
+      "en": "I will preserve this one.",
+      "tr": "Bunu koruyacağım."
+    },
+    {
+      "id": "EshTul_SwitchOut_A_Two",
+      "topic": "Esh Tul_Switch Out_A_Two",
+      "en": "Ugh...!",
+      "tr": "Ugh...!"
+    },
+    {
+      "id": "EshTul_SwitchOut_B_One",
+      "topic": "Esh Tul_Switch Out_B_One",
+      "en": "Frost shall overwhelm!",
+      "tr": "Don bunaltacak!"
+    },
+    {
+      "id": "EshTul_SwitchOut_C_Two",
+      "topic": "Esh Tul_Switch Out_C_Two",
+      "en": "Ugh... foulborn mistake!",
+      "tr": "Ugh... pis doğumlu hata!"
+    },
+    {
+      "id": "EshTul_FinalDualEmerge_Two",
+      "topic": "Esh Tul_Final Dual Emerge_Two",
+      "en": "We become one!",
+      "tr": "Bir oluyoruz!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_Random",
+      "topic": "Tul_Skill_Hand Slam_Random",
+      "en": "Be undone!",
+      "tr": "Çözül!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_2",
+      "topic": "Tul_Skill_Hand Slam_2",
+      "en": "Be undone!",
+      "tr": "Çözül!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_3",
+      "topic": "Tul_Skill_Hand Slam_3",
+      "en": "Be undone!",
+      "tr": "Çözül!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_4",
+      "topic": "Tul_Skill_Hand Slam_4",
+      "en": "Be undone!",
+      "tr": "Çözül!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_FinalA_Two",
+      "topic": "Tul_Skill_Hand Slam_Final A_Two",
+      "en": "... fractures!",
+      "tr": "... çatlıyor!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_FinalB_Two",
+      "topic": "Tul_Skill_Hand Slam_Final B_Two",
+      "en": "... reality!",
+      "tr": "... gerçeklik!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_FinalC_Two",
+      "topic": "Tul_Skill_Hand Slam_Final C_Two",
+      "en": "... undone!",
+      "tr": "... çözüldü!"
+    },
+    {
+      "id": "Tul_Skill_IceShower_Random",
+      "topic": "Tul_Skill_Ice Shower_Random",
+      "en": "A storm of ice!",
+      "tr": "Buz fırtınası!"
+    },
+    {
+      "id": "Tul_Skill_IceShower_2",
+      "topic": "Tul_Skill_Ice Shower_2",
+      "en": "Chilling sorrow!",
+      "tr": "Dondurucu keder!"
+    },
+    {
+      "id": "Tul_Skill_IceShower_FinalA_Two",
+      "topic": "Tul_Skill_Ice Shower_Final A_Two",
+      "en": "... of ice!",
+      "tr": "... buzdan!"
+    },
+    {
+      "id": "Tul_Skill_IceShower_FinalB_One",
+      "topic": "Tul_Skill_Ice Shower_Final B_One",
+      "en": "Let... ",
+      "tr": "Yağsın..."
+    },
+    {
+      "id": "Tul_Skill_IceShower_FinalB_Three",
+      "topic": "Tul_Skill_Ice Shower_Final B_Three",
+      "en": "... rain!",
+      "tr": "... yağmur!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_Random",
+      "topic": "Tul_Skill_Shield Stab_Random",
+      "en": "Winter's envy!",
+      "tr": "Kışın kıskançlığı!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_2",
+      "topic": "Tul_Skill_Shield Stab_2",
+      "en": "Winter's envy!",
+      "tr": "Kışın kıskançlığı!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_3",
+      "topic": "Tul_Skill_Shield Stab_3",
+      "en": "Frost bites!",
+      "tr": "Don ısırır!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_4",
+      "topic": "Tul_Skill_Shield Stab_4",
+      "en": "Frost bites!",
+      "tr": "Don ısırır!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_5",
+      "topic": "Tul_Skill_Shield Stab_5",
+      "en": "Frost bites!",
+      "tr": "Don ısırır!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_FinalA_Two",
+      "topic": "Tul_Skill_Shield Stab_Final A_Two",
+      "en": "... bites!",
+      "tr": "... ısırır!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_FinalB_Two",
+      "topic": "Tul_Skill_Shield Stab_Final B_Two",
+      "en": "... envy!",
+      "tr": "... kıskançlık!"
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_FinalC_One",
+      "topic": "Tul_Skill_Shield Stab_Final C_One",
+      "en": "Rend...",
+      "tr": "Yırt..."
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_FinalC_Three",
+      "topic": "Tul_Skill_Shield Stab_Final C_Three",
+      "en": "... shell!",
+      "tr": "... kabuk!"
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_Random",
+      "topic": "Tul_Skill_Shield Throw_Random",
+      "en": "It comes!",
+      "tr": "Geliyor!"
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_2",
+      "topic": "Tul_Skill_Shield Throw_2",
+      "en": "It comes!",
+      "tr": "Geliyor!"
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_3",
+      "topic": "Tul_Skill_Shield Throw_3",
+      "en": "It comes!",
+      "tr": "Geliyor!"
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_4",
+      "topic": "Tul_Skill_Shield Throw_4",
+      "en": "Encroaching death!",
+      "tr": "Yaklaşan ölüm!"
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_5",
+      "topic": "Tul_Skill_Shield Throw_5",
+      "en": "Encroaching death!",
+      "tr": "Yaklaşan ölüm!"
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_FinalA_Two",
+      "topic": "Tul_Skill_Shield Throw_Final A_Two",
+      "en": "... turns!",
+      "tr": "... dönüyor!"
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_FinalB_Two",
+      "topic": "Tul_Skill_Shield Throw_Final B_Two",
+      "en": "... comes!",
+      "tr": "... geliyor!"
+    },
+    {
+      "id": "Tul_Skill_Tentacle_Random",
+      "topic": "Tul_Skill_Tentacle_Random",
+      "en": "Within our grasp!",
+      "tr": "Elimizin erişiminde!"
+    },
+    {
+      "id": "Tul_Skill_Tentacle_2",
+      "topic": "Tul_Skill_Tentacle_2",
+      "en": "Within our grasp!",
+      "tr": "Elimizin erişiminde!"
+    },
+    {
+      "id": "Tul_Skill_Tentacle_FinalA_One",
+      "topic": "Tul_Skill_Tentacle_Final A_One",
+      "en": "We...",
+      "tr": "Biz..."
+    },
+    {
+      "id": "Tul_Skill_Tentacle_FinalA_Three",
+      "topic": "Tul_Skill_Tentacle_Final A_Three",
+      "en": "... one!",
+      "tr": "... bir!"
+    },
+    {
+      "id": "Tul_Skill_Tentacle_FinalB_One",
+      "topic": "Tul_Skill_Tentacle_Final B_One",
+      "en": "Within... ",
+      "tr": "İçinde..."
+    },
+    {
+      "id": "Tul_Skill_Tentacle_FinalB_Three",
+      "topic": "Tul_Skill_Tentacle_Final B_Three",
+      "en": "... grasp!",
+      "tr": "... kavrayış!"
+    },
+    {
+      "id": "Tul_Misc_Fracture_Random",
+      "topic": "Tul_Misc_Fracture_Random",
+      "en": "Fracture!",
+      "tr": "Çatla!"
+    },
+    {
+      "id": "Tul_Misc_Fracture_2",
+      "topic": "Tul_Misc_Fracture_2",
+      "en": "Fracture!",
+      "tr": "Çatla!"
+    },
+    {
+      "id": "Tul_Misc_Fracture_3",
+      "topic": "Tul_Misc_Fracture_3",
+      "en": "Fracture!",
+      "tr": "Çatla!"
+    },
+    {
+      "id": "Tul_Misc_Shatter_Random",
+      "topic": "Tul_Misc_Shatter_Random",
+      "en": "Shatter!",
+      "tr": "Paramparça ol!"
+    },
+    {
+      "id": "Tul_Misc_Shatter_2",
+      "topic": "Tul_Misc_Shatter_2",
+      "en": "Shatter!",
+      "tr": "Paramparça ol!"
+    },
+    {
+      "id": "Tul_Misc_Shatter_3",
+      "topic": "Tul_Misc_Shatter_3",
+      "en": "Shatter!",
+      "tr": "Paramparça ol!"
+    },
+    {
+      "id": "Tul_Misc_BeStill_Random",
+      "topic": "Tul_Misc_Be Still_Random",
+      "en": "Be still!",
+      "tr": "Kıpırdama!"
+    },
+    {
+      "id": "Tul_Misc_BeStill_2",
+      "topic": "Tul_Misc_Be Still_2",
+      "en": "Be still!",
+      "tr": "Kıpırdama!"
+    },
+    {
+      "id": "Tul_Misc_BeStill_3",
+      "topic": "Tul_Misc_Be Still_3",
+      "en": "Be still!",
+      "tr": "Kıpırdama!"
+    }
+  ]
+}

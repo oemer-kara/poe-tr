@@ -1,0 +1,72 @@
+{
+  "npc": "Vesper",
+  "league": "deepwater",
+  "dialogues": [
+    {
+      "id": "Val_Wild_VesperConvo_Two_Vesper",
+      "topic": "Val_Wild_Vesper Convo_Two_Vesper",
+      "en": "I can see my hands! Well, sort of. I can think a shade better, too. Throw some more of that light on me!",
+      "tr": "Ellerimi görebiliyorum! Şey, bir nevi. Biraz daha iyi düşünebiliyorum da. Bana biraz daha o ışıktan sıkıştır!"
+    },
+    {
+      "id": "Val_Wild_VesperConvo_Four_Vesper",
+      "topic": "Val_Wild_Vesper Convo_Four_Vesper",
+      "en": "Then we grub up some more. That lantern had to get its flame from somewhere, eh?",
+      "tr": "O zaman biraz daha kazırız. O fener alevini bir yerden almış olmalı, değil mi?"
+    },
+    {
+      "id": "Val_Wild_FinalConvoOne_Vesper",
+      "topic": "Val_Wild_Final Convo One_Vesper",
+      "en": "Am I... back? I can feel the sun again... the wind... but I can still feel the ship...",
+      "tr": "Ben... döndüm mü? Güneşi yeniden hissedebiliyorum... rüzgârı... ama hâlâ gemiyi de hissediyorum..."
+    },
+    {
+      "id": "Val_Wild_FinalConvoThree_Vesper",
+      "topic": "Val_Wild_Final Convo Three_Vesper",
+      "en": "I think so.",
+      "tr": "Sanırım öyle."
+    },
+    {
+      "id": "Val_Wild_FinalConvoSix_Vesper",
+      "topic": "Val_Wild_Final Convo Six_Vesper",
+      "en": "What she means is thank you... thank you for your aid.",
+      "tr": "Demek istediği teşekkür ederim... yardımın için teşekkür ederim."
+    },
+    {
+      "id": "Vesper_Introduction",
+      "topic": "Vesper_Introduction",
+      "en": "It's good what you've done for me, so let me return the favour. As you know, this ship can <i>{do things}. Forge things. And now that I'm halfway myself again, we can do even more than before. Here, take this.",
+      "tr": "Benim için yaptığın iyi, bu yüzden iyiliğin karşılığını vereyim. Bildiğin gibi bu gemi <i>{bir şeyler yapabilir}. Bir şeyler dövebilir. Şimdi yarı yarıya yine ben olduğuma göre eskisinden de fazlasını yapabiliriz. Al, bunu al."
+    },
+    {
+      "id": "Vesper_OnExistingAsSpiritInShip",
+      "topic": "Vesper_On Existing As Spirit In Ship",
+      "en": "It's a strange feeling, being in the ship. Split like. I don't feel my hands. I feel the sails. I can hear you, yeah, but I can <i>{hear} the ocean. <i>{Feel} the water as we sail. If it was by choice, I'd say it's an interesting diversion. But it isn't by choice... only way I don't lose it and start screaming my bloody head off... is... I try not to think about it.",
+      "tr": "Gemide olmak tuhaf bir his. Bölünmüş gibi. Ellerimi hissetmiyorum. Yelkenleri hissediyorum. Seni duyabiliyorum, evet ama okyanusu da <i>{duyuyorum}. Yelken açarken suyu <i>{hissediyorum}. İsteğimle olsaydı ilginç bir oyalanma derdim. Ama isteğimle değil... aklımı yitirip kafamı yırtarcasına çığlık atmamamın tek yolu... düşünmemeye çalışmak."
+    },
+    {
+      "id": "Vesper_OnPlaceThisWasDone",
+      "topic": "Vesper_On Place This Was Done",
+      "en": "That place was worse than most prisons, and believe me, I've seen my share. To them, I wasn't a man. Even the bloody Templars give you that much. They spit on you, insult you, sure, but— these masked men... when they looked at me, they saw a <i>{box}. What's in the box? Well, you got to open it to find out...",
+      "tr": "O yer çoğu hapishaneden kötüydü ve inan, payıma düşeni gördüm. Onlar için ben bir adam değildim. Lanet Tapınakçılar bile bunu veriyor. Tükürüyorlar, hakaret ediyorlar, evet, ama... bu maskeli adamlar... bana baktıklarında bir <i>{kutu} görüyorlardı. Kutuda ne var? Öğrenmek için açman lazım..."
+    },
+    {
+      "id": "Vesper_OnValerie",
+      "topic": "Vesper_On Valerie",
+      "en": "You might say we grew up together. I wouldn't say that. Going from young to not-young in Pondium is no kinda growing up. It's just <i>{not dying}. Every day a desperate terror. But looking back? Kinda fun, in its own way... I wouldn't trade it for the life of a farmer. Nah, just kill me. Same thing I said to Val when I first... woke up... in this ship. But she won't let me just die. And you know what? For once, I feel like things might actually go our way. Maybe. If life doesn't owe us one lucky roll of the die after all <i>{this,} then what are we even doin' here?",
+      "tr": "Birlikte büyüdük de diyebilirsin. Ben demezdim. Pondium'da genç olmaktan genç olmamaya geçmek büyümek sayılmaz. Sadece <i>{ölmemek}. Her gün çaresiz bir korku. Ama dönüp bakınca? Kendine göre eğlenceliydi... çiftçi hayatıyla değişmezdim. Yok, sadece öldürün beni. Bu gemide ilk... uyandığımda Val'a dediğim şey bu. Ama o sadece ölmeme izin vermiyor. Ve biliyor musun? Bir kez olsun işler bizim lehimize dönecek gibi hissediyorum. Belki. <i>{Bütün bunlardan} sonra hayat bize bir şanslı zar borçlu değilse burada ne işimiz var?"
+    },
+    {
+      "id": "Vesper_OnAllflame",
+      "topic": "Vesper_On Allflame",
+      "en": "You see some of the light of that shite, but you don't see all of it. There's a... pit... or a... big ol' hole... I don't know what to call it. It's <i>{down}, further than you can fathom. It's filled with all sorts of terrors, shadowed so I can't see 'em, a sea-vortex of deathly light... and it doesn't belong to us. But the Allflame... it does. It's <i>{ours}. And it's growing. They're not the same colour... the light of that pit and the light of the Allflame... close, but not the same. I have no idea what that means, but it's not scary. It's... hungry... it's... <i>{grinning}...",
+      "tr": "O pisliğin ışığının bir kısmını görüyorsun ama hepsini değil. Bir... çukur... ya da... koca bir delik... ne diyeceğimi bilmiyorum. <i>{Aşağıda}, hayal edebileceğinden de uzakta. Her türlü dehşetle dolu, öyle gölgeli ki göremiyorum, ölümcül ışıktan bir deniz girdabı... ve bize ait değil. Ama Allflame... o ait. <i>{Bizim}. Ve büyüyor. Aynı renk değiller... o çukurun ışığı ile Allflame'in ışığı... yakın ama aynı değil. Bunun ne anlama geldiğini bilmiyorum ama korkutucu değil. Aç... <i>{sırıtıyor}..."
+    },
+    {
+      "id": "Vesper_OnVelkaFound",
+      "topic": "Vesper_On Velka Found",
+      "en": "Makes my skin crawl imagining what Velka can do with the power of the Allflame at her disposal. It's just as well you restored me to full strength... or close enough, anyway. Not sure we'd be able to stop her otherwise.\r\n\r\nAllow me to imbue you with the power of the Allflame. It won't come close to the full thing, mind... but it should be enough to let you pierce that barrier of hers.",
+      "tr": "Velka'nın Allflame gücüyle neler yapabileceğini hayal etmek tüylerimi diken diken ediyor. İyi ki beni tam güce, ya da yeterince yakın bir güce getirdin. Yoksa onu durdurabilir miydik, emin değilim.\r\n\r\nİzin ver seni Allflame'in gücüyle donatayım. Tamamına yaklaşmaz ama onun bariyerini delmene yetmeli."
+    }
+  ]
+}

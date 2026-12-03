@@ -1,0 +1,90 @@
+{
+  "npc": "Wildwood_Glyphs",
+  "league": "affliction",
+  "dialogues": [
+    {
+      "id": "WildwoodEtchingOne",
+      "topic": "Wildwood Etching One",
+      "en": "Where are we? This forest doesn't appear on our maps. I can't judge our course by the sky, either, for the canopy blocks it out. It does seem to be getting dark, though...",
+      "tr": "Neredeyiz? Bu orman haritalarımızda yok. Rotamızı gökyüzüne bakıp da yargılayamıyorum, çünkü çatı onu kapatıyor. Hava kararıyor gibi ama..."
+    },
+    {
+      "id": "WildwoodEtchingTwo",
+      "topic": "Wildwood Etching Two",
+      "en": "I didn't trust him at first, but he aided us. Took us to the edge of the wood, but then offered to let us camp with his folk. The night is pitch black. We will take him up on his kindness.",
+      "tr": "İlk başta ona güvenmedim ama bize yardım etti. Bizi ormanın kenarına götürdü, sonra halkıyla kamp kurmamıza izin verdi. Gece simsiyah. Nezaketinden yararlanacağız."
+    },
+    {
+      "id": "WildwoodEtchingThree",
+      "topic": "Wildwood Etching Three",
+      "en": "His words are compelling. In this place, it is difficult to remember our former lives. Time and pain slip away in this endless Wildwood. Why go back to toil and strife? We should stay here, with him, and live free.",
+      "tr": "Sözleri ikna edici. Bu yerde eski hayatlarımızı hatırlamak zor. Bu sonsuz Wildwood'da zaman da acı da siliniyor. Neden emeğe ve çekişmeye geri dönelim ki? Burada onunla kalmalı ve özgürce yaşamalıyız."
+    },
+    {
+      "id": "WildwoodEtchingFour",
+      "topic": "Wildwood Etching Four",
+      "en": "Always whispering, always muttering... the Wisps are a cacophony that I cannot drown out. How can you not hear them? ",
+      "tr": "Hep fısıldıyorlar, hep mırıldanıyorlar... Wisp'ler bastıramadığım bir uğultu. Onları nasıl duymuyorsun?"
+    },
+    {
+      "id": "WildwoodEtchingFive",
+      "topic": "Wildwood Etching Five",
+      "en": "I will never sleep again. My fellow journeymen lie twisted on the path, their faces forever locked in pale silent screams. She screamed... she screamed! I felt it, in my soul! My fellows... they died in agony... but I had a small dagger, and I... I did the only thing I could, to stop myself from hearing that death knell... I left them there. I cannot go back. Forgive me, my brothers. Forgive me...",
+      "tr": "Bir daha asla uyumayacağım. Yol arkadaşlarım patikada çarpılmış yatıyor, yüzleri sonsuza dek soluk, sessiz çığlıklarda donmuş. O çığlık attı... çığlık attı! Ruhumda hissettim! Arkadaşlarım... acı içinde öldüler... ama küçük bir hançerim vardı ve ben... o ölüm çanını duymamak için yapabileceğim tek şeyi yaptım... onları orada bıraktım. Geri dönemem. Beni affedin, kardeşlerim. Affedin..."
+    },
+    {
+      "id": "WildwoodGruthkulShrine",
+      "topic": "Wildwood Gruthkul Shrine",
+      "en": "Our mother's queendom has been destroyed. Our brethren [...........<i>{illegible}...........] scattered to the winds, [..........................] of the Spider continue to hunt us. We fled here [..................], seeking the aid of the Maji [..........................] our Porcelain Queen has not followed. Woe be our companion, until [...........].",
+      "tr": "Annemizin krallığı yıkıldı. Kardeşlerimiz [...........<i>{okunmuyor}...........] rüzgârlara savruldu, [..........................] Örümcek bizi avlamaya devam ediyor. Buraya kaçtık [..................], Maji'nin yardımını arayarak [..........................] Porcelain Queen'imiz takip etmedi. Keder yoldaşımız olsun, ta ki [...........]."
+    },
+    {
+      "id": "WildwoodHarvestTree",
+      "topic": "Wildwood Harvest Tree",
+      "en": "The four humors flow close to the surface in this Wildwood, lifeblood just beneath the skin. Pierce it lightly, and the Draíocht does not react harshly. A properly maintained flow, subtle and gradual, may allow me to accumulate that which I seek.",
+      "tr": "Dört humor bu Wildwood'da yüzeye yakın akıyor, tam derinin altında can suyu. Hafifçe deşersen Draíocht sert tepki vermiyor. Doğru sürdürülen ince ve kademeli bir akış aradığımı biriktirmeme izin verebilir."
+    },
+    {
+      "id": "WildwoodMajiProclamationOne",
+      "topic": "Wildwood Maji Proclamation One",
+      "en": "Welcome, traveller. You are safe here. The Viridian Wildwood is a gift to all those with peace in their hearts. ",
+      "tr": "Hoş geldin, yolcu. Burada güvendesin. Viridian Wildwood, kalbinde barış olan herkese bir armağan."
+    },
+    {
+      "id": "WildwoodMajiProclamationTwo",
+      "topic": "Wildwood Maji Proclamation Two",
+      "en": "We, the Maji, mark this land as the future home of the Azmeri. Our people will prosper in safety.",
+      "tr": "Biz, Maji, bu toprağı Azmeri'nin gelecekteki yurdu olarak işaretliyoruz. Halkımız güvenlik içinde gelişecek."
+    },
+    {
+      "id": "WildwoodKingGlyphOne",
+      "topic": "Wildwood King Glyph One",
+      "en": "I do not know where I am. I do not understand how I came to be. I heard a single word spoken in darkness, a Name, ripping me from nothingness into the exquisite light of meaning. This is my first moment without pain, without endless agony. This place... this span of partial realness... it resists my being, but I refuse to go back.\r\n\r\nI must help my people... let this be my declaration. I exist, and I <i>{will} save them.",
+      "tr": "Nerede olduğumu bilmiyorum. Nasıl var olduğumu anlamıyorum. Karanlıkta tek bir sözcük işittim, bir İsim, beni hiçlikten anlamın muhteşem ışığına söküp aldı. Acısız, sonsuz ıstırapsız ilk anım bu. Bu yer... bu kısmi gerçeklik aralığı... varlığıma direniyor ama geri dönmeyi reddediyorum.\r\n\r\nHalkıma yardım etmeliyim... bu benim ilanım olsun. Varım ve onları <i>{kurtaracağım}."
+    },
+    {
+      "id": "WildwoodKingGlyphTwo",
+      "topic": "Wildwood King Glyph Two",
+      "en": "I am beginning to understand more of this Wildwood, as a traveller called it. There is a consciousness in all things. This place dances with motes of meaning, of thought, of belief. The dust of reality, bright and many-coloured. They are beautiful, but they will impede my efforts. I must become darkness if I am to save my kind from eternal torment. I have no choice.",
+      "tr": "Yolcunun dediği gibi bu Wildwood'u biraz daha anlamaya başlıyorum. Her şeyde bir bilinç var. Bu yer anlam, düşünce ve inanç zerreleriyle dans ediyor. Gerçekliğin tozu, parlak ve çok renkli. Güzeller ama çabalarımı engelleyecekler. Türümü sonsuz işkenceden kurtarmak için karanlık olmalıyım. Başka seçeneğim yok."
+    },
+    {
+      "id": "WildwoodGoddessStatueGlyph",
+      "topic": "Wildwood Goddess Statue Glyph",
+      "en": "We honour the Goddess, [........<i>{illegible}........] the Sisters Three, [...............] the most humble. All that we are, we owe to her. [..............] Viridian Wildwood [.........] apart from [.....], cold, and sorrow. ",
+      "tr": "Tanrıça'yı onurlandırıyoruz, [........<i>{okunmuyor}........] Sisters Three, [...............] en alçakgönüllüsü. Ne olduysak ona borçluyuz. [..............] Viridian Wildwood [.........] dışında [.....], soğuk ve keder."
+    },
+    {
+      "id": "WildwoodSingleStatueGlyph",
+      "topic": "Wildwood Single Statue Glyph",
+      "en": "[...<i>{illegible}..........] sister [..................................] you will never be forgotten.",
+      "tr": "[...<i>{okunmuyor}..........] kız kardeş [..................................] asla unutulmayacaksın."
+    },
+    {
+      "id": "WildwoodWarringSistersGlyph",
+      "topic": "Wildwood Warring Sisters Glyph",
+      "en": "[....<i>{illegible}................] two of the Three Sisters [...................................] the battlefield [........................................] the warrior [.......................................................................] the sign of the black bird [.........................]!",
+      "tr": "[....<i>{okunmuyor}................] Sisters Three'den ikisi [...................................] savaş alanı [........................................] savaşçı [.......................................................................] kara kuşun işareti [.........................]!"
+    }
+  ]
+}

@@ -1,0 +1,540 @@
+{
+  "npc": "Cavas",
+  "league": "synthesis",
+  "dialogues": [
+    {
+      "id": "VenariusIntroduction",
+      "topic": "Venarius Introduction",
+      "en": "An exile...? Please, you must help me.\r\n\r\nI-... I don't know where I am or how I got here. I don't remember my name... I don't-... I don't remember anything. I suppose for now you can call me... Cavas...\r\n",
+      "tr": "Bir sürgün mü...? Lütfen, bana yardım etmelisin.\r\n\r\nN-... Nerede olduğumu, buraya nasıl geldiğimi bilmiyorum. Adımı hatırlamıyorum... Hiçbir şeyi... hatırlamıyorum. Şimdilik bana... Cavas diyebilirsin sanırım...\r\n"
+    },
+    {
+      "id": "VenariusNexusQuest",
+      "topic": "Venarius Nexus Quest",
+      "en": "All these memories we've collected... when I gaze upon them, I feel as though I'm close to remembering something important. Like there are memories trapped in my mind but I just can't quite reach them.\r\n\r\nOh. Oh dear. Oh DEAR! I've remembered something! Exile, it is time we go to the Nexus.",
+      "tr": "Topladığımız bütün bu anılar... onlara baktıkça önemli bir şeyi hatırlamak üzereymişim gibi geliyor. Sanki kafamda sıkışıp kalmış anılar var da bir türlü uzanıp tutamıyorum.\r\n\r\nAh. Eyvah. Eyvah, eyvah! Bir şey hatırladım! Sürgün, Nexus'a gitme vakti geldi."
+    },
+    {
+      "id": "VenariusNexusQuest2",
+      "topic": "Venarius Nexus Quest 2",
+      "en": "I remember this! This place is the Nexus of... uh... something. The name doesn't matter. What matters is what it can do! A doorway! A doorway into these memories!\r\n\r\nHere. Take them and lay them out in this machine. It will reinforce the stability of the memories. They won't last too long, mind you, but they'll remain long enough to be explored. Build a path to the memories that lay out of reach. I'm sure this will help us. Sure of it!",
+      "tr": "Bunu hatırlıyorum! Burası şunun Nexus'u... şey... bir şeyin. Adı önemli değil. Önemli olan ne yapabildiği! Bir kapı! Bu anılara açılan bir kapı!\r\n\r\nAl. Bunları al ve şu makineye diz. Anıların kararlılığını pekiştirecek. Çok uzun dayanmazlar ama keşfetmeye yetecek kadar durur. Erişemediğimiz anılara giden bir yol kur. Eminim bu işimize yarayacak. Eminim!"
+    },
+    {
+      "id": "VenariusNexusQuest3",
+      "topic": "Venarius Nexus Quest 3",
+      "en": "Yes, that was wonderful exile. For a brief moment I felt whole again. Here, let me try something...\r\n\r\nHello Exile, my name is-...\r\n\r\nOh. Oh dear. I thought, maybe... But no.\r\n\r\nWell perhaps we can try again. Though the machine seems to keep the memories more stable, they still degrade. Keep that in mind - because I'm not so sure I will be able to.",
+      "tr": "Evet, harikaydı sürgün. Kısacık bir an kendimi bütün hissettim. Dur, bir şey deneyeyim...\r\n\r\nMerhaba Sürgün, benim adım...\r\n\r\nAh. Eyvah. Sandım ki belki... Ama hayır.\r\n\r\nBelki yeniden deneyebiliriz. Makine anıları daha kararlı tutuyor gibi ama yine de bozuluyorlar. Bunu aklında tut, çünkü ben tutabileceğimden pek emin değilim."
+    },
+    {
+      "id": "VenariusQuestOffering",
+      "topic": "Venarius Quest Offering",
+      "en": "I don't know who I am, but I do know that this... thing here is important. That there are answers inside.\r\n\r\nYou look strong... Could you spare a moment to help an old man? Perhaps we can solve this mystery together.",
+      "tr": "Kim olduğumu bilmiyorum ama buradaki şeyin... önemli olduğunu biliyorum. İçinde cevaplar var.\r\n\r\nGüçlü görünüyorsun... Yaşlı bir adama yardım etmek için bir dakikanı ayırır mısın? Belki bu gizemi birlikte çözeriz."
+    },
+    {
+      "id": "VenariusFirstMissionComplete",
+      "topic": "Venarius First Mission Complete",
+      "en": "I... I think this was a memory of mine. It has been corrupted, but I indeed recall fragments... A sunny day at the beach when I was but a boy. I remember the warm sand between my toes. I chose a seashell to bring home... A happy day. \r\n\r\nBut... I do not remember taking the shell home. I do not remember home at all. So much is yet missing... Wait! I remember seeing another of these memories. Where was it? Oh dear. I don't remember... \r\n\r\nI'll take this with me. I might remember if I take it with me. I hope we run into each other again soon.\r\n",
+      "tr": "Ben... Bu galiba benim anılarımdan biriydi. Bozulmuş ama gerçekten bazı parçalarını hatırlıyorum... Çocukken güneşli bir gün, sahilde. Ayak parmaklarımın arasındaki sıcak kumu hatırlıyorum. Eve götürmek için bir deniz kabuğu seçtim... Mutlu bir gün.\r\n\r\nAma... kabuğu eve götürdüğümü hatırlamıyorum. Evi hiç hatırlamıyorum. Daha çok şey eksik... Dur! Bu anılardan bir tane daha gördüğümü hatırlıyorum. Neredeydi? Eyvah. Hatırlamıyorum...\r\n\r\nBunu yanıma alacağım. Yanımda olursa belki hatırlarım. Umarım yakında yine karşılaşırız.\r\n"
+    },
+    {
+      "id": "VenariusFirstMissionFailed",
+      "topic": "Venarius First Mission Failed",
+      "en": "I thought for a moment I knew that place... I cannot be sure, and now it is gone. Oh dear... Wait...! I think I remember seeing another one of these memories somewhere... Where was it? Oh dear. I don't remember. \r\n\r\nI must have a look around. It was around here somewhere... Or was it back in that cave? Was I in a cave? Hmm.\r\n",
+      "tr": "Bir an o yeri tanıdığımı sandım... Emin değilim, şimdi de gitti. Eyvah... Dur...! Bu anılardan bir tane daha gördüğümü hatırlıyorum, bir yerlerde... Neredeydi? Eyvah. Hatırlamıyorum.\r\n\r\nEtrafa bakmalıyım. Şu civardaydı... Yoksa şu mağarada mıydı? Mağarada mıydım ben? Hmm.\r\n"
+    },
+    {
+      "id": "VenariusMissionFail",
+      "topic": "Venarius Mission Fail",
+      "en": "It's alright, exile. I'm sure that memory was nothing I truly needed... after all, how many memories does a man really need to be considered himself again? We'll keep looking.",
+      "tr": "Önemli değil, sürgün. O anı gerçekten ihtiyacım olan bir şey değildi eminim... Zaten bir adamın yeniden kendisi olması için kaç anıya ihtiyacı var ki? Aramaya devam edeceğiz."
+    },
+    {
+      "id": "VenariusMissionStart",
+      "topic": "Venarius Mission Start",
+      "en": "An exile...? Please, you must help me -\r\n\r\nOh, it's you, my friend. I can't seem to hold on to my thoughts for long... \r\n\r\nCan you spare another minute to help me? Enter this memory... let us experience it together so that we might ascertain its owner.\r\n",
+      "tr": "Bir sürgün mü...? Lütfen, bana yardım etmelisin -\r\n\r\nAh, sensin dostum. Düşüncelerimi pek uzun tutamıyorum...\r\n\r\nBir dakikanı daha ayırıp bana yardım edebilir misin? Bu anıya gir... sahibini anlamak için birlikte yaşayalım.\r\n"
+    },
+    {
+      "id": "VenariusAboutMemories",
+      "topic": "Venarius About Memories",
+      "en": "Even shattered as I am, I know that memories floating around like this is not... normal. I believe something terrible has happened to me. \r\n\r\nWhat if other men fall victim? What if mothers forget their children? What if... what if the children are left alone and scared to fend for themselves in a world of nightmare? Exile, can you fathom the horror?\r\n",
+      "tr": "Parçalanmış olsam bile bu şekilde ortalıkta süzülen anıların... normal olmadığını biliyorum. Başıma korkunç bir şey gelmiş olmalı.\r\n\r\nYa başka adamlar da kurban olursa? Ya anneler çocuklarını unutursa? Ya çocuklar bir kâbus dünyasında tek başına, korkmuş, kendi başlarının çaresine bakmak zorunda kalırsa? Sürgün, bu dehşeti hayal edebiliyor musun?\r\n"
+    },
+    {
+      "id": "VenariusAboutPast1",
+      "topic": "Venarius About Past 1",
+      "en": "I remember nothing at all, save the flash of the sun on my mortal skin in a dream. I was a living man. I know I was. Ask me again when we have retrieved further memories, and I shall hopefully have more to tell you.",
+      "tr": "Hiçbir şey hatırlamıyorum, bir rüyada ölümlü tenimde güneşin parıltısı dışında. Yaşayan bir adamdım. Biliyorum. Biraz daha anı topladığımızda tekrar sor, umarım anlatacak daha çok şeyim olur."
+    },
+    {
+      "id": "VenariusAboutPast2",
+      "topic": "Venarius About Past 2",
+      "en": "I was... a good man! I fought for God. I remember saying so. That symbol... the Descry... it stirs my half-remembered blood to think of it. I wanted to do good things. Important things. Can you imagine finding the truth of oneself on the wrong side of morality? I have thought long on this fearful notion... but now I know, exile, and that relieves me. I am no longer afraid to recover more of my memories.",
+      "tr": "Ben... iyi bir adamdım! Tanrı için savaştım. Öyle dediğimi hatırlıyorum. O sembol... Descry... düşününce yarı hatırladığım kanım kaynıyor. İyi şeyler yapmak istedim. Önemli şeyler. Kendi gerçeğini ahlakın yanlış tarafında bulmayı hayal edebiliyor musun? Bu korkunç düşünce üzerine uzun uzun düşündüm... ama şimdi biliyorum, sürgün, ve bu içimi rahatlatıyor. Artık daha çok anımı geri almaktan korkmuyorum."
+    },
+    {
+      "id": "VenariusAboutPast3",
+      "topic": "Venarius About Past 3",
+      "en": "I'm certain now that I was a Templar. Yes, I remember watching their mighty parades through Oriath Square as a child, and I can still feel that sense of satisfaction the day I truly donned the mantle. All of the pain and sacrifice was worth it, to do good, to protect mankind... to protect the children...",
+      "tr": "Artık eminim ki bir Tapınakçıydım. Evet, çocukken Oriath Meydanı'ndaki görkemli geçit törenlerini izlediğimi hatırlıyorum ve cüppeyi gerçekten giydiğim günkü o tatmin duygusunu hâlâ hissedebiliyorum. İyilik yapmak, insanlığı korumak... çocukları korumak için bütün acıya, bütün fedakârlığa değerdi..."
+    },
+    {
+      "id": "VenariusAboutPast4",
+      "topic": "Venarius About Past 4",
+      "en": "I was a Templar, yes, but now I remember that I secretly despised them. I understood that they were a diseased organization prone to brutal oppression. Friend, was I exiled as well? I cannot imagine my resentment would have gone over well with my superiors. Maybe I kept my thoughts to myself and lived a life of quiet desperation, but I feel like I was the kind of man to act.\r\n\r\nSo what did I do?\r\n",
+      "tr": "Evet, bir Tapınakçıydım ama şimdi onlardan gizlice nefret ettiğimi hatırlıyorum. Hastalıklı, acımasız baskıya yatkın bir örgüt olduklarını anlamıştım. Dostum, ben de mi sürgün edildim? Kinimin üstlerimce hoş karşılanmış olacağını hayal edemiyorum. Belki düşüncelerimi kendime saklayıp sessiz bir umutsuzluk içinde yaşadım ama hareket eden türden bir adam olduğumu hissediyorum.\r\n\r\nPeki ne yaptım?\r\n"
+    },
+    {
+      "id": "VenariusAboutBridges",
+      "topic": "Venarius About Bridges",
+      "en": "Exile, there is something about all this that I cannot fathom. The memories I somewhat understand. A man's thoughts, a woman's remembrance, a child's sorrow - these things come from the living, or the once-living. They are real. But the ancient bridges that you cross between memories? Those were already out there. They came from no man, woman, or child of our land.\r\n\r\nI suspect those pathways are not made of the iron we think we see. To dwell on their origins or true nature could send one over the brink, I suspect!\r\n",
+      "tr": "Sürgün, bütün bunlarda kavrayamadığım bir şey var. Anıları biraz anlıyorum. Bir adamın düşünceleri, bir kadının hatırası, bir çocuğun kederi; bunlar yaşayanlardan ya da bir zamanlar yaşamış olanlardan geliyor. Gerçekler. Ama anıların arasında geçtiğin o kadim köprüler? Onlar zaten oradaydı. Bizim diyarımızın hiçbir erkeğinden, kadınından, çocuğundan gelmediler.\r\n\r\nBu yolların gördüğümüzü sandığımız demirden yapılmadığından şüpheleniyorum. Kökenleri ya da gerçek doğaları üstüne kafa yormak insanı uçuruma sürükleyebilir!\r\n"
+    },
+    {
+      "id": "VenariusAboutItemSynth",
+      "topic": "Venarius About Item Synth",
+      "en": "These are memories, yes, but they are also real in a sense. We feel pain within them. We find real material objects within them. Yet some of these objects are not quite right. It is as though they are stuck, half-remembered. \r\n\r\nThere's a device in the Nexus that seems attuned to such objects. It seems to draw upon their properties to create something new. Its creator must have been seeking something very important in his or her past... I wonder if they ever found it.\r\n",
+      "tr": "Bunlar anı, evet, ama bir bakıma gerçek de. İçlerinde acı hissediyoruz. İçlerinde gerçek maddi nesneler buluyoruz. Yine de bu nesnelerden bazıları pek yerinde değil. Sanki sıkışmışlar, yarı hatırlanmış gibiler.\r\n\r\nNexus'ta bu tür nesnelere ayarlanmış gibi görünen bir cihaz var. Özelliklerinden yararlanıp yepyeni bir şey yaratıyor sanki. Yaratıcısı geçmişinde çok önemli bir şey arıyor olmalı... acaba bulabildi mi?\r\n"
+    },
+    {
+      "id": "VenariusMemoryRunTime",
+      "topic": "Venarius Memory Run Time",
+      "en": "It is time, friend. Energy courses through my being. I sense an opportunity to weave together my memories. Let us abscond to the Nexus!",
+      "tr": "Zamanı geldi dostum. Varlığımdan enerji akıyor. Anılarımı birbirine örmek için bir fırsat sezinliyorum. Hadi Nexus'a sıvışalım!"
+    },
+    {
+      "id": "VenariusGenericErrorRandom",
+      "topic": "Venarius Generic Error Random",
+      "en": "An exile...? Please, you must help me... do... something...",
+      "tr": "Bir sürgün mü...? Lütfen, bana yardım etmelisin... bir şey... yap..."
+    },
+    {
+      "id": "VenariusGenericError2",
+      "topic": "Venarius Generic Error 2",
+      "en": "An exile...? Please, you must help me... do... something... I can't remember...",
+      "tr": "Bir sürgün mü...? Lütfen, bana yardım etmelisin... bir şey... yap... Hatırlayamıyorum..."
+    },
+    {
+      "id": "VenariusGenericError3",
+      "topic": "Venarius Generic Error 3",
+      "en": "Oh, hello there! I was meant to do something, but I can't for the life of me remember what... Let's try this again later.",
+      "tr": "Ah, merhaba! Bir şey yapmam gerekiyordu ama ne olduğunu bir türlü hatırlayamıyorum... Bunu sonra tekrar deneyelim."
+    },
+    {
+      "id": "VenariusAboutZana",
+      "topic": "Venarius About Zana",
+      "en": "I sense within myself a natural affinity for the curious. I am not overly curious myself, but rather, I appreciate the rare resource that is a scientific soul. The child's work is crucial to protect mankind from the nightmare that lurks... out there. Her work must continue no matter the cost.",
+      "tr": "İçimde meraklılara karşı doğal bir yakınlık hissediyorum. Kendim pek meraklı değilim ama bilimsel ruhun ne kadar nadir bir kaynak olduğunu takdir ediyorum. Çocuğun işi, insanlığı oralarda gizlenen kâbustan korumak için çok önemli. Çalışması ne pahasına olursa olsun sürmeli."
+    },
+    {
+      "id": "VenariusAboutEinhar",
+      "topic": "Venarius About Einhar",
+      "en": "That man is quite ...jolly, but he doesn't seem to be able to see me yet. Perhaps that will change when I regain my memories.",
+      "tr": "Şu adam epey... neşeli ama beni henüz göremiyor gibi. Belki anılarımı geri kazandığımda bu değişir."
+    },
+    {
+      "id": "VenariusAboutJun",
+      "topic": "Venarius About Jun",
+      "en": "Sometimes I think she senses my presence, but she is too surrounded by ghosts of her own to take heed of me.",
+      "tr": "Bazen varlığımı sezdiğini düşünüyorum ama kendi hayaletleriyle o kadar çevrili ki bana kulak veremiyor."
+    },
+    {
+      "id": "VenariusAboutNavali",
+      "topic": "Venarius About Navali",
+      "en": "The revenant looks right at my eyes when I try to talk to her. She listens, but has nothing to say to me. What does that mean, exile?",
+      "tr": "Revenant ona konuşmaya çalıştığımda tam gözlerime bakıyor. Dinliyor ama bana diyecek bir şeyi yok. Bu ne anlama geliyor, sürgün?"
+    },
+    {
+      "id": "VenariusAboutAlva",
+      "topic": "Venarius About Alva",
+      "en": "The treasure hunter has her eye on one thing and one thing only. If she senses my presence, she gives it no notice, for I do not gleam of gold.",
+      "tr": "Hazine avcısının gözü tek bir şeyde ve yalnızca onda. Varlığımı sezse bile aldırmıyor, çünkü ben altın gibi parlamıyorum."
+    },
+    {
+      "id": "VenariusAboutNiko",
+      "topic": "Venarius About Niko",
+      "en": "The miner is the only one, other than you, who can hear me in my current form. We converse at length, and his conversations help me keep my wits about me in this time of loneliness, but at times he seems to speak to others that not even I can perceive. There is too much competition for his attention.",
+      "tr": "Madenci, şu anki hâlimde beni duyabilen, senden başka tek kişi. Uzun uzun konuşuyoruz ve bu yalnızlık zamanında sohbetleri aklımı başımda tutmama yardım ediyor, ama bazen benim bile algılayamadığım başkalarıyla konuşuyormuş gibi görünüyor. Dikkati için çok fazla rakip var."
+    },
+    {
+      "id": "VenariusWildGreetingsRandom",
+      "topic": "Venarius Wild Greetings Random",
+      "en": "Please! Kind soul!",
+      "tr": "Lütfen! Hayırsever ruh!"
+    },
+    {
+      "id": "VenariusWildGreetings2",
+      "topic": "Venarius Wild Greetings 2",
+      "en": "Oh, lost again...",
+      "tr": "Ah, yine kayboldum..."
+    },
+    {
+      "id": "VenariusWildGreetings3",
+      "topic": "Venarius Wild Greetings 3",
+      "en": "Oh dear, oh dear, oh dear...",
+      "tr": "Eyvah, eyvah, eyvah..."
+    },
+    {
+      "id": "VenariusSynthMemoryCoastC",
+      "topic": "Venarius Synth Memory Coast C",
+      "en": " This memory seems ancient. I do not believe this was mine, and I hope I never learn more of it.",
+      "tr": "Bu anı kadim görünüyor. Benim olduğuna inanmıyorum ve umarım hakkında daha fazlasını hiç öğrenmem."
+    },
+    {
+      "id": "VenariusSynthMemoryAcidCaveC",
+      "topic": "Venarius Synth Memory Acid Cave C",
+      "en": "Oh dear. I don't know whose memory this was, but they were far too young for such cruelty. Sometimes, exile, mankind makes me weep. Who could create such an inhuman system of exploitation, and for what purpose?",
+      "tr": "Eyvah. Bu kimin anısıydı bilmiyorum ama böyle bir zulüm için fazla gençlerdi. Bazen, sürgün, insanlık beni ağlatıyor. Böylesine insanlık dışı bir sömürü düzenini kim yaratır, hangi amaçla?"
+    },
+    {
+      "id": "VenariusSynthMemoryArchivesC",
+      "topic": "Venarius Synth Memory Archives C",
+      "en": "Exile, was this me? I'm no master of the spoken or written word, so I don't think I was a scholar.",
+      "tr": "Sürgün, bu ben miydim? Konuşmada ya da yazıda usta değilim, o yüzden âlim olduğumu sanmıyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryAshenWoodC",
+      "topic": "Venarius Synth Memory Ashen Wood C",
+      "en": "Oh dear, such violence and hate... I wonder why the tribes were at war. It's clear this is not something I ever experienced, at least.",
+      "tr": "Eyvah, ne şiddet, ne nefret... kabileler neden savaşıyordu acaba. En azından benim hiç yaşamadığım bir şey olduğu belli."
+    },
+    {
+      "id": "VenariusSynthMemoryBazaarC",
+      "topic": "Venarius Synth Memory Bazaar C",
+      "en": "Oh, exile, though I am a mere shade with only figments of memory, I can say with certainty that no man has ever felt the nuances of rage and love so strongly. His was the strongest memory I have ever felt, an imprint of his entire essence. His name... was Victario.",
+      "tr": "Ah, sürgün, ben anılardan arta kalan birkaç hayalle sadece bir gölge olsam da kesin olarak söyleyebilirim ki hiçbir insan öfkenin ve sevginin inceliklerini bu kadar güçlü hissetmemiştir. Şimdiye kadar hissettiğim en güçlü anıydı, bütün özünün bir izi. Adı... Victario'ydu."
+    },
+    {
+      "id": "VenariusSynthMemoryBeachC",
+      "topic": "Venarius Synth Memory Beach C",
+      "en": "I saw you through someone else's eyes, exile! That was a memory from someone that knew you! He was relieved to see you. Were you close?",
+      "tr": "Seni bir başkasının gözlerinden gördüm, sürgün! Seni tanıyan birinin anısıydı! Seni görünce rahatlamıştı. Yakın mıydınız?"
+    },
+    {
+      "id": "VenariusSynthMemoryBellyC",
+      "topic": "Venarius Synth Memory Belly C",
+      "en": "Who was that, exile? I felt such drive and focus. Nothing mattered but my one goal. It was... terrifying.",
+      "tr": "O kimdi, sürgün? Öyle bir azim ve odak hissettim. Tek hedefimden başka hiçbir şeyin önemi yoktu. Korkunçtu."
+    },
+    {
+      "id": "VenariusSynthMemoryCaveC",
+      "topic": "Venarius Synth Memory Cave C",
+      "en": "The last vestiges of human thought in a woman consumed by madness... she saw her beloved in every passing ship, and sang to them all, never realizing their true fates.",
+      "tr": "Delilikle yutulmuş bir kadında insan düşüncesinin son kalıntıları... geçen her gemide sevgilisini görüyor ve hepsine şarkı söylüyordu, onların gerçek kaderini hiç anlamadan."
+    },
+    {
+      "id": "VenariusSynthMemoryAntiquaryC",
+      "topic": "Venarius Synth Memory Antiquary C",
+      "en": "Exile, I think a historian somewhere made a grave mistake by keeping quiet.",
+      "tr": "Sürgün, sanırım bir yerlerde bir tarihçi sessiz kalarak büyük bir hata yaptı."
+    },
+    {
+      "id": "VenariusSynthMemoryArachnidTombC",
+      "topic": "Venarius Synth Memory Arachnid Tomb C",
+      "en": "Eugh, no! I can still feel them crawling on me!",
+      "tr": "Öf, hayır! Üzerimde sürünüyorlarmış gibi hâlâ hissediyorum!"
+    },
+    {
+      "id": "VenariusSynthMemoryBathsC",
+      "topic": "Venarius Synth Memory Baths C",
+      "en": "I find myself less perturbed by that memory than I should be. It was almost... peaceful. What does that say about me?",
+      "tr": "Bu anıdan olması gerekenden daha az rahatsızım. Neredeyse... huzurluydu. Bu benim hakkımda ne söylüyor?"
+    },
+    {
+      "id": "VenariusSynthMemoryCanalsC",
+      "topic": "Venarius Synth Memory Canals C",
+      "en": "Such suffering and loss in this world... sometimes I wonder if I'm better off not remembering.",
+      "tr": "Bu dünyada ne acı ne kayıp var... bazen hatırlamamak benim için daha iyi mi diye düşünüyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryCausewayC",
+      "topic": "Venarius Synth Memory Causeway C",
+      "en": " I could almost feel the blade. What a chilling moment from a terrible time in history. Far older than I, I'm afraid.",
+      "tr": "Neredeyse bıçağı hissedebiliyordum. Tarihin korkunç bir zamanından ürpertici bir an. Korkarım benden çok daha eski."
+    },
+    {
+      "id": "VenariusSynthMemoryCaveMineC",
+      "topic": "Venarius Synth Memory Cave Mine C",
+      "en": "It seems the Empire was harsher than even its citizens knew. I doubt their bodies were ever found.",
+      "tr": "Görünüşe göre İmparatorluk vatandaşlarının bildiğinden bile daha sertmiş. Cesetlerinin hiç bulunduğundan şüpheliyim."
+    },
+    {
+      "id": "VenariusSynthMemoryCellsC",
+      "topic": "Venarius Synth Memory Cells C",
+      "en": "I fear that man never again saw the light of day. I'm so grateful I was never incarcerated.",
+      "tr": "Korkarım o adam gün ışığını bir daha hiç görmedi. Hapse atılmadığım için çok minnettarım."
+    },
+    {
+      "id": "VenariusSynthMemoryChambersC",
+      "topic": "Venarius Synth Memory Chambers C",
+      "en": "Oh, exile, I was caught up in the memory. It felt so familiar. Was it one of mine?",
+      "tr": "Ah, sürgün, anıya kapıldım. Çok tanıdık hissettirdi. Benimkilerden biri miydi?"
+    },
+    {
+      "id": "VenariusSynthMemoryColosseumC",
+      "topic": "Venarius Synth Memory Colosseum C",
+      "en": "From the look of the carnage around that 'Daresso' person, I think that ancient gladiator was in for quite a surprise.",
+      "tr": "'Daresso' denen kişinin çevresindeki kıyıma bakılırsa o kadim gladyatör büyük bir sürprizle karşılaşmış."
+    },
+    {
+      "id": "VenariusSynthMemoryControlBlocksC",
+      "topic": "Venarius Synth Memory Control Blocks C",
+      "en": "I don't think I was some sort of cultist... his urge toward self-destruction was overwhelming.",
+      "tr": "Bir tür tarikat üyesi olduğumu sanmıyorum... onun kendini yok etme dürtüsü ezici bir şeydi."
+    },
+    {
+      "id": "VenariusSynthMemoryCryptC",
+      "topic": "Venarius Synth Memory Crypt C",
+      "en": "Exile... the sensation... that man recalled another memory while I was in his memory... but I couldn't see that one! Why did he leave, I wonder?",
+      "tr": "Sürgün... his... o adam ben onun anısındayken başka bir anıyı hatırladı... ama onu göremedim! Merak ediyorum, neden gitti?"
+    },
+    {
+      "id": "VenariusSynthMemoryDarkForestC",
+      "topic": "Venarius Synth Memory Dark Forest C",
+      "en": "Hmm... a ritual of some sort. I do not recognise the names, though they sound Ezomyte to my ear. Silly superstitions, if you ask me.",
+      "tr": "Hmm... bir tür ritüel. İsimleri tanımıyorum ama kulağıma Ezomyte gibi geliyor. Bana sorarsan saçma batıl inançlar."
+    },
+    {
+      "id": "VenariusSynthMemoryDriedLakeC",
+      "topic": "Venarius Synth Memory Dried Lake C",
+      "en": "Exile... this is a memory I would rather not have experienced. How nauseating.",
+      "tr": "Sürgün... bu yaşamamayı tercih edeceğim bir anıydı. Ne mide bulandırıcı."
+    },
+    {
+      "id": "VenariusSynthMemoryDungeonC",
+      "topic": "Venarius Synth Memory Dungeon C",
+      "en": "Ohh, such might, exile. I felt so strong, yet I felt I was losing control. Another memory that felt too ancient to be mine, however.",
+      "tr": "Ohh, ne büyük güç, sürgün. Çok güçlü hissettim ama kontrolü yitirdiğimi de hissettim. Yine de benim olamayacak kadar kadim bir anı daha."
+    },
+    {
+      "id": "VenariusSynthMemoryFieldsC",
+      "topic": "Venarius Synth Memory Fields C",
+      "en": "Thank the Gods I'm no Ezomyte, exile. I'd not stand for such treatment.",
+      "tr": "Tanrılara şükür Ezomyte değilim, sürgün. Böyle muameleye katlanmazdım."
+    },
+    {
+      "id": "VenariusSynthMemoryFissureC",
+      "topic": "Venarius Synth Memory Fissure C",
+      "en": "Maligaro... that name rings a bell... was it mine? No... this memory feels too old.",
+      "tr": "Maligaro... bu isim bir çan çaldırıyor... benim miydi? Hayır... bu anı fazla eski."
+    },
+    {
+      "id": "VenariusSynthMemoryForestC",
+      "topic": "Venarius Synth Memory Forest C",
+      "en": "Can such a horrible tale be true? I pray not. It is no memory of mine, of that I am certain.",
+      "tr": "Bu kadar korkunç bir hikâye doğru olabilir mi? Umarım değildir. Benim anım değil, bundan eminim."
+    },
+    {
+      "id": "VenariusSynthMemoryForestCaveC",
+      "topic": "Venarius Synth Memory Forest Cave C",
+      "en": "Oh, my friend, these memories are sometimes too much to bear.",
+      "tr": "Ah dostum, bu anılar bazen katlanılmaz oluyor."
+    },
+    {
+      "id": "VenariusSynthMemoryGardenC",
+      "topic": "Venarius Synth Memory Garden C",
+      "en": "Oh, I remember this... Mother was never the same after that day. I wish I had understood at the time... I might have been able to do something.",
+      "tr": "Ah, bunu hatırlıyorum... Annem o günden sonra hiç eskisi gibi olmadı. Keşke o zaman anlasaydım... belki bir şey yapabilirdim."
+    },
+    {
+      "id": "VenariusSynthMemoryGlacierC",
+      "topic": "Venarius Synth Memory Glacier C",
+      "en": "What a barbaric memory. Were all Mutewind this vicious? I certainly hope I was not one of them.",
+      "tr": "Ne barbarca bir anı. Bütün Mutewind'ler bu kadar acımasız mıydı? Umarım onlardan biri değilimdir."
+    },
+    {
+      "id": "VenariusSynthMemoryGraveYardC",
+      "topic": "Venarius Synth Memory Grave Yard C",
+      "en": "Why is Wraeclast beset by such evils? My friend, we must find a way to protect the people.",
+      "tr": "Wraeclast neden böyle kötülüklere maruz? Dostum, halkı korumanın bir yolunu bulmalıyız."
+    },
+    {
+      "id": "VenariusSynthMemoryHauntC",
+      "topic": "Venarius Synth Memory Haunt C",
+      "en": "Quite the twist on that memory, exile, but I was never a servant, nor a manor-bound spirit. At least, as far as I know...",
+      "tr": "O anıya ilginç bir bükülme, sürgün ama ben hiçbir zaman bir hizmetkâr ya da bir malikâne ruhu olmadım. En azından bildiğim kadarıyla..."
+    },
+    {
+      "id": "VenariusSynthMemoryIcebergC",
+      "topic": "Venarius Synth Memory Iceberg C",
+      "en": "Exile! I felt a wolf's fur... whose life was that? So very different from what I expected!",
+      "tr": "Sürgün! Bir kurdun tüyünü hissettim... kimin hayatıydı bu? Beklediğimden çok farklı!"
+    },
+    {
+      "id": "VenariusSynthMemoryLibraryC",
+      "topic": "Venarius Synth Memory Library C",
+      "en": "The words of the story he read were... so poignant... and yet they escape me, like sand blown from the ridge of a dune.",
+      "tr": "Okuduğu hikâyenin sözleri... çok dokunaklıydı... ve yine de bir kum tepesinin sırtından savrulan kum gibi aklımdan kayıp gidiyor."
+    },
+    {
+      "id": "VenariusSynthMemoryLunarisC",
+      "topic": "Venarius Synth Memory Lunaris C",
+      "en": "We were just following orders. Hollow words. He didn't believe his own absolution.",
+      "tr": "Sadece emirleri yerine getiriyorduk. Boş sözler. Kendi aklanmasına bile kendisi inanmıyordu."
+    },
+    {
+      "id": "VenariusSynthMemoryLushCraterC",
+      "topic": "Venarius Synth Memory Lush Crater C",
+      "en": "If I still possessed a heart, it would now be broken. We are no strangers to the returning dead, but this was not my memory.",
+      "tr": "Hâlâ bir kalbim olsaydı şimdi kırılırdı. Geri dönen ölülere yabancı değiliz ama bu benim anım değildi."
+    },
+    {
+      "id": "VenariusSynthMemoryMesaC",
+      "topic": "Venarius Synth Memory Mesa C",
+      "en": "From what I've seen in my time with you, exile, the owner of that memory must have been uncommonly lucky to avoid Wraeclast's dangers. Or, seemingly, unlucky.",
+      "tr": "Seninle geçirdiğim sürede gördüklerime bakılırsa, o anının sahibi Wraeclast'in tehlikelerinden kaçınmak için sıra dışı şanslı olmalı. Ya da görünüşe göre şanssız."
+    },
+    {
+      "id": "VenariusSynthMemoryMineshaftC",
+      "topic": "Venarius Synth Memory Mineshaft C",
+      "en": "Some of these events have the ring of familiarity, yet I cannot place myself in this one. I suspect it is simply too old to be mine.",
+      "tr": "Bu olayların bazıları tanıdık geliyor ama kendimi bunun içine yerleştiremiyorum. Sadece benim olamayacak kadar eski olduğunu düşünüyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryMoonTempleC",
+      "topic": "Venarius Synth Memory Moon Temple C",
+      "en": "Such a strange evolution of beliefs... that is most assuredly not my memory. I know I was a man of conviction.",
+      "tr": "İnançların ne tuhaf bir evrimi... bu kesinlikle benim anım değil. Kanaat sahibi bir adam olduğumu biliyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryMushCaveC",
+      "topic": "Venarius Synth Memory Mush Cave C",
+      "en": "Wow... exile... that was a very strange memory. Certainly not my own.",
+      "tr": "Vay... sürgün... bu çok tuhaf bir anıydı. Kesinlikle benim değil."
+    },
+    {
+      "id": "VenariusSynthMemoryParkC",
+      "topic": "Venarius Synth Memory Park C",
+      "en": "I remember this well, exile. I remember hearing that snap in my dreams for many years.",
+      "tr": "Bunu iyi hatırlıyorum, sürgün. O çıtırtıyı yıllarca rüyalarımda duyduğumu hatırlıyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryPierC",
+      "topic": "Venarius Synth Memory Pier C",
+      "en": "I think this is one of mine, exile. I feel it: at eight years old, I was almost exiled by mere happenstance. If my mother had not found me and gotten the Templars to release me, I would have been lost...",
+      "tr": "Sanırım bu benimkilerden biri, sürgün. Hissediyorum: sekiz yaşındayken salt tesadüf yüzünden neredeyse sürgün edilecektim. Annem beni bulup Tapınakçılara bıraktırmasaydı kaybolmuştum..."
+    },
+    {
+      "id": "VenariusSynthMemoryPlateauC",
+      "topic": "Venarius Synth Memory Plateau C",
+      "en": "From what I've seen in my time with you, exile, the owner of that memory must have been uncommonly lucky to avoid Wraeclast's dangers. Or, seemingly, unlucky.",
+      "tr": "Seninle geçirdiğim sürede gördüklerime bakılırsa, o anının sahibi Wraeclast'in tehlikelerinden kaçınmak için sıra dışı şanslı olmalı. Ya da görünüşe göre şanssız."
+    },
+    {
+      "id": "VenariusSynthMemoryPoolsAndStreamsC",
+      "topic": "Venarius Synth Memory Pools And Streams C",
+      "en": "So peaceful. I could have dwelt in that memory forever. Alas, I do not think it belongs to me.",
+      "tr": "Ne huzurlu. O anıda sonsuza dek kalabilirdim. Yazık, benim olduğunu sanmıyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryPrisonC",
+      "topic": "Venarius Synth Memory Prison C",
+      "en": "How horrid! Are all people as corrupt, exile? Thankfully I'm certain this was not me.",
+      "tr": "Ne korkunç! Bütün insanlar bu kadar yozlaşmış mı, sürgün? Şükür ki bunun ben olmadığımdan eminim."
+    },
+    {
+      "id": "VenariusSynthMemoryQuarryC",
+      "topic": "Venarius Synth Memory Quarry C",
+      "en": "I don't think I was ever a slave. What did they find, I wonder?",
+      "tr": "Hiç köle olduğumu sanmıyorum. Acaba ne buldular?"
+    },
+    {
+      "id": "VenariusSynthMemoryReefC",
+      "topic": "Venarius Synth Memory Reef C",
+      "en": "I'm certain I was never exiled, and thank the Gods. What a terrible fate... oh... oh, dear. Sorry.",
+      "tr": "Hiç sürgün edilmediğimden eminim, Tanrılara şükür. Ne korkunç bir kader... ah... ah, eyvah. Pardon."
+    },
+    {
+      "id": "VenariusSynthMemoryRidgeC",
+      "topic": "Venarius Synth Memory Ridge C",
+      "en": "What a ghastly man. I pray it was not me.",
+      "tr": "Ne iğrenç bir adam. Dua ediyorum ben değilimdir."
+    },
+    {
+      "id": "VenariusSynthMemoryRooftopC",
+      "topic": "Venarius Synth Memory Rooftop C",
+      "en": "A changing of the guard? I don't think this was me, but it feels strangely familiar.",
+      "tr": "Nöbet değişimi mi? Bunun ben olduğumu sanmıyorum ama tuhaf bir şekilde tanıdık geliyor."
+    },
+    {
+      "id": "VenariusSynthMemoryRuinedTempleC",
+      "topic": "Venarius Synth Memory Ruined Temple C",
+      "en": "Was I a person of faith, exile? I think... I might have been. At the very least, I remember the trappings of faith, though I cannot say to which God.",
+      "tr": "İnançlı biri miydim, sürgün? Sanırım... olabilirim. En azından inancın görünümlerini hatırlıyorum, hangi Tanrı olduğunu söyleyemesem de."
+    },
+    {
+      "id": "VenariusSynthMemorySanctuaryC",
+      "topic": "Venarius Synth Memory Sanctuary C",
+      "en": "How curious... this feels familiar to me. What was inside the box? Perhaps another memory will tell us.",
+      "tr": "Ne ilginç... bu bana tanıdık geliyor. Kutunun içinde ne vardı? Belki bir başka anı bize söyler."
+    },
+    {
+      "id": "VenariusSynthMemoryScepterC",
+      "topic": "Venarius Synth Memory Scepter C",
+      "en": "Exile, what a horrible moment I just experienced. I feel for whoever this memory belonged to. I'm glad it was not mine.",
+      "tr": "Sürgün, az önce yaşadığım an ne korkunçtu. Bu anı kime aitse onun için üzülüyorum. Benim olmadığına sevindim."
+    },
+    {
+      "id": "VenariusSynthMemorySewersC",
+      "topic": "Venarius Synth Memory Sewers C",
+      "en": "Did I lead a life of crime? I don't think so... I expect this story did not end well. The Empire was not too kind to thieves.",
+      "tr": "Suç dolu bir hayat mı sürdüm? Sanmıyorum... Bu hikâyenin iyi bitmediğini tahmin ediyorum. İmparatorluk hırsızlara pek nazik değildi."
+    },
+    {
+      "id": "VenariusSynthMemorySlumsC",
+      "topic": "Venarius Synth Memory Slums C",
+      "en": "Was I poor and hungry on the streets of Sarn? I think not, exile. This memory feels foreign to me.",
+      "tr": "Sarn sokaklarında yoksul ve aç mıydım? Sanmıyorum, sürgün. Bu anı bana yabancı geliyor."
+    },
+    {
+      "id": "VenariusSynthMemorySolarisC",
+      "topic": "Venarius Synth Memory Solaris C",
+      "en": "He killed me. Exile! That Emperor Chitus, he cut me in half...! No, not me. I am no backstabber. I would have faced him head-on.",
+      "tr": "Beni o öldürdü. Sürgün! O İmparator Chitus, beni ortadan ikiye böldü...! Hayır, ben değil. Ben arkadan vuran biri değilim. Onunla yüz yüze çarpışırdım."
+    },
+    {
+      "id": "VenariusSynthMemorySpiderForestC",
+      "topic": "Venarius Synth Memory Spider Forest C",
+      "en": "Oh, no! I can still feel them crawling on me!",
+      "tr": "Ah, hayır! Üzerimde sürünüyorlarmış gibi hâlâ hissediyorum!"
+    },
+    {
+      "id": "VenariusSynthMemorySpiderThicketC",
+      "topic": "Venarius Synth Memory Spider Thicket C",
+      "en": "After that memory, I think I'm afraid of spiders.",
+      "tr": "O anıdan sonra galiba örümceklerden korkuyorum."
+    },
+    {
+      "id": "VenariusSynthMemorySwampBogC",
+      "topic": "Venarius Synth Memory Swamp Bog C",
+      "en": "Exile, this terrible memory is far too old to have been mine. Let's keep looking.",
+      "tr": "Sürgün, bu korkunç anı benim olamayacak kadar eski. Aramaya devam edelim."
+    },
+    {
+      "id": "VenariusSynthMemoryThicketC",
+      "topic": "Venarius Synth Memory Thicket C",
+      "en": "Oh dear, what a frightful situation. I don't think I did much midnight hiking, exile.",
+      "tr": "Eyvah, ne korkunç bir durum. Gece yürüyüşlerine pek çıktığımı sanmıyorum, sürgün."
+    },
+    {
+      "id": "VenariusSynthIncompleteMemoryRandom",
+      "topic": "Venarius Synth Incomplete Memory Random",
+      "en": "There was more to that memory, I'm sure of it. We must keep looking!",
+      "tr": "O anıda daha fazlası vardı, eminim. Aramaya devam etmeliyiz!"
+    },
+    {
+      "id": "VenariusSynthIncompleteMemory2",
+      "topic": "Venarius Synth Incomplete Memory 2",
+      "en": "That memory ended so suddenly... I wonder if perhaps we can find the whole memory somewhere.",
+      "tr": "O anı o kadar ani bitti ki... acaba bütün anıyı bir yerlerde bulabilir miyiz?"
+    },
+    {
+      "id": "VenariusSynthIncompleteMemory3",
+      "topic": "Venarius Synth Incomplete Memory 3",
+      "en": "I get the distinct impression that there's more to that memory than we've seen... Oh, I hope we find the rest of it soon!",
+      "tr": "O anıda gördüğümüzden fazlası olduğu izlenimini net şekilde alıyorum... Ah, umarım geri kalanını yakında buluruz!"
+    }
+  ]
+}

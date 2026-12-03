@@ -1,0 +1,888 @@
+{
+  "npc": "Tujen",
+  "league": "expedition",
+  "dialogues": [
+    {
+      "id": "TujenIntroGeneralWitch",
+      "topic": "Tujen Intro General Witch",
+      "en": "The name's Tujen. You've quite the aura of darkness. Glad to work with ya. That's just the kind of temperament this Wraeclast demands.",
+      "tr": "Adım Tujen. Epey karanlık bir aurın var. Seninle çalışmak hoşuma gitti. Bu Wraeclast'in gerektirdiği mizaç tam da bu."
+    },
+    {
+      "id": "TujenIntroGeneralScion",
+      "topic": "Tujen Intro General Scion",
+      "en": "The name's Tujen. You're to do the dirty work while we do the diggin'. It's as good an alliance as any. Well, let's hop to it.",
+      "tr": "Adım Tujen. Biz kazarken kirli işi sen yapacaksın. Her anlaşma kadar iyi bir ittifak. Hadi, harekete geçelim."
+    },
+    {
+      "id": "TujenIntroGeneralRanger",
+      "topic": "Tujen Intro General Ranger",
+      "en": "The name's Tujen. You're to do the dirty work while we do the diggin'. It's as good an alliance as any. Well, let's hop to it.",
+      "tr": "Adım Tujen. Biz kazarken kirli işi sen yapacaksın. Her anlaşma kadar iyi bir ittifak. Hadi, harekete geçelim."
+    },
+    {
+      "id": "TujenIntroGeneralDuelist",
+      "topic": "Tujen Intro General Duelist",
+      "en": "The name's Tujen. You're to do the dirty work while we do the diggin'. It's as good an alliance as any. Well, let's hop to it.",
+      "tr": "Adım Tujen. Biz kazarken kirli işi sen yapacaksın. Her anlaşma kadar iyi bir ittifak. Hadi, harekete geçelim."
+    },
+    {
+      "id": "TujenIntroGeneralShadow",
+      "topic": "Tujen Intro General Shadow",
+      "en": "Name's Tujen. You've as murderous an edge as I've ever seen, though you hide it with a pleasant smile. Normally, I'd stay far away from one such as you, but this Wraeclast demands a bit of darkness. We'll get on just fine.",
+      "tr": "Adım Tujen. Gördüğüm en katil keskinliğe sahipsin ama hoş bir gülümsemeyle gizliyorsun. Normalde senin gibilerden uzak dururdum ama bu Wraeclast biraz karanlık istiyor. Gayet iyi anlaşırız."
+    },
+    {
+      "id": "TujenIntroGeneralTemplar",
+      "topic": "Tujen Intro General Templar",
+      "en": "The name's Tujen. You're to do the dirty work while we do the diggin'. It's as good an alliance as any. Well, let's hop to it.",
+      "tr": "Adım Tujen. Biz kazarken kirli işi sen yapacaksın. Her anlaşma kadar iyi bir ittifak. Hadi, harekete geçelim."
+    },
+    {
+      "id": "TujenIntroMarauder",
+      "topic": "Tujen Intro Marauder",
+      "en": "The name's Tujen. You're to do the dirty work while we do the diggin'. It's as good an alliance as any. Well, let's hop to it.",
+      "tr": "Adım Tujen. Biz kazarken kirli işi sen yapacaksın. Her anlaşma kadar iyi bir ittifak. Hadi, harekete geçelim."
+    },
+    {
+      "id": "TujenApproachShoutRandom",
+      "topic": "Tujen Approach Shout Random",
+      "en": "Oi! Over here!",
+      "tr": "Hey! Burası!"
+    },
+    {
+      "id": "TujenApproachShout2",
+      "topic": "Tujen Approach Shout 2",
+      "en": "Oi! Over here!",
+      "tr": "Hey! Burası!"
+    },
+    {
+      "id": "TujenApproachShout3",
+      "topic": "Tujen Approach Shout 3",
+      "en": "Local! Need your aid!",
+      "tr": "Yerli! Yardımına ihtiyacım var!"
+    },
+    {
+      "id": "TujenApproachShout4",
+      "topic": "Tujen Approach Shout 4",
+      "en": "Local! Need your aid!",
+      "tr": "Yerli! Yardımına ihtiyacım var!"
+    },
+    {
+      "id": "TujenApproachShout5",
+      "topic": "Tujen Approach Shout 5",
+      "en": "Come on now, don't got all day!",
+      "tr": "Hadi ama, bütün gün yok!"
+    },
+    {
+      "id": "TujenApproachShout6",
+      "topic": "Tujen Approach Shout 6",
+      "en": "Come on now, don't got all day!",
+      "tr": "Hadi ama, bütün gün yok!"
+    },
+    {
+      "id": "TujenPartingShout",
+      "topic": "Tujen Parting Shout",
+      "en": "Rog's around here somewhere. I'll send word ahead that you're on your way!",
+      "tr": "Rog bir yerlerde buralarda. Geldiğini önceden haber veririm!"
+    },
+    {
+      "id": "TujenRerollInventoryRandom",
+      "topic": "Tujen Reroll Inventory Random",
+      "en": "Got some more, yeah.",
+      "tr": "Biraz daha var, evet."
+    },
+    {
+      "id": "TujenRerollInventory2",
+      "topic": "Tujen Reroll Inventory 2",
+      "en": "Got some more, yeah.",
+      "tr": "Biraz daha var, evet."
+    },
+    {
+      "id": "TujenRerollInventory3",
+      "topic": "Tujen Reroll Inventory 3",
+      "en": "Always love these exotic coins.",
+      "tr": "Bu egzotik paraları hep severim."
+    },
+    {
+      "id": "TujenRerollInventory4",
+      "topic": "Tujen Reroll Inventory 4",
+      "en": "Always love these exotic coins.",
+      "tr": "Bu egzotik paraları hep severim."
+    },
+    {
+      "id": "TujenRerollInventory5",
+      "topic": "Tujen Reroll Inventory 5",
+      "en": "Shiny coins, aren't they?",
+      "tr": "Parlak paralar, değil mi?"
+    },
+    {
+      "id": "TujenRerollInventory6",
+      "topic": "Tujen Reroll Inventory 6",
+      "en": "Shiny coins, aren't they?",
+      "tr": "Parlak paralar, değil mi?"
+    },
+    {
+      "id": "TujenPlayerDoesNotHaggleRandom",
+      "topic": "Tujen Player Does Not Haggle Random",
+      "en": "If you want to just up and buy it like that, fine.",
+      "tr": "Öylece kalkıp satın almak istiyorsan, peki."
+    },
+    {
+      "id": "TujenPlayerDoesNotHaggle2",
+      "topic": "Tujen Player Does Not Haggle 2",
+      "en": "If you want to just up and buy it like that, fine.",
+      "tr": "Öylece kalkıp satın almak istiyorsan, peki."
+    },
+    {
+      "id": "TujenPlayerDoesNotHaggle3",
+      "topic": "Tujen Player Does Not Haggle 3",
+      "en": "Not even going to try to haggle?",
+      "tr": "Pazarlık etmeyi bile denemeyecek misin?"
+    },
+    {
+      "id": "TujenPlayerDoesNotHaggle4",
+      "topic": "Tujen Player Does Not Haggle 4",
+      "en": "Not even going to try to haggle?",
+      "tr": "Pazarlık etmeyi bile denemeyecek misin?"
+    },
+    {
+      "id": "TujenPlayerDoesNotHaggle5",
+      "topic": "Tujen Player Does Not Haggle 5",
+      "en": "It's boring if you take my first offer!",
+      "tr": "İlk teklifimi kabul edersen sıkıcı olur!"
+    },
+    {
+      "id": "TujenPlayerDoesNotHaggle6",
+      "topic": "Tujen Player Does Not Haggle 6",
+      "en": "It's boring if you take my first offer!",
+      "tr": "İlk teklifimi kabul edersen sıkıcı olur!"
+    },
+    {
+      "id": "TujenPlayerOverpaysRandom",
+      "topic": "Tujen Player Overpays Random",
+      "en": "You don't really get this haggling thing, do ya?",
+      "tr": "Şu pazarlık işini pek anlamıyorsun, değil mi?"
+    },
+    {
+      "id": "TujenPlayerOverpays2",
+      "topic": "Tujen Player Overpays 2",
+      "en": "You don't really get this haggling thing, do ya?",
+      "tr": "Şu pazarlık işini pek anlamıyorsun, değil mi?"
+    },
+    {
+      "id": "TujenPlayerOverpays3",
+      "topic": "Tujen Player Overpays 3",
+      "en": "You... just want to overpay for no reason?",
+      "tr": "Sen... sebepsiz yere fazla mı ödemek istiyorsun?"
+    },
+    {
+      "id": "TujenPlayerOverpays4",
+      "topic": "Tujen Player Overpays 4",
+      "en": "You... just want to overpay for no reason?",
+      "tr": "Sen... sebepsiz yere fazla mı ödemek istiyorsun?"
+    },
+    {
+      "id": "TujenHighChanceToAcceptAcceptedRandom",
+      "topic": "Tujen High Chance To Accept Accepted Random",
+      "en": "Seems reasonable.",
+      "tr": "Makul görünüyor."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted2",
+      "topic": "Tujen High Chance To Accept Accepted 2",
+      "en": "Seems reasonable.",
+      "tr": "Makul görünüyor."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted3",
+      "topic": "Tujen High Chance To Accept Accepted 3",
+      "en": "Pleasure doing business with ya.",
+      "tr": "Seninle iş yapmak zevkti."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted4",
+      "topic": "Tujen High Chance To Accept Accepted 4",
+      "en": "Pleasure doing business with ya.",
+      "tr": "Seninle iş yapmak zevkti."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted5",
+      "topic": "Tujen High Chance To Accept Accepted 5",
+      "en": "Sure, why not?",
+      "tr": "Tabii, neden olmasın?"
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted6",
+      "topic": "Tujen High Chance To Accept Accepted 6",
+      "en": "Sure, why not?",
+      "tr": "Tabii, neden olmasın?"
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted7",
+      "topic": "Tujen High Chance To Accept Accepted 7",
+      "en": "That's a 'yes' from me.",
+      "tr": "Benden 'evet'."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted8",
+      "topic": "Tujen High Chance To Accept Accepted 8",
+      "en": "That's a 'yes' from me.",
+      "tr": "Benden 'evet'."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted9",
+      "topic": "Tujen High Chance To Accept Accepted 9",
+      "en": "I'll take it.",
+      "tr": "Alırım."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted10",
+      "topic": "Tujen High Chance To Accept Accepted 10",
+      "en": "I'll take it.",
+      "tr": "Alırım."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted11",
+      "topic": "Tujen High Chance To Accept Accepted 11",
+      "en": "Always a pleasure.",
+      "tr": "Her zaman zevk."
+    },
+    {
+      "id": "TujenHighChanceToAcceptAccepted12",
+      "topic": "Tujen High Chance To Accept Accepted 12",
+      "en": "Always a pleasure.",
+      "tr": "Her zaman zevk."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejectedRandom",
+      "topic": "Tujen High Chance To Accept Rejected Random",
+      "en": "I'm not yet convinced.",
+      "tr": "Henüz ikna olmadım."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejected2",
+      "topic": "Tujen High Chance To Accept Rejected 2",
+      "en": "I'm not yet convinced.",
+      "tr": "Henüz ikna olmadım."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejected3",
+      "topic": "Tujen High Chance To Accept Rejected 3",
+      "en": "Let's haggle a bit more.",
+      "tr": "Biraz daha pazarlık edelim."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejected4",
+      "topic": "Tujen High Chance To Accept Rejected 4",
+      "en": "Let's haggle a bit more.",
+      "tr": "Biraz daha pazarlık edelim."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejected5",
+      "topic": "Tujen High Chance To Accept Rejected 5",
+      "en": "I'm in a haggling mood.",
+      "tr": "Pazarlık havasındayım."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejected6",
+      "topic": "Tujen High Chance To Accept Rejected 6",
+      "en": "I'm in a haggling mood.",
+      "tr": "Pazarlık havasındayım."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejected7",
+      "topic": "Tujen High Chance To Accept Rejected 7",
+      "en": "Very reasonable, but no.",
+      "tr": "Çok makul ama hayır."
+    },
+    {
+      "id": "TujenHighChanceToAcceptRejected8",
+      "topic": "Tujen High Chance To Accept Rejected 8",
+      "en": "Very reasonable, but no.",
+      "tr": "Çok makul ama hayır."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAcceptedRandom",
+      "topic": "Tujen Medium Chance To Accept Accepted Random",
+      "en": "Hmm... ahh... fine.",
+      "tr": "Hmm... ahh... peki."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted2",
+      "topic": "Tujen Medium Chance To Accept Accepted 2",
+      "en": "Hmm... ahh... fine.",
+      "tr": "Hmm... ahh... peki."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted3",
+      "topic": "Tujen Medium Chance To Accept Accepted 3",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted4",
+      "topic": "Tujen Medium Chance To Accept Accepted 4",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted5",
+      "topic": "Tujen Medium Chance To Accept Accepted 5",
+      "en": "Not happy about it, but not grumpy either.",
+      "tr": "Memnun değilim ama huysuz da değilim."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted6",
+      "topic": "Tujen Medium Chance To Accept Accepted 6",
+      "en": "Not happy about it, but not grumpy either.",
+      "tr": "Memnun değilim ama huysuz da değilim."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted7",
+      "topic": "Tujen Medium Chance To Accept Accepted 7",
+      "en": "Fair enough.",
+      "tr": "Adil."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted8",
+      "topic": "Tujen Medium Chance To Accept Accepted 8",
+      "en": "Fair enough.",
+      "tr": "Adil."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted9",
+      "topic": "Tujen Medium Chance To Accept Accepted 9",
+      "en": "It'll do. Ain't a win, but it'll do.",
+      "tr": "İş görür. Zafer değil ama iş görür."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptAccepted10",
+      "topic": "Tujen Medium Chance To Accept Accepted 10",
+      "en": "It'll do. Ain't a win, but it'll do.",
+      "tr": "İş görür. Zafer değil ama iş görür."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejectedRandom",
+      "topic": "Tujen Medium Chance To Accept Rejected Random",
+      "en": "Not quite what I'm looking for.",
+      "tr": "Tam aradığım gibi değil."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejected2",
+      "topic": "Tujen Medium Chance To Accept Rejected 2",
+      "en": "Not quite what I'm looking for.",
+      "tr": "Tam aradığım gibi değil."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejected3",
+      "topic": "Tujen Medium Chance To Accept Rejected 3",
+      "en": "Try again, friend.",
+      "tr": "Tekrar dene, dostum."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejected4",
+      "topic": "Tujen Medium Chance To Accept Rejected 4",
+      "en": "Try again, friend.",
+      "tr": "Tekrar dene, dostum."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejected5",
+      "topic": "Tujen Medium Chance To Accept Rejected 5",
+      "en": "Little bit on the low side, isn't it?",
+      "tr": "Biraz düşük, değil mi?"
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejected6",
+      "topic": "Tujen Medium Chance To Accept Rejected 6",
+      "en": "Little bit on the low side, isn't it?",
+      "tr": "Biraz düşük, değil mi?"
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejected7",
+      "topic": "Tujen Medium Chance To Accept Rejected 7",
+      "en": "I think we can find a better compromise.",
+      "tr": "Bence daha iyi bir uzlaşma bulabiliriz."
+    },
+    {
+      "id": "TujenMediumChanceToAcceptRejected8",
+      "topic": "Tujen Medium Chance To Accept Rejected 8",
+      "en": "I think we can find a better compromise.",
+      "tr": "Bence daha iyi bir uzlaşma bulabiliriz."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAcceptedRandom",
+      "topic": "Tujen Low Chance To Accept Accepted Random",
+      "en": "'Spose I'm feeling generous.",
+      "tr": "Cömert hissediyorum galiba."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAccepted2",
+      "topic": "Tujen Low Chance To Accept Accepted 2",
+      "en": "'Spose I'm feeling generous.",
+      "tr": "Cömert hissediyorum galiba."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAccepted3",
+      "topic": "Tujen Low Chance To Accept Accepted 3",
+      "en": "You've caught me on a good day.",
+      "tr": "Beni iyi bir günümde yakaladın."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAccepted4",
+      "topic": "Tujen Low Chance To Accept Accepted 4",
+      "en": "You've caught me on a good day.",
+      "tr": "Beni iyi bir günümde yakaladın."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAccepted5",
+      "topic": "Tujen Low Chance To Accept Accepted 5",
+      "en": "For all you've done for us, I'll give you this one.",
+      "tr": "Bizim için yaptığın her şey için bunu sana vereceğim."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAccepted6",
+      "topic": "Tujen Low Chance To Accept Accepted 6",
+      "en": "For all you've done for us, I'll give you this one.",
+      "tr": "Bizim için yaptığın her şey için bunu sana vereceğim."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAccepted7",
+      "topic": "Tujen Low Chance To Accept Accepted 7",
+      "en": "I shouldn't, but... fine.",
+      "tr": "Vermemeliyim ama... peki."
+    },
+    {
+      "id": "TujenLowChanceToAcceptAccepted8",
+      "topic": "Tujen Low Chance To Accept Accepted 8",
+      "en": "I shouldn't, but... fine.",
+      "tr": "Vermemeliyim ama... peki."
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejectedRandom",
+      "topic": "Tujen Low Chance To Accept Rejected Random",
+      "en": "I really think you can do better.",
+      "tr": "Gerçekten daha iyisini yapabileceğini düşünüyorum."
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected2",
+      "topic": "Tujen Low Chance To Accept Rejected 2",
+      "en": "I really think you can do better.",
+      "tr": "Gerçekten daha iyisini yapabileceğini düşünüyorum."
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected3",
+      "topic": "Tujen Low Chance To Accept Rejected 3",
+      "en": "You're pushing a bit far, friend.",
+      "tr": "Biraz ileri gidiyorsun, dostum."
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected4",
+      "topic": "Tujen Low Chance To Accept Rejected 4",
+      "en": "You're pushing a bit far, friend.",
+      "tr": "Biraz ileri gidiyorsun, dostum."
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected5",
+      "topic": "Tujen Low Chance To Accept Rejected 5",
+      "en": "It's worth far more than that!",
+      "tr": "Bundan çok daha fazla ediyor!"
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected6",
+      "topic": "Tujen Low Chance To Accept Rejected 6",
+      "en": "It's worth far more than that!",
+      "tr": "Bundan çok daha fazla ediyor!"
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected7",
+      "topic": "Tujen Low Chance To Accept Rejected 7",
+      "en": "That's barely worth my time spent haggling!",
+      "tr": "Pazarlık için harcadığım zamana bile değmez!"
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected8",
+      "topic": "Tujen Low Chance To Accept Rejected 8",
+      "en": "That's barely worth my time spent haggling!",
+      "tr": "Pazarlık için harcadığım zamana bile değmez!"
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected9",
+      "topic": "Tujen Low Chance To Accept Rejected 9",
+      "en": "I don't think so.",
+      "tr": "Sanmıyorum."
+    },
+    {
+      "id": "TujenLowChanceToAcceptRejected10",
+      "topic": "Tujen Low Chance To Accept Rejected 10",
+      "en": "I don't think so.",
+      "tr": "Sanmıyorum."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAcceptedRandom",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted Random",
+      "en": "Ugh. Take it and go.",
+      "tr": "Öf. Al ve git."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted2",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 2",
+      "en": "Ugh. Take it and go.",
+      "tr": "Öf. Al ve git."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted3",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 3",
+      "en": "You're robbin' me blind!",
+      "tr": "Beni soyup soğana çeviriyorsun!"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted4",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 4",
+      "en": "You're robbin' me blind!",
+      "tr": "Beni soyup soğana çeviriyorsun!"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted5",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 5",
+      "en": "Taking advantage of our friendship, you are.",
+      "tr": "Dostluğumuzdan faydalanıyorsun."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted6",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 6",
+      "en": "Taking advantage of our friendship, you are.",
+      "tr": "Dostluğumuzdan faydalanıyorsun."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted7",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 7",
+      "en": "You're the best damned haggler I've ever seen.",
+      "tr": "Gördüğüm en iyi lanet pazarlıkçısın."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted8",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 8",
+      "en": "You're the best damned haggler I've ever seen.",
+      "tr": "Gördüğüm en iyi lanet pazarlıkçısın."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted9",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 9",
+      "en": "Cornered, I am. Fine, I'll take it.",
+      "tr": "Köşeye sıkıştım. Peki, alırım."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptAccepted10",
+      "topic": "Tujen Extremely Low Chance To Accept Accepted 10",
+      "en": "Cornered, I am. Fine, I'll take it.",
+      "tr": "Köşeye sıkıştım. Peki, alırım."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejectedRandom",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected Random",
+      "en": "Are you havin' a go at me?",
+      "tr": "Benimle mi uğraşıyorsun?"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected2",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 2",
+      "en": "Are you havin' a go at me?",
+      "tr": "Benimle mi uğraşıyorsun?"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected3",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 3",
+      "en": "You're not serious.",
+      "tr": "Ciddi olamazsın."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected4",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 4",
+      "en": "You're not serious.",
+      "tr": "Ciddi olamazsın."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected5",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 5",
+      "en": "You're being an arse.",
+      "tr": "Pislik gibi davranıyorsun."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected6",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 6",
+      "en": "You're being an arse.",
+      "tr": "Pislik gibi davranıyorsun."
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected7",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 7",
+      "en": "I can't go that low!",
+      "tr": "O kadar aşağı inemem!"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected8",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 8",
+      "en": "I can't go that low!",
+      "tr": "O kadar aşağı inemem!"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected9",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 9",
+      "en": "A man's got to make a living!",
+      "tr": "Adam geçimini sağlamalı!"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected10",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 10",
+      "en": "A man's got to make a living!",
+      "tr": "Adam geçimini sağlamalı!"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected11",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 11",
+      "en": "Be reasonable!",
+      "tr": "Makul ol!"
+    },
+    {
+      "id": "TujenExtremelyLowChanceToAcceptRejected12",
+      "topic": "Tujen Extremely Low Chance To Accept Rejected 12",
+      "en": "Be reasonable!",
+      "tr": "Makul ol!"
+    },
+    {
+      "id": "TujenPlayerOfferedOneRandom",
+      "topic": "Tujen Player Offered One Random",
+      "en": "ONE? Just ONE?",
+      "tr": "BİR mi? Sadece BİR mi?"
+    },
+    {
+      "id": "TujenPlayerOfferedOne2",
+      "topic": "Tujen Player Offered One 2",
+      "en": "ONE? Just ONE?",
+      "tr": "BİR mi? Sadece BİR mi?"
+    },
+    {
+      "id": "TujenRemovesItemRandom",
+      "topic": "Tujen Removes Item Random",
+      "en": "You've tired me out. I'm just going to keep it.",
+      "tr": "Beni yordun. Ben tutacağım."
+    },
+    {
+      "id": "TujenRemovesItem2",
+      "topic": "Tujen Removes Item 2",
+      "en": "You've tired me out. I'm just going to keep it.",
+      "tr": "Beni yordun. Ben tutacağım."
+    },
+    {
+      "id": "TujenRemovesItem3",
+      "topic": "Tujen Removes Item 3",
+      "en": "This has become more arguing than haggling. I'll pass.",
+      "tr": "Bu pazarlıktan çok kavgaya döndü. Pas."
+    },
+    {
+      "id": "TujenRemovesItem4",
+      "topic": "Tujen Removes Item 4",
+      "en": "This has become more arguing than haggling. I'll pass.",
+      "tr": "Bu pazarlıktan çok kavgaya döndü. Pas."
+    },
+    {
+      "id": "TujenRemovesItem5",
+      "topic": "Tujen Removes Item 5",
+      "en": "If we keep this up, you'll offend my honour. So I'm ending this.",
+      "tr": "Böyle devam edersek şerefime dokunacaksın. O yüzden bunu bitiriyorum."
+    },
+    {
+      "id": "TujenRemovesItem6",
+      "topic": "Tujen Removes Item 6",
+      "en": "If we keep this up, you'll offend my honour. So I'm ending this.",
+      "tr": "Böyle devam edersek şerefime dokunacaksın. O yüzden bunu bitiriyorum."
+    },
+    {
+      "id": "TujenRemovesItem7",
+      "topic": "Tujen Removes Item 7",
+      "en": "Enough of this. I'll keep it, thank you.",
+      "tr": "Bu kadar yeter. Ben tutacağım, sağ ol."
+    },
+    {
+      "id": "TujenRemovesItem8",
+      "topic": "Tujen Removes Item 8",
+      "en": "Enough of this. I'll keep it, thank you.",
+      "tr": "Bu kadar yeter. Ben tutacağım, sağ ol."
+    },
+    {
+      "id": "TujenCounterOfferRemainsSameRandom",
+      "topic": "Tujen Counter Offer Remains Same Random",
+      "en": "No. Just flat no.",
+      "tr": "Hayır. Düpedüz hayır."
+    },
+    {
+      "id": "TujenCounterOfferRemainsSame2",
+      "topic": "Tujen Counter Offer Remains Same 2",
+      "en": "No. Just flat no.",
+      "tr": "Hayır. Düpedüz hayır."
+    },
+    {
+      "id": "TujenCounterOfferRemainsSame3",
+      "topic": "Tujen Counter Offer Remains Same 3",
+      "en": "I think you can do better.",
+      "tr": "Bence daha iyisini yapabilirsin."
+    },
+    {
+      "id": "TujenCounterOfferRemainsSame4",
+      "topic": "Tujen Counter Offer Remains Same 4",
+      "en": "I think you can do better.",
+      "tr": "Bence daha iyisini yapabilirsin."
+    },
+    {
+      "id": "TujenCounterOfferRemainsSame5",
+      "topic": "Tujen Counter Offer Remains Same 5",
+      "en": "My offer remains.",
+      "tr": "Teklifim hâlâ geçerli."
+    },
+    {
+      "id": "TujenCounterOfferRemainsSame6",
+      "topic": "Tujen Counter Offer Remains Same 6",
+      "en": "My offer remains.",
+      "tr": "Teklifim hâlâ geçerli."
+    },
+    {
+      "id": "TujenCounterOfferRemainsSame7",
+      "topic": "Tujen Counter Offer Remains Same 7",
+      "en": "I'll not go lower!",
+      "tr": "Daha aşağı inmem!"
+    },
+    {
+      "id": "TujenCounterOfferRemainsSame8",
+      "topic": "Tujen Counter Offer Remains Same 8",
+      "en": "I'll not go lower!",
+      "tr": "Daha aşağı inmem!"
+    },
+    {
+      "id": "TujenPlayerCannotCarryRandom",
+      "topic": "Tujen Player Cannot Carry Random",
+      "en": "You're going to need to make space first.",
+      "tr": "Önce yer açman gerekecek."
+    },
+    {
+      "id": "TujenPlayerCannotCarry2",
+      "topic": "Tujen Player Cannot Carry 2",
+      "en": "You're going to need to make space first.",
+      "tr": "Önce yer açman gerekecek."
+    },
+    {
+      "id": "TujenPlayerCannotCarry3",
+      "topic": "Tujen Player Cannot Carry 3",
+      "en": "You can't even carry this!",
+      "tr": "Bunu taşıyamazsın bile!"
+    },
+    {
+      "id": "TujenPlayerCannotCarry4",
+      "topic": "Tujen Player Cannot Carry 4",
+      "en": "You can't even carry this!",
+      "tr": "Bunu taşıyamazsın bile!"
+    },
+    {
+      "id": "TujenPlayerCannotAffordRandom",
+      "topic": "Tujen Player Cannot Afford Random",
+      "en": "You don't have enough to pay for that!",
+      "tr": "Buna yetecek kadar paran yok!"
+    },
+    {
+      "id": "TujenPlayerCannotAfford2",
+      "topic": "Tujen Player Cannot Afford 2",
+      "en": "You don't have enough to pay for that!",
+      "tr": "Buna yetecek kadar paran yok!"
+    },
+    {
+      "id": "TujenPlayerCannotAfford3",
+      "topic": "Tujen Player Cannot Afford 3",
+      "en": "You're offering more than you have!",
+      "tr": "Elindekinden fazlasını teklif ediyorsun!"
+    },
+    {
+      "id": "TujenPlayerCannotAfford4",
+      "topic": "Tujen Player Cannot Afford 4",
+      "en": "You're offering more than you have!",
+      "tr": "Elindekinden fazlasını teklif ediyorsun!"
+    },
+    {
+      "id": "TujenGossipBlackScytheMercenaries",
+      "topic": "Tujen Gossip Black Scythe Mercenaries",
+      "en": "I'm of a particular purpose, see? I'm scratching up the ground in search of an ancient rowdy band. They were called the Black Scythe Mercenaries. Their founder, a particularly heroic warrior by the name of Vorana, shares ties to my bloodline. Before I can go home, I need to find out what happened to her.",
+      "tr": "Belli bir amacım var, bak. Yeri kazıyorum, kadim bir gürültücü çetenin peşinde. Black Scythe Mercenaries denirdi onlara. Kurucuları, Vorana adında özellikle kahraman bir savaşçı, soyumla bağlı. Eve dönmeden önce ona ne olduğunu öğrenmem lazım."
+    },
+    {
+      "id": "TujenGossipVorana",
+      "topic": "Tujen Gossip Vorana",
+      "en": "She was a fearsome and irrepressible warrior. King Cadigan the Third tried to mandate her service to the Crown, but she laid flat every man sent to bring her in. Eventually, he realised that she couldn't <i>{be} controlled, and he gave her a Mercenary Charter instead. Given the freedom to operate the way she wanted, she won many great victories for the Kalguur. I respect those who make their own way.\r\n\r\nHer fate here on Wraeclast was unknown, but I have a feeling she's still kicking about. A burning spirit like that never goes down without a legendary fight.",
+      "tr": "Korkunç ve dizginlenemez bir savaşçıydı. Kral Üçüncü Cadigan onu Taç'a hizmet etmeye zorlamaya çalıştı ama onu getirmeye gönderilen her adamı yere serdi. Sonunda onun <i>{kontrol} edilemeyeceğini anladı ve bunun yerine ona bir Mercenary Charter verdi. İstediği gibi çalışma özgürlüğü verilince Kalguur için pek çok büyük zafer kazandı. Kendi yolunu çizenlere saygı duyarım.\r\n\r\nWraeclast'teki kaderi bilinmiyordu ama hâlâ ortalıkta olduğuna dair bir hissim var. O ateşli bir ruh efsanevi bir kavga vermeden yere düşmez."
+    },
+    {
+      "id": "TujenGossipRog",
+      "topic": "Tujen Gossip Rog",
+      "en": "Many a campaign would have failed if not for his logistical skills. We've trekked through mud, rain, snow, and sand, and yet eaten heartily throughout. It's the true basis of war, mind you. Logistics. Don't think we don't know that.",
+      "tr": "Lojistik becerileri olmasa pek çok sefer başarısız olurdu. Çamurdan, yağmurdan, kardan ve kumdan geçtik, yine de boyunca doyasıya yedik. Savaşın gerçek temeli bu, bilesin. Lojistik. Bunu bilmediğimizi sanma."
+    },
+    {
+      "id": "TujenGossipGwennen",
+      "topic": "Tujen Gossip Gwennen",
+      "en": "She's a distant cousin of mine, so I do what I can to protect her. Got some weird ideas about the world, though. Thinks belief can shape events. If it could, we wouldn't have been defeated during... our last campaign.",
+      "tr": "Uzak kuzenim, o yüzden onu korumak için elimden geleni yapıyorum. Dünya hakkında tuhaf fikirleri var ama. İnancın olayları şekillendirebileceğini düşünüyor. Öyle olsaydı son seferimizde yenilmezdik."
+    },
+    {
+      "id": "TujenGossipDannig",
+      "topic": "Tujen Gossip Dannig",
+      "en": "He's a good man. A man of two worlds. Part aspiring dreamer, part cynical realist. I'll follow him to the ends of the world, which you know, because I already have... and here we are.",
+      "tr": "İyi bir adam. İki dünyanın adamı. Kısmen hayalci, kısmen alaycı gerçekçi. Onu dünyanın sonuna dek takip ederim, bunu bilirsin, çünkü zaten ettim... ve işte buradayız."
+    },
+    {
+      "id": "TujenGossipTheKalguur",
+      "topic": "Tujen Gossip The Kalguur",
+      "en": "We are a proud people, but aren't they all? Difference is, we labour against the grim realities of life through the judicious application of bravery and courage. One's lineage carries an ongoing tally of renown and accomplishment. We do this not for ourselves, but for our children, should we one day have 'em. Here's hopin'.",
+      "tr": "Biz gururlu bir halkız ama hangisi değil ki? Fark şu: biz hayatın acımasız gerçeklerine karşı cesaret ve yüreklilikle çalışırız. Bir soyun sürekli bir şan ve başarı hesabı vardır. Bunu kendimiz için değil, bir gün çocuklarımız olursa onlar için yaparız. Umarım."
+    },
+    {
+      "id": "TujenGossipTheKingOne",
+      "topic": "Tujen Gossip The King One",
+      "en": "Nice weather we're having, ain't it?",
+      "tr": "Güzel hava, değil mi?"
+    },
+    {
+      "id": "TujenGossipTheKingTwo",
+      "topic": "Tujen Gossip The King Two",
+      "en": "Wraeclast is a touch dangerous. I imagine you've got quite the story to tell.",
+      "tr": "Wraeclast biraz tehlikeli. Anlatacak epey hikâyen vardır herhalde."
+    },
+    {
+      "id": "TujenGossipTheKingThree",
+      "topic": "Tujen Gossip The King Three",
+      "en": "Do you not understand social cues? Stop asking!",
+      "tr": "Sosyal işaretleri anlamıyor musun? Sormayı bırak!"
+    },
+    {
+      "id": "TujenGossipVoranaStoryFound",
+      "topic": "Tujen Gossip Vorana Story Found",
+      "en": "A grim fate descended upon our people here in Wraeclast. Part of me wants to believe that Vorana took on this entire mad continent herself, but we're here now, and monsters still abound, so I think we both know she did not win the day. But our people attempted to flee through some sort of cave? We must find out the rest!",
+      "tr": "Halkımızın başına burada, Wraeclast'te kasvetli bir kader geldi. Bir parçam Vorana'nın bu delirmiş kıtanın hepsine tek başına karşı çıktığına inanmak istiyor ama şimdi buradayız ve canavarlar hâlâ bol, bu yüzden ikimiz de günü kazanmadığını biliyoruz. Ama halkımız bir tür mağaradan kaçmaya mı çalıştı? Gerisini öğrenmeliyiz!"
+    },
+    {
+      "id": "TujenGossipVoranaDefeatedStoryNotComplete",
+      "topic": "Tujen Gossip Vorana Defeated Story Not Complete",
+      "en": "You defeated Vorana? I stand amazed and humbled. I'm a descendant of Annest, the daughter she sent to the homeland before the end. You've given peace to one of my ancestors. Colour me grateful.",
+      "tr": "Vorana'yı yendin mi? Şaşkın ve alçakgönüllüyüm. Ben, sondan önce anavatana gönderdiği kızı Annest'in soyundanım. Atalarımdan birine huzur verdin. Minnettar say beni."
+    },
+    {
+      "id": "TujenGossipVoranaDefeatedStoryComplete",
+      "topic": "Tujen Gossip Vorana Defeated Story Complete",
+      "en": "Now the tale of Vorana of the Black Scythe is complete. She died as she lived: making war. As a descendant of Annest, Vorana's daughter, this fills a gap in the history of my lineage. When we return home, I will make sure the Kalguur know that Vorana went down in a blaze of glory, bringing a personal war against an entire continent of monsters herself.\r\n\r\nWe'll just leave out the part where she became an immortal abomination, aye?",
+      "tr": "Artık Black Scythe'ın Vorana'sının hikâyesi tamam. Yaşadığı gibi öldü: savaşarak. Vorana'nın kızı Annest'in soyundan biri olarak bu, soyumun tarihindeki boşluğu dolduruyor. Eve döndüğümüzde Kalguur'a Vorana'nın bir canavar kıtasına tek başına kişisel bir savaş açarak şanlı bir alevle çöktüğünü bildireceğim.\r\n\r\nÖlümsüz bir canavara dönüştüğü kısmı atlayacağız, tamam mı?"
+    },
+    {
+      "id": "TujenGossipUhtredDefeatedStoryComplete",
+      "topic": "Tujen Gossip Uhtred Defeated Story Complete",
+      "en": "From what you've found, while Vorana fought a last stand, the rest of our people here on Wraeclast attempted to escape through some ancient site of power. Uhtred was there waiting for them... and now we know what happened. He, too, fell to the corrupting madness. He must have slain them all at the threshold, though I do hope some got past him and escaped.\r\n\r\nThe question that lingers with me though: Uhtred was the one who first declared the gems unclean. He never used them, by the accounts we found. How, then, did he go mad? What did he witness that broke his mind?",
+      "tr": "Bulduklarına göre Vorana son direnişini verirken buradaki halkımızın geri kalanı Wraeclast'te kadim bir güç mekânından kaçmaya çalıştı. Uhtred orada onları bekliyordu... ve şimdi ne olduğunu biliyoruz. O da yozlaştıran delilik tarafından düştü. Eşikte hepsini öldürmüş olmalı, ama bazılarının onu geçip kaçtığını umuyorum.\r\n\r\nAklımda kalan soru: taşların kirli olduğunu ilk ilan eden Uhtred'di. Bulduğumuz kayıtlara göre onları hiç kullanmadı. O hâlde nasıl delirdi? Aklını bozan ne tanık oldu?"
+    }
+  ]
+}

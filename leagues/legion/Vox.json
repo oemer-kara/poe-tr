@@ -1,0 +1,150 @@
+{
+  "npc": "Vox",
+  "league": "legion",
+  "dialogues": [
+    {
+      "id": "LegionSanctusVoxBattleCry1",
+      "topic": "Legion Sanctus Vox Battle Cry 1",
+      "en": "Back, sinners! Back into your shacks!",
+      "tr": "Geri, günahkârlar! Kulübelerinize geri!"
+    },
+    {
+      "id": "LegionSanctusVoxBattleCry2",
+      "topic": "Legion Sanctus Vox Battle Cry 2",
+      "en": "Adhere to your curfew or face our steel!",
+      "tr": "Sokağa çıkma yasağına uyun, yoksa çeliğimizle karşılaşırsınız!"
+    },
+    {
+      "id": "LegionSanctusVoxBattleCry3",
+      "topic": "Legion Sanctus Vox Battle Cry 3",
+      "en": "Trespasser! This is Templar property!",
+      "tr": "İzinsiz girdin! Burası Tapınakçı mülkü!"
+    },
+    {
+      "id": "LegionSanctusVoxAttackOneRandom",
+      "topic": "Legion Sanctus Vox Attack One Random",
+      "en": "Repent!",
+      "tr": "Tövbe edin!"
+    },
+    {
+      "id": "LegionSanctusVoxAttackOne2",
+      "topic": "Legion Sanctus Vox Attack One 2",
+      "en": "Repent!",
+      "tr": "Tövbe edin!"
+    },
+    {
+      "id": "LegionSanctusVoxAttackTwoRandom",
+      "topic": "Legion Sanctus Vox Attack Two Random",
+      "en": "Sinners! All of you!",
+      "tr": "Günahkârlar! Hepiniz!"
+    },
+    {
+      "id": "LegionSanctusVoxAttackTwo2",
+      "topic": "Legion Sanctus Vox Attack Two 2",
+      "en": "Sinners! All of you!",
+      "tr": "Günahkârlar! Hepiniz!"
+    },
+    {
+      "id": "LegionSanctusVoxAttackThreeRandom",
+      "topic": "Legion Sanctus Vox Attack Three Random",
+      "en": "Impure filth!",
+      "tr": "Pis, kirli herifler!"
+    },
+    {
+      "id": "LegionSanctusVoxAttackThree2",
+      "topic": "Legion Sanctus Vox Attack Three 2",
+      "en": "Impure filth!",
+      "tr": "Pis, kirli herifler!"
+    },
+    {
+      "id": "LegionSanctusVoxFleeing1",
+      "topic": "Legion Sanctus Vox Fleeing 1",
+      "en": "Retreat! Close the gates!",
+      "tr": "Çekilin! Kapıları kapatın!"
+    },
+    {
+      "id": "LegionSanctusVoxFleeing2",
+      "topic": "Legion Sanctus Vox Fleeing 2",
+      "en": "There's too many of them! Make way!",
+      "tr": "Çok fazlalar! Yol verin!"
+    },
+    {
+      "id": "LegionSanctusVoxFleeing3",
+      "topic": "Legion Sanctus Vox Fleeing 3",
+      "en": "Fall back to the supplies! We must protect the supplies!",
+      "tr": "Erzakların başına çekilin! Erzakları korumalıyız!"
+    },
+    {
+      "id": "LegionSanctusVoxMapIntro1",
+      "topic": "Legion Sanctus Vox Map Intro 1",
+      "en": "Sinners! You have been judged and found wanting.",
+      "tr": "Günahkârlar! Hakkınızda hüküm verildi ve eksik bulundunuz."
+    },
+    {
+      "id": "LegionSanctusVoxMapIntro2",
+      "topic": "Legion Sanctus Vox Map Intro 2",
+      "en": "The sky burns, and sinners will burn with it!",
+      "tr": "Gök yanıyor ve günahkârlar onunla birlikte yanacak!"
+    },
+    {
+      "id": "LegionSanctusVoxMapIntro3",
+      "topic": "Legion Sanctus Vox Map Intro 3",
+      "en": "Hahaha! Rejoice! This is your day of judgement.",
+      "tr": "Hahaha! Sevinin! Bugün hesap günü."
+    },
+    {
+      "id": "LegionSanctusVoxDefeat1",
+      "topic": "Legion Sanctus Vox Defeat 1",
+      "en": "Innocence... Take me.",
+      "tr": "Masumiyet... Al beni."
+    },
+    {
+      "id": "LegionSanctusVoxDefeat2",
+      "topic": "Legion Sanctus Vox Defeat 2",
+      "en": "My time... at last...",
+      "tr": "Vaktim... sonunda..."
+    },
+    {
+      "id": "LegionSanctusVoxDefeat3",
+      "topic": "Legion Sanctus Vox Defeat 3",
+      "en": "I go now... to... paradise...",
+      "tr": "Şimdi gidiyorum... cennete..."
+    },
+    {
+      "id": "LegionSanctusVoxInjured1",
+      "topic": "Legion Sanctus Vox Injured 1",
+      "en": "Innocence damn you!",
+      "tr": "Masumiyet canını alsın!"
+    },
+    {
+      "id": "LegionSanctusVoxInjured2",
+      "topic": "Legion Sanctus Vox Injured 2",
+      "en": "Back, knave! Back!",
+      "tr": "Geri, alçak! Geri!"
+    },
+    {
+      "id": "LegionSanctusVoxInjured3",
+      "topic": "Legion Sanctus Vox Injured 3",
+      "en": "Voll, give me strength!",
+      "tr": "Voll, bana güç ver!"
+    },
+    {
+      "id": "LegionSanctusVoxTaunt1",
+      "topic": "Legion Sanctus Vox Taunt 1",
+      "en": "You have sinned and fornicated and shall at last receive justice!",
+      "tr": "Günah işledin, zina ettin ve sonunda adaletine kavuşacaksın!"
+    },
+    {
+      "id": "LegionSanctusVoxTaunt2",
+      "topic": "Legion Sanctus Vox Taunt 2",
+      "en": "God tests me, sinners. I will be his flaming sword.",
+      "tr": "Tanrı beni sınıyor, günahkârlar. Onun alevli kılıcı olacağım."
+    },
+    {
+      "id": "LegionSanctusVoxTaunt3",
+      "topic": "Legion Sanctus Vox Taunt 3",
+      "en": "Repent, and you may yet rescue yourselves!",
+      "tr": "Tövbe edin, belki hâlâ kurtulabilirsiniz!"
+    }
+  ]
+}

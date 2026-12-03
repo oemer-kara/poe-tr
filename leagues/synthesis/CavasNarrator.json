@@ -1,0 +1,702 @@
+{
+  "npc": "CavasNarrator",
+  "league": "synthesis",
+  "dialogues": [
+    {
+      "id": "VenariusFirstMission",
+      "topic": "Venarius First Mission",
+      "en": "How strange... I can see through your eyes. This place seems so familiar, yet... There! That strange object is important, I'm sure of it!",
+      "tr": "Ne tuhaf... Senin gözlerinden görebiliyorum. Burası çok tanıdık geliyor ama... İşte! Şu tuhaf nesne önemli, eminim!"
+    },
+    {
+      "id": "VenariusFirstObject",
+      "topic": "Venarius First Object",
+      "en": "Oh dear! It seems your time here is limited. Make haste! I feel the world around us dissolving!",
+      "tr": "Eyvah! Burada zamanın kısıtlı gibi. Acele et! Çevremizdeki dünyanın çözüldüğünü hissediyorum!"
+    },
+    {
+      "id": "VenariusSynthMemoryCoastA",
+      "topic": "Venarius Synth Memory Coast A",
+      "en": "Sapinti went on her first fishing trip alone and did not return. When her body finally washed ashore, it looked as though it had been mummified for a thousand years. The fish did not touch her flesh.",
+      "tr": "Sapinti ilk balık avına tek başına gitti ve dönmedi. Cesedi nihayet kıyıya vurduğunda bin yıldır mumyalanmış gibi görünüyordu. Balıklar etine dokunmamıştı."
+    },
+    {
+      "id": "VenariusSynthMemoryCoastB",
+      "topic": "Venarius Synth Memory Coast B",
+      "en": "She was perfectly preserved, but drained of her blood. We buried her, but within days the earth rejected her. Whatever killed her took root in that place. The earth soured and we had to move, abandoning her body.",
+      "tr": "Mükemmel korunmuştu ama kanı çekilmişti. Onu gömdük ama birkaç gün içinde toprak onu reddetti. Onu öldüren her ne ise orada kök salmıştı. Toprak ekşidi ve cesedini bırakıp taşınmak zorunda kaldık."
+    },
+    {
+      "id": "VenariusSynthMemoryAcidCaveA",
+      "topic": "Venarius Synth Memory Acid Cave A",
+      "en": "Why won't you let me leave? I found you so many yellow rocks... this pick is getting dull, and I'm so tired...",
+      "tr": "Neden gitmeme izin vermiyorsun? Sana o kadar çok sarı taş buldum... Bu kazma körleniyor ve çok yorgunum..."
+    },
+    {
+      "id": "VenariusSynthMemoryAcidCaveB",
+      "topic": "Venarius Synth Memory Acid Cave B",
+      "en": "I can't... get up... stop hurting me...",
+      "tr": "Kalkamıyorum... acı vermeyi kes..."
+    },
+    {
+      "id": "VenariusSynthMemoryArchivesA",
+      "topic": "Venarius Synth Memory Archives A",
+      "en": "I used to pride myself on taking care of these tomes, but the ancient treatises concerning the Vaal... should be burned. He's making me research for him, and the things I am reading about concern the destruction of all mankind.",
+      "tr": "Bu ciltlere bakmakla gurur duyardım ama Vaal'a dair kadim incelemeler... yakılmalı. Beni onun için araştırma yapmaya zorluyor ve okuduklarım bütün insanlığın yok edilişiyle ilgili."
+    },
+    {
+      "id": "VenariusSynthMemoryArchivesB",
+      "topic": "Venarius Synth Memory Archives B",
+      "en": "I would think my fears of the end of the world ridiculous... except... it's happened before. I must run... I must flee... and take my secrets with me.",
+      "tr": "Dünyanın sonuna dair korkularımı saçma bulurdum... ama... bu daha önce de oldu. Kaçmalıyım... sıvışmalıyım... ve sırlarımı da yanıma almalıyım."
+    },
+    {
+      "id": "VenariusSynthMemoryAshenWoodA",
+      "topic": "Venarius Synth Memory Ashen Wood A",
+      "en": "I awake to the sound of screaming. My eyes and throat sting. Smoke billows into the hut from outside. Something is terribly wrong. I dash outside and am confronted by a wall of heat. Smoke makes it difficult to see, but the village is in flames.",
+      "tr": "Çığlık sesiyle uyanıyorum. Gözlerim ve boğazım yanıyor. Dışarıdan kulübeye duman doluyor. Çok kötü bir şey var. Dışarı fırlıyorum ve bir ısı duvarıyla karşılaşıyorum. Duman görmeyi zorlaştırıyor ama köy alev içinde."
+    },
+    {
+      "id": "VenariusSynthMemoryAshenWoodB",
+      "topic": "Venarius Synth Memory Ashen Wood B",
+      "en": "I run from the smoke and, to my horror, realise we are trapped. A rival tribe stands at the only exit, cutting my brothers and sisters down as they flee. We've been ambushed. I run towards the flames and leap, praying to Valako for protection.",
+      "tr": "Dumandan kaçıyorum ve dehşet içinde tuzağa düştüğümüzü fark ediyorum. Rakip bir kabile tek çıkışta duruyor, kaçan kardeşlerimi biçiyor. Pusuya düşürüldük. Alevlere doğru koşuyorum ve Valako'dan koruma dileyerek atlıyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryBazaarA",
+      "topic": "Venarius Synth Memory Bazaar A",
+      "en": "I see you. You are here seeking answers, because you can find them only in the stories we will leave behind when Malachai and Voll cause our destruction. In this final hour, I entertain the notion that the words I write exist in some form beyond me. Do they go on as dreams? As memories?",
+      "tr": "Seni görüyorum. Cevap arıyorsun, çünkü onları ancak Malachai ve Voll yıkımımıza yol açtığında geride bırakacağımız hikâyelerde bulabilirsin. Bu son saatte yazdığım sözlerin benden öte bir biçimde var olduğunu hayal ediyorum. Rüya olarak mı sürüyorlar? Anı olarak mı?"
+    },
+    {
+      "id": "VenariusSynthMemoryBazaarB",
+      "topic": "Venarius Synth Memory Bazaar B",
+      "en": "I have the wildest notion that perhaps you will find a way to pick up scraps of memory, and you, whoever you are, will come across this one someday. If you do, I ask only this: slay Malachai. Slay him for yourself, or slay him for all the lost citizens of the Empire, but, most of all, slay him for Marylene.",
+      "tr": "Belki bir şekilde anı kırıntıları toplamayı başaracaksın ve sen, kim olursan ol, bir gün buna rastlayacaksın diye çılgın bir fikrim var. Rastlarsan sadece şunu istiyorum: Malachai'yi öldür. Kendin için öldür, İmparatorluğun bütün kayıp vatandaşları için öldür, ama en çok Marylene için öldür."
+    },
+    {
+      "id": "VenariusSynthMemoryBeachA",
+      "topic": "Venarius Synth Memory Beach A",
+      "en": "You and I, we're the only ones that made it to shore... alive, anyway. This place is crawling with criminals. Find something you can defend yourself with.",
+      "tr": "Sen ve ben, kıyıya çıkan tek kişileriz... en azından canlı olarak. Burası suçlularla kaynıyor. Kendini savunabileceğin bir şey bul."
+    },
+    {
+      "id": "VenariusSynthMemoryBeachB",
+      "topic": "Venarius Synth Memory Beach B",
+      "en": "That'll do for now. I thought I saw some smoke rising just north of here. Could be worth checking if there's--",
+      "tr": "Şimdilik bu iş görür. Şuranın hemen kuzeyinden duman yükseldiğini gördüm sandım. Bir bakmaya değebilir..."
+    },
+    {
+      "id": "VenariusSynthMemoryBellyA",
+      "topic": "Venarius Synth Memory Belly A",
+      "en": "I take no pleasure in this. It simply must be done. Humanity's purpose has been fulfilled... in me. Within this sanctum of flesh lay the tools I shall use to reshape the world.",
+      "tr": "Bundan zevk almıyorum. Sadece yapılmalı. İnsanlığın amacı yerine geldi... bende. Bu et mabedinin içinde dünyayı yeniden şekillendirmek için kullanacağım araçlar yatıyor."
+    },
+    {
+      "id": "VenariusSynthMemoryBellyB",
+      "topic": "Venarius Synth Memory Belly B",
+      "en": "With this act, I sweep away the trappings of mortality, and bring about a new age. A world of Thaumaturgy, and I, its ruler. Farewell, my Gemling Queen...",
+      "tr": "Bu eylemle ölümlülüğün bütün kalıntılarını silip süpürüyor ve yeni bir çağ getiriyorum. Bir Thaumaturgy dünyası ve ben onun hükümdarı. Elveda, Gemling Kraliçem..."
+    },
+    {
+      "id": "VenariusSynthMemoryCaveA",
+      "topic": "Venarius Synth Memory Cave A",
+      "en": "It's him! He sails back to me, my Daresso! I shall sing for him. I shall show him the way.",
+      "tr": "O! Bana geri yelken açıyor, benim Daresso'm! Ona şarkı söyleyeceğim. Ona yolu göstereceğim."
+    },
+    {
+      "id": "VenariusSynthMemoryCaveB",
+      "topic": "Venarius Synth Memory Cave B",
+      "en": "It's my Daresso! He sails back to me! I shall sing for him, and show him the way.",
+      "tr": "Benim Daresso'm! Bana geri yelken açıyor! Ona şarkı söyleyip yolu göstereceğim."
+    },
+    {
+      "id": "VenariusSynthMemoryAntiquaryA",
+      "topic": "Venarius Synth Memory Antiquary A",
+      "en": "Indexing artefact one-twelve in lot ten, an ancient jawbone. Carvings on the side attribute it to... Valako? This can't actually be the jawbone from the myth... and this... Tukohama's tooth? Hinekora's hair?",
+      "tr": "Onuncu partide on iki numaralı eser dizinleniyor, kadim bir çene kemiği. Yanındaki oymalar onu... Valako'ya mı atfediyor? Bu mitteki çene kemiği olamaz... ve bu... Tukohama'nın dişi? Hinekora'nın saçı?"
+    },
+    {
+      "id": "VenariusSynthMemoryAntiquaryB",
+      "topic": "Venarius Synth Memory Antiquary B",
+      "en": "These were in the archives for centuries. Are these what those thieves were after? Who would want these relics, except for followers of Kitava? But that's absurd... best not to mention the robbery attempt.",
+      "tr": "Bunlar yüzyıllardır arşivdeydi. O hırsızlar bunların peşinde miydi? Kitava yandaşlarından başka kim bu kalıntıları ister? Ama bu saçma... soygun girişiminden hiç bahsetmemek en iyisi."
+    },
+    {
+      "id": "VenariusSynthMemoryArachnidTombA",
+      "topic": "Venarius Synth Memory Arachnid Tomb A",
+      "en": "I'm a fool to have gotten lost here, but it was getting dark, and I thought I saw a way home. A crowd stands silently around me, their faces blank white, their bodies covered in webs.",
+      "tr": "Burada kaybolacak kadar budala oldum ama hava kararıyordu ve eve giden bir yol gördüğümü sandım. Çevremde sessizce duran bir kalabalık, yüzleri bomboş beyaz, bedenleri ağlarla kaplı."
+    },
+    {
+      "id": "VenariusSynthMemoryArachnidTombB",
+      "topic": "Venarius Synth Memory Arachnid Tomb B",
+      "en": "The crowd begins to shiver and shake as I creep between their bound hands. Some moan for help. Others scream as their bodies bubble, and I realise I cannot help them. Tiny spiders pour out of open wounds.",
+      "tr": "Bağlı ellerinin arasından sinsice geçerken kalabalık titremeye ve sallanmaya başlıyor. Bazıları yardım için inliyor. Bazıları bedenleri kabarırken çığlık atıyor ve ben onlara yardım edemeyeceğimi fark ediyorum. Açık yaralardan minik örümcekler boşalıyor."
+    },
+    {
+      "id": "VenariusSynthMemoryBathsA",
+      "topic": "Venarius Synth Memory Baths A",
+      "en": "Sometimes, we in the Brotherhood don't need to harm anyone at all. We surround Drusus in the Baths. He has a family, and that means he is vulnerable.",
+      "tr": "Bazen biz Brotherhood'dakilerin kimseye zarar vermesi gerekmiyor. Drusus'u Hamam'da çevreliyoruz. Ailesi var ve bu onu savunmasız kılıyor."
+    },
+    {
+      "id": "VenariusSynthMemoryBathsB",
+      "topic": "Venarius Synth Memory Baths B",
+      "en": "He doesn't even protest. He knows what this is. Wordlessly, he backs into the baths and sinks to the bottom. All that remains are the bubbles of his last breath.",
+      "tr": "İtiraz bile etmiyor. Bunun ne olduğunu biliyor. Tek söz etmeden hamama geri adım atıp dibe batıyor. Geriye son nefesinin kabarcıkları kalıyor."
+    },
+    {
+      "id": "VenariusSynthMemoryCanalsA",
+      "topic": "Venarius Synth Memory Canals A",
+      "en": "The boats are the only way out of the city! Don't you understand? The sky is burning! We have to go!",
+      "tr": "Tekneler şehirden çıkışın tek yolu! Anlamıyor musunuz? Gökyüzü yanıyor! Gitmeliyiz!"
+    },
+    {
+      "id": "VenariusSynthMemoryCanalsB",
+      "topic": "Venarius Synth Memory Canals B",
+      "en": "Everyone had the same idea. The crowded boats aren't moving at all. The others scream and wail. Everything begins to burn. I hold my son under the water and pray his death is quicker than mine.",
+      "tr": "Herkesin aklına aynı şey gelmişti. Kalabalık tekneler hiç kımıldamıyor. Diğerleri bağırıp ağlıyor. Her şey yanmaya başlıyor. Oğlumu suyun altında tutuyorum ve ölümünün benimkinden daha çabuk olmasına dua ediyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryCausewayA",
+      "topic": "Venarius Synth Memory Causeway A",
+      "en": "We pack up our camp just before sunrise and journey towards the capital, Azala Vaal. We hear the crowd before we see them. Word of our victory spread quickly, and even the Queen has come to meet us.",
+      "tr": "Gün doğmadan kampımızı toplayıp başkent Azala Vaal'a doğru yola çıkıyoruz. Kalabalığı görmeden önce duyuyoruz. Zaferimizin haberi hızla yayıldı ve Kraliçe bile bizi karşılamaya geldi."
+    },
+    {
+      "id": "VenariusSynthMemoryCausewayB",
+      "topic": "Venarius Synth Memory Causeway B",
+      "en": "My family has come to watch the ceremony. As I lay on the stone altar, I hear them chanting my name. It is the last thing I hear before the Queen's dagger is plunged into my chest.",
+      "tr": "Ailem töreni izlemeye geldi. Taş sunakta yatarken adımı haykırdıklarını duyuyorum. Kraliçe'nin hançeri göğsüme saplanmadan önce duyduğum son şey bu."
+    },
+    {
+      "id": "VenariusSynthMemoryCaveMineA",
+      "topic": "Venarius Synth Memory Cave Mine A",
+      "en": "These shiny baubles we pull out of the rock are worth more than their weight in gold, yet we hardly get paid at all! We should stop work and demand our fair share.",
+      "tr": "Kayadan çıkardığımız bu parlak süs eşyaları ağırlıklarının altınından daha değerli ama neredeyse hiç ücret almıyoruz! İşi durdurup hakkımızı talep etmeliyiz."
+    },
+    {
+      "id": "VenariusSynthMemoryCaveMineB",
+      "topic": "Venarius Synth Memory Cave Mine B",
+      "en": "Don't worry! They're just sealing the entrance as a way to intimidate us! They wouldn't dare leave a thousand men down here to die.",
+      "tr": "Endişelenmeyin! Sadece bizi korkutmak için girişi mühürlüyorlar! Burada bin adamı ölüme terk etmeye cesaret edemezler."
+    },
+    {
+      "id": "VenariusSynthMemoryCellsA",
+      "topic": "Venarius Synth Memory Cells A",
+      "en": "You can't just keep me locked up! I have rights you know! I deserve a fair trial! Hey! You hear me!?",
+      "tr": "Beni öylece hapis tutamazsınız! Haklarım var, biliyorsunuz! Adil yargılanmayı hak ediyorum! Hey! Beni duyuyor musunuz!?"
+    },
+    {
+      "id": "VenariusSynthMemoryCellsB",
+      "topic": "Venarius Synth Memory Cells B",
+      "en": "Hello?! Guard!? I smell smoke! Get me out of here-- please! Don't just leave me to die! Someone please help! Please!",
+      "tr": "Alo?! Muhafız!? Duman kokusu alıyorum! Çıkarın beni buradan-- lütfen! Beni ölüme terk etmeyin! Biri yardım etsin! Lütfen!"
+    },
+    {
+      "id": "VenariusSynthMemoryChambersA",
+      "topic": "Venarius Synth Memory Chambers A",
+      "en": "The Courts are burning. Accusations fly. Sinner! Heretic! I am but an initiate, and my patron urges silence. We will keep our heads down while one High Templar supplants another. It is all about power, my patron whispers, and we have none.",
+      "tr": "Mahkemeler yanıyor. İddialar uçuşuyor. Günahkâr! Dinsiz! Ben sadece bir müridim ve hamim sessizliği öğütlüyor. Bir Yüce Tapınakçı ötekinin yerini alırken başımızı eğik tutacağız. Hepsi güç meselesi, diye fısıldıyor hamim, bizde ise yok."
+    },
+    {
+      "id": "VenariusSynthMemoryChambersB",
+      "topic": "Venarius Synth Memory Chambers B",
+      "en": "Should an accusation fall our way, we shall be doomed to die with the other accused. Be unseen and unheard, he whispers. This is what happens when men who seek power refuse to wait. I learned a valuable lesson that day: Trust without leverage is vulnerability.",
+      "tr": "İddia bize düşerse diğer sanıklarla birlikte ölmeye mahkûm oluruz. Görünmez ve duyulmaz ol, diye fısıldıyor. Güç arayan adamlar beklemeyi reddettiğinde böyle olur. O gün değerli bir ders aldım: kaldıraç olmadan güven, savunmasızlıktır."
+    },
+    {
+      "id": "VenariusSynthMemoryColosseumA",
+      "topic": "Venarius Synth Memory Colosseum A",
+      "en": "With one motion, I cleave a man in twain. A kick sends another flying, and the roar of the crowd swells. I am their idol!",
+      "tr": "Tek hamlede bir adamı ikiye biçiyorum. Bir tekme bir diğerini uçuruyor ve kalabalığın kükremesi büyüyor. Ben onların putuyum!"
+    },
+    {
+      "id": "VenariusSynthMemoryColosseumB",
+      "topic": "Venarius Synth Memory Colosseum B",
+      "en": "I was always meant to be at the top of the pile. Nobody else can compare. And this tiny man, this new challenger, Daresso, will fall like the rest to the might of Barkhul.",
+      "tr": "Yığının tepesinde olmak hep kaderimdi. Kimse kıyaslanamaz. Ve bu küçük adam, bu yeni rakip Daresso, diğerleri gibi Barkhul'un gücü karşısında düşecek."
+    },
+    {
+      "id": "VenariusSynthMemoryControlBlocksA",
+      "topic": "Venarius Synth Memory Control Blocks A",
+      "en": "I wear the armour of a Templar, and I walk among the guards, but I am not one of them. My soul is Kitava's to consume.",
+      "tr": "Bir Tapınakçı'nın zırhını giyiyorum ve muhafızların arasında yürüyorum ama onlardan biri değilim. Ruhum Kitava'nın tüketmesi için."
+    },
+    {
+      "id": "VenariusSynthMemoryControlBlocksB",
+      "topic": "Venarius Synth Memory Control Blocks B",
+      "en": "The time nears. At the appointed hour, I will open the gates... all the gates.",
+      "tr": "Vakit yaklaşıyor. Belirlenen saatte kapıları açacağım... bütün kapıları."
+    },
+    {
+      "id": "VenariusSynthMemoryCryptA",
+      "topic": "Venarius Synth Memory Crypt A",
+      "en": "He wasn't a pious man, and certainly had a gambling problem, but he didn't deserve to end up like this. I feel like somebody should say something as we cover his tomb, but nobody does.",
+      "tr": "Dindar bir adam değildi ve kesinlikle kumar sorunu vardı ama böyle bitmeyi hak etmiyordu. Mezarını örterken birinin bir şey söylemesi gerektiğini hissediyorum ama kimse söylemiyor."
+    },
+    {
+      "id": "VenariusSynthMemoryCryptB",
+      "topic": "Venarius Synth Memory Crypt B",
+      "en": "The others begin to file away while I linger by the tomb a moment. A muffled banging sounds from within, and I consider rushing to get help... but then I remember, and leave without another word.",
+      "tr": "Diğerleri sıra sıra uzaklaşırken ben bir an mezarın yanında oyalanıyorum. İçeriden boğuk bir vurma sesi geliyor ve yardım getirmek için koşmayı düşünüyorum... ama sonra hatırlıyorum ve tek söz etmeden ayrılıyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryDarkForestA",
+      "topic": "Venarius Synth Memory Dark Forest A",
+      "en": "Farrul, lend us your eyes, that we may see past the darkness in our hearts. Fenumus, lend us your web, that we may bind our tribes together.",
+      "tr": "Farrul, kalplerimizdeki karanlığın ötesini görebilelim diye gözlerini bize ödünç ver. Fenumus, kabilelerimizi birbirine bağlayalım diye ağını ödünç ver."
+    },
+    {
+      "id": "VenariusSynthMemoryDarkForestB",
+      "topic": "Venarius Synth Memory Dark Forest B",
+      "en": "Craiceann, lend us your shell, that we may hold out against our oppressors. Saqawal, lend us your feathers, that we may be carried to a better future. We call out in your name!",
+      "tr": "Craiceann, zalimlerimize karşı dayanabilelim diye kabuğunu bize ödünç ver. Saqawal, daha iyi bir geleceğe taşınabilelim diye tüylerini ödünç ver. Senin adınla sesleniyoruz!"
+    },
+    {
+      "id": "VenariusSynthMemoryDriedLakeA",
+      "topic": "Venarius Synth Memory Dried Lake A",
+      "en": "Six moons have passed since the earth supped the rain. The riverbed is dry, and the lake is but a puddle. The beasts here have become desperate and dangerous.",
+      "tr": "Toprak yağmuru içeli altı ay oldu. Nehir yatağı kuru, göl bir su birikintisinden ibaret. Buradaki hayvanlar çaresiz ve tehlikeli hâle geldi."
+    },
+    {
+      "id": "VenariusSynthMemoryDriedLakeB",
+      "topic": "Venarius Synth Memory Dried Lake B",
+      "en": "There are rumours that Lord Yriel's blood-fed crops have swelled, but the fruit they bear can send a man mad. We look to our children for the answer. A child cannot hunt, but it can still provide. The taste is hard to forget.",
+      "tr": "Lord Yriel'in kanla beslenen ekinlerinin şiştiği söyleniyor ama verdikleri meyve insanı çıldırtabilir. Cevap için çocuklarımıza bakıyoruz. Bir çocuk avlanamaz ama yine de sağlayabilir. Tadı unutması zor."
+    },
+    {
+      "id": "VenariusSynthMemoryDungeonA",
+      "topic": "Venarius Synth Memory Dungeon A",
+      "en": "Lioneye's failure against Kaom comes as no surprise. He was always more arrogant than skilled. It is time a real man showed the Karui the might of the Eternal Empire.",
+      "tr": "Lioneye'ın Kaom karşısındaki başarısızlığı şaşırtıcı değil. Hep yetenekli olmaktan çok kibirliydi. Karui'ye Eternal Empire'ın gücünü gerçek bir erkeğin göstermesinin zamanı geldi."
+    },
+    {
+      "id": "VenariusSynthMemoryDungeonB",
+      "topic": "Venarius Synth Memory Dungeon B",
+      "en": "Shavronne assures me the process will be relatively painless and that my duties as warden can continue unhindered, but as my flesh swells and ruptures I realise I am just another test subject. At least I can fulfil my duties to the Empire before my mind--",
+      "tr": "Shavronne sürecin görece acısız olacağına ve gardiyan olarak görevlerimin aksamadan devam edebileceğine güvence veriyor ama etim şişip yarılırken sadece bir deneğim olduğumu anlıyorum. En azından aklım... gitmeden İmparatorluğa karşı görevlerimi yerine getirebilirim--"
+    },
+    {
+      "id": "VenariusSynthMemoryFieldsA",
+      "topic": "Venarius Synth Memory Fields A",
+      "en": "I come here on sunny days to get away from the squalor of the streets and alleyways around my home. It is not the cutpurses that bother me. It's the city guard. Even so, a legionnaire approaches me and asks my intent in the fields.",
+      "tr": "Evimin çevresindeki sokakların ve çıkmazların pisliğinden kurtulmak için güneşli günlerde buraya geliyorum. Beni rahatsız eden yankesiciler değil. Şehir muhafızları. Yine de bir lejyoner yaklaşıp tarlalardaki niyetimi soruyor."
+    },
+    {
+      "id": "VenariusSynthMemoryFieldsB",
+      "topic": "Venarius Synth Memory Fields B",
+      "en": "I do not answer him, instead shaking my head and holding a finger over my lips. Better to act mute than risk being clapped in irons for the sin of being born Ezomyte.",
+      "tr": "Ona cevap vermiyorum, bunun yerine başımı sallayıp parmağımı dudaklarıma götürüyorum. Ezomyte doğmanın günahı yüzünden zincire vurulma riskini almaktansa dilsiz rolü yapmak daha iyi."
+    },
+    {
+      "id": "VenariusSynthMemoryFissureA",
+      "topic": "Venarius Synth Memory Fissure A",
+      "en": "Master's orders were clear. I am to wait here until his return. I cast my eyes to the horizon and see smoke billowing from Sarn. The city burns, and I fear my master burns with it.",
+      "tr": "Efendimin emirleri açıktı. Dönene kadar burada bekleyeceğim. Gözlerimi ufka çeviriyorum ve Sarn'dan duman yükseldiğini görüyorum. Şehir yanıyor ve efendimin onunla birlikte yandığından korkuyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryFissureB",
+      "topic": "Venarius Synth Memory Fissure B",
+      "en": "The sky grows red. I hear screaming from the village by the Crossroads, but I will not abandon my post. Master will return, and I will await him. No matter how long, I will wait for Maligaro's return.",
+      "tr": "Gökyüzü kızarıyor. Crossroads'taki köyden çığlıklar duyuyorum ama nöbetimi bırakmayacağım. Efendi dönecek ve ben onu bekleyeceğim. Ne kadar sürerse sürsün, Maligaro'nun dönüşünü bekleyeceğim."
+    },
+    {
+      "id": "VenariusSynthMemoryForestA",
+      "topic": "Venarius Synth Memory Forest A",
+      "en": "Another child was taken last night, so tonight we wait, praying the demon does not return, but it does. We catch only glimpses of its grey skin beneath the moonlight. We pursue the demon on foot to the edge of the woods. The child it carries does not cry out.",
+      "tr": "Dün gece bir çocuk daha alındı, bu gece bekliyoruz, iblisin dönmemesi için dua ediyoruz ama dönüyor. Ay ışığında sadece gri derisini gözümüzün ucuyla görüyoruz. İblisi ormanın kıyısına kadar yaya kovalıyoruz. Taşıdığı çocuk ses çıkarmıyor."
+    },
+    {
+      "id": "VenariusSynthMemoryForestB",
+      "topic": "Venarius Synth Memory Forest B",
+      "en": "Anaris follows closely, but I hesitate. I gather my will and leap into the shadows, tracking the demon. But I am too late. The demon and child are gone, and Anaris stands frozen, pale as the moon. He whispers something I do not hear and falls, dead. I fear we will be hunted to extinction.",
+      "tr": "Anaris yakından takip ediyor ama ben tereddüt ediyorum. İradeyi toplayıp gölgelere atlıyorum, iblisin izini sürüyorum. Ama çok geç kalmışım. İblis ve çocuk gitmiş ve Anaris donmuş duruyor, ay kadar soluk. Duymadığım bir şey fısıldıyor ve yere yığılıp ölüyor. Yok olana dek avlanacağımızdan korkuyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryForestCaveA",
+      "topic": "Venarius Synth Memory Forest Cave A",
+      "en": "The world is changing in dark and subtle ways around us as I run. My arms burn from the weight of my young children. The sun is turning blood red, and there's only one place of safety I can imagine.",
+      "tr": "Koşarken dünya çevremizde karanlık ve ince şekillerde değişiyor. Küçük çocuklarımın ağırlığından kollarım yanıyor. Güneş kan kırmızısına dönüyor ve hayal edebildiğim tek güvenli yer var."
+    },
+    {
+      "id": "VenariusSynthMemoryForestCaveB",
+      "topic": "Venarius Synth Memory Forest Cave B",
+      "en": "The walls of the cave we huddle in tremble, but the screaming outside keeps us from fleeing into the open air. Life itself has gone mad, and the sky is burning. The children cry out for their mother, but I haven't the heart to tell them what she became in front of my eyes.",
+      "tr": "Sığındığımız mağaranın duvarları titriyor ama dışarıdaki çığlıklar açık havaya kaçmamıza engel oluyor. Hayatın kendisi çıldırdı ve gök yanıyor. Çocuklar anneleri için ağlıyor ama onlara gözlerimin önünde neye dönüştüğünü söylemeye yüreğim elvermiyor."
+    },
+    {
+      "id": "VenariusSynthMemoryGardenA",
+      "topic": "Venarius Synth Memory Garden A",
+      "en": "A man in uniform visits. He is from the Courts. He says the Templar have alms for widows like my mother, but she must collect it in person. We go to the church, and I wait outside in the gardens. The sun is setting. I don't know how long I've been sitting here.",
+      "tr": "Üniformalı bir adam ziyarete geliyor. Mahkemelerden. Tapınakçıların annem gibi dullara yardımı olduğunu ama yardımı şahsen gelip alması gerektiğini söylüyor. Kiliseye gidiyoruz ve ben bahçelerde dışarıda bekliyorum. Güneş batıyor. Ne zamandır burada oturduğumu bilmiyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryGardenB",
+      "topic": "Venarius Synth Memory Garden B",
+      "en": "When mother returns, she looks pale. Her eyes are red, and her clothes are torn. She grabs my hand, and we walk home in silence. I lie awake in bed. I hear her crying. The man comes over often after that, with toys and food, but I don't like him...",
+      "tr": "Annem döndüğünde soluk görünüyor. Gözleri kırmızı, giysileri yırtık. Elimi tutuyor ve sessizce eve yürüyoruz. Yatakta uyanık yatıyorum. Ağladığını duyuyorum. Adam ondan sonra sık sık geliyor, oyuncaklarla ve yemekle, ama onu sevmiyorum..."
+    },
+    {
+      "id": "VenariusSynthMemoryGlacierA",
+      "topic": "Venarius Synth Memory Glacier A",
+      "en": "Rami waits at the cavern entrance for the passing aspirants. One at a time he pulls them in from the snowstorm and covers their mouth as I slice their throats. Blood stains the cavern floor.",
+      "tr": "Rami mağara girişinde geçen adayları bekliyor. Teker teker onları kar fırtınasından içeri çekiyor ve ben boğazlarını keserken ağızlarını kapatıyor. Mağara zeminini kan lekeliyor."
+    },
+    {
+      "id": "VenariusSynthMemoryGlacierB",
+      "topic": "Venarius Synth Memory Glacier B",
+      "en": "Rami pulls in the last straggler and we make quick work of her. Just we two remain. Before Rami makes this realisation, I plunge my blade into his eye. I alone will lead the Mutewind.",
+      "tr": "Rami son geride kalanı içeri çekiyor ve onu hemen halledip bitiriyoruz. Yalnızca ikimiz kaldık. Rami bunun farkına varmadan bıçağımı gözüne saplıyorum. Mutewind'e tek ben önderlik edeceğim."
+    },
+    {
+      "id": "VenariusSynthMemoryGraveYardA",
+      "topic": "Venarius Synth Memory Grave Yard A",
+      "en": "As I kneel over her grave, the night sky joins my tears. The earth becomes scattershot, stained by sputtering torchlight. She reaches out to me, and I smile...",
+      "tr": "Mezarının başında diz çökerken gece göğü gözyaşlarıma katılıyor. Yer, cızırdayan meşale ışığında lekeli ve dağınık bir hâl alıyor. Bana uzanıyor, ben de gülümsüyorum..."
+    },
+    {
+      "id": "VenariusSynthMemoryGraveYardB",
+      "topic": "Venarius Synth Memory Grave Yard B",
+      "en": "...until I see other lost loved ones reaching up through dirt. The rain smells like leather-grease, and my torch goes out as the first of the dead bursts free.",
+      "tr": "...ta ki topraktan yukarı uzanan diğer kayıp sevdiklerimi görene dek. Yağmur deri yağı gibi kokuyor, ilk ölü serbest kalırken meşalem sönüyor."
+    },
+    {
+      "id": "VenariusSynthMemoryHauntA",
+      "topic": "Venarius Synth Memory Haunt A",
+      "en": "I know I have no voice as a servant, but there is something deeply troubling here. This manor holds a dreadful presence which permeates the very air.",
+      "tr": "Bir hizmetkârın sözü olmadığını biliyorum ama burada derinden rahatsız eden bir şey var. Bu malikânede havanın kendisine sinmiş korkunç bir varlık var."
+    },
+    {
+      "id": "VenariusSynthMemoryHauntB",
+      "topic": "Venarius Synth Memory Haunt B",
+      "en": "When they find the third dead and disemboweled maid, I speak up, but the master of the household doesn't listen. He refuses to even look at me. It is then that I realize... I am already dead.",
+      "tr": "Üçüncü ölü, bağırsakları çıkarılmış hizmetçiyi bulduklarında konuşuyorum ama evin efendisi dinlemiyor. Bana bakmayı bile reddediyor. İşte o zaman anlıyorum... ben zaten ölüyüm."
+    },
+    {
+      "id": "VenariusSynthMemoryIcebergA",
+      "topic": "Venarius Synth Memory Iceberg A",
+      "en": "Nineteen more days in the mountains... I'll never survive, never earn my Mutewind name... I'm already starving and dying after ten... and is that... a wolf?!",
+      "tr": "Dağlarda on dokuz gün daha... asla hayatta kalamam, Mutewind adımı asla kazanamam... on günden sonra zaten açlıktan ölüyorum... ve şu... bir kurt mu?!"
+    },
+    {
+      "id": "VenariusSynthMemoryIcebergB",
+      "topic": "Venarius Synth Memory Iceberg B",
+      "en": "Kindest friend, kindred wolf. You kept me warm for nineteen days. I will return one day, when I am old, and let your descendants feast upon my remains.",
+      "tr": "En nazik dostum, kurt kardeşim. On dokuz gün beni sıcak tuttun. Bir gün, yaşlandığımda döneceğim ve torunlarının kalıntılarımla ziyafet çekmesine izin vereceğim."
+    },
+    {
+      "id": "VenariusSynthMemoryLibraryA",
+      "topic": "Venarius Synth Memory Library A",
+      "en": "I move through the stacks, seeking that one perfect moment from my youth. I once read a book here, its name lost to me, that perfectly struck the chords of my heart.",
+      "tr": "Raflar arasında geziyorum, gençliğimden o tek mükemmel anı arıyorum. Bir zamanlar burada bir kitap okumuştum, adı aklımdan çıkmış, kalbimin tellerine tam dokunan bir kitap."
+    },
+    {
+      "id": "VenariusSynthMemoryLibraryB",
+      "topic": "Venarius Synth Memory Library B",
+      "en": "It was as if that book was written for me, and yet, I cannot find it now. There are more tomes here than I could ever pick up and check in an entire lifetime.",
+      "tr": "Sanki o kitap benim için yazılmıştı ama şimdi bulamıyorum. Burada bütün bir ömürde alıp bakabileceğimden fazla cilt var."
+    },
+    {
+      "id": "VenariusSynthMemoryLunarisA",
+      "topic": "Venarius Synth Memory Lunaris A",
+      "en": "I don't know much longer I can do this. Every day, we cart in the poor folk the General has rounded up for the Witch's experiments. I used to count, but I stopped at two thousand.",
+      "tr": "Bunu daha ne kadar yapabilirim bilmiyorum. Her gün General'in Cadı'nın deneyleri için toparladığı yoksulları arabayla getiriyoruz. Sayardım ama iki binde bıraktım."
+    },
+    {
+      "id": "VenariusSynthMemoryLunarisB",
+      "topic": "Venarius Synth Memory Lunaris B",
+      "en": "This is not the career the Blackguards promised me. We're worse than monsters. Look at this place! Rivers of blood! Piles of corpses! We were just following orders...",
+      "tr": "Blackguard'ların bana vaat ettiği kariyer bu değil. Canavarlardan beteriz. Şu yere bak! Kan nehirleri! Ceset yığınları! Biz sadece emirleri yerine getiriyorduk..."
+    },
+    {
+      "id": "VenariusSynthMemoryLushCraterA",
+      "topic": "Venarius Synth Memory Lush Crater A",
+      "en": "I don't understand. I saw Bryn die. I held him. The fever that took him was so intense... I remember the moment his body went cold. But now he lives once more.",
+      "tr": "Anlamıyorum. Bryn'in ölümünü gördüm. Onu tuttum. Onu alan ateş o kadar şiddetliydi ki... bedeninin soğuduğu anı hatırlıyorum. Ama şimdi yine yaşıyor."
+    },
+    {
+      "id": "VenariusSynthMemoryLushCraterB",
+      "topic": "Venarius Synth Memory Lush Crater B",
+      "en": "Yet it is not truly him. I know that. A mother knows her son and this creature is not my son. It is a hollow imposter. My son's spirit is with Innocence. So I go to him at last.",
+      "tr": "Yine de gerçekten o değil. Bunu biliyorum. Bir anne oğlunu tanır ve bu yaratık benim oğlum değil. Boş bir sahtekâr. Oğlumun ruhu Innocence'la birlikte. O yüzden ona sonunda gidiyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryMesaA",
+      "topic": "Venarius Synth Memory Mesa A",
+      "en": "I've thirsted for adventure my entire life, but I suppose, at eighty-two, the most I can do now is walk along the village plateau.",
+      "tr": "Bütün hayatım boyunca macera özledim ama sanırım seksen iki yaşında yapabileceğim en fazla şey köy platosunda yürümek."
+    },
+    {
+      "id": "VenariusSynthMemoryMesaB",
+      "topic": "Venarius Synth Memory Mesa B",
+      "en": "I dreamt of magic and adventure when I was younger. It's a shame this world isn't more exciting.",
+      "tr": "Gençken büyü ve maceralar hayal ederdim. Bu dünyanın daha heyecanlı olmaması yazık."
+    },
+    {
+      "id": "VenariusSynthMemoryMineshaftA",
+      "topic": "Venarius Synth Memory Mineshaft A",
+      "en": "We're trapped down here. Though we strike it again and again, the Sekhema's seal remains unharmed. No one down here can sleep. My throat is parched, yet I feel no thirst.",
+      "tr": "Burada hapsolduk. Tekrar tekrar vursak da Sekhema'nın mührü zarar görmüyor. Burada kimse uyuyamıyor. Boğazım kupkuru ama susuzluk hissetmiyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryMineshaftB",
+      "topic": "Venarius Synth Memory Mineshaft B",
+      "en": "The foreman is beginning to show signs of madness. He claims the walls, earth, and even his pick have become sticky as honey. I pray death comes for us soon, but I fear we will receive something far worse.",
+      "tr": "Ustabaşı delilik belirtileri göstermeye başladı. Duvarların, toprağın, hatta kazmasının bal gibi yapış yapış olduğunu söylüyor. Ölümün yakında bizi bulması için dua ediyorum ama çok daha kötüsünü alacağımızdan korkuyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryMoonTempleA",
+      "topic": "Venarius Synth Memory Moon Temple A",
+      "en": "Lunaris, help me find calm. Help me find peace. Help me silence those who trouble me.",
+      "tr": "Lunaris, sakinlik bulmama yardım et. Huzur bulmama yardım et. Beni rahatsız edenleri susturmama yardım et."
+    },
+    {
+      "id": "VenariusSynthMemoryMoonTempleB",
+      "topic": "Venarius Synth Memory Moon Temple B",
+      "en": "Lunaris, help me destroy my enemies! Help me take what is rightfully mine!",
+      "tr": "Lunaris, düşmanlarımı yok etmeme yardım et! Hakkım olanı almama yardım et!"
+    },
+    {
+      "id": "VenariusSynthMemoryMushCaveA",
+      "topic": "Venarius Synth Memory Mush Cave A",
+      "en": "Help! Please, somebody, help me! I've fallen down here! I think I've hurt my leg! Hello?! Stay calm. I'm sure someone will come soon. I'm so hungry... If I get desperate, maybe I can eat some of the mushrooms down here.",
+      "tr": "İmdat! Lütfen, biri yardım etsin! Buraya düştüm! Sanırım bacağımı incittim! Merhaba?! Sakin ol. Eminim biri yakında gelir. Çok acıktım... Çaresizleşirsem belki buradaki mantarlardan yiyebilirim."
+    },
+    {
+      "id": "VenariusSynthMemoryMushCaveB",
+      "topic": "Venarius Synth Memory Mush Cave B",
+      "en": "I feel strange... my head feels like it is filled with bubbles. Are the walls breathing? The colours here are so vibrant... oh... my stomach... I'm ill. The world is spinning and, oh, my gut! What did I eat? I feel--",
+      "tr": "Tuhaf hissediyorum... başım baloncuklarla dolu gibi. Duvarlar nefes mi alıyor? Buradaki renkler çok canlı... ah... midem... hastayım. Dünya dönüyor ve ah, karnım! Ne yedim? Hissediyorum..."
+    },
+    {
+      "id": "VenariusSynthMemoryParkA",
+      "topic": "Venarius Synth Memory Park A",
+      "en": "People stream down the street towards Oriath Square. I hear their shouts and cheers, and when Mother isn't looking, sneak out to join the merry crowd. Just outside the pens, a Karui boy, no older than I, stands atop the gallows.",
+      "tr": "İnsanlar sokakta Oriath Meydanı'na doğru akıyor. Bağırışlarını ve tezahüratlarını duyuyorum, Anne bakmadığında neşeli kalabalığa katılmak için sıvışıyorum. Ağılların hemen dışında, benden büyük olmayan bir Karui çocuğu darağacının tepesinde duruyor."
+    },
+    {
+      "id": "VenariusSynthMemoryParkB",
+      "topic": "Venarius Synth Memory Park B",
+      "en": "I see by the sign around his neck he has been caught stealing. I swear I will not look away. But fear overtakes me. I hear the rope snap taut and the crowd cheer, but I fight back tears...",
+      "tr": "Boynundaki tabeladan hırsızlıktan yakalandığını görüyorum. Başımı çevirmeyeceğime yemin ediyorum. Ama korku beni ele geçiriyor. İpin gerildiğini ve kalabalığın tezahürat ettiğini duyuyorum ama gözyaşlarıyla savaşıyorum..."
+    },
+    {
+      "id": "VenariusSynthMemoryPierA",
+      "topic": "Venarius Synth Memory Pier A",
+      "en": "The stench convenes around me thicker than the press of the vagabonds themselves. Though starving, their strength while holding on to one another is surprising. I'm trapped in a knot of ragged bodies, and the men of the Church clap me in irons despite my cries.",
+      "tr": "Pis koku, serserilerin kalabalığının kendisinden bile daha yoğun çevremi sarıyor. Aç olmalarına rağmen birbirlerine tutunurken güçleri şaşırtıcı. Paçavra bedenlerden oluşan bir düğümde sıkıştım ve Kilise adamları çığlıklarıma rağmen bana kelepçe vuruyor."
+    },
+    {
+      "id": "VenariusSynthMemoryPierB",
+      "topic": "Venarius Synth Memory Pier B",
+      "en": "I'm not one of them! Can't you hear me? I'm not Maraketh, nor homeless, and have committed no sins. That ship is not for me! Why won't you listen?",
+      "tr": "Ben onlardan biri değilim! Beni duymuyor musunuz? Maraketh değilim, evsiz de değilim, hiçbir günah işlemedim. O gemi benim için değil! Neden dinlemiyorsunuz?"
+    },
+    {
+      "id": "VenariusSynthMemoryPlateauA",
+      "topic": "Venarius Synth Memory Plateau A",
+      "en": "I've thirsted for adventure my entire life, but I suppose, at eighty-two, the most I can do now is walk along the village plateau.",
+      "tr": "Bütün hayatım boyunca macera özledim ama sanırım seksen iki yaşında yapabileceğim en fazla şey köy platosunda yürümek."
+    },
+    {
+      "id": "VenariusSynthMemoryPlateauB",
+      "topic": "Venarius Synth Memory Plateau B",
+      "en": "I dreamt of magic and adventure when I was younger. It's a shame this world isn't more exciting.",
+      "tr": "Gençken büyü ve maceralar hayal ederdim. Bu dünyanın daha heyecanlı olmaması yazık."
+    },
+    {
+      "id": "VenariusSynthMemoryPoolsAndStreamsA",
+      "topic": "Venarius Synth Memory Pools And Streams A",
+      "en": "My legs ache, but at last they can rest. We are two days journey from the nearest city, and the trickle of water sets me at ease. I begin to set up camp.",
+      "tr": "Bacaklarım ağrıyor ama sonunda dinlenebilirler. En yakın şehre iki günlük yoldayız ve su damlalarının sesi beni rahatlatıyor. Kampı kurmaya başlıyorum."
+    },
+    {
+      "id": "VenariusSynthMemoryPoolsAndStreamsB",
+      "topic": "Venarius Synth Memory Pools And Streams B",
+      "en": "My wife bathes naked in the stream. I appreciate her form from the banks. With any luck, we will never see another person as long as we live.",
+      "tr": "Karım derede çıplak yıkanıyor. Kıyıdan vücudunu takdirle izliyorum. Şansımız yaver giderse yaşadığımız sürece bir daha kimseyi görmeyiz."
+    },
+    {
+      "id": "VenariusSynthMemoryPrisonA",
+      "topic": "Venarius Synth Memory Prison A",
+      "en": "The shackles cut into my wrists and ankles. The guards are deaf to my pleading, but I am no murderer. If I am guilty of anything, it is falling in love with the wrong person. Justice served, they claim.",
+      "tr": "Kelepçeler bileklerime ve ayak bileklerime batıyor. Muhafızlar yalvarmalarıma sağır ama ben katil değilim. Bir şeyden suçluysam, yanlış kişiye âşık olmaktır. Adalet yerini buldu, diyorlar."
+    },
+    {
+      "id": "VenariusSynthMemoryPrisonB",
+      "topic": "Venarius Synth Memory Prison B",
+      "en": "This is not justice. Any chance at justice evaporated the moment I walked into the courtroom and saw her husband held the gavel. I'm just the scapegoat. It's easy to get away with murder when you're the judge...",
+      "tr": "Bu adalet değil. Mahkemeye girip kocasının tokmağı tuttuğunu gördüğüm an adalet şansı buharlaştı. Ben sadece günah keçisiyim. Hâkimsen cinayetten sıyrılmak kolay..."
+    },
+    {
+      "id": "VenariusSynthMemoryQuarryA",
+      "topic": "Venarius Synth Memory Quarry A",
+      "en": "I strike the earth once more as I have countless times, but my strike feels unfamiliar. Instead of the crack of stone, I am met with flexing sinew. I examine my pick axe. A dark red liquid froths on its tip.",
+      "tr": "Sayısız kez yaptığım gibi toprağa bir kez daha vuruyorum ama vuruşum tanıdık gelmiyor. Taşın çatırtısı yerine esneyen bir kas lifiyle karşılaşıyorum. Kazma ucuma bakıyorum. Ucunda koyu kırmızı bir sıvı köpürüyor."
+    },
+    {
+      "id": "VenariusSynthMemoryQuarryB",
+      "topic": "Venarius Synth Memory Quarry B",
+      "en": "The metal beneath rapidly corrodes. Have I found it at last? I run to alert the General. I'm told not to speak of what I found. The other slaves must continue the dig, but I am set free...",
+      "tr": "Alttaki metal hızla aşınıyor. Sonunda buldum mu? General'i haberdar etmeye koşuyorum. Bulduğumdan söz etmemem söylendi. Diğer köleler kazmaya devam etmeli ama ben serbest bırakıldım..."
+    },
+    {
+      "id": "VenariusSynthMemoryReefA",
+      "topic": "Venarius Synth Memory Reef A",
+      "en": "The storm is bad now. The ship rocks to and fro. The other exiles exchange glances as a guard struggles to regain his footing. Then, we hit the rocks.",
+      "tr": "Fırtına şimdi kötü. Gemi bir ileri bir geri sallanıyor. Bir muhafız ayakta kalmaya çalışırken diğer sürgünler bakışıyor. Sonra kayalara çarpıyoruz."
+    },
+    {
+      "id": "VenariusSynthMemoryReefB",
+      "topic": "Venarius Synth Memory Reef B",
+      "en": "When I come to, I'm alone on a tiny island. Little more than a rock, really. I can't see any other land. Even Wraeclast would've been better than this.",
+      "tr": "Kendime geldiğimde küçücük bir adada tek başımayım. Bir kayadan hallice. Başka toprak göremiyorum. Wraeclast bile buradan iyiydi."
+    },
+    {
+      "id": "VenariusSynthMemoryRidgeA",
+      "topic": "Venarius Synth Memory Ridge A",
+      "en": "Everyone is dead and I'm alone. The Karui swept through the watch so quickly, we didn't have a chance to flee. Men, women, even children, slaughtered. I'm lucky to be alive. But I cannot return home now. No.",
+      "tr": "Herkes ölü ve ben yalnızım. Karui nöbetçileri o kadar çabuk ezdi ki kaçma şansımız olmadı. Erkekler, kadınlar, çocuklar bile katledildi. Hayatta olduğum için şanslıyım. Ama şimdi eve dönemem. Hayır."
+    },
+    {
+      "id": "VenariusSynthMemoryRidgeB",
+      "topic": "Venarius Synth Memory Ridge B",
+      "en": "I'd be branded a coward, imprisoned, and hung for desertion. I've no other choice. I must make do out in the wilds. Perhaps a farmer will take pity on me. And if not, I have my blade. I will take what I need by force.",
+      "tr": "Korkak damgası yer, hapse atılır, firardan asılırdım. Başka seçeneğim yok. Vahşi doğada idare etmeliyim. Belki bir çiftçi bana acır. Acımazsa bıçağım var. İhtiyacım olanı zorla alırım."
+    },
+    {
+      "id": "VenariusSynthMemoryRooftopA",
+      "topic": "Venarius Synth Memory Rooftop A",
+      "en": "The last three weeks feel like they've passed in an instant. The atmosphere here since the High Templar's disappearance has been so relaxed, but, while enjoying the sun on my roof this morning, I saw the black smoke billowing from the Chamber of Innocence turn red.",
+      "tr": "Son üç hafta bir anda geçmiş gibi. Yüce Tapınakçı'nın kaybolmasından beri buradaki hava çok rahat ama bu sabah çatımda güneşin tadını çıkarırken Chamber of Innocence'tan yükselen kara dumanın kırmızıya döndüğünü gördüm."
+    },
+    {
+      "id": "VenariusSynthMemoryRooftopB",
+      "topic": "Venarius Synth Memory Rooftop B",
+      "en": "The Seneschals have at last elected a new High Templar. Rumour has it they've sought young blood. Someone who can revitalise the Templar. Someone who can bring them into the modern age. Whoever it is, he can't be worse than the last one. The bastard set us back fifty years!",
+      "tr": "Seneschal'lar sonunda yeni bir Yüce Tapınakçı seçti. Söylentilere göre genç kan aramışlar. Tapınakçıları canlandırabilecek biri. Onları modern çağa taşıyabilecek biri. Kim olursa olsun, öncekinden kötü olamaz. Alçak bizi elli yıl geriye attı!"
+    },
+    {
+      "id": "VenariusSynthMemoryRuinedTempleA",
+      "topic": "Venarius Synth Memory Ruined Temple A",
+      "en": "My grandparents worshipped here, back when it was still a place of faith. I wonder, did the Gods ever hear them?",
+      "tr": "Büyükanne ve büyükbabam burada tapınırdı, burası hâlâ bir inanç yeriyken. Acaba Tanrılar onları hiç duydu mu?"
+    },
+    {
+      "id": "VenariusSynthMemoryRuinedTempleB",
+      "topic": "Venarius Synth Memory Ruined Temple B",
+      "en": "I choose to believe the Gods did listen, and that I am here now out of that benevolence. It is the only way I can explain surviving the troubles.",
+      "tr": "Tanrıların dinlediğine ve şimdi o hayırseverlik sayesinde burada olduğuma inanmayı seçiyorum. Belaları atlatmamı açıklamamın tek yolu bu."
+    },
+    {
+      "id": "VenariusSynthMemorySanctuaryA",
+      "topic": "Venarius Synth Memory Sanctuary A",
+      "en": "What is it? You know I am not to be disturbed during my communion with God. It's here? Get it to the lab immediately! I feel a rush of excitement as I review the contents of the crate.",
+      "tr": "Ne var? Tanrı'yla iletişimimde rahatsız edilmemem gerektiğini biliyorsun. Geldi mi? Hemen laboratuvara götürün! Sandığın içindekileri gözden geçirirken bir heyecan dalgası hissediyorum."
+    },
+    {
+      "id": "VenariusSynthMemorySanctuaryB",
+      "topic": "Venarius Synth Memory Sanctuary B",
+      "en": "The pieces, aged as they are, still hum with energy. I can feel its potential, and it fills me with hope and terror. I cannot assemble it, but I know who can. I need only apply a little pressure...",
+      "tr": "Parçalar, yaşlı olmalarına rağmen hâlâ enerjiyle uğulduyor. Potansiyelini hissediyorum ve beni umutla ve dehşetle dolduruyor. Ben monte edemem ama kimin edebileceğini biliyorum. Sadece biraz baskı uygulamam yeter..."
+    },
+    {
+      "id": "VenariusSynthMemoryScepterA",
+      "topic": "Venarius Synth Memory Scepter A",
+      "en": "I'm so very late. This is deeply embarrassing. I fear the wait will be too long now. But this is my one chance to meet the great Laureate and I will not let it go to waste!",
+      "tr": "Çok geç kaldım. Bu çok utanç verici. Beklemenin artık çok uzun süreceğinden korkuyorum. Ama büyük Laureate'la tanışmak için tek şansım bu ve boşa harcamayacağım!"
+    },
+    {
+      "id": "VenariusSynthMemoryScepterB",
+      "topic": "Venarius Synth Memory Scepter B",
+      "en": "Malachai says he has perfected new techniques that will unlock the raw power hidden within the Virtue Gems. I have volunteered my body to the cause. I feel no fear, no hunger, no pleasure... nothing. I hear only his voice. I must obey...",
+      "tr": "Malachai, Virtue Gem'lerin içinde gizli ham gücün kilidini açacak yeni teknikleri mükemmelleştirdiğini söylüyor. Bedenimi bu dava için gönüllü sundum. Korku, açlık, zevk duymuyorum... hiçbir şey. Sadece onun sesini duyuyorum. İtaat etmeliyim..."
+    },
+    {
+      "id": "VenariusSynthMemorySewersA",
+      "topic": "Venarius Synth Memory Sewers A",
+      "en": "We walk in absolute silence through the murk. It's after midnight, but the streets above are still abuzz with activity. Hours pass before the streets fall silent. We emerge one by one into a pitch-black room.",
+      "tr": "Mutlak sessizlikte pusun içinde yürüyoruz. Gece yarısını geçti ama yukarıdaki sokaklar hâlâ hareketli. Sokaklar sessizleşmeden önce saatler geçiyor. Tek tek zifiri karanlık bir odaya çıkıyoruz."
+    },
+    {
+      "id": "VenariusSynthMemorySewersB",
+      "topic": "Venarius Synth Memory Sewers B",
+      "en": "As I help our last out of the sewers, a flint is struck, and we are surrounded by light and gleaming imperial armour. There's a dagger at my throat. A setup. Dragged into a cell, the guards laughing. I still reek of the sewers...",
+      "tr": "Sonuncumuzu kanalizasyondan çıkarırken bir çakmaktaşı çakılıyor ve bir ışık ve parıldayan imparatorluk zırhları tarafından çevriliyoruz. Boğazımda bir hançer var. Tuzak. Hücreye sürükleniyorum, muhafızlar gülüyor. Hâlâ kanalizasyon kokuyorum..."
+    },
+    {
+      "id": "VenariusSynthMemorySlumsA",
+      "topic": "Venarius Synth Memory Slums A",
+      "en": "Sarn is the land of opportunity, they said. The cradle of civilisation. Pardon me if I don't feel swaddled and taken care of in this 'cradle.'",
+      "tr": "Sarn fırsat diyarıdır, dediler. Medeniyetin beşiği. Bu 'beşikte' kundaklanıp ilgilenilmiş hissetmiyorsam kusura bakmayın."
+    },
+    {
+      "id": "VenariusSynthMemorySlumsB",
+      "topic": "Venarius Synth Memory Slums B",
+      "en": "It's starve or steal, and I think I know which one I like better.",
+      "tr": "Ya açlıktan ölürsün ya çalarsın ve hangisini tercih ettiğimi biliyorum sanırım."
+    },
+    {
+      "id": "VenariusSynthMemorySolarisA",
+      "topic": "Venarius Synth Memory Solaris A",
+      "en": "Tonight is a celebration. On this, the night of a Thousand Ribbons, we honour Emperor Chitus for his heroic defense of our beloved capital. Long may he reign!",
+      "tr": "Bu gece bir kutlama. Bin Kurdele gecesinde, sevgili başkentimizi kahramanca savunduğu için İmparator Chitus'u onurlandırıyoruz. Uzun yaşasın!"
+    },
+    {
+      "id": "VenariusSynthMemorySolarisB",
+      "topic": "Venarius Synth Memory Solaris B",
+      "en": "I feel fear... and hatred. The Emperor stands before me, and I know this is my chance. I strike at him. I pierce his belly, but it is not immediately lethal. I lock eyes with the man. I watch him raise his axe...",
+      "tr": "Korku... ve nefret hissediyorum. İmparator önümde duruyor ve bunun şansım olduğunu biliyorum. Ona saldırıyorum. Karnını deliyorum ama anında ölümcül değil. Adamla göz göze geliyorum. Baltasını kaldırışını izliyorum..."
+    },
+    {
+      "id": "VenariusSynthMemorySpiderForestA",
+      "topic": "Venarius Synth Memory Spider Forest A",
+      "en": "I'm a fool to have gotten lost here, but it was getting dark, and I thought I saw a way home. A crowd stands silently around me, their faces blank white, their bodies covered in webs.",
+      "tr": "Burada kaybolacak kadar budala oldum ama hava kararıyordu ve eve giden bir yol gördüğümü sandım. Çevremde sessizce duran bir kalabalık, yüzleri bomboş beyaz, bedenleri ağlarla kaplı."
+    },
+    {
+      "id": "VenariusSynthMemorySpiderForestB",
+      "topic": "Venarius Synth Memory Spider Forest B",
+      "en": "The crowd begins to shiver and shake as I creep between their bound hands. Some moan for help. Others scream as their bodies bubble, and I realize I cannot help them. Tiny spiders pour out of open wounds.",
+      "tr": "Bağlı ellerinin arasından sinsice geçerken kalabalık titremeye ve sallanmaya başlıyor. Bazıları yardım için inliyor. Bazıları bedenleri kabarırken çığlık atıyor ve ben onlara yardım edemeyeceğimi fark ediyorum. Açık yaralardan minik örümcekler boşalıyor."
+    },
+    {
+      "id": "VenariusSynthMemorySpiderThicketA",
+      "topic": "Venarius Synth Memory Spider Thicket A",
+      "en": "Where am I? What happened? I remember a massive spider coming at me, and then... huh, I'm stuck in webbing...",
+      "tr": "Neredeyim? Ne oldu? Üzerime gelen devasa bir örümcek hatırlıyorum ve sonra... ha, ağa takılmışım..."
+    },
+    {
+      "id": "VenariusSynthMemorySpiderThicketB",
+      "topic": "Venarius Synth Memory Spider Thicket B",
+      "en": "My stomach is really rumbling... and it hurts... and it's bulging... and rippling...",
+      "tr": "Midem gerçekten gurulduyor... ve acıyor... ve şişiyor... ve dalgalanıyor..."
+    },
+    {
+      "id": "VenariusSynthMemorySwampBogA",
+      "topic": "Venarius Synth Memory Swamp Bog A",
+      "en": "Beneath the summer sun we follow Tarcus in search of the promised land. Before long, hunger grips our stomachs. The doomlands take their toll. Our numbers dwindle, and discord spreads among the tribesmen.",
+      "tr": "Yaz güneşinin altında Tarcus'u vaat edilmiş toprağı ararken izliyoruz. Çok geçmeden açlık midelerimizi sıkıyor. Doomland'ler bedelini alıyor. Sayımız azalıyor ve kabile mensupları arasında kargaşa yayılıyor."
+    },
+    {
+      "id": "VenariusSynthMemorySwampBogB",
+      "topic": "Venarius Synth Memory Swamp Bog B",
+      "en": "Veruso's words quell our hearts, but not our stomachs. In the dead of night, a woman goes missing, and our hunger is abated. We reach the ruins of Azala Vaal alive, but dark deeds hide in our bellies.",
+      "tr": "Veruso'nun sözleri yüreklerimizi yatıştırıyor ama midelerimizi değil. Gecenin köründe bir kadın kayboluyor ve açlığımız hafifliyor. Azala Vaal'ın harabelerine sağ ulaşıyoruz ama karınlarımızda karanlık işler gizli."
+    },
+    {
+      "id": "VenariusSynthMemoryThicketA",
+      "topic": "Venarius Synth Memory Thicket A",
+      "en": "He told me to meet him out here at midnight. Well, it's midnight and he isn't here, and I can hear wolves nearby. He better hurry up or I'm leaving.",
+      "tr": "Gece yarısı burada buluşmamı söyledi. Şey, gece yarısı oldu ve o burada değil, yakınlarda kurtlar da duyuyorum. Acele etse iyi olur yoksa giderim."
+    },
+    {
+      "id": "VenariusSynthMemoryThicketB",
+      "topic": "Venarius Synth Memory Thicket B",
+      "en": "That's it. I'm out of here. Now... which way did I come from? Was it this way? No. Must have been this way. Hmm... this doesn't look familiar either. None of this looks familiar, and I think I can hear the wolves coming closer...",
+      "tr": "Tamam. Ben gidiyorum. Şimdi... hangi yönden gelmiştim? Bu yönden mi? Hayır. Bu yönden olmalı. Hmm... bu da tanıdık gelmiyor. Hiçbiri tanıdık gelmiyor ve sanırım kurtların yaklaştığını duyuyorum..."
+    }
+  ]
+}

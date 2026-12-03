@@ -1,0 +1,564 @@
+{
+  "npc": "Rog",
+  "league": "expedition",
+  "dialogues": [
+    {
+      "id": "RogNoDealAvailable",
+      "topic": "Rog No Deal Available",
+      "en": "No need to wrap that up for you, I assume.",
+      "tr": "Bunu senin için paketlememe gerek yok, sanırım."
+    },
+    {
+      "id": "RogTakeDealRandom",
+      "topic": "Rog Take Deal Random",
+      "en": "No need to wrap that up for you, I assume?",
+      "tr": "Bunu senin için paketlememe gerek yok, sanırım?"
+    },
+    {
+      "id": "RogTakeDeal2",
+      "topic": "Rog Take Deal 2",
+      "en": "No need to wrap that up for you, I assume.",
+      "tr": "Bunu senin için paketlememe gerek yok, sanırım."
+    },
+    {
+      "id": "RogTakeDeal3",
+      "topic": "Rog Take Deal 3",
+      "en": "We both win.",
+      "tr": "İkimiz de kazandık."
+    },
+    {
+      "id": "RogTakeDeal4",
+      "topic": "Rog Take Deal 4",
+      "en": "We both win.",
+      "tr": "İkimiz de kazandık."
+    },
+    {
+      "id": "RogTakeDeal5",
+      "topic": "Rog Take Deal 5",
+      "en": "Good deal.",
+      "tr": "İyi anlaşma."
+    },
+    {
+      "id": "RogTakeDeal6",
+      "topic": "Rog Take Deal 6",
+      "en": "Good deal.",
+      "tr": "İyi anlaşma."
+    },
+    {
+      "id": "RogTakeDeal7",
+      "topic": "Rog Take Deal 7",
+      "en": "Hope this helps.",
+      "tr": "Umarım işine yarar."
+    },
+    {
+      "id": "RogTakeDeal8",
+      "topic": "Rog Take Deal 8",
+      "en": "I hope this helps.",
+      "tr": "Umarım işine yarar."
+    },
+    {
+      "id": "RogTakeDeal9",
+      "topic": "Rog Take Deal 9",
+      "en": "There you go.",
+      "tr": "İşte buyur."
+    },
+    {
+      "id": "RogTakeDeal10",
+      "topic": "Rog Take Deal 10",
+      "en": "There you go.",
+      "tr": "İşte buyur."
+    },
+    {
+      "id": "RogTakeDeal11",
+      "topic": "Rog Take Deal 11",
+      "en": "Consider yourself supplied and equipped.",
+      "tr": "Kendini donatılmış ve teçhiz edilmiş say."
+    },
+    {
+      "id": "RogTakeDeal12",
+      "topic": "Rog Take Deal 12",
+      "en": "Consider yourself supplied and equipped.",
+      "tr": "Kendini donatılmış ve teçhiz edilmiş say."
+    },
+    {
+      "id": "RogTakeDeal13",
+      "topic": "Rog Take Deal 13",
+      "en": "You'll put it to earnest use, I hope?",
+      "tr": "Ciddi şekilde kullanırsın umarım?"
+    },
+    {
+      "id": "RogTakeDeal14",
+      "topic": "Rog Take Deal 14",
+      "en": "You'll put it to earnest use, I hope?",
+      "tr": "Ciddi şekilde kullanırsın umarım?"
+    },
+    {
+      "id": "RogTakeItemRandom",
+      "topic": "Rog Take Item Random",
+      "en": "There you go.",
+      "tr": "İşte buyur."
+    },
+    {
+      "id": "RogTakeItem2",
+      "topic": "Rog Take Item 2",
+      "en": "There you go.",
+      "tr": "İşte buyur."
+    },
+    {
+      "id": "RogIntroWitch",
+      "topic": "Rog Intro Witch",
+      "en": "I'm Rog. I specialise in logistics and planning. I don't know how you've survived out here on your own, but I'll do what I can to support you with my supply skills! From the back. Far from combat.",
+      "tr": "Ben Rog. Lojistik ve planlamada uzmanım. Burada tek başına nasıl hayatta kaldın bilmiyorum ama tedarik becerilerimle elimden geleni yapacağım! Arkadan. Çatışmadan uzak."
+    },
+    {
+      "id": "RogIntroScion",
+      "topic": "Rog Intro Scion",
+      "en": "I'm Rog. Tujen said you'd be heading this way! Said you're educated, ambitious. You're gonna fight for what's right, I just know it. I specialise in logistics and planning, so I'm happy to support you with my supply skills. Care to check out some of my deals?",
+      "tr": "Ben Rog. Tujen bu tarafa geleceğini söylemişti! Eğitimli, hırslı olduğunu söyledi. Doğru olan için savaşacaksın, bunu biliyorum. Lojistik ve planlamada uzmanım, o yüzden tedarik becerilerimle seni desteklemekten memnuniyet duyarım. Tekliflerime bir göz atmak ister misin?"
+    },
+    {
+      "id": "RogIntroRanger",
+      "topic": "Rog Intro Ranger",
+      "en": "I'm Rog. I specialise in logistics and planning. I don't know how you've survived out here on your own, but I'll do what I can to support you with my supply skills! From the back. Far from combat.",
+      "tr": "Ben Rog. Lojistik ve planlamada uzmanım. Burada tek başına nasıl hayatta kaldın bilmiyorum ama tedarik becerilerimle elimden geleni yapacağım! Arkadan. Çatışmadan uzak."
+    },
+    {
+      "id": "RogIntroDuelist",
+      "topic": "Rog Intro Duelist",
+      "en": "I'm Rog. Gwennen said you'd be heading this way! Said you've got quite the moves. You're the kind of man that faces monsters with bravery and skill, are you? I prefer to avoid fighting, myself. This continent is fraught with danger. I specialise in logistics and planning, so I'm happy to support your fighting with my supply skills. Care to check out some of my deals?",
+      "tr": "Ben Rog. Gwennen bu tarafa geleceğini söylemişti! Hareketlerin harikaymış dedi. Canavarlarla cesaret ve beceriyle yüzleşen türden bir adamsın, öyle mi? Ben kendi payıma dövüşten kaçınmayı tercih ederim. Bu kıta tehlikeyle dolu. Lojistik ve planlamada uzmanım, o yüzden tedarik becerilerimle dövüşünü desteklemekten memnuniyet duyarım. Tekliflerime bir göz atmak ister misin?"
+    },
+    {
+      "id": "RogIntroShadow",
+      "topic": "Rog Intro Shadow",
+      "en": "I'm Rog. I specialise in logistics and planning. I don't know how you've survived out here on your own, but I'll do what I can to support you with my supply skills! From the back. Far from combat.",
+      "tr": "Ben Rog. Lojistik ve planlamada uzmanım. Burada tek başına nasıl hayatta kaldın bilmiyorum ama tedarik becerilerimle elimden geleni yapacağım! Arkadan. Çatışmadan uzak."
+    },
+    {
+      "id": "RogIntroTemplar",
+      "topic": "Rog Intro Templar",
+      "en": "I'm Rog. I specialise in logistics and planning. I don't know how you've survived out here on your own, but I'll do what I can to support you with my supply skills! From the back. Far from combat.",
+      "tr": "Ben Rog. Lojistik ve planlamada uzmanım. Burada tek başına nasıl hayatta kaldın bilmiyorum ama tedarik becerilerimle elimden geleni yapacağım! Arkadan. Çatışmadan uzak."
+    },
+    {
+      "id": "RogIntroMarauder",
+      "topic": "Rog Intro Marauder",
+      "en": "I'm Rog. I specialise in logistics and planning. I don't know how you've survived out here on your own, but I'll do what I can to support you with my supply skills! From the back. Far from combat.",
+      "tr": "Ben Rog. Lojistik ve planlamada uzmanım. Burada tek başına nasıl hayatta kaldın bilmiyorum ama tedarik becerilerimle elimden geleni yapacağım! Arkadan. Çatışmadan uzak."
+    },
+    {
+      "id": "RogFirstApproachShoutRandom",
+      "topic": "Rog First Approach Shout Random",
+      "en": "Hello there!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "RogFirstApproachShout2",
+      "topic": "Rog First Approach Shout 2",
+      "en": "Hello there!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "RogFirstApproachShout3",
+      "topic": "Rog First Approach Shout 3",
+      "en": "Hello there!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "RogFirstApproachShout4",
+      "topic": "Rog First Approach Shout 4",
+      "en": "Hello there!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "RogOfferGenericRandom",
+      "topic": "Rog Offer Generic Random",
+      "en": "I could improve this if you like...",
+      "tr": "İstersen bunu geliştirebilirim..."
+    },
+    {
+      "id": "RogOfferGeneric2",
+      "topic": "Rog Offer Generic 2",
+      "en": "I could improve this if you like...",
+      "tr": "İstersen bunu geliştirebilirim..."
+    },
+    {
+      "id": "RogOfferGeneric3",
+      "topic": "Rog Offer Generic 3",
+      "en": "Care for an upgrade for a nominal fee?",
+      "tr": "Sembolik bir ücrete bir yükseltme ister misin?"
+    },
+    {
+      "id": "RogOfferGeneric4",
+      "topic": "Rog Offer Generic 4",
+      "en": "Care for an upgrade for a nominal fee?",
+      "tr": "Sembolik bir ücrete bir yükseltme ister misin?"
+    },
+    {
+      "id": "RogOfferDialogueWhiteSockets",
+      "topic": "Rog Offer Dialogue White Sockets",
+      "en": "I think I can scratch some of the paint off with my knife...",
+      "tr": "Sanırım bıçağımla boyanın bir kısmını kazıyabilirim..."
+    },
+    {
+      "id": "RogOfferDialogueRedSockets",
+      "topic": "Rog Offer Dialogue Red Sockets",
+      "en": "Perhaps red would work better for you? I'll just crush up a bit of dried Thornwolf heart and apply the powder.",
+      "tr": "Belki kırmızı sana daha uygun olur? Biraz kurutulmuş Thornwolf kalbini ezip tozu süreceğim."
+    },
+    {
+      "id": "RogOfferDialogueGreenSockets",
+      "topic": "Rog Offer Dialogue Green Sockets",
+      "en": "Might you need a bit of green on this? I've a rare acid that I've noticed has an effect on the strange equipment in this realm.",
+      "tr": "Buna biraz yeşil lazım olabilir mi? Bu diyarın tuhaf ekipmanları üzerinde etkisi olduğunu fark ettiğim nadir bir asidim var."
+    },
+    {
+      "id": "RogOfferDialogueBlueSockets",
+      "topic": "Rog Offer Dialogue Blue Sockets",
+      "en": "This would look better with a splash of blue. I've got a one-of-a-kind small mechanical artefact that can accomplish the job.",
+      "tr": "Bu bir damla maviyle daha iyi görünürdü. İşi yapabilecek tek örnek küçük bir mekanik eserim var."
+    },
+    {
+      "id": "RogOfferJewellers",
+      "topic": "Rog Offer Jewellers",
+      "en": "Let's try to add more sockets to this, perhaps? You might end up with more spots for those ominous forbidden gems!",
+      "tr": "Buna daha fazla yuva eklemeye çalışsak? O uğursuz yasak taşlar için daha fazla yerin olabilir!"
+    },
+    {
+      "id": "RogOfferFusings",
+      "topic": "Rog Offer Fusings",
+      "en": "Got a crate of Feasting Horror mandibles here. Uncertain of the 'vintage,' so to speak, but it might work out for you.",
+      "tr": "Burada bir sandık Feasting Horror çenesi var. 'Yıllanması' belirsiz, tabiri caizse, ama sana yarayabilir."
+    },
+    {
+      "id": "RogOfferChaos",
+      "topic": "Rog Offer Chaos",
+      "en": "This one needs a total overhaul. Shall we try for better?",
+      "tr": "Buna komple bir elden geçirme lazım. Daha iyisini deneyelim mi?"
+    },
+    {
+      "id": "RogOfferVaal",
+      "topic": "Rog Offer Vaal",
+      "en": "As they say, you only live once! Take a risk!",
+      "tr": "Dedikleri gibi, bir kez yaşarsın! Risk al!"
+    },
+    {
+      "id": "RogOfferAddModLucky",
+      "topic": "Rog Offer Add Mod Lucky",
+      "en": "It's your lucky day, exile!",
+      "tr": "Bugün şanslı günün, sürgün!"
+    },
+    {
+      "id": "RogOfferRerollSuffixes",
+      "topic": "Rog Offer Reroll Suffixes",
+      "en": "Allow me to take my runed hammer to this thing's tail end. Can't get any worse, right?",
+      "tr": "İzin ver, bu şeyin kuyruk ucuna rünlü çekicimle vurayım. Daha kötü olamaz, değil mi?"
+    },
+    {
+      "id": "RogOfferRerollPrefixes",
+      "topic": "Rog Offer Reroll Prefixes",
+      "en": "I've a feeling that if I hammer on this thing's front end, I could knock some of its enchantments about a bit.",
+      "tr": "Bu şeyin ön ucuna çekiçle vurursam büyülerinden bazılarını biraz sarsabileceğimi hissediyorum."
+    },
+    {
+      "id": "RogOfferMaxOneMod",
+      "topic": "Rog Offer Max One Mod",
+      "en": "A small etched rune could have a beneficial effect here.",
+      "tr": "Küçük bir kazınmış rün burada yararlı bir etki yapabilir."
+    },
+    {
+      "id": "RogOfferDivineAllMods",
+      "topic": "Rog Offer Divine All Mods",
+      "en": "A few small runes in the right places could do wonders here.",
+      "tr": "Doğru yerlere birkaç küçük rün burada harikalar yaratabilir."
+    },
+    {
+      "id": "RogOfferBlessedOrb",
+      "topic": "Rog Offer Blessed Orb",
+      "en": "This one's a bit banged up. I could try to repair it, but I'm no blacksmith.",
+      "tr": "Bu biraz ezilmiş. Onarmayı deneyebilirim ama demirci değilim."
+    },
+    {
+      "id": "RogOfferRemoveLowestLevelMod",
+      "topic": "Rog Offer Remove Lowest Level Mod",
+      "en": "A carefully applied rune of nullification could do wonders for this product's overall quality.",
+      "tr": "Dikkatle uygulanan bir etkisizleştirme rünü bu ürünün genel kalitesi için harikalar yaratabilir."
+    },
+    {
+      "id": "RogOfferRemoveXLowestLevelMods",
+      "topic": "Rog Offer Remove XLowest Level Mods",
+      "en": "This one's quite messy. Shall I engrave multiple runes of nullification on it?",
+      "tr": "Bu epey dağınık. Üzerine birden fazla etkisizleştirme rünü kazısam mı?"
+    },
+    {
+      "id": "RogOfferAddAPrefix",
+      "topic": "Rog Offer Add APrefix",
+      "en": "Something quite interesting happens when you apply a drop of Golden Chimeral blood to a piece of equipment...",
+      "tr": "Bir ekipmana bir damla Golden Chimeral kanı sürünce oldukça ilginç bir şey oluyor..."
+    },
+    {
+      "id": "RogOfferAddAPrefixXTimes",
+      "topic": "Rog Offer Add APrefix XTimes",
+      "en": "I recently received a full shipment of rare Golden Chimeral blood. Shall we 'go for gold,' so to speak?",
+      "tr": "Yakın zamanda nadir Golden Chimeral kanından tam bir sevkiyat aldım. 'Altına gidelim' mi, tabiri caizse?"
+    },
+    {
+      "id": "RogOfferAddASuffix",
+      "topic": "Rog Offer Add ASuffix",
+      "en": "Ever put a drop of Black Chimeral blood on a piece of equipment? I have. It's worth it, trust me.",
+      "tr": "Hiç bir ekipmana bir damla Black Chimeral kanı sürdün mü? Ben sürdüm. Değer, inan bana."
+    },
+    {
+      "id": "RogOfferAddASuffixXTimes",
+      "topic": "Rog Offer Add ASuffix XTimes",
+      "en": "I've an entire vial of Black Chimeral blood in stock today. Could turn out very well for you.",
+      "tr": "Bugün stokta bir şişe dolusu Black Chimeral kanım var. Senin için çok iyi sonuçlanabilir."
+    },
+    {
+      "id": "RogOffersToAddUpToMaximumMods",
+      "topic": "Rog Offers To Add Up To Maximum Mods",
+      "en": "I like you, exile. That's why I'm gonna offer you a premium deal, only for my favourite customers. Just don't ask how I do it!",
+      "tr": "Senden hoşlanıyorum, sürgün. Bu yüzden sana sadece en sevdiğim müşterilere sunduğum özel bir fırsat vereceğim. Sadece nasıl yaptığımı sorma!"
+    },
+    {
+      "id": "RogOfferApplyIncubator",
+      "topic": "Rog Offer Apply Incubator",
+      "en": "You're an investor. I can tell. You've an eye for a long-term payoff. Interested?",
+      "tr": "Sen bir yatırımcısın. Anlayabiliyorum. Uzun vadeli getiriye göz kulak oluyorsun. İlgin var mı?"
+    },
+    {
+      "id": "RogOfferApplyCatalyst",
+      "topic": "Rog Offer Apply Catalyst",
+      "en": "One of my local contacts found some catalytic dust, but he died on the way back, so I don't know what kind it is. Shall we attempt to better your jewellery? Can't ruin it... I think.",
+      "tr": "Yerel bağlantılarımdan biri bir miktar katalitik toz buldu ama dönüş yolunda öldü, o yüzden ne tür olduğunu bilmiyorum. Mücevherini iyileştirmeyi deneyelim mi? Bozamaz... sanırım."
+    },
+    {
+      "id": "RogOfferTwentyQuality",
+      "topic": "Rog Offer Twenty Quality",
+      "en": "Dannig says I've got to upsell you. Don't blame me, blame him. It's just the job. How about it, <i>{friend?}",
+      "tr": "Dannig sana daha fazla satmam gerektiğini söylüyor. Beni suçlama, onu suçla. İşin gereği. Ne dersin, <i>{dostum?}"
+    },
+    {
+      "id": "RogOfferAnoint",
+      "topic": "Rog Offer Anoint",
+      "en": "I've got some exotic oil that's about to go bad. Using it on this for cheap seems better than letting it go to waste. Interested?",
+      "tr": "Bozulmak üzere olan egzotik bir yağım var. Bunu ucuza buna sürmek, boşa gitmesine izin vermekten iyi görünüyor. İlgin var mı?"
+    },
+    {
+      "id": "RogRerollInventoryRandom",
+      "topic": "Rog Reroll Inventory Random",
+      "en": "I've always got more.",
+      "tr": "Hep daha fazlası var."
+    },
+    {
+      "id": "RogRerollInventory2",
+      "topic": "Rog Reroll Inventory 2",
+      "en": "I've always got more.",
+      "tr": "Hep daha fazlası var."
+    },
+    {
+      "id": "RogRerollInventory3",
+      "topic": "Rog Reroll Inventory 3",
+      "en": "I've always got more.",
+      "tr": "Hep daha fazlası var."
+    },
+    {
+      "id": "RogRerollInventory4",
+      "topic": "Rog Reroll Inventory 4",
+      "en": "You want the premium deals, I see.",
+      "tr": "Özel fırsatları istiyorsun, anlıyorum."
+    },
+    {
+      "id": "RogRerollInventory5",
+      "topic": "Rog Reroll Inventory 5",
+      "en": "You want the premium deals, I see.",
+      "tr": "Özel fırsatları istiyorsun, anlıyorum."
+    },
+    {
+      "id": "RogRerollInventory6",
+      "topic": "Rog Reroll Inventory 6",
+      "en": "You want the premium deals, I see.",
+      "tr": "Özel fırsatları istiyorsun, anlıyorum."
+    },
+    {
+      "id": "RogRerollInventory7",
+      "topic": "Rog Reroll Inventory 7",
+      "en": "A bit more stock.",
+      "tr": "Biraz daha stok."
+    },
+    {
+      "id": "RogRerollInventory8",
+      "topic": "Rog Reroll Inventory 8",
+      "en": "A bit more stock.",
+      "tr": "Biraz daha stok."
+    },
+    {
+      "id": "RogRerollInventory9",
+      "topic": "Rog Reroll Inventory 9",
+      "en": "A bit more stock.",
+      "tr": "Biraz daha stok."
+    },
+    {
+      "id": "RogRerollInventory10",
+      "topic": "Rog Reroll Inventory 10",
+      "en": "I'll make a figurine of you out of this scrap metal.",
+      "tr": "Bu hurda metalden senin bir figürünü yapacağım."
+    },
+    {
+      "id": "RogSubsequentApproachShoutRandom",
+      "topic": "Rog Subsequent Approach Shout Random",
+      "en": "You're alive!",
+      "tr": "Hayattasın!"
+    },
+    {
+      "id": "RogSubsequentApproachShout2",
+      "topic": "Rog Subsequent Approach Shout 2",
+      "en": "You're alive!",
+      "tr": "Hayattasın!"
+    },
+    {
+      "id": "RogSubsequentApproachShout3",
+      "topic": "Rog Subsequent Approach Shout 3",
+      "en": "You're alive!",
+      "tr": "Hayattasın!"
+    },
+    {
+      "id": "RogSubsequentApproachShout4",
+      "topic": "Rog Subsequent Approach Shout 4",
+      "en": "Got another one for ya!",
+      "tr": "Sana bir tane daha var!"
+    },
+    {
+      "id": "RogSubsequentApproachShout5",
+      "topic": "Rog Subsequent Approach Shout 5",
+      "en": "I've got another one for ya!",
+      "tr": "Sana bir tane daha var!"
+    },
+    {
+      "id": "RogSubsequentApproachShout6",
+      "topic": "Rog Subsequent Approach Shout 6",
+      "en": "I've got another one for ya!",
+      "tr": "Sana bir tane daha var!"
+    },
+    {
+      "id": "RogSubsequentApproachShout7",
+      "topic": "Rog Subsequent Approach Shout 7",
+      "en": "Hurry, there are monsters about!",
+      "tr": "Acele et, etrafta canavarlar var!"
+    },
+    {
+      "id": "RogSubsequentApproachShout8",
+      "topic": "Rog Subsequent Approach Shout 8",
+      "en": "Hurry, there are monsters about!",
+      "tr": "Acele et, etrafta canavarlar var!"
+    },
+    {
+      "id": "RogSubsequentApproachShout9",
+      "topic": "Rog Subsequent Approach Shout 9",
+      "en": "Hurry, there are monsters about!",
+      "tr": "Acele et, etrafta canavarlar var!"
+    },
+    {
+      "id": "RogPartingShout",
+      "topic": "Rog Parting Shout",
+      "en": "You might run into Dannig next. I'll let him know about you.",
+      "tr": "Sırada Dannig'le karşılaşabilirsin. Ona senden söz edeceğim."
+    },
+    {
+      "id": "RogGossipTujen",
+      "topic": "Rog Gossip Tujen",
+      "en": "He's as loyal a friend as you'll ever find. He would never admit this, but all his scars and injuries are the result of diving in to take a blow for one of us. By all rights, Gwennen should be half-mauled, and I should be missing a leg... but Tujen leapt between. I only feel safe enough to do my job because he's around.",
+      "tr": "Bulabileceğin en sadık dost. Bunu asla kabul etmez ama bütün yara bereleri, birimiz için darbeyi göğüslemesinin sonucu. Hak ettiğimiz şekilde Gwennen'in yarısı parçalanmış olmalıydı, benim de bir bacağım eksik... ama Tujen araya atladı. İşimi yapacak kadar güvende hissetmemin tek sebebi etrafta olması."
+    },
+    {
+      "id": "RogGossipGwennen",
+      "topic": "Rog Gossip Gwennen",
+      "en": "She'll never lie to you, exile. Take that as you will.",
+      "tr": "Sana asla yalan söylemez, sürgün. Nasıl anlarsan."
+    },
+    {
+      "id": "RogGossipDannig",
+      "topic": "Rog Gossip Dannig",
+      "en": "Our charismatic leader is a man worthy of his position. He takes the front, the lead. I prefer to support things from a safe distance, and he, great man that he is, lets me do it. I've been on my fair share of quests and campaigns, and they keep trying to arm me and train me for fighting, telling me it was the only way I would find renown... but I aim to be the world's first famous supplymaster. That Rog, they'll say, he brought food and drink and equipment forth so promptly and so consistently, it amazed the warriors on both sides and helped win the day. Dannig tells me that this is a worthy dream to pursue. He's a good friend.",
+      "tr": "Karizmatik liderimiz mevkiine layık bir adam. Önde olan o, liderlik eden o. Ben işleri güvenli bir mesafeden desteklemeyi tercih ederim ve o, büyük adam olduğu için, buna izin veriyor. Hatırı sayılır miktarda görev ve sefere katıldım ve beni hep silahlandırıp dövüş eğitimi vermeye çalışıyorlar, bunun şan bulmanın tek yolu olduğunu söyleyerek... ama ben dünyanın ilk ünlü erzak ustası olmayı hedefliyorum. O Rog, diyecekler, yemeği, içeceği ve ekipmanı o kadar çabuk ve istikrarlı getirdi ki her iki taraftaki savaşçıları şaşırttı ve günü kazanmaya yardım etti. Dannig bana bunun peşinden gidilecek değerli bir hayal olduğunu söylüyor. İyi bir dost."
+    },
+    {
+      "id": "RogGossipTheKing",
+      "topic": "Rog Gossip The King",
+      "en": "Oh... I... please don't ask me about him. He is King of the Kalguur, and there are honours and levels of respect that he is due... should we speak of him. If we disrespect him... <i>{he'll know.}",
+      "tr": "Ah... ben... lütfen bana onu sorma. O Kalguur'un Kralı ve hak ettiği onurlar ve saygı seviyeleri var... onun hakkında konuşacaksak. Ona saygısızlık edersek... <i>{bilecektir.}"
+    },
+    {
+      "id": "RogGossipTheOrderOfTheChalice",
+      "topic": "Rog Gossip The Order Of The Chalice",
+      "en": "I am bound by honour to discover the fate of Uhtred and the Order of the Chalice. I'll trade you for any relics that you find with their marks and runes. They were the primary priesthood and religious order that went with the initial ships to Wraeclast. They interpreted the stars and the workings of mysterious forces, such as alchemy, machinery, and runes. I've always wanted to join the Order. I quite like the idea of spending my days sequestered in a laboratory doing research.",
+      "tr": "Uhtred ve Order of the Chalice'in kaderini keşfetmeye şerefimle bağlıyım. Bulduğun, onların işaret ve rünlerini taşıyan her kalıntı için seninle takas yaparım. Wraeclast'e giden ilk gemilerle giden başlıca rahiplik ve dinî tarikattılar. Yıldızları ve simya, makine ve rünler gibi gizemli güçlerin işleyişini yorumlarlardı. Tarikata katılmayı hep istedim. Günlerimi bir laboratuvarda yalıtılmış hâlde araştırma yaparak geçirme fikrini çok seviyorum."
+    },
+    {
+      "id": "RogGossipUhtred",
+      "topic": "Rog Gossip Uhtred",
+      "en": "Thousands of years ago, the last news coming back to the homeland painted Uhtred in quite the negative light. Some called him a traitor, but the details were sparse and confused. I'm here to clear his name... or condemn him. The truth stands above all.",
+      "tr": "Binlerce yıl önce anavatana gelen son haberler Uhtred'i epey olumsuz gösteriyordu. Bazıları ona hain dedi ama ayrıntılar kısıtlı ve karışıktı. Ben burada onun adını aklamaya... ya da mahkûm etmeye geldim. Hakikat her şeyin üstündedir."
+    },
+    {
+      "id": "RogGossipUhtredAndStory",
+      "topic": "Rog Gossip Uhtred And Story",
+      "en": "It certainly sounds like Uhtred was indeed a traitor, but I feel like the story is not yet complete. Before I send word of this back home, would you find out the rest, exile? It's... a matter of importance to me.",
+      "tr": "Uhtred'in gerçekten hain olduğu kesinlikle kulağa öyle geliyor ama hikâyenin henüz tamamlanmadığını hissediyorum. Bunu eve haber vermeden önce geri kalanını öğrenir misin, sürgün? Benim için... önemli bir mesele."
+    },
+    {
+      "id": "RogGossipUhtredDefeatedStoryIncomplete",
+      "topic": "Rog Gossip Uhtred Defeated Story Incomplete",
+      "en": "Uhtred has finally been put to rest? I understand. If nothing else, we've ended the suffering of one of our ancient heroes. I am descended from Owen, the son Uhtred sent back for safety, so it lifts my heart to know one of my ancestors is not out in the darkness continuing to suffer.",
+      "tr": "Uhtred sonunda dinlendi mi? Anlıyorum. Başka bir şey olmasa da kadim kahramanlarımızdan birinin acısını bitirdik. Ben, Uhtred'in güvenlik için geri gönderdiği oğlu Owen'in soyundanım, bu yüzden atalarımdan birinin karanlıkta acı çekmeye devam etmediğini bilmek yüreğimi hafifletiyor."
+    },
+    {
+      "id": "RogGossipUhtredDefeatedStoryComplete",
+      "topic": "Rog Gossip Uhtred Defeated Story Complete",
+      "en": "If Uhtred did not have the Triskelion Flame, then he was not a traitor. He performed many questionable acts, sure, but from what I can tell, they were done for the right reasons. I will send what you have gathered back to the homeland to ensure his name is honoured, not scorned.\r\n\r\nThank you, friend. You've illuminated a piece of our history... my history, in fact. I am descended from Owen, the son Uhtred sent back for safety. You've washed clean a black mark on our lineage. This may change the balance of power back home...",
+      "tr": "Uhtred'in Triskelion Flame'i yoksa hain değildi. Birçok şüpheli eylemde bulundu, evet, ama anlayabildiğim kadarıyla bunlar doğru sebeplerle yapıldı. Topladıklarını anavatana göndereceğim ki adı küçümsenmeyip onurlandırılsın.\r\n\r\nSağ ol dostum. Tarihimizin bir parçasını aydınlattın... aslında benim tarihimin. Ben, Uhtred'in güvenlik için geri gönderdiği oğlu Owen'in soyundanım. Soyumuzdaki kara lekeyi temizledin. Bu, anavatandaki güç dengesini değiştirebilir..."
+    },
+    {
+      "id": "RogGossipOlrothAndUhtredDefeatedStoryComplete",
+      "topic": "Rog Gossip Olroth And Uhtred Defeated Story Complete",
+      "en": "Dannig told us that you encountered Olroth and defeated him together! A battle for the ages, no doubt!\r\n\r\nHowever, I remain confused. If Uhtred didn't have the Triskelion Flame, then Olroth must have been the one to steal it. Dannig insists the Flame was not with Olroth, so... who took it? Who burned the boats and sailed away on that final fateful day? Something's off. I don't like this feeling, exile. It leaves me with the ominous sense that there was someone—or <i>{something}—moving through these events without leaving a trail... it reminds me that we have but small scraps of the true picture, and that our history is only what we tell each other it is. We have not unearthed <i>{the} truth, merely <i>{a} truth, and I am left shaken and isolated from my forebears.\r\n\r\nAll we can do is carry on, my friend.",
+      "tr": "Dannig bize Olroth'la karşılaştığınızı ve birlikte yendiğinizi söyledi! Kuşkusuz çağlara damga vuran bir savaş!\r\n\r\nAma kafam hâlâ karışık. Uhtred'de Triskelion Flame yoksa onu çalan Olroth olmalı. Dannig Flame'in Olroth'ta olmadığında ısrar ediyor, o zaman... onu kim aldı? O son kader günü botları yakıp yelken açan kim? Bir şeyler yanlış. Bu hissi sevmiyorum, sürgün. Bana bu olayların içinde iz bırakmadan hareket eden biri, ya da <i>{bir şey} olduğuna dair uğursuz bir his veriyor... gerçek resmin yalnızca küçük kırıntılarına sahip olduğumuzu ve tarihimizin yalnızca birbirimize anlattığımız şey olduğunu hatırlatıyor. <i>{Gerçeği} değil, yalnızca <i>{bir} gerçeği ortaya çıkardık ve atalarımdan sarsılmış ve yalıtılmış kaldım.\r\n\r\nElimizden gelen tek şey devam etmek, dostum."
+    },
+    {
+      "id": "RogReopenDealRandom",
+      "topic": "Rog Reopen Deal Random",
+      "en": "Our deal remains an option.",
+      "tr": "Anlaşmamız hâlâ geçerli."
+    },
+    {
+      "id": "RogReopenDeal2",
+      "topic": "Rog Reopen Deal 2",
+      "en": "Our deal remains an option.",
+      "tr": "Anlaşmamız hâlâ geçerli."
+    },
+    {
+      "id": "RogReopenDeal3",
+      "topic": "Rog Reopen Deal 3",
+      "en": "Our deal remains an option.",
+      "tr": "Anlaşmamız hâlâ geçerli."
+    },
+    {
+      "id": "RogEncounterCompleteRandom",
+      "topic": "Rog Encounter Complete Random",
+      "en": "Stay safe!",
+      "tr": "Güvende kal!"
+    },
+    {
+      "id": "RogEncounterComplete2",
+      "topic": "Rog Encounter Complete 2",
+      "en": "Stay safe!",
+      "tr": "Güvende kal!"
+    },
+    {
+      "id": "RogEncounterComplete3",
+      "topic": "Rog Encounter Complete 3",
+      "en": "Stay safe!",
+      "tr": "Güvende kal!"
+    }
+  ]
+}

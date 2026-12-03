@@ -1,0 +1,252 @@
+{
+  "npc": "Valerie",
+  "league": "deepwater",
+  "dialogues": [
+    {
+      "id": "DeepwaterNPCComeVisitMyShip",
+      "topic": "Deepwater NPCCome Visit My Ship",
+      "en": "Whatcha want, a written contract? Let's go!",
+      "tr": "Ne istiyorsun, yazılı sözleşme mi? Gidelim!"
+    },
+    {
+      "id": "Val_Introduction",
+      "topic": "Val_Introduction",
+      "en": "Been watchin' you rip and tear your way up the coast. You've a knack for carnage. I could do with a first mate of your... caliber. Last one wet himself soon as the steel started singin'... <i>{bloody embarrassing...}\r\n\r\nThe name's Valerie. Captain Valerie, if you will. Where I'm goin', there'll be scuffles, sights, and a decent chance a' treasure.",
+      "tr": "Sahil boyunca hepsini nasıl parçaladığını izliyordum. Kıyıma konusunda yeteneğin var. Senin... kalibrende bir İkinci Kaptana ihtiyacım olabilir. Sonuncusu çelikler şarkı söylemeye başlar başlamaz altına kaçırdı... <i>{çok utanç verici...}\r\n\r\nAdım Valerie. Kaptan Valerie, istersen. Gittiğim yerde dövüşler, manzaralar ve bolca hazine şansı olacak."
+    },
+    {
+      "id": "Val_ComeVisitMyShip",
+      "topic": "Val_Come Visit My Ship",
+      "en": "Whatcha want, a written contract? Let's go!",
+      "tr": "Ne istiyorsun, yazılı sözleşme mi? Gidelim!"
+    },
+    {
+      "id": "Val_IntroBackOnShip",
+      "topic": "Val_Intro Back On Ship",
+      "en": "Alright, I know what you're thinkin'... where's the crew? Well, they're not so much on the ship, as in the ship. <i>{He's} in the ship, as it were. Templar bastards did something to my partner in crime, Vesper. He's... stuck. He'll run the ship itself. It's just you and me for the rest. No need for a large crew. Less, uh... shares to split the treasure, aye? Here, I'll show you the ropes... so to speak.",
+      "tr": "Tamam, ne düşündüğünü biliyorum... mürettebat nerede? Şey, gemide değil de geminin içindeler diyelim. <i>{O} geminin içinde yani. Tapınakçı piçleri suç ortağım Vesper'a bir şey yaptı. O... sıkıştı. Gemiyi o yönetecek. Gerisi sen ve ben. Büyük bir mürettebata gerek yok. Hazineyi bölüşecek, şey... daha az pay var, değil mi? Gel, sana ipleri göstereyim... tabiri caizse."
+    },
+    {
+      "id": "Val_Tut_GiveChart",
+      "topic": "Val_Tut_Give Chart",
+      "en": "You wanna set sail? Gotta know where you're goin'. Here's a chart.",
+      "tr": "Yelken açmak mı istiyorsun? Nereye gittiğini bilmen lazım. Al bir harita."
+    },
+    {
+      "id": "Val_Wild_Tut_AfterChartOne",
+      "topic": "Val_Wild_Tut_After Chart One",
+      "en": "To undertake our treasure swims, well, we put a chart in this... thing, then you climb inside. ",
+      "tr": "Hazine dalışlarına çıkmak için haritayı şu... şeyin içine koyuyoruz, sonra sen de içine giriyorsun."
+    },
+    {
+      "id": "Val_Wild_Tut_AfterChartTwo",
+      "topic": "Val_Wild_Tut_After Chart Two",
+      "en": "Simple enough.",
+      "tr": "Yeterince basit."
+    },
+    {
+      "id": "Val_Wild_Tut_AfterChartPlaced",
+      "topic": "Val_Wild_Tut_After Chart Placed",
+      "en": "There you go! Now, climb into the Bathysphere. It's just there, hangin' off the side of the ship.",
+      "tr": "Al bakalım! Şimdi Bathysphere'e gir. Hemen orada, geminin yanında asılı."
+    },
+    {
+      "id": "Val_Tut_PostFirstDive",
+      "topic": "Val_Tut_Post First Dive",
+      "en": "Not all treasure is silver and gold, as they say. Dead Man's Sulphur runs in this ship's veins, and it can do plenty else besides... but don't just take my word for it. ",
+      "tr": "Dedikleri gibi her hazine gümüş ve altın değildir. Bu geminin damarlarında Dead Man's Sulphur akıyor ve bundan başka da çok şey yapabilir... ama sözüme bakma."
+    },
+    {
+      "id": "Val_Tut_PostFirstDiveFailed",
+      "topic": "Val_Tut_Post First Dive Failed",
+      "en": "Seems you still need to find your sea legs. But don't worry – find more charts like that one and you'll get the hang of it soon enough. In the meantime, here – got some Dead Man's Sulphur for ya. \r\n",
+      "tr": "Görünüşe göre denizci bacaklarını hâlâ bulman gerekiyor. Ama merak etme, bunun gibi daha çok harita bul, çabuk alışırsın. Bu arada, al, sana biraz Dead Man's Sulphur getirdim.\r\n"
+    },
+    {
+      "id": "Val_Tut_FirstVoyageReady",
+      "topic": "Val_Tut_First Voyage Ready",
+      "en": "We've done some good scouting work. Shall we map out a full voyage in search of treasure?",
+      "tr": "Güzel bir keşif işi yaptık. Hazine peşinde tam bir sefer planlayalım mı?"
+    },
+    {
+      "id": "Val_AllflameQuest_Start",
+      "topic": "Val_Allflame Quest_Start",
+      "en": "Well, I'd let Vesper explain, but as you know he's... indisposed. Right, give that Sulphur here. Vesper may be weak... but he can still spin string into gold. Take this, and let the Dead Man's Sulphur do its thing.",
+      "tr": "Vesper'ın anlatmasına izin verirdim ama bildiğin gibi o... meşgul. Tamam, o Sulphur'u bana ver. Vesper zayıf olabilir... ama yine de ipi altına çevirebilir. Bunu al ve bırak Dead Man's Sulphur işini yapsın."
+    },
+    {
+      "id": "Val_AllflameQuest_PlaceFirstItem",
+      "topic": "Val_Allflame Quest_Place First Item",
+      "en": "Pop the goods right here. Vesper'll do the rest.",
+      "tr": "Malları tam buraya bırak. Gerisini Vesper halleder."
+    },
+    {
+      "id": "Val_AllflameQuest_Wild_PickCraft",
+      "topic": "Val_Allflame Quest_Wild_Pick Craft",
+      "en": "Now's the fun part. Pick your poison.",
+      "tr": "Şimdi işin eğlenceli kısmı. Zehrini seç."
+    },
+    {
+      "id": "Val_AllflameQuest_FirstItemCrafted",
+      "topic": "Val_Allflame Quest_First Item Crafted",
+      "en": "Pretty impressive, yeah? And that's the least of what Vesper can do. We get him fighting fit again, and the world's your oyster. Speaking of...",
+      "tr": "Etkileyici, değil mi? Bu Vesper'ın yapabileceklerinin en azı. Onu yeniden dövüşecek hâle getirirsek dünya senin olur. Dünyadan söz açılmışken..."
+    },
+    {
+      "id": "Val_AllflameQuest",
+      "topic": "Val_Allflame Quest",
+      "en": "While you were down there, Vesper sensed something... there's a ship graveyard up the coast, cursed as Dominus' rear, by the looks of it. There's a power there... a spirit flame. I know you're going that way. Will you find it for us? It might do Vesper some good.",
+      "tr": "Sen aşağıdayken Vesper bir şey sezdi... kıyıda bir gemi mezarlığı var, Dominus'un kıçı kadar lanetli görünüyor. Orada bir güç var... bir ruh alevi. O tarafa gittiğini biliyorum. Bizim için bulur musun? Vesper'a iyi gelebilir."
+    },
+    {
+      "id": "Val_AllflameReturned",
+      "topic": "Val_Allflame Returned",
+      "en": "You faced down Fairgraves, the Piratebane himself? You're somethin' else! Bad sign, though, that Brinerot were there, lookin' for the Allflame... Best keep an eye out. ",
+      "tr": "Piratebane'in kendisi Fairgraves'le yüzleştin mi? Sen bir başkasın! Ama Brinerot'un orada olması, Allflame'i araması kötü işaret... Gözünü dört aç."
+    },
+    {
+      "id": "Val_AllflameReleased",
+      "topic": "Val_Allflame Released",
+      "en": "The light from this lantern... it's like Pondium, all over again. Shite, dying, gasping and fighting for one more day of life in a mountain of bloody limbs all clawing for the same. Using this power is a bad idea and a half... but we're gonna do it anyway. ",
+      "tr": "Bu fenerin ışığı... yine Pondium gibi. Pislik, ölüm, hepsi aynı şeye uzanan kanlı uzuvlar dağında bir gün daha yaşamak için hırıldaşıyor, dövüşüyor. Bu gücü kullanmak bir buçuk kötü fikir... ama yine de yapacağız."
+    },
+    {
+      "id": "Val_Wild_VesperConvo_One",
+      "topic": "Val_Wild_Vesper Convo_One",
+      "en": "Vesper! It's really you... right?",
+      "tr": "Vesper! Sen misin gerçekten... öyle mi?"
+    },
+    {
+      "id": "Val_Wild_VesperConvo_Three",
+      "topic": "Val_Wild_Vesper Convo_Three",
+      "en": "It's all used up...",
+      "tr": "Hepsi tükendi..."
+    },
+    {
+      "id": "Val_Wild_VesperConvo_Five",
+      "topic": "Val_Wild_Vesper Convo_Five",
+      "en": "You're damned right. As Captain, I declare it. That's our new mission.",
+      "tr": "Çok haklısın. Kaptan olarak ilan ediyorum. Yeni görevimiz bu."
+    },
+    {
+      "id": "Val_Wild_VesperConvo_Six_Vesper",
+      "topic": "Val_Wild_Vesper Convo_Six_Vesper",
+      "en": "Let's find the source of the Allflame!",
+      "tr": "Allflame'in kaynağını bulalım!"
+    },
+    {
+      "id": "Val_OnWallOfWater",
+      "topic": "Val_On Wall Of Water",
+      "en": "That nasty old crab's up to no good again, is she? Well, whatever it is Velka's doin' down there, we can't let it happen. Reckon it's best we talk to Vesper. He might have an idea how to get through that barrier o' hers. ",
+      "tr": "O pis yaşlı yengeç yine bir halt mı karıştırıyor? Velka orada neyin peşindeyse olmasına izin veremeyiz. Bence Vesper'la konuşsak iyi olur. Onun bariyerinden geçmenin bir yolunu bulabilir."
+    },
+    {
+      "id": "Val_DefeatVelka",
+      "topic": "Val_Defeat Velka",
+      "en": "Look at you – practically glowin' with the power of the Allflame! Vesper never ceases to amaze. Let's see Velka stop you now.",
+      "tr": "Şuna bak, neredeyse Allflame'in gücüyle parlıyorsun! Vesper şaşırtmaktan hiç vazgeçmiyor. Bakalım Velka şimdi seni durdurabilecek mi."
+    },
+    {
+      "id": "Val_Wild_VelkaAllflameRetrieved",
+      "topic": "Val_Wild_Velka Allflame Retrieved",
+      "en": "You did it! This is what it's all been about!",
+      "tr": "Başardın! Bütün mesele buydu!"
+    },
+    {
+      "id": "Val_Wild_AllflameUsedOnVesper",
+      "topic": "Val_Wild_Allflame Used On Vesper",
+      "en": "Please work.",
+      "tr": "Lütfen çalış."
+    },
+    {
+      "id": "Val_Wild_FinalConvoTwo",
+      "topic": "Val_Wild_Final Convo Two",
+      "en": "You're still tied to the <i>{Sovereign?}",
+      "tr": "Hâlâ <i>{Sovereign}'a bağlı mısın?"
+    },
+    {
+      "id": "Val_Wild_FinalConvoFour",
+      "topic": "Val_Wild_Final Convo Four",
+      "en": "That's alright. We're getting there. That weren't even the original source of the Allflame, just somethin' close to it. We'll keep going. Keep searching.",
+      "tr": "Önemli değil. Yaklaşıyoruz. Bu bile Allflame'in asıl kaynağı bile değildi, ona yakın bir şeydi. Devam edeceğiz. Aramaya devam."
+    },
+    {
+      "id": "Val_Wild_FinalConvoFive",
+      "topic": "Val_Wild_Final Convo Five",
+      "en": "Hope you're still up for adventure, First Mate. Job ain't over 'til it's over!",
+      "tr": "Umarım macera için hâlâ hazırsın, İkinci Kaptan. İş bitene kadar bitmez!"
+    },
+    {
+      "id": "Val_Wild_FinalConvoSeven",
+      "topic": "Val_Wild_Final Convo Seven",
+      "en": "Yeah, yeah.",
+      "tr": "Evet, evet."
+    },
+    {
+      "id": "Val_OnTheAllflame",
+      "topic": "Val_On The Allflame",
+      "en": "As First Mate, I need you to do this. I can't let this be Vesper's fate. We're used to the sea being cruel, but this is too much. Get to that ship graveyard and find that spirit flame.",
+      "tr": "İkinci Kaptan olarak senden bunu yapmanı istiyorum. Vesper'ın kaderinin bu olmasına izin veremem. Denizin acımasız olmasına alışığız ama bu çok fazla. Şu gemi mezarlığına gidip ruh alevini bul."
+    },
+    {
+      "id": "Val_OnTheAllflameAfterFound",
+      "topic": "Val_On The Allflame After Found",
+      "en": "This 'Allflame' stuff we're seeking. The shadows it cast made my stomach churn like rat's vomit... but Vesper's looking better. There's power there. The Sovereign is like nothing I've ever seen, and I've seen some shite in my time, believe you me. You don't think... the Sovereign's builders had some of this Allflame, too, do you? That would be... 'heretical'...right?",
+      "tr": "Peşinde olduğumuz bu 'Allflame' denen şey. Düşürdüğü gölgeler midemi fare kusmuğu gibi çalkaladı... ama Vesper daha iyi görünüyor. Orada bir güç var. Sovereign benim gördüğüm hiçbir şeye benzemiyor ve ben zamanında bir sürü pislik gördüm, inan bana. Sence... Sovereign'ı yapanların elinde de biraz bu Allflame vardı, değil mi? Bu... 'sapkınlık' olurdu... değil mi?"
+    },
+    {
+      "id": "Val_OnAllflameCrafting",
+      "topic": "Val_On Allflame Crafting",
+      "en": "This ship... what mess Vesper's stuck in... when I <i>{borrowed} the Sovereign from its builders, it was topped up on Dead Man's Sulphur. We got our hands on more, sometimes, but lately, the engine was running strange, and Vesper... he wasn't sounding too good. When you brought us the Allflame, it all lit up, like the ship's a forge, and you blew the bellows. Wonder what else we could use that forge for? Might try visiting Vesper, see what's what.",
+      "tr": "Bu gemi... Vesper'ın içine hapsolduğu bu karışıklık... Sovereign'ı yapımcılarından <i>{ödünç} aldığımda Dead Man's Sulphur'la doluydu. Bazen daha fazlasını ele geçirdik ama son zamanlarda motor tuhaf çalışıyordu ve Vesper... pek iyi sesler çıkarmıyordu. Allflame'i getirdiğinde hepsi yandı, sanki gemi bir ocak ve sen körüğü üflüyorsun. Bu ocağı başka neye kullanabiliriz acaba? Vesper'ı ziyaret edip bakmak lazım."
+    },
+    {
+      "id": "Val_OnPondium",
+      "topic": "Val_On Pondium",
+      "en": "Pile of rat shite, fair Pondium. There's no law but the blade, or so they'd like you to think. Truth is, there's more fairness in rotten stinking Pondium than all of high and mighty Oriath. Because we're desperate. Because we're having <i>{fun.} Beat each other bloody one night, raid a ship the next, rollickin', drinkin', and singing with the bastard you hated an hour before. I grew up an orphan, knowing each day could be my last, and you know what? That's still true. That's Pondium. It's in here. Under my ribs. I got out... but I can never leave.",
+      "tr": "Pondium fare boku yığını, güzel Pondium. Kılıçtan başka kanun yok, öyle düşünmeni isterler. Gerçek şu ki, çürük kokuşmuş Pondium'da tepeden bakan Oriath'ın tamamından daha çok adalet var. Çünkü çaresiziz. Çünkü <i>{eğleniyoruz.} Bir gece birbirimizi kanlı pelte yapıyoruz, ertesi gece bir gemi basıyoruz, bir saat önce nefret ettiğin alçakla gülüp içip şarkı söylüyoruz. Yetim büyüdüm, her günün son günüm olabileceğini bilerek ve biliyor musun? Hâlâ öyle. Pondium bu. Burada. Kaburgalarımın altında. Çıktım... ama asla ayrılamam."
+    },
+    {
+      "id": "Val_OnOriath",
+      "topic": "Val_On Oriath",
+      "en": "Never been to Oriath, and I thank my lucky stars for that. I've seen enough, through your eyes. Through every exile they ever tossed in the drink. I pulled out who I could, looking for a First Mate. Found a few. Long as you survive, that's you.",
+      "tr": "Oriath'a hiç gitmedim ve şansıma şükrediyorum. Senin gözlerinden yeterince gördüm. Onların denize attığı her sürgünün gözlerinden. İkinci Kaptan ararken çıkarabildiğimi çıkardım. Birkaç tane buldum. Hayatta kaldığın sürece sen oluyorsun."
+    },
+    {
+      "id": "Val_OnTheBrinerot",
+      "topic": "Val_On The Brinerot",
+      "en": "Don't like that some Brinerot got ahead of us, looking for that Allflame. There's a particular Brinerot Shamanessa who trafficks with the dead... Velka, the Tide Witch. If she's on the same trail we are... well, sleep with a blade close.",
+      "tr": "Bir Brinerot'un Allflame'i ararken bizi geçmiş olması hoşuma gitmedi. Ölülerle ticaret yapan özel bir Brinerot Shamanessa var... Tide Witch Velka. Eğer o da bizimle aynı izin peşindeyse, şey, yatarken yanında bir bıçak bulundur."
+    },
+    {
+      "id": "Val_OnTheSovereign",
+      "topic": "Val_On The Sovereign",
+      "en": "There was this... <i>{place.} Underground, they had this maze. Clankers, gears, tubes all over. Big buckets o' <i>{green,} the size of a house. I crept about, saw bodies piled, prisoners in cages. It wasn't the Templars, but they <i>{did} work for the bastards. They were trying things... on people. Building things with pain and misery. Treatin' it all like learnin'. I've slit a few throats in my time, but always for a reason. This was just... to <i>{find out what would happen.}\r\n\r\nThe Sovereign wasn't the only ship they were buildin' in that rotten pit, and Vesper wasn't the only poor soul they ripped apart and crammed in their tubes. But I burned the others – may they sail with Brinehook for all time – and escaped with this one, because I couldn't let Vesper go out like that...\r\n\r\nThat'd be too easy. He still owes me.",
+      "tr": "Şu... <i>{yer} vardı. Yeraltında bir labirent. Dişliler, tüpler her yanda. Ev büyüklüğünde koca kovalar dolusu <i>{yeşil.} Sinsice dolaştım, ceset yığınları gördüm, kafeslerde esirler. Tapınakçılar değildi ama o piçler için <i>{çalışıyorlardı}. İnsanlar üzerinde bir şeyler deniyorlardı. Acı ve sefaletle bir şeyler inşa ediyorlardı. Hepsine öğrenmek diyorlardı. Zamanında birkaç boğaz kestim ama hep bir sebeple. Bu sadece... <i>{ne olacağını görmek} içindi.\r\n\r\nO çürük çukurda yaptıkları tek gemi Sovereign değildi, Vesper de parçalayıp tüplerine tıktıkları tek zavallı ruh değildi. Ama diğerlerini yaktım, Brinehook'la sonsuza dek yelken açsınlar, ve bununla kaçtım, çünkü Vesper'ın öyle gitmesine izin veremezdim...\r\n\r\nÇok kolay olurdu. Bana hâlâ borcu var."
+    },
+    {
+      "id": "Val_OnTheSovereignsBuilders",
+      "topic": "Val_On The Sovereigns Builders",
+      "en": "I couldn't tell ya who they were. Grim sorts. Masks, usually. To make my escape with the Sovereign, I tied one up and beat him bloody for hours, 'til he told me what I needed to know. Little shite actually <i>{cried,} can you believe that? Torturing countless lost souls, has the nerve to <i>{cry} when it's his turn. Mighta soiled himself, too... he was wearing a long black coat, with this weird gold thing on the front, like four... tusks, but curled inwards, toward a little gold contraption. Damned strangest thing I've ever seen. Think it kept him alive, when he shoulda died... I certainly tried.",
+      "tr": "Kim olduklarını söyleyemem. Kasvetli tipler. Genelde maskeli. Sovereign'la kaçarken birini bağlayıp saatlerce dövdüm, bilmem gerekeni söyleyene kadar. Küçük pislik gerçekten <i>{ağladı,} inanabiliyor musun? Sayısız kayıp ruha işkence ediyor ama sıra kendine gelince <i>{ağlamaya} yüzü var. Altına da yapmış olabilir... uzun siyah bir palto giyiyordu, önünde garip bir altın şey vardı, içe doğru kıvrılmış dört... dişe benzeyen, küçük bir altın alete doğru. Gördüğüm en tuhaf şey. Ölmesi gerekirken onu hayatta tutan buydu sanırım... ben kesinlikle denedim."
+    },
+    {
+      "id": "Val_OnTheDivingBell",
+      "topic": "Val_On The Diving Bell",
+      "en": "It was a mystery to me, 'til a few First Mates made a few mistakes, and taught us a few things. It's called a Bathysphere, for obvious reasons. You get in, you're gonna take the ultimate bath.",
+      "tr": "Birkaç İkinci Kaptan hata yapıp bize birkaç şey öğretene kadar benim için de bir sırdı. Bathysphere deniyor, bariz sebeplerle. İçine giriyorsun, nihai banyoyu yapacaksın."
+    },
+    {
+      "id": "Val_OnTagg",
+      "topic": "Val_On Tagg",
+      "en": "Tagg's been with me since before I can remember. I like to think my parents gave him to me, to watch over me, 'cause they had somewhere to be. They knew they wouldn't be back for many years, so it's his job now. Maybe they're still out there somewhere. Maybe. But I would never let <i>{anything} happen to Tagg. And it won't. So don't you worry.",
+      "tr": "Tagg, hatırlayabildiğimden beri benimle. Ebeveynlerimin onu bana, başka bir yere gitmeleri gerektiği için, bana göz kulak olsun diye verdiğini düşünmek hoşuma gidiyor. Uzun yıllar dönmeyeceklerini biliyorlardı, o yüzden artık onun işi. Belki hâlâ bir yerlerdedirler. Belki. Ama Tagg'a <i>{hiçbir şey} olmasına asla izin vermem. Olmayacak da. O yüzden endişelenme."
+    },
+    {
+      "id": "Val_OnVelka",
+      "topic": "Val_On Velka",
+      "en": "The ol' witch is a fearful power in the Brinerot clan. Third or fourth from the top. Depends on the day, and who's dead or not. She's never liked me and Vesper much... bet you anything she's after more of that Allflame, just like us. With that kind of heat, she could rise straight to the top. We'll avoid her best we can for now, but we're gonna have to <i>{deal with her} sooner or later.  ",
+      "tr": "Yaşlı cadı Brinerot klanında korkulan bir güç. Tepeden üçüncü ya da dördüncü. O güne ve kimin ölü kimin diri olduğuna bağlı. Beni de Vesper'ı da hiç sevmedi... iddiaya girerim bizim gibi o da daha çok Allflame peşinde. O ısıyla doğrudan zirveye çıkabilir. Şimdilik elimizden geldiğince ondan kaçınacağız ama er geç <i>{onunla uğraşmak} zorunda kalacağız."
+    }
+  ]
+}

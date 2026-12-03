@@ -1,0 +1,282 @@
+{
+  "npc": "Dromion",
+  "league": "affliction",
+  "dialogues": [
+    {
+      "id": "BreakerWildGreeting",
+      "topic": "Breaker Wild Greeting",
+      "en": "Approach, traveller. Or don't. I don't care.",
+      "tr": "Yaklaş, yolcu. İstemezsen yaklaşma. Umurumda değil."
+    },
+    {
+      "id": "BreakerIntroduction",
+      "topic": "Breaker Introduction",
+      "en": "If you have a name, do not speak it aloud. Names have power in this place. Not even I can protect you, if you foolishly give out your name here. Call things by what they are, and people by what they do. Unfortunately for me, that means I'm best described as an oathbreaker... take it or leave it. I'm not sure what to call you, though. How strange that the Sacred Wisps dance around you...",
+      "tr": "Bir adın varsa yüksek sesle söyleme. Burada isimlerin gücü var. Adını ahmakça ortaya saçarsan beni bile korumaz. Şeylere ne olduklarıyla, insanlara ne yaptıklarıyla seslen. Benim açımdan talihsiz ama bu, en iyi yeminini bozan diye tarif edildiğim anlamına geliyor. Beğen ya da beğenme. Sana ne diyeceğimi ise bilmiyorum. Ne tuhaf, Sacred Wisp'ler çevrende dans ediyor..."
+    },
+    {
+      "id": "BreakerAboutLearning",
+      "topic": "Breaker About Learning",
+      "en": "Ah, you wish to walk the path of a Warlock of the Mists. I am not averse to filling the role of master, especially for an apprentice graced by Sacred Wisps. We shall see if you have the stomach for our unsavoury work.",
+      "tr": "Ha, demek Sisin Warlock'unun yoluna girmek istiyorsun. Usta rolünü üstlenmeye karşı değilim, hele Sacred Wisp'lerin lütfettiği bir çırak için. Bu hoş olmayan işe midenin dayanıp dayanmayacağını göreceğiz."
+    },
+    {
+      "id": "BreakerBecomeWarlockFromNone",
+      "topic": "Breaker Become Warlock From None",
+      "en": "You will be the shadow the darkness fears.",
+      "tr": "Karanlığın bile korktuğu gölge sen olacaksın."
+    },
+    {
+      "id": "BreakerBecomeWarlockFromWarden",
+      "topic": "Breaker Become Warlock From Warden",
+      "en": "The Maji are fools. You've made a wise choice.",
+      "tr": "Maji'ler budala. Akıllıca seçim yaptın."
+    },
+    {
+      "id": "BreakerBecomeWarlockFromPrimal",
+      "topic": "Breaker Become Warlock From Primal",
+      "en": "Glad to see you've finally picked a side.",
+      "tr": "Sonunda bir taraf seçtiğine sevindim."
+    },
+    {
+      "id": "BreakerPurchased1",
+      "topic": "Breaker Purchased 1",
+      "en": "Pleasure doing... business.",
+      "tr": "Seninle iş... yapmak zevkti."
+    },
+    {
+      "id": "BreakerPurchased2",
+      "topic": "Breaker Purchased 2",
+      "en": "Pleasure doing... business.",
+      "tr": "Seninle iş... yapmak zevkti."
+    },
+    {
+      "id": "BreakerPurchased3",
+      "topic": "Breaker Purchased 3",
+      "en": "Pleasure doing... business.",
+      "tr": "Seninle iş... yapmak zevkti."
+    },
+    {
+      "id": "BreakerPurchased4",
+      "topic": "Breaker Purchased 4",
+      "en": "Don't ask where I got it.",
+      "tr": "Nereden aldığımı sorma."
+    },
+    {
+      "id": "BreakerPurchased5",
+      "topic": "Breaker Purchased 5",
+      "en": "Don't ask where I got it.",
+      "tr": "Nereden aldığımı sorma."
+    },
+    {
+      "id": "BreakerPurchased6",
+      "topic": "Breaker Purchased 6",
+      "en": "Don't ask where I got it.",
+      "tr": "Nereden aldığımı sorma."
+    },
+    {
+      "id": "BreakerPurchased7",
+      "topic": "Breaker Purchased 7",
+      "en": "Enjoy that one.",
+      "tr": "Bunun tadını çıkar."
+    },
+    {
+      "id": "BreakerPurchased8",
+      "topic": "Breaker Purchased 8",
+      "en": "Enjoy that one.",
+      "tr": "Bunun tadını çıkar."
+    },
+    {
+      "id": "BreakerPurchased9",
+      "topic": "Breaker Purchased 9",
+      "en": "Enjoy that one.",
+      "tr": "Bunun tadını çıkar."
+    },
+    {
+      "id": "BreakerPurchased10",
+      "topic": "Breaker Purchased 10",
+      "en": "That one will serve you well.",
+      "tr": "Bu sana iyi hizmet eder."
+    },
+    {
+      "id": "BreakerPurchased11",
+      "topic": "Breaker Purchased 11",
+      "en": "That one will serve you well.",
+      "tr": "Bu sana iyi hizmet eder."
+    },
+    {
+      "id": "BreakerPurchased12",
+      "topic": "Breaker Purchased 12",
+      "en": "That one will serve you well.",
+      "tr": "Bu sana iyi hizmet eder."
+    },
+    {
+      "id": "BreakerReturnToMeLater",
+      "topic": "Breaker Return To Me Later",
+      "en": "You are not ready for the darker secrets of our craft. Go, learn what you can, and return to me when you are ready. Only then will I teach you further.",
+      "tr": "Sanatımızın karanlık sırlarına hazır değilsin. Git, öğrenebildiğini öğren, hazır olunca bana dön. Ancak o zaman sana daha fazlasını öğretirim."
+    },
+    {
+      "id": "BreakerGiveQuestOne",
+      "topic": "Breaker Give Quest One",
+      "en": "Your first task shall be a simple culling. The King in the Mists has created a religion to ensnare travellers through the Wildwood. These unwitting travellers have become his fanatical followers, and their faith fuels his plans. Diminish that fuel by eliminating his cultists. Return to me when the bloody work is done, and we shall see about your schooling.",
+      "tr": "İlk görevin basit bir temizlik olacak. King in the Mists, Wildwood'dan geçen yolcuları ağına düşürmek için bir din yarattı. Bu habersiz yolcular onun fanatik yandaşları oldu ve inançları onun planlarını besliyor. Müritlerini temizleyerek bu yakıtı azalt. Kanlı iş bitince bana dön, eğitimine bakarız."
+    },
+    {
+      "id": "BreakerReturnQuestOne",
+      "topic": "Breaker Return Quest One",
+      "en": "Ah, I see you have attuned yourself with Wild energies by trafficking in death, exactly as I intended. You are ready to learn more.",
+      "tr": "Ha, ölümle ticaret yaparak kendini Wild enerjilere ayarlamışsın, tam da istediğim gibi. Daha fazlasını öğrenmeye hazırsın."
+    },
+    {
+      "id": "BreakerGiveQuestTwo",
+      "topic": "Breaker Give Quest Two",
+      "en": "It is time to expand our campaign against the King in the Mists. Key to his plans are countless ritualistic altars that he has built throughout the forest. These altars are nails hammered through three layers of meaning: your world, the Wildwood, and the void of the Nameless. It is time we bent one of those nails.\r\n\r\nI task you with finding the King in the Mists during one of his rituals. Cause as much havoc as you can. A ritual disrupted may cause far more damage than meets the eye... return to me after you enact mayhem, and I will teach you further.",
+      "tr": "King in the Mists'e karşı yürüttüğümüz seferi genişletme vakti geldi. Planlarının anahtarı, ormanın her yerine kurduğu sayısız ritüel sunağı. Bu sunaklar üç anlam katmanından çakılmış çiviler: senin dünyan, Wildwood ve Nameless'ın boşluğu. Şimdi o çivilerden birini eğmenin zamanı.\r\n\r\nSana görev: King in the Mists'i ritüellerinden birinin sırasında bul. Elinden geldiğince kargaşa çıkar. Bozulan bir ritüel göründüğünden çok daha fazla hasar verebilir... kargaşayı çıkardıktan sonra bana dön, sana daha fazlasını öğreteyim."
+    },
+    {
+      "id": "BreakerReturnQuestTwo",
+      "topic": "Breaker Return Quest Two",
+      "en": "Just as I predicted: when you disrupted that ritual, the energies involved burned back onto existing altars, severing his connection to several of them, and leaving them free for a new master. Yes, yes... this is a fruitful tactic... it is time I taught you darker secrets...",
+      "tr": "Tahmin ettiğim gibi oldu: o ritüeli bozduğunda devreye giren enerjiler mevcut sunaklara geri yandı, birçoğuyla bağını kopardı ve onları yeni bir efendiye açık bıraktı. Evet, evet... bu verimli bir taktik... artık sana daha karanlık sırları öğretme vakti..."
+    },
+    {
+      "id": "BreakerGiveKingQuest",
+      "topic": "Breaker Give King Quest",
+      "en": "You are ready, my apprentice. We must make our greatest move yet. Find the King in the Mists himself, and engage him directly. You must defeat his physical form in combat, however you see fit. It will not slay him utterly, but it will banish him for a time... and that will give me an opportunity to begin tapping into the flow of devotion from his altars. Go, complete this final task, and then I will make you a full Warlock.",
+      "tr": "Hazırsın, çırağım. Şimdiye dek yaptığımızın en büyük hamlesini yapmalıyız. King in the Mists'in kendisini bul ve doğrudan çatış. Fiziksel biçimini, uygun gördüğün şekilde savaşta yenmelisin. Bu onu tamamen öldürmez ama bir süreliğine sürgüne gönderir... ve bu bana, sunaklarından akan adanmışlık akışına el atmaya başlama fırsatı verir. Git, bu son görevi tamamla, sonra seni tam bir Warlock yapacağım."
+    },
+    {
+      "id": "BreakerReturnKingQuest",
+      "topic": "Breaker Return King Quest",
+      "en": "The nectar of victory is utterly sweet, and so is the drink of devotion I am now sapping from his altars. Together, we have taken the first steps toward harnessing the Wildwood's curse for our own ends. There are no more lessons, just a sip of raw faith... yes, drink it down, savour the taste... that is the lifeblood of living souls, Sacred humors made manifest, given willingly by fools... delicious, yes? Now, you have truly become a Warlock of the Mists.",
+      "tr": "Zaferin nektarı tatlı, şu an sunaklarından çektiğim adanmışlık içkisi de öyle. Birlikte Wildwood'un lanetini kendi amaçlarımıza kullanmak yolunda ilk adımları attık. Daha ders yok, sadece bir yudum ham inanç... evet, iç, tadını çıkar... bu, yaşayan ruhların can suyu, Sacred humor'ların cisimleşmiş hâli, budalaların gönülle sunduğu... lezzetli, değil mi? Artık gerçekten bir Sisin Warlock'usun."
+    },
+    {
+      "id": "BreakerGossipOathbreaker",
+      "topic": "Breaker Gossip Oathbreaker",
+      "en": "My order spent untold centuries doing battle with the King in the Mists. Whole generations of Maji dedicated their entire lives to eroding his mysterious power. It was an impressive effort for otherwise unremarkable mortal men and women, but I have no desire to join them in futile toil. There must always be evil opposite goodness. That is inherent in the balance of this Wildwood, and perhaps of the world itself. That balance means we can never truly rid ourselves of evil. Thus, I know what I must do. I will not destroy the King in the Mists... I will replace him.",
+      "tr": "Tarikatım, King in the Mists'le savaşarak sayısız yüzyıl geçirdi. Nesiller boyu Maji bütün hayatlarını onun gizemli gücünü aşındırmaya adadı. Sıradan erkek ve kadınlar için etkileyici bir çabaydı ama ben onlara katılıp boş yere uğraşmak istemiyorum. İyiliğin karşısında hep bir kötülük olmak zorunda. Bu Wildwood'un dengesinde, belki dünyanın kendisinde var olan bir şey. Bu denge, kötülükten hiçbir zaman kurtulamayacağımız anlamına geliyor. Yani ne yapmam gerektiğini biliyorum. King in the Mists'i yok etmeyeceğim... onun yerine geçeceğim."
+    },
+    {
+      "id": "BreakerGossipReplacingTheKing",
+      "topic": "Breaker Gossip Replacing The King",
+      "en": "When <i>{I} am the dark power at the heart of this forest, I will impose my own ethics on the evil within. Travellers will be granted safe passage, so long as they do not tarry. Children, especially, will have nothing to fear. The dark affliction that plagues us will remain within the borders of the Wildwood. I believe I can enforce those rules, at least. The best answer, all along, was not to aspire to heroism... but to become more ethical masters of darkness ourselves.",
+      "tr": "Bu ormanın kalbindeki karanlık güç <i>{ben} olduğumda, içindeki kötülüğe kendi ahlakımı dayatacağım. Yolcular oyalanmadıkları sürece güvenle geçecek. Özellikle çocuklar hiçbir şeyden korkmayacak. Bizi kasıp kavuran karanlık hastalık Wildwood'un sınırları içinde kalacak. Bu kuralları en azından uygulatabileceğime inanıyorum. En iyi cevap baştan beri kahramanlığa özenmek değil, karanlığın daha ahlaklı efendileri olmaktı."
+    },
+    {
+      "id": "BreakerGossipAltars",
+      "topic": "Breaker Gossip Altars",
+      "en": "Allow me to describe the situation thus: a man comes upon an altar in the wild. He knows not who the altar serves, but he pays tribute to it nonetheless. It grants him a paltry gift, a trinket, nothing more. He imagines all the possibilities. He imagines wealth. Ever after, he seeks out more of these altars, and continually pays tribute to his unknown benefactor, in the vain hope that his life will change. Thus it is with all religions. The man is a devout follower, though he knows it not. His faith fuels his own gradual doom.",
+      "tr": "Durumu şöyle anlatayım: bir adam vahşi doğada bir sunağa rastlıyor. Sunağın kime hizmet ettiğini bilmiyor ama yine de ona haraç sunuyor. Sunak ona cılız bir hediye veriyor, bir biblo, o kadar. Adam bütün olasılıkları hayal ediyor. Zenginliği hayal ediyor. Bundan sonra hep bu sunaklardan arıyor ve bilinmeyen hayırseverine hayatının değişeceği boş umuduyla haraç sunmaya devam ediyor. Bütün dinler böyledir. Adam sadık bir yandaş, ama bunun farkında değil. İnancı kendi yavaş yıkımını besliyor."
+    },
+    {
+      "id": "BreakerGossipTravelers",
+      "topic": "Breaker Gossip Travelers",
+      "en": "Ach, your ilk are my blessing, and my bane. I have none of my own kind with which to converse, so you keep me sane, but the vast lot of you end up as cultists for the King in the Mists. I know I should poison any travellers I meet, but then who would I have tea with?",
+      "tr": "Ah, senin gibiler hem nimetim hem belam. Konuşacak kendi türümden kimse yok, sizler aklımı korumamı sağlıyorsunuz ama büyük çoğunluğunuz King in the Mists'in müridi oluyor. Karşılaştığım her yolcuyu zehirlemem gerektiğini biliyorum ama o zaman kiminle çay içerdim?"
+    },
+    {
+      "id": "BreakerGossipKingInTheMists",
+      "topic": "Breaker Gossip King In The Mists",
+      "en": "He is clever. I'll give him that. He's very motivated, too, and quite ruthless. I find fault with his ethics, however. He has visited general misery upon the entire Wildwood, and thus made unnecessary enemies. I do not know his ultimate goal, only how he goes about it... and I intend to subvert his altars to my own ends.",
+      "tr": "Zeki. Bunu kabul edeyim. Çok da hırslı, üstelik oldukça acımasız. Ama ahlakında kusur buluyorum. Bütün Wildwood'a genel bir sefalet yaydı ve gereksiz yere düşman edindi. Nihai amacını bilmiyorum, sadece nasıl uğraştığını biliyorum... ve sunaklarını kendi amaçlarım için çevirmeyi düşünüyorum."
+    },
+    {
+      "id": "BreakerGossipTheNameless",
+      "topic": "Breaker Gossip The Nameless",
+      "en": "The Nameless prowl about in the curse of darkness brought by the King in the Mists. They crawled out of the endless void of nothingness from whence he came, though not necessarily alongside him. There have been others, like the Porcelain Queen, who I gather was no ally to the King in the Mists. I was raised with the fable that the Nameless served <i>{her}, but she is gone, and now they seem quite mad with eternal grief.",
+      "tr": "Nameless, King in the Mists'in getirdiği karanlık lanetin içinde dolaşıyor. Onun geldiği sonsuz hiçlik boşluğundan sürünerek çıktılar, ama onunla birlikte gelmeleri şart değildi. Porcelain Queen gibi başkaları da oldu, King in the Mists'e müttefik olmadığını sanıyorum. Nameless'ın <i>{ona} hizmet ettiği masalıyla büyüdüm, ama o gitti ve şimdi sonsuz yasla çıldırmış gibiler."
+    },
+    {
+      "id": "BreakerGossipTheWildwood",
+      "topic": "Breaker Gossip The Wildwood",
+      "en": "Consider this realm my laboratory. Here, I am able to investigate deeper mysteries, from within. I am aware of the Old World, and have undertaken two journeys there. I find your people strange and literal, and your land cold, exhausting, and miserable. I quite liked snow, however. We have frost and rime during our winter, but the Wildwood hardly transforms the way your realm does under a heavy snow. Perhaps, when I replace the King in the Mists, I will bring the first real snow to this forest. That beauty may sway my people to see the pragmatism of my path.",
+      "tr": "Bu diyarı laboratuvarım say. Burada daha derin gizemleri içeriden inceleyebiliyorum. Old World'ü biliyorum ve oraya iki yolculuk yaptım. Halkını tuhaf ve fazla lafı gediğine koyan, topraklarını soğuk, yorucu ve sefil buluyorum. Ama karı sevdim. Bizim kışımızda da kırağı ve don olur ama Wildwood sizin diyarınızın yoğun karda dönüştüğü gibi dönüşmez. King in the Mists'in yerine geçtiğimde belki bu ormana gerçek karı ilk ben getiririm. O güzellik halkımı yolumun pratikliğine ikna edebilir."
+    },
+    {
+      "id": "BreakerGossipRealmOfTheNameless",
+      "topic": "Breaker Gossip Realm Of The Nameless",
+      "en": "The border between the Wildwood and the realm of the Nameless does not exist. That is not to say, however, that it cannot be reached. It is <i>{there}, if you stretch the definition of the word <i>{there}. You cannot walk a path to find it. To enter it, is to cease to be. Even gazing upon it scalds mortal eyes, for we do not have the faculties to perceive that which is not. Everything you can possibly experience, be it good, evil, light, dark, birth, death, or anything else in the Draíocht—all of it is part of our web of meaning.\r\n\r\nThe realm of the Nameless is not the web. It cannot be, yet it is. This all sounds like nonsense, I'm sure, but it's the only way we can refer to things we cannot comprehend. In fact, the moment you do comprehend something from the realm of the Nameless—the moment you imagine it, understand it, Name it—it takes on meaning and becomes part of life's web. It ceases to <i>{not be}. Quite literally, we can never truly understand nothingness, for if we did, it would no longer be nothing.",
+      "tr": "Wildwood ile Nameless diyarı arasındaki sınır yok. Ama bu, ona ulaşılamayacağı anlamına gelmiyor. <i>{Orada}, eğer <i>{orada} sözcüğünün tanımını zorlarsan. Yürüyüp bulabileceğin bir yol yok. İçine girmek var olmayı bırakmaktır. Ona bakmak bile ölümlü gözleri yakar, çünkü olmayanı algılayacak yetimiz yok. Yaşayabileceğin her şey, ister iyi ister kötü, ister ışık ister karanlık, ister doğum ister ölüm, Draíocht'taki her şey bizim anlam ağımızın parçası.\r\n\r\nNameless'ın diyarı ağ değil. Olamaz, ama öyle. Hepsi saçma geliyordur, biliyorum, ama anlayamadığımız şeylerden bahsetmenin tek yolu bu. Hatta Nameless diyarından bir şeyi anladığın an, hayal ettiğin, kavradığın, ona İsim verdiğin an, anlam kazanır ve yaşamın ağının parçası olur. <i>{Olmayan} olmaktan çıkar. Gerçekten hiçliği asla anlayamayız, çünkü anlarsak artık hiçlik olmaz."
+    },
+    {
+      "id": "BreakerGossipTheMaji",
+      "topic": "Breaker Gossip The Maji",
+      "en": "I am no beast. I miss my people, and the communion with my fellow Maji. For my views, I have been outcast for many seasons, enough that I barely remember them. I hold out hope that they continue to survive deeper in the Wildwood, but neither hide nor hair of their presence has presented itself in a very long time. Here on the border 'twixt our worlds, I have only travellers for company. My long toil has cost me dearly, but I know that my way is right, and I will accomplish what the Maji never could.",
+      "tr": "Ben canavar değilim. Halkımı ve Maji kardeşlerimle bağımı özlüyorum. Görüşlerim yüzünden uzun mevsimlerdir dışlandım, onları hatırlayamayacak kadar uzun. Wildwood'un derinlerinde yaşamaya devam ettiklerini umuyorum ama çok uzun zamandır onlardan ne iz var ne haber. İki dünyamızın arasındaki bu sınırda tek arkadaşım yolcular. Uzun uğraşım bana çok pahalıya patladı ama yolumun doğru olduğunu biliyorum ve Maji'nin hiçbir zaman başaramadığını ben başaracağım."
+    },
+    {
+      "id": "BreakerGossipTheDraoicht",
+      "topic": "Breaker Gossip The Draoicht",
+      "en": "There exists a sliver of power in all living things, by definition. We walk upon a web of meaning spun with the silk of perception. That web shivers with every little shift in thought or idea. Beings like the King in the Mists and the Porcelain Queen are spiders that crawl the strands, seeking to ensnare us and drain us. The Draíocht, however, mystify me. The Sisters Three, or the original Goddess, whatever one might believe her to have been... she was selfless. Humble. She gave her essence back to the living beings from whence it came, and then some. This act may have come with profound consequences that we still do not yet understand. There is a reason I study corpses—especially ancient ones. The oldest bones are fundamentally different, and I am determined to decipher their mysteries.",
+      "tr": "Tanım gereği her canlıda bir parça güç vardır. Algının ipeğiyle örülmüş bir anlam ağının üzerinde yürüyoruz. O ağ düşüncedeki ya da fikirdeki her küçük kaymayla titriyor. King in the Mists ve Porcelain Queen gibi varlıklar bu ipliklerde dolaşan örümcekler, bizi ağlarına düşürüp emmeye çalışıyorlar. Ama Draíocht beni şaşırtıyor. Sisters Three, ya da asıl Tanrıça, her ne olduğuna inanılıyorsa... fedakârdı. Alçakgönüllüydü. Özünü geldiği yere, canlılara geri verdi, hem de fazlasıyla. Bu fedakârlığın henüz anlamadığımız derin sonuçları olmuş olabilir. Cesetleri, özellikle de eski olanları, bir sebeple inceliyorum. En eski kemikler temelde farklı ve onların gizemlerini çözmeye kararlıyım."
+    },
+    {
+      "id": "BreakerGossipTheFourHumors",
+      "topic": "Breaker Gossip The Four Humors",
+      "en": "Primal, Vivid, Wild... Sacred. There are four humors that underlie the web of life. Each comprises a precious substance our natural world requires to function. Each is also produced by the natural world, and by living beings. The cycle is self-sustaining, so long as balance is maintained.",
+      "tr": "Primal, Vivid, Wild... Sacred. Yaşam ağının altında yatan dört humor var. Her biri doğal dünyanın işlemesi için gereken değerli bir madde. Her biri de doğal dünya ve canlılar tarafından üretiliyor. Denge korunduğu sürece döngü kendi kendini sürdürüyor."
+    },
+    {
+      "id": "BreakerGossipWildHumors",
+      "topic": "Breaker Gossip Wild Humors",
+      "en": "A Warlock such as myself primarily works with that which we call Wild, for it is unpredictable, but strong. A keen mind can harness Wild humors, either despite their volatility, or because of it. The most difficult lesson for an apprentice is usually the most basic: life and death ooze from the same sap. A corpse becomes a haven for budding life, which grows, then is eaten, nurturing more life, which dies... a cycle beautiful in its simplicity, unpredictability, and reliability. You might equate Wild humors with the blood of the body of nature.",
+      "tr": "Benim gibi bir Warlock esas olarak Wild dediğimiz şeyle çalışır, çünkü öngörülemez ama güçlüdür. Keskin bir zihin, Wild humor'ları ister dengesizliklerine rağmen ister dengesizlikleri sayesinde dizginleyebilir. Bir çırak için en zor ders genellikle en temel olanıdır: yaşamla ölüm aynı özsuyundan sızar. Ceset, filizlenen yaşam için bir sığınak olur, o büyür, sonra yenir, daha fazla yaşamı besler, o da ölür... basitliği, öngörülemezliği ve güvenilirliğiyle güzel bir döngü. Wild humor'ları doğanın bedeninin kanı gibi düşünebilirsin."
+    },
+    {
+      "id": "BreakerGossipPrimalHumors",
+      "topic": "Breaker Gossip Primal Humors",
+      "en": "Primal humors flow from life's struggle for supremacy and change. When a creature's continuing line of progeny grows more suited to its habitat, or when the strong battle for dominance, you will find Primal energies present.",
+      "tr": "Primal humor'lar, yaşamın üstünlük ve değişim mücadelesinden akar. Bir canlının soyu yaşadığı ortama daha uygun hâle geldiğinde ya da güçlüler hâkimiyet için çarpıştığında Primal enerjiler vardır."
+    },
+    {
+      "id": "BreakerGossipVividHumors",
+      "topic": "Breaker Gossip Vivid Humors",
+      "en": "Vivid humors flow from the cooperation of living beings. Whereas Primal humors are derived from competition and change, Vivid humors arise when disparate creatures achieve harmony. Consider the argoleth, a small reptilian creature that rides the fur of an ape. It feeds from castoffs and enjoys greater mobility, and in return, picks off parasites and cleans the ape's fur. There it is. Vivid humors arise. Civilisation itself is a rather heavy source of Vivid energies... but we don't have much of <i>{that} around here.",
+      "tr": "Vivid humor'lar canlıların iş birliğinden akar. Primal humor'lar rekabetten ve değişimden türerken, Vivid humor'lar farklı yaratıklar uyum yakaladığında ortaya çıkar. Bir maymunun tüylerinde yaşayan küçük sürüngen argoleth'i düşün. Atıklarla beslenir, daha rahat hareket eder, karşılığında parazitleri toplar ve maymunun tüylerini temizler. İşte bu. Vivid humor'lar doğar. Medeniyetin kendisi oldukça ağır bir Vivid enerji kaynağıdır... ama burada <i>{ondan} pek yok."
+    },
+    {
+      "id": "BreakerGossipSacredHumors",
+      "topic": "Breaker Gossip Sacred Humors",
+      "en": "I have yet to understand the full import of Sacred humors. They are intimately connected, somehow, with the mind and the heart. What you think, what you believe, what you long for... at some level, it is a fluid, and it flows from you in measure equal to your passions. I have come to believe that, in some sense, the Draíocht is the flow of Sacred secretions, or contains its will. The King in the Mists harvests it with his deceitful altars. I dare say the secrets of the Wildwood itself are synonymous with the true nature of Sacred humors. We will uncover all in due time.",
+      "tr": "Sacred humor'ların tam önemini henüz kavrayabilmiş değilim. Bir şekilde zihinle ve kalple yakından bağlantılılar. Ne düşündüğün, neye inandığın, neyi özlediğin... bir düzeyde bunlar bir sıvı ve tutkuların kadar sende akıyor. Bir bakıma Draíocht'un Sacred salgıların akışı olduğuna ya da iradesini barındırdığına inanmaya başladım. King in the Mists onu hileli sunaklarıyla topluyor. Wildwood'un sırlarının Sacred humor'ların gerçek doğasıyla aynı şey olduğunu söylemeye cüret ederim. Zamanı gelince hepsini ortaya çıkaracağız."
+    },
+    {
+      "id": "BreakerGossipTheWisps",
+      "topic": "Breaker Gossip The Wisps",
+      "en": "Have you guessed what they are yet, apprentice? Few think upon their presence, upon their meaning. They are far more than pretty lights dancing in the darkness. The Sacred Wisps chose you. They aid you. That alone should tell you something.",
+      "tr": "Ne olduklarını tahmin ettin mi, çırak? Çok az kişi onların varlığını, anlamını düşünür. Karanlıkta dans eden güzel ışıklardan çok daha fazlası onlar. Sacred Wisp'ler seni seçti. Sana yardım ediyorlar. Bu bile sana bir şey söylemeli."
+    },
+    {
+      "id": "BreakerGossipWarden",
+      "topic": "Breaker Gossip Warden",
+      "en": "I do not resent <i>{her}. She holds a grudge against <i>{me} for my betrayal of the ways of the Maji, but I am doing what I must to finally win this ancient war. When I have wrested control of the Wildwood's darkness, she will see that I am no enemy.",
+      "tr": "<i>{Ona} kin duymuyorum. Maji'nin yollarına ihanetim yüzünden <i>{bana} kin besliyor ama bu eski savaşı sonunda kazanmak için yapmam gerekeni yapıyorum. Wildwood'un karanlığının dizginlerini ele geçirdiğimde düşmanı olmadığımı görecek."
+    },
+    {
+      "id": "BreakerGossipPrimalHuntress",
+      "topic": "Breaker Gossip Primal Huntress",
+      "en": "There is no room for bystanders in my philosophy. A pox on those who sit idly by and do nothing!",
+      "tr": "Felsefemde seyirciye yer yok. Hiçbir şey yapmadan oturanların başına çıban!"
+    },
+    {
+      "id": "BreakerGossipHarvest",
+      "topic": "Breaker Gossip Harvest",
+      "en": "So, you have seen someone's attempt to harvest the four Humors directly. I have seen plots of strange and twisted plants myself. We could achieve mastery over nature <i>{if} we learned proper control, but my science is in its infancy. We would need vast and complex machines, and the risk would be great, but the ambition is a worthy one...",
+      "tr": "Demek biri dört Humor'u doğrudan toplamaya kalkmış. Ben de tuhaf, bükülmüş bitki parselleri gördüm. <i>{Eğer} doğru kontrolü öğrensek doğaya hâkim olabiliriz, ama bilimim daha çocuk yaşta. Devasa ve karmaşık makineler gerekir, risk büyük olur ama hırs layık bir hırs..."
+    },
+    {
+      "id": "BreakerGossipScourge",
+      "topic": "Breaker Gossip Scourge",
+      "en": "You have seen our intrusive demon interlopers, I take it. From whence they hail, I know not, though I am certain the Wildwood is not their goal. For travellers, it never is, and those demons are travellers like any other. The Draíocht diverts them here for reasons beyond my ken.\r\n\r\nThey do try to eat everything they see—and I do mean <i>{everything}—but careless consumption in the Wildwood is a mistake that none live to repeat.",
+      "tr": "Sızan iblis davetsizlerimizi görmüşsündür herhalde. Nereden geldiklerini bilmiyorum ama Wildwood'un hedefleri olmadığına eminim. Yolcular için hiçbir zaman hedef olmaz ve o iblisler de diğerleri gibi yolcu. Draíocht onları anlayışımın ötesinde nedenlerle buraya yönlendiriyor.\r\n\r\nGördükleri her şeyi yemeye çalışıyorlar, evet, <i>{her} şeyi, ama Wildwood'da pervasızca yemek, kimsenin ikinci kez yapamadığı bir hata."
+    },
+    {
+      "id": "BreakerGossipTrueName",
+      "topic": "Breaker Gossip True Name",
+      "en": "You have impressed me beyond measure, and, perhaps, surpassed me in some ways. I think I can trust you with my True Name. I am called Dromion Ley, and it has been a pleasure teaching you.",
+      "tr": "Beni ölçüsüz etkiledin ve belki bazı yönlerden aştın. Sanırım sana Gerçek İsmimi emanet edebilirim. Adım Dromion Ley. Sana öğretmek bir zevkti."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "npc": "Aukuna",
+  "league": "legion",
+  "dialogues": [
+    {
+      "id": "LegionAukunaBattleCry1",
+      "topic": "Legion Aukuna Battle Cry 1",
+      "en": "Protect the gates at any cost!",
+      "tr": "Kapıları ne pahasına olursa olsun koruyun!"
+    },
+    {
+      "id": "LegionAukunaBattleCry2",
+      "topic": "Legion Aukuna Battle Cry 2",
+      "en": "Dekhara! Forward! Strike!",
+      "tr": "Dekhara! İleri! Vurun!"
+    },
+    {
+      "id": "LegionAukunaBattleCry3",
+      "topic": "Legion Aukuna Battle Cry 3",
+      "en": "Darakatha! We shall not die this day!",
+      "tr": "Darakatha! Bugün ölmeyeceğiz!"
+    },
+    {
+      "id": "LegionAukunaAttackOneRandom",
+      "topic": "Legion Aukuna Attack One Random",
+      "en": "Abomination!",
+      "tr": "Yaratık!"
+    },
+    {
+      "id": "LegionAukunaAttackOne2",
+      "topic": "Legion Aukuna Attack One 2",
+      "en": "Abomination!",
+      "tr": "Yaratık!"
+    },
+    {
+      "id": "LegionAukunaAttackTwoRandom",
+      "topic": "Legion Aukuna Attack Two Random",
+      "en": "Back to the dust!",
+      "tr": "Toprağına dön!"
+    },
+    {
+      "id": "LegionAukunaAttackTwo2",
+      "topic": "Legion Aukuna Attack Two 2",
+      "en": "Back to the dust!",
+      "tr": "Toprağına dön!"
+    },
+    {
+      "id": "LegionAukunaAttackThreeRandom",
+      "topic": "Legion Aukuna Attack Three Random",
+      "en": "Winds take you!",
+      "tr": "Rüzgârlar seni alsın!"
+    },
+    {
+      "id": "LegionAukunaAttackThree2",
+      "topic": "Legion Aukuna Attack Three 2",
+      "en": "Winds take you!",
+      "tr": "Rüzgârlar seni alsın!"
+    },
+    {
+      "id": "LegionAukunaFleeing1",
+      "topic": "Legion Aukuna Fleeing 1",
+      "en": "Back, everyone! Back!",
+      "tr": "Geri, herkes geri!"
+    },
+    {
+      "id": "LegionAukunaFleeing2",
+      "topic": "Legion Aukuna Fleeing 2",
+      "en": "Break formation!",
+      "tr": "Saflar dağıldı!"
+    },
+    {
+      "id": "LegionAukunaFleeing3",
+      "topic": "Legion Aukuna Fleeing 3",
+      "en": "To the high ground!",
+      "tr": "Yüksek yere!"
+    },
+    {
+      "id": "LegionAukunaMapIntro1",
+      "topic": "Legion Aukuna Map Intro 1",
+      "en": "Time has come, my <i>{akhara}, to push the lumberers back beneath the sands.",
+      "tr": "Vakit geldi <i>{akhara}'m, o odun kafalıları kumların altına geri sürmenin vakti."
+    },
+    {
+      "id": "LegionAukunaMapIntro2",
+      "topic": "Legion Aukuna Map Intro 2",
+      "en": "Only the sun can bring about the dawn, but we will fight to see it!",
+      "tr": "Şafağı ancak güneş getirir ama biz onu görmek için savaşacağız!"
+    },
+    {
+      "id": "LegionAukunaMapIntro3",
+      "topic": "Legion Aukuna Map Intro 3",
+      "en": "The hyenas do not howl. A good omen!",
+      "tr": "Sırtlanlar ulumuyor. İyi alamet!"
+    },
+    {
+      "id": "LegionAukunaDefeat1",
+      "topic": "Legion Aukuna Defeat 1",
+      "en": "No... I must... fight...",
+      "tr": "Hayır... Savaşmalıyım..."
+    },
+    {
+      "id": "LegionAukunaDefeat2",
+      "topic": "Legion Aukuna Defeat 2",
+      "en": "Great Roc... Sweep me... up...",
+      "tr": "Büyük Roc... Beni... al götür..."
+    },
+    {
+      "id": "LegionAukunaDefeat3",
+      "topic": "Legion Aukuna Defeat 3",
+      "en": "Forgive me... my... <i>{akhara}...",
+      "tr": "Affet beni... <i>{akhara}'m..."
+    },
+    {
+      "id": "LegionAukunaInjured1",
+      "topic": "Legion Aukuna Injured 1",
+      "en": "While I breathe, I will fight.",
+      "tr": "Nefesim olduğu sürece savaşırım."
+    },
+    {
+      "id": "LegionAukunaInjured2",
+      "topic": "Legion Aukuna Injured 2",
+      "en": "I would die before I submit!",
+      "tr": "Boyun eğmektense ölürüm!"
+    },
+    {
+      "id": "LegionAukunaInjured3",
+      "topic": "Legion Aukuna Injured 3",
+      "en": "I bleed for my <i>{akhara}.",
+      "tr": "<i>{akhara}'m için kan akıtıyorum."
+    },
+    {
+      "id": "LegionAukunaTaunt1",
+      "topic": "Legion Aukuna Taunt 1",
+      "en": "Abominations have no place here. We will send you back to the dirt.",
+      "tr": "Yaratıkların burada işi yok. Sizi çamurunuza geri yollarız."
+    },
+    {
+      "id": "LegionAukunaTaunt2",
+      "topic": "Legion Aukuna Taunt 2",
+      "en": "I have but one gift to offer you. A quick death.",
+      "tr": "Sana verecek tek armağanım var. Hızlı bir ölüm."
+    },
+    {
+      "id": "LegionAukunaTaunt3",
+      "topic": "Legion Aukuna Taunt 3",
+      "en": "You'll be given no mercy!",
+      "tr": "Merhamet görmeyeceksin!"
+    },
+    {
+      "id": "LegionAukunaDismount1",
+      "topic": "Legion Aukuna Dismount 1",
+      "en": "Shiyo! Your death will not be in vain.",
+      "tr": "Shiyo! Ölümün boşa gitmeyecek."
+    },
+    {
+      "id": "LegionAukunaDismount2",
+      "topic": "Legion Aukuna Dismount 2",
+      "en": "Shiyo, I will avenge you.",
+      "tr": "Shiyo, intikamını alacağım."
+    },
+    {
+      "id": "LegionAukunaDismount3",
+      "topic": "Legion Aukuna Dismount 3",
+      "en": "I am sorry, Shiyo!",
+      "tr": "Özür dilerim Shiyo!"
+    }
+  ]
+}

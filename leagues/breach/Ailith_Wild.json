@@ -1,0 +1,1386 @@
+{
+  "npc": "Ailith_Wild",
+  "league": "breach",
+  "dialogues": [
+    {
+      "id": "Ailith_Wild_CalloutCoast",
+      "topic": "Ailith_Wild_Callout Coast",
+      "en": "Come here, quickly!",
+      "tr": "Buraya gel, çabuk!"
+    },
+    {
+      "id": "Ailith_Wild_GraftPrompt",
+      "topic": "Ailith_Wild_Graft Prompt",
+      "en": "Go on. Meld it to your flesh.",
+      "tr": "Devam et. Etine kaynaştır."
+    },
+    {
+      "id": "Ailith_Wild_GraftPromptTwo",
+      "topic": "Ailith_Wild_Graft Prompt Two",
+      "en": "We're running out of time!",
+      "tr": "Zamanımız tükeniyor!"
+    },
+    {
+      "id": "Ailith_Wild_AfterGrafting",
+      "topic": "Ailith_Wild_After Grafting",
+      "en": "Ah, your body has survived my gift! Now, test your new power. Wield the flame against that wall.",
+      "tr": "Ah, bedenin armağanıma dayandı! Şimdi yeni gücünü dene. Alevi şu duvara karşı kullan."
+    },
+    {
+      "id": "Ailith_Wild_DestroyWallImpatient_Random",
+      "topic": "Ailith_Wild_Destroy Wall Impatient_Random",
+      "en": "Use the Flame to destroy the wall.",
+      "tr": "Duvarı yıkmak için Alev'i kullan."
+    },
+    {
+      "id": "Ailith_Wild_DestroyWallImpatient_2",
+      "topic": "Ailith_Wild_Destroy Wall Impatient_2",
+      "en": "Do not be afraid. Use the Flame.",
+      "tr": "Korkma. Alev'i kullan."
+    },
+    {
+      "id": "Ailith_Wild_WallDestroyed",
+      "topic": "Ailith_Wild_Wall Destroyed",
+      "en": "By the Dreamer! You did it!",
+      "tr": "Dreamer aşkına! Başardın!"
+    },
+    {
+      "id": "Ailith_Wild_CalloutFortFirstTime",
+      "topic": "Ailith_Wild_Callout Fort First Time",
+      "en": "We need to break this wall and get inside! Use the Flame!",
+      "tr": "Bu duvarı kırıp içeri girmeliyiz! Alev'i kullan!"
+    },
+    {
+      "id": "Ailith_Wild_TutorialFortPortInOne",
+      "topic": "Ailith_Wild_Tutorial Fort Port In One",
+      "en": "You did it! You exposed the centre!",
+      "tr": "Başardın! Merkezi açığa çıkardın!"
+    },
+    {
+      "id": "Ailith_Wild_TutorialFortPortInTwo",
+      "topic": "Ailith_Wild_Tutorial Fort Port In Two",
+      "en": "I can destroy this rift, I just need time! Defend me while I focus my will!",
+      "tr": "Bu yarığı yok edebilirim, sadece zamana ihtiyacım var! İrademe odaklanırken beni savun!"
+    },
+    {
+      "id": "Ailith_Wild_FortFirstTimePortalIn_Random",
+      "topic": "Ailith_Wild_Fort First Time Portal In_Random",
+      "en": "Defend me while I close the breach!",
+      "tr": "Breach'i kapatırken beni savun!"
+    },
+    {
+      "id": "Ailith_Wild_FortFirstTimePortalIn_2",
+      "topic": "Ailith_Wild_Fort First Time Portal In_2",
+      "en": "Guard me! I'll close this breach!",
+      "tr": "Beni koru! Bu breach'i kapatacağım!"
+    },
+    {
+      "id": "Ailith_Wild_FortFirstTimePortalIn_3",
+      "topic": "Ailith_Wild_Fort First Time Portal In_3",
+      "en": "Keep them back while I handle this!",
+      "tr": "Ben bunu hallederken onları geri tut!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_Random",
+      "topic": "Ailith_Wild_Fort Portal In_Random",
+      "en": "Defend me!",
+      "tr": "Beni savun!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_2",
+      "topic": "Ailith_Wild_Fort Portal In_2",
+      "en": "Defend me!",
+      "tr": "Beni savun!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_3",
+      "topic": "Ailith_Wild_Fort Portal In_3",
+      "en": "Drive back the hiveborn!",
+      "tr": "Hiveborn'ı geri sür!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_4",
+      "topic": "Ailith_Wild_Fort Portal In_4",
+      "en": "Drive back the hiveborn!",
+      "tr": "Hiveborn'ı geri sür!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_5",
+      "topic": "Ailith_Wild_Fort Portal In_5",
+      "en": "Guard me!",
+      "tr": "Beni koru!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_6",
+      "topic": "Ailith_Wild_Fort Portal In_6",
+      "en": "Guard me!",
+      "tr": "Beni koru!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_7",
+      "topic": "Ailith_Wild_Fort Portal In_7",
+      "en": "Keep them back!",
+      "tr": "Onları geri tut!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_8",
+      "topic": "Ailith_Wild_Fort Portal In_8",
+      "en": "Keep them back!",
+      "tr": "Onları geri tut!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_9",
+      "topic": "Ailith_Wild_Fort Portal In_9",
+      "en": "Fight them off while I handle this!",
+      "tr": "Ben bunu hallederken onlarla savaş!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_10",
+      "topic": "Ailith_Wild_Fort Portal In_10",
+      "en": "Fight them off while I handle this!",
+      "tr": "Ben bunu hallederken onlarla savaş!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_11",
+      "topic": "Ailith_Wild_Fort Portal In_11",
+      "en": "None shall pass!",
+      "tr": "Hiçbiriniz geçemeyecek!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_12",
+      "topic": "Ailith_Wild_Fort Portal In_12",
+      "en": "None shall pass!",
+      "tr": "Hiçbiriniz geçemeyecek!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_13",
+      "topic": "Ailith_Wild_Fort Portal In_13",
+      "en": "None shall pass!",
+      "tr": "Hiçbiriniz geçemeyecek!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_14",
+      "topic": "Ailith_Wild_Fort Portal In_14",
+      "en": "I will slay every last one of you!",
+      "tr": "Sizin son birinizi bile öldüreceğim!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_15",
+      "topic": "Ailith_Wild_Fort Portal In_15",
+      "en": "I will slay every last one of you!",
+      "tr": "Sizin son birinizi bile öldüreceğim!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_16",
+      "topic": "Ailith_Wild_Fort Portal In_16",
+      "en": "I will slay every last one of you!",
+      "tr": "Sizin son birinizi bile öldüreceğim!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_17",
+      "topic": "Ailith_Wild_Fort Portal In_17",
+      "en": "This world isn't yours to conquer!",
+      "tr": "Bu dünya sizin fethinize ait değil!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_18",
+      "topic": "Ailith_Wild_Fort Portal In_18",
+      "en": "This world isn't yours to conquer!",
+      "tr": "Bu dünya sizin fethinize ait değil!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_19",
+      "topic": "Ailith_Wild_Fort Portal In_19",
+      "en": "This world is not yours!",
+      "tr": "Bu dünya sizin değil!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_20",
+      "topic": "Ailith_Wild_Fort Portal In_20",
+      "en": "This world is not yours!",
+      "tr": "Bu dünya sizin değil!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_21",
+      "topic": "Ailith_Wild_Fort Portal In_21",
+      "en": "Retreat, hiveborn!",
+      "tr": "Geri çekilin, Hiveborn!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_22",
+      "topic": "Ailith_Wild_Fort Portal In_22",
+      "en": "Retreat, hiveborn!",
+      "tr": "Geri çekilin, Hiveborn!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_23",
+      "topic": "Ailith_Wild_Fort Portal In_23",
+      "en": "Retreat, hiveborn!",
+      "tr": "Geri çekilin, Hiveborn!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_24",
+      "topic": "Ailith_Wild_Fort Portal In_24",
+      "en": "Return to your barren world!",
+      "tr": "Kısır dünyanıza dönün!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_25",
+      "topic": "Ailith_Wild_Fort Portal In_25",
+      "en": "Return to your barren world!",
+      "tr": "Kısır dünyanıza dönün!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_26",
+      "topic": "Ailith_Wild_Fort Portal In_26",
+      "en": "Vile hiveborn!",
+      "tr": "Alçak Hiveborn!"
+    },
+    {
+      "id": "Ailith_Wild_FortPortalIn_27",
+      "topic": "Ailith_Wild_Fort Portal In_27",
+      "en": "Vile hiveborn!",
+      "tr": "Alçak Hiveborn!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_Random",
+      "topic": "Ailith_Wild_Fort Being Hit_Random",
+      "en": "I'm going to lose focus!",
+      "tr": "Odağımı kaybedeceğim!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_2",
+      "topic": "Ailith_Wild_Fort Being Hit_2",
+      "en": "I'm going to lose focus!",
+      "tr": "Odağımı kaybedeceğim!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_3",
+      "topic": "Ailith_Wild_Fort Being Hit_3",
+      "en": "I'm going to lose focus!",
+      "tr": "Odağımı kaybedeceğim!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_4",
+      "topic": "Ailith_Wild_Fort Being Hit_4",
+      "en": "Help me!",
+      "tr": "Yardım et bana!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_5",
+      "topic": "Ailith_Wild_Fort Being Hit_5",
+      "en": "Help me!",
+      "tr": "Yardım et bana!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_6",
+      "topic": "Ailith_Wild_Fort Being Hit_6",
+      "en": "Help me!",
+      "tr": "Yardım et bana!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_7",
+      "topic": "Ailith_Wild_Fort Being Hit_7",
+      "en": "Aid me!",
+      "tr": "Bana yardım et!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_8",
+      "topic": "Ailith_Wild_Fort Being Hit_8",
+      "en": "Aid me!",
+      "tr": "Bana yardım et!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_9",
+      "topic": "Ailith_Wild_Fort Being Hit_9",
+      "en": "Aid me!",
+      "tr": "Bana yardım et!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_10",
+      "topic": "Ailith_Wild_Fort Being Hit_10",
+      "en": "They're swarming me!",
+      "tr": "Üzerime üşüşüyorlar!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_11",
+      "topic": "Ailith_Wild_Fort Being Hit_11",
+      "en": "They're swarming me!",
+      "tr": "Üzerime üşüşüyorlar!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_12",
+      "topic": "Ailith_Wild_Fort Being Hit_12",
+      "en": "Get them away from me!",
+      "tr": "Çekin şunları üzerimden!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_13",
+      "topic": "Ailith_Wild_Fort Being Hit_13",
+      "en": "Get them away from me!",
+      "tr": "Çekin şunları üzerimden!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_14",
+      "topic": "Ailith_Wild_Fort Being Hit_14",
+      "en": "Keep them back!",
+      "tr": "Onları geri tut!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_15",
+      "topic": "Ailith_Wild_Fort Being Hit_15",
+      "en": "Keep them back!",
+      "tr": "Onları geri tut!"
+    },
+    {
+      "id": "Ailith_Wild_FortBeingHit_16",
+      "topic": "Ailith_Wild_Fort Being Hit_16",
+      "en": "Keep them back!",
+      "tr": "Onları geri tut!"
+    },
+    {
+      "id": "Ailith_Wild_FortDyingFail_Random",
+      "topic": "Ailith_Wild_Fort Dying Fail_Random",
+      "en": "No - !",
+      "tr": "Hayır -!"
+    },
+    {
+      "id": "Ailith_Wild_FortDyingFail_2",
+      "topic": "Ailith_Wild_Fort Dying Fail_2",
+      "en": "I can't - !",
+      "tr": "Yapamıyorum -!"
+    },
+    {
+      "id": "Ailith_Wild_FortDyingFail_3",
+      "topic": "Ailith_Wild_Fort Dying Fail_3",
+      "en": "Not yet - !",
+      "tr": "Henüz değil -!"
+    },
+    {
+      "id": "Ailith_Wild_FortDyingFail_4",
+      "topic": "Ailith_Wild_Fort Dying Fail_4",
+      "en": "Bastards!",
+      "tr": "Alçaklar!"
+    },
+    {
+      "id": "Ailith_Wild_FortDyingFail_5",
+      "topic": "Ailith_Wild_Fort Dying Fail_5",
+      "en": "Dreamer, save me - !",
+      "tr": "Dreamer, kurtar beni -!"
+    },
+    {
+      "id": "Ailith_Wild_FortDyingFail_6",
+      "topic": "Ailith_Wild_Fort Dying Fail_6",
+      "en": "Not enough - !",
+      "tr": "Yetmiyor -!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_Random",
+      "topic": "Ailith_Wild_Fort Near Success_Random",
+      "en": "Almost there!",
+      "tr": "Neredeyse bitti!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_2",
+      "topic": "Ailith_Wild_Fort Near Success_2",
+      "en": "Almost there!",
+      "tr": "Neredeyse bitti!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_3",
+      "topic": "Ailith_Wild_Fort Near Success_3",
+      "en": "Almost there!",
+      "tr": "Neredeyse bitti!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_4",
+      "topic": "Ailith_Wild_Fort Near Success_4",
+      "en": "Not long now!",
+      "tr": "Çok sürmez!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_5",
+      "topic": "Ailith_Wild_Fort Near Success_5",
+      "en": "Not long now!",
+      "tr": "Çok sürmez!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_6",
+      "topic": "Ailith_Wild_Fort Near Success_6",
+      "en": "I nearly have it!",
+      "tr": "Neredeyse hallettim!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_7",
+      "topic": "Ailith_Wild_Fort Near Success_7",
+      "en": "I nearly have it!",
+      "tr": "Neredeyse hallettim!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_8",
+      "topic": "Ailith_Wild_Fort Near Success_8",
+      "en": "I nearly have it!",
+      "tr": "Neredeyse hallettim!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_9",
+      "topic": "Ailith_Wild_Fort Near Success_9",
+      "en": "Nearly done!",
+      "tr": "Neredeyse bitti!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_10",
+      "topic": "Ailith_Wild_Fort Near Success_10",
+      "en": "Nearly done!",
+      "tr": "Neredeyse bitti!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_11",
+      "topic": "Ailith_Wild_Fort Near Success_11",
+      "en": "Nearly done!",
+      "tr": "Neredeyse bitti!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_12",
+      "topic": "Ailith_Wild_Fort Near Success_12",
+      "en": "I've almost got it!",
+      "tr": "Neredeyse başardım!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_13",
+      "topic": "Ailith_Wild_Fort Near Success_13",
+      "en": "I've almost got it!",
+      "tr": "Neredeyse başardım!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_14",
+      "topic": "Ailith_Wild_Fort Near Success_14",
+      "en": "I've almost got it!",
+      "tr": "Neredeyse başardım!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_15",
+      "topic": "Ailith_Wild_Fort Near Success_15",
+      "en": "We can win this...!",
+      "tr": "Bunu kazanabiliriz...!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_16",
+      "topic": "Ailith_Wild_Fort Near Success_16",
+      "en": "We can win this...!",
+      "tr": "Bunu kazanabiliriz...!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_17",
+      "topic": "Ailith_Wild_Fort Near Success_17",
+      "en": "We can win this...!",
+      "tr": "Bunu kazanabiliriz...!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_18",
+      "topic": "Ailith_Wild_Fort Near Success_18",
+      "en": "Be gone, foul enemy!",
+      "tr": "Defol, pis düşman!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_19",
+      "topic": "Ailith_Wild_Fort Near Success_19",
+      "en": "Be gone, foul enemy!",
+      "tr": "Defol, pis düşman!"
+    },
+    {
+      "id": "Ailith_Wild_FortNearSuccess_20",
+      "topic": "Ailith_Wild_Fort Near Success_20",
+      "en": "Be gone, foul enemy!",
+      "tr": "Defol, pis düşman!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_Random",
+      "topic": "Ailith_Wild_Fort Explode Success_Random",
+      "en": "For the Dreamer!",
+      "tr": "Dreamer için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_2",
+      "topic": "Ailith_Wild_Fort Explode Success_2",
+      "en": "For the Dreamer!",
+      "tr": "Dreamer için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_3",
+      "topic": "Ailith_Wild_Fort Explode Success_3",
+      "en": "For the Dreamer!",
+      "tr": "Dreamer için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_4",
+      "topic": "Ailith_Wild_Fort Explode Success_4",
+      "en": "For Wraeclast!",
+      "tr": "Wraeclast için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_5",
+      "topic": "Ailith_Wild_Fort Explode Success_5",
+      "en": "For Wraeclast!",
+      "tr": "Wraeclast için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_6",
+      "topic": "Ailith_Wild_Fort Explode Success_6",
+      "en": "For Wraeclast!",
+      "tr": "Wraeclast için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_7",
+      "topic": "Ailith_Wild_Fort Explode Success_7",
+      "en": "For victory!",
+      "tr": "Zafer için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_8",
+      "topic": "Ailith_Wild_Fort Explode Success_8",
+      "en": "For victory!",
+      "tr": "Zafer için!"
+    },
+    {
+      "id": "Ailith_Wild_FortExplodeSuccess_9",
+      "topic": "Ailith_Wild_Fort Explode Success_9",
+      "en": "For victory!",
+      "tr": "Zafer için!"
+    },
+    {
+      "id": "Ailith_Wild_MonasteryAfterFirstExplosion",
+      "topic": "Ailith_Wild_Monastery After First Explosion",
+      "en": "You made it. It is good to see you.",
+      "tr": "Başardın. Seni görmek güzel."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_Random",
+      "topic": "Ailith_Wild_Approach Monastery_Random",
+      "en": "I greet you once again.",
+      "tr": "Seni bir kez daha selamlıyorum."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_2",
+      "topic": "Ailith_Wild_Approach Monastery_2",
+      "en": "I greet you once again.",
+      "tr": "Seni bir kez daha selamlıyorum."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_3",
+      "topic": "Ailith_Wild_Approach Monastery_3",
+      "en": "I greet you once again.",
+      "tr": "Seni bir kez daha selamlıyorum."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_4",
+      "topic": "Ailith_Wild_Approach Monastery_4",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_5",
+      "topic": "Ailith_Wild_Approach Monastery_5",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_6",
+      "topic": "Ailith_Wild_Approach Monastery_6",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_7",
+      "topic": "Ailith_Wild_Approach Monastery_7",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_8",
+      "topic": "Ailith_Wild_Approach Monastery_8",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_9",
+      "topic": "Ailith_Wild_Approach Monastery_9",
+      "en": "Welcome back.",
+      "tr": "Tekrar hoş geldin."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_10",
+      "topic": "Ailith_Wild_Approach Monastery_10",
+      "en": "I welcome you.",
+      "tr": "Seni karşılıyorum."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_11",
+      "topic": "Ailith_Wild_Approach Monastery_11",
+      "en": "I welcome you.",
+      "tr": "Seni karşılıyorum."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_12",
+      "topic": "Ailith_Wild_Approach Monastery_12",
+      "en": "I welcome you.",
+      "tr": "Seni karşılıyorum."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_13",
+      "topic": "Ailith_Wild_Approach Monastery_13",
+      "en": "The Dreamer welcomes you.",
+      "tr": "Dreamer seni karşılıyor."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_14",
+      "topic": "Ailith_Wild_Approach Monastery_14",
+      "en": "The Dreamer welcomes you.",
+      "tr": "Dreamer seni karşılıyor."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_15",
+      "topic": "Ailith_Wild_Approach Monastery_15",
+      "en": "The Dreamer welcomes you.",
+      "tr": "Dreamer seni karşılıyor."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_16",
+      "topic": "Ailith_Wild_Approach Monastery_16",
+      "en": "Enter.",
+      "tr": "Gir."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_17",
+      "topic": "Ailith_Wild_Approach Monastery_17",
+      "en": "Enter.",
+      "tr": "Gir."
+    },
+    {
+      "id": "Ailith_Wild_ApproachMonastery_18",
+      "topic": "Ailith_Wild_Approach Monastery_18",
+      "en": "Enter.",
+      "tr": "Gir."
+    },
+    {
+      "id": "Ailith_Wild_OpenTreeFirstTime",
+      "topic": "Ailith_Wild_Open Tree First Time",
+      "en": "Now... give to her your wombgift. It is how we supplicate ourselves.",
+      "tr": "Şimdi... ona wombgift'ini ver. Kendimizi böyle adıyoruz."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_Random",
+      "topic": "Ailith_Wild_Fertilise Tree_Random",
+      "en": "Yes, just like that...",
+      "tr": "Evet, tam öyle..."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_2",
+      "topic": "Ailith_Wild_Fertilise Tree_2",
+      "en": "Yes, just like that...",
+      "tr": "Evet, tam öyle..."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_3",
+      "topic": "Ailith_Wild_Fertilise Tree_3",
+      "en": "The Genesis Tree accepts your offering.",
+      "tr": "Genesis Tree sunuyu kabul ediyor."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_4",
+      "topic": "Ailith_Wild_Fertilise Tree_4",
+      "en": "The Genesis Tree accepts your offering.",
+      "tr": "Genesis Tree sunuyu kabul ediyor."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_5",
+      "topic": "Ailith_Wild_Fertilise Tree_5",
+      "en": "The Genesis Tree accepts your offering.",
+      "tr": "Genesis Tree sunuyu kabul ediyor."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_6",
+      "topic": "Ailith_Wild_Fertilise Tree_6",
+      "en": "She is pleased.",
+      "tr": "Memnun."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_7",
+      "topic": "Ailith_Wild_Fertilise Tree_7",
+      "en": "She is pleased.",
+      "tr": "Memnun."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_8",
+      "topic": "Ailith_Wild_Fertilise Tree_8",
+      "en": "She is pleased.",
+      "tr": "Memnun."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_9",
+      "topic": "Ailith_Wild_Fertilise Tree_9",
+      "en": "She will soon bear fruit.",
+      "tr": "Yakında meyve verecek."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_10",
+      "topic": "Ailith_Wild_Fertilise Tree_10",
+      "en": "She will soon bear fruit.",
+      "tr": "Yakında meyve verecek."
+    },
+    {
+      "id": "Ailith_Wild_FertiliseTree_11",
+      "topic": "Ailith_Wild_Fertilise Tree_11",
+      "en": "She will soon bear fruit.",
+      "tr": "Yakında meyve verecek."
+    },
+    {
+      "id": "Ailith_Wild_DoorOpeningOne",
+      "topic": "Ailith_Wild_Door Opening One",
+      "en": "What was that?!",
+      "tr": "O da neydi?!"
+    },
+    {
+      "id": "Ailith_Wild_DoorOpeningTwo",
+      "topic": "Ailith_Wild_Door Opening Two",
+      "en": "What's happening?",
+      "tr": "Ne oluyor?"
+    },
+    {
+      "id": "Ailith_Wild_DoorOpened",
+      "topic": "Ailith_Wild_Door Opened",
+      "en": "Did that door just open? It's been stuck closed for as long as I can remember.",
+      "tr": "O kapı az önce mi açıldı? Hatırladığım sürece hep kapalıydı."
+    },
+    {
+      "id": "Ailith_Wild_AtHiveBaseFirstTime",
+      "topic": "Ailith_Wild_At Hive Base First Time",
+      "en": "It's worse than I feared.",
+      "tr": "Korktuğumdan da kötü."
+    },
+    {
+      "id": "Ailith_Wild_HivePortalIn_Random",
+      "topic": "Ailith_Wild_Hive Portal In_Random",
+      "en": "Let's get it done! Cover me!",
+      "tr": "Halledelim şunu! Beni koru!"
+    },
+    {
+      "id": "Ailith_Wild_HivePortalIn_2",
+      "topic": "Ailith_Wild_Hive Portal In_2",
+      "en": "Let's get it done! Cover me!",
+      "tr": "Halledelim şunu! Beni koru!"
+    },
+    {
+      "id": "Ailith_Wild_HivePortalIn_3",
+      "topic": "Ailith_Wild_Hive Portal In_3",
+      "en": "Let's get it done! Cover me!",
+      "tr": "Halledelim şunu! Beni koru!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_Random",
+      "topic": "Ailith_Wild_Hive Being Hit_Random",
+      "en": "No! Not here, not now!",
+      "tr": "Hayır! Burada değil, şimdi değil!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_2",
+      "topic": "Ailith_Wild_Hive Being Hit_2",
+      "en": "No! Not here, not now!",
+      "tr": "Hayır! Burada değil, şimdi değil!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_3",
+      "topic": "Ailith_Wild_Hive Being Hit_3",
+      "en": "No! Not here, not now!",
+      "tr": "Hayır! Burada değil, şimdi değil!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_4",
+      "topic": "Ailith_Wild_Hive Being Hit_4",
+      "en": "I refuse to die!",
+      "tr": "Ölmeyi reddediyorum!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_5",
+      "topic": "Ailith_Wild_Hive Being Hit_5",
+      "en": "I refuse to die!",
+      "tr": "Ölmeyi reddediyorum!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_6",
+      "topic": "Ailith_Wild_Hive Being Hit_6",
+      "en": "I refuse to die!",
+      "tr": "Ölmeyi reddediyorum!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_7",
+      "topic": "Ailith_Wild_Hive Being Hit_7",
+      "en": "Get them off of me!",
+      "tr": "Çekin şunları üzerimden!"
+    },
+    {
+      "id": "Ailith_Wild_HiveBeingHit_8",
+      "topic": "Ailith_Wild_Hive Being Hit_8",
+      "en": "Get them off of me!",
+      "tr": "Çekin şunları üzerimden!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_Random",
+      "topic": "Ailith_Wild_Hive Near Success_Random",
+      "en": "I'll take you all down with me!",
+      "tr": "Hepinizi birlikte götüreceğim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_2",
+      "topic": "Ailith_Wild_Hive Near Success_2",
+      "en": "I'll take you all down with me!",
+      "tr": "Hepinizi birlikte götüreceğim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_3",
+      "topic": "Ailith_Wild_Hive Near Success_3",
+      "en": "I'll take you all down with me!",
+      "tr": "Hepinizi birlikte götüreceğim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_4",
+      "topic": "Ailith_Wild_Hive Near Success_4",
+      "en": "I won't fail!",
+      "tr": "Başarısız olmayacağım!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_5",
+      "topic": "Ailith_Wild_Hive Near Success_5",
+      "en": "I won't fail!",
+      "tr": "Başarısız olmayacağım!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_6",
+      "topic": "Ailith_Wild_Hive Near Success_6",
+      "en": "I won't fail!",
+      "tr": "Başarısız olmayacağım!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_7",
+      "topic": "Ailith_Wild_Hive Near Success_7",
+      "en": "I almost have it!",
+      "tr": "Neredeyse hallettim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_8",
+      "topic": "Ailith_Wild_Hive Near Success_8",
+      "en": "I almost have it!",
+      "tr": "Neredeyse hallettim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveNearSuccess_9",
+      "topic": "Ailith_Wild_Hive Near Success_9",
+      "en": "I almost have it!",
+      "tr": "Neredeyse hallettim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_Random",
+      "topic": "Ailith_Wild_Hive Success_Random",
+      "en": "It's done! Get out of here!",
+      "tr": "Bitti! Çık buradan!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_2",
+      "topic": "Ailith_Wild_Hive Success_2",
+      "en": "It's done! Get out of here!",
+      "tr": "Bitti! Çık buradan!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_3",
+      "topic": "Ailith_Wild_Hive Success_3",
+      "en": "It's done! Get out of here!",
+      "tr": "Bitti! Çık buradan!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_4",
+      "topic": "Ailith_Wild_Hive Success_4",
+      "en": "I'll have to stay behind. You must escape!",
+      "tr": "Geride kalmalıyım. Sen kaçmalısın!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_5",
+      "topic": "Ailith_Wild_Hive Success_5",
+      "en": "I'll have to stay behind. You must escape!",
+      "tr": "Geride kalmalıyım. Sen kaçmalısın!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_6",
+      "topic": "Ailith_Wild_Hive Success_6",
+      "en": "I'll have to stay behind. You must escape!",
+      "tr": "Geride kalmalıyım. Sen kaçmalısın!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_7",
+      "topic": "Ailith_Wild_Hive Success_7",
+      "en": "Go! I'll handle it from here!",
+      "tr": "Git! Buradan ben hallederim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_8",
+      "topic": "Ailith_Wild_Hive Success_8",
+      "en": "Go! I'll handle it from here!",
+      "tr": "Git! Buradan ben hallederim!"
+    },
+    {
+      "id": "Ailith_Wild_HiveSuccess_9",
+      "topic": "Ailith_Wild_Hive Success_9",
+      "en": "Go! I'll handle it from here!",
+      "tr": "Git! Buradan ben hallederim!"
+    },
+    {
+      "id": "Ailith_Wild_AfterHiveFirstTime",
+      "topic": "Ailith_Wild_After Hive First Time",
+      "en": "You did it! ",
+      "tr": "Başardın!"
+    },
+    {
+      "id": "Ailith_Wild_AfterEasterEggConvo_Random",
+      "topic": "Ailith_Wild_After Easter Egg Convo_Random",
+      "en": "Oh, hello. I didn't notice you arrive.",
+      "tr": "Ah, merhaba. Geldiğini fark etmedim."
+    },
+    {
+      "id": "Ailith_Wild_AfterEasterEggConvo_2",
+      "topic": "Ailith_Wild_After Easter Egg Convo_2",
+      "en": "Oh, hello. I didn't notice you arrive.",
+      "tr": "Ah, merhaba. Geldiğini fark etmedim."
+    },
+    {
+      "id": "Ailith_Wild_AfterEasterEggConvo_3",
+      "topic": "Ailith_Wild_After Easter Egg Convo_3",
+      "en": "That was quite the battle against the Hiveborn. Keep up the good work.",
+      "tr": "Hiveborn'a karşı epey bir savaştı. Böyle devam et."
+    },
+    {
+      "id": "Ailith_Wild_AfterEasterEggConvo_4",
+      "topic": "Ailith_Wild_After Easter Egg Convo_4",
+      "en": "Sorry, did you say something? I was... daydreaming.",
+      "tr": "Pardon, bir şey mi dedin? Ben... dalmıştım."
+    },
+    {
+      "id": "Ailith_Wild_AfterEasterEggConvo_5",
+      "topic": "Ailith_Wild_After Easter Egg Convo_5",
+      "en": "Sorry, did you say something? I was... daydreaming.",
+      "tr": "Pardon, bir şey mi dedin? Ben... dalmıştım."
+    },
+    {
+      "id": "Ailith_Wild_Idle_Random",
+      "topic": "Ailith_Wild_Idle_Random",
+      "en": "Trouble sleeping lately...",
+      "tr": "Son zamanlarda uyumakta zorlanıyorum..."
+    },
+    {
+      "id": "Ailith_Wild_Idle_2",
+      "topic": "Ailith_Wild_Idle_2",
+      "en": "Trouble sleeping lately...",
+      "tr": "Son zamanlarda uyumakta zorlanıyorum..."
+    },
+    {
+      "id": "Ailith_Wild_Idle_3",
+      "topic": "Ailith_Wild_Idle_3",
+      "en": "A fell wind blows.",
+      "tr": "Uğursuz bir rüzgâr esiyor."
+    },
+    {
+      "id": "Ailith_Wild_Idle_4",
+      "topic": "Ailith_Wild_Idle_4",
+      "en": "A fell wind blows.",
+      "tr": "Uğursuz bir rüzgâr esiyor."
+    },
+    {
+      "id": "Ailith_Wild_Idle_5",
+      "topic": "Ailith_Wild_Idle_5",
+      "en": "Who said that?",
+      "tr": "Kim söyledi bunu?"
+    },
+    {
+      "id": "Ailith_Wild_Idle_6",
+      "topic": "Ailith_Wild_Idle_6",
+      "en": "Who said that?",
+      "tr": "Kim söyledi bunu?"
+    },
+    {
+      "id": "Ailith_Wild_Idle_7",
+      "topic": "Ailith_Wild_Idle_7",
+      "en": "I must attend to my duties soon.",
+      "tr": "Yakında görevlerime bakmalıyım."
+    },
+    {
+      "id": "Ailith_Wild_Idle_8",
+      "topic": "Ailith_Wild_Idle_8",
+      "en": "I must attend to my duties soon.",
+      "tr": "Yakında görevlerime bakmalıyım."
+    },
+    {
+      "id": "Ailith_Wild_Idle_9",
+      "topic": "Ailith_Wild_Idle_9",
+      "en": "Feel free to meditate here as long as you wish.",
+      "tr": "Burada istediğin kadar meditasyon yapmaktan çekinme."
+    },
+    {
+      "id": "Ailith_Wild_Idle_10",
+      "topic": "Ailith_Wild_Idle_10",
+      "en": "Feel free to meditate here as long as you wish.",
+      "tr": "Burada istediğin kadar meditasyon yapmaktan çekinme."
+    },
+    {
+      "id": "Ailith_Wild_Idle_11",
+      "topic": "Ailith_Wild_Idle_11",
+      "en": "That's weird. I could have sworn I'd gotten a hole in my boots.",
+      "tr": "Tuhaf. Botumda delik olduğuna yemin edebilirdim."
+    },
+    {
+      "id": "Ailith_Wild_Idle_12",
+      "topic": "Ailith_Wild_Idle_12",
+      "en": "That's weird. I could have sworn I'd gotten a hole in my boots.",
+      "tr": "Tuhaf. Botumda delik olduğuna yemin edebilirdim."
+    },
+    {
+      "id": "Ailith_Wild_Idle_13",
+      "topic": "Ailith_Wild_Idle_13",
+      "en": "The Dreamer sees you. You are doing well.",
+      "tr": "Dreamer seni görüyor. İyi gidiyorsun."
+    },
+    {
+      "id": "Ailith_Wild_Idle_14",
+      "topic": "Ailith_Wild_Idle_14",
+      "en": "The Dreamer sees you. You are doing well.",
+      "tr": "Dreamer seni görüyor. İyi gidiyorsun."
+    },
+    {
+      "id": "Ailith_Wild_Idle_15",
+      "topic": "Ailith_Wild_Idle_15",
+      "en": "I can't seem to find my book of poems... it was a gift...",
+      "tr": "Şiir kitabımı bulamıyorum... bir hediyeydi..."
+    },
+    {
+      "id": "Ailith_Wild_Idle_16",
+      "topic": "Ailith_Wild_Idle_16",
+      "en": "Odd weather for this time of year...",
+      "tr": "Yılın bu zamanı için tuhaf hava..."
+    },
+    {
+      "id": "Ailith_Wild_Idle_17",
+      "topic": "Ailith_Wild_Idle_17",
+      "en": "Odd weather for this time of year...",
+      "tr": "Yılın bu zamanı için tuhaf hava..."
+    },
+    {
+      "id": "Ailith_Wild_Idle_18",
+      "topic": "Ailith_Wild_Idle_18",
+      "en": "I hope that rebellion is going well... once they win, they can help us against the Hiveborn.",
+      "tr": "Umarım o isyan iyi gidiyordur... kazandıklarında Hiveborn'a karşı bize yardım edebilirler."
+    },
+    {
+      "id": "Ailith_Wild_Idle_19",
+      "topic": "Ailith_Wild_Idle_19",
+      "en": "I hope that rebellion is going well... once they win, they can help us against the Hiveborn.",
+      "tr": "Umarım o isyan iyi gidiyordur... kazandıklarında Hiveborn'a karşı bize yardım edebilirler."
+    },
+    {
+      "id": "Ailith_Wild_Idle_20",
+      "topic": "Ailith_Wild_Idle_20",
+      "en": "The High Templar swore he'd aid us once things were dealt with in Sarn... we'll see if he keeps his promises.",
+      "tr": "Yüce Tapınakçı, Sarn'daki işler halledilince bize yardım edeceğine yemin etti... sözünü tutup tutmayacağını göreceğiz."
+    },
+    {
+      "id": "Ailith_AbilityMeteorRain_Random",
+      "topic": "Ailith_Ability Meteor Rain_Random",
+      "en": "Unleash destruction!",
+      "tr": "Yıkımı serbest bırak!"
+    },
+    {
+      "id": "Ailith_AbilityMeteorRain_2",
+      "topic": "Ailith_Ability Meteor Rain_2",
+      "en": "Unleash destruction!",
+      "tr": "Yıkımı serbest bırak!"
+    },
+    {
+      "id": "Ailith_AbilityMeteorRain_3",
+      "topic": "Ailith_Ability Meteor Rain_3",
+      "en": "Annihilation!",
+      "tr": "Yok oluş!"
+    },
+    {
+      "id": "Ailith_AbilityMeteorRain_4",
+      "topic": "Ailith_Ability Meteor Rain_4",
+      "en": "Annihilation!",
+      "tr": "Yok oluş!"
+    },
+    {
+      "id": "Ailith_AbilityMeteorRain_5",
+      "topic": "Ailith_Ability Meteor Rain_5",
+      "en": "Destroy them all!",
+      "tr": "Hepsini yok et!"
+    },
+    {
+      "id": "Ailith_AbilityMeteorRain_6",
+      "topic": "Ailith_Ability Meteor Rain_6",
+      "en": "Destroy them all!",
+      "tr": "Hepsini yok et!"
+    },
+    {
+      "id": "Ailith_AbilityFreezeHinder_Random",
+      "topic": "Ailith_Ability Freeze Hinder_Random",
+      "en": "Existence is stilled!",
+      "tr": "Varoluş dindi!"
+    },
+    {
+      "id": "Ailith_AbilityFreezeHinder_2",
+      "topic": "Ailith_Ability Freeze Hinder_2",
+      "en": "Existence is stilled!",
+      "tr": "Varoluş dindi!"
+    },
+    {
+      "id": "Ailith_AbilityFreezeHinder_3",
+      "topic": "Ailith_Ability Freeze Hinder_3",
+      "en": "Dream not!",
+      "tr": "Rüya görme!"
+    },
+    {
+      "id": "Ailith_AbilityFreezeHinder_4",
+      "topic": "Ailith_Ability Freeze Hinder_4",
+      "en": "Dream not!",
+      "tr": "Rüya görme!"
+    },
+    {
+      "id": "Ailith_AbilityFreezeHinder_5",
+      "topic": "Ailith_Ability Freeze Hinder_5",
+      "en": "Silence falls!",
+      "tr": "Sessizlik çöküyor!"
+    },
+    {
+      "id": "Ailith_AbilityFreezeHinder_6",
+      "topic": "Ailith_Ability Freeze Hinder_6",
+      "en": "Silence falls!",
+      "tr": "Sessizlik çöküyor!"
+    },
+    {
+      "id": "Ailith_AbilityDecoy_Random",
+      "topic": "Ailith_Ability Decoy_Random",
+      "en": "Easy distraction!",
+      "tr": "Kolay dikkat dağıtma!"
+    },
+    {
+      "id": "Ailith_AbilityDecoy_2",
+      "topic": "Ailith_Ability Decoy_2",
+      "en": "Easy distraction!",
+      "tr": "Kolay dikkat dağıtma!"
+    },
+    {
+      "id": "Ailith_AbilityDecoy_3",
+      "topic": "Ailith_Ability Decoy_3",
+      "en": "This'll buy us some time!",
+      "tr": "Bu bize biraz zaman kazandırır!"
+    },
+    {
+      "id": "Ailith_AbilityDecoy_4",
+      "topic": "Ailith_Ability Decoy_4",
+      "en": "This'll buy us some time!",
+      "tr": "Bu bize biraz zaman kazandırır!"
+    },
+    {
+      "id": "Ailith_AbilityDecoy_5",
+      "topic": "Ailith_Ability Decoy_5",
+      "en": "I'll shadow my essence!",
+      "tr": "Özümü gölgeleyeceğim!"
+    },
+    {
+      "id": "Ailith_AbilityDecoy_6",
+      "topic": "Ailith_Ability Decoy_6",
+      "en": "I'll shadow my essence!",
+      "tr": "Özümü gölgeleyeceğim!"
+    },
+    {
+      "id": "Ailith_AbilityHeal_Random",
+      "topic": "Ailith_Ability Heal_Random",
+      "en": "Regenerating!",
+      "tr": "Yenileniyorum!"
+    },
+    {
+      "id": "Ailith_AbilityHeal_2",
+      "topic": "Ailith_Ability Heal_2",
+      "en": "Regenerating!",
+      "tr": "Yenileniyorum!"
+    },
+    {
+      "id": "Ailith_AbilityHeal_3",
+      "topic": "Ailith_Ability Heal_3",
+      "en": "I can do this!",
+      "tr": "Bunu yapabilirim!"
+    },
+    {
+      "id": "Ailith_AbilityHeal_4",
+      "topic": "Ailith_Ability Heal_4",
+      "en": "I can do this!",
+      "tr": "Bunu yapabilirim!"
+    },
+    {
+      "id": "Ailith_AbilityHeal_5",
+      "topic": "Ailith_Ability Heal_5",
+      "en": "I won't die so easily!",
+      "tr": "Bu kadar kolay ölmeyeceğim!"
+    },
+    {
+      "id": "Ailith_AbilityHeal_6",
+      "topic": "Ailith_Ability Heal_6",
+      "en": "I won't die so easily!",
+      "tr": "Bu kadar kolay ölmeyeceğim!"
+    },
+    {
+      "id": "Ailith_AbilityProxShield_Random",
+      "topic": "Ailith_Ability Prox Shield_Random",
+      "en": "Proof against the swarm!",
+      "tr": "Sürüye karşı korunmalıyım!"
+    },
+    {
+      "id": "Ailith_AbilityProxShield_2",
+      "topic": "Ailith_Ability Prox Shield_2",
+      "en": "Proof against the swarm!",
+      "tr": "Sürüye karşı korunmalıyım!"
+    },
+    {
+      "id": "Ailith_AbilityProxShield_3",
+      "topic": "Ailith_Ability Prox Shield_3",
+      "en": "That's better!",
+      "tr": "Bu daha iyi!"
+    },
+    {
+      "id": "Ailith_AbilityProxShield_4",
+      "topic": "Ailith_Ability Prox Shield_4",
+      "en": "That's better!",
+      "tr": "Bu daha iyi!"
+    },
+    {
+      "id": "Ailith_AbilityProxShield_5",
+      "topic": "Ailith_Ability Prox Shield_5",
+      "en": "Now I can focus!",
+      "tr": "Şimdi odaklanabilirim!"
+    },
+    {
+      "id": "Ailith_AbilityProxShield_6",
+      "topic": "Ailith_Ability Prox Shield_6",
+      "en": "Now I can focus!",
+      "tr": "Şimdi odaklanabilirim!"
+    },
+    {
+      "id": "Ailith_AbilityFlameAura_Random",
+      "topic": "Ailith_Ability Flame Aura_Random",
+      "en": "Burn it all to the ground!",
+      "tr": "Hepsini yerle bir et!"
+    },
+    {
+      "id": "Ailith_AbilityFlameAura_2",
+      "topic": "Ailith_Ability Flame Aura_2",
+      "en": "Burn it all to the ground!",
+      "tr": "Hepsini yerle bir et!"
+    },
+    {
+      "id": "Ailith_AbilityFlameAura_3",
+      "topic": "Ailith_Ability Flame Aura_3",
+      "en": "Dance with the flame!",
+      "tr": "Alevle dans et!"
+    },
+    {
+      "id": "Ailith_AbilityFlameAura_4",
+      "topic": "Ailith_Ability Flame Aura_4",
+      "en": "Dance with the flame!",
+      "tr": "Alevle dans et!"
+    },
+    {
+      "id": "Ailith_AbilityFlameAura_5",
+      "topic": "Ailith_Ability Flame Aura_5",
+      "en": "Dreamer's will!",
+      "tr": "Dreamer'ın iradesi!"
+    },
+    {
+      "id": "Ailith_AbilityFlameAura_6",
+      "topic": "Ailith_Ability Flame Aura_6",
+      "en": "Dreamer's will!",
+      "tr": "Dreamer'ın iradesi!"
+    },
+    {
+      "id": "Ailith_AbilityGraspingMines_Random",
+      "topic": "Ailith_Ability Grasping Mines_Random",
+      "en": "Treacherous earth!",
+      "tr": "Hain toprak!"
+    },
+    {
+      "id": "Ailith_AbilityGraspingMines_2",
+      "topic": "Ailith_Ability Grasping Mines_2",
+      "en": "Treacherous earth!",
+      "tr": "Hain toprak!"
+    },
+    {
+      "id": "Ailith_AbilityGraspingMines_3",
+      "topic": "Ailith_Ability Grasping Mines_3",
+      "en": "The hands of death!",
+      "tr": "Ölümün elleri!"
+    },
+    {
+      "id": "Ailith_AbilityGraspingMines_4",
+      "topic": "Ailith_Ability Grasping Mines_4",
+      "en": "The hands of death!",
+      "tr": "Ölümün elleri!"
+    },
+    {
+      "id": "Ailith_AbilityGraspingMines_5",
+      "topic": "Ailith_Ability Grasping Mines_5",
+      "en": "Foolish swarm!",
+      "tr": "Budala sürü!"
+    },
+    {
+      "id": "Ailith_AbilityGraspingMines_6",
+      "topic": "Ailith_Ability Grasping Mines_6",
+      "en": "Foolish swarm!",
+      "tr": "Budala sürü!"
+    },
+    {
+      "id": "Ailith_AbilityPurpleFlameWall_Random",
+      "topic": "Ailith_Ability Purple Flame Wall_Random",
+      "en": "Begone, fiends!",
+      "tr": "Defolun, iblisler!"
+    },
+    {
+      "id": "Ailith_AbilityPurpleFlameWall_2",
+      "topic": "Ailith_Ability Purple Flame Wall_2",
+      "en": "Begone, fiends!",
+      "tr": "Defolun, iblisler!"
+    },
+    {
+      "id": "Ailith_AbilityPurpleFlameWall_3",
+      "topic": "Ailith_Ability Purple Flame Wall_3",
+      "en": "Let's see you get through this!",
+      "tr": "Bundan geçebiliyor musunuz bakalım!"
+    },
+    {
+      "id": "Ailith_AbilityPurpleFlameWall_4",
+      "topic": "Ailith_Ability Purple Flame Wall_4",
+      "en": "Let's see you get through this!",
+      "tr": "Bundan geçebiliyor musunuz bakalım!"
+    },
+    {
+      "id": "Ailith_AbilityPurpleFlameWall_5",
+      "topic": "Ailith_Ability Purple Flame Wall_5",
+      "en": "Dreamer protect me!",
+      "tr": "Dreamer beni korusun!"
+    },
+    {
+      "id": "Ailith_AbilityPurpleFlameWall_6",
+      "topic": "Ailith_Ability Purple Flame Wall_6",
+      "en": "Dreamer protect me!",
+      "tr": "Dreamer beni korusun!"
+    },
+    {
+      "id": "DeepwaterNPCWildCalloutCoast",
+      "topic": "Deepwater NPCWild Callout Coast",
+      "en": "[DNT] Come here, quickly!",
+      "tr": ""
+    }
+  ]
+}

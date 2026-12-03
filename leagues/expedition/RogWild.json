@@ -1,0 +1,240 @@
+{
+  "npc": "RogWild",
+  "league": "expedition",
+  "dialogues": [
+    {
+      "id": "RogHitsDetonatorRandom",
+      "topic": "Rog Hits Detonator Random",
+      "en": "I'll detonate them, hold on!",
+      "tr": "Ben patlatırım, bekle!"
+    },
+    {
+      "id": "RogHitsDetonator2",
+      "topic": "Rog Hits Detonator 2",
+      "en": "I'll detonate them, hold on!",
+      "tr": "Ben patlatırım, bekle!"
+    },
+    {
+      "id": "RogHitsDetonator3",
+      "topic": "Rog Hits Detonator 3",
+      "en": "I'll detonate them, hold on!",
+      "tr": "Ben patlatırım, bekle!"
+    },
+    {
+      "id": "RogOrdersHirelingHitDetonatorRandom",
+      "topic": "Rog Orders Hireling Hit Detonator Random",
+      "en": "Somebody plunge that detonator!",
+      "tr": "Biri şu patlatıcıyı bastırsın!"
+    },
+    {
+      "id": "RogOrdersHirelingHitDetonator2",
+      "topic": "Rog Orders Hireling Hit Detonator 2",
+      "en": "Somebody plunge that detonator!",
+      "tr": "Biri şu patlatıcıyı bastırsın!"
+    },
+    {
+      "id": "RogBombPlacedGenericRandom",
+      "topic": "Rog Bomb Placed Generic Random",
+      "en": "Good spot!",
+      "tr": "İyi yer!"
+    },
+    {
+      "id": "RogBombPlacedGeneric2",
+      "topic": "Rog Bomb Placed Generic 2",
+      "en": "Good spot!",
+      "tr": "İyi yer!"
+    },
+    {
+      "id": "RogBombPlacedMonstersRandom",
+      "topic": "Rog Bomb Placed Monsters Random",
+      "en": "Monsters lie in wait there...",
+      "tr": "Orada canavarlar pusuda..."
+    },
+    {
+      "id": "RogBombPlacedMonsters2",
+      "topic": "Rog Bomb Placed Monsters 2",
+      "en": "Monsters lie in wait there...",
+      "tr": "Orada canavarlar pusuda..."
+    },
+    {
+      "id": "RogBombPlacedMonsters3",
+      "topic": "Rog Bomb Placed Monsters 3",
+      "en": "I'd step back from that one.",
+      "tr": "Ben olsam ondan geri çekilirdim."
+    },
+    {
+      "id": "RogBombPlacedMonsters4",
+      "topic": "Rog Bomb Placed Monsters 4",
+      "en": "I'd step back from that one.",
+      "tr": "Ben olsam ondan geri çekilirdim."
+    },
+    {
+      "id": "RogBombPlacedMonsters5",
+      "topic": "Rog Bomb Placed Monsters 5",
+      "en": "That's gonna wake the dead.",
+      "tr": "Bu ölüleri uyandıracak."
+    },
+    {
+      "id": "RogBombPlacedMonsters6",
+      "topic": "Rog Bomb Placed Monsters 6",
+      "en": "That's gonna wake the dead.",
+      "tr": "Bu ölüleri uyandıracak."
+    },
+    {
+      "id": "RogBombPlacedRemnantRandom",
+      "topic": "Rog Bomb Placed Remnant Random",
+      "en": "I hope you know what you're doing!",
+      "tr": "Umarım ne yaptığını biliyorsundur!"
+    },
+    {
+      "id": "RogBombPlacedRemnant2",
+      "topic": "Rog Bomb Placed Remnant 2",
+      "en": "I hope you know what you're doing!",
+      "tr": "Umarım ne yaptığını biliyorsundur!"
+    },
+    {
+      "id": "RogBombPlacedRemnant3",
+      "topic": "Rog Bomb Placed Remnant 3",
+      "en": "Seems risky!",
+      "tr": "Riskli görünüyor!"
+    },
+    {
+      "id": "RogBombPlacedRemnant4",
+      "topic": "Rog Bomb Placed Remnant 4",
+      "en": "Seems risky!",
+      "tr": "Riskli görünüyor!"
+    },
+    {
+      "id": "RogBombPlacedRemnant5",
+      "topic": "Rog Bomb Placed Remnant 5",
+      "en": "You sure about that placement?",
+      "tr": "O yerleşimden emin misin?"
+    },
+    {
+      "id": "RogBombPlacedRemnant6",
+      "topic": "Rog Bomb Placed Remnant 6",
+      "en": "Are you sure about that placement?",
+      "tr": "O yerleşimden emin misin?"
+    },
+    {
+      "id": "RogBombPlacedTreasureRandom",
+      "topic": "Rog Bomb Placed Treasure Random",
+      "en": "I wonder what you'll unearth...",
+      "tr": "Ne çıkaracağını merak ediyorum..."
+    },
+    {
+      "id": "RogBombPlacedTreasure2",
+      "topic": "Rog Bomb Placed Treasure 2",
+      "en": "I wonder what you'll unearth...",
+      "tr": "Ne çıkaracağını merak ediyorum..."
+    },
+    {
+      "id": "RogBombPlacedTreasure3",
+      "topic": "Rog Bomb Placed Treasure 3",
+      "en": "Yes, go after the treasure!",
+      "tr": "Evet, hazinenin peşine düş!"
+    },
+    {
+      "id": "RogBombPlacedTreasure4",
+      "topic": "Rog Bomb Placed Treasure 4",
+      "en": "Yes, go after the treasure!",
+      "tr": "Evet, hazinenin peşine düş!"
+    },
+    {
+      "id": "RogBombPlacedTreasure5",
+      "topic": "Rog Bomb Placed Treasure 5",
+      "en": "Hope you unearth some ancient figurines!",
+      "tr": "Umarım kadim figürinler çıkarırsın!"
+    },
+    {
+      "id": "RogBombPlacedTreasure6",
+      "topic": "Rog Bomb Placed Treasure 6",
+      "en": "Hope you unearth some ancient figurines.",
+      "tr": "Umarım kadim figürinler çıkarırsın."
+    },
+    {
+      "id": "RogAllBombsPlacedRandom",
+      "topic": "Rog All Bombs Placed Random",
+      "en": "Ready?",
+      "tr": "Hazır mısın?"
+    },
+    {
+      "id": "RogAllBombsPlaced2",
+      "topic": "Rog All Bombs Placed 2",
+      "en": "Ready?",
+      "tr": "Hazır mısın?"
+    },
+    {
+      "id": "RogAllBombsPlaced3",
+      "topic": "Rog All Bombs Placed 3",
+      "en": "That's all of them.",
+      "tr": "Hepsi bu."
+    },
+    {
+      "id": "RogAllBombsPlaced4",
+      "topic": "Rog All Bombs Placed 4",
+      "en": "That's all of them.",
+      "tr": "Hepsi bu."
+    },
+    {
+      "id": "RogAllBombsPlaced5",
+      "topic": "Rog All Bombs Placed 5",
+      "en": "Detonation time?",
+      "tr": "Patlatma vakti mi?"
+    },
+    {
+      "id": "RogAllBombsPlaced6",
+      "topic": "Rog All Bombs Placed 6",
+      "en": "Detonation time?",
+      "tr": "Patlatma vakti mi?"
+    },
+    {
+      "id": "RogCombatLineRandom",
+      "topic": "Rog Combat Line Random",
+      "en": "No!",
+      "tr": "Hayır!"
+    },
+    {
+      "id": "RogCombatLine2",
+      "topic": "Rog Combat Line 2",
+      "en": "No!",
+      "tr": "Hayır!"
+    },
+    {
+      "id": "RogCombatLine3",
+      "topic": "Rog Combat Line 3",
+      "en": "Stay away!",
+      "tr": "Uzak dur!"
+    },
+    {
+      "id": "RogCombatLine4",
+      "topic": "Rog Combat Line 4",
+      "en": "Stay away!",
+      "tr": "Uzak dur!"
+    },
+    {
+      "id": "RogCombatLine5",
+      "topic": "Rog Combat Line 5",
+      "en": "Help me!",
+      "tr": "Bana yardım et!"
+    },
+    {
+      "id": "RogCombatLine6",
+      "topic": "Rog Combat Line 6",
+      "en": "Help me!",
+      "tr": "Bana yardım et!"
+    },
+    {
+      "id": "RogCombatLine9",
+      "topic": "Rog Combat Line 9",
+      "en": "Don't touch me!",
+      "tr": "Dokunma bana!"
+    },
+    {
+      "id": "RogCombatLine10",
+      "topic": "Rog Combat Line 10",
+      "en": "Don't touch me!",
+      "tr": "Dokunma bana!"
+    }
+  ]
+}

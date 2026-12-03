@@ -1,0 +1,534 @@
+{
+  "npc": "Zarokh",
+  "league": "mirage",
+  "dialogues": [
+    {
+      "id": "Zarokh_Mirage_Anomaly_Random",
+      "topic": "Zarokh_Mirage_Anomaly_Random",
+      "en": "They always were, and always shall be.",
+      "tr": "Hep öyleydiler ve hep öyle olacaklar."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_2",
+      "topic": "Zarokh_Mirage_Anomaly_2",
+      "en": "They always were, and always shall be.",
+      "tr": "Hep öyleydiler ve hep öyle olacaklar."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_3",
+      "topic": "Zarokh_Mirage_Anomaly_3",
+      "en": "They always were, and always shall be.",
+      "tr": "Hep öyleydiler ve hep öyle olacaklar."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_4",
+      "topic": "Zarokh_Mirage_Anomaly_4",
+      "en": "They always were, and always shall be.",
+      "tr": "Hep öyleydiler ve hep öyle olacaklar."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_5",
+      "topic": "Zarokh_Mirage_Anomaly_5",
+      "en": "You are fighting a vast ocean with your bare hands.",
+      "tr": "Çıplak elinle uçsuz bucaksız bir okyanusla savaşıyorsun."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_6",
+      "topic": "Zarokh_Mirage_Anomaly_6",
+      "en": "You are fighting a vast ocean with your bare hands.",
+      "tr": "Çıplak elinle uçsuz bucaksız bir okyanusla savaşıyorsun."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_7",
+      "topic": "Zarokh_Mirage_Anomaly_7",
+      "en": "You are fighting a vast ocean with your bare hands.",
+      "tr": "Çıplak elinle uçsuz bucaksız bir okyanusla savaşıyorsun."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_8",
+      "topic": "Zarokh_Mirage_Anomaly_8",
+      "en": "Yes... spread my will!",
+      "tr": "Evet... iradem yayılsın!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_9",
+      "topic": "Zarokh_Mirage_Anomaly_9",
+      "en": "Yes... spread my will!",
+      "tr": "Evet... iradem yayılsın!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_10",
+      "topic": "Zarokh_Mirage_Anomaly_10",
+      "en": "Yes... spread my will!",
+      "tr": "Evet... iradem yayılsın!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_11",
+      "topic": "Zarokh_Mirage_Anomaly_11",
+      "en": "I have all eternity to grind you down.",
+      "tr": "Seni öğütmek için bütün sonsuzluk elimde."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_12",
+      "topic": "Zarokh_Mirage_Anomaly_12",
+      "en": "I have all eternity to grind you down.",
+      "tr": "Seni öğütmek için bütün sonsuzluk elimde."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_13",
+      "topic": "Zarokh_Mirage_Anomaly_13",
+      "en": "I have all eternity to grind you down.",
+      "tr": "Seni öğütmek için bütün sonsuzluk elimde."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_14",
+      "topic": "Zarokh_Mirage_Anomaly_14",
+      "en": "I have never seen the Sun with my own eyes, but I soon will.",
+      "tr": "Güneşi hiç kendi gözümle görmedim ama yakında göreceğim."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_15",
+      "topic": "Zarokh_Mirage_Anomaly_15",
+      "en": "I have never seen the Sun with my own eyes, but I soon will.",
+      "tr": "Güneşi hiç kendi gözümle görmedim ama yakında göreceğim."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_16",
+      "topic": "Zarokh_Mirage_Anomaly_16",
+      "en": "I have never seen the Sun with my own eyes, but I soon will.",
+      "tr": "Güneşi hiç kendi gözümle görmedim ama yakında göreceğim."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_17",
+      "topic": "Zarokh_Mirage_Anomaly_17",
+      "en": "I tire of this. Destroy them!",
+      "tr": "Bundan sıkıldım. Yok edin onları!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_18",
+      "topic": "Zarokh_Mirage_Anomaly_18",
+      "en": "I tire of this. Destroy them!",
+      "tr": "Bundan sıkıldım. Yok edin onları!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_19",
+      "topic": "Zarokh_Mirage_Anomaly_19",
+      "en": "I tire of this. Destroy them!",
+      "tr": "Bundan sıkıldım. Yok edin onları!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_20",
+      "topic": "Zarokh_Mirage_Anomaly_20",
+      "en": "Leave none alive!",
+      "tr": "Kimseyi sağ bırakma!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_21",
+      "topic": "Zarokh_Mirage_Anomaly_21",
+      "en": "Leave none alive!",
+      "tr": "Kimseyi sağ bırakma!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_22",
+      "topic": "Zarokh_Mirage_Anomaly_22",
+      "en": "Leave none alive!",
+      "tr": "Kimseyi sağ bırakma!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_23",
+      "topic": "Zarokh_Mirage_Anomaly_23",
+      "en": "Leave none alive!",
+      "tr": "Kimseyi sağ bırakma!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_24",
+      "topic": "Zarokh_Mirage_Anomaly_24",
+      "en": "Time is but a window through which I shall escape.",
+      "tr": "Zaman, kaçacağım bir pencereden ibaret."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_25",
+      "topic": "Zarokh_Mirage_Anomaly_25",
+      "en": "Time is but a window through which I shall escape.",
+      "tr": "Zaman, kaçacağım bir pencereden ibaret."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_26",
+      "topic": "Zarokh_Mirage_Anomaly_26",
+      "en": "Time is but a window through which I shall escape.",
+      "tr": "Zaman, kaçacağım bir pencereden ibaret."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_27",
+      "topic": "Zarokh_Mirage_Anomaly_27",
+      "en": "Death is but a door. Enter it, and see.",
+      "tr": "Ölüm sadece bir kapı. Gir ve gör."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_28",
+      "topic": "Zarokh_Mirage_Anomaly_28",
+      "en": "Death is but a door. Enter it, and see.",
+      "tr": "Ölüm sadece bir kapı. Gir ve gör."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_29",
+      "topic": "Zarokh_Mirage_Anomaly_29",
+      "en": "Death is but a door. Enter it, and see.",
+      "tr": "Ölüm sadece bir kapı. Gir ve gör."
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_30",
+      "topic": "Zarokh_Mirage_Anomaly_30",
+      "en": "Protect the Mirage!",
+      "tr": "Mirage'ı koruyun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_31",
+      "topic": "Zarokh_Mirage_Anomaly_31",
+      "en": "Protect the Mirage!",
+      "tr": "Mirage'ı koruyun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_32",
+      "topic": "Zarokh_Mirage_Anomaly_32",
+      "en": "Protect the Mirage!",
+      "tr": "Mirage'ı koruyun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_33",
+      "topic": "Zarokh_Mirage_Anomaly_33",
+      "en": "Varashta interferes. Destroy her pawn!",
+      "tr": "Varashta karışıyor. Piyonunu yok edin!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_34",
+      "topic": "Zarokh_Mirage_Anomaly_34",
+      "en": "Varashta interferes. Destroy her pawn!",
+      "tr": "Varashta karışıyor. Piyonunu yok edin!"
+    },
+    {
+      "id": "Zarokh_Mirage_Anomaly_35",
+      "topic": "Zarokh_Mirage_Anomaly_35",
+      "en": "Varashta interferes. Destroy her pawn!",
+      "tr": "Varashta karışıyor. Piyonunu yok edin!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_Random",
+      "topic": "Zarokh_Mirage_Rescue_Random",
+      "en": "You fool! You have no idea what you're doing!",
+      "tr": "Budala! Ne yaptığını bilmiyorsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_2",
+      "topic": "Zarokh_Mirage_Rescue_2",
+      "en": "You fool! You have no idea what you're doing!",
+      "tr": "Budala! Ne yaptığını bilmiyorsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_3",
+      "topic": "Zarokh_Mirage_Rescue_3",
+      "en": "You fool! You have no idea what you're doing!",
+      "tr": "Budala! Ne yaptığını bilmiyorsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_4",
+      "topic": "Zarokh_Mirage_Rescue_4",
+      "en": "You are nothing but a pawn!",
+      "tr": "Sen sadece bir piyonsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_5",
+      "topic": "Zarokh_Mirage_Rescue_5",
+      "en": "You are nothing but a pawn!",
+      "tr": "Sen sadece bir piyonsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_6",
+      "topic": "Zarokh_Mirage_Rescue_6",
+      "en": "You are nothing but a pawn!",
+      "tr": "Sen sadece bir piyonsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_7",
+      "topic": "Zarokh_Mirage_Rescue_7",
+      "en": "Why do you aid this bound criminal?",
+      "tr": "Bu bağlı suçluya neden yardım ediyorsun?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_8",
+      "topic": "Zarokh_Mirage_Rescue_8",
+      "en": "Why do you aid this bound criminal?",
+      "tr": "Bu bağlı suçluya neden yardım ediyorsun?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_9",
+      "topic": "Zarokh_Mirage_Rescue_9",
+      "en": "Why do you aid this bound criminal?",
+      "tr": "Bu bağlı suçluya neden yardım ediyorsun?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_10",
+      "topic": "Zarokh_Mirage_Rescue_10",
+      "en": "You are accomplishing nothing!",
+      "tr": "Hiçbir şey başaramıyorsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_11",
+      "topic": "Zarokh_Mirage_Rescue_11",
+      "en": "You are accomplishing nothing!",
+      "tr": "Hiçbir şey başaramıyorsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_12",
+      "topic": "Zarokh_Mirage_Rescue_12",
+      "en": "You are accomplishing nothing!",
+      "tr": "Hiçbir şey başaramıyorsun!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_13",
+      "topic": "Zarokh_Mirage_Rescue_13",
+      "en": "Must you constantly interfere?",
+      "tr": "Sürekli karışmak zorunda mısın?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_14",
+      "topic": "Zarokh_Mirage_Rescue_14",
+      "en": "Must you constantly interfere?",
+      "tr": "Sürekli karışmak zorunda mısın?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_15",
+      "topic": "Zarokh_Mirage_Rescue_15",
+      "en": "Must you constantly interfere?",
+      "tr": "Sürekli karışmak zorunda mısın?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_16",
+      "topic": "Zarokh_Mirage_Rescue_16",
+      "en": "All I have to do is wait, and eventually, you will die. I will not.",
+      "tr": "Tek yapmam gereken beklemek ve sonunda öleceksin. Ben ölmeyeceğim."
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_17",
+      "topic": "Zarokh_Mirage_Rescue_17",
+      "en": "All I have to do is wait, and eventually, you will die. I will not.",
+      "tr": "Tek yapmam gereken beklemek ve sonunda öleceksin. Ben ölmeyeceğim."
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_18",
+      "topic": "Zarokh_Mirage_Rescue_18",
+      "en": "All I have to do is wait, and eventually, you will die. I will not.",
+      "tr": "Tek yapmam gereken beklemek ve sonunda öleceksin. Ben ölmeyeceğim."
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_19",
+      "topic": "Zarokh_Mirage_Rescue_19",
+      "en": "All I have to do is wait, and eventually, you will die. I will not.",
+      "tr": "Tek yapmam gereken beklemek ve sonunda öleceksin. Ben ölmeyeceğim."
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_20",
+      "topic": "Zarokh_Mirage_Rescue_20",
+      "en": "You still believe Varashta's lies?",
+      "tr": "Hâlâ Varashta'nın yalanlarına mı inanıyorsun?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_21",
+      "topic": "Zarokh_Mirage_Rescue_21",
+      "en": "You still believe Varashta's lies?",
+      "tr": "Hâlâ Varashta'nın yalanlarına mı inanıyorsun?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_22",
+      "topic": "Zarokh_Mirage_Rescue_22",
+      "en": "You still believe Varashta's lies?",
+      "tr": "Hâlâ Varashta'nın yalanlarına mı inanıyorsun?"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_23",
+      "topic": "Zarokh_Mirage_Rescue_23",
+      "en": "The hour is later than you think, mortal.",
+      "tr": "Saat sandığından geç, ölümlü."
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_24",
+      "topic": "Zarokh_Mirage_Rescue_24",
+      "en": "The hour is later than you think, mortal.",
+      "tr": "Saat sandığından geç, ölümlü."
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_25",
+      "topic": "Zarokh_Mirage_Rescue_25",
+      "en": "The hour is later than you think, mortal.",
+      "tr": "Saat sandığından geç, ölümlü."
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_26",
+      "topic": "Zarokh_Mirage_Rescue_26",
+      "en": "These pathetic <i>{djinn} do not deserve to be rescued!",
+      "tr": "Bu zavallı <i>{djinn}'ler kurtarılmayı hak etmiyor!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_27",
+      "topic": "Zarokh_Mirage_Rescue_27",
+      "en": "These pathetic <i>{djinn} do not deserve to be rescued!",
+      "tr": "Bu zavallı <i>{djinn}'ler kurtarılmayı hak etmiyor!"
+    },
+    {
+      "id": "Zarokh_Mirage_Rescue_28",
+      "topic": "Zarokh_Mirage_Rescue_28",
+      "en": "These pathetic <i>{djinn} do not deserve to be rescued!",
+      "tr": "Bu zavallı <i>{djinn}'ler kurtarılmayı hak etmiyor!"
+    },
+    {
+      "id": "Zarokh_Mirage_Emerge_SareshOne_Random",
+      "topic": "Zarokh_Mirage_Emerge_Saresh One_Random",
+      "en": "Do not let Varashta's pawn interfere!",
+      "tr": "Varashta'nın piyonunun karışmasına izin vermeyin!"
+    },
+    {
+      "id": "Zarokh_Mirage_Emerge_SareshOne_2",
+      "topic": "Zarokh_Mirage_Emerge_Saresh One_2",
+      "en": "Do not let Varashta's pawn interfere!",
+      "tr": "Varashta'nın piyonunun karışmasına izin vermeyin!"
+    },
+    {
+      "id": "Zarokh_Mirage_Emerge_SareshOne_3",
+      "topic": "Zarokh_Mirage_Emerge_Saresh One_3",
+      "en": "Do not let Varashta's pawn interfere!",
+      "tr": "Varashta'nın piyonunun karışmasına izin vermeyin!"
+    },
+    {
+      "id": "Zarokh_Mirage_Emerge_SareshTwo_Random",
+      "topic": "Zarokh_Mirage_Emerge_Saresh Two_Random",
+      "en": "Put an end to this.",
+      "tr": "Şuna son verin."
+    },
+    {
+      "id": "Zarokh_Mirage_Emerge_SareshTwo_2",
+      "topic": "Zarokh_Mirage_Emerge_Saresh Two_2",
+      "en": "Put an end to this.",
+      "tr": "Şuna son verin."
+    },
+    {
+      "id": "Zarokh_Mirage_Emerge_SareshTwo_3",
+      "topic": "Zarokh_Mirage_Emerge_Saresh Two_3",
+      "en": "Put an end to this.",
+      "tr": "Şuna son verin."
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_Random",
+      "topic": "Zarokh_Mirage_Saresh Skills_Random",
+      "en": "Be my Herald!  ",
+      "tr": "Herald'im ol!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_2",
+      "topic": "Zarokh_Mirage_Saresh Skills_2",
+      "en": "Be my Herald!  ",
+      "tr": "Herald'im ol!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_3",
+      "topic": "Zarokh_Mirage_Saresh Skills_3",
+      "en": "Be my Herald!  ",
+      "tr": "Herald'im ol!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_4",
+      "topic": "Zarokh_Mirage_Saresh Skills_4",
+      "en": "Annihilate them! ",
+      "tr": "Yok edin onları!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_5",
+      "topic": "Zarokh_Mirage_Saresh Skills_5",
+      "en": "Annihilate them! ",
+      "tr": "Yok edin onları!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_6",
+      "topic": "Zarokh_Mirage_Saresh Skills_6",
+      "en": "Annihilate them! ",
+      "tr": "Yok edin onları!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_7",
+      "topic": "Zarokh_Mirage_Saresh Skills_7",
+      "en": "Crush the enemy! ",
+      "tr": "Düşmanı ezin!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_8",
+      "topic": "Zarokh_Mirage_Saresh Skills_8",
+      "en": "Crush the enemy! ",
+      "tr": "Düşmanı ezin!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_9",
+      "topic": "Zarokh_Mirage_Saresh Skills_9",
+      "en": "Crush the enemy! ",
+      "tr": "Düşmanı ezin!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_10",
+      "topic": "Zarokh_Mirage_Saresh Skills_10",
+      "en": "Sever their soul!",
+      "tr": "Ruhlarını koparın!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_11",
+      "topic": "Zarokh_Mirage_Saresh Skills_11",
+      "en": "Sever their soul!",
+      "tr": "Ruhlarını koparın!"
+    },
+    {
+      "id": "Zarokh_Mirage_SareshSkills_12",
+      "topic": "Zarokh_Mirage_Saresh Skills_12",
+      "en": "Sever their soul!",
+      "tr": "Ruhlarını koparın!"
+    },
+    {
+      "id": "ZarokhBoss_Godvoice_Sekhema_Random",
+      "topic": "Zarokh Boss_Godvoice_Sekhema_Random",
+      "en": "Be Indomitable, like Deshret.",
+      "tr": "Deshret gibi Boyun Eğmez ol."
+    },
+    {
+      "id": "ZarokhBoss_Godvoice_Sekhema_2",
+      "topic": "Zarokh Boss_Godvoice_Sekhema_2",
+      "en": "Be Fearless, like Aukuna.",
+      "tr": "Aukuna gibi Korkusuz ol."
+    },
+    {
+      "id": "ZarokhBoss_Godvoice_Sekhema_3",
+      "topic": "Zarokh Boss_Godvoice_Sekhema_3",
+      "en": "Be Ambitious, like Asala.",
+      "tr": "Asala gibi Hırslı ol."
+    },
+    {
+      "id": "ZarokhBoss_Godvoice_Sekhema_4",
+      "topic": "Zarokh Boss_Godvoice_Sekhema_4",
+      "en": "Be Wise, like Oyun.",
+      "tr": "Oyun gibi Bilge ol."
+    },
+    {
+      "id": "ZarokhBoss_Godvoice_Sekhema_5",
+      "topic": "Zarokh Boss_Godvoice_Sekhema_5",
+      "en": "Be Radiant, like Solerai.",
+      "tr": "Solerai gibi Parlak ol."
+    },
+    {
+      "id": "ZarokhBoss_Godvoice_Sekhema_6",
+      "topic": "Zarokh Boss_Godvoice_Sekhema_6",
+      "en": "Be Enlightened, like Lundara.",
+      "tr": "Lundara gibi Aydınlanmış ol."
+    },
+    {
+      "id": "ZarokhBoss_Godvoice_Sekhema_7",
+      "topic": "Zarokh Boss_Godvoice_Sekhema_7",
+      "en": "Be Resolute, like Varashta.",
+      "tr": "Varashta gibi Kararlı ol."
+    }
+  ]
+}

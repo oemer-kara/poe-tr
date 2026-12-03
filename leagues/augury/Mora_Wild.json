@@ -1,0 +1,534 @@
+{
+  "npc": "Mora_Wild",
+  "league": "augury",
+  "dialogues": [
+    {
+      "id": "Mora_01_01_Wild",
+      "topic": "Mora_01_01_Wild",
+      "en": "Slay the covenites...",
+      "tr": "Coven üyelerini öldür..."
+    },
+    {
+      "id": "Mora_01_02_Wild",
+      "topic": "Mora_01_02_Wild",
+      "en": "Come, exile... while we've time.",
+      "tr": "Gel, sürgün... vaktimiz varken."
+    },
+    {
+      "id": "Mora_01_04_Wild",
+      "topic": "Mora_01_04_Wild",
+      "en": "The rite protects you from the covenites' tongues. Now seek them out! Quickly!",
+      "tr": "Ayin seni coven üyelerinin dillerinden koruyor. Şimdi onları ara! Çabuk!"
+    },
+    {
+      "id": "Mora_FirstCauldron_Approach_Wild",
+      "topic": "Mora_First Cauldron_Approach_Wild",
+      "en": "There! They gather! Slaughter them!",
+      "tr": "Orada! Toplanıyorlar! Kesin hepsini!"
+    },
+    {
+      "id": "Mora_Wild_FirstCauldron_Callouts_1_Random",
+      "topic": "Mora_Wild_First Cauldron_Callouts_1_Random",
+      "en": "Yes! All of them!",
+      "tr": "Evet! Hepsini!"
+    },
+    {
+      "id": "Mora_Wild_FirstCauldron_Callouts_1_2",
+      "topic": "Mora_Wild_First Cauldron_Callouts_1_2",
+      "en": "Yes! All of them!",
+      "tr": "Evet! Hepsini!"
+    },
+    {
+      "id": "Mora_Wild_FirstCauldron_Callouts_2_Random",
+      "topic": "Mora_Wild_First Cauldron_Callouts_2_Random",
+      "en": "Leave none alive!",
+      "tr": "Kimseyi sağ bırakma!"
+    },
+    {
+      "id": "Mora_Wild_FirstCauldron_Callouts_2_2",
+      "topic": "Mora_Wild_First Cauldron_Callouts_2_2",
+      "en": "Leave none alive!",
+      "tr": "Kimseyi sağ bırakma!"
+    },
+    {
+      "id": "Mora_Wild_FirstCauldron_Callouts_3_Random",
+      "topic": "Mora_Wild_First Cauldron_Callouts_3_Random",
+      "en": "They must be quelled!",
+      "tr": "Bastırılmaları gerek!"
+    },
+    {
+      "id": "Mora_Wild_FirstCauldron_Callouts_3_2",
+      "topic": "Mora_Wild_First Cauldron_Callouts_3_2",
+      "en": "They must be quelled!",
+      "tr": "Bastırılmaları gerek!"
+    },
+    {
+      "id": "Mora_Wild_FirstCauldron_Defeated",
+      "topic": "Mora_Wild_First Cauldron_Defeated",
+      "en": "You are formidable... Well done.",
+      "tr": "Ürkütücüsün... Aferin."
+    },
+    {
+      "id": "Mora_FirstCauldron_Interact_Two",
+      "topic": "Mora_First Cauldron_Interact_Two",
+      "en": "Make your choice...",
+      "tr": "Seçimini yap..."
+    },
+    {
+      "id": "Mora_FirstCauldron_Interact_Three",
+      "topic": "Mora_First Cauldron_Interact_Three",
+      "en": "Umbra heeds your call...",
+      "tr": "Umbra çağrını duyuyor..."
+    },
+    {
+      "id": "Mora_FirstCauldron_Interact_Four",
+      "topic": "Mora_First Cauldron_Interact_Four",
+      "en": "There are further covenites near. You must go on.",
+      "tr": "Yakında daha fazla coven üyesi var. Devam etmelisin."
+    },
+    {
+      "id": "Mora_KillingBoss_1_Wild",
+      "topic": "Mora_Killing Boss_1_Wild",
+      "en": "The covenites weaken! Yes!",
+      "tr": "Coven üyeleri zayıflıyor! Evet!"
+    },
+    {
+      "id": "Mora_KillingBoss_2_Wild",
+      "topic": "Mora_Killing Boss_2_Wild",
+      "en": "This is your path to power. Through your likeness, we shall imbue you with Umbra's potential.",
+      "tr": "Güce giden yolun bu. Suretin aracılığıyla seni Umbra'nın potansiyeliyle dolduracağız."
+    },
+    {
+      "id": "Mora_KillingBoss_3_Wild",
+      "topic": "Mora_Killing Boss_3_Wild",
+      "en": "Our pact... has only just begun.",
+      "tr": "Anlaşmamız... daha yeni başladı."
+    },
+    {
+      "id": "Mora_KillingBoss_4_Wild",
+      "topic": "Mora_Killing Boss_4_Wild",
+      "en": "Return to your safe haven. There, the true journey begins.",
+      "tr": "Sığınağına dön. Gerçek yolculuk orada başlıyor."
+    },
+    {
+      "id": "Mora_Wild_UsingWickerman_One",
+      "topic": "Mora_Wild_Using Wickerman_One",
+      "en": "Hark, exile. Here stands your promise of power.",
+      "tr": "Dinle, sürgün. Güç vaadin burada duruyor."
+    },
+    {
+      "id": "Mora_Wild_UsingWickerman_Two",
+      "topic": "Mora_Wild_Using Wickerman_Two",
+      "en": "What you see is a vessel. It brims with untapped potential... and you hold in your hand the key to unlocking it. ",
+      "tr": "Gördüğün şey bir kap. Kullanılmamış potansiyelle dolu... ve onu açacak anahtar elinde."
+    },
+    {
+      "id": "Mora_Wild_UsingWickerman_Three",
+      "topic": "Mora_Wild_Using Wickerman_Three",
+      "en": "Now... adorn it with the flesh of your enemy.",
+      "tr": "Şimdi... onu düşmanının etiyle süsle."
+    },
+    {
+      "id": "Mora_Wild_UsingWickerman_Four",
+      "topic": "Mora_Wild_Using Wickerman_Four",
+      "en": "You feel the difference, do you not? The power that flows from your fingertips...",
+      "tr": "Farkı hissediyorsun, değil mi? Parmak uçlarından akan güç..."
+    },
+    {
+      "id": "Mora_Wild_UsingWickerman_Five",
+      "topic": "Mora_Wild_Using Wickerman_Five",
+      "en": "Let that power be bulwark and blade – your means to beat back the Coven Queen.",
+      "tr": "O güç hem kalkanın hem kılıcın olsun, Coven Queen'i geri püskürtmenin yolu."
+    },
+    {
+      "id": "Mora_Wild_UsingWickerman_Six",
+      "topic": "Mora_Wild_Using Wickerman_Six",
+      "en": "Now go. Slay the covenites and claim their strength as your own.",
+      "tr": "Şimdi git. Coven üyelerini öldür ve güçlerini kendine kat."
+    },
+    {
+      "id": "Mora_Wild_ApplyFatesTutorial_One",
+      "topic": "Mora_Wild_Apply Fates Tutorial_One",
+      "en": "Quickly, exile! Umbra holds your enemy in thrall... though not for long...",
+      "tr": "Çabuk, sürgün! Umbra düşmanını esir tutuyor... ama uzun sürmez..."
+    },
+    {
+      "id": "Mora_Wild_ApplyFatesTutorial_Two",
+      "topic": "Mora_Wild_Apply Fates Tutorial_Two",
+      "en": "The prophecy... now comes to pass.",
+      "tr": "Kehanet... şimdi gerçekleşiyor."
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_Short_Random",
+      "topic": "Mora_Wild_Engage Wickerlight_Short_Random",
+      "en": "Loathsome Wickerlight!",
+      "tr": "İğrenç Wickerlight!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_Short_2",
+      "topic": "Mora_Wild_Engage Wickerlight_Short_2",
+      "en": "Loathsome Wickerlight!",
+      "tr": "İğrenç Wickerlight!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_Short_3",
+      "topic": "Mora_Wild_Engage Wickerlight_Short_3",
+      "en": "Loathsome Wickerlight!",
+      "tr": "İğrenç Wickerlight!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_Short_4",
+      "topic": "Mora_Wild_Engage Wickerlight_Short_4",
+      "en": "Yes! Slay the Wickerlight!",
+      "tr": "Evet! Wickerlight'ı öldür!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_Short_5",
+      "topic": "Mora_Wild_Engage Wickerlight_Short_5",
+      "en": "Yes! Slay the Wickerlight!",
+      "tr": "Evet! Wickerlight'ı öldür!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_Short_6",
+      "topic": "Mora_Wild_Engage Wickerlight_Short_6",
+      "en": "Yes! Slay the Wickerlight!",
+      "tr": "Evet! Wickerlight'ı öldür!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_Short_Random",
+      "topic": "Mora_Wild_Engage Darktongue_Short_Random",
+      "en": "Vile Darktongue!",
+      "tr": "Alçak Darktongue!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_Short_2",
+      "topic": "Mora_Wild_Engage Darktongue_Short_2",
+      "en": "Vile Darktongue!",
+      "tr": "Alçak Darktongue!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_Short_3",
+      "topic": "Mora_Wild_Engage Darktongue_Short_3",
+      "en": "Vile Darktongue!",
+      "tr": "Alçak Darktongue!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_Short_4",
+      "topic": "Mora_Wild_Engage Darktongue_Short_4",
+      "en": "Noxious covenites!",
+      "tr": "Zehirli coven üyeleri!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_Short_5",
+      "topic": "Mora_Wild_Engage Darktongue_Short_5",
+      "en": "Noxious covenites!",
+      "tr": "Zehirli coven üyeleri!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_Short_6",
+      "topic": "Mora_Wild_Engage Darktongue_Short_6",
+      "en": "Noxious covenites!",
+      "tr": "Zehirli coven üyeleri!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaiden_Short_Random",
+      "topic": "Mora_Wild_Engage Dreadmaiden_Short_Random",
+      "en": "Sadistic Dreadmaidens!",
+      "tr": "Sadist Dreadmaiden'lar!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaiden_Short_2",
+      "topic": "Mora_Wild_Engage Dreadmaiden_Short_2",
+      "en": "Sadistic Dreadmaidens!",
+      "tr": "Sadist Dreadmaiden'lar!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaiden_Short_3",
+      "topic": "Mora_Wild_Engage Dreadmaiden_Short_3",
+      "en": "Sadistic Dreadmaidens!",
+      "tr": "Sadist Dreadmaiden'lar!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaiden_Short_4",
+      "topic": "Mora_Wild_Engage Dreadmaiden_Short_4",
+      "en": "The Dread Coven must die!",
+      "tr": "Dread Coven ölmeli!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaiden_Short_5",
+      "topic": "Mora_Wild_Engage Dreadmaiden_Short_5",
+      "en": "The Dread Coven must die!",
+      "tr": "Dread Coven ölmeli!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaiden_Short_6",
+      "topic": "Mora_Wild_Engage Dreadmaiden_Short_6",
+      "en": "The Dread Coven must die!",
+      "tr": "Dread Coven ölmeli!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_Random",
+      "topic": "Mora_Wild_Engage Wickerlight_Random",
+      "en": "The Wickerlight must perish!",
+      "tr": "Wickerlight yok olmalı!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_2",
+      "topic": "Mora_Wild_Engage Wickerlight_2",
+      "en": "The Wickerlight must perish!",
+      "tr": "Wickerlight yok olmalı!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_3",
+      "topic": "Mora_Wild_Engage Wickerlight_3",
+      "en": "The Wickerlight must perish!",
+      "tr": "Wickerlight yok olmalı!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_4",
+      "topic": "Mora_Wild_Engage Wickerlight_4",
+      "en": "Depraved Wickerlights! Kill them all!",
+      "tr": "Sapkın Wickerlight'lar! Hepsini öldür!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_5",
+      "topic": "Mora_Wild_Engage Wickerlight_5",
+      "en": "Depraved Wickerlights! Kill them all!",
+      "tr": "Sapkın Wickerlight'lar! Hepsini öldür!"
+    },
+    {
+      "id": "Mora_Wild_EngageWickerlight_6",
+      "topic": "Mora_Wild_Engage Wickerlight_6",
+      "en": "Depraved Wickerlights! Kill them all!",
+      "tr": "Sapkın Wickerlight'lar! Hepsini öldür!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_Random",
+      "topic": "Mora_Wild_Engage Darktongue_Random",
+      "en": "Death to the Darktongue!",
+      "tr": "Darktongue'a ölüm!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_2",
+      "topic": "Mora_Wild_Engage Darktongue_2",
+      "en": "Death to the Darktongue!",
+      "tr": "Darktongue'a ölüm!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_3",
+      "topic": "Mora_Wild_Engage Darktongue_3",
+      "en": "Death to the Darktongue!",
+      "tr": "Darktongue'a ölüm!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_4",
+      "topic": "Mora_Wild_Engage Darktongue_4",
+      "en": "Send these Darktongue to their graves!",
+      "tr": "Bu Darktongue'ları mezarlarına yolla!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_5",
+      "topic": "Mora_Wild_Engage Darktongue_5",
+      "en": "Send these Darktongue to their graves!",
+      "tr": "Bu Darktongue'ları mezarlarına yolla!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_6",
+      "topic": "Mora_Wild_Engage Darktongue_6",
+      "en": "Send these Darktongue to their graves!",
+      "tr": "Bu Darktongue'ları mezarlarına yolla!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_7",
+      "topic": "Mora_Wild_Engage Darktongue_7",
+      "en": "Vile Darktongue! Put them down! ",
+      "tr": "Alçak Darktongue'lar! Yere serin!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_8",
+      "topic": "Mora_Wild_Engage Darktongue_8",
+      "en": "Vile Darktongue! Put them down! ",
+      "tr": "Alçak Darktongue'lar! Yere serin!"
+    },
+    {
+      "id": "Mora_Wild_EngageDarktongue_9",
+      "topic": "Mora_Wild_Engage Darktongue_9",
+      "en": "Vile Darktongue! Put them down! ",
+      "tr": "Alçak Darktongue'lar! Yere serin!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_Random",
+      "topic": "Mora_Wild_Engage Dreadmaidens_Random",
+      "en": "A pox on the Dreadmaidens! ",
+      "tr": "Dreadmaiden'lara veba!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_2",
+      "topic": "Mora_Wild_Engage Dreadmaidens_2",
+      "en": "A pox on the Dreadmaidens! ",
+      "tr": "Dreadmaiden'lara veba!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_3",
+      "topic": "Mora_Wild_Engage Dreadmaidens_3",
+      "en": "A pox on the Dreadmaidens! ",
+      "tr": "Dreadmaiden'lara veba!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_4",
+      "topic": "Mora_Wild_Engage Dreadmaidens_4",
+      "en": "Visit death upon these Dreadmaidens!",
+      "tr": "Bu Dreadmaiden'lara ölümü ver!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_5",
+      "topic": "Mora_Wild_Engage Dreadmaidens_5",
+      "en": "Visit death upon these Dreadmaidens!",
+      "tr": "Bu Dreadmaiden'lara ölümü ver!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_6",
+      "topic": "Mora_Wild_Engage Dreadmaidens_6",
+      "en": "Visit death upon these Dreadmaidens!",
+      "tr": "Bu Dreadmaiden'lara ölümü ver!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_7",
+      "topic": "Mora_Wild_Engage Dreadmaidens_7",
+      "en": "The Dread Coven! Put their souls to rest!",
+      "tr": "Dread Coven! Ruhlarını dinlendirin!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_8",
+      "topic": "Mora_Wild_Engage Dreadmaidens_8",
+      "en": "The Dread Coven! Put their souls to rest!",
+      "tr": "Dread Coven! Ruhlarını dinlendirin!"
+    },
+    {
+      "id": "Mora_Wild_EngageDreadmaidens_9",
+      "topic": "Mora_Wild_Engage Dreadmaidens_9",
+      "en": "The Dread Coven! Put their souls to rest!",
+      "tr": "Dread Coven! Ruhlarını dinlendirin!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_Random",
+      "topic": "Mora_Wild_Engage General_Random",
+      "en": "Repulsive covenites!",
+      "tr": "İğrenç coven üyeleri!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_2",
+      "topic": "Mora_Wild_Engage General_2",
+      "en": "Repulsive covenites!",
+      "tr": "İğrenç coven üyeleri!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_3",
+      "topic": "Mora_Wild_Engage General_3",
+      "en": "Repulsive covenites!",
+      "tr": "İğrenç coven üyeleri!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_4",
+      "topic": "Mora_Wild_Engage General_4",
+      "en": "Give these covenites the deaths they deserve!",
+      "tr": "Bu coven üyelerine hak ettikleri ölümü ver!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_5",
+      "topic": "Mora_Wild_Engage General_5",
+      "en": "Give these covenites the deaths they deserve!",
+      "tr": "Bu coven üyelerine hak ettikleri ölümü ver!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_6",
+      "topic": "Mora_Wild_Engage General_6",
+      "en": "Give these covenites the deaths they deserve!",
+      "tr": "Bu coven üyelerine hak ettikleri ölümü ver!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_7",
+      "topic": "Mora_Wild_Engage General_7",
+      "en": "Return their rotten souls to the fens!",
+      "tr": "Çürük ruhlarını bataklıklara geri yolla!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_8",
+      "topic": "Mora_Wild_Engage General_8",
+      "en": "Return their rotten souls to the fens!",
+      "tr": "Çürük ruhlarını bataklıklara geri yolla!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_9",
+      "topic": "Mora_Wild_Engage General_9",
+      "en": "Return their rotten souls to the fens!",
+      "tr": "Çürük ruhlarını bataklıklara geri yolla!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_10",
+      "topic": "Mora_Wild_Engage General_10",
+      "en": "Send them back to their Queen!",
+      "tr": "Kraliçelerine geri yollayın!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_11",
+      "topic": "Mora_Wild_Engage General_11",
+      "en": "Send them back to their Queen!",
+      "tr": "Kraliçelerine geri yollayın!"
+    },
+    {
+      "id": "Mora_Wild_EngageGeneral_12",
+      "topic": "Mora_Wild_Engage General_12",
+      "en": "Send them back to their Queen!",
+      "tr": "Kraliçelerine geri yollayın!"
+    },
+    {
+      "id": "Mora_OnApproachingPiety",
+      "topic": "Mora_On Approaching Piety",
+      "en": "Piety... disgrace to the name of 'witchcraft'. She is no <i>{sister}, loyal only to her Eternal puppetmasters.",
+      "tr": "Piety... 'cadılık' adına leke. O bir <i>{kardeş} değil, yalnızca Eternal kukla ustalarına sadık."
+    },
+    {
+      "id": "Mora_OnApproachingDoedre",
+      "topic": "Mora_On Approaching Doedre",
+      "en": "Doedre awaits... namesake of the Darktongues, though they are no acolytes of hers. Merely pretenders.",
+      "tr": "Doedre bekliyor... adını Darktongue'lara veren, ama onlar onun müridi değil. Sadece taklitçi."
+    },
+    {
+      "id": "Mora_OnDefeatingDoedre",
+      "topic": "Mora_On Defeating Doedre",
+      "en": "Doedre dies... but the noxious brood who took her name remains.",
+      "tr": "Doedre ölüyor... ama adını alan zehirli zürriyet kalıyor."
+    },
+    {
+      "id": "Mora_OnApproachingShavronne",
+      "topic": "Mora_On Approaching Shavronne",
+      "en": "\"Shavronne of Umbra\", they call her... yet they say nothing of how she left Umbra to its fate.",
+      "tr": "\"Umbra'lı Shavronne\" diyorlar ona... ama Umbra'yı kaderine terk edişini hiç söylemiyorlar."
+    },
+    {
+      "id": "Mora_OnDefeatingShavronne",
+      "topic": "Mora_On Defeating Shavronne",
+      "en": "So ends a traitor. When Umbra fell, where was she but obediently coiled at the foot of her liege?",
+      "tr": "İşte bir hainin sonu. Umbra düştüğünde, efendisinin ayağında itaatkâr bir şekilde kıvrılmaktan başka neredeydi?"
+    },
+    {
+      "id": "ZanaUberElderIntro_MoraResponse",
+      "topic": "Zana Uber Elder Intro_Mora Response",
+      "en": "Yes, exile! <i>{Do} something!",
+      "tr": "Evet, sürgün! Bir <i>{şey} yap!"
+    },
+    {
+      "id": "ZanaElderBossWarning_MoraResponse",
+      "topic": "Zana Elder Boss Warning_Mora Response",
+      "en": "Yes! Hurry!",
+      "tr": "Evet! Acele et!"
+    },
+    {
+      "id": "ZanaUberElderMid_MoraResponse",
+      "topic": "Zana Uber Elder Mid_Mora Response",
+      "en": "Stupid girl!",
+      "tr": "Aptal kız!"
+    }
+  ]
+}

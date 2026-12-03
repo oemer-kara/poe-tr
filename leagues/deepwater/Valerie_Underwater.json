@@ -1,0 +1,498 @@
+{
+  "npc": "Valerie_Underwater",
+  "league": "deepwater",
+  "dialogues": [
+    {
+      "id": "Val_Wild_Tut_EnterUnderseaFirstOne",
+      "topic": "Val_Wild_Tut_Enter Undersea First One",
+      "en": "See that ghostly light? It's holding back the sea. Thank Vesper's bag of tricks.  Now we place the Lanterns. Won't get any treasure without 'em.  Just shout out where you want them. ",
+      "tr": "Şu hayalet ışığı görüyor musun? Denizi geri tutuyor. Vesper'ın sihir çantasına şükret. Şimdi Lantern'leri yerleştiriyoruz. Onlar olmadan hazine yok. Nereye istediğini bağır yeter."
+    },
+    {
+      "id": "Val_Wild_Tut_EnterUnderseaFirstTwo",
+      "topic": "Val_Wild_Tut_Enter Undersea First Two",
+      "en": "I can drop you more Lanterns. Just shout out where you want them!",
+      "tr": "Sana daha fazla Lantern bırakabilirim. Nereye istediğini bağır!"
+    },
+    {
+      "id": "Val_Wild_Tut_LanternPlaced",
+      "topic": "Val_Wild_Tut_Lantern Placed",
+      "en": "Look out below!",
+      "tr": "Aşağıya dikkat!"
+    },
+    {
+      "id": "Val_Wild_Tut_LanternLanded",
+      "topic": "Val_Wild_Tut_Lantern Landed",
+      "en": "See that stuff swirlin' about the Lantern? <i>{That's} Dead Man's Sulphur. <i>{That's} what we're here for.",
+      "tr": "Lantern'in etrafında dönen şeyi görüyor musun? <i>{O} Dead Man's Sulphur. <i>{Bunun} için buradayız."
+    },
+    {
+      "id": "Val_Wild_Tut_SecondLanternLanded",
+      "topic": "Val_Wild_Tut_Second Lantern Landed",
+      "en": "These Lanterns won't burn forever, so hop to it. And make sure you place them all!",
+      "tr": "Bu Lantern'ler sonsuza kadar yanmaz, o yüzden çevik ol. Hepsini yerleştirdiğinden emin ol!"
+    },
+    {
+      "id": "Val_Wild_Tut_ThirdLanternLanded",
+      "topic": "Val_Wild_Tut_Third Lantern Landed",
+      "en": "Nice work! Just a few more.",
+      "tr": "İyi iş! Birkaç tane kaldı."
+    },
+    {
+      "id": "Val_Wild_Tut_PlayerReturnsWithoutAllLanterns",
+      "topic": "Val_Wild_Tut_Player Returns Without All Lanterns",
+      "en": "What are you doin' back here? We need to place <i>{all} the Lanterns. Can't be leavin' coin on the table now!",
+      "tr": "Burada ne işin var? <i>{Bütün} Lantern'leri yerleştirmemiz lazım. Masada para bırakamayız şimdi!"
+    },
+    {
+      "id": "Val_Wild_Tut_LanternsShrinking",
+      "topic": "Val_Wild_Tut_Lanterns Shrinking",
+      "en": "Shite, we're out of time! Get your arse to the Bathysphere!",
+      "tr": "Lanet olsun, vaktimiz doldu! Kıçını Bathysphere'e taşı!"
+    },
+    {
+      "id": "Val_Wild_Tut_PlayerDrowns",
+      "topic": "Val_Wild_Tut_Player Drowns",
+      "en": "There goes another First Mate... should have recruited that big ol' bastard on the Strand instead...",
+      "tr": "Bir İkinci Kaptan daha gitti... Strand'deki o koca herifi devşirmeliydim..."
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_Random",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_Random",
+      "en": "Deep breaths!",
+      "tr": "Derin nefes!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_2",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_2",
+      "en": "Deep breaths!",
+      "tr": "Derin nefes!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_3",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_3",
+      "en": "Deep breaths!",
+      "tr": "Derin nefes!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_4",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_4",
+      "en": "Here we go.",
+      "tr": "İşte başlıyoruz."
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_5",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_5",
+      "en": "Here we go.",
+      "tr": "İşte başlıyoruz."
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_6",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_6",
+      "en": "Here we go.",
+      "tr": "İşte başlıyoruz."
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_7",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_7",
+      "en": "Can't wait to see what you find!",
+      "tr": "Ne bulacağını görmek için sabırsızlanıyorum!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_8",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_8",
+      "en": "Can't wait to see what you find!",
+      "tr": "Ne bulacağını görmek için sabırsızlanıyorum!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_9",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_9",
+      "en": "Can't wait to see what you find!",
+      "tr": "Ne bulacağını görmek için sabırsızlanıyorum!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_10",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_10",
+      "en": "We don't have long...",
+      "tr": "Uzun vaktimiz yok..."
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_11",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_11",
+      "en": "We don't have long...",
+      "tr": "Uzun vaktimiz yok..."
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorChart_12",
+      "topic": "Val_Wild_Reach Ocean Floor Chart_12",
+      "en": "We don't have long...",
+      "tr": "Uzun vaktimiz yok..."
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_Random",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_Random",
+      "en": "Hope you're ready for this!",
+      "tr": "Umarım buna hazırsın!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_2",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_2",
+      "en": "Hope you're ready for this!",
+      "tr": "Umarım buna hazırsın!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_3",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_3",
+      "en": "Hope you're ready for this!",
+      "tr": "Umarım buna hazırsın!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_4",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_4",
+      "en": "Let's do this!",
+      "tr": "Hadi yapalım!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_5",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_5",
+      "en": "Let's do this!",
+      "tr": "Hadi yapalım!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_6",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_6",
+      "en": "Let's do this!",
+      "tr": "Hadi yapalım!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_7",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_7",
+      "en": "This'll be one for the songs!",
+      "tr": "Bu şarkılara girecek!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_8",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_8",
+      "en": "This'll be one for the songs!",
+      "tr": "Bu şarkılara girecek!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_9",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_9",
+      "en": "This'll be one for the songs!",
+      "tr": "Bu şarkılara girecek!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_10",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_10",
+      "en": "Here we go - Vesper, light it up!",
+      "tr": "İşte başlıyoruz, Vesper, yak şunu!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_11",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_11",
+      "en": "Here we go - Vesper, light it up!",
+      "tr": "İşte başlıyoruz, Vesper, yak şunu!"
+    },
+    {
+      "id": "Val_Wild_ReachOceanFloorVoyage_12",
+      "topic": "Val_Wild_Reach Ocean Floor Voyage_12",
+      "en": "Here we go - Vesper, light it up!",
+      "tr": "İşte başlıyoruz, Vesper, yak şunu!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaFirst",
+      "topic": "Val_Wild_Enter Drowning Area First",
+      "en": "Come back, you addlepate! You'll die out there! ",
+      "tr": "Dön geri, kafasız! Orada ölürsün!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_Random",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_Random",
+      "en": "Come back! Quickly!",
+      "tr": "Dön! Çabuk!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_2",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_2",
+      "en": "Come back! Quickly!",
+      "tr": "Dön! Çabuk!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_3",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_3",
+      "en": "Come back! Quickly!",
+      "tr": "Dön! Çabuk!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_4",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_4",
+      "en": "Too far!",
+      "tr": "Çok uzak!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_5",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_5",
+      "en": "Too far!",
+      "tr": "Çok uzak!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_6",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_6",
+      "en": "Too far!",
+      "tr": "Çok uzak!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_7",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_7",
+      "en": "You're outside the light!",
+      "tr": "Işığın dışındasın!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_8",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_8",
+      "en": "You're outside the light!",
+      "tr": "Işığın dışındasın!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_9",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_9",
+      "en": "You're outside the light!",
+      "tr": "Işığın dışındasın!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_10",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_10",
+      "en": "No! Not there!",
+      "tr": "Hayır! Oraya değil!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_11",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_11",
+      "en": "No! Not there!",
+      "tr": "Hayır! Oraya değil!"
+    },
+    {
+      "id": "Val_Wild_EnterDrowningAreaSubsequent_12",
+      "topic": "Val_Wild_Enter Drowning Area Subsequent_12",
+      "en": "No! Not there!",
+      "tr": "Hayır! Oraya değil!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_Random",
+      "topic": "Val_Wild_Lanterns Shrinking_Random",
+      "en": "Hurry back!",
+      "tr": "Acele et, dön!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_2",
+      "topic": "Val_Wild_Lanterns Shrinking_2",
+      "en": "Hurry back!",
+      "tr": "Acele et, dön!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_3",
+      "topic": "Val_Wild_Lanterns Shrinking_3",
+      "en": "Hurry back!",
+      "tr": "Acele et, dön!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_4",
+      "topic": "Val_Wild_Lanterns Shrinking_4",
+      "en": "Time's running out!",
+      "tr": "Zaman tükeniyor!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_5",
+      "topic": "Val_Wild_Lanterns Shrinking_5",
+      "en": "Time's running out!",
+      "tr": "Zaman tükeniyor!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_6",
+      "topic": "Val_Wild_Lanterns Shrinking_6",
+      "en": "Time's running out!",
+      "tr": "Zaman tükeniyor!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_7",
+      "topic": "Val_Wild_Lanterns Shrinking_7",
+      "en": "Back to the Bathysphere!",
+      "tr": "Bathysphere'e dön!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_8",
+      "topic": "Val_Wild_Lanterns Shrinking_8",
+      "en": "Back to the Bathysphere!",
+      "tr": "Bathysphere'e dön!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_9",
+      "topic": "Val_Wild_Lanterns Shrinking_9",
+      "en": "Back to the Bathysphere!",
+      "tr": "Bathysphere'e dön!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_10",
+      "topic": "Val_Wild_Lanterns Shrinking_10",
+      "en": "Come on, get out of there!",
+      "tr": "Hadi, çık oradan!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_11",
+      "topic": "Val_Wild_Lanterns Shrinking_11",
+      "en": "Come on, get out of there!",
+      "tr": "Hadi, çık oradan!"
+    },
+    {
+      "id": "Val_Wild_LanternsShrinking_12",
+      "topic": "Val_Wild_Lanterns Shrinking_12",
+      "en": "Come on, get out of there!",
+      "tr": "Hadi, çık oradan!"
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_Random",
+      "topic": "Val_Wild_Crab Mini Boss Appear_Random",
+      "en": "We're gonna eat well tonight.",
+      "tr": "Bu akşam iyi yiyeceğiz."
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_2",
+      "topic": "Val_Wild_Crab Mini Boss Appear_2",
+      "en": "We're gonna eat well tonight.",
+      "tr": "Bu akşam iyi yiyeceğiz."
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_3",
+      "topic": "Val_Wild_Crab Mini Boss Appear_3",
+      "en": "We're gonna eat well tonight.",
+      "tr": "Bu akşam iyi yiyeceğiz."
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_4",
+      "topic": "Val_Wild_Crab Mini Boss Appear_4",
+      "en": "What the bloody hell is that?!",
+      "tr": "Bu da ne böyle?!"
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_5",
+      "topic": "Val_Wild_Crab Mini Boss Appear_5",
+      "en": "What the bloody hell is that?!",
+      "tr": "Bu da ne böyle?!"
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_6",
+      "topic": "Val_Wild_Crab Mini Boss Appear_6",
+      "en": "What the bloody hell is that?!",
+      "tr": "Bu da ne böyle?!"
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_7",
+      "topic": "Val_Wild_Crab Mini Boss Appear_7",
+      "en": "You've a crab problem, I see.",
+      "tr": "Yengeç sorunun var galiba."
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_8",
+      "topic": "Val_Wild_Crab Mini Boss Appear_8",
+      "en": "You've a crab problem, I see.",
+      "tr": "Yengeç sorunun var galiba."
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_9",
+      "topic": "Val_Wild_Crab Mini Boss Appear_9",
+      "en": "First Mate! Watch yourself!",
+      "tr": "İkinci Kaptan! Dikkat et!"
+    },
+    {
+      "id": "Val_Wild_CrabMiniBossAppear_10",
+      "topic": "Val_Wild_Crab Mini Boss Appear_10",
+      "en": "First Mate! Watch yourself!",
+      "tr": "İkinci Kaptan! Dikkat et!"
+    },
+    {
+      "id": "Val_Wild_Secret_Random",
+      "topic": "Val_Wild_Secret_Random",
+      "en": "On Brinehook's wooden leg! This guy again. Ugh.",
+      "tr": "Brinehook'un tahta bacağı aşkına! Yine bu herif. Öf."
+    },
+    {
+      "id": "Val_Wild_Secret_2",
+      "topic": "Val_Wild_Secret_2",
+      "en": "The water's making a neat light pattern...",
+      "tr": "Su güzel bir ışık deseni yapıyor..."
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_Random",
+      "topic": "Val_Wild_Place Lantern_Random",
+      "en": "Ouch! Burned my fingers...",
+      "tr": "Ay! Parmaklarım yandı..."
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_2",
+      "topic": "Val_Wild_Place Lantern_2",
+      "en": "Ouch! Burned my fingers...",
+      "tr": "Ay! Parmaklarım yandı..."
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_3",
+      "topic": "Val_Wild_Place Lantern_3",
+      "en": "Ouch! Burned my fingers...",
+      "tr": "Ay! Parmaklarım yandı..."
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_4",
+      "topic": "Val_Wild_Place Lantern_4",
+      "en": "Light 'er up!",
+      "tr": "Yak şunu!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_5",
+      "topic": "Val_Wild_Place Lantern_5",
+      "en": "Light 'er up!",
+      "tr": "Yak şunu!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_6",
+      "topic": "Val_Wild_Place Lantern_6",
+      "en": "Light 'er up!",
+      "tr": "Yak şunu!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_7",
+      "topic": "Val_Wild_Place Lantern_7",
+      "en": "Heave ho!",
+      "tr": "Hep beraber!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_8",
+      "topic": "Val_Wild_Place Lantern_8",
+      "en": "Heave ho!",
+      "tr": "Hep beraber!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_9",
+      "topic": "Val_Wild_Place Lantern_9",
+      "en": "Heave ho!",
+      "tr": "Hep beraber!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_10",
+      "topic": "Val_Wild_Place Lantern_10",
+      "en": "Here's one more!",
+      "tr": "İşte bir tane daha!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_11",
+      "topic": "Val_Wild_Place Lantern_11",
+      "en": "Here's one more!",
+      "tr": "İşte bir tane daha!"
+    },
+    {
+      "id": "Val_Wild_PlaceLantern_12",
+      "topic": "Val_Wild_Place Lantern_12",
+      "en": "Here's one more!",
+      "tr": "İşte bir tane daha!"
+    }
+  ]
+}

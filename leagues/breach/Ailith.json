@@ -1,0 +1,432 @@
+{
+  "npc": "Ailith",
+  "league": "breach",
+  "dialogues": [
+    {
+      "id": "Ailith_IntroCoast",
+      "topic": "Ailith_Intro Coast",
+      "en": "Hmm... you seem sane enough to understand. Look to the wall ahead, and know that I speak the truth! Creatures from another world are invading Wraeclast, and we'll all be swarmed under soon enough - unless we do something. \r\n\r\nTake my gift of flame. It is our greatest weapon against the Hiveborn!",
+      "tr": "Hmm... anlayacak kadar aklı başında görünüyorsun. Öndeki duvara bak ve doğru söylediğimi bil! Başka bir dünyanın yaratıkları Wraeclast'i istila ediyor ve bir şey yapmazsak yakında hepimizi istila altında boğacaklar.\r\n\r\nAlev armağanımı al. Hiveborn'a karşı en büyük silahımız o!"
+    },
+    {
+      "id": "Ailith_TalkBeforeGraft",
+      "topic": "Ailith_Talk Before Graft",
+      "en": "Accept my gift! If we are to work together against the Hiveborn, you must meld with the graft. There is no other choice!",
+      "tr": "Armağanımı kabul et! Hiveborn'a karşı birlikte çalışacaksak graft'la kaynaşmalısın. Başka çare yok!"
+    },
+    {
+      "id": "Ailith_CoastAfterFlame",
+      "topic": "Ailith_Coast After Flame",
+      "en": "You wield the Flame well enough. Welcome to the war! I am Ailith, founder of the Keepers of the Flame. I must return to our monastery for now to attend my duties, but I will rejoin you again... soon. When you encounter the Hiveborn, I will be there. You will not be alone in this fight.\r\n",
+      "tr": "Alevi yeterince iyi kullanıyorsun. Savaşa hoş geldin! Ben Ailith, Keepers of the Flame'in kurucusuyum. Şimdilik görevlerimi yerine getirmek için manastırımıza dönmeliyim ama yakında yeniden sana katılacağım. Hiveborn'la karşılaştığında orada olacağım. Bu savaşta yalnız değilsin.\r\n"
+    },
+    {
+      "id": "Ailith_IntroFort",
+      "topic": "Ailith_Intro Fort",
+      "en": "The outbreak of Hiveborn worsens! Use the Flame to get inside and I shall join you at its centre. I will fulfil my duty... under your protection.",
+      "tr": "Hiveborn salgını kötüleşiyor! İçeri girmek için Alev'i kullan, ben de merkezde sana katılırım. Görevimi senin korumanda yerine getireceğim."
+    },
+    {
+      "id": "Ailith_IntroMonastery",
+      "topic": "Ailith_Intro Monastery",
+      "en": "Welcome to our Monastery. Here, we spend our lives training ourselves to defend the sanctity of Wraeclast... and here, we protect our greatest weapon: the Genesis Tree.",
+      "tr": "Manastırımıza hoş geldin. Burada hayatımızı Wraeclast'in kutsallığını savunmak için eğitimle geçiriyoruz... ve burada en büyük silahımızı koruyoruz: Genesis Tree."
+    },
+    {
+      "id": "Ailith_OnGenesisTree",
+      "topic": "Ailith_On Genesis Tree",
+      "en": "The Genesis Tree was stolen from the enemy, and gifted to us by the Dreamer. The Tree provides everything we need to sustain ourselves and protect this world from the Hiveborn. She is <i>{life}, in its most essential form. ",
+      "tr": "Genesis Tree düşmandan çalındı ve Dreamer tarafından bize armağan edildi. Ağaç, kendimizi sürdürmemiz ve bu dünyayı Hiveborn'dan korumamız için gereken her şeyi sağlıyor. O, en temel hâliyle <i>{yaşam}."
+    },
+    {
+      "id": "Ailith_OnGraftblood",
+      "topic": "Ailith_On Graftblood",
+      "en": "Once you give her your wombgift, you must fertilise it with the blood of the Hiveborn. In battle, your graft will collect the enemy's flesh, and pulp it to extract graftblood. Bring the blood back here, and give it to the Genesis Tree. She will use it to grow what you desire.",
+      "tr": "Ona wombgift'ini verdikten sonra Hiveborn kanıyla gübrelemelisin. Savaşta graft'ın düşmanın etini toplayıp ezerek graftblood çıkaracak. Kanı buraya getir ve Genesis Tree'ye ver. İstediğini büyütmek için kullanacak."
+    },
+    {
+      "id": "Ailith_AfterFirstFertilisation",
+      "topic": "Ailith_After First Fertilisation",
+      "en": "She approves. You are now bonded. If you desire more, you will need more wombgifts and hiveblood. We should continue seeking out the Hiveborn and closing their breaches. The fruits of war shall become our weapons.",
+      "tr": "Onayladı. Artık bağlısınız. Daha fazlasını istiyorsan daha fazla wombgift ve hiveblood gerekecek. Hiveborn'ı aramaya ve breach'lerini kapatmaya devam etmeliyiz. Savaşın meyveleri silahlarımız olacak."
+    },
+    {
+      "id": "Ailith_BodyPartOne",
+      "topic": "Ailith_Body Part One",
+      "en": "I was sent a dream about this... we can give this piece of the enemy to the Genesis Tree to cultivate her growth. I will attach it to her. Bring me more like this, if you find them...",
+      "tr": "Bununla ilgili bir rüya gönderildi bana... düşmanın bu parçasını Genesis Tree'ye vererek büyümesini besleyebiliriz. Onu ağaca bağlayacağım. Bulursan daha fazlasını getir..."
+    },
+    {
+      "id": "Ailith_BodyPartTwo",
+      "topic": "Ailith_Body Part Two",
+      "en": "A healthy subject. I shall attach it to the Genesis Tree. Watch as she grows!",
+      "tr": "Sağlıklı bir örnek. Genesis Tree'ye bağlayacağım. Büyümesini izle!"
+    },
+    {
+      "id": "Ailith_BodyPartThree",
+      "topic": "Ailith_Body Part Three",
+      "en": "With each victory, we shift the balance of power.",
+      "tr": "Her zaferle güç dengesini kaydırıyoruz."
+    },
+    {
+      "id": "Ailith_BodyPartFour",
+      "topic": "Ailith_Body Part Four",
+      "en": "This should aid the Genesis Tree's growth once more.",
+      "tr": "Bu Genesis Tree'nin büyümesine bir kez daha yardım etmeli."
+    },
+    {
+      "id": "Ailith_BodyPartFive",
+      "topic": "Ailith_Body Part Five",
+      "en": "You're doing well. I accept this offering to the Genesis Tree.",
+      "tr": "İyi gidiyorsun. Bu Genesis Tree'ye sunuyu kabul ediyorum."
+    },
+    {
+      "id": "Ailith_BodyPartSix",
+      "topic": "Ailith_Body Part Six",
+      "en": "She grows once more. Behold.",
+      "tr": "Bir kez daha büyüyor. Bak."
+    },
+    {
+      "id": "Ailith_BodyPartSeven",
+      "topic": "Ailith_Body Part Seven",
+      "en": "The Genesis Tree nears perfection.",
+      "tr": "Genesis Tree mükemmelliğe yaklaşıyor."
+    },
+    {
+      "id": "Ailith_BodyPartVruun",
+      "topic": "Ailith_Body Part Vruun",
+      "en": "The head of Vruun. I've long dreamt of this moment... The latent essence in this flesh will now serve us instead.",
+      "tr": "Vruun'un başı. Bu anı uzun zamandır hayal ediyordum... Bu etteki gizli öz artık bize hizmet edecek."
+    },
+    {
+      "id": "Ailith_BodyPartEshTul",
+      "topic": "Ailith_Body Part Esh Tul",
+      "en": "Such power... the remains of Esh and Tul glimmer with the energies of the Breachlords themselves... consuming these, the Genesis Tree will surge with newfound strength.",
+      "tr": "Ne güç... Esh ve Tul'un kalıntıları Breachlord'ların enerjileriyle parlıyor... bunları tüketen Genesis Tree yeni bir güçle coşacak."
+    },
+    {
+      "id": "Ailith_AfterSecondMeld",
+      "topic": "Ailith_After Second Meld",
+      "en": "I knew it. You survived a second melding. Now, you can bear two grafts in the war against the Hiveborn. Truly, this is a momentous day!",
+      "tr": "Biliyordum. İkinci kaynaşmadan da sağ çıktın. Artık Hiveborn'a karşı savaşta iki graft taşıyabilirsin. Gerçekten tarihî bir gün!"
+    },
+    {
+      "id": "Ailith_BloodStageOne",
+      "topic": "Ailith_Blood Stage One",
+      "en": "The Tree accepts your gift of hiveblood.",
+      "tr": "Ağaç hiveblood armağanını kabul ediyor."
+    },
+    {
+      "id": "Ailith_BloodStageTwo",
+      "topic": "Ailith_Blood Stage Two",
+      "en": "Your bond deepens.",
+      "tr": "Bağın derinleşiyor."
+    },
+    {
+      "id": "Ailith_BloodStageThree",
+      "topic": "Ailith_Blood Stage Three",
+      "en": "Can you feel her gratitude?",
+      "tr": "Minnetini hissedebiliyor musun?"
+    },
+    {
+      "id": "Ailith_BloodStageFour",
+      "topic": "Ailith_Blood Stage Four",
+      "en": "She opens herself to you.",
+      "tr": "Sana kendini açıyor."
+    },
+    {
+      "id": "Ailith_BloodStageFive",
+      "topic": "Ailith_Blood Stage Five",
+      "en": "The blood-bond grows thick.",
+      "tr": "Kan bağı kalınlaşıyor."
+    },
+    {
+      "id": "Ailith_BloodStageSix",
+      "topic": "Ailith_Blood Stage Six",
+      "en": "Your hearts beat as one.",
+      "tr": "Kalpleriniz tek vuruyor."
+    },
+    {
+      "id": "Ailith_BloodStageSeven",
+      "topic": "Ailith_Blood Stage Seven",
+      "en": "The bonding is complete. You and the Genesis Tree are inextricably linked, now.",
+      "tr": "Bağlanma tamamlandı. Sen ve Genesis Tree artık ayrılmaz biçimde bağlısınız."
+    },
+    {
+      "id": "Ailith_OnHiveborn",
+      "topic": "Ailith_On Hiveborn",
+      "en": "They come from another world... a barren world... and they crave our living land and sky. Our Unbroken Sun. They cannot be allowed to gain a foothold here, or they will poison Wraeclast the same way they poisoned themselves.",
+      "tr": "Başka bir dünyadan geliyorlar... kısır bir dünyadan... ve bizim yaşayan topraklarımızı ve göğümüzü, Unbroken Sun'ımızı istiyorlar. Burada tutunmalarına izin verilmemeli, yoksa kendilerini zehirledikleri gibi Wraeclast'i de zehirlerler."
+    },
+    {
+      "id": "Ailith_OnMonastery",
+      "topic": "Ailith_On Monastery",
+      "en": "I founded the Keepers of the Flame long ago... this place is our haven. A sacrosanct location where we care for the Genesis Tree. The Keepers serve, and are served by, the Benevolent Dreamer. His teachings and gifts keep us on the path of discipline and truth.",
+      "tr": "Keepers of the Flame'i çok önce kurdum... burası bizim sığınağımız. Genesis Tree'ye baktığımız kutsal bir yer. Keepers, Benevolent Dreamer'a hizmet ediyor ve onun tarafından destekleniyor. Öğretileri ve armağanları bizi disiplin ve hakikat yolunda tutuyor."
+    },
+    {
+      "id": "Ailith_OnKeepers",
+      "topic": "Ailith_On Keepers",
+      "en": "When our minds transcend our mortal coil, the Benevolent Dreamer guides us with visions and portents. Though it is not our only purpose, long has he prepared us for the war against the Hiveborn.",
+      "tr": "Zihinlerimiz ölümlü kabuğumuzun ötesine geçtiğinde Benevolent Dreamer bize vizyonlar ve alametlerle rehberlik ediyor. Tek amacımız bu olmasa da bizi çok önceden Hiveborn'a karşı savaşa hazırladı."
+    },
+    {
+      "id": "Ailith_OnVisions",
+      "topic": "Ailith_On Visions",
+      "en": "I live half in dream. To you, that may sound strange, but truth lies beyond the wall of sleep. It is the very foundation of our faith. Dreams are more real to me now than the waking world is to you.",
+      "tr": "Yarım rüyada yaşıyorum. Sana tuhaf gelebilir ama hakikat uyku duvarının ötesinde yatar. İnancımızın temeli bu. Rüyalar artık benim için senin için uyanık dünyadan daha gerçek."
+    },
+    {
+      "id": "Ailith_OnXesht",
+      "topic": "Ailith_On Xesht",
+      "en": "The Esh and Tul you faced were not the originals. Something has changed among the Hiveborn. The species of creature we once knew as the Breach Lords are now subordinate to an entity known as Xesht, as if they put their primary willpower into a collective being. \r\n\r\nThis event must have been the catalyst for their sudden surge on Wraeclast. They're hungry for something... seeking something... but it's chaotic and frantic, driven by madness. Their disorder may give us an opportunity to destroy them.",
+      "tr": "Karşılaştığın Esh ve Tul orijinal olanlar değildi. Hiveborn'ın arasında bir şey değişti. Bir zamanlar Breach Lords olarak bildiğimiz yaratık türü artık Xesht denen bir varlığa bağlı, sanki asıl irade güçlerini kolektif bir varlığa vermişler gibi.\r\n\r\nBu olay, Wraeclast'e ani atılımlarının katalizörü olmalı. Bir şeye aç... bir şey arıyorlar... ama kaotik, çılgınlıkla yönlenen, telaşlı. Düzensizlikleri bize onları yok etme fırsatı verebilir."
+    },
+    {
+      "id": "Ailith_OnBackRoom",
+      "topic": "Ailith_On Back Room",
+      "en": "What are you talking about? It's just a storage room. You remember, you were there. Let's focus on important things.",
+      "tr": "Neden bahsediyorsun? Sadece bir depo. Hatırlıyorsun, oradaydın. Önemli şeylere odaklanalım."
+    },
+    {
+      "id": "Ailith_InZoneHiveStart",
+      "topic": "Ailith_In Zone Hive Start",
+      "en": "This... <i>{thing}... it's a foothold in our world. A staging ground for a hive. There, enemies are being grown, trained, and equipped.\r\n\r\nWe have to assault it now, before they're ready. When you reach its heart, I will join you, and we will destroy it... together.",
+      "tr": "Bu... <i>{şey}... dünyamızda bir dayanak. Bir kovan için hazırlık alanı. Orada düşmanlar yetiştiriliyor, eğitiliyor ve donatılıyor.\r\n\r\nHazır olmadan şimdi saldırmalıyız. Kalbine ulaştığında sana katılacağım ve onu birlikte yok edeceğiz."
+    },
+    {
+      "id": "Ailith_InZoneHiveGossip",
+      "topic": "Ailith_In Zone Hive Gossip",
+      "en": "The horror is in the name: Hiveborn. They are not brought into this world the way you and I are. They are <i>{gestated} in vast hives, with minds and bodies shaped to serve their masters. I cannot imagine a worse existence. \r\n\r\n<i>{That} is what we will find up there - a swarming nest of drones, their minds built on whatever foul ideas the Breachlords want them to believe.",
+      "tr": "Dehşet adında: Hiveborn. Onlar senin ve benim gibi bu dünyaya getirilmiyorlar. Efendilerine hizmet edecek biçimde şekillenmiş zihin ve bedenlerle devasa kovanlarda <i>{kuluçkalanıyorlar}. Bundan beter bir varoluş hayal edemiyorum.\r\n\r\n<i>{Orada} bulacağımız şey bu, Breachlord'ların inanmalarını istediği her pis fikir üzerine kurulmuş zihinleriyle kaynaşan bir dronlar yuvası."
+    },
+    {
+      "id": "Ailith_InZoneAfterHive",
+      "topic": "Ailith_In Zone After Hive",
+      "en": "You destroyed a Hive! I can't imagine what it took you to do so. I'll remain here to study what is left of it. Carry on, and we shall reconvene soon.",
+      "tr": "Bir Hive'ı yok ettin! Bunu başarmanın neye mal olduğunu hayal bile edemiyorum. Geri kalanını incelemek için burada kalacağım. Devam et, yakında yeniden toplanırız."
+    },
+    {
+      "id": "Ailith_AfterHive",
+      "topic": "Ailith_After Hive",
+      "en": "The enemy reels at the destruction of one of their hives. You've done well. I only wish I could have been there to see them burn.",
+      "tr": "Düşman, kovanlarından birinin yıkımıyla sarsılıyor. İyi iş çıkardın. Keşke yanışlarını görmek için orada olsaydım."
+    },
+    {
+      "id": "Ailith_PostQuestTalk",
+      "topic": "Ailith_Post Quest Talk",
+      "en": "You're looking a little pale. I hope you're feeling alright. The war does not wait for any of us, after all!",
+      "tr": "Biraz solgun görünüyorsun. Umarım iyisindir. Savaş hiçbirimiz için beklemiyor, sonuçta!"
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_Random",
+      "topic": "Ailith_Vendor_Buy Graft_Random",
+      "en": "Enhance yourself.",
+      "tr": "Kendini geliştir."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_2",
+      "topic": "Ailith_Vendor_Buy Graft_2",
+      "en": "Enhance yourself.",
+      "tr": "Kendini geliştir."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_3",
+      "topic": "Ailith_Vendor_Buy Graft_3",
+      "en": "Enhance yourself.",
+      "tr": "Kendini geliştir."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_4",
+      "topic": "Ailith_Vendor_Buy Graft_4",
+      "en": "You won't regret it.",
+      "tr": "Pişman olmayacaksın."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_5",
+      "topic": "Ailith_Vendor_Buy Graft_5",
+      "en": "You won't regret it.",
+      "tr": "Pişman olmayacaksın."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_6",
+      "topic": "Ailith_Vendor_Buy Graft_6",
+      "en": "You won't regret it.",
+      "tr": "Pişman olmayacaksın."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_7",
+      "topic": "Ailith_Vendor_Buy Graft_7",
+      "en": "Seek perfection.",
+      "tr": "Mükemmelliği ara."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_8",
+      "topic": "Ailith_Vendor_Buy Graft_8",
+      "en": "Seek perfection.",
+      "tr": "Mükemmelliği ara."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_9",
+      "topic": "Ailith_Vendor_Buy Graft_9",
+      "en": "Seek perfection.",
+      "tr": "Mükemmelliği ara."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_10",
+      "topic": "Ailith_Vendor_Buy Graft_10",
+      "en": "Improve and overcome.",
+      "tr": "Gelişip üstesinden gel."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_11",
+      "topic": "Ailith_Vendor_Buy Graft_11",
+      "en": "Improve and overcome.",
+      "tr": "Gelişip üstesinden gel."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_12",
+      "topic": "Ailith_Vendor_Buy Graft_12",
+      "en": "Improve and overcome.",
+      "tr": "Gelişip üstesinden gel."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_13",
+      "topic": "Ailith_Vendor_Buy Graft_13",
+      "en": "Meld its essence to your own.",
+      "tr": "Özünü kendi özünle kaynaştır."
+    },
+    {
+      "id": "Ailith_Vendor_BuyGraft_14",
+      "topic": "Ailith_Vendor_Buy Graft_14",
+      "en": "Meld its essence to your own.",
+      "tr": "Özünü kendi özünle kaynaştır."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_Random",
+      "topic": "Ailith_Vendor_Open Shop_Random",
+      "en": "The Dreamer provides.",
+      "tr": "Dreamer sağlar."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_2",
+      "topic": "Ailith_Vendor_Open Shop_2",
+      "en": "The Dreamer provides.",
+      "tr": "Dreamer sağlar."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_3",
+      "topic": "Ailith_Vendor_Open Shop_3",
+      "en": "The Dreamer provides.",
+      "tr": "Dreamer sağlar."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_4",
+      "topic": "Ailith_Vendor_Open Shop_4",
+      "en": "All that I have is before you.",
+      "tr": "Sahip olduğum her şey önünde."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_5",
+      "topic": "Ailith_Vendor_Open Shop_5",
+      "en": "All that I have is before you.",
+      "tr": "Sahip olduğum her şey önünde."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_6",
+      "topic": "Ailith_Vendor_Open Shop_6",
+      "en": "All that I have is before you.",
+      "tr": "Sahip olduğum her şey önünde."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_7",
+      "topic": "Ailith_Vendor_Open Shop_7",
+      "en": "What do you need?",
+      "tr": "Neye ihtiyacın var?"
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_8",
+      "topic": "Ailith_Vendor_Open Shop_8",
+      "en": "What do you need?",
+      "tr": "Neye ihtiyacın var?"
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_9",
+      "topic": "Ailith_Vendor_Open Shop_9",
+      "en": "Tools for war.",
+      "tr": "Savaş için araçlar."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_10",
+      "topic": "Ailith_Vendor_Open Shop_10",
+      "en": "Tools for war.",
+      "tr": "Savaş için araçlar."
+    },
+    {
+      "id": "Ailith_Vendor_OpenShop_11",
+      "topic": "Ailith_Vendor_Open Shop_11",
+      "en": "Tools for war.",
+      "tr": "Savaş için araçlar."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_Random",
+      "topic": "Ailith_Vendor_Sell_Random",
+      "en": "Acceptable.",
+      "tr": "Kabul edilebilir."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_2",
+      "topic": "Ailith_Vendor_Sell_2",
+      "en": "Acceptable.",
+      "tr": "Kabul edilebilir."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_3",
+      "topic": "Ailith_Vendor_Sell_3",
+      "en": "Acceptable.",
+      "tr": "Kabul edilebilir."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_4",
+      "topic": "Ailith_Vendor_Sell_4",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_5",
+      "topic": "Ailith_Vendor_Sell_5",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_6",
+      "topic": "Ailith_Vendor_Sell_6",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_7",
+      "topic": "Ailith_Vendor_Sell_7",
+      "en": "Fine.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_8",
+      "topic": "Ailith_Vendor_Sell_8",
+      "en": "Fine.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Ailith_Vendor_Sell_9",
+      "topic": "Ailith_Vendor_Sell_9",
+      "en": "Fine.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Ailith_BringFirstPieceBackAfterIntro",
+      "topic": "Ailith_Bring First Piece Back After Intro",
+      "en": "Ah, you've already engaged the enemy! This Horned Skull bears their essence. We can give this to the Genesis Tree to cultivate her growth. I will attach it to her. Bring me more like this, if you find them...",
+      "tr": "Ah, düşmanla çoktan çatışmışsın! Bu Horned Skull onların özünü taşıyor. Bunu Genesis Tree'ye vererek büyümesini besleyebiliriz. Ona bağlayacağım. Bulursan daha fazlasını getir..."
+    }
+  ]
+}

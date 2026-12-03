@@ -1,0 +1,810 @@
+{
+  "npc": "Kalandra",
+  "league": "legion",
+  "dialogues": [
+    {
+      "id": "KalandraEnterLakeEncounterRepeatableRandom",
+      "topic": "Kalandra Enter Lake Encounter Repeatable Random",
+      "en": "The wind spoke of your approach.",
+      "tr": "Rüzgâr geleceğini fısıldamıştı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable2",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 2",
+      "en": "The wind spoke of your approach.",
+      "tr": "Rüzgâr geleceğini fısıldamıştı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable3",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 3",
+      "en": "The wind spoke of your approach.",
+      "tr": "Rüzgâr geleceğini fısıldamıştı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable4",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 4",
+      "en": "The wind spoke of your approach.",
+      "tr": "Rüzgâr geleceğini fısıldamıştı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable5",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 5",
+      "en": "You've returned.",
+      "tr": "Geri döndün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable6",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 6",
+      "en": "You've returned.",
+      "tr": "Geri döndün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable7",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 7",
+      "en": "You've returned.",
+      "tr": "Geri döndün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable8",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 8",
+      "en": "You've returned.",
+      "tr": "Geri döndün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable9",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 9",
+      "en": "You've seen much since our last encounter.",
+      "tr": "Son karşılaşmamızdan beri çok şey gördün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable10",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 10",
+      "en": "You've seen much since our last encounter.",
+      "tr": "Son karşılaşmamızdan beri çok şey gördün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable11",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 11",
+      "en": "You've seen much since our last encounter.",
+      "tr": "Son karşılaşmamızdan beri çok şey gördün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable12",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 12",
+      "en": "You've seen much since our last encounter.",
+      "tr": "Son karşılaşmamızdan beri çok şey gördün."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable13",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 13",
+      "en": "You step away, then step back, far older.",
+      "tr": "Bir adım uzaklaşıp geri geliyorsun, çok daha yaşlı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable14",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 14",
+      "en": "You step away, then step back, far older.",
+      "tr": "Bir adım uzaklaşıp geri geliyorsun, çok daha yaşlı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable15",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 15",
+      "en": "You step away, then step back, far older.",
+      "tr": "Bir adım uzaklaşıp geri geliyorsun, çok daha yaşlı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable16",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 16",
+      "en": "You step away, then step back, far older.",
+      "tr": "Bir adım uzaklaşıp geri geliyorsun, çok daha yaşlı."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable17",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 17",
+      "en": "Once more, into the lake.",
+      "tr": "Bir kez daha, göle."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable18",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 18",
+      "en": "Once more, into the lake.",
+      "tr": "Bir kez daha, göle."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable19",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 19",
+      "en": "Once more, into the lake.",
+      "tr": "Bir kez daha, göle."
+    },
+    {
+      "id": "KalandraEnterLakeEncounterRepeatable20",
+      "topic": "Kalandra Enter Lake Encounter Repeatable 20",
+      "en": "Once more, into the lake.",
+      "tr": "Bir kez daha, göle."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOffRandom",
+      "topic": "Kalandra Incidental Encounter Before Flying Off Random",
+      "en": "Wisdom and patience walk as one.",
+      "tr": "Bilgelikle sabır el ele yürür."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff2",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 2",
+      "en": "Wisdom and patience walk as one.",
+      "tr": "Bilgelikle sabır el ele yürür."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff3",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 3",
+      "en": "Wisdom and patience walk as one.",
+      "tr": "Bilgelikle sabır el ele yürür."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff4",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 4",
+      "en": "Wisdom and patience walk as one.",
+      "tr": "Bilgelikle sabır el ele yürür."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff5",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 5",
+      "en": "Desire is the source of all suffering.",
+      "tr": "Bütün acıların kaynağı arzudur."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff6",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 6",
+      "en": "Desire is the source of all suffering.",
+      "tr": "Bütün acıların kaynağı arzudur."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff7",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 7",
+      "en": "Desire is the source of all suffering.",
+      "tr": "Bütün acıların kaynağı arzudur."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff8",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 8",
+      "en": "Have you ever contemplated eternity?",
+      "tr": "Hiç sonsuzluğu düşündün mü?"
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff9",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 9",
+      "en": "Have you ever contemplated eternity?",
+      "tr": "Hiç sonsuzluğu düşündün mü?"
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff10",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 10",
+      "en": "Have you ever contemplated eternity?",
+      "tr": "Hiç sonsuzluğu düşündün mü?"
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff11",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 11",
+      "en": "One day, you will fly.",
+      "tr": "Bir gün uçacaksın."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff12",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 12",
+      "en": "One day, you will fly.",
+      "tr": "Bir gün uçacaksın."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff13",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 13",
+      "en": "One day, you will fly.",
+      "tr": "Bir gün uçacaksın."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff14",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 14",
+      "en": "One day, you will fly.",
+      "tr": "Bir gün uçacaksın."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff15",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 15",
+      "en": "Time is my oldest enemy.",
+      "tr": "Zaman en eski düşmanım."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff16",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 16",
+      "en": "Time is my oldest enemy.",
+      "tr": "Zaman en eski düşmanım."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff17",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 17",
+      "en": "Time is my oldest enemy.",
+      "tr": "Zaman en eski düşmanım."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff18",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 18",
+      "en": "Where you are going depends on where you have been.",
+      "tr": "Nereye gideceğin, nereden geldiğine bağlı."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff19",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 19",
+      "en": "Where you are going depends on where you have been.",
+      "tr": "Nereye gideceğin, nereden geldiğine bağlı."
+    },
+    {
+      "id": "KalandraIncidentalEncounterBeforeFlyingOff20",
+      "topic": "Kalandra Incidental Encounter Before Flying Off 20",
+      "en": "Where you are going depends on where you have been.",
+      "tr": "Nereye gideceğin, nereden geldiğine bağlı."
+    },
+    {
+      "id": "KalandraGenericEndingLineRandom",
+      "topic": "Kalandra Generic Ending Line Random",
+      "en": "The struggle never ends.",
+      "tr": "Mücadele hiç bitmez."
+    },
+    {
+      "id": "KalandraGenericEndingLine2",
+      "topic": "Kalandra Generic Ending Line 2",
+      "en": "The struggle never ends.",
+      "tr": "Mücadele hiç bitmez."
+    },
+    {
+      "id": "KalandraGenericEndingLine3",
+      "topic": "Kalandra Generic Ending Line 3",
+      "en": "The struggle never ends.",
+      "tr": "Mücadele hiç bitmez."
+    },
+    {
+      "id": "KalandraGenericEndingLine4",
+      "topic": "Kalandra Generic Ending Line 4",
+      "en": "Victory is its own reward.",
+      "tr": "Zaferin ödülü kendisidir."
+    },
+    {
+      "id": "KalandraGenericEndingLine5",
+      "topic": "Kalandra Generic Ending Line 5",
+      "en": "Victory is its own reward.",
+      "tr": "Zaferin ödülü kendisidir."
+    },
+    {
+      "id": "KalandraGenericEndingLine6",
+      "topic": "Kalandra Generic Ending Line 6",
+      "en": "Victory is its own reward.",
+      "tr": "Zaferin ödülü kendisidir."
+    },
+    {
+      "id": "KalandraGenericEndingLine7",
+      "topic": "Kalandra Generic Ending Line 7",
+      "en": "Ambition begets arrogance.",
+      "tr": "Hırs kibri doğurur."
+    },
+    {
+      "id": "KalandraGenericEndingLine8",
+      "topic": "Kalandra Generic Ending Line 8",
+      "en": "Ambition begets arrogance.",
+      "tr": "Hırs kibri doğurur."
+    },
+    {
+      "id": "KalandraGenericEndingLine9",
+      "topic": "Kalandra Generic Ending Line 9",
+      "en": "Ambition begets arrogance.",
+      "tr": "Hırs kibri doğurur."
+    },
+    {
+      "id": "KalandraGenericEndingLine10",
+      "topic": "Kalandra Generic Ending Line 10",
+      "en": "We succeed, but remain lonely.",
+      "tr": "Başarırız ama yalnız kalırız."
+    },
+    {
+      "id": "KalandraGenericEndingLine11",
+      "topic": "Kalandra Generic Ending Line 11",
+      "en": "We succeed, but remain lonely.",
+      "tr": "Başarırız ama yalnız kalırız."
+    },
+    {
+      "id": "KalandraGenericEndingLine12",
+      "topic": "Kalandra Generic Ending Line 12",
+      "en": "We succeed, but remain lonely.",
+      "tr": "Başarırız ama yalnız kalırız."
+    },
+    {
+      "id": "KalandraGenericEndingLine13",
+      "topic": "Kalandra Generic Ending Line 13",
+      "en": "Wisdom is the offspring of Suffering and Time.",
+      "tr": "Bilgelik, Acı ile Zaman'ın çocuğudur."
+    },
+    {
+      "id": "KalandraGenericEndingLine14",
+      "topic": "Kalandra Generic Ending Line 14",
+      "en": "Wisdom is the offspring of Suffering and Time.",
+      "tr": "Bilgelik, Acı ile Zaman'ın çocuğudur."
+    },
+    {
+      "id": "KalandraGenericEndingLine15",
+      "topic": "Kalandra Generic Ending Line 15",
+      "en": "Wisdom is the offspring of Suffering and Time.",
+      "tr": "Bilgelik, Acı ile Zaman'ın çocuğudur."
+    },
+    {
+      "id": "KalandraWarbandsIntro",
+      "topic": "Kalandra Warbands Intro",
+      "en": "They have struggled for generations, but have forgotten why.",
+      "tr": "Nesillerdir çarpışıyorlar ama sebebini unutmuşlar."
+    },
+    {
+      "id": "KalandraWarbandsOutro",
+      "topic": "Kalandra Warbands Outro",
+      "en": "Vengeance is a closed loop.",
+      "tr": "İntikam kapalı bir döngüdür."
+    },
+    {
+      "id": "KalandraRogueExilesOutro",
+      "topic": "Kalandra Rogue Exiles Outro",
+      "en": "Some were exiled for good reason.",
+      "tr": "Bazıları boşuna sürgün edilmedi."
+    },
+    {
+      "id": "KalandraRogueExilesIntro",
+      "topic": "Kalandra Rogue Exiles Intro",
+      "en": "They believe they are the heroes of their own journey.",
+      "tr": "Her biri kendi yolculuğunun kahramanı olduğuna inanıyor."
+    },
+    {
+      "id": "KalandraStrongboxesIntro",
+      "topic": "Kalandra Strongboxes Intro",
+      "en": "Treasure begets danger.",
+      "tr": "Hazine tehlikeyi doğurur."
+    },
+    {
+      "id": "KalandraStrongboxesOutro",
+      "topic": "Kalandra Strongboxes Outro",
+      "en": "Greed shall be the undoing of order.",
+      "tr": "Düzeni bozacak olan açgözlülüktür."
+    },
+    {
+      "id": "KalandraBreachOutro",
+      "topic": "Kalandra Breach Outro",
+      "en": "They unite only in dreams... for now.",
+      "tr": "Şimdilik yalnızca rüyalarda bir araya geliyorlar."
+    },
+    {
+      "id": "KalandraBreachIntro",
+      "topic": "Kalandra Breach Intro",
+      "en": "The Lords have unknowing followers among your kind.",
+      "tr": "Lordların sizin aranızda da habersiz yandaşları var."
+    },
+    {
+      "id": "KalandraDeliriumOutro",
+      "topic": "Kalandra Delirium Outro",
+      "en": "He awaits a proper fool at journey's end.",
+      "tr": "Yolculuğun sonunda gerçek bir budala bekliyor onu."
+    },
+    {
+      "id": "KalandraDeliriumIntro",
+      "topic": "Kalandra Delirium Intro",
+      "en": "The Trickster believes himself a master of mirrors. Fah!",
+      "tr": "Düzenbaz kendini aynaların ustası sanıyor. Hah!"
+    },
+    {
+      "id": "KalandraAbyssIntro",
+      "topic": "Kalandra Abyss Intro",
+      "en": "The Clayshaper once took refuge here... for a time.",
+      "tr": "Kil Şekillendirici bir zamanlar burada sığınmıştı... bir süreliğine."
+    },
+    {
+      "id": "KalandraAbyssOutro",
+      "topic": "Kalandra Abyss Outro",
+      "en": "Often, it is our own creations that destroy us in the end.",
+      "tr": "Bizi sonunda mahveden çoğu zaman kendi yarattıklarımızdır."
+    },
+    {
+      "id": "KalandraLegionIntro",
+      "topic": "Kalandra Legion Intro",
+      "en": "Their ancestors await their souls. They will wait forever.",
+      "tr": "Atalarıyla ruhlarını bekliyor. Sonsuza dek bekleyecekler."
+    },
+    {
+      "id": "KalandraLegionOutro",
+      "topic": "Kalandra Legion Outro",
+      "en": "You are feeding it exactly what it desires...",
+      "tr": "Ona tam olarak istediğini yediriyorsun..."
+    },
+    {
+      "id": "KalandraShrinesIntro",
+      "topic": "Kalandra Shrines Intro",
+      "en": "I was here before gods, before religion. Trapped. Watching. Curious.",
+      "tr": "Tanrılardan da dinden de önce buradaydım. Hapsolmuş, izleyen, meraklı."
+    },
+    {
+      "id": "KalandraShrinesOutro",
+      "topic": "Kalandra Shrines Outro",
+      "en": "The devout offer nothing at the altar. They only take, and destroy.",
+      "tr": "Dindarlar sunakta hiçbir şey sunmaz. Sadece alır ve yıkarlar."
+    },
+    {
+      "id": "KalandraShrines3",
+      "topic": "Kalandra Shrines 3",
+      "en": "Not even occultists truly know the corruption inherent in these lands.",
+      "tr": "Gizlicilerin bile bu toprakların içindeki yozlaşmadan haberi yok."
+    },
+    {
+      "id": "KalandraMetamorphIntro",
+      "topic": "Kalandra Metamorph Intro",
+      "en": "Intrinsic Darkness is merely a shadow cast by the light of the soul.",
+      "tr": "Asıl Karanlık, ruhun ışığının düşürdüğü bir gölgeden ibaret."
+    },
+    {
+      "id": "KalandraMetamorphOutro",
+      "topic": "Kalandra Metamorph Outro",
+      "en": "The torturer should pray his search for truth never bears fruit...",
+      "tr": "İşkenceci, hakikat arayışının hiç meyve vermemesi için dua etsin..."
+    },
+    {
+      "id": "KalandraHarbingerOutro",
+      "topic": "Kalandra Harbinger Outro",
+      "en": "There can never be peace without understanding.",
+      "tr": "Anlamadan barış olmaz."
+    },
+    {
+      "id": "KalandraHarbingerIntro",
+      "topic": "Kalandra Harbinger Intro",
+      "en": "They have journeyed farther than you know.",
+      "tr": "Sandığından çok daha uzaklara gitmişler."
+    },
+    {
+      "id": "KalandraEssencesIntro",
+      "topic": "Kalandra Essences Intro",
+      "en": "In death, they get to leave their prison.",
+      "tr": "Ölünce hapishanelerinden çıkıyorlar."
+    },
+    {
+      "id": "KalandraEssencesOutro",
+      "topic": "Kalandra Essences Outro",
+      "en": "You would never touch another essence if you knew...",
+      "tr": "Bilseydin bir daha hiçbir essence'a dokunmazdın..."
+    },
+    {
+      "id": "KalandraBestiaryOutro",
+      "topic": "Kalandra Bestiary Outro",
+      "en": "The Beastmaster once found his way here on a hunt. He is... very strange.",
+      "tr": "Hayvan Efendisi bir zamanlar avdayken yolunu buraya düşürmüştü. Çok... tuhaf biri."
+    },
+    {
+      "id": "KalandraBestiaryIntro",
+      "topic": "Kalandra Bestiary Intro",
+      "en": "I used to love hunting...",
+      "tr": "Eskiden avlanmayı severdim..."
+    },
+    {
+      "id": "KalandraExpeditionOutro",
+      "topic": "Kalandra Expedition Outro",
+      "en": "Their kind and yours have much in common.",
+      "tr": "Onların soyuyla seninki arasında çok ortak yön var."
+    },
+    {
+      "id": "KalandraExpeditionIntro",
+      "topic": "Kalandra Expedition Intro",
+      "en": "They come from beyond the sight of the Lake. They are a mystery even to me.",
+      "tr": "Gölün görüşünün ötesinden geliyorlar. Benim için bile bir muamma."
+    },
+    {
+      "id": "KalandraBeyondOutro",
+      "topic": "Kalandra Beyond Outro",
+      "en": "You would lose all hope if you truly understood.",
+      "tr": "Gerçekten anlasaydın bütün umudunu yitirirdin."
+    },
+    {
+      "id": "KalandraBeyondIntro",
+      "topic": "Kalandra Beyond Intro",
+      "en": "She wanders still, forever fleeing, forever burdened by guilt.",
+      "tr": "Hâlâ dolaşıyor, hep kaçıyor, hep suçluluğun yükü altında."
+    },
+    {
+      "id": "KalandraTormentIntro",
+      "topic": "Kalandra Torment Intro",
+      "en": "Have you ever met a lost soul, consumed by its own sorrow?",
+      "tr": "Hiç, kendi kederinde erimiş kayıp bir ruhla karşılaştın mı?"
+    },
+    {
+      "id": "KalandraTormentOutro",
+      "topic": "Kalandra Torment Outro",
+      "en": "Their spirits are imprisoned, forever harrowed by their own misdeeds.",
+      "tr": "Ruhları hapsolmuş, kendi kötülükleri onları sonsuza dek üzüyor."
+    },
+    {
+      "id": "KalandraDelveOutro",
+      "topic": "Kalandra Delve Outro",
+      "en": "An incendiary light at the end of the tunnel, leading only to madness.",
+      "tr": "Tünelin ucunda yangın gibi bir ışık var, sadece delilikle bitiyor."
+    },
+    {
+      "id": "KalandraDelveIntro",
+      "topic": "Kalandra Delve Intro",
+      "en": "Prospero oversees all treasures unearthed from the depths.",
+      "tr": "Prospero, derinlerden çıkarılan bütün hazinelerin başında durur."
+    },
+    {
+      "id": "KalandraHeistMonstersIntro",
+      "topic": "Kalandra Heist Monsters Intro",
+      "en": "Fools seek to make the power of this Lake their own. They will crack the world.",
+      "tr": "Budalalar bu gölün gücünü kendilerine mal etmeye çalışıyor. Dünyayı çatlatacaklar."
+    },
+    {
+      "id": "KalandraHeistMonstersOutro",
+      "topic": "Kalandra Heist Monsters Outro",
+      "en": "Qotra meddles with forces she does not understand, and can never master.",
+      "tr": "Qotra anlamadığı, hiçbir zaman da hâkim olamayacağı güçlerle oynuyor."
+    },
+    {
+      "id": "KalandraUntaintedParadiseOutro",
+      "topic": "Kalandra Untainted Paradise Outro",
+      "en": "There was a time when all of Wraeclast was pure and untainted.",
+      "tr": "Wraeclast'in tamamının saf ve lekesiz olduğu bir zaman vardı."
+    },
+    {
+      "id": "KalandraUntaintedParadiseIntro",
+      "topic": "Kalandra Untainted Paradise Intro",
+      "en": "A vision of long ago...",
+      "tr": "Çok eskiden kalma bir görüntü..."
+    },
+    {
+      "id": "KalandraFishingOutro",
+      "topic": "Kalandra Fishing Outro",
+      "en": "In time, all questions shall find their answer.",
+      "tr": "Zamanla bütün soruların cevabı bulunur."
+    },
+    {
+      "id": "KalandraFishingIntro",
+      "topic": "Kalandra Fishing Intro",
+      "en": "The Master Fisherman once fished at this Lake. He... should not have done that.",
+      "tr": "Usta Balıkçı bir zamanlar bu gölde balık tutmuştu. Bunu... yapmamalıydı."
+    },
+    {
+      "id": "KalandraCraftingRoomIntro",
+      "topic": "Kalandra Crafting Room Intro",
+      "en": "The lake is a forge beyond all others.",
+      "tr": "Göl, bütün ocaklardan üstün bir ocaktır."
+    },
+    {
+      "id": "KalandraCraftingRoomOutro",
+      "topic": "Kalandra Crafting Room Outro",
+      "en": "Greed is the path to power... and ruin.",
+      "tr": "Açgözlülük güce ve yıkıma giden yoldur."
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionStartRandom",
+      "topic": "Evilandra Meta Progression Invasion Start Random",
+      "en": "Gloom overshadows the horizon, Wanderer.",
+      "tr": "Ufku kasvet bürüyor, Gezgin."
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionStart2",
+      "topic": "Evilandra Meta Progression Invasion Start 2",
+      "en": "Show me what you are truly made of.",
+      "tr": "Neyden yapıldığını göster bana."
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionStart3",
+      "topic": "Evilandra Meta Progression Invasion Start 3",
+      "en": "Another human in pursuit of power. You're not special.",
+      "tr": "Güç peşinde koşan bir insan daha. Hiç de özel değilsin."
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionStart4",
+      "topic": "Evilandra Meta Progression Invasion Start 4",
+      "en": "You are meddling in forces beyond your understanding!",
+      "tr": "Anlayamayacağın güçlerle oynuyorsun!"
+    },
+    {
+      "id": "EvilandraSkillsRandom",
+      "topic": "Evilandra Skills Random",
+      "en": "I doubt you have the fortitude to face their reflections.",
+      "tr": "Yansımalarıyla yüzleşecek cesaretin olduğundan şüpheliyim."
+    },
+    {
+      "id": "EvilandraSkills2",
+      "topic": "Evilandra Skills 2",
+      "en": "An imperfect simulacrum shows no mercy.",
+      "tr": "Kusurlu bir kopya merhamet bilmez."
+    },
+    {
+      "id": "EvilandraSkills3",
+      "topic": "Evilandra Skills 3",
+      "en": "Dark reflection!",
+      "tr": "Karanlık yansıma!"
+    },
+    {
+      "id": "EvilandraSkills4",
+      "topic": "Evilandra Skills 4",
+      "en": "Raw creation!",
+      "tr": "Ham yaratım!"
+    },
+    {
+      "id": "EvilandraSkills5",
+      "topic": "Evilandra Skills 5",
+      "en": "Forged likeness!",
+      "tr": "Dövülmüş suret!"
+    },
+    {
+      "id": "EvilandraSkills6",
+      "topic": "Evilandra Skills 6",
+      "en": "Duplicate!",
+      "tr": "Kopya!"
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionEndRandom",
+      "topic": "Evilandra Meta Progression Invasion End Random",
+      "en": "Fah!",
+      "tr": "Hah!"
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionEnd2",
+      "topic": "Evilandra Meta Progression Invasion End 2",
+      "en": "I have forever. Can you say the same?",
+      "tr": "Benim sonsuzluğum var. Senin de var mı?"
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionEnd3",
+      "topic": "Evilandra Meta Progression Invasion End 3",
+      "en": "Eventually, you will fall.",
+      "tr": "Er geç düşeceksin."
+    },
+    {
+      "id": "EvilandraMetaProgressionInvasionEnd4",
+      "topic": "Evilandra Meta Progression Invasion End 4",
+      "en": "It is only a matter of time.",
+      "tr": "Sadece vakit meselesi."
+    },
+    {
+      "id": "EvilandraEndgameRandom",
+      "topic": "Evilandra Endgame Random",
+      "en": "Who do you think you are?",
+      "tr": "Sen kim olduğunu sanıyorsun?"
+    },
+    {
+      "id": "EvilandraEndgame2",
+      "topic": "Evilandra Endgame 2",
+      "en": "Who do you think I am?",
+      "tr": "Peki ben kim olduğumu sanıyorum?"
+    },
+    {
+      "id": "EvilandraEndgame3",
+      "topic": "Evilandra Endgame 3",
+      "en": "You have no idea what forces you toy with.",
+      "tr": "Hangi güçlerle oynadığın hakkında hiçbir fikrin yok."
+    },
+    {
+      "id": "EvilandraEndgame4",
+      "topic": "Evilandra Endgame 4",
+      "en": "I cannot let you leave here!",
+      "tr": "Buradan çıkmana izin veremem!"
+    },
+    {
+      "id": "EvilandraEndgame5",
+      "topic": "Evilandra Endgame 5",
+      "en": "End of all hope!",
+      "tr": "Bütün umutların sonu!"
+    },
+    {
+      "id": "EvilandraEndgame6",
+      "topic": "Evilandra Endgame 6",
+      "en": "You must be destroyed!",
+      "tr": "Yok edilmelisin!"
+    },
+    {
+      "id": "EvilandraEndgame7",
+      "topic": "Evilandra Endgame 7",
+      "en": "You are a flawed creation!",
+      "tr": "Kusurlu bir yaratımsın!"
+    },
+    {
+      "id": "EvilandraEndgame8",
+      "topic": "Evilandra Endgame 8",
+      "en": "Neither of us will ever leave this place.",
+      "tr": "İkimiz de bu yerden çıkamayacağız."
+    },
+    {
+      "id": "EvilandraEndgameQuestRandom",
+      "topic": "Evilandra Endgame Quest Random",
+      "en": "You seek to shape this world to further your own goals. We are not unalike.",
+      "tr": "Bu dünyayı kendi amaçların için biçimlendirmek istiyorsun. Birbirimizden pek farklı değiliz."
+    },
+    {
+      "id": "KalandraHideoutCommentRandom",
+      "topic": "Kalandra Hideout Comment Random",
+      "en": "Wisdom and patience walk as one.",
+      "tr": "Bilgelikle sabır el ele yürür."
+    },
+    {
+      "id": "KalandraHideoutComment2",
+      "topic": "Kalandra Hideout Comment 2",
+      "en": "The wind spoke of your approach.",
+      "tr": "Rüzgâr geleceğini fısıldamıştı."
+    },
+    {
+      "id": "KalandraHideoutComment4",
+      "topic": "Kalandra Hideout Comment 4",
+      "en": "Wisdom is the offspring of Suffering and Time.",
+      "tr": "Bilgelik, Acı ile Zaman'ın çocuğudur."
+    },
+    {
+      "id": "KalandraHideoutComment5",
+      "topic": "Kalandra Hideout Comment 5",
+      "en": "Have you ever contemplated eternity?",
+      "tr": "Hiç sonsuzluğu düşündün mü?"
+    },
+    {
+      "id": "KalandraHideoutComment6",
+      "topic": "Kalandra Hideout Comment 6",
+      "en": "One day, you will fly.",
+      "tr": "Bir gün uçacaksın."
+    },
+    {
+      "id": "KalandraHideoutComment7",
+      "topic": "Kalandra Hideout Comment 7",
+      "en": "Time is my oldest enemy.",
+      "tr": "Zaman en eski düşmanım."
+    },
+    {
+      "id": "KalandraHideoutComment8",
+      "topic": "Kalandra Hideout Comment 8",
+      "en": "Where you are going depends on where you have been.",
+      "tr": "Nereye gideceğin, nereden geldiğine bağlı."
+    },
+    {
+      "id": "EvilandraHideoutCommentRandom",
+      "topic": "Evilandra Hideout Comment Random",
+      "en": "I have forever. Can you say the same?",
+      "tr": "Benim sonsuzluğum var. Senin de var mı?"
+    },
+    {
+      "id": "EvilandraHideoutComment2",
+      "topic": "Evilandra Hideout Comment 2",
+      "en": "Gloom overshadows the horizon, Wanderer.",
+      "tr": "Ufku kasvet bürüyor, Gezgin."
+    },
+    {
+      "id": "EvilandraHideoutComment4",
+      "topic": "Evilandra Hideout Comment 4",
+      "en": "Another human in pursuit of power. You're not special.",
+      "tr": "Güç peşinde koşan bir insan daha. Hiç de özel değilsin."
+    },
+    {
+      "id": "EvilandraHideoutComment5",
+      "topic": "Evilandra Hideout Comment 5",
+      "en": "Eventually, you will fall.",
+      "tr": "Er geç düşeceksin."
+    },
+    {
+      "id": "EvilandraHideoutComment6",
+      "topic": "Evilandra Hideout Comment 6",
+      "en": "It is only a matter of time.",
+      "tr": "Sadece vakit meselesi."
+    },
+    {
+      "id": "EvilandraHideoutComment7",
+      "topic": "Evilandra Hideout Comment 7",
+      "en": "Who do you think I am?",
+      "tr": "Peki ben kim olduğumu sanıyorum?"
+    },
+    {
+      "id": "EvilandraHideoutComment8",
+      "topic": "Evilandra Hideout Comment 8",
+      "en": "You seek to shape this world to further your own goals. We are not unalike.",
+      "tr": "Bu dünyayı kendi amaçların için biçimlendirmek istiyorsun. Birbirimizden pek farklı değiliz."
+    },
+    {
+      "id": "EvilandraHideoutFlyAway",
+      "topic": "Evilandra Hideout Fly Away",
+      "en": "Fah!",
+      "tr": "Hah!"
+    }
+  ]
+}

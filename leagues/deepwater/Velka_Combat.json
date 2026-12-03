@@ -1,0 +1,1194 @@
+{
+  "npc": "Velka_Combat",
+  "league": "deepwater",
+  "dialogues": [
+    {
+      "id": "Velka_Emerge_01_01",
+      "topic": "Velka_Emerge_01_01",
+      "en": "This salvage belongs to the Brinerot. Run for your life, if you know what's good for ya.",
+      "tr": "Bu kurtarma Brinerot'a ait. Canın kıymetliyse kaç."
+    },
+    {
+      "id": "Velka_Emerge_01_02",
+      "topic": "Velka_Emerge_01_02",
+      "en": "This salvage belongs to the Brinerot. Run for your life, if you know what's good for ya.",
+      "tr": "Bu kurtarma Brinerot'a ait. Canın kıymetliyse kaç."
+    },
+    {
+      "id": "Velka_Emerge_A",
+      "topic": "Velka_Emerge_A",
+      "en": "Ugh! You limey whelp. The Allflame is <i>{ours!}",
+      "tr": "Ugh! Seni kireç suyu piçi. Allflame <i>{bizim!}"
+    },
+    {
+      "id": "Velka_Emerge_B_Random",
+      "topic": "Velka_Emerge_B_Random",
+      "en": "I'll tear it from your hide!",
+      "tr": "Derinden sökeceğim onu!"
+    },
+    {
+      "id": "Velka_Emerge_B",
+      "topic": "Velka_Emerge_B",
+      "en": "I'll tear it from your hide!",
+      "tr": "Derinden sökeceğim onu!"
+    },
+    {
+      "id": "Velka_Transform_A",
+      "topic": "Velka_Transform_A",
+      "en": "This belongs to the Brinerot...",
+      "tr": "Bu Brinerot'a ait..."
+    },
+    {
+      "id": "Velka_Transform_B",
+      "topic": "Velka_Transform_B",
+      "en": "Run for your life, if you know what's good for ya.",
+      "tr": "Canın kıymetliyse kaç."
+    },
+    {
+      "id": "Velka_WaterSpit_Random",
+      "topic": "Velka_Water Spit_Random",
+      "en": "Brinehook's call!",
+      "tr": "Brinehook'un çağrısı!"
+    },
+    {
+      "id": "Velka_WaterSpit_2",
+      "topic": "Velka_Water Spit_2",
+      "en": "Brinehook's call!",
+      "tr": "Brinehook'un çağrısı!"
+    },
+    {
+      "id": "Velka_WaterSpit_3",
+      "topic": "Velka_Water Spit_3",
+      "en": "Brinehook's call!",
+      "tr": "Brinehook'un çağrısı!"
+    },
+    {
+      "id": "Velka_WaterSpit_4",
+      "topic": "Velka_Water Spit_4",
+      "en": "Storm's fury!",
+      "tr": "Fırtınanın öfkesi!"
+    },
+    {
+      "id": "Velka_WaterSpit_5",
+      "topic": "Velka_Water Spit_5",
+      "en": "Storm's fury!",
+      "tr": "Fırtınanın öfkesi!"
+    },
+    {
+      "id": "Velka_WaterSpit_6",
+      "topic": "Velka_Water Spit_6",
+      "en": "Storm's fury!",
+      "tr": "Fırtınanın öfkesi!"
+    },
+    {
+      "id": "Velka_WaterSpit_7",
+      "topic": "Velka_Water Spit_7",
+      "en": "Sea take ya!",
+      "tr": "Deniz alsın seni!"
+    },
+    {
+      "id": "Velka_WaterSpit_8",
+      "topic": "Velka_Water Spit_8",
+      "en": "Sea take ya!",
+      "tr": "Deniz alsın seni!"
+    },
+    {
+      "id": "Velka_WaterSpit_9",
+      "topic": "Velka_Water Spit_9",
+      "en": "Sea take ya!",
+      "tr": "Deniz alsın seni!"
+    },
+    {
+      "id": "Velka_BodySlamEel_Random",
+      "topic": "Velka_Body Slam Eel_Random",
+      "en": "I'll crush you!",
+      "tr": "Seni ezeceğim!"
+    },
+    {
+      "id": "Velka_BodySlamEel_2",
+      "topic": "Velka_Body Slam Eel_2",
+      "en": "I'll crush you!",
+      "tr": "Seni ezeceğim!"
+    },
+    {
+      "id": "Velka_BodySlamEel_3",
+      "topic": "Velka_Body Slam Eel_3",
+      "en": "I'll crush you!",
+      "tr": "Seni ezeceğim!"
+    },
+    {
+      "id": "Velka_BodySlamEel_4",
+      "topic": "Velka_Body Slam Eel_4",
+      "en": "Nothing but a bug!",
+      "tr": "Bir böcekten başka bir şey değilsin!"
+    },
+    {
+      "id": "Velka_BodySlamEel_5",
+      "topic": "Velka_Body Slam Eel_5",
+      "en": "Nothing but a bug!",
+      "tr": "Bir böcekten başka bir şey değilsin!"
+    },
+    {
+      "id": "Velka_BodySlamEel_6",
+      "topic": "Velka_Body Slam Eel_6",
+      "en": "Nothing but a bug!",
+      "tr": "Bir böcekten başka bir şey değilsin!"
+    },
+    {
+      "id": "Velka_BodySlamEel_7",
+      "topic": "Velka_Body Slam Eel_7",
+      "en": "Be gone with ya!",
+      "tr": "Defol git!"
+    },
+    {
+      "id": "Velka_BodySlamEel_8",
+      "topic": "Velka_Body Slam Eel_8",
+      "en": "Be gone with ya!",
+      "tr": "Defol git!"
+    },
+    {
+      "id": "Velka_BodySlamEel_9",
+      "topic": "Velka_Body Slam Eel_9",
+      "en": "Be gone with ya!",
+      "tr": "Defol git!"
+    },
+    {
+      "id": "Velka_LightningSurge_Random",
+      "topic": "Velka_Lightning Surge_Random",
+      "en": "Fear the storm!",
+      "tr": "Fırtınadan kork!"
+    },
+    {
+      "id": "Velka_LightningSurge_2",
+      "topic": "Velka_Lightning Surge_2",
+      "en": "Fear the storm!",
+      "tr": "Fırtınadan kork!"
+    },
+    {
+      "id": "Velka_LightningSurge_3",
+      "topic": "Velka_Lightning Surge_3",
+      "en": "Fear the storm!",
+      "tr": "Fırtınadan kork!"
+    },
+    {
+      "id": "Velka_LightningSurge_4",
+      "topic": "Velka_Lightning Surge_4",
+      "en": "Gave ya fair warning!",
+      "tr": "Adil uyarı verdim!"
+    },
+    {
+      "id": "Velka_LightningSurge_5",
+      "topic": "Velka_Lightning Surge_5",
+      "en": "Gave ya fair warning!",
+      "tr": "Adil uyarı verdim!"
+    },
+    {
+      "id": "Velka_LightningSurge_6",
+      "topic": "Velka_Lightning Surge_6",
+      "en": "Gave ya fair warning!",
+      "tr": "Adil uyarı verdim!"
+    },
+    {
+      "id": "Velka_LightningSurge_7",
+      "topic": "Velka_Lightning Surge_7",
+      "en": "Now... you die!",
+      "tr": "Şimdi... ölürsün!"
+    },
+    {
+      "id": "Velka_LightningSurge_8",
+      "topic": "Velka_Lightning Surge_8",
+      "en": "Now... you die!",
+      "tr": "Şimdi... ölürsün!"
+    },
+    {
+      "id": "Velka_LightningSurge_9",
+      "topic": "Velka_Lightning Surge_9",
+      "en": "Now... you die!",
+      "tr": "Şimdi... ölürsün!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_Random",
+      "topic": "Velka_Eel Rider Leap_Random",
+      "en": "Too fast for ya!",
+      "tr": "Sana göre çok hızlı!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_2",
+      "topic": "Velka_Eel Rider Leap_2",
+      "en": "Too fast for ya!",
+      "tr": "Sana göre çok hızlı!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_3",
+      "topic": "Velka_Eel Rider Leap_3",
+      "en": "Too fast for ya!",
+      "tr": "Sana göre çok hızlı!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_4",
+      "topic": "Velka_Eel Rider Leap_4",
+      "en": "Ha! Too fast!",
+      "tr": "Ha! Çok hızlı!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_5",
+      "topic": "Velka_Eel Rider Leap_5",
+      "en": "Ha! Too fast!",
+      "tr": "Ha! Çok hızlı!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_6",
+      "topic": "Velka_Eel Rider Leap_6",
+      "en": "Ha! Too fast!",
+      "tr": "Ha! Çok hızlı!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_7",
+      "topic": "Velka_Eel Rider Leap_7",
+      "en": "Bolting leap!",
+      "tr": "Çakan sıçrayış!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_8",
+      "topic": "Velka_Eel Rider Leap_8",
+      "en": "Bolting leap!",
+      "tr": "Çakan sıçrayış!"
+    },
+    {
+      "id": "Velka_EelRiderLeap_9",
+      "topic": "Velka_Eel Rider Leap_9",
+      "en": "Bolting leap!",
+      "tr": "Çakan sıçrayış!"
+    },
+    {
+      "id": "Velka_WaterJet_Random",
+      "topic": "Velka_Water Jet_Random",
+      "en": "Thirsty? You won't be!",
+      "tr": "Susadın mı? Susamayacaksın!"
+    },
+    {
+      "id": "Velka_WaterJet_2",
+      "topic": "Velka_Water Jet_2",
+      "en": "Thirsty? You won't be!",
+      "tr": "Susadın mı? Susamayacaksın!"
+    },
+    {
+      "id": "Velka_WaterJet_3",
+      "topic": "Velka_Water Jet_3",
+      "en": "Thirsty? You won't be!",
+      "tr": "Susadın mı? Susamayacaksın!"
+    },
+    {
+      "id": "Velka_WaterJet_4",
+      "topic": "Velka_Water Jet_4",
+      "en": "Drown in it!",
+      "tr": "İçinde boğul!"
+    },
+    {
+      "id": "Velka_WaterJet_5",
+      "topic": "Velka_Water Jet_5",
+      "en": "Drown in it!",
+      "tr": "İçinde boğul!"
+    },
+    {
+      "id": "Velka_WaterJet_6",
+      "topic": "Velka_Water Jet_6",
+      "en": "Drown in it!",
+      "tr": "İçinde boğul!"
+    },
+    {
+      "id": "Velka_WaterJet_7",
+      "topic": "Velka_Water Jet_7",
+      "en": "Blast 'em!",
+      "tr": "Patlat onları!"
+    },
+    {
+      "id": "Velka_WaterJet_8",
+      "topic": "Velka_Water Jet_8",
+      "en": "Blast 'em!",
+      "tr": "Patlat onları!"
+    },
+    {
+      "id": "Velka_WaterJet_9",
+      "topic": "Velka_Water Jet_9",
+      "en": "Blast 'em!",
+      "tr": "Patlat onları!"
+    },
+    {
+      "id": "Velka_LightningSpit_Random",
+      "topic": "Velka_Lightning Spit_Random",
+      "en": "Box 'em in!",
+      "tr": "Köşeye sıkıştır!"
+    },
+    {
+      "id": "Velka_LightningSpit_2",
+      "topic": "Velka_Lightning Spit_2",
+      "en": "Box 'em in!",
+      "tr": "Köşeye sıkıştır!"
+    },
+    {
+      "id": "Velka_LightningSpit_3",
+      "topic": "Velka_Lightning Spit_3",
+      "en": "Box 'em in!",
+      "tr": "Köşeye sıkıştır!"
+    },
+    {
+      "id": "Velka_LightningSpit_4",
+      "topic": "Velka_Lightning Spit_4",
+      "en": "Can't run forever!",
+      "tr": "Sonsuza dek kaçamazsın!"
+    },
+    {
+      "id": "Velka_LightningSpit_5",
+      "topic": "Velka_Lightning Spit_5",
+      "en": "Can't run forever!",
+      "tr": "Sonsuza dek kaçamazsın!"
+    },
+    {
+      "id": "Velka_LightningSpit_6",
+      "topic": "Velka_Lightning Spit_6",
+      "en": "Can't run forever!",
+      "tr": "Sonsuza dek kaçamazsın!"
+    },
+    {
+      "id": "Velka_LightningSpit_7",
+      "topic": "Velka_Lightning Spit_7",
+      "en": "Watch your step! Ha!",
+      "tr": "Adımına dikkat et! Ha!"
+    },
+    {
+      "id": "Velka_LightningSpit_8",
+      "topic": "Velka_Lightning Spit_8",
+      "en": "Watch your step! Ha!",
+      "tr": "Adımına dikkat et! Ha!"
+    },
+    {
+      "id": "Velka_ReEmerge_Random",
+      "topic": "Velka_Re Emerge_Random",
+      "en": "Cressie! Get 'em!",
+      "tr": "Cressie! Al onları!"
+    },
+    {
+      "id": "Velka_ReEmerge_2",
+      "topic": "Velka_Re Emerge_2",
+      "en": "Cressie! Get 'em!",
+      "tr": "Cressie! Al onları!"
+    },
+    {
+      "id": "Velka_ReEmerge_3",
+      "topic": "Velka_Re Emerge_3",
+      "en": "Cressie! Get 'em!",
+      "tr": "Cressie! Al onları!"
+    },
+    {
+      "id": "Velka_ReEmerge_4",
+      "topic": "Velka_Re Emerge_4",
+      "en": "Let's show 'em what we can do.",
+      "tr": "Gösterelim ne yapabiliyoruz."
+    },
+    {
+      "id": "Velka_ReEmerge_5",
+      "topic": "Velka_Re Emerge_5",
+      "en": "Let's show 'em what we can do.",
+      "tr": "Gösterelim ne yapabiliyoruz."
+    },
+    {
+      "id": "Velka_ReEmerge_6",
+      "topic": "Velka_Re Emerge_6",
+      "en": "Let's show 'em what we can do.",
+      "tr": "Gösterelim ne yapabiliyoruz."
+    },
+    {
+      "id": "Velka_ReEmerge_07_DNU",
+      "topic": "Velka_Re Emerge_07_DNU",
+      "en": "You're gonna feel this one.",
+      "tr": "Bunu hissedeceksin."
+    },
+    {
+      "id": "Velka_ReEmerge__08_DNU",
+      "topic": "Velka_Re Emerge__08_DNU",
+      "en": "You're gonna feel this one.",
+      "tr": "Bunu hissedeceksin."
+    },
+    {
+      "id": "Velka_ReEmerge_09_DNU",
+      "topic": "Velka_Re Emerge_09_DNU",
+      "en": "You're gonna feel this one.",
+      "tr": "Bunu hissedeceksin."
+    },
+    {
+      "id": "Velka_Bite_Random",
+      "topic": "Velka_Bite_Random",
+      "en": "Cressie, teeth!",
+      "tr": "Cressie, dişler!"
+    },
+    {
+      "id": "Velka_Bite_2",
+      "topic": "Velka_Bite_2",
+      "en": "Cressie, teeth!",
+      "tr": "Cressie, dişler!"
+    },
+    {
+      "id": "Velka_Bite_3",
+      "topic": "Velka_Bite_3",
+      "en": "Cressie, teeth!",
+      "tr": "Cressie, dişler!"
+    },
+    {
+      "id": "Velka_Bite_4",
+      "topic": "Velka_Bite_4",
+      "en": "Careful now!",
+      "tr": "Dikkat et şimdi!"
+    },
+    {
+      "id": "Velka_Bite_5",
+      "topic": "Velka_Bite_5",
+      "en": "Careful now!",
+      "tr": "Dikkat et şimdi!"
+    },
+    {
+      "id": "Velka_Bite_6",
+      "topic": "Velka_Bite_6",
+      "en": "Careful now!",
+      "tr": "Dikkat et şimdi!"
+    },
+    {
+      "id": "Velka_Bite_7",
+      "topic": "Velka_Bite_7",
+      "en": "Cressie, chomp!",
+      "tr": "Cressie, ısır!"
+    },
+    {
+      "id": "Velka_Bite_8",
+      "topic": "Velka_Bite_8",
+      "en": "Cressie, chomp!",
+      "tr": "Cressie, ısır!"
+    },
+    {
+      "id": "Velka_Bite_9",
+      "topic": "Velka_Bite_9",
+      "en": "Cressie, chomp!",
+      "tr": "Cressie, ısır!"
+    },
+    {
+      "id": "Velka_Bite_10",
+      "topic": "Velka_Bite_10",
+      "en": "Cressie, chomp!",
+      "tr": "Cressie, ısır!"
+    },
+    {
+      "id": "Velka_BodySlam_Random",
+      "topic": "Velka_Body Slam_Random",
+      "en": "Cressie, slam!",
+      "tr": "Cressie, çarp!"
+    },
+    {
+      "id": "Velka_BodySlam_2",
+      "topic": "Velka_Body Slam_2",
+      "en": "Cressie, slam!",
+      "tr": "Cressie, çarp!"
+    },
+    {
+      "id": "Velka_BodySlam_3",
+      "topic": "Velka_Body Slam_3",
+      "en": "Cressie, slam!",
+      "tr": "Cressie, çarp!"
+    },
+    {
+      "id": "Velka_BodySlam_4",
+      "topic": "Velka_Body Slam_4",
+      "en": "Cressie, get 'em!",
+      "tr": "Cressie, al onları!"
+    },
+    {
+      "id": "Velka_BodySlam_5",
+      "topic": "Velka_Body Slam_5",
+      "en": "Cressie, get 'em!",
+      "tr": "Cressie, al onları!"
+    },
+    {
+      "id": "Velka_BodySlam_6",
+      "topic": "Velka_Body Slam_6",
+      "en": "Cressie, get 'em!",
+      "tr": "Cressie, al onları!"
+    },
+    {
+      "id": "Velka_BodySlam_7",
+      "topic": "Velka_Body Slam_7",
+      "en": "Cressie, go!",
+      "tr": "Cressie, hadi!"
+    },
+    {
+      "id": "Velka_BodySlam_8",
+      "topic": "Velka_Body Slam_8",
+      "en": "Cressie, go!",
+      "tr": "Cressie, hadi!"
+    },
+    {
+      "id": "Velka_BodySlam_9",
+      "topic": "Velka_Body Slam_9",
+      "en": "Cressie, go!",
+      "tr": "Cressie, hadi!"
+    },
+    {
+      "id": "Velka_Arc_Random",
+      "topic": "Velka_Arc_Random",
+      "en": "Snap!",
+      "tr": "Çat!"
+    },
+    {
+      "id": "Velka_Arc_2",
+      "topic": "Velka_Arc_2",
+      "en": "Snap!",
+      "tr": "Çat!"
+    },
+    {
+      "id": "Velka_Arc_3",
+      "topic": "Velka_Arc_3",
+      "en": "Snap!",
+      "tr": "Çat!"
+    },
+    {
+      "id": "Velka_Arc_4",
+      "topic": "Velka_Arc_4",
+      "en": "Arcbolt!",
+      "tr": "Arcbolt!"
+    },
+    {
+      "id": "Velka_Arc_5",
+      "topic": "Velka_Arc_5",
+      "en": "Arcbolt!",
+      "tr": "Arcbolt!"
+    },
+    {
+      "id": "Velka_Arc_6",
+      "topic": "Velka_Arc_6",
+      "en": "Arcbolt!",
+      "tr": "Arcbolt!"
+    },
+    {
+      "id": "Velka_CastWave_Random",
+      "topic": "Velka_Cast Wave_Random",
+      "en": "Drown!",
+      "tr": "Boğul!"
+    },
+    {
+      "id": "Velka_CastWave_2",
+      "topic": "Velka_Cast Wave_2",
+      "en": "Drown!",
+      "tr": "Boğul!"
+    },
+    {
+      "id": "Velka_CastWave_3",
+      "topic": "Velka_Cast Wave_3",
+      "en": "Drown!",
+      "tr": "Boğul!"
+    },
+    {
+      "id": "Velka_CastWave_4",
+      "topic": "Velka_Cast Wave_4",
+      "en": "Blast!",
+      "tr": "Patla!"
+    },
+    {
+      "id": "Velka_CastWave_5",
+      "topic": "Velka_Cast Wave_5",
+      "en": "Blast!",
+      "tr": "Patla!"
+    },
+    {
+      "id": "Velka_CastWave_6",
+      "topic": "Velka_Cast Wave_6",
+      "en": "Blast!",
+      "tr": "Patla!"
+    },
+    {
+      "id": "Velka_CastWave_7",
+      "topic": "Velka_Cast Wave_7",
+      "en": "Catch!",
+      "tr": "Yakala!"
+    },
+    {
+      "id": "Velka_CastWave_8",
+      "topic": "Velka_Cast Wave_8",
+      "en": "Catch!",
+      "tr": "Yakala!"
+    },
+    {
+      "id": "Velka_CastWave_9",
+      "topic": "Velka_Cast Wave_9",
+      "en": "Catch!",
+      "tr": "Yakala!"
+    },
+    {
+      "id": "Velka_LightningBolt_Random",
+      "topic": "Velka_Lightning Bolt_Random",
+      "en": "Take this!",
+      "tr": "Al şunu!"
+    },
+    {
+      "id": "Velka_LightningBolt_2",
+      "topic": "Velka_Lightning Bolt_2",
+      "en": "Take this!",
+      "tr": "Al şunu!"
+    },
+    {
+      "id": "Velka_LightningBolt_3",
+      "topic": "Velka_Lightning Bolt_3",
+      "en": "Take this!",
+      "tr": "Al şunu!"
+    },
+    {
+      "id": "Velka_LightningBolt_4",
+      "topic": "Velka_Lightning Bolt_4",
+      "en": "Stand right there...",
+      "tr": "Tam orada dur..."
+    },
+    {
+      "id": "Velka_LightningBolt_5",
+      "topic": "Velka_Lightning Bolt_5",
+      "en": "Stand right there...",
+      "tr": "Tam orada dur..."
+    },
+    {
+      "id": "Velka_LightningBolt_6",
+      "topic": "Velka_Lightning Bolt_6",
+      "en": "Stand right there...",
+      "tr": "Tam orada dur..."
+    },
+    {
+      "id": "Velka_LightningLash_Random",
+      "topic": "Velka_Lightning Lash_Random",
+      "en": "Face my power!",
+      "tr": "Gücümle yüzleş!"
+    },
+    {
+      "id": "Velka_LightningLash_2",
+      "topic": "Velka_Lightning Lash_2",
+      "en": "Face my power!",
+      "tr": "Gücümle yüzleş!"
+    },
+    {
+      "id": "Velka_LightningLash_3",
+      "topic": "Velka_Lightning Lash_3",
+      "en": "Face my power!",
+      "tr": "Gücümle yüzleş!"
+    },
+    {
+      "id": "Velka_LightningLash_4",
+      "topic": "Velka_Lightning Lash_4",
+      "en": "Brinehook damn you!",
+      "tr": "Brinehook lanet etsin seni!"
+    },
+    {
+      "id": "Velka_LightningLash_5",
+      "topic": "Velka_Lightning Lash_5",
+      "en": "Brinehook damn you!",
+      "tr": "Brinehook lanet etsin seni!"
+    },
+    {
+      "id": "Velka_LightningLash_6",
+      "topic": "Velka_Lightning Lash_6",
+      "en": "Brinehook damn you!",
+      "tr": "Brinehook lanet etsin seni!"
+    },
+    {
+      "id": "Velka_LightningLash_7",
+      "topic": "Velka_Lightning Lash_7",
+      "en": "Lightning lash!",
+      "tr": "Yıldırım kamçısı!"
+    },
+    {
+      "id": "Velka_LightningLash_8",
+      "topic": "Velka_Lightning Lash_8",
+      "en": "Lightning lash!",
+      "tr": "Yıldırım kamçısı!"
+    },
+    {
+      "id": "Velka_LightningLash_9",
+      "topic": "Velka_Lightning Lash_9",
+      "en": "Lightning lash!",
+      "tr": "Yıldırım kamçısı!"
+    },
+    {
+      "id": "Velka_ChannelStart_Random",
+      "topic": "Velka_Channel Start_Random",
+      "en": "Got somethin' for ya.",
+      "tr": "Sana bir şeyim var."
+    },
+    {
+      "id": "Velka_ChannelStart_2",
+      "topic": "Velka_Channel Start_2",
+      "en": "Got somethin' for ya.",
+      "tr": "Sana bir şeyim var."
+    },
+    {
+      "id": "Velka_ChannelStart_3",
+      "topic": "Velka_Channel Start_3",
+      "en": "Got somethin' for ya.",
+      "tr": "Sana bir şeyim var."
+    },
+    {
+      "id": "Velka_ChannelStart_4",
+      "topic": "Velka_Channel Start_4",
+      "en": "Got somethin' for ya.",
+      "tr": "Sana bir şeyim var."
+    },
+    {
+      "id": "Velka_ChannelStart_5",
+      "topic": "Velka_Channel Start_5",
+      "en": "Now!",
+      "tr": "Şimdi!"
+    },
+    {
+      "id": "Velka_ChannelStart_6",
+      "topic": "Velka_Channel Start_6",
+      "en": "Now!",
+      "tr": "Şimdi!"
+    },
+    {
+      "id": "Velka_ChannelStart_7",
+      "topic": "Velka_Channel Start_7",
+      "en": "Now!",
+      "tr": "Şimdi!"
+    },
+    {
+      "id": "Velka_StormCall_Random",
+      "topic": "Velka_Storm Call_Random",
+      "en": "Face the power of the Brinerot!",
+      "tr": "Brinerot'un gücüyle yüzleş!"
+    },
+    {
+      "id": "Velka_StormCall_2",
+      "topic": "Velka_Storm Call_2",
+      "en": "Face the power of the Brinerot!",
+      "tr": "Brinerot'un gücüyle yüzleş!"
+    },
+    {
+      "id": "Velka_StormCall_3",
+      "topic": "Velka_Storm Call_3",
+      "en": "There's more to this than you know!",
+      "tr": "Bunda bildiğinden fazlası var!"
+    },
+    {
+      "id": "Velka_StormCall_4",
+      "topic": "Velka_Storm Call_4",
+      "en": "There's more to this than you know!",
+      "tr": "Bunda bildiğinden fazlası var!"
+    },
+    {
+      "id": "Velka_StormCall_5",
+      "topic": "Velka_Storm Call_5",
+      "en": "There's more to this than you know!",
+      "tr": "Bunda bildiğinden fazlası var!"
+    },
+    {
+      "id": "Velka_StormCall_6",
+      "topic": "Velka_Storm Call_6",
+      "en": "Wanna see Brinehook's little trick?",
+      "tr": "Brinehook'un küçük numarasını görmek ister misin?"
+    },
+    {
+      "id": "Velka_StormCall_7",
+      "topic": "Velka_Storm Call_7",
+      "en": "Wanna see Brinehook's little trick?",
+      "tr": "Brinehook'un küçük numarasını görmek ister misin?"
+    },
+    {
+      "id": "Velka_DefensiveCurl_Random",
+      "topic": "Velka_Defensive Curl_Random",
+      "en": "Enough!",
+      "tr": "Yeter!"
+    },
+    {
+      "id": "Velka_DefensiveCurl_2",
+      "topic": "Velka_Defensive Curl_2",
+      "en": "Enough!",
+      "tr": "Yeter!"
+    },
+    {
+      "id": "Velka_DefensiveCurl_3",
+      "topic": "Velka_Defensive Curl_3",
+      "en": "Enough!",
+      "tr": "Yeter!"
+    },
+    {
+      "id": "Velka_DefensiveCurl_4",
+      "topic": "Velka_Defensive Curl_4",
+      "en": "Not now, not ever!",
+      "tr": "Şimdi değil, asla!"
+    },
+    {
+      "id": "Velka_DefensiveCurl_5",
+      "topic": "Velka_Defensive Curl_5",
+      "en": "Not now, not ever!",
+      "tr": "Şimdi değil, asla!"
+    },
+    {
+      "id": "Velka_DefensiveCurl_6",
+      "topic": "Velka_Defensive Curl_6",
+      "en": "Not now, not ever!",
+      "tr": "Şimdi değil, asla!"
+    },
+    {
+      "id": "Velka_QuickLeap_Random",
+      "topic": "Velka_Quick Leap_Random",
+      "en": "Can't corner me!",
+      "tr": "Beni köşeye sıkıştıramazsın!"
+    },
+    {
+      "id": "Velka_QuickLeap_2",
+      "topic": "Velka_Quick Leap_2",
+      "en": "Can't corner me!",
+      "tr": "Beni köşeye sıkıştıramazsın!"
+    },
+    {
+      "id": "Velka_QuickLeap_3",
+      "topic": "Velka_Quick Leap_3",
+      "en": "Can't corner me!",
+      "tr": "Beni köşeye sıkıştıramazsın!"
+    },
+    {
+      "id": "Velka_QuickLeap_4",
+      "topic": "Velka_Quick Leap_4",
+      "en": "Watch this!",
+      "tr": "Şuna bak!"
+    },
+    {
+      "id": "Velka_QuickLeap_5",
+      "topic": "Velka_Quick Leap_5",
+      "en": "Watch this!",
+      "tr": "Şuna bak!"
+    },
+    {
+      "id": "Velka_QuickLeap_6",
+      "topic": "Velka_Quick Leap_6",
+      "en": "Watch this!",
+      "tr": "Şuna bak!"
+    },
+    {
+      "id": "Velka_QuickLeap_7",
+      "topic": "Velka_Quick Leap_7",
+      "en": "Not even close!",
+      "tr": "Yanından bile geçmedi!"
+    },
+    {
+      "id": "Velka_QuickLeap_8",
+      "topic": "Velka_Quick Leap_8",
+      "en": "Not even close!",
+      "tr": "Yanından bile geçmedi!"
+    },
+    {
+      "id": "Velka_QuickLeap_9",
+      "topic": "Velka_Quick Leap_9",
+      "en": "Not even close!",
+      "tr": "Yanından bile geçmedi!"
+    },
+    {
+      "id": "Velka_Multistab_Random",
+      "topic": "Velka_Multistab_Random",
+      "en": "Give me your blood!",
+      "tr": "Kanını ver bana!"
+    },
+    {
+      "id": "Velka_Multistab_2",
+      "topic": "Velka_Multistab_2",
+      "en": "Give me your blood!",
+      "tr": "Kanını ver bana!"
+    },
+    {
+      "id": "Velka_Multistab_3",
+      "topic": "Velka_Multistab_3",
+      "en": "Give me your blood!",
+      "tr": "Kanını ver bana!"
+    },
+    {
+      "id": "Velka_Multistab_4",
+      "topic": "Velka_Multistab_4",
+      "en": "Yes yes yes!",
+      "tr": "Evet evet evet!"
+    },
+    {
+      "id": "Velka_Multistab_5",
+      "topic": "Velka_Multistab_5",
+      "en": "Yes yes yes!",
+      "tr": "Evet evet evet!"
+    },
+    {
+      "id": "Velka_Multistab_6",
+      "topic": "Velka_Multistab_6",
+      "en": "Yes yes yes!",
+      "tr": "Evet evet evet!"
+    },
+    {
+      "id": "Velka_Multistab_7",
+      "topic": "Velka_Multistab_7",
+      "en": "Die die die die die!",
+      "tr": "Öl öl öl öl öl!"
+    },
+    {
+      "id": "Velka_Multistab_8",
+      "topic": "Velka_Multistab_8",
+      "en": "Die die die die die!",
+      "tr": "Öl öl öl öl öl!"
+    },
+    {
+      "id": "Velka_Multistab_9",
+      "topic": "Velka_Multistab_9",
+      "en": "Die die die die die!",
+      "tr": "Öl öl öl öl öl!"
+    },
+    {
+      "id": "Velka_CurlMultistab_Random",
+      "topic": "Velka_Curl Multistab_Random",
+      "en": "Get off of me!",
+      "tr": "Çekil üzerimden!"
+    },
+    {
+      "id": "Velka_CurlMultistab_2",
+      "topic": "Velka_Curl Multistab_2",
+      "en": "Get off of me!",
+      "tr": "Çekil üzerimden!"
+    },
+    {
+      "id": "Velka_CurlMultistab_3",
+      "topic": "Velka_Curl Multistab_3",
+      "en": "Get off of me!",
+      "tr": "Çekil üzerimden!"
+    },
+    {
+      "id": "Velka_CurlMultistab_4",
+      "topic": "Velka_Curl Multistab_4",
+      "en": "Back off!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "id": "Velka_CurlMultistab_5",
+      "topic": "Velka_Curl Multistab_5",
+      "en": "Back off!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "id": "Velka_CurlMultistab_6",
+      "topic": "Velka_Curl Multistab_6",
+      "en": "Back off!",
+      "tr": "Geri çekil!"
+    },
+    {
+      "id": "Velka_CurlMultistab_7",
+      "topic": "Velka_Curl Multistab_7",
+      "en": "Gotcha!",
+      "tr": "Yakaladım!"
+    },
+    {
+      "id": "Velka_CurlMultistab_8",
+      "topic": "Velka_Curl Multistab_8",
+      "en": "Gotcha!",
+      "tr": "Yakaladım!"
+    },
+    {
+      "id": "Velka_CurlMultistab_9",
+      "topic": "Velka_Curl Multistab_9",
+      "en": "Gotcha!",
+      "tr": "Yakaladım!"
+    },
+    {
+      "id": "Velka_Warcry_Random",
+      "topic": "Velka_Warcry_Random",
+      "en": "I will not be taken down by <i>{you}!",
+      "tr": "<i>{Senin} tarafından alaşağı edilmeyeceğim!"
+    },
+    {
+      "id": "Velka_Warcry_2",
+      "topic": "Velka_Warcry_2",
+      "en": "I will <i>{not} be taken down by you!",
+      "tr": "<i>{Senin} tarafından alaşağı edilmeyeceğim!"
+    },
+    {
+      "id": "Velka_Warcry_3",
+      "topic": "Velka_Warcry_3",
+      "en": "I will not be taken down by <i>{you}!",
+      "tr": "<i>{Senin} tarafından alaşağı edilmeyeceğim!"
+    },
+    {
+      "id": "Velka_Warcry_4",
+      "topic": "Velka_Warcry_4",
+      "en": "You haven't even seen my true power!",
+      "tr": "Gerçek gücümü daha görmedin bile!"
+    },
+    {
+      "id": "Velka_Warcry_5",
+      "topic": "Velka_Warcry_5",
+      "en": "You haven't even seen my true power!",
+      "tr": "Gerçek gücümü daha görmedin bile!"
+    },
+    {
+      "id": "Velka_Warcry_6",
+      "topic": "Velka_Warcry_6",
+      "en": "You haven't even seen my true power!",
+      "tr": "Gerçek gücümü daha görmedin bile!"
+    },
+    {
+      "id": "Velka_Warcry_7",
+      "topic": "Velka_Warcry_7",
+      "en": "Dark forces of the sea, aid me!",
+      "tr": "Denizin karanlık güçleri, bana yardım edin!"
+    },
+    {
+      "id": "Velka_Warcry_8",
+      "topic": "Velka_Warcry_8",
+      "en": "Dark forces of the sea, aid me!",
+      "tr": "Denizin karanlık güçleri, bana yardım edin!"
+    },
+    {
+      "id": "Velka_Warcry_9",
+      "topic": "Velka_Warcry_9",
+      "en": "Dark forces of the sea, aid me!",
+      "tr": "Denizin karanlık güçleri, bana yardım edin!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_Random",
+      "topic": "Velka_Barnacle Cascade_Random",
+      "en": "Hope you got your sea legs!",
+      "tr": "Umarım denizci bacaklarını bulmuşsundur!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_2",
+      "topic": "Velka_Barnacle Cascade_2",
+      "en": "Hope you got your sea legs!",
+      "tr": "Umarım denizci bacaklarını bulmuşsundur!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_3",
+      "topic": "Velka_Barnacle Cascade_3",
+      "en": "Hope you got your sea legs!",
+      "tr": "Umarım denizci bacaklarını bulmuşsundur!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_4",
+      "topic": "Velka_Barnacle Cascade_4",
+      "en": "Crushing tide!",
+      "tr": "Ezici gelgit!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_5",
+      "topic": "Velka_Barnacle Cascade_5",
+      "en": "Crushing tide!",
+      "tr": "Ezici gelgit!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_6",
+      "topic": "Velka_Barnacle Cascade_6",
+      "en": "Crushing tide!",
+      "tr": "Ezici gelgit!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_7",
+      "topic": "Velka_Barnacle Cascade_7",
+      "en": "Jaws of the deep!",
+      "tr": "Derinin çeneleri!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_8",
+      "topic": "Velka_Barnacle Cascade_8",
+      "en": "Jaws of the deep!",
+      "tr": "Derinin çeneleri!"
+    },
+    {
+      "id": "Velka_BarnacleCascade_9",
+      "topic": "Velka_Barnacle Cascade_9",
+      "en": "Jaws of the deep!",
+      "tr": "Derinin çeneleri!"
+    },
+    {
+      "id": "Velka_CressieDeath_Random",
+      "topic": "Velka_Cressie Death_Random",
+      "en": "Cressie! No...",
+      "tr": "Cressie! Hayır..."
+    },
+    {
+      "id": "Velka_CressieDeath_2",
+      "topic": "Velka_Cressie Death_2",
+      "en": "Cressie!",
+      "tr": "Cressie!"
+    },
+    {
+      "id": "Velka_CressieDeath_3",
+      "topic": "Velka_Cressie Death_3",
+      "en": "Cressie! No...",
+      "tr": "Cressie! Hayır..."
+    },
+    {
+      "id": "Velka_DeathShort_Random",
+      "topic": "Velka_Death Short_Random",
+      "en": "I'll have my revenge...",
+      "tr": "İntikamımı alacağım..."
+    },
+    {
+      "id": "Velka_DeathShort_2",
+      "topic": "Velka_Death Short_2",
+      "en": "I'll have my revenge...",
+      "tr": "İntikamımı alacağım..."
+    },
+    {
+      "id": "Velka_Death_Random",
+      "topic": "Velka_Death_Random",
+      "en": "Nothin' ever dies... I'll have my revenge...",
+      "tr": "Hiçbir şey ölmez... intikamımı alacağım..."
+    },
+    {
+      "id": "Velka_Death_2",
+      "topic": "Velka_Death_2",
+      "en": "Nothin' ever dies... I'll have my revenge...",
+      "tr": "Hiçbir şey ölmez... intikamımı alacağım..."
+    },
+    {
+      "id": "Velka_Death_3",
+      "topic": "Velka_Death_3",
+      "en": "Cressie! No... I'm...sorry...",
+      "tr": "Cressie! Hayır... Üzgünüm..."
+    },
+    {
+      "id": "Velka_Death_4",
+      "topic": "Velka_Death_4",
+      "en": "Cressie! No... I'm...sorry...",
+      "tr": "Cressie! Hayır... Üzgünüm..."
+    },
+    {
+      "id": "Velka_PlayerDies_Random",
+      "topic": "Velka_Player Dies_Random",
+      "en": "I'll put your little spirit to work, then.",
+      "tr": "O zaman küçük ruhunu işe koşacağım."
+    },
+    {
+      "id": "Velka_PlayerDies_2",
+      "topic": "Velka_Player Dies_2",
+      "en": "I'll put your little spirit to work, then.",
+      "tr": "O zaman küçük ruhunu işe koşacağım."
+    },
+    {
+      "id": "Velka_PlayerDies_3",
+      "topic": "Velka_Player Dies_3",
+      "en": "I'll put your little spirit to work, then.",
+      "tr": "O zaman küçük ruhunu işe koşacağım."
+    },
+    {
+      "id": "Velka_PlayerDies_4",
+      "topic": "Velka_Player Dies_4",
+      "en": "Val shoulda just <i>{asked}. Brinerot code. I'da shared.",
+      "tr": "Val sadece <i>{sorsaydı.} Brinerot kuralı. Paylaşırdım."
+    },
+    {
+      "id": "Velka_PlayerDies_5",
+      "topic": "Velka_Player Dies_5",
+      "en": "Val shoulda just <i>{asked}. Brinerot code. I'da shared.",
+      "tr": "Val sadece <i>{sorsaydı.} Brinerot kuralı. Paylaşırdım."
+    },
+    {
+      "id": "Velka_PlayerDies_6",
+      "topic": "Velka_Player Dies_6",
+      "en": "Val shoulda just <i>{asked}. Brinerot code. I'da shared.",
+      "tr": "Val sadece <i>{sorsaydı.} Brinerot kuralı. Paylaşırdım."
+    }
+  ]
+}

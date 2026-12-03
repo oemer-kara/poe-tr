@@ -1,0 +1,384 @@
+{
+  "npc": "Varashta_Wild",
+  "league": "mirage",
+  "dialogues": [
+    {
+      "id": "Varashta_Introduction_Wild",
+      "topic": "Varashta_Introduction_Wild",
+      "en": "You there! Can you see me?",
+      "tr": "Sen! Beni görebiliyor musun?"
+    },
+    {
+      "id": "Varashta_Callout_Random",
+      "topic": "Varashta_Callout_Random",
+      "en": "Approach.",
+      "tr": "Yaklaş."
+    },
+    {
+      "id": "Varashta_Callout_2",
+      "topic": "Varashta_Callout_2",
+      "en": "Approach.",
+      "tr": "Yaklaş."
+    },
+    {
+      "id": "Varashta_Callout_3",
+      "topic": "Varashta_Callout_3",
+      "en": "Approach.",
+      "tr": "Yaklaş."
+    },
+    {
+      "id": "Varashta_Callout_4",
+      "topic": "Varashta_Callout_4",
+      "en": "Ready yourself.",
+      "tr": "Hazırlan."
+    },
+    {
+      "id": "Varashta_Callout_5",
+      "topic": "Varashta_Callout_5",
+      "en": "Ready yourself.",
+      "tr": "Hazırlan."
+    },
+    {
+      "id": "Varashta_Callout_6",
+      "topic": "Varashta_Callout_6",
+      "en": "Ready yourself.",
+      "tr": "Hazırlan."
+    },
+    {
+      "id": "Varashta_Callout_7",
+      "topic": "Varashta_Callout_7",
+      "en": "You've done well.",
+      "tr": "İyi iş çıkardın."
+    },
+    {
+      "id": "Varashta_Callout_8",
+      "topic": "Varashta_Callout_8",
+      "en": "You've done well.",
+      "tr": "İyi iş çıkardın."
+    },
+    {
+      "id": "Varashta_Callout_9",
+      "topic": "Varashta_Callout_9",
+      "en": "You've done well.",
+      "tr": "İyi iş çıkardın."
+    },
+    {
+      "id": "Varashta_Select_Random",
+      "topic": "Varashta_Select_Random",
+      "en": "Make your wish.",
+      "tr": "Dileğini söyle."
+    },
+    {
+      "id": "Varashta_Select_2",
+      "topic": "Varashta_Select_2",
+      "en": "Make your wish.",
+      "tr": "Dileğini söyle."
+    },
+    {
+      "id": "Varashta_Select_3",
+      "topic": "Varashta_Select_3",
+      "en": "Make your wish.",
+      "tr": "Dileğini söyle."
+    },
+    {
+      "id": "Varashta_Select_4",
+      "topic": "Varashta_Select_4",
+      "en": "Choose what you wish.",
+      "tr": "Dileğini seç."
+    },
+    {
+      "id": "Varashta_Select_5",
+      "topic": "Varashta_Select_5",
+      "en": "Choose what you wish.",
+      "tr": "Dileğini seç."
+    },
+    {
+      "id": "Varashta_Select_6",
+      "topic": "Varashta_Select_6",
+      "en": "Choose what you wish.",
+      "tr": "Dileğini seç."
+    },
+    {
+      "id": "Varashta_Select_7",
+      "topic": "Varashta_Select_7",
+      "en": "What is your desire?",
+      "tr": "Arzun nedir?"
+    },
+    {
+      "id": "Varashta_Select_8",
+      "topic": "Varashta_Select_8",
+      "en": "What is your desire?",
+      "tr": "Arzun nedir?"
+    },
+    {
+      "id": "Varashta_Select_9",
+      "topic": "Varashta_Select_9",
+      "en": "What is your desire?",
+      "tr": "Arzun nedir?"
+    },
+    {
+      "id": "Varashta_FarewellCallout_Random",
+      "topic": "Varashta_Farewell Callout_Random",
+      "en": "Go with luck.",
+      "tr": "Şansla git."
+    },
+    {
+      "id": "Varashta_FarewellCallout_2",
+      "topic": "Varashta_Farewell Callout_2",
+      "en": "Go, with luck.",
+      "tr": "Git, şansla."
+    },
+    {
+      "id": "Varashta_FarewellCallout_3",
+      "topic": "Varashta_Farewell Callout_3",
+      "en": "Go with luck.",
+      "tr": "Şansla git."
+    },
+    {
+      "id": "Varashta_FarewellCallout_4",
+      "topic": "Varashta_Farewell Callout_4",
+      "en": "Come back alive.",
+      "tr": "Canlı dön."
+    },
+    {
+      "id": "Varashta_FarewellCallout_5",
+      "topic": "Varashta_Farewell Callout_5",
+      "en": "Come back, alive.",
+      "tr": "Dön, canlı."
+    },
+    {
+      "id": "Varashta_FarewellCallout_6",
+      "topic": "Varashta_Farewell Callout_6",
+      "en": "Come back, alive.",
+      "tr": "Dön, canlı."
+    },
+    {
+      "id": "Varashta_FarewellCallout_7",
+      "topic": "Varashta_Farewell Callout_7",
+      "en": "Slaughter them all!",
+      "tr": "Hepsini kır!"
+    },
+    {
+      "id": "Varashta_FarewellCallout_8",
+      "topic": "Varashta_Farewell Callout_8",
+      "en": "Slaughter them all!",
+      "tr": "Hepsini kır!"
+    },
+    {
+      "id": "Varashta_FarewellCallout_9",
+      "topic": "Varashta_Farewell Callout_9",
+      "en": "Slaughter them all!",
+      "tr": "Hepsini kır!"
+    },
+    {
+      "id": "Varashta_FarewellCallout_10",
+      "topic": "Varashta_Farewell Callout_10",
+      "en": "The battle begins.",
+      "tr": "Savaş başlıyor."
+    },
+    {
+      "id": "Varashta_FarewellCallout_11",
+      "topic": "Varashta_Farewell Callout_11",
+      "en": "The battle begins.",
+      "tr": "Savaş başlıyor."
+    },
+    {
+      "id": "Varashta_FarewellCallout_12",
+      "topic": "Varashta_Farewell Callout_12",
+      "en": "The battle begins!",
+      "tr": "Savaş başlıyor!"
+    },
+    {
+      "id": "Varashta_VastiriDesertWild",
+      "topic": "Varashta_Vastiri Desert Wild",
+      "en": "The Vastiri! Seeing my home once again renews my determination...",
+      "tr": "Vastiri! Yurdumu yeniden görmek kararlılığımı tazeliyor..."
+    },
+    {
+      "id": "Varashta_Wish_Generic_22",
+      "topic": "Varashta_Wish_Generic_22",
+      "en": "Go with luck.",
+      "tr": "Şansla git."
+    },
+    {
+      "id": "Varashta_Wish_Generic_23",
+      "topic": "Varashta_Wish_Generic_23",
+      "en": "Go, with luck.",
+      "tr": "Git, şansla."
+    },
+    {
+      "id": "Varashta_Wish_Generic_24",
+      "topic": "Varashta_Wish_Generic_24",
+      "en": "Go with luck.",
+      "tr": "Şansla git."
+    },
+    {
+      "id": "Varashta_Wish_Generic_25",
+      "topic": "Varashta_Wish_Generic_25",
+      "en": "Come back alive.",
+      "tr": "Canlı dön."
+    },
+    {
+      "id": "Varashta_Wish_Generic_26",
+      "topic": "Varashta_Wish_Generic_26",
+      "en": "Come back, alive.",
+      "tr": "Dön, canlı."
+    },
+    {
+      "id": "Varashta_Wish_Generic_27",
+      "topic": "Varashta_Wish_Generic_27",
+      "en": "Come back, alive.",
+      "tr": "Dön, canlı."
+    },
+    {
+      "id": "Varashta_Wish_Generic_28",
+      "topic": "Varashta_Wish_Generic_28",
+      "en": "Slaughter them all!",
+      "tr": "Hepsini kır!"
+    },
+    {
+      "id": "Varashta_Wish_Generic_29",
+      "topic": "Varashta_Wish_Generic_29",
+      "en": "Slaughter them all!",
+      "tr": "Hepsini kır!"
+    },
+    {
+      "id": "Varashta_Wish_Generic_30",
+      "topic": "Varashta_Wish_Generic_30",
+      "en": "Slaughter them all!",
+      "tr": "Hepsini kır!"
+    },
+    {
+      "id": "Varashta_Wish_Generic_31",
+      "topic": "Varashta_Wish_Generic_31",
+      "en": "The battle begins.",
+      "tr": "Savaş başlıyor."
+    },
+    {
+      "id": "Varashta_Wish_Generic_32",
+      "topic": "Varashta_Wish_Generic_32",
+      "en": "The battle begins.",
+      "tr": "Savaş başlıyor."
+    },
+    {
+      "id": "Varashta_Wish_Generic_33",
+      "topic": "Varashta_Wish_Generic_33",
+      "en": "The battle begins!",
+      "tr": "Savaş başlıyor!"
+    },
+    {
+      "id": "Varashta_DjinnFreed_Random",
+      "topic": "Varashta_Djinn Freed_Random",
+      "en": "The Astral Chain is broken.",
+      "tr": "Astral Chain kırıldı."
+    },
+    {
+      "id": "Varashta_DjinnFreed_2",
+      "topic": "Varashta_Djinn Freed_2",
+      "en": "The Astral Chain is broken.",
+      "tr": "Astral Chain kırıldı."
+    },
+    {
+      "id": "Varashta_DjinnFreed_3",
+      "topic": "Varashta_Djinn Freed_3",
+      "en": "The Astral Chain is broken.",
+      "tr": "Astral Chain kırıldı."
+    },
+    {
+      "id": "Varashta_DjinnFreed_4",
+      "topic": "Varashta_Djinn Freed_4",
+      "en": "The battle has been won.",
+      "tr": "Savaş kazanıldı."
+    },
+    {
+      "id": "Varashta_DjinnFreed_5",
+      "topic": "Varashta_Djinn Freed_5",
+      "en": "The battle has been won.",
+      "tr": "Savaş kazanıldı."
+    },
+    {
+      "id": "Varashta_DjinnFreed_6",
+      "topic": "Varashta_Djinn Freed_6",
+      "en": "The battle has been won.",
+      "tr": "Savaş kazanıldı."
+    },
+    {
+      "id": "Varashta_DjinnFreed_7",
+      "topic": "Varashta_Djinn Freed_7",
+      "en": "We are victorious... for now.",
+      "tr": "Zaferi kazandık... şimdilik."
+    },
+    {
+      "id": "Varashta_DjinnFreed_8",
+      "topic": "Varashta_Djinn Freed_8",
+      "en": "We are victorious... for now.",
+      "tr": "Zaferi kazandık... şimdilik."
+    },
+    {
+      "id": "Varashta_DjinnFreed_9",
+      "topic": "Varashta_Djinn Freed_9",
+      "en": "A legendary battle.",
+      "tr": "Efsanevi bir savaş."
+    },
+    {
+      "id": "Varashta_DjinnFreed_10",
+      "topic": "Varashta_Djinn Freed_10",
+      "en": "A legendary battle.",
+      "tr": "Efsanevi bir savaş."
+    },
+    {
+      "id": "Varashta_DjinnFreed_11",
+      "topic": "Varashta_Djinn Freed_11",
+      "en": "You fight like a <i>{dekhara}.",
+      "tr": "Bir <i>{dekhara} gibi dövüşüyorsun."
+    },
+    {
+      "id": "Varashta_DjinnFreed_12",
+      "topic": "Varashta_Djinn Freed_12",
+      "en": "You fight like a <i>{dekhara}.",
+      "tr": "Bir <i>{dekhara} gibi dövüşüyorsun."
+    },
+    {
+      "id": "Varashta_DjinnFreed_13",
+      "topic": "Varashta_Djinn Freed_13",
+      "en": "You fight like a <i>{dekhara}.",
+      "tr": "Bir <i>{dekhara} gibi dövüşüyorsun."
+    },
+    {
+      "id": "Varashta_DjinnFreed_14",
+      "topic": "Varashta_Djinn Freed_14",
+      "en": "You live to fight another day.",
+      "tr": "Bir gün daha savaşmak için yaşıyorsun."
+    },
+    {
+      "id": "Varashta_DjinnFreed_15",
+      "topic": "Varashta_Djinn Freed_15",
+      "en": "You live to fight another day.",
+      "tr": "Bir gün daha savaşmak için yaşıyorsun."
+    },
+    {
+      "id": "Varashta_DjinnFreed_16",
+      "topic": "Varashta_Djinn Freed_16",
+      "en": "You live to fight another day.",
+      "tr": "Bir gün daha savaşmak için yaşıyorsun."
+    },
+    {
+      "id": "Varashta_DjinnFreed_17",
+      "topic": "Varashta_Djinn Freed_17",
+      "en": "Zarokh will not like this.",
+      "tr": "Zarokh bundan hoşlanmayacak."
+    },
+    {
+      "id": "Varashta_DjinnFreed_18",
+      "topic": "Varashta_Djinn Freed_18",
+      "en": "Zarokh will not like this.",
+      "tr": "Zarokh bundan hoşlanmayacak."
+    },
+    {
+      "id": "Varashta_DjinnFreed_19",
+      "topic": "Varashta_Djinn Freed_19",
+      "en": "Zarokh will not like this.",
+      "tr": "Zarokh bundan hoşlanmayacak."
+    }
+  ]
+}

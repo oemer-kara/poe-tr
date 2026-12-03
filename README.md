@@ -174,23 +174,23 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `settlers-of-kalguur` | 17 / 1478 | 🚧 Devam ediyor |
 | `trial-of-the-ancestors` | 0 / 1445 | ⏳ Bekliyor |
 | `ultimatum` | 1 / 1015 | 🚧 Devam ediyor |
-| `deepwater` | 0 / 827 | ⏳ Bekliyor |
-| `expedition` | 0 / 807 | ⏳ Bekliyor |
-| `breach` | 0 / 627 | ⏳ Bekliyor |
-| `augury` | 0 / 519 | ⏳ Bekliyor |
-| `mirage` | 1 / 414 | 🚧 Devam ediyor |
-| `synthesis` | 10 / 415 | 🚧 Devam ediyor |
-| `affliction` | 0 / 323 | ⏳ Bekliyor |
-| `legion` | 0 / 318 | ⏳ Bekliyor |
+| `breach` | 626 / 627 | 🚧 Devam ediyor |
+| `synthesis` | 415 / 415 | ✅ Tamamlandı |
 | `bestiary` | 46 / 46 | ✅ Tamamlandı |
 | `incursion` | 62 / 62 | ✅ Tamamlandı |
 | `delve` | 191 / 191 | ✅ Tamamlandı |
+| `legion` | 318 / 318 | ✅ Tamamlandı |
 | `blight` | 72 / 72 | ✅ Tamamlandı |
 | `delirium` | 168 / 168 | ✅ Tamamlandı |
 | `harvest` | 104 / 104 | ✅ Tamamlandı |
 | `unsorted-boss-shouts` | 237 / 237 | ✅ Tamamlandı |
+| `expedition` | 807 / 807 | ✅ Tamamlandı |
+| `affliction` | 323 / 323 | ✅ Tamamlandı |
 | `necropolis` | 166 / 166 | ✅ Tamamlandı |
+| `mirage` | 414 / 414 | ✅ Tamamlandı |
+| `deepwater` | 827 / 827 | ✅ Tamamlandı |
 | `abyss` | 3 / 3 | ✅ Tamamlandı |
+| `augury` | 519 / 519 | ✅ Tamamlandı |
 <!-- leagues:end -->
 
 Tablo `node tools/extract_league.mjs` ile güncellenir. Çalışma şekli aşağıdaki Lig Mekanikleri bölümünde.

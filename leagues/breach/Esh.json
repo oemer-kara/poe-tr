@@ -1,0 +1,420 @@
+{
+  "npc": "Esh",
+  "league": "breach",
+  "dialogues": [
+    {
+      "id": "EshTul_Esh_Emerge_Two",
+      "topic": "Esh Tul_Esh_Emerge_Two",
+      "en": "The flesh is weak... I need time... ",
+      "tr": "Et zayıf... zamana ihtiyacım var..."
+    },
+    {
+      "id": "EshTul_Esh_Emerge_Four",
+      "topic": "Esh Tul_Esh_Emerge_Four",
+      "en": "Thought and motion nears...",
+      "tr": "Düşünce ve hareket yaklaşıyor..."
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_Random",
+      "topic": "Esh_Skill_Chest Summon_Random",
+      "en": "Ruin... within!",
+      "tr": "İçeride... yıkım!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_2",
+      "topic": "Esh_Skill_Chest Summon_2",
+      "en": "Ruin... within!",
+      "tr": "İçeride... yıkım!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_3",
+      "topic": "Esh_Skill_Chest Summon_3",
+      "en": "Ruin... within!",
+      "tr": "İçeride... yıkım!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_4",
+      "topic": "Esh_Skill_Chest Summon_4",
+      "en": "Flesh births torment!",
+      "tr": "Et işkence doğurur!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_5",
+      "topic": "Esh_Skill_Chest Summon_5",
+      "en": "Flesh births torment!",
+      "tr": "Et işkence doğurur!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_FinalA_Two",
+      "topic": "Esh_Skill_Chest Summon_Final A_Two",
+      "en": "... within!",
+      "tr": "... içeride!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_FinalB_One",
+      "topic": "Esh_Skill_Chest Summon_Final B_One",
+      "en": "Flesh...",
+      "tr": "Et..."
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_FinalB_Three",
+      "topic": "Esh_Skill_Chest Summon_Final B_Three",
+      "en": "... torment!",
+      "tr": "... işkence!"
+    },
+    {
+      "id": "Esh_Skill_ChestSummon_FinalC_Two",
+      "topic": "Esh_Skill_Chest Summon_Final C_Two",
+      "en": "... unbound!",
+      "tr": "... serbest!"
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_Random",
+      "topic": "Esh_Skill_Energy Corrupt_Random",
+      "en": "The breach hungers!",
+      "tr": "Breach açlık çekiyor!"
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_2",
+      "topic": "Esh_Skill_Energy Corrupt_2",
+      "en": "The breach hungers!",
+      "tr": "Breach açlık çekiyor!"
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_3",
+      "topic": "Esh_Skill_Energy Corrupt_3",
+      "en": "Roots coil... branches fracture!",
+      "tr": "Kökler sarılıyor... dallar kırılıyor!"
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_4",
+      "topic": "Esh_Skill_Energy Corrupt_4",
+      "en": "Roots coil... branches fracture!",
+      "tr": "Kökler sarılıyor... dallar kırılıyor!"
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_FinalA_Two",
+      "topic": "Esh_Skill_Energy Corrupt_Final A_Two",
+      "en": "... branches fracture!",
+      "tr": "... dallar kırılıyor!"
+    },
+    {
+      "id": "Esh_Skill_EnergyCorrupt_FinalB_One",
+      "topic": "Esh_Skill_Energy Corrupt_Final B_One",
+      "en": "The breach hungers...",
+      "tr": "Breach açlık çekiyor..."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_Random",
+      "topic": "Esh_Skill_Hand Beam_Random",
+      "en": "Death unrelenting!",
+      "tr": "Dinmeyen ölüm!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_2",
+      "topic": "Esh_Skill_Hand Beam_2",
+      "en": "Death unrelenting!",
+      "tr": "Dinmeyen ölüm!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_3",
+      "topic": "Esh_Skill_Hand Beam_3",
+      "en": "Death unrelenting!",
+      "tr": "Dinmeyen ölüm!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_4",
+      "topic": "Esh_Skill_Hand Beam_4",
+      "en": "In all things, decay!",
+      "tr": "Her şeyde çürüme!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_5",
+      "topic": "Esh_Skill_Hand Beam_5",
+      "en": "In all things, decay!",
+      "tr": "Her şeyde çürüme!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalA_Two",
+      "topic": "Esh_Skill_Hand Beam_Final A_Two",
+      "en": "... unrelenting.",
+      "tr": "... dinmeyen."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalB_Two",
+      "topic": "Esh_Skill_Hand Beam_Final B_Two",
+      "en": "... decay!",
+      "tr": "... çürüme!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalC_One",
+      "topic": "Esh_Skill_Hand Beam_Final C_One",
+      "en": "We... ",
+      "tr": "Biz..."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalC_Three",
+      "topic": "Esh_Skill_Hand Beam_Final C_Three",
+      "en": "... eternal!",
+      "tr": "... ebedî!"
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalD_Two",
+      "topic": "Esh_Skill_Hand Beam_Final D_Two",
+      "en": "... are... ",
+      "tr": "... biziz..."
+    },
+    {
+      "id": "Esh_Skill_HandBeam_FinalD_Four",
+      "topic": "Esh_Skill_Hand Beam_Final D_Four",
+      "en": "... end!",
+      "tr": "... son!"
+    },
+    {
+      "id": "EshTul_KnockdownFinal_A_One",
+      "topic": "Esh Tul_Knockdown Final_A_One",
+      "en": "Ugh! We falter...",
+      "tr": "Ugh! Sendeliyoruz..."
+    },
+    {
+      "id": "EshTul_KnockdownFinal_B_One",
+      "topic": "Esh Tul_Knockdown Final_B_One",
+      "en": "Ugh! We bleed...",
+      "tr": "Ugh! Kanıyoruz..."
+    },
+    {
+      "id": "Esh_Misc_Devastate_Random",
+      "topic": "Esh_Misc_Devastate_Random",
+      "en": "Devastate!",
+      "tr": "Harap et!"
+    },
+    {
+      "id": "Esh_Misc_Devastate_2",
+      "topic": "Esh_Misc_Devastate_2",
+      "en": "Devastate!",
+      "tr": "Harap et!"
+    },
+    {
+      "id": "Esh_Misc_Devastate_3",
+      "topic": "Esh_Misc_Devastate_3",
+      "en": "Devastate!",
+      "tr": "Harap et!"
+    },
+    {
+      "id": "Esh_Misc_Obliterate_Random",
+      "topic": "Esh_Misc_Obliterate_Random",
+      "en": "Obliterate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "Esh_Misc_Obliterate_2",
+      "topic": "Esh_Misc_Obliterate_2",
+      "en": "Obliterate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "Esh_Misc_Obliterate_3",
+      "topic": "Esh_Misc_Obliterate_3",
+      "en": "Obliterate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "Esh_Misc_Unmake_Random",
+      "topic": "Esh_Misc_Unmake_Random",
+      "en": "Unmake!",
+      "tr": "Bozul!"
+    },
+    {
+      "id": "Esh_Misc_Unmake_2",
+      "topic": "Esh_Misc_Unmake_2",
+      "en": "Unmake!",
+      "tr": "Bozul!"
+    },
+    {
+      "id": "Esh_Misc_Unmake_3",
+      "topic": "Esh_Misc_Unmake_3",
+      "en": "Unmake!",
+      "tr": "Bozul!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_Random",
+      "topic": "Esh_Skill_Spider Dash_Random",
+      "en": "Rupture!",
+      "tr": "Yarıl!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_2",
+      "topic": "Esh_Skill_Spider Dash_2",
+      "en": "Rupture!",
+      "tr": "Yarıl!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_3",
+      "topic": "Esh_Skill_Spider Dash_3",
+      "en": "Eradicate!",
+      "tr": "Kökünü kazı!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_4",
+      "topic": "Esh_Skill_Spider Dash_4",
+      "en": "Eradicate!",
+      "tr": "Kökünü kazı!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_5",
+      "topic": "Esh_Skill_Spider Dash_5",
+      "en": "Eradicate!",
+      "tr": "Kökünü kazı!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_FinalA_Two",
+      "topic": "Esh_Skill_Spider Dash_Final A_Two",
+      "en": "... forth!",
+      "tr": "... ileri!"
+    },
+    {
+      "id": "Esh_Skill_SpiderDash_FinalB_Two",
+      "topic": "Esh_Skill_Spider Dash_Final B_Two",
+      "en": "... asunder!",
+      "tr": "... parçalanarak!"
+    },
+    {
+      "id": "EshTul_Death_Two",
+      "topic": "Esh Tul_Death_Two",
+      "en": "... another iteration!",
+      "tr": "... bir döngü daha!"
+    },
+    {
+      "id": "EshTul_PlayerKill_A_One_Random",
+      "topic": "Esh Tul_Player Kill_A_One_Random",
+      "en": "The mind still whispers...",
+      "tr": "Zihin hâlâ fısıldıyor..."
+    },
+    {
+      "id": "EshTul_PlayerKill_A_One_2",
+      "topic": "Esh Tul_Player Kill_A_One_2",
+      "en": "The mind still whispers...",
+      "tr": "Zihin hâlâ fısıldıyor..."
+    },
+    {
+      "id": "EshTul_PlayerKill_A_One_3",
+      "topic": "Esh Tul_Player Kill_A_One_3",
+      "en": "The mind still whispers...",
+      "tr": "Zihin hâlâ fısıldıyor..."
+    },
+    {
+      "id": "EshTul_PlayerKill_B_One_Random",
+      "topic": "Esh Tul_Player Kill_B_One_Random",
+      "en": "Xesht's will.",
+      "tr": "Xesht'in iradesi."
+    },
+    {
+      "id": "EshTul_PlayerKill_B_One_2",
+      "topic": "Esh Tul_Player Kill_B_One_2",
+      "en": "Xesht's will.",
+      "tr": "Xesht'in iradesi."
+    },
+    {
+      "id": "EshTul_PlayerKill_C_Two_Random",
+      "topic": "Esh Tul_Player Kill_C_Two_Random",
+      "en": "The hive grows stronger...",
+      "tr": "Kovan güçleniyor..."
+    },
+    {
+      "id": "EshTul_PlayerKill_C_Two_2",
+      "topic": "Esh Tul_Player Kill_C_Two_2",
+      "en": "The hive grows stronger...",
+      "tr": "Kovan güçleniyor..."
+    },
+    {
+      "id": "EshTul_PlayerKill_C_Two_3",
+      "topic": "Esh Tul_Player Kill_C_Two_3",
+      "en": "The hive grows stronger...",
+      "tr": "Kovan güçleniyor..."
+    },
+    {
+      "id": "EshTul_SwitchOut_A_One",
+      "topic": "Esh Tul_Switch Out_A_One",
+      "en": "The time has come!",
+      "tr": "Vakit geldi!"
+    },
+    {
+      "id": "EshTul_SwitchOut_B_Two",
+      "topic": "Esh Tul_Switch Out_B_Two",
+      "en": "Ugh!",
+      "tr": "Ugh!"
+    },
+    {
+      "id": "EshTul_SwitchOut_C_One",
+      "topic": "Esh Tul_Switch Out_C_One",
+      "en": "The flesh demands!",
+      "tr": "Et talep ediyor!"
+    },
+    {
+      "id": "EshTul_FinalDualEmerge_One",
+      "topic": "Esh Tul_Final Dual Emerge_One",
+      "en": "The flesh melds!",
+      "tr": "Et kaynaşıyor!"
+    },
+    {
+      "id": "Tul_Skill_HandSlam_FinalA_One",
+      "topic": "Tul_Skill_Hand Slam_Final A_One",
+      "en": "Thought...",
+      "tr": "Düşünce..."
+    },
+    {
+      "id": "Tul_Skill_HandSlam_FinalB_One",
+      "topic": "Tul_Skill_Hand Slam_Final B_One",
+      "en": "Unstitch...",
+      "tr": "Sök..."
+    },
+    {
+      "id": "Tul_Skill_HandSlam_FinalC_One",
+      "topic": "Tul_Skill_Hand Slam_Final C_One",
+      "en": "Be... ",
+      "tr": "Ol..."
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_FinalA_One",
+      "topic": "Tul_Skill_Shield Stab_Final A_One",
+      "en": "Frost...",
+      "tr": "Don..."
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_FinalB_One",
+      "topic": "Tul_Skill_Shield Stab_Final B_One",
+      "en": "Winter's...",
+      "tr": "Kışın..."
+    },
+    {
+      "id": "Tul_Skill_ShieldStab_FinalC_Two",
+      "topic": "Tul_Skill_Shield Stab_Final C_Two",
+      "en": "... their...",
+      "tr": "... onların..."
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_FinalA_One",
+      "topic": "Tul_Skill_Shield Throw_Final A_One",
+      "en": "The wheel... ",
+      "tr": "Çark..."
+    },
+    {
+      "id": "Tul_Skill_ShieldThrow_FinalB_One",
+      "topic": "Tul_Skill_Shield Throw_Final B_One",
+      "en": "It...",
+      "tr": "O..."
+    },
+    {
+      "id": "Tul_Skill_Tentacle_FinalA_Two",
+      "topic": "Tul_Skill_Tentacle_Final A_Two",
+      "en": "... become...",
+      "tr": "... ol..."
+    },
+    {
+      "id": "Tul_Skill_Tentacle_FinalB_Two",
+      "topic": "Tul_Skill_Tentacle_Final B_Two",
+      "en": "... our...",
+      "tr": "... bizim..."
+    }
+  ]
+}

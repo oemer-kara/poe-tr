@@ -1,0 +1,1776 @@
+{
+  "npc": "Mora_Fates",
+  "league": "augury",
+  "dialogues": [
+    {
+      "id": "Mora_Fate_ChooseFate_First",
+      "topic": "Mora_Fate_Choose Fate_First",
+      "en": "Umbra comes to fulfil her promise. Choose your fate.",
+      "tr": "Umbra vaadini yerine getirmeye geliyor. Kaderini seç."
+    },
+    {
+      "id": "Mora_Fate_ChooseFates_First",
+      "topic": "Mora_Fate_Choose Fates_First",
+      "en": "Umbra comes to fulfil her promise. Choose your fates.",
+      "tr": "Umbra vaadini yerine getirmeye geliyor. Kaderlerini seç."
+    },
+    {
+      "id": "Mora_Fate_ChooseFate_Random",
+      "topic": "Mora_Fate_Choose Fate_Random",
+      "en": "Choose your fate.",
+      "tr": "Kaderini seç."
+    },
+    {
+      "id": "Mora_Fate_ChooseFate_2",
+      "topic": "Mora_Fate_Choose Fate_2",
+      "en": "Choose your fate.",
+      "tr": "Kaderini seç."
+    },
+    {
+      "id": "Mora_Fate_ChooseFate_3",
+      "topic": "Mora_Fate_Choose Fate_3",
+      "en": "Choose your fate.",
+      "tr": "Kaderini seç."
+    },
+    {
+      "id": "Mora_Fate_ChooseFates_Random",
+      "topic": "Mora_Fate_Choose Fates_Random",
+      "en": "Choose your fates.",
+      "tr": "Kaderlerini seç."
+    },
+    {
+      "id": "Mora_Fate_ChooseFates_2",
+      "topic": "Mora_Fate_Choose Fates_2",
+      "en": "Choose your fates.",
+      "tr": "Kaderlerini seç."
+    },
+    {
+      "id": "Mora_Fate_ChooseFates_3",
+      "topic": "Mora_Fate_Choose Fates_3",
+      "en": "Choose your fates.",
+      "tr": "Kaderlerini seç."
+    },
+    {
+      "id": "Mora_TorchbearerFate",
+      "topic": "Mora_Torchbearer Fate",
+      "en": "The Torchbearer... he who lights the way, or burns it to ash. ",
+      "tr": "Torchbearer... yolu aydınlatan, ya da küle çeviren."
+    },
+    {
+      "id": "Mora_BloodthirstyFate",
+      "topic": "Mora_Bloodthirsty Fate",
+      "en": "The Bloodthirsty... he who lusts for death.",
+      "tr": "Bloodthirsty... ölüme susamış olan."
+    },
+    {
+      "id": "Mora_MurdererFate",
+      "topic": "Mora_Murderer Fate",
+      "en": "The Murderer... whose flock would blot out the sun.",
+      "tr": "Murderer... sürüsü güneşi karartacak olan."
+    },
+    {
+      "id": "Mora_CrowkeeperFate",
+      "topic": "Mora_Crowkeeper Fate",
+      "en": "The Crowkeeper... death borne on black wings.",
+      "tr": "Crowkeeper... siyah kanatlarda taşınan ölüm."
+    },
+    {
+      "id": "Mora_SanguineFate",
+      "topic": "Mora_Sanguine Fate",
+      "en": "The Sanguine... she who bathes in blood.",
+      "tr": "Sanguine... kana banan."
+    },
+    {
+      "id": "Mora_IncandescentFate",
+      "topic": "Mora_Incandescent Fate",
+      "en": "The Incandescent... whose flame would consume the world.",
+      "tr": "Incandescent... alevi dünyayı yutacak olan."
+    },
+    {
+      "id": "Mora_DoomsayerFate",
+      "topic": "Mora_Doomsayer Fate",
+      "en": "The Doomsayer... she who heralds the end.",
+      "tr": "Doomsayer... sonu müjdeleyen."
+    },
+    {
+      "id": "Mora_WildfireFate",
+      "topic": "Mora_Wildfire Fate",
+      "en": "The Wildfire... that which rages unchecked.",
+      "tr": "Wildfire... dizginlenmeden çılgınca yanan."
+    },
+    {
+      "id": "Mora_GravewalkerFate",
+      "topic": "Mora_Gravewalker Fate",
+      "en": "The Gravewalker... he who dredges death from the earth. ",
+      "tr": "Gravewalker... ölümü topraktan çıkaran."
+    },
+    {
+      "id": "Mora_HoundmasterFate",
+      "topic": "Mora_Houndmaster Fate",
+      "en": "The Houndmaster... portent of hunger... of gnashing teeth.",
+      "tr": "Houndmaster... açlığın, gıcırdayan dişlerin alameti."
+    },
+    {
+      "id": "Mora_DeathbringerFate",
+      "topic": "Mora_Deathbringer Fate",
+      "en": "The Deathbringer... he who rains blood from blackened sky.",
+      "tr": "Deathbringer... kararmış gökten kan yağdıran."
+    },
+    {
+      "id": "Mora_GolemancerFate",
+      "topic": "Mora_Golemancer Fate",
+      "en": "The Golemancer... grim reminder that death takes many forms.",
+      "tr": "Golemancer... ölümün pek çok biçimi olduğunu hatırlatan kasvetli bir uyarı."
+    },
+    {
+      "id": "Mora_StormcallerFate",
+      "topic": "Mora_Stormcaller Fate",
+      "en": "The Stormcaller... whose every step falls like thunder.",
+      "tr": "Stormcaller... her adımı gök gürültüsü gibi inen."
+    },
+    {
+      "id": "Mora_BlackFrostFate",
+      "topic": "Mora_Black Frost Fate",
+      "en": "The Black Frost... portent of fields gone fallow.",
+      "tr": "Black Frost... nadasa yatmış tarlaların alameti."
+    },
+    {
+      "id": "Mora_AvalancheFate",
+      "topic": "Mora_Avalanche Fate",
+      "en": "The Avalanche... omen of a harsh winter ahead.",
+      "tr": "Avalanche... önümüzdeki sert kışın alameti."
+    },
+    {
+      "id": "Mora_TempestFate",
+      "topic": "Mora_Tempest Fate",
+      "en": "The Tempest... presage of trouble on the horizon.",
+      "tr": "Tempest... ufuktaki belanın habercisi."
+    },
+    {
+      "id": "Mora_BloodMoonFate",
+      "topic": "Mora_Blood Moon Fate",
+      "en": "The Blood Moon... omen of coming catastrophe.",
+      "tr": "Blood Moon... yaklaşan felaketin alameti."
+    },
+    {
+      "id": "Mora_AlchemistFate",
+      "topic": "Mora_Alchemist Fate",
+      "en": "The Alchemist... catalyst of change, be it for good or ill.",
+      "tr": "Alchemist... iyi için de kötü için de değişimin katalizörü."
+    },
+    {
+      "id": "Mora_DryadFate",
+      "topic": "Mora_Dryad Fate",
+      "en": "The Dryad... presage of nature's violent reclamation.",
+      "tr": "Dryad... doğanın şiddetli geri alışının habercisi."
+    },
+    {
+      "id": "Mora_ConjurerFate",
+      "topic": "Mora_Conjurer Fate",
+      "en": "The Conjurer... a warning that all is not as it seems.",
+      "tr": "Conjurer... her şeyin göründüğü gibi olmadığının uyarısı."
+    },
+    {
+      "id": "Mora_ButcherFate",
+      "topic": "Mora_Butcher Fate",
+      "en": "The Butcher... herald of blood to be spilled.",
+      "tr": "Butcher... dökülecek kanın müjdecisi."
+    },
+    {
+      "id": "Mora_RotFate",
+      "topic": "Mora_Rot Fate",
+      "en": "The Rot... portent of plague... of death on the air...",
+      "tr": "Rot... vebanın alameti... havada ölüm..."
+    },
+    {
+      "id": "Mora_SavageFate",
+      "topic": "Mora_Savage Fate",
+      "en": "The Savage... favoured Fate of the Wickerlight.",
+      "tr": "Savage... Wickerlight'ın gözde Kaderi."
+    },
+    {
+      "id": "Mora_PestilentFate",
+      "topic": "Mora_Pestilent Fate",
+      "en": "The Pestilent... favoured Fate of the Darktongue.",
+      "tr": "Pestilent... Darktongue'ın gözde Kaderi."
+    },
+    {
+      "id": "Mora_SadistFate",
+      "topic": "Mora_Sadist Fate",
+      "en": "The Sadist... favoured Fate of the Dreadmaiden.",
+      "tr": "Sadist... Dreadmaiden'ın gözde Kaderi."
+    },
+    {
+      "id": "Mora_ArkhonFate",
+      "topic": "Mora_Arkhon Fate",
+      "en": "The Arkhon... he who lost his way.",
+      "tr": "Arkhon... yolunu kaybeden."
+    },
+    {
+      "id": "Mora_MalignanceFate",
+      "topic": "Mora_Malignance Fate",
+      "en": "The Malignance... marauding child of Decay.",
+      "tr": "Malignance... Decay'in başıboş çocuğu."
+    },
+    {
+      "id": "Mora_UnravellerFate",
+      "topic": "Mora_Unraveller Fate",
+      "en": "The Unraveller... he who shed his leash.",
+      "tr": "Unraveller... tasmasını atan."
+    },
+    {
+      "id": "Mora_TemplarFate",
+      "topic": "Mora_Templar Fate",
+      "en": "The Templar... man of faith, twisted to dark ends.",
+      "tr": "Templar... inanç sahibi, karanlık amaçlara çevrilmiş adam."
+    },
+    {
+      "id": "Mora_CollectorFate",
+      "topic": "Mora_Collector Fate",
+      "en": "The Collector... she of childish whims.",
+      "tr": "Collector... çocuksu kaprislerin sahibi."
+    },
+    {
+      "id": "Mora_AwakenedFate",
+      "topic": "Mora_Awakened Fate",
+      "en": "The Awakened... he who was born of the Void.",
+      "tr": "Awakened... Void'den doğan."
+    },
+    {
+      "id": "Mora_EmissaryFate",
+      "topic": "Mora_Emissary Fate",
+      "en": "The Emissary... traveller from another world. ",
+      "tr": "Emissary... başka bir dünyadan gelen yolcu."
+    },
+    {
+      "id": "Mora_IridescentFate",
+      "topic": "Mora_Iridescent Fate",
+      "en": "The Iridescent... he of all-consuming flame.",
+      "tr": "Iridescent... her şeyi yutan alevin sahibi."
+    },
+    {
+      "id": "Mora_FearsomeFate",
+      "topic": "Mora_Fearsome Fate",
+      "en": "The Fearsome... memory warped into madness.",
+      "tr": "Fearsome... çılgınlığa bükülmüş bir anı."
+    },
+    {
+      "id": "Mora_NeglectfulFate",
+      "topic": "Mora_Neglectful Fate",
+      "en": "The Neglectful... bitter recollections, twisted by time.",
+      "tr": "Neglectful... zamanın büktüğü acı hatıralar."
+    },
+    {
+      "id": "Mora_DreadfulFate",
+      "topic": "Mora_Dreadful Fate",
+      "en": "The Dreadful... a tortured remembrance, left to fester.",
+      "tr": "Dreadful... azap içinde bırakılıp irinleşen bir anı."
+    },
+    {
+      "id": "Mora_TorchbearerFateShort_Random",
+      "topic": "Mora_Torchbearer Fate Short_Random",
+      "en": "The Torchbearer...",
+      "tr": "Torchbearer..."
+    },
+    {
+      "id": "Mora_TorchbearerFateShort_2",
+      "topic": "Mora_Torchbearer Fate Short_2",
+      "en": "The Torchbearer...",
+      "tr": "Torchbearer..."
+    },
+    {
+      "id": "Mora_TorchbearerFateShort_3",
+      "topic": "Mora_Torchbearer Fate Short_3",
+      "en": "The Torchbearer...",
+      "tr": "Torchbearer..."
+    },
+    {
+      "id": "Mora_BloodthirstyFateShort_Random",
+      "topic": "Mora_Bloodthirsty Fate Short_Random",
+      "en": "The Bloodthirsty...",
+      "tr": "Bloodthirsty..."
+    },
+    {
+      "id": "Mora_BloodthirstyFateShort_2",
+      "topic": "Mora_Bloodthirsty Fate Short_2",
+      "en": "The Bloodthirsty...",
+      "tr": "Bloodthirsty..."
+    },
+    {
+      "id": "Mora_BloodthirstyFateShort_3",
+      "topic": "Mora_Bloodthirsty Fate Short_3",
+      "en": "The Bloodthirsty...",
+      "tr": "Bloodthirsty..."
+    },
+    {
+      "id": "Mora_MurdererFateShort_Random",
+      "topic": "Mora_Murderer Fate Short_Random",
+      "en": "The Murderer...",
+      "tr": "Murderer..."
+    },
+    {
+      "id": "Mora_MurdererFateShort_2",
+      "topic": "Mora_Murderer Fate Short_2",
+      "en": "The Murderer...",
+      "tr": "Murderer..."
+    },
+    {
+      "id": "Mora_MurdererFateShort_3",
+      "topic": "Mora_Murderer Fate Short_3",
+      "en": "The Murderer...",
+      "tr": "Murderer..."
+    },
+    {
+      "id": "Mora_CrowkeeperFateShort_Random",
+      "topic": "Mora_Crowkeeper Fate Short_Random",
+      "en": "The Crowkeeper...",
+      "tr": "Crowkeeper..."
+    },
+    {
+      "id": "Mora_CrowkeeperFateShort_2",
+      "topic": "Mora_Crowkeeper Fate Short_2",
+      "en": "The Crowkeeper...",
+      "tr": "Crowkeeper..."
+    },
+    {
+      "id": "Mora_CrowkeeperFateShort_3",
+      "topic": "Mora_Crowkeeper Fate Short_3",
+      "en": "The Crowkeeper...",
+      "tr": "Crowkeeper..."
+    },
+    {
+      "id": "Mora_SanguineFateShort_Random",
+      "topic": "Mora_Sanguine Fate Short_Random",
+      "en": "The Sanguine...",
+      "tr": "Sanguine..."
+    },
+    {
+      "id": "Mora_SanguineFateShort_2",
+      "topic": "Mora_Sanguine Fate Short_2",
+      "en": "The Sanguine...",
+      "tr": "Sanguine..."
+    },
+    {
+      "id": "Mora_SanguineFateShort_3",
+      "topic": "Mora_Sanguine Fate Short_3",
+      "en": "The Sanguine...",
+      "tr": "Sanguine..."
+    },
+    {
+      "id": "Mora_IncandescentFateShort_Random",
+      "topic": "Mora_Incandescent Fate Short_Random",
+      "en": "The Incandescent...",
+      "tr": "Incandescent..."
+    },
+    {
+      "id": "Mora_IncandescentFateShort_2",
+      "topic": "Mora_Incandescent Fate Short_2",
+      "en": "The Incandescent...",
+      "tr": "Incandescent..."
+    },
+    {
+      "id": "Mora_IncandescentFateShort_3",
+      "topic": "Mora_Incandescent Fate Short_3",
+      "en": "The Incandescent...",
+      "tr": "Incandescent..."
+    },
+    {
+      "id": "Mora_DoomsayerFateShort_Random",
+      "topic": "Mora_Doomsayer Fate Short_Random",
+      "en": "The Doomsayer...",
+      "tr": "Doomsayer..."
+    },
+    {
+      "id": "Mora_DoomsayerFateShort_2",
+      "topic": "Mora_Doomsayer Fate Short_2",
+      "en": "The Doomsayer...",
+      "tr": "Doomsayer..."
+    },
+    {
+      "id": "Mora_DoomsayerFateShort_3",
+      "topic": "Mora_Doomsayer Fate Short_3",
+      "en": "The Doomsayer...",
+      "tr": "Doomsayer..."
+    },
+    {
+      "id": "Mora_WildfireFateShort_Random",
+      "topic": "Mora_Wildfire Fate Short_Random",
+      "en": "The Wildfire...",
+      "tr": "Wildfire..."
+    },
+    {
+      "id": "Mora_WildfireFateShort_2",
+      "topic": "Mora_Wildfire Fate Short_2",
+      "en": "The Wildfire...",
+      "tr": "Wildfire..."
+    },
+    {
+      "id": "Mora_WildfireFateShort_3",
+      "topic": "Mora_Wildfire Fate Short_3",
+      "en": "The Wildfire...",
+      "tr": "Wildfire..."
+    },
+    {
+      "id": "Mora_GravewalkerFateShort_Random",
+      "topic": "Mora_Gravewalker Fate Short_Random",
+      "en": "The Gravewalker...",
+      "tr": "Gravewalker..."
+    },
+    {
+      "id": "Mora_GravewalkerFateShort_2",
+      "topic": "Mora_Gravewalker Fate Short_2",
+      "en": "The Gravewalker...",
+      "tr": "Gravewalker..."
+    },
+    {
+      "id": "Mora_GravewalkerFateShort_3",
+      "topic": "Mora_Gravewalker Fate Short_3",
+      "en": "The Gravewalker...",
+      "tr": "Gravewalker..."
+    },
+    {
+      "id": "Mora_HoundmasterFateShort_Random",
+      "topic": "Mora_Houndmaster Fate Short_Random",
+      "en": "The Houndmaster...",
+      "tr": "Houndmaster..."
+    },
+    {
+      "id": "Mora_HoundmasterFateShort_2",
+      "topic": "Mora_Houndmaster Fate Short_2",
+      "en": "The Houndmaster...",
+      "tr": "Houndmaster..."
+    },
+    {
+      "id": "Mora_HoundmasterFateShort_3",
+      "topic": "Mora_Houndmaster Fate Short_3",
+      "en": "The Houndmaster...",
+      "tr": "Houndmaster..."
+    },
+    {
+      "id": "Mora_DeathbringerFateShort_Random",
+      "topic": "Mora_Deathbringer Fate Short_Random",
+      "en": "The Deathbringer...",
+      "tr": "Deathbringer..."
+    },
+    {
+      "id": "Mora_DeathbringerFateShort_2",
+      "topic": "Mora_Deathbringer Fate Short_2",
+      "en": "The Deathbringer...",
+      "tr": "Deathbringer..."
+    },
+    {
+      "id": "Mora_DeathbringerFateShort_3",
+      "topic": "Mora_Deathbringer Fate Short_3",
+      "en": "The Deathbringer...",
+      "tr": "Deathbringer..."
+    },
+    {
+      "id": "Mora_GolemancerFateShort_Random",
+      "topic": "Mora_Golemancer Fate Short_Random",
+      "en": "The Golemancer...",
+      "tr": "Golemancer..."
+    },
+    {
+      "id": "Mora_GolemancerFateShort_2",
+      "topic": "Mora_Golemancer Fate Short_2",
+      "en": "The Golemancer...",
+      "tr": "Golemancer..."
+    },
+    {
+      "id": "Mora_GolemancerFateShort_3",
+      "topic": "Mora_Golemancer Fate Short_3",
+      "en": "The Golemancer...",
+      "tr": "Golemancer..."
+    },
+    {
+      "id": "Mora_StormcallerFateShort_Random",
+      "topic": "Mora_Stormcaller Fate Short_Random",
+      "en": "The Stormcaller...",
+      "tr": "Stormcaller..."
+    },
+    {
+      "id": "Mora_StormcallerFateShort_2",
+      "topic": "Mora_Stormcaller Fate Short_2",
+      "en": "The Stormcaller...",
+      "tr": "Stormcaller..."
+    },
+    {
+      "id": "Mora_StormcallerFateShort_3",
+      "topic": "Mora_Stormcaller Fate Short_3",
+      "en": "The Stormcaller...",
+      "tr": "Stormcaller..."
+    },
+    {
+      "id": "Mora_BlackFrostFateShort_Random",
+      "topic": "Mora_Black Frost Fate Short_Random",
+      "en": "The Black Frost...",
+      "tr": "Black Frost..."
+    },
+    {
+      "id": "Mora_BlackFrostFateShort_2",
+      "topic": "Mora_Black Frost Fate Short_2",
+      "en": "The Black Frost...",
+      "tr": "Black Frost..."
+    },
+    {
+      "id": "Mora_BlackFrostFateShort_3",
+      "topic": "Mora_Black Frost Fate Short_3",
+      "en": "The Black Frost...",
+      "tr": "Black Frost..."
+    },
+    {
+      "id": "Mora_AvalancheFateShort_Random",
+      "topic": "Mora_Avalanche Fate Short_Random",
+      "en": "The Avalanche...",
+      "tr": "Avalanche..."
+    },
+    {
+      "id": "Mora_AvalancheFateShort_2",
+      "topic": "Mora_Avalanche Fate Short_2",
+      "en": "The Avalanche...",
+      "tr": "Avalanche..."
+    },
+    {
+      "id": "Mora_AvalancheFateShort_3",
+      "topic": "Mora_Avalanche Fate Short_3",
+      "en": "The Avalanche...",
+      "tr": "Avalanche..."
+    },
+    {
+      "id": "Mora_TempestFateShort_Random",
+      "topic": "Mora_Tempest Fate Short_Random",
+      "en": "The Tempest...",
+      "tr": "Tempest..."
+    },
+    {
+      "id": "Mora_TempestFateShort_2",
+      "topic": "Mora_Tempest Fate Short_2",
+      "en": "The Tempest...",
+      "tr": "Tempest..."
+    },
+    {
+      "id": "Mora_TempestFateShort_3",
+      "topic": "Mora_Tempest Fate Short_3",
+      "en": "The Tempest...",
+      "tr": "Tempest..."
+    },
+    {
+      "id": "Mora_BloodMoonFateShort_Random",
+      "topic": "Mora_Blood Moon Fate Short_Random",
+      "en": "The Blood Moon...",
+      "tr": "Blood Moon..."
+    },
+    {
+      "id": "Mora_BloodMoonFateShort_2",
+      "topic": "Mora_Blood Moon Fate Short_2",
+      "en": "The Blood Moon...",
+      "tr": "Blood Moon..."
+    },
+    {
+      "id": "Mora_BloodMoonFateShort_3",
+      "topic": "Mora_Blood Moon Fate Short_3",
+      "en": "The Blood Moon...",
+      "tr": "Blood Moon..."
+    },
+    {
+      "id": "Mora_AlchemistFateShort_Random",
+      "topic": "Mora_Alchemist Fate Short_Random",
+      "en": "The Alchemist...",
+      "tr": "Alchemist..."
+    },
+    {
+      "id": "Mora_AlchemistFateShort_2",
+      "topic": "Mora_Alchemist Fate Short_2",
+      "en": "The Alchemist...",
+      "tr": "Alchemist..."
+    },
+    {
+      "id": "Mora_AlchemistFateShort_3",
+      "topic": "Mora_Alchemist Fate Short_3",
+      "en": "The Alchemist...",
+      "tr": "Alchemist..."
+    },
+    {
+      "id": "Mora_DryadFateShort_Random",
+      "topic": "Mora_Dryad Fate Short_Random",
+      "en": "The Dryad...",
+      "tr": "Dryad..."
+    },
+    {
+      "id": "Mora_DryadFateShort_2",
+      "topic": "Mora_Dryad Fate Short_2",
+      "en": "The Dryad...",
+      "tr": "Dryad..."
+    },
+    {
+      "id": "Mora_DryadFateShort_3",
+      "topic": "Mora_Dryad Fate Short_3",
+      "en": "The Dryad...",
+      "tr": "Dryad..."
+    },
+    {
+      "id": "Mora_ConjurerFateShort_Random",
+      "topic": "Mora_Conjurer Fate Short_Random",
+      "en": "The Conjurer...",
+      "tr": "Conjurer..."
+    },
+    {
+      "id": "Mora_ConjurerFateShort_2",
+      "topic": "Mora_Conjurer Fate Short_2",
+      "en": "The Conjurer...",
+      "tr": "Conjurer..."
+    },
+    {
+      "id": "Mora_ConjurerFateShort_3",
+      "topic": "Mora_Conjurer Fate Short_3",
+      "en": "The Conjurer...",
+      "tr": "Conjurer..."
+    },
+    {
+      "id": "Mora_ButcherFateShort_Random",
+      "topic": "Mora_Butcher Fate Short_Random",
+      "en": "The Butcher...",
+      "tr": "Butcher..."
+    },
+    {
+      "id": "Mora_ButcherFateShort_2",
+      "topic": "Mora_Butcher Fate Short_2",
+      "en": "The Butcher...",
+      "tr": "Butcher..."
+    },
+    {
+      "id": "Mora_ButcherFateShort_3",
+      "topic": "Mora_Butcher Fate Short_3",
+      "en": "The Butcher...",
+      "tr": "Butcher..."
+    },
+    {
+      "id": "Mora_SavageFateShort_Random",
+      "topic": "Mora_Savage Fate Short_Random",
+      "en": "The Savage...",
+      "tr": "Savage..."
+    },
+    {
+      "id": "Mora_SavageFateShort_2",
+      "topic": "Mora_Savage Fate Short_2",
+      "en": "The Savage...",
+      "tr": "Savage..."
+    },
+    {
+      "id": "Mora_SavageFateShort_3",
+      "topic": "Mora_Savage Fate Short_3",
+      "en": "The Savage...",
+      "tr": "Savage..."
+    },
+    {
+      "id": "Mora_PestilentFateShort_Random",
+      "topic": "Mora_Pestilent Fate Short_Random",
+      "en": "The Pestilent...",
+      "tr": "Pestilent..."
+    },
+    {
+      "id": "Mora_PestilentFateShort_2",
+      "topic": "Mora_Pestilent Fate Short_2",
+      "en": "The Pestilent...",
+      "tr": "Pestilent..."
+    },
+    {
+      "id": "Mora_PestilentFateShort_3",
+      "topic": "Mora_Pestilent Fate Short_3",
+      "en": "The Pestilent...",
+      "tr": "Pestilent..."
+    },
+    {
+      "id": "Mora_SadistFateShort_Random",
+      "topic": "Mora_Sadist Fate Short_Random",
+      "en": "The Sadist...",
+      "tr": "Sadist..."
+    },
+    {
+      "id": "Mora_SadistFateShort_2",
+      "topic": "Mora_Sadist Fate Short_2",
+      "en": "The Sadist...",
+      "tr": "Sadist..."
+    },
+    {
+      "id": "Mora_SadistFateShort_3",
+      "topic": "Mora_Sadist Fate Short_3",
+      "en": "The Sadist...",
+      "tr": "Sadist..."
+    },
+    {
+      "id": "Mora_RotFateShort_Random",
+      "topic": "Mora_Rot Fate Short_Random",
+      "en": "The Rot...",
+      "tr": "Rot..."
+    },
+    {
+      "id": "Mora_RotFateShort_2",
+      "topic": "Mora_Rot Fate Short_2",
+      "en": "The Rot...",
+      "tr": "Rot..."
+    },
+    {
+      "id": "Mora_RotFateShort_3",
+      "topic": "Mora_Rot Fate Short_3",
+      "en": "The Rot...",
+      "tr": "Rot..."
+    },
+    {
+      "id": "Mora_ArkhonFateShort_Random",
+      "topic": "Mora_Arkhon Fate Short_Random",
+      "en": "The Arkhon...",
+      "tr": "Arkhon..."
+    },
+    {
+      "id": "Mora_ArkhonFateShort_2",
+      "topic": "Mora_Arkhon Fate Short_2",
+      "en": "The Arkhon...",
+      "tr": "Arkhon..."
+    },
+    {
+      "id": "Mora_ArkhonFateShort_3",
+      "topic": "Mora_Arkhon Fate Short_3",
+      "en": "The Arkhon...",
+      "tr": "Arkhon..."
+    },
+    {
+      "id": "Mora_MalignanceFateShort_Random",
+      "topic": "Mora_Malignance Fate Short_Random",
+      "en": "The Malignance...",
+      "tr": "Malignance..."
+    },
+    {
+      "id": "Mora_MalignanceFateShort_2",
+      "topic": "Mora_Malignance Fate Short_2",
+      "en": "The Malignance...",
+      "tr": "Malignance..."
+    },
+    {
+      "id": "Mora_MalignanceFateShort_3",
+      "topic": "Mora_Malignance Fate Short_3",
+      "en": "The Malignance...",
+      "tr": "Malignance..."
+    },
+    {
+      "id": "Mora_UnravellerFateShort_Random",
+      "topic": "Mora_Unraveller Fate Short_Random",
+      "en": "The Unraveller...",
+      "tr": "Unraveller..."
+    },
+    {
+      "id": "Mora_UnravellerFateShort_2",
+      "topic": "Mora_Unraveller Fate Short_2",
+      "en": "The Unraveller...",
+      "tr": "Unraveller..."
+    },
+    {
+      "id": "Mora_UnravellerFateShort_3",
+      "topic": "Mora_Unraveller Fate Short_3",
+      "en": "The Unraveller...",
+      "tr": "Unraveller..."
+    },
+    {
+      "id": "Mora_TemplarFateShort_Random",
+      "topic": "Mora_Templar Fate Short_Random",
+      "en": "The Templar...",
+      "tr": "Templar..."
+    },
+    {
+      "id": "Mora_TemplarFateShort_2",
+      "topic": "Mora_Templar Fate Short_2",
+      "en": "The Templar...",
+      "tr": "Templar..."
+    },
+    {
+      "id": "Mora_TemplarFateShort_3",
+      "topic": "Mora_Templar Fate Short_3",
+      "en": "The Templar...",
+      "tr": "Templar..."
+    },
+    {
+      "id": "Mora_CollectorFateShort_Random",
+      "topic": "Mora_Collector Fate Short_Random",
+      "en": "The Collector...",
+      "tr": "Collector..."
+    },
+    {
+      "id": "Mora_CollectorFateShort_2",
+      "topic": "Mora_Collector Fate Short_2",
+      "en": "The Collector...",
+      "tr": "Collector..."
+    },
+    {
+      "id": "Mora_CollectorFateShort_3",
+      "topic": "Mora_Collector Fate Short_3",
+      "en": "The Collector...",
+      "tr": "Collector..."
+    },
+    {
+      "id": "Mora_AwakenedFateShort_Random",
+      "topic": "Mora_Awakened Fate Short_Random",
+      "en": "The Awakened...",
+      "tr": "Awakened..."
+    },
+    {
+      "id": "Mora_AwakenedFateShort_2",
+      "topic": "Mora_Awakened Fate Short_2",
+      "en": "The Awakened...",
+      "tr": "Awakened..."
+    },
+    {
+      "id": "Mora_AwakenedFateShort_3",
+      "topic": "Mora_Awakened Fate Short_3",
+      "en": "The Awakened...",
+      "tr": "Awakened..."
+    },
+    {
+      "id": "Mora_EmissaryFateShort_Random",
+      "topic": "Mora_Emissary Fate Short_Random",
+      "en": "The Emissary...",
+      "tr": "Emissary..."
+    },
+    {
+      "id": "Mora_EmissaryFateShort_2",
+      "topic": "Mora_Emissary Fate Short_2",
+      "en": "The Emissary...",
+      "tr": "Emissary..."
+    },
+    {
+      "id": "Mora_EmissaryFateShort_3",
+      "topic": "Mora_Emissary Fate Short_3",
+      "en": "The Emissary...",
+      "tr": "Emissary..."
+    },
+    {
+      "id": "Mora_IridescentFateShort_Random",
+      "topic": "Mora_Iridescent Fate Short_Random",
+      "en": "The Iridescent...",
+      "tr": "Iridescent..."
+    },
+    {
+      "id": "Mora_IridescentFateShort_2",
+      "topic": "Mora_Iridescent Fate Short_2",
+      "en": "The Iridescent...",
+      "tr": "Iridescent..."
+    },
+    {
+      "id": "Mora_IridescentFateShort_3",
+      "topic": "Mora_Iridescent Fate Short_3",
+      "en": "The Iridescent...",
+      "tr": "Iridescent..."
+    },
+    {
+      "id": "Mora_FearsomeFateShort_Random",
+      "topic": "Mora_Fearsome Fate Short_Random",
+      "en": "The Fearsome...",
+      "tr": "Fearsome..."
+    },
+    {
+      "id": "Mora_FearsomeFateShort_2",
+      "topic": "Mora_Fearsome Fate Short_2",
+      "en": "The Fearsome...",
+      "tr": "Fearsome..."
+    },
+    {
+      "id": "Mora_FearsomeFateShort_3",
+      "topic": "Mora_Fearsome Fate Short_3",
+      "en": "The Fearsome...",
+      "tr": "Fearsome..."
+    },
+    {
+      "id": "Mora_NeglectfulFateShort_Random",
+      "topic": "Mora_Neglectful Fate Short_Random",
+      "en": "The Neglectful...",
+      "tr": "Neglectful..."
+    },
+    {
+      "id": "Mora_NeglectfulFateShort_2",
+      "topic": "Mora_Neglectful Fate Short_2",
+      "en": "The Neglectful...",
+      "tr": "Neglectful..."
+    },
+    {
+      "id": "Mora_NeglectfulFateShort_3",
+      "topic": "Mora_Neglectful Fate Short_3",
+      "en": "The Neglectful...",
+      "tr": "Neglectful..."
+    },
+    {
+      "id": "Mora_DreadfulFateShort_Random",
+      "topic": "Mora_Dreadful Fate Short_Random",
+      "en": "The Dreadful...",
+      "tr": "Dreadful..."
+    },
+    {
+      "id": "Mora_DreadfulFateShort_2",
+      "topic": "Mora_Dreadful Fate Short_2",
+      "en": "The Dreadful...",
+      "tr": "Dreadful..."
+    },
+    {
+      "id": "Mora_DreadfulFateShort_3",
+      "topic": "Mora_Dreadful Fate Short_3",
+      "en": "The Dreadful...",
+      "tr": "Dreadful..."
+    },
+    {
+      "id": "Mora_Burn_Random",
+      "topic": "Mora_Burn_Random",
+      "en": "Burn!",
+      "tr": "Yan!"
+    },
+    {
+      "id": "Mora_Burn_2",
+      "topic": "Mora_Burn_2",
+      "en": "Burn!",
+      "tr": "Yan!"
+    },
+    {
+      "id": "Mora_Burn_3",
+      "topic": "Mora_Burn_3",
+      "en": "Burn!",
+      "tr": "Yan!"
+    },
+    {
+      "id": "Mora_Blister_Random",
+      "topic": "Mora_Blister_Random",
+      "en": "Blister!",
+      "tr": "Kabar!"
+    },
+    {
+      "id": "Mora_Blister_2",
+      "topic": "Mora_Blister_2",
+      "en": "Blister!",
+      "tr": "Kabar!"
+    },
+    {
+      "id": "Mora_Blister_3",
+      "topic": "Mora_Blister_3",
+      "en": "Blister!",
+      "tr": "Kabar!"
+    },
+    {
+      "id": "Mora_Blacken_Random",
+      "topic": "Mora_Blacken_Random",
+      "en": "Blacken!",
+      "tr": "Kömürleş!"
+    },
+    {
+      "id": "Mora_Blacken_2",
+      "topic": "Mora_Blacken_2",
+      "en": "Blacken!",
+      "tr": "Kömürleş!"
+    },
+    {
+      "id": "Mora_Blacken_3",
+      "topic": "Mora_Blacken_3",
+      "en": "Blacken!",
+      "tr": "Kömürleş!"
+    },
+    {
+      "id": "Mora_Char_Random",
+      "topic": "Mora_Char_Random",
+      "en": "Char!",
+      "tr": "Karar!"
+    },
+    {
+      "id": "Mora_Char_2",
+      "topic": "Mora_Char_2",
+      "en": "Char!",
+      "tr": "Karar!"
+    },
+    {
+      "id": "Mora_Char_3",
+      "topic": "Mora_Char_3",
+      "en": "Char!",
+      "tr": "Karar!"
+    },
+    {
+      "id": "Mora_Defile_Random",
+      "topic": "Mora_Defile_Random",
+      "en": "Defile!",
+      "tr": "Kirlen!"
+    },
+    {
+      "id": "Mora_Defile_2",
+      "topic": "Mora_Defile_2",
+      "en": "Defile!",
+      "tr": "Kirlen!"
+    },
+    {
+      "id": "Mora_Defile_3",
+      "topic": "Mora_Defile_3",
+      "en": "Defile!",
+      "tr": "Kirlen!"
+    },
+    {
+      "id": "Mora_Weep_Random",
+      "topic": "Mora_Weep_Random",
+      "en": "Weep!",
+      "tr": "Ağla!"
+    },
+    {
+      "id": "Mora_Weep_2",
+      "topic": "Mora_Weep_2",
+      "en": "Weep!",
+      "tr": "Ağla!"
+    },
+    {
+      "id": "Mora_Weep_3",
+      "topic": "Mora_Weep_3",
+      "en": "Weep!",
+      "tr": "Ağla!"
+    },
+    {
+      "id": "Mora_Waste_Random",
+      "topic": "Mora_Waste_Random",
+      "en": "Waste!",
+      "tr": "Çürü!"
+    },
+    {
+      "id": "Mora_Waste_2",
+      "topic": "Mora_Waste_2",
+      "en": "Waste!",
+      "tr": "Çürü!"
+    },
+    {
+      "id": "Mora_Waste_3",
+      "topic": "Mora_Waste_3",
+      "en": "Waste!",
+      "tr": "Çürü!"
+    },
+    {
+      "id": "Mora_Desolate_Random",
+      "topic": "Mora_Desolate_Random",
+      "en": "Desolate!",
+      "tr": "Çöl ol!"
+    },
+    {
+      "id": "Mora_Desolate_2",
+      "topic": "Mora_Desolate_2",
+      "en": "Desolate!",
+      "tr": "Çöl ol!"
+    },
+    {
+      "id": "Mora_Desolate_3",
+      "topic": "Mora_Desolate_3",
+      "en": "Desolate!",
+      "tr": "Çöl ol!"
+    },
+    {
+      "id": "Mora_Wither_Random",
+      "topic": "Mora_Wither_Random",
+      "en": "Wither!",
+      "tr": "Sol!"
+    },
+    {
+      "id": "Mora_Wither_2",
+      "topic": "Mora_Wither_2",
+      "en": "Wither!",
+      "tr": "Sol!"
+    },
+    {
+      "id": "Mora_Wither_3",
+      "topic": "Mora_Wither_3",
+      "en": "Wither!",
+      "tr": "Sol!"
+    },
+    {
+      "id": "Mora_Rot_Random",
+      "topic": "Mora_Rot_Random",
+      "en": "Rot!",
+      "tr": "Boz!"
+    },
+    {
+      "id": "Mora_Rot_2",
+      "topic": "Mora_Rot_2",
+      "en": "Rot!",
+      "tr": "Boz!"
+    },
+    {
+      "id": "Mora_Rot_3",
+      "topic": "Mora_Rot_3",
+      "en": "Rot!",
+      "tr": "Boz!"
+    },
+    {
+      "id": "Mora_Bleed_Random",
+      "topic": "Mora_Bleed_Random",
+      "en": "Bleed!",
+      "tr": "Kanamaya başla!"
+    },
+    {
+      "id": "Mora_Bleed_2",
+      "topic": "Mora_Bleed_2",
+      "en": "Bleed!",
+      "tr": "Kanamaya başla!"
+    },
+    {
+      "id": "Mora_Bleed_3",
+      "topic": "Mora_Bleed_3",
+      "en": "Bleed!",
+      "tr": "Kanamaya başla!"
+    },
+    {
+      "id": "Mora_Decay_Random",
+      "topic": "Mora_Decay_Random",
+      "en": "Decay!",
+      "tr": "Dağıl!"
+    },
+    {
+      "id": "Mora_Decay_2",
+      "topic": "Mora_Decay_2",
+      "en": "Decay!",
+      "tr": "Dağıl!"
+    },
+    {
+      "id": "Mora_Decay_3",
+      "topic": "Mora_Decay_3",
+      "en": "Decay!",
+      "tr": "Dağıl!"
+    },
+    {
+      "id": "Mora_Putrefy_Random",
+      "topic": "Mora_Putrefy_Random",
+      "en": "Putrefy!",
+      "tr": "Kokuş!"
+    },
+    {
+      "id": "Mora_Putrefy_2",
+      "topic": "Mora_Putrefy_2",
+      "en": "Putrefy!",
+      "tr": "Kokuş!"
+    },
+    {
+      "id": "Mora_Putrefy_3",
+      "topic": "Mora_Putrefy_3",
+      "en": "Putrefy!",
+      "tr": "Kokuş!"
+    },
+    {
+      "id": "Mora_Fester_Random",
+      "topic": "Mora_Fester_Random",
+      "en": "Fester!",
+      "tr": "İrinlen!"
+    },
+    {
+      "id": "Mora_Fester_2",
+      "topic": "Mora_Fester_2",
+      "en": "Fester!",
+      "tr": "İrinlen!"
+    },
+    {
+      "id": "Mora_Fester_3",
+      "topic": "Mora_Fester_3",
+      "en": "Fester!",
+      "tr": "İrinlen!"
+    },
+    {
+      "id": "Mora_Befoul_Random",
+      "topic": "Mora_Befoul_Random",
+      "en": "Befoul!",
+      "tr": "Pislen!"
+    },
+    {
+      "id": "Mora_Befoul_2",
+      "topic": "Mora_Befoul_2",
+      "en": "Befoul!",
+      "tr": "Pislen!"
+    },
+    {
+      "id": "Mora_Befoul_3",
+      "topic": "Mora_Befoul_3",
+      "en": "Befoul!",
+      "tr": "Pislen!"
+    },
+    {
+      "id": "Mora_Mire_Random",
+      "topic": "Mora_Mire_Random",
+      "en": "Mire!",
+      "tr": "Batakla!"
+    },
+    {
+      "id": "Mora_Mire_2",
+      "topic": "Mora_Mire_2",
+      "en": "Mire!",
+      "tr": "Batakla!"
+    },
+    {
+      "id": "Mora_Mire_3",
+      "topic": "Mora_Mire_3",
+      "en": "Mire!",
+      "tr": "Batakla!"
+    },
+    {
+      "id": "Mora_Suffer_Random",
+      "topic": "Mora_Suffer_Random",
+      "en": "Suffer!",
+      "tr": "Acı çek!"
+    },
+    {
+      "id": "Mora_Suffer_2",
+      "topic": "Mora_Suffer_2",
+      "en": "Suffer!",
+      "tr": "Acı çek!"
+    },
+    {
+      "id": "Mora_Suffer_3",
+      "topic": "Mora_Suffer_3",
+      "en": "Suffer!",
+      "tr": "Acı çek!"
+    },
+    {
+      "id": "Mora_Fall_Random",
+      "topic": "Mora_Fall_Random",
+      "en": "Fall!",
+      "tr": "Düş!"
+    },
+    {
+      "id": "Mora_Fall_2",
+      "topic": "Mora_Fall_2",
+      "en": "Fall!",
+      "tr": "Düş!"
+    },
+    {
+      "id": "Mora_Fall_3",
+      "topic": "Mora_Fall_3",
+      "en": "Fall!",
+      "tr": "Düş!"
+    },
+    {
+      "id": "Mora_Toil_Random",
+      "topic": "Mora_Toil_Random",
+      "en": "Toil!",
+      "tr": "Çile çek!"
+    },
+    {
+      "id": "Mora_Toil_2",
+      "topic": "Mora_Toil_2",
+      "en": "Toil!",
+      "tr": "Çile çek!"
+    },
+    {
+      "id": "Mora_Toil_3",
+      "topic": "Mora_Toil_3",
+      "en": "Toil!",
+      "tr": "Çile çek!"
+    },
+    {
+      "id": "Mora_Wilt_Random",
+      "topic": "Mora_Wilt_Random",
+      "en": "Wilt!",
+      "tr": "Solgunlaş!"
+    },
+    {
+      "id": "Mora_Wilt_2",
+      "topic": "Mora_Wilt_2",
+      "en": "Wilt!",
+      "tr": "Solgunlaş!"
+    },
+    {
+      "id": "Mora_Wilt_3",
+      "topic": "Mora_Wilt_3",
+      "en": "Wilt!",
+      "tr": "Solgunlaş!"
+    },
+    {
+      "id": "Mora_Tarry_Random",
+      "topic": "Mora_Tarry_Random",
+      "en": "Tarry!",
+      "tr": "Oyalan!"
+    },
+    {
+      "id": "Mora_Tarry_2",
+      "topic": "Mora_Tarry_2",
+      "en": "Tarry!",
+      "tr": "Oyalan!"
+    },
+    {
+      "id": "Mora_Tarry_3",
+      "topic": "Mora_Tarry_3",
+      "en": "Tarry!",
+      "tr": "Oyalan!"
+    },
+    {
+      "id": "Mora_Wane_Random",
+      "topic": "Mora_Wane_Random",
+      "en": "Wane!",
+      "tr": "Sön!"
+    },
+    {
+      "id": "Mora_Wane_2",
+      "topic": "Mora_Wane_2",
+      "en": "Wane!",
+      "tr": "Sön!"
+    },
+    {
+      "id": "Mora_Wane_3",
+      "topic": "Mora_Wane_3",
+      "en": "Wane!",
+      "tr": "Sön!"
+    },
+    {
+      "id": "Mora_Break_Random",
+      "topic": "Mora_Break_Random",
+      "en": "Break!",
+      "tr": "Kırıl!"
+    },
+    {
+      "id": "Mora_Break_2",
+      "topic": "Mora_Break_2",
+      "en": "Break!",
+      "tr": "Kırıl!"
+    },
+    {
+      "id": "Mora_Break_3",
+      "topic": "Mora_Break_3",
+      "en": "Break!",
+      "tr": "Kırıl!"
+    },
+    {
+      "id": "Mora_Desecrate_Random",
+      "topic": "Mora_Desecrate_Random",
+      "en": "Desecrate!",
+      "tr": "Kirlet!"
+    },
+    {
+      "id": "Mora_Desecrate_2",
+      "topic": "Mora_Desecrate_2",
+      "en": "Desecrate!",
+      "tr": "Kirlet!"
+    },
+    {
+      "id": "Mora_Desecrate_3",
+      "topic": "Mora_Desecrate_3",
+      "en": "Desecrate!",
+      "tr": "Kirlet!"
+    },
+    {
+      "id": "Mora_BurnEnd_Random",
+      "topic": "Mora_Burn End_Random",
+      "en": "... and Burn!",
+      "tr": "... ve yan!"
+    },
+    {
+      "id": "Mora_BurnEnd_2",
+      "topic": "Mora_Burn End_2",
+      "en": "... and Burn!",
+      "tr": "... ve yan!"
+    },
+    {
+      "id": "Mora_BurnEnd_3",
+      "topic": "Mora_Burn End_3",
+      "en": "... and Burn!",
+      "tr": "... ve yan!"
+    },
+    {
+      "id": "Mora_BlisterEnd_Random",
+      "topic": "Mora_Blister End_Random",
+      "en": "... and Blister!",
+      "tr": "... ve kabar!"
+    },
+    {
+      "id": "Mora_BlisterEnd_2",
+      "topic": "Mora_Blister End_2",
+      "en": "... and Blister!",
+      "tr": "... ve kabar!"
+    },
+    {
+      "id": "Mora_BlisterEnd_3",
+      "topic": "Mora_Blister End_3",
+      "en": "... and Blister!",
+      "tr": "... ve kabar!"
+    },
+    {
+      "id": "Mora_BlackenEnd_Random",
+      "topic": "Mora_Blacken End_Random",
+      "en": "... and Blacken!",
+      "tr": "... ve kömürleş!"
+    },
+    {
+      "id": "Mora_BlackenEnd_2",
+      "topic": "Mora_Blacken End_2",
+      "en": "... and Blacken!",
+      "tr": "... ve kömürleş!"
+    },
+    {
+      "id": "Mora_BlackenEnd_3",
+      "topic": "Mora_Blacken End_3",
+      "en": "... and Blacken!",
+      "tr": "... ve kömürleş!"
+    },
+    {
+      "id": "Mora_CharEnd_Random",
+      "topic": "Mora_Char End_Random",
+      "en": "... and Char!",
+      "tr": "... ve karar!"
+    },
+    {
+      "id": "Mora_CharEnd_2",
+      "topic": "Mora_Char End_2",
+      "en": "... and Char!",
+      "tr": "... ve karar!"
+    },
+    {
+      "id": "Mora_CharEnd_3",
+      "topic": "Mora_Char End_3",
+      "en": "... and Char!",
+      "tr": "... ve karar!"
+    },
+    {
+      "id": "Mora_DefileEnd_Random",
+      "topic": "Mora_Defile End_Random",
+      "en": "... and Defile!",
+      "tr": "... ve kirlen!"
+    },
+    {
+      "id": "Mora_DefileEnd_2",
+      "topic": "Mora_Defile End_2",
+      "en": "... and Defile!",
+      "tr": "... ve kirlen!"
+    },
+    {
+      "id": "Mora_DefileEnd_3",
+      "topic": "Mora_Defile End_3",
+      "en": "... and Defile!",
+      "tr": "... ve kirlen!"
+    },
+    {
+      "id": "Mora_WeepEnd_Random",
+      "topic": "Mora_Weep End_Random",
+      "en": "... and Weep!",
+      "tr": "... ve ağla!"
+    },
+    {
+      "id": "Mora_WeepEnd_2",
+      "topic": "Mora_Weep End_2",
+      "en": "... and Weep!",
+      "tr": "... ve ağla!"
+    },
+    {
+      "id": "Mora_WeepEnd_3",
+      "topic": "Mora_Weep End_3",
+      "en": "... and Weep!",
+      "tr": "... ve ağla!"
+    },
+    {
+      "id": "Mora_WasteEnd_Random",
+      "topic": "Mora_Waste End_Random",
+      "en": "... and Waste!",
+      "tr": "... ve çürü!"
+    },
+    {
+      "id": "Mora_WasteEnd_2",
+      "topic": "Mora_Waste End_2",
+      "en": "... and Waste!",
+      "tr": "... ve çürü!"
+    },
+    {
+      "id": "Mora_DesolateEnd_Random",
+      "topic": "Mora_Desolate End_Random",
+      "en": "... and Desolate!",
+      "tr": "... ve çöl ol!"
+    },
+    {
+      "id": "Mora_DesolateEnd_2",
+      "topic": "Mora_Desolate End_2",
+      "en": "... and Desolate!",
+      "tr": "... ve çöl ol!"
+    },
+    {
+      "id": "Mora_DesolateEnd_3",
+      "topic": "Mora_Desolate End_3",
+      "en": "... and Desolate!",
+      "tr": "... ve çöl ol!"
+    },
+    {
+      "id": "Mora_WitherEnd_Random",
+      "topic": "Mora_Wither End_Random",
+      "en": "... and Wither!",
+      "tr": "... ve sol!"
+    },
+    {
+      "id": "Mora_WitherEnd_2",
+      "topic": "Mora_Wither End_2",
+      "en": "... and Wither!",
+      "tr": "... ve sol!"
+    },
+    {
+      "id": "Mora_WitherEnd_3",
+      "topic": "Mora_Wither End_3",
+      "en": "... and Wither!",
+      "tr": "... ve sol!"
+    },
+    {
+      "id": "Mora_RotEnd_Random",
+      "topic": "Mora_Rot End_Random",
+      "en": "... and Rot!",
+      "tr": "... ve boz!"
+    },
+    {
+      "id": "Mora_RotEnd_2",
+      "topic": "Mora_Rot End_2",
+      "en": "... and Rot!",
+      "tr": "... ve boz!"
+    },
+    {
+      "id": "Mora_RotEnd_3",
+      "topic": "Mora_Rot End_3",
+      "en": "... and Rot!",
+      "tr": "... ve boz!"
+    },
+    {
+      "id": "Mora_BleedEnd_Random",
+      "topic": "Mora_Bleed End_Random",
+      "en": "... and Bleed!",
+      "tr": "... ve kanamaya başla!"
+    },
+    {
+      "id": "Mora_BleedEnd_2",
+      "topic": "Mora_Bleed End_2",
+      "en": "... and Bleed!",
+      "tr": "... ve kanamaya başla!"
+    },
+    {
+      "id": "Mora_BleedEnd_3",
+      "topic": "Mora_Bleed End_3",
+      "en": "... and Bleed!",
+      "tr": "... ve kanamaya başla!"
+    },
+    {
+      "id": "Mora_DecayEnd_Random",
+      "topic": "Mora_Decay End_Random",
+      "en": "... and Decay!",
+      "tr": "... ve dağıl!"
+    },
+    {
+      "id": "Mora_DecayEnd_2",
+      "topic": "Mora_Decay End_2",
+      "en": "... and Decay!",
+      "tr": "... ve dağıl!"
+    },
+    {
+      "id": "Mora_DecayEnd_3",
+      "topic": "Mora_Decay End_3",
+      "en": "... and Decay!",
+      "tr": "... ve dağıl!"
+    },
+    {
+      "id": "Mora_PutrefyEnd_Random",
+      "topic": "Mora_Putrefy End_Random",
+      "en": "... and Putrefy!",
+      "tr": "... ve kokuş!"
+    },
+    {
+      "id": "Mora_PutrefyEnd_2",
+      "topic": "Mora_Putrefy End_2",
+      "en": "... and Putrefy!",
+      "tr": "... ve kokuş!"
+    },
+    {
+      "id": "Mora_PutrefyEnd_3",
+      "topic": "Mora_Putrefy End_3",
+      "en": "... and Putrefy!",
+      "tr": "... ve kokuş!"
+    },
+    {
+      "id": "Mora_FesterEnd_Random",
+      "topic": "Mora_Fester End_Random",
+      "en": "... and Fester!",
+      "tr": "... ve irinlen!"
+    },
+    {
+      "id": "Mora_FesterEnd_2",
+      "topic": "Mora_Fester End_2",
+      "en": "... and Fester!",
+      "tr": "... ve irinlen!"
+    },
+    {
+      "id": "Mora_FesterEnd_3",
+      "topic": "Mora_Fester End_3",
+      "en": "... and Fester!",
+      "tr": "... ve irinlen!"
+    },
+    {
+      "id": "Mora_BefoulEnd_Random",
+      "topic": "Mora_Befoul End_Random",
+      "en": "... and Befoul!",
+      "tr": "... ve pislen!"
+    },
+    {
+      "id": "Mora_BefoulEnd_2",
+      "topic": "Mora_Befoul End_2",
+      "en": "... and Befoul!",
+      "tr": "... ve pislen!"
+    },
+    {
+      "id": "Mora_BefoulEnd_3",
+      "topic": "Mora_Befoul End_3",
+      "en": "... and Befoul!",
+      "tr": "... ve pislen!"
+    },
+    {
+      "id": "Mora_MireEnd_Random",
+      "topic": "Mora_Mire End_Random",
+      "en": "... and Mire!",
+      "tr": "... ve batakla!"
+    },
+    {
+      "id": "Mora_MireEnd_2",
+      "topic": "Mora_Mire End_2",
+      "en": "... and Mire!",
+      "tr": "... ve batakla!"
+    },
+    {
+      "id": "Mora_MireEnd_3",
+      "topic": "Mora_Mire End_3",
+      "en": "... and Mire!",
+      "tr": "... ve batakla!"
+    },
+    {
+      "id": "Mora_SufferEnd_Random",
+      "topic": "Mora_Suffer End_Random",
+      "en": "... and Suffer!",
+      "tr": "... ve acı çek!"
+    },
+    {
+      "id": "Mora_SufferEnd_2",
+      "topic": "Mora_Suffer End_2",
+      "en": "... and Suffer!",
+      "tr": "... ve acı çek!"
+    },
+    {
+      "id": "Mora_SufferEnd_3",
+      "topic": "Mora_Suffer End_3",
+      "en": "... and Suffer!",
+      "tr": "... ve acı çek!"
+    },
+    {
+      "id": "Mora_FallEnd_Random",
+      "topic": "Mora_Fall End_Random",
+      "en": "... and Fall!",
+      "tr": "... ve düş!"
+    },
+    {
+      "id": "Mora_FallEnd_2",
+      "topic": "Mora_Fall End_2",
+      "en": "... and Fall!",
+      "tr": "... ve düş!"
+    },
+    {
+      "id": "Mora_FallEnd_3",
+      "topic": "Mora_Fall End_3",
+      "en": "... and Fall!",
+      "tr": "... ve düş!"
+    },
+    {
+      "id": "Mora_ToilEnd_Random",
+      "topic": "Mora_Toil End_Random",
+      "en": "... and Toil!",
+      "tr": "... ve çile çek!"
+    },
+    {
+      "id": "Mora_ToilEnd_2",
+      "topic": "Mora_Toil End_2",
+      "en": "... and Toil!",
+      "tr": "... ve çile çek!"
+    },
+    {
+      "id": "Mora_ToilEnd_3",
+      "topic": "Mora_Toil End_3",
+      "en": "... and Toil!",
+      "tr": "... ve çile çek!"
+    },
+    {
+      "id": "Mora_WiltEnd_Random",
+      "topic": "Mora_Wilt End_Random",
+      "en": "... and Wilt!",
+      "tr": "... ve solgunlaş!"
+    },
+    {
+      "id": "Mora_WiltEnd_2",
+      "topic": "Mora_Wilt End_2",
+      "en": "... and Wilt!",
+      "tr": "... ve solgunlaş!"
+    },
+    {
+      "id": "Mora_WiltEnd_3",
+      "topic": "Mora_Wilt End_3",
+      "en": "... and Wilt!",
+      "tr": "... ve solgunlaş!"
+    },
+    {
+      "id": "Mora_TarryEnd_Random",
+      "topic": "Mora_Tarry End_Random",
+      "en": "... and Tarry!",
+      "tr": "... ve oyalan!"
+    },
+    {
+      "id": "Mora_TarryEnd_2",
+      "topic": "Mora_Tarry End_2",
+      "en": "... and Tarry!",
+      "tr": "... ve oyalan!"
+    },
+    {
+      "id": "Mora_TarryEnd_3",
+      "topic": "Mora_Tarry End_3",
+      "en": "... and Tarry!",
+      "tr": "... ve oyalan!"
+    },
+    {
+      "id": "Mora_WaneEnd_Random",
+      "topic": "Mora_Wane End_Random",
+      "en": "... and Wane!",
+      "tr": "... ve sön!"
+    },
+    {
+      "id": "Mora_WaneEnd_2",
+      "topic": "Mora_Wane End_2",
+      "en": "... and Wane!",
+      "tr": "... ve sön!"
+    },
+    {
+      "id": "Mora_WaneEnd_3",
+      "topic": "Mora_Wane End_3",
+      "en": "... and Wane!",
+      "tr": "... ve sön!"
+    },
+    {
+      "id": "Mora_BreakEnd_Random",
+      "topic": "Mora_Break End_Random",
+      "en": "... and Break!",
+      "tr": "... ve kırıl!"
+    },
+    {
+      "id": "Mora_BreakEnd_2",
+      "topic": "Mora_Break End_2",
+      "en": "... and Break!",
+      "tr": "... ve kırıl!"
+    },
+    {
+      "id": "Mora_BreakEnd_3",
+      "topic": "Mora_Break End_3",
+      "en": "... and Break!",
+      "tr": "... ve kırıl!"
+    },
+    {
+      "id": "Mora_DesecrateEnd_Random",
+      "topic": "Mora_Desecrate End_Random",
+      "en": "... and Desecrate!",
+      "tr": "... ve kirlet!"
+    },
+    {
+      "id": "Mora_DesecrateEnd_2",
+      "topic": "Mora_Desecrate End_2",
+      "en": "... and Desecrate!",
+      "tr": "... ve kirlet!"
+    },
+    {
+      "id": "Mora_DesecrateEnd_3",
+      "topic": "Mora_Desecrate End_3",
+      "en": "... and Desecrate!",
+      "tr": "... ve kirlet!"
+    }
+  ]
+}

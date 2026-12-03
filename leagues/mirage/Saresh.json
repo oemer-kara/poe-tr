@@ -1,0 +1,660 @@
+{
+  "npc": "Saresh",
+  "league": "mirage",
+  "dialogues": [
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_Random",
+      "topic": "Saresh_Augmented Melee Swipe_Random",
+      "en": "Rot away!",
+      "tr": "Çürüyüp git!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_2",
+      "topic": "Saresh_Augmented Melee Swipe_2",
+      "en": "Rot away!",
+      "tr": "Çürüyüp git!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_3",
+      "topic": "Saresh_Augmented Melee Swipe_3",
+      "en": "Rot away!",
+      "tr": "Çürüyüp git!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_4",
+      "topic": "Saresh_Augmented Melee Swipe_4",
+      "en": "Rot away!",
+      "tr": "Çürüyüp git!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_5",
+      "topic": "Saresh_Augmented Melee Swipe_5",
+      "en": "Vengeance!",
+      "tr": "İntikam!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_6",
+      "topic": "Saresh_Augmented Melee Swipe_6",
+      "en": "Vengeance!",
+      "tr": "İntikam!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_7",
+      "topic": "Saresh_Augmented Melee Swipe_7",
+      "en": "Vengeance!",
+      "tr": "İntikam!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_8",
+      "topic": "Saresh_Augmented Melee Swipe_8",
+      "en": "Pox!",
+      "tr": "Veba!"
+    },
+    {
+      "id": "Saresh_AugmentedMeleeSwipe_9",
+      "topic": "Saresh_Augmented Melee Swipe_9",
+      "en": "Pox!",
+      "tr": "Veba!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_Random",
+      "topic": "Saresh_Burrowing Mortars_Random",
+      "en": "Death to the Vastiri!",
+      "tr": "Vastiri'ye ölüm!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_2",
+      "topic": "Saresh_Burrowing Mortars_2",
+      "en": "Death to the Vastiri!",
+      "tr": "Vastiri'ye ölüm!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_3",
+      "topic": "Saresh_Burrowing Mortars_3",
+      "en": "Death to the Vastiri!",
+      "tr": "Vastiri'ye ölüm!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_4",
+      "topic": "Saresh_Burrowing Mortars_4",
+      "en": "Death to the Vastiri!",
+      "tr": "Vastiri'ye ölüm!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_5",
+      "topic": "Saresh_Burrowing Mortars_5",
+      "en": "We shall have vengeance!",
+      "tr": "İntikamımızı alacağız!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_6",
+      "topic": "Saresh_Burrowing Mortars_6",
+      "en": "We shall have vengeance!",
+      "tr": "İntikamımızı alacağız!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_7",
+      "topic": "Saresh_Burrowing Mortars_7",
+      "en": "We shall have vengeance!",
+      "tr": "İntikamımızı alacağız!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_8",
+      "topic": "Saresh_Burrowing Mortars_8",
+      "en": "We shall have vengeance!",
+      "tr": "İntikamımızı alacağız!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_9",
+      "topic": "Saresh_Burrowing Mortars_9",
+      "en": "Plague the sands!",
+      "tr": "Kumlara veba!"
+    },
+    {
+      "id": "Saresh_BurrowingMortars_10",
+      "topic": "Saresh_Burrowing Mortars_10",
+      "en": "Plague the sands!",
+      "tr": "Kumlara veba!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_Random",
+      "topic": "Saresh_Combat Dialogue_Random",
+      "en": "The sands answer to <i>{me!}",
+      "tr": "Kumlar <i>{bana} cevap verir!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_2",
+      "topic": "Saresh_Combat Dialogue_2",
+      "en": "The sands answer to <i>{me!}",
+      "tr": "Kumlar <i>{bana} cevap verir!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_3",
+      "topic": "Saresh_Combat Dialogue_3",
+      "en": "The sands answer to <i>{me!}",
+      "tr": "Kumlar <i>{bana} cevap verir!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_4",
+      "topic": "Saresh_Combat Dialogue_4",
+      "en": "You will weep black, and know true joy.",
+      "tr": "Kara kara ağlayacaksın ve gerçek sevinci tadacaksın."
+    },
+    {
+      "id": "Saresh_CombatDialogue_5",
+      "topic": "Saresh_Combat Dialogue_5",
+      "en": "You will weep black, and know true joy.",
+      "tr": "Kara kara ağlayacaksın ve gerçek sevinci tadacaksın."
+    },
+    {
+      "id": "Saresh_CombatDialogue_6",
+      "topic": "Saresh_Combat Dialogue_6",
+      "en": "You will weep black, and know true joy.",
+      "tr": "Kara kara ağlayacaksın ve gerçek sevinci tadacaksın."
+    },
+    {
+      "id": "Saresh_CombatDialogue_7",
+      "topic": "Saresh_Combat Dialogue_7",
+      "en": "Give in to the hate!",
+      "tr": "Nefrete teslim ol!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_8",
+      "topic": "Saresh_Combat Dialogue_8",
+      "en": "Give in to the hate!",
+      "tr": "Nefrete teslim ol!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_9",
+      "topic": "Saresh_Combat Dialogue_9",
+      "en": "Give in to the hate!",
+      "tr": "Nefrete teslim ol!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_10",
+      "topic": "Saresh_Combat Dialogue_10",
+      "en": "I know your true self.",
+      "tr": "Gerçek benliğini biliyorum."
+    },
+    {
+      "id": "Saresh_CombatDialogue_11",
+      "topic": "Saresh_Combat Dialogue_11",
+      "en": "I know your true self.",
+      "tr": "Gerçek benliğini biliyorum."
+    },
+    {
+      "id": "Saresh_CombatDialogue_12",
+      "topic": "Saresh_Combat Dialogue_12",
+      "en": "I know your true self.",
+      "tr": "Gerçek benliğini biliyorum."
+    },
+    {
+      "id": "Saresh_CombatDialogue_13",
+      "topic": "Saresh_Combat Dialogue_13",
+      "en": "The truth will crush you!",
+      "tr": "Gerçek seni ezecek!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_14",
+      "topic": "Saresh_Combat Dialogue_14",
+      "en": "The truth will crush you!",
+      "tr": "Gerçek seni ezecek!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_15",
+      "topic": "Saresh_Combat Dialogue_15",
+      "en": "The truth will crush you!",
+      "tr": "Gerçek seni ezecek!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_16",
+      "topic": "Saresh_Combat Dialogue_16",
+      "en": "Drown in the blackness of your own soul!",
+      "tr": "Kendi ruhunun karasında boğul!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_17",
+      "topic": "Saresh_Combat Dialogue_17",
+      "en": "Drown in the blackness of your own soul!",
+      "tr": "Kendi ruhunun karasında boğul!"
+    },
+    {
+      "id": "Saresh_CombatDialogue_18",
+      "topic": "Saresh_Combat Dialogue_18",
+      "en": "Drown in the blackness of your own soul!",
+      "tr": "Kendi ruhunun karasında boğul!"
+    },
+    {
+      "id": "Saresh_DashSkill_Random",
+      "topic": "Saresh_Dash Skill_Random",
+      "en": "No escape!",
+      "tr": "Kaçış yok!"
+    },
+    {
+      "id": "Saresh_DashSkill_2",
+      "topic": "Saresh_Dash Skill_2",
+      "en": "No escape!",
+      "tr": "Kaçış yok!"
+    },
+    {
+      "id": "Saresh_DashSkill_3",
+      "topic": "Saresh_Dash Skill_3",
+      "en": "No escape!",
+      "tr": "Kaçış yok!"
+    },
+    {
+      "id": "Saresh_DashSkill_4",
+      "topic": "Saresh_Dash Skill_4",
+      "en": "I will find you!",
+      "tr": "Seni bulacağım!"
+    },
+    {
+      "id": "Saresh_DashSkill_5",
+      "topic": "Saresh_Dash Skill_5",
+      "en": "I will find you!",
+      "tr": "Seni bulacağım!"
+    },
+    {
+      "id": "Saresh_DashSkill_6",
+      "topic": "Saresh_Dash Skill_6",
+      "en": "I will find you!",
+      "tr": "Seni bulacağım!"
+    },
+    {
+      "id": "Saresh_DashSkill_7",
+      "topic": "Saresh_Dash Skill_7",
+      "en": "Face me!",
+      "tr": "Yüzleş benimle!"
+    },
+    {
+      "id": "Saresh_DashSkill_8",
+      "topic": "Saresh_Dash Skill_8",
+      "en": "Face me!",
+      "tr": "Yüzleş benimle!"
+    },
+    {
+      "id": "Saresh_DashSkill_9",
+      "topic": "Saresh_Dash Skill_9",
+      "en": "Face me!",
+      "tr": "Yüzleş benimle!"
+    },
+    {
+      "id": "Saresh_Death_Random",
+      "topic": "Saresh_Death_Random",
+      "en": "If only... this were truly the end...",
+      "tr": "Keşke... bu gerçekten son olsa..."
+    },
+    {
+      "id": "Saresh_Death_2",
+      "topic": "Saresh_Death_2",
+      "en": "If only... this were truly the end...",
+      "tr": "Keşke... bu gerçekten son olsa..."
+    },
+    {
+      "id": "Saresh_Death_3",
+      "topic": "Saresh_Death_3",
+      "en": "If only... this were truly the end...",
+      "tr": "Keşke... bu gerçekten son olsa..."
+    },
+    {
+      "id": "Saresh_Death_4",
+      "topic": "Saresh_Death_4",
+      "en": "Death is no escape... for me...",
+      "tr": "Ölüm benim için... kaçış değil..."
+    },
+    {
+      "id": "Saresh_Death_5",
+      "topic": "Saresh_Death_5",
+      "en": "Death is no escape... for me...",
+      "tr": "Ölüm benim için... kaçış değil..."
+    },
+    {
+      "id": "Saresh_Death_6",
+      "topic": "Saresh_Death_6",
+      "en": "Death is no escape... for me...",
+      "tr": "Ölüm benim için... kaçış değil..."
+    },
+    {
+      "id": "Saresh_Death_7",
+      "topic": "Saresh_Death_7",
+      "en": "Time is a prison... for both of us...",
+      "tr": "Zaman bir hapishane... ikimiz için de..."
+    },
+    {
+      "id": "Saresh_Death_8",
+      "topic": "Saresh_Death_8",
+      "en": "Time is a prison... for both of us...",
+      "tr": "Zaman bir hapishane... ikimiz için de..."
+    },
+    {
+      "id": "Saresh_Emerge_Random",
+      "topic": "Saresh_Emerge_Random",
+      "en": "You seek to stop us? You have no idea what you face...",
+      "tr": "Bizi durdurmaya mı çalışıyorsun? Neyle karşı karşıya olduğunu bilmiyorsun..."
+    },
+    {
+      "id": "Saresh_Emerge_2",
+      "topic": "Saresh_Emerge_2",
+      "en": "You seek to stop us? You have no idea what you face...",
+      "tr": "Bizi durdurmaya mı çalışıyorsun? Neyle karşı karşıya olduğunu bilmiyorsun..."
+    },
+    {
+      "id": "Saresh_Emerge_3",
+      "topic": "Saresh_Emerge_3",
+      "en": "If you seek Death, you have found it.",
+      "tr": "Ölümü arıyorsan, buldun."
+    },
+    {
+      "id": "Saresh_Emerge_4",
+      "topic": "Saresh_Emerge_4",
+      "en": "If you seek Death, you have found it.",
+      "tr": "Ölümü arıyorsan, buldun."
+    },
+    {
+      "id": "Saresh_Emerge_5",
+      "topic": "Saresh_Emerge_5",
+      "en": "If you seek Death, you have found it.",
+      "tr": "Ölümü arıyorsan, buldun."
+    },
+    {
+      "id": "Saresh_Emerge_6",
+      "topic": "Saresh_Emerge_6",
+      "en": "Pawn of Varashta! You will fail!",
+      "tr": "Varashta'nın piyonu! Başaramayacaksın!"
+    },
+    {
+      "id": "Saresh_Emerge_7",
+      "topic": "Saresh_Emerge_7",
+      "en": "Pawn of Varashta! You will fail!",
+      "tr": "Varashta'nın piyonu! Başaramayacaksın!"
+    },
+    {
+      "id": "Saresh_Emerge_8",
+      "topic": "Saresh_Emerge_8",
+      "en": "Pawn of Varashta! You will fail!",
+      "tr": "Varashta'nın piyonu! Başaramayacaksın!"
+    },
+    {
+      "id": "Saresh_Emerge_01_01_A",
+      "topic": "Saresh_Emerge_01_01_A",
+      "en": "You seek to stop us?",
+      "tr": "Bizi durdurmaya mı çalışıyorsun?"
+    },
+    {
+      "id": "Saresh_Emerge_01_02_A",
+      "topic": "Saresh_Emerge_01_02_A",
+      "en": "You seek to stop us? ",
+      "tr": "Bizi durdurmaya mı çalışıyorsun?"
+    },
+    {
+      "id": "Saresh_Emerge_02_01_A",
+      "topic": "Saresh_Emerge_02_01_A",
+      "en": "If you seek Death...",
+      "tr": "Ölümü arıyorsan..."
+    },
+    {
+      "id": "Saresh_Emerge_02_02_A",
+      "topic": "Saresh_Emerge_02_02_A",
+      "en": "If you seek Death...",
+      "tr": "Ölümü arıyorsan..."
+    },
+    {
+      "id": "Saresh_Emerge_02_03_A",
+      "topic": "Saresh_Emerge_02_03_A",
+      "en": "If you seek Death...",
+      "tr": "Ölümü arıyorsan..."
+    },
+    {
+      "id": "Saresh_Emerge_03_01_A",
+      "topic": "Saresh_Emerge_03_01_A",
+      "en": "Pawn of Varashta!",
+      "tr": "Varashta'nın piyonu!"
+    },
+    {
+      "id": "Saresh_Emerge_03_02_A",
+      "topic": "Saresh_Emerge_03_02_A",
+      "en": "Pawn of Varashta!",
+      "tr": "Varashta'nın piyonu!"
+    },
+    {
+      "id": "Saresh_Emerge_03_03_A",
+      "topic": "Saresh_Emerge_03_03_A",
+      "en": "Pawn of Varashta!",
+      "tr": "Varashta'nın piyonu!"
+    },
+    {
+      "id": "Saresh_Emerge_01_01_B",
+      "topic": "Saresh_Emerge_01_01_B",
+      "en": "You have no idea what you face...",
+      "tr": "Neyle karşı karşıya olduğunu bilmiyorsun..."
+    },
+    {
+      "id": "Saresh_Emerge_01_02_B",
+      "topic": "Saresh_Emerge_01_02_B",
+      "en": "You have no idea what you face...",
+      "tr": "Neyle karşı karşıya olduğunu bilmiyorsun..."
+    },
+    {
+      "id": "Saresh_Emerge_02_01_B",
+      "topic": "Saresh_Emerge_02_01_B",
+      "en": "You have found it.",
+      "tr": "Buldun."
+    },
+    {
+      "id": "Saresh_Emerge_02_02_B",
+      "topic": "Saresh_Emerge_02_02_B",
+      "en": "You have found it.",
+      "tr": "Buldun."
+    },
+    {
+      "id": "Saresh_Emerge_02_03_B",
+      "topic": "Saresh_Emerge_02_03_B",
+      "en": "You have found it.",
+      "tr": "Buldun."
+    },
+    {
+      "id": "Saresh_Emerge_03_01_B",
+      "topic": "Saresh_Emerge_03_01_B",
+      "en": "You will fail!",
+      "tr": "Başaramayacaksın!"
+    },
+    {
+      "id": "Saresh_Emerge_03_02_B",
+      "topic": "Saresh_Emerge_03_02_B",
+      "en": "You will fail!",
+      "tr": "Başaramayacaksın!"
+    },
+    {
+      "id": "Saresh_Emerge_03_03_B",
+      "topic": "Saresh_Emerge_03_03_B",
+      "en": "You will fail!",
+      "tr": "Başaramayacaksın!"
+    },
+    {
+      "id": "Saresh_Emerge_Zarokh_01_Random",
+      "topic": "Saresh_Emerge_Zarokh_01_Random",
+      "en": "I will show them the true meaning of sorrow.",
+      "tr": "Onlara kederin gerçek anlamını göstereceğim."
+    },
+    {
+      "id": "Saresh_Emerge_Zarokh_01_02",
+      "topic": "Saresh_Emerge_Zarokh_01_02",
+      "en": "I will show them the true meaning of sorrow.",
+      "tr": "Onlara kederin gerçek anlamını göstereceğim."
+    },
+    {
+      "id": "Saresh_Emerge_Zarokh_01_03",
+      "topic": "Saresh_Emerge_Zarokh_01_03",
+      "en": "I will show them the true meaning of sorrow.",
+      "tr": "Onlara kederin gerçek anlamını göstereceğim."
+    },
+    {
+      "id": "Saresh_Emerge_Zarokh_02_Random",
+      "topic": "Saresh_Emerge_Zarokh_02_Random",
+      "en": "Zarokh! Lend me your power!",
+      "tr": "Zarokh! Bana gücünü ver!"
+    },
+    {
+      "id": "Saresh_Emerge_Zarokh_02_02",
+      "topic": "Saresh_Emerge_Zarokh_02_02",
+      "en": "Zarokh! Lend me your power!",
+      "tr": "Zarokh! Bana gücünü ver!"
+    },
+    {
+      "id": "Saresh_Emerge_Zarokh_02_03",
+      "topic": "Saresh_Emerge_Zarokh_02_03",
+      "en": "Zarokh! Lend me your power!",
+      "tr": "Zarokh! Bana gücünü ver!"
+    },
+    {
+      "id": "Saresh_PhaseTransitionSlam_Random",
+      "topic": "Saresh_Phase Transition Slam_Random",
+      "en": "Give yourself to the darkness!",
+      "tr": "Karanlığa teslim ol!"
+    },
+    {
+      "id": "Saresh_PhaseTransitionSlam_2",
+      "topic": "Saresh_Phase Transition Slam_2",
+      "en": "Give yourself to the darkness!",
+      "tr": "Karanlığa teslim ol!"
+    },
+    {
+      "id": "Saresh_PhaseTransitionSlam_3",
+      "topic": "Saresh_Phase Transition Slam_3",
+      "en": "Give yourself to the darkness!",
+      "tr": "Karanlığa teslim ol!"
+    },
+    {
+      "id": "Saresh_PhaseTransitionWithEffort",
+      "topic": "Saresh_Phase Transition With Effort",
+      "en": "Give yourself... to the darkness!",
+      "tr": "Kendini... karanlığa ver!"
+    },
+    {
+      "id": "Saresh_PhaseTransitionWithEffort_ALT",
+      "topic": "Saresh_Phase Transition With Effort_ALT",
+      "en": "Give yourself... to the darkness!",
+      "tr": "Kendini... karanlığa ver!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_Random",
+      "topic": "Saresh_Plague Beam_Random",
+      "en": "Suffer and die!",
+      "tr": "Acı çek ve öl!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_2",
+      "topic": "Saresh_Plague Beam_2",
+      "en": "Suffer and die!",
+      "tr": "Acı çek ve öl!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_3",
+      "topic": "Saresh_Plague Beam_3",
+      "en": "Suffer and die!",
+      "tr": "Acı çek ve öl!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_4",
+      "topic": "Saresh_Plague Beam_4",
+      "en": "Rot from within!",
+      "tr": "İçinden çürü!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_5",
+      "topic": "Saresh_Plague Beam_5",
+      "en": "Rot from within!",
+      "tr": "İçinden çürü!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_6",
+      "topic": "Saresh_Plague Beam_6",
+      "en": "Rot from within!",
+      "tr": "İçinden çürü!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_7",
+      "topic": "Saresh_Plague Beam_7",
+      "en": "Boil and fester!",
+      "tr": "Kayna ve irinlen!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_8",
+      "topic": "Saresh_Plague Beam_8",
+      "en": "Boil and fester!",
+      "tr": "Kayna ve irinlen!"
+    },
+    {
+      "id": "Saresh_PlagueBeam_9",
+      "topic": "Saresh_Plague Beam_9",
+      "en": "Boil and fester!",
+      "tr": "Kayna ve irinlen!"
+    },
+    {
+      "id": "Saresh_PlayerDies_Random",
+      "topic": "Saresh_Player Dies_Random",
+      "en": "You will serve <i>{me} now...",
+      "tr": "Artık <i>{bana} hizmet edeceksin..."
+    },
+    {
+      "id": "Saresh_PlayerDies_2",
+      "topic": "Saresh_Player Dies_2",
+      "en": "You will serve <i>{me} now...",
+      "tr": "Artık <i>{bana} hizmet edeceksin..."
+    },
+    {
+      "id": "Saresh_PlayerDies_3",
+      "topic": "Saresh_Player Dies_3",
+      "en": "You will serve <i>{me} now...",
+      "tr": "Artık <i>{bana} hizmet edeceksin..."
+    },
+    {
+      "id": "Saresh_PlayerDies_4",
+      "topic": "Saresh_Player Dies_4",
+      "en": "A waste of flesh.",
+      "tr": "Boşa giden bir et."
+    },
+    {
+      "id": "Saresh_PlayerDies_5",
+      "topic": "Saresh_Player Dies_5",
+      "en": "A waste of flesh.",
+      "tr": "Boşa giden bir et."
+    },
+    {
+      "id": "Saresh_PlayerDies_6",
+      "topic": "Saresh_Player Dies_6",
+      "en": "A waste of flesh.",
+      "tr": "Boşa giden bir et."
+    },
+    {
+      "id": "Saresh_Summon_Random",
+      "topic": "Saresh_Summon_Random",
+      "en": "Plague the sands!",
+      "tr": "Kumlara veba!"
+    },
+    {
+      "id": "Saresh_Summon_2",
+      "topic": "Saresh_Summon_2",
+      "en": "Plague the sands!",
+      "tr": "Kumlara veba!"
+    },
+    {
+      "id": "Saresh_Summon_3",
+      "topic": "Saresh_Summon_3",
+      "en": "Pox!",
+      "tr": "Veba!"
+    },
+    {
+      "id": "Saresh_Summon_4",
+      "topic": "Saresh_Summon_4",
+      "en": "Pox!",
+      "tr": "Veba!"
+    },
+    {
+      "id": "Saresh_Summon_5",
+      "topic": "Saresh_Summon_5",
+      "en": "Vengeance!",
+      "tr": "İntikam!"
+    }
+  ]
+}

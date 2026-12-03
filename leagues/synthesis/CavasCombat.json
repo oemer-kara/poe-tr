@@ -1,0 +1,432 @@
+{
+  "npc": "CavasCombat",
+  "league": "synthesis",
+  "dialogues": [
+    {
+      "id": "VenariusBossFightIntroduction1",
+      "topic": "Venarius Boss Fight Introduction 1",
+      "en": "Remember me? When we're through here, you won't.",
+      "tr": "Beni hatırlıyor musun? Burada işimiz bittiğinde hatırlamayacaksın."
+    },
+    {
+      "id": "VenariusBossFightIntroduction2",
+      "topic": "Venarius Boss Fight Introduction 2",
+      "en": "What secrets are you hiding in that murderous mind of yours? Let's find out.",
+      "tr": "O cinayetçi zihninde hangi sırları saklıyorsun? Bulalım."
+    },
+    {
+      "id": "VenariusBossFightGolemOne",
+      "topic": "Venarius Boss Fight Golem One",
+      "en": "Valdo had some ingenious designs hidden in his memories... observe!",
+      "tr": "Valdo'nun anılarında dahice tasarımlar gizliydi... izle!"
+    },
+    {
+      "id": "VenariusBossFightGolemOneDefeat",
+      "topic": "Venarius Boss Fight Golem One Defeat",
+      "en": "Valdo's designs were flawed.",
+      "tr": "Valdo'nun tasarımları kusurluydu."
+    },
+    {
+      "id": "VenariusBossFightHumanoidOne",
+      "topic": "Venarius Boss Fight Humanoid One",
+      "en": "Do you remember dying here? You will.",
+      "tr": "Burada öldüğünü hatırlıyor musun? Hatırlayacaksın."
+    },
+    {
+      "id": "VenariusBossFightHumanoidOneDefeat",
+      "topic": "Venarius Boss Fight Humanoid One Defeat",
+      "en": "What are you?",
+      "tr": "Sen neysin?"
+    },
+    {
+      "id": "VenariusBossFightMapDevice",
+      "topic": "Venarius Boss Fight Map Device",
+      "en": "In this, the realm of the past, I am King, and you will bow!",
+      "tr": "Geçmişin bu diyarında Kral benim ve eğileceksin!"
+    },
+    {
+      "id": "VenariusBossFightGolemTwo",
+      "topic": "Venarius Boss Fight Golem Two",
+      "en": "This one is my own creation!",
+      "tr": "Bu benim kendi eserim!"
+    },
+    {
+      "id": "VenariusBossFightGolemTwoDefeat",
+      "topic": "Venarius Boss Fight Golem Two Defeat",
+      "en": "Plenty more where that came from.",
+      "tr": "Bunun gibi çok daha fazlası var."
+    },
+    {
+      "id": "VenariusBossFightHumanoidTwo",
+      "topic": "Venarius Boss Fight Humanoid Two",
+      "en": "Face your destruction!",
+      "tr": "Yıkımınla yüzleş!"
+    },
+    {
+      "id": "VenariusBossFightHumanoidTwoDefeat",
+      "topic": "Venarius Boss Fight Humanoid Two Defeat",
+      "en": "No! Impossible! How!?",
+      "tr": "Hayır! İmkânsız! Nasıl!?"
+    },
+    {
+      "id": "VenariusBossFightDepart",
+      "topic": "Venarius Boss Fight Depart",
+      "en": "This isn't over. This will never be over! I will unify humanity!",
+      "tr": "Bu bitmedi. Bu asla bitmeyecek! İnsanlığı birleştireceğim!"
+    },
+    {
+      "id": "VenariusBossFightWormholeStart",
+      "topic": "Venarius Boss Fight Wormhole Start",
+      "en": "Feel the pull of the void!",
+      "tr": "Boşluğun çekimini hisset!"
+    },
+    {
+      "id": "VenariusBossFightWormholeGotcha",
+      "topic": "Venarius Boss Fight Wormhole Gotcha",
+      "en": "Yes, that's it! Death sweeps in.",
+      "tr": "Evet, işte bu! Ölüm içeri süpürüyor."
+    },
+    {
+      "id": "VenariusBossFightWormholeDidntGotcha",
+      "topic": "Venarius Boss Fight Wormhole Didnt Gotcha",
+      "en": "I will crush you!",
+      "tr": "Seni ezeceğim!"
+    },
+    {
+      "id": "VenariusBossFightCameraLens",
+      "topic": "Venarius Boss Fight Camera Lens",
+      "en": "Sin surrounds you!",
+      "tr": "Günah seni çevreliyor!"
+    },
+    {
+      "id": "VenariusBossFightMassTeleport",
+      "topic": "Venarius Boss Fight Mass Teleport",
+      "en": "Faith empowers!",
+      "tr": "İnanç güçlendirir!"
+    },
+    {
+      "id": "VenariusBossFightMassTeleportCollapse",
+      "topic": "Venarius Boss Fight Mass Teleport Collapse",
+      "en": "Belief overwhelms!",
+      "tr": "İnanç bunaltır!"
+    },
+    {
+      "id": "VenariusBossFightRotatingOrbs",
+      "topic": "Venarius Boss Fight Rotating Orbs",
+      "en": "Bow!",
+      "tr": "Eğil!"
+    },
+    {
+      "id": "VenariusBossFightGolemNuke",
+      "topic": "Venarius Boss Fight Golem Nuke",
+      "en": "Haha! Yes! Feed!",
+      "tr": "Haha! Evet! Doy!"
+    },
+    {
+      "id": "VenariusBossFightGolemNukeSlam",
+      "topic": "Venarius Boss Fight Golem Nuke Slam",
+      "en": "Obliterate sin!",
+      "tr": "Günahı yok edin!"
+    },
+    {
+      "id": "VenariusBossFightSpinningLaserNuke",
+      "topic": "Venarius Boss Fight Spinning Laser Nuke",
+      "en": "Cleansing flames!",
+      "tr": "Arındıran alevler!"
+    },
+    {
+      "id": "VenariusBossFightSequentialArcs",
+      "topic": "Venarius Boss Fight Sequential Arcs",
+      "en": "Repent!",
+      "tr": "Tövbe et!"
+    },
+    {
+      "id": "VenariusBossFightLaserBarrage",
+      "topic": "Venarius Boss Fight Laser Barrage",
+      "en": "Be no more.",
+      "tr": "Yok ol."
+    },
+    {
+      "id": "VenariusBossFightConcentratedLaser",
+      "topic": "Venarius Boss Fight Concentrated Laser",
+      "en": "Burn away sin!",
+      "tr": "Günahı yakıp kül et!"
+    },
+    {
+      "id": "VenariusBossFightGolemShockRifle",
+      "topic": "Venarius Boss Fight Golem Shock Rifle",
+      "en": "Reveal your past!",
+      "tr": "Geçmişini göster!"
+    },
+    {
+      "id": "VenariusBossFightGolemMassShockRifle",
+      "topic": "Venarius Boss Fight Golem Mass Shock Rifle",
+      "en": "Open your mind to me!",
+      "tr": "Zihnini bana aç!"
+    },
+    {
+      "id": "VenariusGuardian1Intro",
+      "topic": "Venarius Guardian 1Intro",
+      "en": "If I must destroy you before uniting mankind, I will.",
+      "tr": "İnsanlığı birleştirmeden önce seni yok etmem gerekiyorsa yok ederim."
+    },
+    {
+      "id": "VenariusGuardian2Intro",
+      "topic": "Venarius Guardian 2Intro",
+      "en": "You and I were allies once, even friends. A pity.",
+      "tr": "Bir zamanlar sen ve ben müttefiktik, hatta dosttuk. Yazık."
+    },
+    {
+      "id": "VenariusGuardian3Intro",
+      "topic": "Venarius Guardian 3Intro",
+      "en": "I owe you my renewed existence, but that debt only extends so far.",
+      "tr": "Yeniden var oluşumu sana borçluyum ama bu borç ancak bu kadar uzanır."
+    },
+    {
+      "id": "VenariusGuardian4Intro",
+      "topic": "Venarius Guardian 4Intro",
+      "en": "I cannot allow you to impede the cause.",
+      "tr": "Davanın önüne geçmene izin veremem."
+    },
+    {
+      "id": "VenariusGuardian1Defeat",
+      "topic": "Venarius Guardian 1Defeat",
+      "en": "With each new murder you make mankind more vulnerable!",
+      "tr": "Her yeni cinayetle insanlığı biraz daha savunmasız bırakıyorsun!"
+    },
+    {
+      "id": "VenariusGuardian2Defeat",
+      "topic": "Venarius Guardian 2Defeat",
+      "en": "Every friendship becomes a betrayal, given enough time.",
+      "tr": "Zaman yeterince verilirse her dostluk ihanete dönüşür."
+    },
+    {
+      "id": "VenariusGuardian3Defeat",
+      "topic": "Venarius Guardian 3Defeat",
+      "en": "Keep pushing me, and I'll be forced to pursue those close to you.",
+      "tr": "Bana baskı yapmaya devam edersen sana yakın olanların peşine düşmek zorunda kalırım."
+    },
+    {
+      "id": "VenariusGuardian4Defeat",
+      "topic": "Venarius Guardian 4Defeat",
+      "en": "I will sacrifice everything for the cause. Can you say the same?",
+      "tr": "Dava için her şeyimi feda ederim. Sen de aynısını söyleyebilir misin?"
+    },
+    {
+      "id": "VenariusGuardian1MinionPhase",
+      "topic": "Venarius Guardian 1Minion Phase",
+      "en": "What morality do you have to stand in my way?",
+      "tr": "Yoluma çıkacak ne ahlakın var senin?"
+    },
+    {
+      "id": "VenariusGuardian2MinionPhase",
+      "topic": "Venarius Guardian 2Minion Phase",
+      "en": "To think, I trusted you!",
+      "tr": "Düşünsene, sana güvenmiştim!"
+    },
+    {
+      "id": "VenariusGuardian3MinionPhase",
+      "topic": "Venarius Guardian 3Minion Phase",
+      "en": "I wish I didn't know what I know now.",
+      "tr": "Keşke şimdi bildiğimi bilmeseydim."
+    },
+    {
+      "id": "VenariusGuardian4MinionPhase",
+      "topic": "Venarius Guardian 4Minion Phase",
+      "en": "I will resist you to the last, because I must!",
+      "tr": "Son nefesime kadar sana direneceğim, çünkü mecburum!"
+    },
+    {
+      "id": "VenariusGuardian1LeftToRightWave",
+      "topic": "Venarius Guardian 1Left To Right Wave",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "VenariusGuardian1MassWaveSpiral",
+      "topic": "Venarius Guardian 1Mass Wave Spiral",
+      "en": "I do this for all mankind.",
+      "tr": "Bunu bütün insanlık için yapıyorum."
+    },
+    {
+      "id": "VenariusGuardian1TriangleSlam",
+      "topic": "Venarius Guardian 1Triangle Slam",
+      "en": "Cower!",
+      "tr": "Büzül!"
+    },
+    {
+      "id": "VenariusGuardian1SequentialArcs",
+      "topic": "Venarius Guardian 1Sequential Arcs",
+      "en": "Repent!",
+      "tr": "Tövbe et!"
+    },
+    {
+      "id": "VenariusGuardian2MassProjectile",
+      "topic": "Venarius Guardian 2Mass Projectile",
+      "en": "Open your mind...",
+      "tr": "Zihnini aç..."
+    },
+    {
+      "id": "VenariusGuardian2MassProjectileExplode",
+      "topic": "Venarius Guardian 2Mass Projectile Explode",
+      "en": "...and be erased!",
+      "tr": "...ve silin!"
+    },
+    {
+      "id": "VenariusGuardian2DoubleDash",
+      "topic": "Venarius Guardian 2Double Dash",
+      "en": "I am everywhere.",
+      "tr": "Her yerdeyim."
+    },
+    {
+      "id": "VenariusGuardian2SpinSlam",
+      "topic": "Venarius Guardian 2Spin Slam",
+      "en": "Annihilate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "VenariusGuardian2EpicSlash",
+      "topic": "Venarius Guardian 2Epic Slash",
+      "en": "Wraeclast will serve...",
+      "tr": "Wraeclast hizmet edecek..."
+    },
+    {
+      "id": "VenariusGuardian2EpicSlashBlast",
+      "topic": "Venarius Guardian 2Epic Slash Blast",
+      "en": "And so will you!",
+      "tr": "Sen de edeceksin!"
+    },
+    {
+      "id": "VenariusGuardian3QuadMortar",
+      "topic": "Venarius Guardian 3Quad Mortar",
+      "en": "Necessary!",
+      "tr": "Gerekli!"
+    },
+    {
+      "id": "VenariusGuardian3QuadMortarReturn",
+      "topic": "Venarius Guardian 3Quad Mortar Return",
+      "en": "Justified!",
+      "tr": "Haklı!"
+    },
+    {
+      "id": "VenariusGuardian3MassMortar",
+      "topic": "Venarius Guardian 3Mass Mortar",
+      "en": "Obliteration!",
+      "tr": "Yok oluş!"
+    },
+    {
+      "id": "VenariusGuardian3MassMortarReturn",
+      "topic": "Venarius Guardian 3Mass Mortar Return",
+      "en": "Return!",
+      "tr": "Dön!"
+    },
+    {
+      "id": "VenariusGuardian3SpinningBeams",
+      "topic": "Venarius Guardian 3Spinning Beams",
+      "en": "Only a matter of time.",
+      "tr": "Sadece vakit meselesi."
+    },
+    {
+      "id": "VenariusGuardian3VoidZone",
+      "topic": "Venarius Guardian 3Void Zone",
+      "en": "Be still!",
+      "tr": "Hareketsiz kal!"
+    },
+    {
+      "id": "VenariusGuardian3RefractionBeam",
+      "topic": "Venarius Guardian 3Refraction Beam",
+      "en": "Erasure!",
+      "tr": "Silinme!"
+    },
+    {
+      "id": "VenariusGuardian4VSlam",
+      "topic": "Venarius Guardian 4VSlam",
+      "en": "Wraeclast needs me!",
+      "tr": "Wraeclast'in bana ihtiyacı var!"
+    },
+    {
+      "id": "VenariusGuardian4LaserGun",
+      "topic": "Venarius Guardian 4Laser Gun",
+      "en": "Light of salvation!",
+      "tr": "Kurtuluşun ışığı!"
+    },
+    {
+      "id": "VenariusGuardian4RotatingGun",
+      "topic": "Venarius Guardian 4Rotating Gun",
+      "en": "Darkness surrounds us!",
+      "tr": "Karanlık bizi çevreliyor!"
+    },
+    {
+      "id": "SynthesisTipVenariusIntro",
+      "topic": "Synthesis Tip Venarius Intro",
+      "en": "I recognise these men! That's High Templar Venarius with his guards. The other man is Valdo Caeserius. A man of science. They are building something together. Something important.",
+      "tr": "Bu adamları tanıyorum! Yüce Tapınakçı Venarius ve muhafızları. Diğeri Valdo Caeserius. Bir bilim adamı. Birlikte bir şey inşa ediyorlar. Önemli bir şey."
+    },
+    {
+      "id": "SynthesisTipVenariusDefendVenarius",
+      "topic": "Synthesis Tip Venarius Defend Venarius",
+      "en": "That can't be right. Venarius was - is - a good man. A pious man. He would not lash out like that. No, he must have been provoked.",
+      "tr": "Bu doğru olamaz. Venarius iyi bir adamdı, hâlâ da öyle. Dindar bir adam. Böyle öfkelenmezdi. Hayır, tahrik edilmiş olmalı."
+    },
+    {
+      "id": "SynthesisTipVenariusDefendVenariusTwo",
+      "topic": "Synthesis Tip Venarius Defend Venarius Two",
+      "en": "Valdo is shouting at him, you see? Threatening him. The High Templar has no choice!",
+      "tr": "Valdo ona bağırıyor, görüyorsun? Tehdit ediyor. Yüce Tapınakçı'nın başka seçeneği yok!"
+    },
+    {
+      "id": "SynthesisTipVenariusDefendVenariusThree",
+      "topic": "Synthesis Tip Venarius Defend Venarius Three",
+      "en": "Oh, dear! What just happened? Was that... because of me?",
+      "tr": "Eyvah! Az önce ne oldu? Bu... benim yüzümden mi?"
+    },
+    {
+      "id": "SynthesisTipVenariusInterruptReply",
+      "topic": "Synthesis Tip Venarius Interrupt Reply",
+      "en": "That's ridiculous. I'm innocent. All the memories we've seen clearly prove that.",
+      "tr": "Bu saçma. Ben masumum. Gördüğümüz bütün anılar bunu açıkça kanıtlıyor."
+    },
+    {
+      "id": "SynthesisTipVenariusNameDropReply",
+      "topic": "Synthesis Tip Venarius Name Drop Reply",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "id": "SynthesisTipVenariusRemember",
+      "topic": "Synthesis Tip Venarius Remember",
+      "en": "Was I... Am I...? I am the High Templar... Venarius? It's starting to make sense now. I sought power to wield against evil...",
+      "tr": "Ben... miydim... Ben... miyim? Ben Yüce Tapınakçı... Venarius muyum? Şimdi anlamlanmaya başlıyor. Kötülüğe karşı kullanabileceğim güç arıyordum..."
+    },
+    {
+      "id": "SynthesisTipVenariusRememberTwo",
+      "topic": "Synthesis Tip Venarius Remember Two",
+      "en": "...And I found it. Yes, this is a start. This is more than I possibly could have hoped for when I drew the blade and awoke -- yes, of course! Now I can protect Wraeclast properly.",
+      "tr": "...Ve buldum. Evet, bu bir başlangıç. Bıçağı çekip uyandığımda umabileceğimden fazlası -- evet, tabii! Artık Wraeclast'i doğru dürüst koruyabilirim."
+    },
+    {
+      "id": "SynthesisTipVenariusJustify",
+      "topic": "Synthesis Tip Venarius Justify",
+      "en": "What am I, a monster? No, the real monsters surround us.",
+      "tr": "Ben neyim, canavar mı? Hayır, gerçek canavarlar bizi çevreliyor."
+    },
+    {
+      "id": "SynthesisTipVenariusExplainEvil",
+      "topic": "Synthesis Tip Venarius Explain Evil",
+      "en": "Demons, child. Countless. They watch us from the darkness. They claw at the thin veil that keeps our world separated from theirs. A great tide of evil that wishes only to crash down upon us and sweep our civilisation into oblivion. But I will stand against it.",
+      "tr": "İblisler, evlat. Sayısız. Karanlıktan bizi izliyorlar. Dünyamızı onlarınkinden ayıran ince perdeyi tırmalıyorlar. Medeniyetimizi yok oluşa süpürmek üzere üzerimize çökmek isteyen büyük bir kötülük dalgası. Ama ben ona karşı duracağım."
+    },
+    {
+      "id": "SynthesisTipVenariusConclusion",
+      "topic": "Synthesis Tip Venarius Conclusion",
+      "en": "Oh, little one, it is you who will help me... Your memories will show what I need them to show, for the cause. Every thinking man and woman of Wraeclast will come to simply know that they must unite... under me. It is the only way to guarantee a unified defence.",
+      "tr": "Ah küçük, bana yardım edecek olan sensin... Anıların dava için göstermem gereken şeyi gösterecek. Wraeclast'in düşünen her erkeği ve kadını, benim altımda birleşmeleri gerektiğini basitçe bilir hâle gelecek. Birleşik bir savunmayı garanti etmenin tek yolu bu."
+    },
+    {
+      "id": "VenariusBossFightGolemOne_MoraEmpowerment",
+      "topic": "Venarius Boss Fight Golem One_Mora Empowerment",
+      "en": "Valdo had some ingenious designs hidden in his memories... observe!",
+      "tr": "Valdo'nun anılarında dahice tasarımlar gizliydi... izle!"
+    }
+  ]
+}
