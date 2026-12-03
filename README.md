@@ -262,6 +262,7 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Sin**: Unutulmuş tanrı. Ağır, şiirsel, kehanet gibi konuşur.
   - **Avarius**: Innocence'a teslim olmuş Yüce Tapınakçı. Kısa, ürpertici, kendinden geçmiş konuşur.
   - **Lilly Roth**: Kaba, işine bakan kaptan. Kısa ve sert konuşur.
+  - **Weylam Roth**: Kaba, küfürbaz hayalet korsan. Kısa, hırçın cümleler; denizci ağzı ("yiğidim", "ahbap") ve sövgüyle konuşur.
   - **Irasha**: Geleneklere bağlı, sert ve dobra Maraketh savaşçısı. Erkeklere ve yabancılara kuşkuyla bakar; kısa, keskin, bazen küfürlü konuşur.
 - Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
 - Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
