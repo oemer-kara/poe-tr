@@ -150,8 +150,6 @@ Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çe
 
 Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşuyor (Kingsmarch, Metamorph, Trialmaster, Blood Crucible). Görev adları (8), görev günlüğü (110) ve diyalog seçenekleri (75) çevrildi. Diyaloglardan yalnızca bu görevleri yürüten satırlar çevrildi; Kingsmarch, Tane ve Trialmaster'ın geri kalan sohbet satırları (yüzlerce) çevrilmedi.
 
-Henüz çevrilmemiş: Atlas ve sonrası (Act 12).
-
 ## Proje Yapısı
 
 ```
