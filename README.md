@@ -1,6 +1,6 @@
 # Path of Exile - Türkçe Çeviri Projesi
 
-Path of Exile'ın hikaye diyaloglarını Türkçeye çeviren topluluk projesi. Oyunun resmi Türkçe desteği olmadığı için, NPC diyaloglarını doğal ve akıcı bir Türkçeyle oyuna ekliyoruz.
+Path of Exile'ın hikâye diyaloglarını Türkçeye çeviren topluluk projesi. Oyunun resmi Türkçe desteği olmadığı için NPC diyaloglarını doğal ve akıcı bir Türkçeyle oyuna ekliyoruz.
 
 ## Durum
 
@@ -124,7 +124,7 @@ Görev adları (8), görev günlüğü (104) ve diyalog seçenekleri (35) de çe
 | Petarus ve Vanja | 15 | ✅ Tamamlandı |
 | Tasuni | 8 | ✅ Tamamlandı |
 
-Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çevrildi. Quest eşyaları (Storm Blade, Bottled Storm, Sekhema Feather, Calendar of Fortune, Trarthan Powder, Basilisk Acid) oyundaki adlarıyla İngilizce kalır.  Lig satırları da çevrildi: Niko (Betrayal), Jun, Zana ve Venarius (Synthesis anıları), Loyal Companion, Throne of the Ruler ve Varashta'nın Oasis dileği. Act 10'a ait Sin satırları Act 10'a bırakıldı.
+Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çevrildi. Quest eşyaları (Storm Blade, Bottled Storm, Sekhema Feather, Calendar of Fortune, Trarthan Powder, Basilisk Acid) oyundaki adlarıyla İngilizce kalır. Lig satırları da çevrildi: Niko (Betrayal), Jun, Zana ve Venarius (Synthesis anıları), Loyal Companion, Throne of the Ruler ve Varashta'nın Oasis dileği. Act 10'a ait Sin satırları Act 10'a bırakıldı.
 
 ### Act 10 — Oriath Docks
 | NPC | Diyalog | Durum |
@@ -148,11 +148,11 @@ Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çe
 | Trialmaster | 1 | ✅ Tamamlandı |
 | Helena | 1 | ✅ Tamamlandı |
 
-Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşuyor (Kingsmarch, Metamorph, Trialmaster, Blood Crucible). Görev adları (8), görev günlüğü (110) ve diyalog seçenekleri (75) çevrildi. Diyaloglardan yalnızca bu görevleri yürüten satırlar çevrildi; Kingsmarch, Tane ve Trialmaster'ın geri kalan sohbet satırları (yüzlerce) çevrilmedi.
+Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşuyor (Kingsmarch, Metamorph, Trialmaster, Blood Crucible). Görev adları (8), görev günlüğü (110) ve diyalog seçenekleri (75) çevrildi. Diyaloglardan yalnızca bu görevleri yürüten satırlar çevrildi; Kingsmarch ve Trialmaster'ın geri kalan sohbet satırları (yüzlerce) çevrilmedi.
 
 ### Kampanya artıkları (act klasörlerine dağılmış)
 
-Hikâye boyunca karşılaşılan, daha önce çevrilmemiş 400 kadar tekil metin (1.874 diyalog satırı birlikte): boss replikleri (Brutus, Gravicius, Dominus, Piety, Izaro, Jamanra, Darnaw), Lab sınav tabletleri, Karui taşları, Beach Encampment sürgün belgeleri, Sarn Kütüphanesi kitapları, Vaal mektupları, vitray pencereler, Tutorial NPC ve Tane, Weylam, Helena, Divinia, Fairgraves, Lilly, Rigwald, Victario gibi NPC'lerin kalan satırları. Dosyalar `*_extra.json`, `lore.json` ve NPC adlarıyla ilgili act klasörlerinde. Lig, Atlas, MTX ve tekrar eden savaş çığlıkları çevrilmedi.
+Hikâye boyunca karşılaşılan ama çevrilmemiş 400 kadar tekil metin (toplam 1.874 diyalog satırı) çevrildi: boss replikleri (Brutus, Gravicius, Dominus, Piety, Izaro, Jamanra, Darnaw), Lab sınav tabletleri, Karui taşları, Beach Encampment sürgün belgeleri, Sarn Kütüphanesi kitapları, Vaal mektupları, vitray pencereler, Tutorial NPC ve Tane, Weylam, Helena, Divinia, Fairgraves, Lilly, Rigwald, Victario gibi NPC'lerin kalan satırları. Dosyalar `*_extra.json`, `lore.json` ve NPC adlarıyla ilgili act klasörlerinde. Lig, Atlas, MTX ve tekrar eden savaş çığlıkları çevrilmedi.
 
 ### Lig Mekanikleri
 
@@ -198,7 +198,7 @@ node tools/extract_league.mjs            # durum tablosu, leagues/TODO.md'yi yen
 node tools/extract_league.mjs heist      # sıradaki ligin iskeletini yazar (tr: "")
 ```
 
-Yeni sohbette "sıradaki ligi çevir" demek yeterli: TODO.md'deki ilk işaretsiz lig alınır, iskelet çıkarılır, `tr` alanları doldurulur (act kurallarıyla aynı: etiketler korunur, tekrar eden metinlerde aynı çeviri), `npm test` ve `patch_dat.mjs` çalıştırılır. Lig görev ve diyalog seçenekleri (Quest, NPCTalk) henüz dışa aktarılmadı; kapsam dışı. Çevrilmeyecekler: MTX/kozmetik sesler (`cosmetic`) en sona, `[DNT]` satırları hiç.
+Yeni bir sohbette "sıradaki ligi çevir" demek yeterli. TODO.md'deki ilk işaretsiz lig alınır, iskelet çıkarılır, `tr` alanları doldurulur (act kurallarıyla aynı: etiketler korunur, tekrar eden metinlerde aynı çeviri), ardından `npm test` ve `patch_dat.mjs` çalıştırılır. Lig görev ve diyalog seçenekleri (Quest, NPCTalk) henüz dışa aktarılmadı; kapsam dışı. MTX/kozmetik sesler (`cosmetic`) en sona kalır, `[DNT]` satırlarına hiç dokunulmaz.
 
 ## Proje Yapısı
 
@@ -211,7 +211,7 @@ act1/
   quest_log.json         # Görev günlüğü metinleri (QuestStates tablosu)
   dialogue_options.json  # NPC diyalog seçenekleri (NPCTalk tablosu)
 tools/
-  patch_dat.mjs    # Çeviri patcher — datc64 binary dosyalarını yamar
+  patch_dat.mjs    # Çeviri patcher; datc64 dosyalarını yamar
   extract_act.mjs  # Bir act'in görev ve seçenek metinlerini çeviri dosyalarına çıkarır
   extract_league.mjs # Lig durumu, TODO listesi ve çeviri iskeletleri
 export/
@@ -305,7 +305,7 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Malachai**: Kendini tanrı sanan kâbus ustası. Gösterişli, kendinden emin ve tehditkâr konuşur.
   - **Daresso**: Aşkına adanmış gururlu gladyatör. Büyük sözlü, dramatik konuşur.
   - **Lani**: Yaralı, melez Karui isyancı. Kararlı, acı tecrübeli; sıcak ama hayal kırıklığını saklamadan konuşur.
-  - **Utula**: Karui köle şefi. Sert, sokak ağzıyla konuşur; "ha?", "eh" gibi ilgeçler kullanır, kinini saklamaz.
+  - **Utula**: Karui köle şefi. Sert, sokak ağzıyla konuşur; "ha?", "eh" gibi ünlemler kullanır, kinini saklamaz.
   - **Vilenta**: Kibirli, soğukkanlı Piety yardımcısı. Bilgiçlik taslayan, alaycı ve kitabi konuşur.
   - **Bannon**: Kafasında Innocence'ı taşıyan, kaba saba eski Tapınakçı askeri. Dobra, küfürlü, içten konuşur.
   - **Sin**: Unutulmuş tanrı. Ağır, şiirsel, kehanet gibi konuşur.
@@ -318,9 +318,9 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Raulf**: Meridian Free Traders loncasından neşeli işe alım memuru. Konuşkan, ticari, biraz kendini beğenmiş.
   - **Faustus**: Fair Marylene Kaptanı, kendinden memnun tüccar. Süslü, iğneleyici, tatlı dilli konuşur.
   - **Trialmaster**: Chaos'un sınav ustası. Ağır, törensi, tehditkâr ve kısa cümlelerle konuşur.
-- Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
-- Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
-- `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun
+- Karakter ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır.
+- Türkçe karakterleri (İ/ı, ö, ü, ç, ş, ğ) düzgün kullanın.
+- `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun.
 
 ### Yeni NPC Eklemek
 
@@ -339,11 +339,11 @@ Bu, CDN'den güncel oyun verilerini çeker. `export/tables/English/NPCTextAudio.
 node tools/patch_dat.mjs
 ```
 
-Bu komut `act*/*.json` dosyalarındaki çevirileri okur ve her tablo için `tools/<Tablo>_original.datc64` dosyasından `tools/<Tablo>_patched.datc64` üretir: `NPCTextAudio`, `Quest`, `QuestStates`, `NPCTalk`. Orijinal dosyaları VisualGGPK2 ile `Data/` klasöründen çıkarın; eksik olan tablo atlanır. Patched dosyalar VisualGGPK2 ile Content.ggpk'ye import edilir. Patcher şema için internete bağlanır.
+Bu komut `act*/*.json` ve `leagues/*/*.json` dosyalarındaki çevirileri okuyup her tablo için `tools/<Tablo>_original.datc64` dosyasından `tools/<Tablo>_patched.datc64` üretir: `NPCTextAudio`, `Quest`, `QuestStates`, `NPCTalk`. Orijinal dosyaları VisualGGPK2 ile `Data/` klasöründen çıkarın; eksik olan tablo atlanır. Patched dosyalar VisualGGPK2 ile Content.ggpk'ye import edilir. Patcher şema için internete bağlanır.
 
 Testler: `npm test`
 
-⚠️ **Uyarı**: Oyun dosyalarını değiştirmek ToS'a aykırı olabilir. Risk size aittir. Sorun olursa PoE launcher'dan dosya doğrulaması yapabilirsiniz.
+**Uyarı**: Oyun dosyalarını değiştirmek ToS'a aykırı olabilir. Risk size aittir. Sorun olursa PoE launcher'dan dosya doğrulaması yapabilirsiniz.
 
 ## Lisans
 
