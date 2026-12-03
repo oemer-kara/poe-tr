@@ -1,0 +1,108 @@
+{
+  "npc": "Divinia",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "DiviniaSanctumIntroduction",
+      "topic": "Divinia Sanctum Introduction",
+      "en": "This may not be the most pleasant of places, but I brought you here to assist in exploring its depths. Unlike you, I'm not especially battle-hardened, and I need someone to be the muscle behind this operation. I'll be the brains. No offence.",
+      "tr": "Burası en hoş yer olmayabilir ama derinliklerini keşfetmene yardım etmen için seni buraya getirdim. Senin aksine ben pek savaşta pişmiş biri değilim, bu işin kasını yapacak birine ihtiyacım var. Ben de beyni olurum. Alınma."
+    },
+    {
+      "id": "DiviniaAct10Introduction",
+      "topic": "Divinia Act10 Introduction",
+      "en": "This is an absolute disaster! I am Divinia, Adjunct Archivist of the Templar Order. I've returned to Oriath to perform some critical research, but the whole city is in chaos...",
+      "tr": "Tam bir felaket! Ben Divinia, Templar Tarikatı'nın Yardımcı Arşivcisi. Önemli bir araştırma yapmak için Oriath'a döndüm ama bütün şehir kaos içinde..."
+    },
+    {
+      "id": "DiviniaAct10GoFindTexts",
+      "topic": "Divinia Act10 Go Find Texts",
+      "en": "I've heard the people here talking about you. Now, if you're going into... that madness, I have a favour to ask of you. Most of the Templars' secret archives have probably been looted or burned by now, but there's one trove only the Master Archivist and I knew about. It's hidden within my order's Ossuary. Now if you can, please go there and search for a particular tome. It's called the Mortinomicon, and supposedly contains everything the Templars know about immortality. I know you're dealing with Kitava and his cultists, but this may be just as important in the long run.",
+      "tr": "Buradaki insanların senden bahsettiğini duydum. Şimdi, o... çılgınlığın içine gireceksen senden bir ricam var. Templar'ların gizli arşivlerinin çoğu şimdiye kadar yağmalanmış ya da yakılmıştır ama yalnızca Baş Arşivci ile benim bildiğim bir hazine var. Tarikatımın Ossuary'sinde saklı. Elinden geliyorsa oraya git ve belirli bir cilt ara. Adı Mortinomicon; Templar'ların ölümsüzlük hakkında bildiği her şeyi içerdiği söyleniyor. Kitava'yla ve tarikatçılarıyla uğraştığını biliyorum ama bu, uzun vadede en az o kadar önemli olabilir."
+    },
+    {
+      "id": "DiviniaAct10AlreadyHaveQuestTexts",
+      "topic": "Divinia Act10 Already Have Quest Texts",
+      "en": "You actually found it! I can't believe I'm holding, in my very own hands, the Mortinomicon Exitio Immortalis! You really are as capable as I've heard... if you're willing, I'm in dire need of further assistance.",
+      "tr": "Gerçekten buldun! Mortinomicon Exitio Immortalis'i kendi ellerimde tuttuğuma inanamıyorum! Duyduğum kadar yeteneklisin gerçekten... razıysan daha fazla yardıma ciddi ihtiyacım var."
+    },
+    {
+      "id": "DiviniaAct10AlreadyHaveNonQuestTexts",
+      "topic": "Divinia Act10 Already Have Non Quest Texts",
+      "en": "You actually found it! I can't believe I'm holding, in my very own hands—wait, what is this? It <i>{looks} like the Mortinomicon, but the text is different... the historical references are all wrong... I might sound like a madwoman, but I think you've somehow found a tome from a different possible Wraeclast! This contains vital new information... if you're willing, I'm in dire need of further assistance.",
+      "tr": "Gerçekten buldun! Kendi ellerimde tuttuğuma inanamıyorum... dur, bu da ne? Mortinomicon'a <i>{benziyor} ama metin farklı... tarihî göndermelerin hepsi yanlış... Deli gibi konuşuyor olabilirim ama sanırım bir şekilde Wraeclast'ın farklı bir olası evreninden bir cilt bulmuşsun! Bunda hayati yeni bilgiler var... razıysan daha fazla yardıma ciddi ihtiyacım var."
+    },
+    {
+      "id": "DiviniaAct10FoundQuestTexts",
+      "topic": "Divinia Act10 Found Quest Texts",
+      "en": "You actually found it! I can't believe I'm holding, in my very own hands, the Mortinomicon Exitio Immortalis! You really are as capable as I've heard... if you're willing, I'm in dire need of further assistance.",
+      "tr": "Gerçekten buldun! Mortinomicon Exitio Immortalis'i kendi ellerimde tuttuğuma inanamıyorum! Duyduğum kadar yeteneklisin gerçekten... razıysan daha fazla yardıma ciddi ihtiyacım var."
+    },
+    {
+      "id": "DiviniaAct10FoundNonQuestTexts",
+      "topic": "Divinia Act10 Found Non Quest Texts",
+      "en": "You actually found it! I can't believe I'm holding, in my very own hands—wait, what is this? It <i>{looks} like the Mortinomicon, but the text is different... the historical references are all wrong... I might sound like a madwoman, but I think you've somehow found a tome from a different possible Wraeclast! This contains vital new information... if you're willing, I'm in dire need of further assistance.",
+      "tr": "Gerçekten buldun! Kendi ellerimde tuttuğuma inanamıyorum... dur, bu da ne? Mortinomicon'a <i>{benziyor} ama metin farklı... tarihî göndermelerin hepsi yanlış... Deli gibi konuşuyor olabilirim ama sanırım bir şekilde Wraeclast'ın farklı bir olası evreninden bir cilt bulmuşsun! Bunda hayati yeni bilgiler var... razıysan daha fazla yardıma ciddi ihtiyacım var."
+    },
+    {
+      "id": "DiviniaAct10MeetMeAtSanctum",
+      "topic": "Divinia Act10 Meet Me At Sanctum",
+      "en": "With this book, I might just be able to make some headway dealing with a very ancient problem. There's a certain forbidden Sanctum I'd like to show you, hidden under the ruins of Fellshrine for untold centuries. Meet me there—when you can. Believe me, this dangerous enigma isn't going anywhere anytime soon. I mean, that's the whole problem with immortality...",
+      "tr": "Bu kitapla çok kadim bir sorunla başa çıkmada biraz ilerleme kaydedebilirim. Sana göstermek istediğim yasak bir Sanctum var; sayısız yüzyıldır Fellshrine harabelerinin altında saklı. Fırsat bulduğunda orada buluş. İnan, bu tehlikeli bilmece öyle çabuk bir yere gitmez. Yani ölümsüzlüğün bütün sorunu da bu..."
+    },
+    {
+      "id": "DiviniaAct10OnTheMortinomicon",
+      "topic": "Divinia Act10 On The Mortinomicon",
+      "en": "The Mortinomicon Exitio Immortalis, as its lengthy name implies, is quite the difficult read. As a layer of extra security, it was written in the ancient language of the newcomers that were instrumental in the founding of our religion. Very few people can speak it, let alone read it. I'm deciphering the language at the same time that I'm translating and researching. It's mentally taxing to the extreme, but I have no choice but to soldier on!",
+      "tr": "Mortinomicon Exitio Immortalis, uzun adının da ima ettiği gibi okuması oldukça zor. Ek bir güvenlik katmanı olarak dinimizin kuruluşunda etkili olan yeni gelenlerin kadim dilinde yazılmış. Çok az kişi bu dili konuşabiliyor, okumak bir yana. Çeviri ve araştırma yaparken aynı anda dili de çözüyorum. Zihinsel olarak son derece yorucu ama devam etmekten başka çarem yok!"
+    },
+    {
+      "id": "DiviniaAct10OnSin",
+      "topic": "Divinia Act10 On Sin",
+      "en": "You can see him, too? I thought I was hallucinating. Wait, you're <i>{working with him?} Do you know who that is? He's the Original Evil! I won't have anything to do with a monster like him!",
+      "tr": "Sen de onu görebiliyor musun? Halüsinasyon gördüğümü sanmıştım. Dur, onunla <i>{çalışıyor musun?} Kim olduğunu biliyor musun? O Özgün Kötülük! Onun gibi bir canavarla hiçbir ilişkim olmayacak!"
+    },
+    {
+      "id": "DiviniaAct10OnInnocence",
+      "topic": "Divinia Act10 On Innocence",
+      "en": "Do you see that?! God is here! That's him, incarnate! What's he doing with his brother? Has he somehow reconciled with the Original Evil? I'm so very confused right now...",
+      "tr": "Şunu görüyor musun?! Tanrı burada! Bu o, beden bulmuş hâliyle! Kardeşiyle ne yapıyor? Özgün Kötülük'le bir şekilde barıştı mı? Şu an çok kafam karışık..."
+    },
+    {
+      "id": "DiviniaAct10OnOriath",
+      "topic": "Divinia Act10 On Oriath",
+      "en": "It's all on fire! It's absolute madness! My heart aches for what they've done to my home, but... I have a duty to perform, or else a worse terror than this might descend upon the entire world...",
+      "tr": "Her yer yanıyor! Tam bir çılgınlık! Evime yaptıklarına yüreğim acıyor ama... yerine getirmem gereken bir görev var, yoksa bütün dünyanın üzerine bundan daha kötü bir dehşet çökebilir..."
+    },
+    {
+      "id": "DiviniaAct10OnLani",
+      "topic": "Divinia Act10 On Lani",
+      "en": "I don't know her very well, but she seems very determined. I hope she survives all this.",
+      "tr": "Onu pek tanımıyorum ama çok kararlı görünüyor. Umarım bütün bunlardan sağ çıkar."
+    },
+    {
+      "id": "DiviniaAct10OnTheRoths",
+      "topic": "Divinia Act10 On The Roths",
+      "en": "Have you seen their little black cat? I know Oriath is in chaos, but I can't help but feel my spirits lift when I see how cute and unafraid it is! Everything's going to be alright. I just know it.",
+      "tr": "Küçük kara kedilerini gördün mü? Oriath'ın kaosta olduğunu biliyorum ama ne kadar sevimli ve korkusuz olduğunu görünce moralimin yükselmesine engel olamıyorum! Her şey yoluna girecek. Biliyorum."
+    },
+    {
+      "id": "DiviniaAct10OnKitavaDefeated",
+      "topic": "Divinia Act10 On Kitava Defeated",
+      "en": "I knew everything would turn out alright! I had faith in you the entire time.",
+      "tr": "Her şeyin yoluna gireceğini biliyordum! Baştan beri sana inandım."
+    },
+    {
+      "id": "DiviniaAct10OnSinAfterLycia",
+      "topic": "Divinia Act10 On Sin After Lycia",
+      "en": "After what I've learned in this Sanctum, I should probably re-evaluate my beliefs. I think I understand Lycia's pain. If I've been lied to by the Templars about the foundations of our religion, what else am I wrong about? Perhaps Sin is not the Original Evil that he was claimed to be. I feel strange even considering such a heretical idea!",
+      "tr": "Bu Sanctum'da öğrendiklerimden sonra inançlarımı yeniden değerlendirmem gerekebilir. Lycia'nın acısını anladığımı sanıyorum. Templar'lar bana dinimizin temelleri hakkında yalan söylediyse başka neyde yanılıyorum? Belki Sin, iddia edildiği gibi Özgün Kötülük değildir. Böyle sapkın bir fikri düşünmek bile garip geliyor!"
+    },
+    {
+      "id": "DiviniaAct10OnTheNewcomers",
+      "topic": "Divinia Act10 On The Newcomers",
+      "en": "In all my research—and believe me, I've done more than most—I've still never been able to figure out who the newcomers truly were. They learned our language, but theirs has been mostly lost over thousands of years. It has a completely different grammatical structure, too, so translating it is a slow and difficult task. If only I could find that elusive shrine...",
+      "tr": "Yaptığım bütün araştırmalara rağmen, ve inan bana çoğundan fazlasını yaptım, yeni gelenlerin gerçekte kim olduğunu hâlâ çözemedim. Bizim dilimizi öğrendiler ama kendi dilleri binlerce yıl içinde çoğunlukla kayboldu. Dil bilgisi yapısı da tamamen farklı, bu yüzden çeviri yavaş ve zor bir iş. Keşke şu ele geçmez tapınağı bulabilsem..."
+    }
+  ]
+}

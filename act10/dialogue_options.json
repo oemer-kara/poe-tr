@@ -1,0 +1,479 @@
+{
+  "table": "NPCTalk",
+  "columns": [
+    "DialogueOption",
+    "DialogueOption2"
+  ],
+  "strings": [
+    {
+      "context": "NPC 192",
+      "en": "Introduction",
+      "tr": "Tanışma"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Weylam Roth",
+      "tr": "Weylam Roth"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Tarkleigh",
+      "tr": "Tarkleigh"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Bestel",
+      "tr": "Bestel"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Trade",
+      "tr": "Takas"
+    },
+    {
+      "context": "NPC 192",
+      "en": "The Twilight Strand",
+      "tr": "Twilight Strand"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Twilight Strand Reward",
+      "tr": "Twilight Strand Ödülü"
+    },
+    {
+      "context": "NPC 192",
+      "en": "The Black Flag",
+      "tr": "Black Flag"
+    },
+    {
+      "context": "NPC 192",
+      "en": "The Brine King",
+      "tr": "Brine King"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Virtue Gems",
+      "tr": "Erdem Taşları"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Purchase Items",
+      "tr": "Eşya Satın Al"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Sell Items",
+      "tr": "Eşya Sat"
+    },
+    {
+      "context": "NPC 192",
+      "en": "Invite to Hideout",
+      "tr": "Sığınağa Davet Et"
+    },
+    {
+      "context": "NPC 276",
+      "en": "Read",
+      "tr": "Oku"
+    },
+    {
+      "context": "NPC 293",
+      "en": "Rescue",
+      "tr": "Kurtarış"
+    },
+    {
+      "context": "NPC 293",
+      "en": "Oriath",
+      "tr": "Oriath"
+    },
+    {
+      "context": "NPC 293",
+      "en": "Sail to Oriath",
+      "tr": "Oriath'a Yelken Aç"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Greetings",
+      "tr": "Selamlar"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Bannon",
+      "tr": "Bannon"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Bannon Reward",
+      "tr": "Bannon Ödülü"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Vilenta",
+      "tr": "Vilenta"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Lilly",
+      "tr": "Lilly"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Weylam",
+      "tr": "Weylam"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Innocence",
+      "tr": "Innocence"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Innocence Reward",
+      "tr": "Innocence Ödülü"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Sin",
+      "tr": "Sin"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Kitava",
+      "tr": "Kitava"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Kitava's Cultists",
+      "tr": "Kitava'nın Tarikatçıları"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Vilenta Reward",
+      "tr": "Vilenta Ödülü"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Kitava Reward",
+      "tr": "Kitava Ödülü"
+    },
+    {
+      "context": "NPC 295",
+      "en": "Identify Items",
+      "tr": "Eşyaları Tanımla"
+    },
+    {
+      "context": "NPC 298",
+      "en": "Welcome",
+      "tr": "Hoş Geldin"
+    },
+    {
+      "context": "NPC 298",
+      "en": "Map to Tsoatha",
+      "tr": "Tsoatha'ya Harita"
+    },
+    {
+      "context": "NPC 298",
+      "en": "Tsoatha Reward",
+      "tr": "Tsoatha Ödülü"
+    },
+    {
+      "context": "NPC 298",
+      "en": "Tsoatha",
+      "tr": "Tsoatha"
+    },
+    {
+      "context": "NPC 298",
+      "en": "The Teardrop",
+      "tr": "Teardrop"
+    },
+    {
+      "context": "NPC 298",
+      "en": "Set Sail from Oriath",
+      "tr": "Oriath'tan Yelken Aç"
+    },
+    {
+      "context": "NPC 297",
+      "en": "Thank You",
+      "tr": "Teşekkürler"
+    },
+    {
+      "context": "NPC 296",
+      "en": "Welcome Back",
+      "tr": "Hoş Geldin"
+    },
+    {
+      "context": "NPC 296",
+      "en": "Chamber of Innocence",
+      "tr": "Chamber of Innocence"
+    },
+    {
+      "context": "NPC 296",
+      "en": "The Staff of Avarius",
+      "tr": "Staff of Avarius"
+    },
+    {
+      "context": "NPC 296",
+      "en": "Kitava's Horns",
+      "tr": "Kitava'nın Boynuzları"
+    },
+    {
+      "context": "NPC 301",
+      "en": "Exile",
+      "tr": "Sürgün"
+    },
+    {
+      "context": "NPC 300",
+      "en": "The Dark Ember",
+      "tr": "Dark Ember"
+    },
+    {
+      "context": "NPC 300",
+      "en": "The Gods",
+      "tr": "Tanrılar"
+    },
+    {
+      "context": "NPC 300",
+      "en": "Open Pantheon",
+      "tr": "Pantheon'u Aç"
+    },
+    {
+      "context": "NPC 300",
+      "en": "Unlock Power",
+      "tr": "Gücün Kilidini Aç"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Show Investigation",
+      "tr": "Soruşturmayı Göster"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Investigation",
+      "tr": "Soruşturma"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Unveil Items",
+      "tr": "Eşyaların Örtüsünü Kaldır"
+    },
+    {
+      "context": "NPC 338",
+      "en": "The Immortal Syndicate",
+      "tr": "Immortal Syndicate"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Veiled Items",
+      "tr": "Örtülü Eşyalar"
+    },
+    {
+      "context": "NPC 338",
+      "en": "The Syndicate Leader",
+      "tr": "Syndicate Lideri"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Janus Perandus",
+      "tr": "Janus Perandus"
+    },
+    {
+      "context": "NPC 338",
+      "en": "The Forbidden Vault",
+      "tr": "Forbidden Vault"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Syndicate Members",
+      "tr": "Syndicate Üyeleri"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Why Jun Fights",
+      "tr": "Jun Neden Savaşıyor"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Catarina",
+      "tr": "Catarina"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Order of the Djinn",
+      "tr": "Djinn Tarikatı"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Horns of Kulemak",
+      "tr": "Horns of Kulemak"
+    },
+    {
+      "context": "NPC 338",
+      "en": "Syndicate Safehouse",
+      "tr": "Syndicate Sığınağı"
+    },
+    {
+      "context": "NPC 340",
+      "en": "Einhar",
+      "tr": "Einhar"
+    },
+    {
+      "context": "NPC 340",
+      "en": "Niko",
+      "tr": "Niko"
+    },
+    {
+      "context": "NPC 340",
+      "en": "Alva",
+      "tr": "Alva"
+    },
+    {
+      "context": "NPC 340",
+      "en": "Zana",
+      "tr": "Zana"
+    },
+    {
+      "context": "NPC 340",
+      "en": "Helena",
+      "tr": "Helena"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Facing Lycia",
+      "tr": "Lycia ile Yüzleşme"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Lycia's Deal",
+      "tr": "Lycia'nın Anlaşması"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Lycia's Return",
+      "tr": "Lycia'nın Dönüşü"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Lycia",
+      "tr": "Lycia"
+    },
+    {
+      "context": "NPC 564",
+      "en": "The Scourge",
+      "tr": "The Scourge"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Beidat",
+      "tr": "Beidat"
+    },
+    {
+      "context": "NPC 564",
+      "en": "K'Tash, The Hate Shepherd",
+      "tr": "K'Tash, The Hate Shepherd"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Ghorr, The Grasping Maw",
+      "tr": "Ghorr, The Grasping Maw"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Secret Heresies",
+      "tr": "Gizli Sapkınlıklar"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Exploring the Sanctum",
+      "tr": "Sanctum'u Keşfetmek"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Fellshrine Ruins",
+      "tr": "Fellshrine Ruins"
+    },
+    {
+      "context": "NPC 564",
+      "en": "Archbishop Geofri",
+      "tr": "Başpiskopos Geofri"
+    },
+    {
+      "context": "NPC 562",
+      "en": "Aiding an Archivist",
+      "tr": "Bir Arşivciye Yardım"
+    },
+    {
+      "context": "NPC 562",
+      "en": "The Forbidden Sanctum",
+      "tr": "Forbidden Sanctum"
+    },
+    {
+      "context": "NPC 562",
+      "en": "Visit the Forbidden Sanctum",
+      "tr": "Forbidden Sanctum'u Ziyaret Et"
+    },
+    {
+      "context": "NPC 562",
+      "en": "The Mortinomicon",
+      "tr": "Mortinomicon"
+    },
+    {
+      "context": "NPC 562",
+      "en": "Lani",
+      "tr": "Lani"
+    },
+    {
+      "context": "NPC 562",
+      "en": "The Roths",
+      "tr": "Roth'lar"
+    },
+    {
+      "context": "NPC 562",
+      "en": "Kitava's Defeat",
+      "tr": "Kitava'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 562",
+      "en": "The Newcomers",
+      "tr": "Yeni Gelenler"
+    },
+    {
+      "context": "NPC 565",
+      "en": "Relics",
+      "tr": "Relics"
+    },
+    {
+      "context": "NPC 565",
+      "en": "Relic Reward",
+      "tr": "Relic Ödülü"
+    },
+    {
+      "context": "NPC 565",
+      "en": "Offer Relic",
+      "tr": "Relic Sun"
+    },
+    {
+      "context": "NPC 565",
+      "en": "The Altar",
+      "tr": "Altar"
+    },
+    {
+      "context": "NPC 565",
+      "en": "Varakath's Defeat",
+      "tr": "Varakath'ın Yenilgisi"
+    },
+    {
+      "context": "NPC 565",
+      "en": "Braom and Uzar's Defeat",
+      "tr": "Braom ve Uzar'ın Yenilgisi"
+    },
+    {
+      "context": "NPC 565",
+      "en": "Xenathar's Defeat",
+      "tr": "Xenathar'ın Yenilgisi"
+    },
+    {
+      "context": "NPC 703",
+      "en": "Statue of Kitava",
+      "tr": "Kitava Heykeli"
+    }
+  ]
+}

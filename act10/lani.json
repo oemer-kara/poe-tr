@@ -1,0 +1,84 @@
+{
+  "npc": "Lani",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "LaniA10Intro",
+      "topic": "Lani A10 Intro",
+      "en": "The prodigal returns... have you brought with you a weapon to free us? The Ravenous One has only grown more hungry since you left us, and I fear your efforts may be too little, too late.\r\n\r\nKitava has all but destroyed us here, and our poor departed Utula's cultists have taken hold of the city. There's little ground left to tread that won't cause the grasping claws of Hinekora to reach out and wring our pretty little necks.",
+      "tr": "Müsrif oğul döndü... bizi özgür kılacak bir silah getirdin mi? Aç Gözlü, sen bizden ayrıldığından beri daha da acıktı ve çabalarının çok az, çok geç kalabileceğinden korkuyorum.\r\n\r\nKitava burada bizi neredeyse yok etti, zavallı merhum Utula'nın tarikatçıları da şehri ele geçirdi. Hinekora'nın kavrayan pençelerinin uzanıp güzel boynumuzu sıkmasına yol açmayacak çok az yer kaldı."
+    },
+    {
+      "id": "LaniBannonQuest",
+      "topic": "Lani Bannon Quest",
+      "en": "I see your eyes, exile. You wonder why I am here instead of at the Overseer's Tower. I'll tell you the horrible truth. The tower has fallen to the infernal devices of Kitava. That witch, Vilenta, is to blame. She lowered a secret ladder and led Kitava's cultists right to our very beds.\r\n\r\nBannon and I barely escaped with our lives. Together, we cut through the hordes but it was no use. They had us surrounded. Bannon created a distraction which allowed me flee. When I last saw him, he was perched atop the rooftops, holding off our enemies, though how long he will last, I cannot say.\r\n\r\nIf you are going that way, perhaps you can find him and return him to me. I have grown... fond of that Templar, the fire of Ngamahu burns within his belly, it would not fare well for us in this war if that fire were lost.",
+      "tr": "Gözlerini görüyorum, sürgün. Neden Overseer's Tower'da değil de burada olduğumu merak ediyorsun. Sana korkunç gerçeği söyleyeyim. Kule, Kitava'nın cehennem makinelerine düştü. Suçlu, şu cadı Vilenta. Gizli bir merdiven indirdi ve Kitava'nın tarikatçılarını doğruca yataklarımıza getirdi.\r\n\r\nBannon'la ben canlarımızı zor kurtardık. Birlikte sürüleri yarıp geçtik ama boşunaydı. Bizi kuşatmışlardı. Bannon, kaçmam için bir oyalama yarattı. Onu son gördüğümde çatıların tepesinde düşmanlarımızı tutuyordu; ne kadar dayanacağını söyleyemem.\r\n\r\nO yöne gidiyorsan belki onu bulup bana geri getirebilirsin. O Templar'a... bağlandım; Ngamahu'nun ateşi karnında yanıyor, bu savaşta o ateşi kaybedersek işimiz kötü olur."
+    },
+    {
+      "id": "LaniBannonReward",
+      "topic": "Lani Bannon Reward",
+      "en": "Bannon is alive and well, in no small way thanks to you I would be willing to guess. Without him being here, I would have lost my sanity or my life a long time ago. Take this gift as a token of both our appreciation.",
+      "tr": "Bannon sağ salim; büyük ölçüde sayende, diye tahmin ediyorum. O olmasaydı aklımı ya da canımı çok önce yitirirdim. Bu hediyeyi ikimizin minnetinin simgesi olarak al."
+    },
+    {
+      "id": "LaniOnVilentaGone",
+      "topic": "Lani On Vilenta Gone",
+      "en": "I believe Vilenta was not of sound mind. At night, we often heard her cry out in sleep, fearing unseen things. I wanted to toss her out on the streets, let the beasts of this fallen city tend to her madness, but Bannon refused to leave behind one of his own. Would that he had've listened to me...\r\n\r\nVilenta thought that if she gave us up to Kitava, the Ravenous One would look kindly upon her. Well, look upon her, he did, but what he saw and what she became is the thing of nightmares - her nightmares perhaps?",
+      "tr": "Vilenta'nın aklı yerinde değildi. Geceleri uykusunda çığlık atıp görünmeyen şeylerden korktuğunu sık sık duyardık. Onu sokağa atıp bu düşmüş şehrin canavarlarının delilikle ilgilenmesine bırakmak istedim ama Bannon kendi adamlarından birini geride bırakmayı reddetti. Keşke beni dinleseydi...\r\n\r\nVilenta, bizi Kitava'ya teslim ederse Aç Gözlü'nün ona iyi gözle bakacağını sandı. Baktı da, ama gördüğü şey ve onun dönüştüğü şey kâbus malzemesi... belki de onun kâbuslarının."
+    },
+    {
+      "id": "LaniVilentaQuest",
+      "topic": "Lani Vilenta Quest",
+      "en": "Now that you have returned and we have managed to sturdy ourselves once more abreast this mighty ship, I ask of you one more favour - find that traitor Vilenta and kill her. Though I wish to see her dead as revenge for her insurrection, Vilenta has become something far worse under the radiation of Kitava's gaze. She must be stopped.",
+      "tr": "Geri döndüğüne ve bu muazzam geminin yanında yeniden toparlanmayı başardığımıza göre senden bir iyilik daha istiyorum: şu hain Vilenta'yı bul ve öldür. Başkaldırısının intikamı olarak ölümünü görmek istesem de Vilenta, Kitava'nın bakışlarının ışıması altında çok daha kötü bir şeye dönüştü. Durdurulmalı."
+    },
+    {
+      "id": "LaniVilentaReward",
+      "topic": "Lani Vilenta Reward",
+      "en": "You return from your hunt triumphant! Then Vilenta is dead. I wish I could say that a celebration is in order, but in our current existence, I have had all I can stomach of banquets and feasts. Here.",
+      "tr": "Avından zaferle döndün! Demek Vilenta öldü. Keşke bir kutlama vakti diyebilsem ama şu anki varoluşumuzda ziyafetlerden ve şölenlerden yeterince bıktım. Al bunu."
+    },
+    {
+      "id": "LaniOnCultists",
+      "topic": "Lani On Cultists",
+      "en": "Before their god rose from the depths, Utula and his cultists had direction. They wished to see Kitava free to stage his horrifying banquet. I was foolish enough to believe these theological mumblings as symbols for Karui freedom. Now that their prophecies have come to fruition, the cultists have lost their minds!\r\n\r\nIt's hard enough to believe the end times of your chosen religion will ever happen, let alone to last longer than the final pages of your holy book...",
+      "tr": "Tanrıları derinliklerden yükselmeden önce Utula ve tarikatçılarının bir yönü vardı. Kitava'yı korkunç ziyafetini vermesi için özgür görmek istiyorlardı. Bu teolojik mırıldanmaların Karui özgürlüğünün simgeleri olduğuna inanacak kadar aptaldım. Kehanetleri gerçekleşince tarikatçılar aklını kaybetti!\r\n\r\nSeçtiğin dininin son zamanlarının hiç gerçekleşeceğine inanmak zaten zor, kutsal kitabının son sayfalarından uzun sürmesi bir yana..."
+    },
+    {
+      "id": "LaniOnLilly",
+      "topic": "Lani On Lilly",
+      "en": "In another life, perhaps Lilly and I would have sailed the oceans together. I enjoy her presence and the conversations she brings. She has a call for adventure, coupled with a kind of optimism I rarely see. I hope that once all of this settles down, we might remain friends.",
+      "tr": "Başka bir hayatta belki Lilly'yle birlikte okyanuslarda yelken açardık. Varlığından ve getirdiği sohbetlerden hoşlanıyorum. Maceraya çağrısı var, bir de nadiren gördüğüm türden bir iyimserlik. Umarım bütün bunlar yatıştığında arkadaş kalırız."
+    },
+    {
+      "id": "LaniOnWeylam",
+      "topic": "Lani On Weylam",
+      "en": "I don't quite enjoy Weylam as much as I do his granddaughter, but Lilly favours him, and so I will too, unless he does something truly horrid that forces me to revoke my opinion.",
+      "tr": "Weylam'dan torunundan hoşlandığım kadar hoşlanmıyorum ama Lilly onu seviyor, ben de severim; görüşümü geri çekmeme yol açacak gerçekten iğrenç bir şey yapmadıkça."
+    },
+    {
+      "id": "LaniOnInnocence",
+      "topic": "Lani On Innocence",
+      "en": "Bannon was a man whom I greatly admired, possibly even loved. My heart is grieved to see him depart from us and journey to the home of Hinekora. Yet, he sacrificed himself so that we might live, and stood true to his convictions. This god, this born-again Innocence fills me with unease. Though he appears repentant of his past transgressions, I do not believe he should be forgiven, nor that he should tread this earth any longer than is required.",
+      "tr": "Bannon çok hayranlık duyduğum, belki de sevdiğim bir adamdı. Aramızdan ayrılıp Hinekora'nın yurduna yolculuk etmesini görmek yüreğimi acıttı. Yine de bizim yaşamamız için kendini feda etti ve inançlarına sadık kaldı. Bu tanrı, bu yeniden doğmuş Innocence, bende huzursuzluk uyandırıyor. Geçmiş günahlarından pişman görünse de bağışlanması gerektiğine de bu dünyada gereğinden fazla dolaşması gerektiğine de inanmıyorum."
+    },
+    {
+      "id": "LaniOnSin",
+      "topic": "Lani On Sin",
+      "en": "A dark angel on your shoulder perhaps? In another time the presence of this god would trouble me, perhaps even frighten me, but in these days, I cannot afford the sensation of surprise. If he has helped you this far as you say, then one might expect he will help you all the way to the bitter end, and that is good enough for me.",
+      "tr": "Omzunda karanlık bir melek mi? Başka bir zamanda bu tanrının varlığı beni rahatsız eder, belki korkutabilirdi bile ama bu günlerde şaşkınlık duygusunu kaldıramam. Dediğin gibi seni buraya kadar getirdiyse acı sona kadar da yardım etmesini bekleyebiliriz; bu bana yeter."
+    },
+    {
+      "id": "LaniOnKitavaTrough",
+      "topic": "Lani On Kitava Trough",
+      "en": "Kitava's appetite has grown bigger than even his devotees had expected. His hunger moves faster now than his followers can keep up. I suppose the canals were the perfect answer to their problem really. They converted them into one giant feeding trough to bring food to his mouth at a speedier rate.",
+      "tr": "Kitava'nın iştahı, adanmışlarının bile beklediğinden büyüdü. Açlığı artık takipçilerinin yetişebileceğinden hızlı ilerliyor. Sanırım kanallar sorunlarına mükemmel bir çözümmüş. Onları, yiyeceği ağzına daha hızlı getirmek için dev bir yemlik hâline getirdiler."
+    },
+    {
+      "id": "LaniKitavaReward",
+      "topic": "Lani Kitava Reward",
+      "en": "By the light of Ramako, you did it! You, a mortal, have crossed the threshold between god and man and struck the ravenous one asunder!\r\n\r\nI'd always held out hope that you would succeed, but at night, I would stay awake worrying that perhaps that hope was a foolish dream, but you've done it! You are no longer an exile, my friend. I honour you, and I'm certain the rest of the world will honour you as well.\r\n\r\nPlease, I was saving this for something special, it's not much, but it's yours.",
+      "tr": "Ramako'nun ışığı adına, başardın! Sen, bir fani, tanrıyla insan arasındaki eşiği aştın ve Aç Gözlü'yü parçaladın!\r\n\r\nHer zaman başaracağına dair umudumu korudum, ama geceleri uyanık kalıp bu umudun belki de boş bir hayal olabileceğinden endişe ederdim. Ama başardın! Artık sürgün değilsin dostum. Seni onurlandırıyorum ve eminim dünyanın geri kalanı da seni onurlandıracak.\r\n\r\nLütfen, bunu özel bir şey için saklıyordum, fazla bir şey değil ama senin."
+    }
+  ]
+}

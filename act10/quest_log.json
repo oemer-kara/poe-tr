@@ -1,0 +1,630 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Merciless Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Merciless Labyrinth'e girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Cruel Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Cruel Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Cruel Labyrinth.",
+      "tr": "Zalim Labirent'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Merciless Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Merciless Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Merciless Labyrinth.",
+      "tr": "Merciless Labyrinth'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Quest Complete - You have saved Bannon from Kitava's cultists. Lani has rewarded you.",
+      "tr": "Görev Tamamlandı - Bannon'u Kitava'nın tarikatçılarından kurtardın. Lani seni ödüllendirdi."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Quest Complete - You have saved Bannon from Kitava's cultists. Talk to Lani for a reward.",
+      "tr": "Görev Tamamlandı - Bannon'u Kitava'nın tarikatçılarından kurtardın. Ödül için Lani ile konuş."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "Safe Passage",
+      "en": "You have saved Bannon from Kitava's cultists. Talk to Lani for a reward.",
+      "tr": "Bannon'u Kitava'nın tarikatçılarından kurtardın. Ödül için Lani ile konuş."
+    },
+    {
+      "context": "Safe Passage (map pin)",
+      "en": "Talk to Lani for your reward",
+      "tr": "Ödülün için Lani ile konuş"
+    },
+    {
+      "context": "Safe Passage",
+      "en": "You have saved Bannon from Kitava's cultists. Meet him back at the docks.",
+      "tr": "Bannon'u Kitava'nın tarikatçılarından kurtardın. Onunla rıhtımda buluş."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Meet Bannon back at the docks",
+      "tr": "Bannon ile rıhtımda buluş"
+    },
+    {
+      "context": "Safe Passage",
+      "en": "You have saved Bannon from Kitava's cultists. Talk to him for more information.",
+      "tr": "Bannon'u Kitava'nın tarikatçılarından kurtardın. Daha fazla bilgi için onunla konuş."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Talk to Bannon",
+      "tr": "Bannon ile konuş"
+    },
+    {
+      "context": "Safe Passage",
+      "en": "You have found Bannon on the Cathedral Rooftop. Fight off Plaguewing and save him.",
+      "tr": "Bannon'u Cathedral Rooftop'ta buldun. Plaguewing'i püskürt ve onu kurtar."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Defeat Plaguewing",
+      "tr": "Plaguewing'i yen"
+    },
+    {
+      "context": "Safe Passage (map pin)",
+      "en": "Defeat Plaguewing to rescue Bannon",
+      "tr": "Bannon'u kurtarmak için Plaguewing'i yen"
+    },
+    {
+      "context": "Safe Passage",
+      "en": "You have found Bannon on the Cathedral Rooftop. Fight off Kitava's cultists and save him.",
+      "tr": "Bannon'u Cathedral Rooftop'ta buldun. Kitava'nın tarikatçılarını püskürt ve onu kurtar."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Fight off Kitava's cultists",
+      "tr": "Kitava'nın tarikatçılarını püskürt"
+    },
+    {
+      "context": "Safe Passage (map pin)",
+      "en": "Fight off Kitava's cultists to rescue Bannon",
+      "tr": "Bannon'u kurtarmak için Kitava'nın tarikatçılarını püskürt"
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Bannon is trapped on the Cathedral Rooftop by Kitava's cultists. Find him and save him.",
+      "tr": "Bannon, Cathedral Rooftop'ta Kitava'nın tarikatçılarınca mahsur bırakıldı. Onu bul ve kurtar."
+    },
+    {
+      "context": "Safe Passage",
+      "en": "Find Bannon and save him",
+      "tr": "Bannon'u bul ve kurtar"
+    },
+    {
+      "context": "Safe Passage (map pin)",
+      "en": "Find Bannon on the Cathedral Rooftop and save him",
+      "tr": "Bannon'u Cathedral Rooftop'ta bul ve kurtar"
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Quest Complete - Bannon has used the Staff of Avarius and sacrificed himself to resurrect Innocence. Lani has rewarded you.",
+      "tr": "Görev Tamamlandı - Bannon, Staff of Avarius'u kullanıp Innocence'ı diriltmek için kendini feda etti. Lani seni ödüllendirdi."
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Quest Complete - Bannon has used the Staff of Avarius and sacrificed himself to resurrect Innocence. Talk to Lani for a reward.",
+      "tr": "Görev Tamamlandı - Bannon, Staff of Avarius'u kullanıp Innocence'ı diriltmek için kendini feda etti. Ödül için Lani ile konuş."
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Bannon has used the Staff of Avarius and sacrificed himself to resurrect Innocence. Talk to Lani for a reward.",
+      "tr": "Bannon, Staff of Avarius'u kullanıp Innocence'ı diriltmek için kendini feda etti. Ödül için Lani ile konuş."
+    },
+    {
+      "context": "Death and Rebirth (map pin)",
+      "en": "Talk to Lani for a reward",
+      "tr": "Ödül için Lani ile konuş"
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Bannon is using the Staff of Avarius to sacrifice himself and resurrect Innocence.",
+      "tr": "Bannon, Staff of Avarius'u kullanarak kendini feda edip Innocence'ı diriltiyor."
+    },
+    {
+      "context": "Death and Rebirth (map pin)",
+      "en": "Say goodbye to Bannon",
+      "tr": "Bannon'a veda et"
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Bannon needs the Staff of Avarius to break through Kitava's Horns and defeat him. Bring it to him at the docks.",
+      "tr": "Bannon'un, Kitava'nın Boynuzları'nı aşıp onu yenmek için Staff of Avarius'a ihtiyacı var. Onu rıhtımda ona getir."
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Deliver the Staff of Purity to Bannon",
+      "tr": "Staff of Purity'yi Bannon'a ulaştır"
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Bannon needs the Staff of Avarius to break through Kitava's Horns and defeat him. Take it from the corpse of Avarius the Reassembled.",
+      "tr": "Bannon'un, Kitava'nın Boynuzları'nı aşıp onu yenmek için Staff of Avarius'a ihtiyacı var. Onu Avarius the Reassembled'ın cesedinden al."
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Take the Staff of Purity",
+      "tr": "Staff of Purity'yi al"
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Bannon needs the Staff of Avarius to break through Kitava's Horns and defeat him. Kill Avarius the Reassembled to claim it.",
+      "tr": "Bannon'un, Kitava'nın Boynuzları'nı aşıp onu yenmek için Staff of Avarius'a ihtiyacı var. Onu ele geçirmek için Avarius the Reassembled'ı öldür."
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Kill Avarius the Reassembled",
+      "tr": "Avarius the Reassembled'ı öldür"
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Bannon needs the Staff of Avarius to break through Kitava's Horns and defeat him. Search for it in the desecrated Chamber of Innocence.",
+      "tr": "Bannon'un, Kitava'nın Boynuzları'nı aşıp onu yenmek için Staff of Avarius'a ihtiyacı var. Onu kirletilmiş Chamber of Innocence'ta ara."
+    },
+    {
+      "context": "Death and Rebirth",
+      "en": "Find the Staff of Purity",
+      "tr": "Staff of Purity'yi bul"
+    },
+    {
+      "context": "Death and Rebirth (map pin)",
+      "en": "Travel to the desecrated Chamber of Innocence\nFind the Staff of Purity",
+      "tr": "Kirletilmiş Chamber of Innocence'a git\nStaff of Purity'yi bul"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Lani has rewarded you with {0}.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Lani seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Lani has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Lani seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "An End to Hunger (map pin)",
+      "en": "Use the Book of Skill from Lani",
+      "tr": "Lani'nin verdiği Yetenek Kitabı'nı kullan"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Talk to Lani for a reward.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Ödül için Lani ile konuş."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Use Sin's portal to travel to the Oriath Docks and sail there.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Oriath Docks'a gitmek için Sin'in portalını kullan ve oradan yelken aç."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "The Epilogue is now unlocked",
+      "tr": "Epilog artık açık"
+    },
+    {
+      "context": "An End to Hunger (map pin)",
+      "en": "The exit to the Epilogue is now open",
+      "tr": "Epilog çıkışı artık açık"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava. Talk to Sin to access the Epilogue.",
+      "tr": "Sonunda Kitava'yı yendin. Epilog'a erişmek için Sin ile konuş."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Talk to Sin",
+      "tr": "Sin ile konuş"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Talk to Lani in Oriath Docks for a reward.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Ödül için Oriath Docks'ta Lani ile konuş."
+    },
+    {
+      "context": "An End to Hunger (map pin)",
+      "en": "Talk to Lani in the Oriath Docks for a reward",
+      "tr": "Ödül için Oriath Docks'ta Lani ile konuş"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have found Kitava at his Feeding Trough. Destroy him once and for all.",
+      "tr": "Kitava'yı Feeding Trough'ta buldun. Onu bir kez ve herkes için yok et."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Kill Kitava",
+      "tr": "Kitava'yı öldür"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have found Kitava at his Feeding Trough. Talk to Sin to begin the final battle.",
+      "tr": "Kitava'yı Feeding Trough'ta buldun. Son savaşı başlatmak için Sin ile konuş."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Innocence has used his power to destroy Kitava's Horns and grant you access to the Canals. Search them for Kitava and destroy him once and for all.",
+      "tr": "Innocence gücünü kullanıp Kitava'nın Boynuzları'nı yok etti ve sana Canals'a erişim sağladı. Kitava'yı orada ara ve onu bir kez ve herkes için yok et."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Innocence will use his power to destroy Kitava's Horns and grant you access to the Canals. Meet him at the Horns in the Ravaged Oriath Square.",
+      "tr": "Innocence gücünü kullanıp Kitava'nın Boynuzları'nı yok edecek ve sana Canals'a erişim sağlayacak. Onunla Ravaged Oriath Square'deki Boynuzlar'da buluş."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Meet Innocence at Kitava's Horns",
+      "tr": "Innocence ile Kitava'nın Boynuzları'nda buluş"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Bannon has used the Staff of Avarius and sacrificed himself to resurrect Innocence. Talk to him to learn how to reach Kitava.",
+      "tr": "Bannon, Staff of Avarius'u kullanıp Innocence'ı diriltmek için kendini feda etti. Kitava'ya nasıl ulaşacağını öğrenmek için onunla konuş."
+    },
+    {
+      "context": "An End to Hunger (map pin)",
+      "en": "Talk to Innocence",
+      "tr": "Innocence ile konuş"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Kitava's Horns block the way to the Canals where Kitava feeds. Find a way to break past them.",
+      "tr": "Kitava'nın Boynuzları, Kitava'nın beslendiği Canals'a giden yolu kapatıyor. Onları aşmanın bir yolunu bul."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "Find a way to destroy Kitava's Horns",
+      "tr": "Kitava'nın Boynuzları'nı yok etmenin bir yolunu bul"
+    },
+    {
+      "context": "No Love for Old Ghosts",
+      "en": "You have delivered Atziri's Elixir of Allure to Weylam. He has rewarded you with {0}.",
+      "tr": "Atziri's Elixir of Allure'u Weylam'a teslim ettin. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "No Love for Old Ghosts",
+      "en": "You have delivered Atziri's Elixir of Allure to Weylam. He has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Atziri's Elixir of Allure'u Weylam'a teslim ettin. Seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "No Love for Old Ghosts",
+      "en": "You have delivered Atziri's Elixir of Allure to Weylam. Talk to him for a reward.",
+      "tr": "Atziri's Elixir of Allure'u Weylam'a teslim ettin. Ödül için onunla konuş."
+    },
+    {
+      "context": "No Love for Old Ghosts (map pin)",
+      "en": "Talk to Weylam for your reward",
+      "tr": "Ödülün için Weylam ile konuş"
+    },
+    {
+      "context": "No Love for Old Ghosts",
+      "en": "You have found Atziri's Elixir of Allure. Deliver it to Weylam at the docks for a reward.",
+      "tr": "Atziri's Elixir of Allure'u buldun. Ödül için rıhtımdaki Weylam'a teslim et."
+    },
+    {
+      "context": "No Love for Old Ghosts",
+      "en": "Deliver the Elixir of Allure to Weylam",
+      "tr": "Elixir of Allure'u Weylam'a teslim et"
+    },
+    {
+      "context": "No Love for Old Ghosts",
+      "en": "Weylam has asked you to search the Ossuary for the Elixir of Allure that once belonged to Queen Atziri.",
+      "tr": "Weylam, Ossuary'de bir zamanlar Kraliçe Atziri'ye ait olan Elixir of Allure'u aramanı istedi."
+    },
+    {
+      "context": "No Love for Old Ghosts",
+      "en": "Find the Elixir of Allure",
+      "tr": "Elixir of Allure'u bul"
+    },
+    {
+      "context": "No Love for Old Ghosts (map pin)",
+      "en": "Find the Elixir of Allure in the Ossuary",
+      "tr": "Elixir of Allure'u Ossuary'de bul"
+    },
+    {
+      "context": "Map to Tsoatha",
+      "en": "Quest Complete - You have delivered the Teardrop, a legendary map to Tsoatha, to Lilly. She has rewarded you.",
+      "tr": "Görev Tamamlandı - Tsoatha'ya giden efsanevi harita Teardrop'u Lilly'ye teslim ettin. Seni ödüllendirdi."
+    },
+    {
+      "context": "Map to Tsoatha",
+      "en": "Quest Complete - You have delivered the Teardrop, a legendary map to Tsoatha, to Lilly. Talk to her for a reward.",
+      "tr": "Görev Tamamlandı - Tsoatha'ya giden efsanevi harita Teardrop'u Lilly'ye teslim ettin. Ödül için onunla konuş."
+    },
+    {
+      "context": "Map to Tsoatha",
+      "en": "You have delivered the Teardrop, a legendary map to Tsoatha, to Lilly. Talk to her for a reward.",
+      "tr": "Tsoatha'ya giden efsanevi harita Teardrop'u Lilly'ye teslim ettin. Ödül için onunla konuş."
+    },
+    {
+      "context": "Map to Tsoatha (map pin)",
+      "en": "Talk to Lilly for your reward",
+      "tr": "Ödülün için Lilly ile konuş"
+    },
+    {
+      "context": "Map to Tsoatha",
+      "en": "You have found the Teardrop, a legendary map to Tsoatha. Deliver it to Lilly at the docks.",
+      "tr": "Tsoatha'ya giden efsanevi harita Teardrop'u buldun. Onu rıhtımdaki Lilly'ye teslim et."
+    },
+    {
+      "context": "Map to Tsoatha",
+      "en": "Deliver the Teardrop to Lilly",
+      "tr": "Teardrop'u Lilly'ye teslim et"
+    },
+    {
+      "context": "Map to Tsoatha",
+      "en": "Lilly has asked you to find the Teardrop, a legendary map to Tsoatha. Search for it in the Reliquary.",
+      "tr": "Lilly, Tsoatha'ya giden efsanevi harita Teardrop'u bulmanı istedi. Onu Reliquary'de ara."
+    },
+    {
+      "context": "Map to Tsoatha",
+      "en": "Find the Teardrop",
+      "tr": "Teardrop'u bul"
+    },
+    {
+      "context": "Map to Tsoatha (map pin)",
+      "en": "Find the Teardrop in the Reliquary",
+      "tr": "Teardrop'u Reliquary'de bul"
+    },
+    {
+      "context": "Vilenta's Vengeance",
+      "en": "Quest Complete - You have killed the traitorous Vilenta. Lani has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Hain Vilenta'yı öldürdün. Lani seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Vilenta's Vengeance",
+      "en": "You have killed the traitorous Vilenta. Lani has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Hain Vilenta'yı öldürdün. Lani seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Vilenta's Vengeance",
+      "en": "You have killed the traitorous Vilenta. Talk to Lani for your reward.",
+      "tr": "Hain Vilenta'yı öldürdün. Ödülün için Lani ile konuş."
+    },
+    {
+      "context": "Vilenta's Vengeance",
+      "en": "You have found the traitorous Vilenta in the Control Blocks. Kill her.",
+      "tr": "Hain Vilenta'yı Control Blocks'ta buldun. Onu öldür."
+    },
+    {
+      "context": "Vilenta's Vengeance",
+      "en": "Kill Vilenta",
+      "tr": "Vilenta'yı öldür"
+    },
+    {
+      "context": "Vilenta's Vengeance",
+      "en": "Lani has asked you to hunt down the traitorous Vilenta and kill her. Search for her in the Control Blocks.",
+      "tr": "Lani, hain Vilenta'yı avlayıp öldürmeni istedi. Onu Control Blocks'ta ara."
+    },
+    {
+      "context": "Vilenta's Vengeance (map pin)",
+      "en": "Find Vilenta in the Control Blocks and kill her",
+      "tr": "Vilenta'yı Control Blocks'ta bul ve öldür"
+    },
+    {
+      "context": "Toward the Future",
+      "en": "Quest Complete - You sailed away from Oriath with Lilly Roth after defeating Kitava.",
+      "tr": "Görev Tamamlandı - Kitava'yı yendikten sonra Lilly Roth ile Oriath'tan yelken açtın."
+    },
+    {
+      "context": "Toward the Future",
+      "en": "It's time to sail away from Oriath. Talk to Lilly Roth to travel to the Epilogue.",
+      "tr": "Oriath'tan ayrılma vakti. Epilog'a gitmek için Lilly Roth ile konuş."
+    },
+    {
+      "context": "Toward the Future",
+      "en": "Sail away from Oriath",
+      "tr": "Oriath'tan yelken aç"
+    },
+    {
+      "context": "Toward the Future (map pin)",
+      "en": "Talk to Lilly Roth and sail away from Oriath",
+      "tr": "Lilly Roth ile konuş ve Oriath'tan yelken aç"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Quest Complete - You have placed a Forbidden Tome and a Relic in the Relic Altar and opened the Forbidden Sanctum.",
+      "tr": "Görev Tamamlandı - Relic Altar'a bir Forbidden Tome ve bir Relic yerleştirdin ve Forbidden Sanctum'u açtın."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "You have found a Relic Altar in the entrance to the Forbidden Sanctum. Place a Forbidden Tome and a Relic in it to open the Forbidden Sanctum.",
+      "tr": "Forbidden Sanctum'un girişinde bir Relic Altar buldun. Forbidden Sanctum'u açmak için içine bir Forbidden Tome ve bir Relic yerleştir."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Place the Tome in the Altar",
+      "tr": "Tome'u Altar'a yerleştir"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Place the Forbidden Tome in the Relic Altar and then place a Relic",
+      "tr": "Forbidden Tome'u Relic Altar'a yerleştir, ardından bir Relic yerleştir"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "You have found a Relic Altar in the entrance to the Forbidden Sanctum. Take a closer look at it, and perhaps place the Relic Divinia gave you.",
+      "tr": "Forbidden Sanctum'un girişinde bir Relic Altar buldun. Ona daha yakından bak ve belki Divinia'nın sana verdiği Relic'i yerleştir."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Investigate the Relic Altar",
+      "tr": "Relic Altar'ı incele"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Take a closer look at the Relic Altar",
+      "tr": "Relic Altar'a daha yakından bak"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Divinia has offered you a relic that you can place in the Relic Altar. Take it from her.",
+      "tr": "Divinia sana Relic Altar'a yerleştirebileceğin bir relic önerdi. Onu ondan al."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Take the Relic",
+      "tr": "Relic'i al"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Take the Relic from Divinia",
+      "tr": "Relic'i Divinia'dan al"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Divinia has asked you to meet her at the Forbidden Sanctum under the ruins of Fellshrine. Speak to her at the Oriath Docks to travel there.",
+      "tr": "Divinia, seni Fellshrine harabelerinin altındaki Forbidden Sanctum'da buluşmaya çağırdı. Oraya gitmek için Oriath Docks'ta onunla konuş."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Travel to the Forbidden Sanctum",
+      "tr": "Forbidden Sanctum'a git"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Speak to Divinia to travel to the Forbidden Sanctum",
+      "tr": "Forbidden Sanctum'a gitmek için Divinia ile konuş"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "You have found the Mortinomicon Exitio Immortalis. Return it to Divinia in at the Oriath Docks.",
+      "tr": "Mortinomicon Exitio Immortalis'i buldun. Onu Oriath Docks'taki Divinia'ya geri götür."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Return the Mortinomicon to Divinia",
+      "tr": "Mortinomicon'u Divinia'ya geri götür"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Return the Mortinomicon to Divinia at the Oriath Docks",
+      "tr": "Mortinomicon'u Oriath Docks'taki Divinia'ya geri götür"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "You have found a strange Forbidden Tome that bears a golden symbol. Bring it to Divinia at the Oriath Docks to see if she knows what it is.",
+      "tr": "Üzerinde altın bir sembol taşıyan tuhaf bir Forbidden Tome buldun. Ne olduğunu bilip bilmediğini görmek için onu Oriath Docks'taki Divinia'ya götür."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Bring the Forbidden Tome to Divinia",
+      "tr": "Forbidden Tome'u Divinia'ya götür"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Bring the Forbidden Tome to Divinia at the Oriath Docks",
+      "tr": "Forbidden Tome'u Oriath Docks'taki Divinia'ya götür"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "You have found a strange Forbidden Tome that bears a golden symbol reminiscent of the Templars. Bring it to the Oriath Docks in search of someone who might know what it is.",
+      "tr": "Üzerinde Templar'ları anımsatan altın bir sembol taşıyan tuhaf bir Forbidden Tome buldun. Ne olduğunu bilebilecek birini aramak için onu Oriath Docks'a götür."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Bring the Mortinomicon to Oriath Docks",
+      "tr": "Mortinomicon'u Oriath Docks'a götür"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Travel to the Oriath Docks in search of someone who might know about the Mortinomicon",
+      "tr": "Mortinomicon hakkında bilgisi olabilecek birini aramak için Oriath Docks'a git"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Bring the Forbidden Tome to Oriath Docks",
+      "tr": "Forbidden Tome'u Oriath Docks'a götür"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Travel to the Oriath Docks in search of someone who might know about the Forbidden Tome you found",
+      "tr": "Bulduğun Forbidden Tome hakkında bilgisi olabilecek birini aramak için Oriath Docks'a git"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Divinia has asked you to search the Ossuary for the Mortinomicon, a text containing everything the Templars knew about immortality.",
+      "tr": "Divinia, Ossuary'de Templar'ların ölümsüzlük hakkında bildiği her şeyi içeren Mortinomicon'u aramanı istedi."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Find the Mortinomicon",
+      "tr": "Mortinomicon'u bul"
+    },
+    {
+      "context": "Aiding an Archivist (map pin)",
+      "en": "Search the Ossuary for the Mortinomicon",
+      "tr": "Mortinomicon'u Ossuary'de ara"
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Divinia has asked you to travel to the Ossuary to search for the Mortinomicon, a text containing everything the Templars knew about immortality.",
+      "tr": "Divinia, Templar'ların ölümsüzlük hakkında bildiği her şeyi içeren Mortinomicon'u aramak için Ossuary'ye gitmeni istedi."
+    },
+    {
+      "context": "Aiding an Archivist",
+      "en": "Travel to the Ossuary",
+      "tr": "Ossuary'ye git"
+    }
+  ]
+}

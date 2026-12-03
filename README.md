@@ -126,7 +126,19 @@ Görev adları (8), görev günlüğü (104) ve diyalog seçenekleri (35) de çe
 
 Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çevrildi. Quest eşyaları (Storm Blade, Bottled Storm, Sekhema Feather, Calendar of Fortune, Trarthan Powder, Basilisk Acid) oyundaki adlarıyla İngilizce kalır.  Lig satırları da çevrildi: Niko (Betrayal), Jun, Zana ve Venarius (Synthesis anıları), Loyal Companion, Throne of the Ruler ve Varashta'nın Oasis dileği. Act 10'a ait Sin satırları Act 10'a bırakıldı.
 
-Henüz çevrilmemiş: Act 10 ve sonrası.
+### Act 10 — Oriath Docks
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Lilly Roth | 21 | ✅ Tamamlandı |
+| Lani | 13 | ✅ Tamamlandı |
+| Sin | 13 | ✅ Tamamlandı |
+| Innocence | 13 | ✅ Tamamlandı |
+| Bannon | 10 | ✅ Tamamlandı |
+| Vilenta (boss) | 13 | ✅ Tamamlandı |
+
+Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çevrildi. Lig satırları da çevrildi: Divinia (Sanctum), Jun, Loyal Companion ve Kitava'ya ait metinler (Utula'nın kitabı, Avarius'un şiiri, Kitava Heykeli). Quest eşyaları (Staff of Avarius, Teardrop, Elixir of Allure) İngilizce kalır.
+
+Henüz çevrilmemiş: Epilog ve sonrası.
 
 ## Proje Yapısı
 

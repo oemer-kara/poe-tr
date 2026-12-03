@@ -1,0 +1,132 @@
+{
+  "npc": "Lilly Roth",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "LillyCallOut",
+      "topic": "Lilly Call Out",
+      "en": "Get yer soggy arse aboard 'fore we stick ya with a fishing spear!",
+      "tr": "Islak kıçını gemiye getir, yoksa seni balık zıpkınıyla çiviyoruz!"
+    },
+    {
+      "id": "LillyOnRescue",
+      "topic": "Lilly On Rescue",
+      "en": "You're questioning me? The great sea-mistress Lilly Roth, about how she so happened to find you, failing at drowning, on some godforsaken fleshy piece of land?\r\n\r\nThought it'd be obvious. Grandfather and I, we came to thank you for our little reunion here, you started. Caught wind that you were playing around up here with that dead beast from the locals.\r\n\r\nSo we followed yer trail, dreaden we'd be findn' yer body bits strewn all over this godforsaken mountain. But lo and behold, what do we get? Our favourite exile, twiddling their thumbs.\r\n\r\nYer lucky ol' Weylam's still got some thaumaturgical prowess in his bones. How the hell did you end up here anyhow?",
+      "tr": "Bana mı soruyorsun? Büyük deniz hanımefendisi Lilly Roth'a, seni tanrının unuttuğu şu etli kara parçasında boğulmakta başarısız hâlde nasıl bulduğunu mu?\r\n\r\nBence apaçık. Dedemle ben, başlattığın şu küçük buluşma için sana teşekkür etmeye geldik. Yerlilerin o ölü canavarıyla burada oyun oynadığını duymuştuk.\r\n\r\nİzini takip ettik, ama vücut parçalarını bu tanrının unuttuğu dağın her yerine saçılmış bulmaktan korkuyorduk. Peki ne çıktı karşımıza? En sevdiğimiz sürgün, parmaklarını oynatıp duruyor.\r\n\r\nYaşlı Weylam'ın kemiklerinde hâlâ biraz büyücülük gücü kalması şansına sevin. Hem sen buraya nasıl düştün?"
+    },
+    {
+      "id": "LillyOnTravelToOriath",
+      "topic": "Lilly On Travel To Oriath",
+      "en": "Well, I suppose you'll be wanting us to ferry you over to Oriath... take care of that nasty cannibal god, Kitava, once and for all?\r\n\r\nWell, we'd be glad to oblige. There be plenty of treasures in ruined Theopolis just sitting there for the taking, I'm sure.\r\n\r\nSay the words and we'll set the sails.",
+      "tr": "Eee, sanırım seni Oriath'a taşımamızı istiyorsun... şu pis yamyam tanrı Kitava'yı bir kez ve herkes için hallederken?\r\n\r\nSeve seve yaparız. Harap Theopolis'te alınmayı bekleyen bir sürü hazine vardır, eminim.\r\n\r\nSen sadece söyle, yelkenleri açarız."
+    },
+    {
+      "id": "LillyTravelToOriath",
+      "topic": "Lilly Travel To Oriath",
+      "en": "Ready to go? Just in time as well. Granddad says there be a good thaumaturgical headwind blowing our way.",
+      "tr": "Hazır mısın? Tam zamanında da. Dedem, bize doğru güzel bir büyülü rüzgâr estiğini söylüyor."
+    },
+    {
+      "id": "LillyOnSkillGems",
+      "topic": "Lilly On Skill Gems",
+      "en": "While you be skulking about, I've managed to do a bit of hunting on me own. Got a hull-full of baubles and trinkets here. Which I managed to... \"procure.\"\r\n\r\nTake a look, you might find something particularly naughty to help you on yer life's voyage.",
+      "tr": "Sen ortalıkta sinsi sinsi dolanırken ben de kendi başıma biraz avlandım. Ambarım ziynet eşyasıyla, süs püsle dolu. Bunları... \"tedarik\" etmeyi başardım.\r\n\r\nBir göz at, hayat yolculuğunda sana yardım edecek özellikle yaramaz bir şey bulabilirsin."
+    },
+    {
+      "id": "LillyA10Intro",
+      "topic": "Lilly A10 Intro",
+      "en": "Well, once more, you owe me... for letting ya sail around on me ship. But that's okay, I'm the kinda gal who can play the long game.\r\n\r\nSometime in the future I'll be in need of yer services once more. You can pay me back then...\r\n\r\nAlright, come on, you've got a job ta do. Lives to save, gods ta kill, better get to it.",
+      "tr": "Eh, yine bana borçlusun... gemimde dolaşmana izin verdiğim için. Ama sorun değil, ben uzun oyun oynayabilen kızlardanım.\r\n\r\nİleride bir gün yine hizmetlerine ihtiyacım olacak. Borcunu o zaman ödersin...\r\n\r\nHadi gel, yapacak işin var. Kurtarılacak canlar, öldürülecek tanrılar; hadi koyul."
+    },
+    {
+      "id": "LillyOnBannon",
+      "topic": "Lilly On Bannon",
+      "en": "That Bannon's a real siren if yer ask me. Even after the beating he's taken! Bulging muscles, pretty yella hair... I be willing to bet the barrel of his piece's longer than a ship's mast as well, if you be understanding me drift...\r\n\r\nIt's a shame in all honesty that he's one of them foolish holy men. Though even that ain't so bad, Lilly Roth loves herself a challenge.",
+      "tr": "Bana sorarsan Bannon tam bir deniz kızı. Hem de o kadar dayak yedikten sonra bile! Dolgun kaslar, güzel sarı saçlar... Silahının namlusunun bir geminin direğinden uzun olduğuna bahse girerim, ne demek istediğimi anlıyorsan...\r\n\r\nDoğrusu bu kadar aptal bir kutsal adam olması yazık. Gerçi o da o kadar kötü değil, Lilly Roth zorluğu sever."
+    },
+    {
+      "id": "LillyOnInnocence",
+      "topic": "Lilly On Innocence",
+      "en": "Ol' Bannon, I'd stake my bets on being a mighty fine demon in the sack. Can't go wrong with a man in uniform!\r\n\r\nOnly now, he's gone and transformed into that pesky 'God of Light'! I've gotta believe that the man is still in there somewhere, but finding my way into his bedsheets at this stage is proving more difficult than I first thought. Don't seem to be anything that'll budge him from wherever he's hiding, not even an enrapturing roll in the hay with this future pirate queen!\r\n\r\nSeems to me that by lettin' ol' Innocence take him over completely, it's like a leech sucking the life right out of him. He's gonna lose out on all them lusty joys of this world, and that ain't something I'd ever think fondly about.",
+      "tr": "Şu Bannon'un yatakta bir şeytan olduğuna bahse girerim. Üniformalı bir adamla yanlış gidemezsin!\r\n\r\nAma şimdi gitmiş o baş belası 'Işık Tanrısı'na dönüşmüş! Adamın hâlâ bir yerlerde olduğuna inanmam lazım ama bu aşamada çarşaflarına girmenin yolunu bulmak ilk sandığımdan zor çıkıyor. Saklandığı yerden onu kıpırdatacak hiçbir şey yok gibi, geleceğin korsan kraliçesiyle büyüleyici bir samanlık yuvarlanması bile.\r\n\r\nBana kalırsa ihtiyar Innocence'ın onu tamamen ele geçirmesine izin vermek, bir sülüğün hayatı ondan emmesi gibi. Bu dünyanın bütün şehvetli keyiflerini kaçıracak ve bu, hiç sevgiyle anacağım bir şey değil."
+    },
+    {
+      "id": "LillyOnKitava",
+      "topic": "Lilly On Kitava",
+      "en": "Not much I can say about that raving monster. While he still breathes, it fares ill for all of us. There ain't no amount of ocean we can put between us and him that Kitava won't see as simply an extra dreg of wine in his cup.",
+      "tr": "O çılgın canavar hakkında söyleyecek çok şey yok. Nefes aldığı sürece hepimizin işi kötü. Aramıza koyduğumuz hiçbir okyanus, Kitava'nın kadehindeki fazladan bir yudum şarap tortusundan başka bir şey olarak görmeyeceği kadar geniş değil."
+    },
+    {
+      "id": "LillyOnTeardrop",
+      "topic": "Lilly On Teardrop",
+      "en": "Were a long time ago now, but them Privateers, took the Teardrop, threw it in the Reliquary, then took yers truly, and threw me in those goddamn slave pens. Far as I can tell, they never did work out what the Teardrop were for. Lucky me I suppose.\r\n\r\nIt were tough, but with the help of a few other undesirables, I managed to find me way out of them pens and into the Reliquary, made an attempt to burgle back what was burgled from me.\r\n\r\nBoy, did we sure underestimate the size of them guards the Templars had on the place. Only I managed to escape unscathed. Me accomplices weren't to be so lucky... they ended up in Wraeclast, much like yerself.\r\n\r\nFact, I believe you may've crossed paths. Kraityn, Alira... Oak.",
+      "tr": "Çok uzun zaman önceydi, o Korsanlar Teardrop'u alıp Reliquary'ye attı, sonra beni alıp o lanet köle çukurlarına attı. Anladığım kadarıyla Teardrop'un ne işe yaradığını hiç çözemediler. Şanslıyım herhalde.\r\n\r\nZordu ama birkaç istenmeyen adamın yardımıyla o çukurlardan çıkıp Reliquary'ye girmeyi başardım; benden çalınanı geri çalmaya kalktım.\r\n\r\nAman, Templar'ların oradaki nöbetçilerinin boyutunu ne kadar hafife almışız. Sadece ben sağ salim kaçtım. Suç ortaklarım o kadar şanslı değildi... senin gibi Wraeclast'a düştüler.\r\n\r\nHatta yollarınız kesişmiş olabilir. Kraityn, Alira... Oak."
+    },
+    {
+      "id": "LillyOnTsoatha",
+      "topic": "Lilly On Tsoatha",
+      "en": "Every sell-dwelling lad or lass knows of Tsoatha. They call it a city, but it were more of a slaughterhouse than anything else.\r\n\r\nOld Salty himself ruled over the place, treating its citizens as morsels from his own personal pantry. Those who weren't devoured outright were picked to try continue his family line - they became fish wives, like that pretty young Nessa near ended up being.\r\n\r\nWell, the Brine King, as you know was forced into a slumber 'neath the ocean, and the city was said to have joined him there as well. A few folk managed to flee from the collapsing coral shards, start new lives for themselves, but I'll be reckoning they left all their valuables behind.",
+      "tr": "Tuzlu su evinde yaşayan her delikanlı ve kız Tsoatha'yı bilir. Ona şehir diyorlar ama bir kesimhaneden başka bir şey değildi.\r\n\r\nYaşlı Tuzlu'nun kendisi orayı yönetiyordu, vatandaşlarına kendi özel kilerinden lokmalarmış gibi davranıyordu. Çiğ çiğ yenmeyenler soyunu sürdürmek için seçilirdi; balıkçı karısı olurlardı, şu güzel genç Nessa'nın az kalsın olacağı gibi.\r\n\r\nNeyse, Brine King'in bildiğin gibi okyanusun altında uykuya zorlandı ve şehrin de onunla birlikte oraya gittiği söylenir. Birkaç kişi çöken mercan parçalarından kaçıp yeni bir hayat kurmayı başardı ama sanırım bütün değerli eşyalarını geride bıraktılar."
+    },
+    {
+      "id": "LillyTeardropQuest",
+      "topic": "Lilly Teardrop Quest",
+      "en": "Now that the Brine King is nothing but crab meat, his sunken domain, the ancient city of Tsoatha, is ripe for the plundering.\r\n\r\nMe grandaddy once dedicated a good portion of his sailing life, trying ta hunt down the location of that monolithic city. Then, while he were... otherwise indisposed, yers truly tried to follow in his gnarled footsteps, track down the Teardrop - a pearl as big as your head, carved with the clues to the city's subaquatic location.\r\n\r\nI were this close to completing me grandfather's legacy, when those damn Templar privateers raided me ship and took off with the Teardrop, threw it in their Reliquary, here in Theopolis. As it were, now's the perfect time to retrieve that dazzling pearl.\r\n\r\nThink you can nab it for me? I'll make it worth yer while, maybe tick it off the list of things you owe me?",
+      "tr": "Brine King artık yengeç etinden başka bir şey olmadığına göre, batık hâkimiyet alanı olan kadim Tsoatha şehri yağmalanmaya hazır.\r\n\r\nDedem yelken hayatının önemli bir kısmını o devasa şehrin yerini bulmaya adadı. Sonra o... başka bir iş yüzünden meşgulken, ben de onun nasırlı ayak izlerini takip edip Teardrop'u bulmaya çalıştım. Kafan kadar bir inci, şehrin sualtındaki yerine dair ipuçlarıyla oyulmuş.\r\n\r\nDedemin mirasını tamamlamama ramak kalmıştı ki o lanet Templar korsanları gemimi bastı, Teardrop'u alıp Theopolis'teki Reliquary'lerine attı. Şimdi o göz kamaştırıcı inciyi geri almanın tam zamanı.\r\n\r\nOnu benim için çalabilir misin? Emeğini boş bırakmam, belki bana olan borçlar listesinden de bir tane düşerim?"
+    },
+    {
+      "id": "LillyTeardropReward",
+      "topic": "Lilly Teardrop Reward",
+      "en": "Exile, you're a giant among men! You got no idea how long I have yearned to have this beauty once more in me hands. The Teardrop is surprisingly still in pretty good condition - not too typical of the baubles them Templars like to steal.\r\n\r\nWe'll stick around a while longer, but once things settle down, my grandfather and I, we'll be setting sail with Tsoatha firm in our sights.",
+      "tr": "Sürgün, sen adamların devisin! Bu güzelliğin elime geri geçmesini ne kadar özlediğimi bilemezsin. Teardrop şaşırtıcı biçimde hâlâ oldukça iyi durumda; Templar'ların çalmayı sevdiği süs eşyalarında pek görülmez.\r\n\r\nBiraz daha buralarda kalacağız ama işler durulunca dedemle ben Tsoatha'yı gözümüze kestirip yelken açacağız."
+    },
+    {
+      "id": "LillyOnKitavaDead",
+      "topic": "Lilly On Kitava Dead",
+      "en": "I suspect you're about ready for a flagon of ale and a pretty wench or swain, whatever it be that's yer persuasion.\r\n\r\nThe great exile of Oriath, returns to a Theopolis in chaos and ends the life of a raving cannibal god... now that's a story worth the songs of many an ancient muse.\r\n\r\nWell, alls I can rightly say is congratulations my friend. A year ago, I wouldn't have dreamt I'd be someday soon in the company of a killer of gods. My advice, you better get while the getting's good and have yourself a holiday before Oriath or Wraeclast or whoever else has need for your unique services once more.",
+      "tr": "Tahminimce bir testi bira ve ister kız ister delikanlı, hangi yöne meylettiğin neyse, hoş bir yoldaşa hazırsın.\r\n\r\nOriath'ın büyük sürgünü, kaosa sürüklenmiş Theopolis'e döner ve çılgın bir yamyam tanrının hayatına son verir... işte bu, birçok kadim ilham perisinin şarkılarına değer bir hikâye.\r\n\r\nNeyse, bu kadarını söyleyebilirim: tebrikler dostum. Bir yıl önce yakında bir tanrı katiliyle aynı gemide olacağımı rüyamda görmezdim. Tavsiyem: iş işten geçmeden git, kendine bir tatil yap; Oriath, Wraeclast ya da başka kim senin eşsiz hizmetlerine yeniden ihtiyaç duymadan."
+    },
+    {
+      "id": "LillyDuelist",
+      "topic": "Lilly Duelist",
+      "en": "By the high seas, you actually did it! You won a duel for the ages against Kitava himself! Sailors will be singing shanties about your victory for generations to come. \r\n\r\nBut if I've learned anything from you, Duelist: it's best to leave them wanting more. Let's find you a flagon of ale and a fresh start. Leave the rebuilding to those better suited than scoundrels like us.",
+      "tr": "Açık denizler adına, gerçekten yaptın! Kitava'nın kendisine karşı çağlar boyu anlatılacak bir düello kazandın! Denizciler zaferini gelecek nesiller boyunca şantilerde söyleyecek.\r\n\r\nAma senden öğrendiğim bir şey varsa, Duelist: ayrılırken insanları daha fazlasını isteyecek şekilde bırakmak en iyisi. Sana bir testi bira ve yeni bir başlangıç bulalım. Yeniden inşayı bizim gibi serserilerden daha uygun olanlara bırak."
+    },
+    {
+      "id": "LillyMarauder",
+      "topic": "Lilly Marauder",
+      "en": "A sombre day, when a man has slain his own gods. Tukohama, adored, Kitava, hated, but both Karui gods all the same. You've had quite the journey, and waged quite the war.\r\n\r\nWhaddya say, Marauder? After all this, is it finally time to go home? We can set sail for your Archipelago the moment you give the word. We'll check in on these fine folk after they've had some time to figure things out.",
+      "tr": "Hüzünlü bir gün, bir adam kendi tanrılarını öldürdüğünde. Tukohama sevilir, Kitava nefret edilir, ama sonuçta ikisi de Karui tanrısı. Epey bir yolculuk yaptın, epey bir savaş verdin.\r\n\r\nNe diyorsun, Marauder? Bunca şeyden sonra eve dönme vakti geldi mi sonunda? Sen söyler söylemez Takımadalarına yelken açabiliriz. İşleri düzene sokacak zamanları olduktan sonra bu güzel insanları bir kontrol ederiz."
+    },
+    {
+      "id": "LillyWitch",
+      "topic": "Lilly Witch",
+      "en": "You won the day, but you look more than frazzled, Witch. Might be time to bury your head in some forbidden occult books for a while... or whatever it is you do for fun. I know folks like us aren't suited to rebuilding efforts and honest work.\r\n\r\nJust say the word, and we'll sail on out of here.",
+      "tr": "Günü kazandın ama yıpranmış olmaktan fazlasın, Witch. Belki bir süre başını yasak okült kitaplara gömmenin vakti gelmiştir... ya da eğlence olarak ne yapıyorsan. Bizim gibilerin yeniden inşa işlerine ve dürüst işe uygun olmadığını biliyorum.\r\n\r\nSadece söyle, buradan yelken açarız."
+    },
+    {
+      "id": "LillyShadow",
+      "topic": "Lilly Shadow",
+      "en": "You look as though you've seen more bloodshed than you'd care to admit. Maybe it's time for you to step out of the darkness and do some honest pirating and pillaging for a change.\r\n\r\nWhaddya say, Shadow? We can check back in on these fine upstanding folk when they've sorted their business.",
+      "tr": "Kabul etmek istediğinden daha fazla kan dökülmesi görmüş gibisin. Belki karanlıktan çıkıp değişiklik olsun diye dürüst korsanlık ve yağmaya girişmenin vakti geldi.\r\n\r\nNe dersin, Shadow? Bu güzel, dürüst insanlar işlerini yoluna koyunca onları tekrar yoklayabiliriz."
+    },
+    {
+      "id": "LillyTemplar",
+      "topic": "Lilly Templar",
+      "en": "So, Templar, you've defeated Kitava and saved the good people of Oriath and Wraeclast, but at what cost? I heard that god of yours is going into self-imposed exile in the frozen south. Helping you sail around searching for Innocence sounds more like penance than fun, but it's the least I can do.\r\n\r\nWe're not going to find him, mind you. But it's all about the journey with you folk, not the destination, inninit? We'll give it a year, then come back and see how these proper citizens are doing. Just say the word, and we'll set sail.",
+      "tr": "Eee Templar, Kitava'yı yendin, Oriath'ın ve Wraeclast'ın iyi insanlarını kurtardın ama bedeli ne oldu? Duyduğuma göre senin tanrın donmuş güneyde kendi isteğiyle sürgüne gidiyormuş. Innocence'ı aramak için sana yelken açmak eğlenceden çok kefarete benziyor ama yapabileceğim en azı bu.\r\n\r\nOnu bulamayacağız, anlıyorsun ama. Sizin gibiler için önemli olan varış noktası değil, yolculuk, değil mi? Bir yıl verelim, sonra bu doğru dürüst vatandaşların nasıl olduğuna bakmaya döneriz. Sen söyle, yelken açalım."
+    },
+    {
+      "id": "LillyRanger",
+      "topic": "Lilly Ranger",
+      "en": "It's funny, Ranger, that you had to fight across all of Wraeclast and Oriath to win the right to finally be left alone. I could do with some peace and quiet myself. Let's just you and me sail on out of here before they put us to work rebuilding. We can always visit once they're done.\r\n\r\nHow's that sound? Just say the word, and we'll set sail.",
+      "tr": "Komik, Ranger; sonunda rahat bırakılma hakkını kazanmak için bütün Wraeclast ve Oriath boyunca savaşmak zorunda kaldın. Ben de biraz huzur ve sessizliğe razıyım. Bizi yeniden inşaya koşmadan önce sen ve ben buradan yelken açalım. İşleri bitince her zaman ziyaret edebiliriz.\r\n\r\nNasıl, hoşuna gitti mi? Sen söyle, yelken açalım."
+    },
+    {
+      "id": "LillyScion",
+      "topic": "Lilly Scion",
+      "en": "The world's saved then, it seems. I never doubted you, Scion. But what will you do now? Somehow, I think a woman like you thrives on a challenge. There's a whole world out there, and you can go anywhere, do anything. Me and this old ship of mine'll take you. Least I can do, what for saving our lives and all.\r\n\r\nSay the word, and we'll set sail towards the future.",
+      "tr": "Demek dünya kurtuldu. Sana hiç şüphe etmedim, Scion. Peki şimdi ne yapacaksın? Bir şekilde senin gibi bir kadının meydan okumayla gelişeceğini düşünüyorum. Dışarıda koca bir dünya var, istediğin yere gidebilir, istediğin her şeyi yapabilirsin. Ben ve şu eski gemim seni götürürüz. Hayatlarımızı kurtardığın için yapabileceğimin en azı.\r\n\r\nSen söyle, geleceğe doğru yelken açalım."
+    }
+  ]
+}
