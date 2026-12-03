@@ -1,6 +1,6 @@
 # normalize_text (turkish-humanify)
 
-Mevcut çevirileri "makine çevirisi gibi" okunmaktan çıkarmak için act act yapılan düzeltme turu. **Act 1-6 bitti.** Act 7'den itibaren aynı yöntemle devam edilecek. Bu dosya bir sonraki oturumun (insan ya da yapay zekâ) hiçbir şey bilmeden işe başlayabilmesi için yazıldı.
+Mevcut çevirileri "makine çevirisi gibi" okunmaktan çıkarmak için act act yapılan düzeltme turu. **Act 1-7 bitti.** Act 8'den itibaren aynı yöntemle devam edilecek. Bu dosya bir sonraki oturumun (insan ya da yapay zekâ) hiçbir şey bilmeden işe başlayabilmesi için yazıldı.
 
 ## Durum
 
@@ -12,7 +12,8 @@ Mevcut çevirileri "makine çevirisi gibi" okunmaktan çıkarmak için act act y
 | 4 | ✅ Bitti | NPC tonları README'ye eklendi. Ortak tablo metinlerine dokunulmadı. |
 | 5 | ✅ Bitti | NPC tonları README'ye eklendi. Ortak tablo metinlerine dokunulmadı. |
 | 6 | ✅ Bitti | Weylam tonu README'ye eklendi. Ortak tablo metinlerine dokunulmadı. |
-| 7 | ⏳ Sıradaki | |
+| 7 | ✅ Bitti | Silk ve Yeena tonları README'de zaten vardı. Ortak tablo metinlerine dokunulmadı. |
+| 8 | ⏳ Sıradaki | |
 
 
 ## Skill
