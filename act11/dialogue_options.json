@@ -1,0 +1,384 @@
+{
+  "table": "NPCTalk",
+  "columns": [
+    "DialogueOption",
+    "DialogueOption2"
+  ],
+  "strings": [
+    {
+      "context": "NPC 400",
+      "en": "Introduction",
+      "tr": "Tanışma"
+    },
+    {
+      "context": "NPC 400",
+      "en": "Pound of Flesh",
+      "tr": "Bir Okka Et"
+    },
+    {
+      "context": "NPC 400",
+      "en": "Creating a Metamorph",
+      "tr": "Metamorph Yaratmak"
+    },
+    {
+      "context": "NPC 400",
+      "en": "Alchemy",
+      "tr": "Simya"
+    },
+    {
+      "context": "NPC 400",
+      "en": "Tane's Master",
+      "tr": "Tane'in Efendisi"
+    },
+    {
+      "context": "NPC 400",
+      "en": "Invite to Hideout",
+      "tr": "Sığınağa Davet Et"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Visit Tane's Laboratory",
+      "tr": "Tane'in Laboratuvarını Ziyaret Et"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Sell Items",
+      "tr": "Eşya Sat"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Exile",
+      "tr": "Sürgün"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Catalysts",
+      "tr": "Katalizörler"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Goals",
+      "tr": "Hedefler"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Vision",
+      "tr": "Vizyon"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Piety",
+      "tr": "Piety"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Tukohama",
+      "tr": "Tukohama"
+    },
+    {
+      "context": "NPC 401",
+      "en": "Oriath",
+      "tr": "Oriath"
+    },
+    {
+      "context": "NPC 456",
+      "en": "The Boss",
+      "tr": "Patron"
+    },
+    {
+      "context": "NPC 456",
+      "en": "First Job",
+      "tr": "İlk İş"
+    },
+    {
+      "context": "NPC 456",
+      "en": "The Admiral's Records",
+      "tr": "Amiral'in Kayıtları"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Findings for Fidium",
+      "tr": "Fidium İçin Bulgular"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Take Darnaw's Papers",
+      "tr": "Darnaw'ın Evraklarını Al"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Death to Darnaw",
+      "tr": "Darnaw Ölsün"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Fence",
+      "tr": "Çalıntı Alıcısı"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Admiral Darnaw",
+      "tr": "Amiral Darnaw"
+    },
+    {
+      "context": "NPC 456",
+      "en": "The Admiral's Records Reward",
+      "tr": "Amiral'in Kayıtları Ödülü"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Findings for Fidium Reward",
+      "tr": "Fidium İçin Bulgular Ödülü"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Death to Darnaw Reward",
+      "tr": "Darnaw Ölsün Ödülü"
+    },
+    {
+      "context": "NPC 456",
+      "en": "Identify Items",
+      "tr": "Eşyaları Tanımla"
+    },
+    {
+      "context": "NPC 505",
+      "en": "The Trials",
+      "tr": "Sınavlar"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Chaos",
+      "tr": "Chaos"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Further Challenges",
+      "tr": "Daha Fazla Sınav"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Doryani",
+      "tr": "Doryani"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Atziri",
+      "tr": "Atziri"
+    },
+    {
+      "context": "NPC 505",
+      "en": "The Anathema",
+      "tr": "Anathema"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Defeat",
+      "tr": "Yenilgi"
+    },
+    {
+      "context": "NPC 505",
+      "en": "The Order of the Djinn",
+      "tr": "Djinn Tarikatı"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Hinekora",
+      "tr": "Hinekora"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Ixchel",
+      "tr": "Ixchel"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Exception",
+      "tr": "İstisna"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Existential Crisis",
+      "tr": "Varoluşsal Kriz"
+    },
+    {
+      "context": "NPC 505",
+      "en": "The Beginning of Time",
+      "tr": "Zamanın Başlangıcı"
+    },
+    {
+      "context": "NPC 505",
+      "en": "The End of Time",
+      "tr": "Zamanın Sonu"
+    },
+    {
+      "context": "NPC 505",
+      "en": "The Viridian Wildwood",
+      "tr": "Viridian Wildwood"
+    },
+    {
+      "context": "NPC 505",
+      "en": "Chaos Bloodline",
+      "tr": "Chaos Soyu"
+    },
+    {
+      "context": "NPC 677",
+      "en": "Currency Exchange",
+      "tr": "Döviz Bürosu"
+    },
+    {
+      "context": "NPC 677",
+      "en": "Gamble for Items",
+      "tr": "Eşya İçin Kumar"
+    },
+    {
+      "context": "NPC 677",
+      "en": "Respecialisation",
+      "tr": "Yeniden Uzmanlaşma"
+    },
+    {
+      "context": "NPC 677",
+      "en": "Kingsmarch",
+      "tr": "Kingsmarch"
+    },
+    {
+      "context": "NPC 677",
+      "en": "The Ring",
+      "tr": "The Ring"
+    },
+    {
+      "context": "NPC 677",
+      "en": "The King",
+      "tr": "Kral"
+    },
+    {
+      "context": "NPC 677",
+      "en": "Admiralty",
+      "tr": "Admiralty"
+    },
+    {
+      "context": "NPC 670",
+      "en": "Town Recruitment",
+      "tr": "Kasaba İşe Alımı"
+    },
+    {
+      "context": "NPC 670",
+      "en": "The Black Knight",
+      "tr": "The Black Knight"
+    },
+    {
+      "context": "NPC 670",
+      "en": "Sasan, the Bandit Lord",
+      "tr": "Sasan, the Bandit Lord"
+    },
+    {
+      "context": "NPC 670",
+      "en": "Admiral Valerius",
+      "tr": "Amiral Valerius"
+    },
+    {
+      "context": "NPC 670",
+      "en": "The Tavern",
+      "tr": "Meyhane"
+    },
+    {
+      "context": "NPC 670",
+      "en": "The Guilds",
+      "tr": "Loncalar"
+    },
+    {
+      "context": "NPC 670",
+      "en": "Establish Recruitment Reward",
+      "tr": "İşe Alım Kurma Ödülü"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Faustus",
+      "tr": "Faustus"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Raulf",
+      "tr": "Raulf"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Allocate a Worker",
+      "tr": "Bir İşçi Ata"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Manage Town",
+      "tr": "Kasabayı Yönet"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Fund the Treasury",
+      "tr": "Hazine'yi Fonla"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Invest in Recruitment",
+      "tr": "İşe Alıma Yatırım Yap"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Mining Tutorial Reward",
+      "tr": "Madencilik Eğitimi Ödülü"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Shipping Tutorial Reward",
+      "tr": "Nakliye Eğitimi Ödülü"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Smelting Tutorial Reward",
+      "tr": "Eritme Eğitimi Ödülü"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Farming Tutorial Reward",
+      "tr": "Çiftçilik Eğitimi Ödülü"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Disenchanting Tutorial Reward",
+      "tr": "Büyü Bozma Eğitimi Ödülü"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Map Running Tutorial Reward",
+      "tr": "Map Koşma Eğitimi Ödülü"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Abilities",
+      "tr": "Yetenekler"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Home",
+      "tr": "Yurt"
+    },
+    {
+      "context": "NPC 667",
+      "en": "Loyalties",
+      "tr": "Bağlılıklar"
+    },
+    {
+      "context": "NPC 668",
+      "en": "Visit Kingsmarch",
+      "tr": "Kingsmarch'ı Ziyaret Et"
+    },
+    {
+      "context": "NPC 678",
+      "en": "Trade",
+      "tr": "Takas"
+    }
+  ]
+}

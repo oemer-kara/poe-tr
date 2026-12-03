@@ -138,7 +138,19 @@ Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çe
 
 Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çevrildi. Lig satırları da çevrildi: Sanctum (Divinia, Lycia), Jun, Zana ve Venarius (Ossuary anıları), Weylam, Loyal Companion ve Kitava'ya ait metinler (Utula'nın kitabı, Avarius'un şiiri, Kitava Heykeli). Quest eşyaları (Staff of Avarius, Teardrop, Elixir of Allure) İngilizce kalır.
 
-Henüz çevrilmemiş: Epilog ve sonrası.
+### Epilogue (Act 11) — Karui Shores
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Johan | 8 | ✅ Tamamlandı |
+| Tane | 8 | ✅ Tamamlandı |
+| Raulf | 4 | ✅ Tamamlandı |
+| Faustus (Kingsmarch) | 5 | ✅ Tamamlandı |
+| Trialmaster | 1 | ✅ Tamamlandı |
+| Helena | 1 | ✅ Tamamlandı |
+
+Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşuyor (Kingsmarch, Metamorph, Trialmaster, Blood Crucible). Görev adları (8), görev günlüğü (110) ve diyalog seçenekleri (75) çevrildi. Diyaloglardan yalnızca bu görevleri yürüten satırlar çevrildi; Kingsmarch, Tane ve Trialmaster'ın geri kalan sohbet satırları (yüzlerce) çevrilmedi.
+
+Henüz çevrilmemiş: Atlas ve sonrası (Act 12).
 
 ## Proje Yapısı
 

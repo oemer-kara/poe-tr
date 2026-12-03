@@ -1,0 +1,36 @@
+{
+  "npc": "Faustus (Kingsmarch)",
+  "act": 11,
+  "dialogues": [
+    {
+      "id": "FaustusSettlersIntroMetHeist",
+      "topic": "Faustus Settlers Intro Met Heist",
+      "en": "Why hello, stranger! <i>{Remember, exile, plausible deniability.}\r\n\r\nI am Faustus, the Captain of the Fair Marylene. Consider <i>{me} your access to the wealth of Wraeclast. There's not a single market I can't reach, so I shall be your most esteemed facilitator. For a small fee, of course.",
+      "tr": "Vay, merhaba yabancı! <i>{Unutma sürgün, makul inkâr.}\r\n\r\nBen Faustus, Fair Marylene'in Kaptanı. <i>{Beni} Wraeclast'ın servetine açılan kapın say. Ulaşamayacağım tek bir pazar yok, o yüzden en saygın aracın olacağım. Küçük bir ücret karşılığında tabii."
+    },
+    {
+      "id": "FaustusIntroUpdateNotMetHeist",
+      "topic": "Faustus Intro Update Not Met Heist",
+      "en": "Why hello, stranger!\r\n\r\nI am Faustus, the Captain of the Fair Marylene. Consider <i>{me} your access to the wealth of Wraeclast. There's not a single market I can't reach. You've got currency, they've got currency, and thus I shall be your most esteemed facilitator. For a small fee, of course.",
+      "tr": "Vay, merhaba yabancı!\r\n\r\nBen Faustus, Fair Marylene'in Kaptanı. <i>{Beni} Wraeclast'ın servetine açılan kapın say. Ulaşamayacağım tek bir pazar yok. Sende para var, onlarda para var, bu yüzden en saygın aracın ben olacağım. Küçük bir ücret karşılığında tabii."
+    },
+    {
+      "id": "FaustusSettlersIntroNotMetHeist",
+      "topic": "Faustus Settlers Intro Not Met Heist",
+      "en": "'Hail,' as these Kalguurans say. You've just met your most important ally in this strange new town. I am Faustus, the Captain of the Fair Marylene. Consider <i>{me} your access to the wealth of Wraeclast. There's not a single market I can't reach. You've got currency, they've got currency, and thus I shall be your most esteemed facilitator. For a small fee, of course.",
+      "tr": "Şu Kalguurluların dediği gibi 'Selam'. Bu garip yeni kasabadaki en önemli müttefikinle tanıştın. Ben Faustus, Fair Marylene'in Kaptanı. <i>{Beni} Wraeclast'ın servetine açılan kapın say. Ulaşamayacağım tek bir pazar yok. Sende para var, onlarda para var, bu yüzden en saygın aracın ben olacağım. Küçük bir ücret karşılığında tabii."
+    },
+    {
+      "id": "FaustusSettlersIntroHeist",
+      "topic": "Faustus Settlers Intro Heist",
+      "en": "Another green footpad? The turnover here... oh, it's <i>{you!} I can't say I'm surprised to see you turn up in a place like this.",
+      "tr": "Bir çaylak hırsız daha mı? Buradaki devir hızı... ah, <i>{sen} misin! Böyle bir yerde karşıma çıkmana şaşırdığımı söyleyemem."
+    },
+    {
+      "id": "FaustusSettlersOnKingsmarch",
+      "topic": "Faustus Settlers On Kingsmarch",
+      "en": "Well, as I understand it, the Kalguurans we see here are not... hmm, how to put this delicately... not the, heh, finest wines in the cellar. Some of them are part of official guilds back on Middengard, but most are dissidents, criminals, and suspected rebels. You are an exile from Oriath, just as they are exiles from Kalguur. If not in name, then in circumstance.",
+      "tr": "Anladığım kadarıyla buradaki Kalguurlular... şey, nasıl nazikçe söylesem... mahzenin en seçkin şarapları değil, heh. Bazıları Middengard'daki resmî loncaların üyesi ama çoğu muhalif, suçlu ve şüpheli isyancı. Sen Oriath'tan sürgünsün, onlar da Kalguur'dan sürgün. İsim olarak değilse bile durum olarak."
+    }
+  ]
+}

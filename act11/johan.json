@@ -1,0 +1,54 @@
+{
+  "npc": "Johan",
+  "act": 11,
+  "dialogues": [
+    {
+      "id": "JohanIntroTown",
+      "topic": "Johan Intro Town",
+      "en": "My name is Johan, and I am from the far east. My people, the Kalguurans, are attempting to build a settlement near here. We could use someone with your talents. You know the land, you know the dangers. Will you join us? I'll await your answer in Kingsmarch.",
+      "tr": "Adım Johan, uzak doğudan geliyorum. Halkım Kalguurlular, buraya yakın bir yerde yerleşim kurmaya çalışıyor. Senin gibi yeteneklere ihtiyacımız var. Bu toprakları, tehlikeleri tanıyorsun. Bize katılır mısın? Cevabını Kingsmarch'ta bekleyeceğim."
+    },
+    {
+      "id": "JohanIntroKingsmarch",
+      "topic": "Johan Intro Kingsmarch",
+      "en": "I am glad you decided to join us. I hesitate to call you 'exile,' for we are all exiles in this foreign land. As the King's Hand, I serve as Treasurer of Kingsmarch. Come to me for all financial and resource management matters.",
+      "tr": "Bize katılmaya karar vermene sevindim. Sana 'sürgün' demekte tereddüt ediyorum, çünkü bu yabancı diyarda hepimiz sürgünüz. Kralın Eli olarak Kingsmarch'ın Hazinedarı'yım. Bütün mali ve kaynak yönetimi işleri için bana gel."
+    },
+    {
+      "id": "JohanQuestTalkToFaustus",
+      "topic": "Johan Quest Talk To Faustus",
+      "en": "We have contracted Captain Faustus, of the <i>{Fair Marylene}, for ties to the markets of Wraeclast. Speak to him next. I am certain we will all be working together very closely.",
+      "tr": "Wraeclast pazarlarıyla bağlantı için <i>{Fair Marylene}'in Kaptanı Faustus'la anlaştık. Sıradaki konuşman onunla olsun. Hepimizin çok yakın çalışacağına eminim."
+    },
+    {
+      "id": "JohanQuestReturnFromFaustus",
+      "topic": "Johan Quest Return From Faustus",
+      "en": "Next, you should familiarise yourself with our recruitment processes. Introduce yourself to Raulf, hire a recruit, and then return to me to discuss placement.",
+      "tr": "Sonra işe alım süreçlerimize aşina olmalısın. Kendini Raulf'a tanıt, bir eleman işe al, sonra yerleştirme konusunu görüşmek için bana dön."
+    },
+    {
+      "id": "JohanQuestReturnFromRaulf",
+      "topic": "Johan Quest Return From Raulf",
+      "en": "You've hired someone? Then let's place them in a role.",
+      "tr": "Birini işe aldın mı? O zaman onu bir göreve yerleştirelim."
+    },
+    {
+      "id": "JohanQuestAddGoldToTreasury",
+      "topic": "Johan Quest Add Gold To Treasury",
+      "en": "We'll also need some initial funding for wages and administration. Deposit some gold in the Treasury, and we'll speak further.",
+      "tr": "Maaşlar ve idare için biraz başlangıç fonuna da ihtiyacımız olacak. Hazine'ye biraz altın yatır, sonra konuşuruz."
+    },
+    {
+      "id": "JohanQuestInvestment",
+      "topic": "Johan Quest Investment",
+      "en": "The last thing we need to discuss is <i>{investment.} Necessary infrastructure will require substantial resources. For now, make our first investment in our Recruitment capabilities, just to learn the process.",
+      "tr": "Konuşmamız gereken son şey <i>{yatırım.} Gerekli altyapı ciddi kaynaklar isteyecek. Şimdilik süreci öğrenmek için ilk yatırımımızı İşe Alım kabiliyetimize yap."
+    },
+    {
+      "id": "JohanQuestComplete",
+      "topic": "Johan Quest Complete",
+      "en": "These beginnings may seem inauspicious, but I believe great things lie ahead. As long as we cooperate, both with each other and with the Charter's laws, everything will go according to plan.",
+      "tr": "Bu başlangıçlar uğursuz görünebilir ama önümüzde büyük şeyler olduğuna inanıyorum. Hem birbirimizle hem de Sözleşme'nin yasalarıyla iş birliği yaptığımız sürece her şey plana göre gidecek."
+    }
+  ]
+}

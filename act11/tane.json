@@ -1,0 +1,54 @@
+{
+  "npc": "Tane",
+  "act": 11,
+  "dialogues": [
+    {
+      "id": "TaneOctaviusIntroduction",
+      "topic": "Tane Octavius Introduction",
+      "en": "Come no closer, unless you wish to experience what my vials contain firsthand. I am Tane, a freedman, and I plan to stay that way.\r\n\r\nTrust is not given freely, exile. It must be earned, and you have not earned mine yet. But I do have something to give you. An opportunity.",
+      "tr": "Yaklaşma, şişelerimin içindekini kendi başına denemek istemiyorsan. Ben Tane, özgür bir adamım ve öyle kalmayı planlıyorum.\r\n\r\nGüven bedavaya verilmez sürgün. Kazanılması gerekir ve sen benimkini henüz kazanmadın. Ama sana verecek bir şeyim var. Bir fırsat."
+    },
+    {
+      "id": "TaneOctaviusFirstQuest",
+      "topic": "Tane Octavius First Quest",
+      "en": "What makes you, you, or me, me? Some say it is the soul, an intangible something that exists before we are born and carries on after death. But I have seen souls that walk the land here and show nothing that distinguishes them from the rats and the rhoas. \r\n\r\nIt is something else. Something no man has discovered. A whisper. A flickering flame that burns through every inch of our being until it is extinguished. But what if we can capture it before it burns away? Bottle it up? Save it, and perhaps, even give it a new wick through which to burn once more?\r\n\r\nYou will find no shortage of ferocious beings near here. Kill them, cut from their flesh a sample, and bring the samples to me. We will discover the essence of being.\r\n",
+      "tr": "Seni sen, beni ben yapan nedir? Kimileri bunun ruh olduğunu söyler; doğmadan önce var olup ölümden sonra devam eden soyut bir şey. Ama burada dolaşan ruhların, sıçanlardan ve rhoa'lardan ayıran hiçbir şey göstermediğini gördüm. \r\n\r\nBu başka bir şey. Hiçbir insanın keşfetmediği bir şey. Bir fısıltı. Sönene dek varlığımızın her santimini yakan titrek bir alev. Ama ya yanıp bitmeden önce onu yakalayabilirsek? Şişeye doldurabilirsek? Kurtarabilirsek ve belki ona yeniden yanabileceği yeni bir fitil verebilirsek?\r\n\r\nBuralarda azgın yaratık sıkıntısı çekmeyeceksin. Onları öldür, etlerinden örnek kes ve örnekleri bana getir. Varoluşun özünü keşfedeceğiz.\r\n"
+    },
+    {
+      "id": "TaneOctaviusFirstQuestTwo",
+      "topic": "Tane Octavius First Quest Two",
+      "en": "These samples you've salvaged, though gruesome, hide within them countless secrets. Flesh and blood and bone and sinew, all but a veil, a mask that hides what truly drives us. I speak of the Intrinsic Darkness. The base desires and instincts that we all fight, yet rarely defeat. This Darkness hides within us, waiting for a moment of weakness -- a moment when it can take control. A cruel and invisible slave driver.\r\n\r\nBut we can coax it out... \r\n\r\nMy master called it Sinner's Water. A concoction he spent much of his life perfecting. He would give it to his children and scribble notes as they beat me. In truth, I do not believe his concoction worked any more than his elixir of immortality, but that did not soften their blows.\r\n\r\nHis formula was wrong, but his idea was sound. My formula works, as you will see. \r\n\r\nPlease, drop the samples in the jar, and ready your weapons. You are about to witness the darkness that drives us.",
+      "tr": "Kurtardığın bu örnekler iğrenç olsa da içlerinde sayısız sır saklıyor. Et, kan, kemik, sinir; hepsi bir perdeden, bizi gerçekten yönlendireni gizleyen bir maskeden ibaret. Öz Karanlık'tan söz ediyorum. Hepimizin savaştığı ama nadiren yendiği temel arzular ve içgüdüler. Bu Karanlık içimizde saklanır, bir zayıflık anını, denetimi ele alabileceği bir anı bekler. Acımasız, görünmez bir köle sürücüsü.\r\n\r\nAma onu dışarı çıkarabiliriz... \r\n\r\nEfendim ona Sinner's Water derdi. Hayatının büyük kısmını mükemmelleştirmeye harcadığı bir karışım. Çocuklarına içirir, onlar beni döverken not alırdı. Doğrusu karışımının ölümsüzlük iksirinden daha iyi çalıştığına inanmıyorum ama bu darbelerini yumuşatmadı.\r\n\r\nFormülü yanlıştı ama fikri sağlamdı. Benim formülüm çalışıyor, göreceksin.\r\n\r\nLütfen örnekleri kavanoza bırak ve silahlarını hazırla. Bizi yönlendiren karanlığa tanık olmak üzeresin."
+    },
+    {
+      "id": "TaneOctaviusFirstQuestComplete",
+      "topic": "Tane Octavius First Quest Complete",
+      "en": "Do you see now what we face, Oriathan? That was what slept within the creatures just near here. What darkness sleeps within me? Or within you? And if we can draw out that darkness, might we then be able to draw out that which makes us... us?\r\n \r\nThink on this, when we next meet, we shall begin to seek the answer.",
+      "tr": "Şimdi neyle karşı karşıya olduğumuzu görüyor musun, Oriathlı? Buradaki yaratıkların içinde uyuyan buydu. Benim içimde ne tür bir karanlık uyuyor? Ya da senin? Ve bu karanlığı dışarı çekebilirsek, bizi biz yapanı da çekebilir miyiz?\r\n\r\nBunu düşün, bir sonraki buluşmamızda cevabı aramaya başlayacağız."
+    },
+    {
+      "id": "TaneOctaviusGenericMission",
+      "topic": "Tane Octavius Generic Mission",
+      "en": "I've readied another darkness isolation trial. All we need are the samples. Separate them from the bodies they're attached to and we can begin.",
+      "tr": "Bir karanlık yalıtma denemesi daha hazırladım. Tek ihtiyacımız örnekler. Bağlı oldukları gövdelerden ayır, başlayabiliriz."
+    },
+    {
+      "id": "TaneOctaviusGenericMissionTwo",
+      "topic": "Tane Octavius Generic Mission Two",
+      "en": "You have the samples? Then please, place them in the jar and steel yourself. If the inoculation fails, the darkness will manifest quickly and violently.",
+      "tr": "Örnekler sende mi? O zaman lütfen kavanoza bırak ve kendini hazırla. Aşılama başarısız olursa karanlık hızla ve şiddetle ortaya çıkar."
+    },
+    {
+      "id": "TaneOctaviusGenericMissionComplete",
+      "topic": "Tane Octavius Generic Mission Complete",
+      "en": "Slow progress is still progress. Do not lose sight of what we work towards.",
+      "tr": "Yavaş ilerleme de ilerlemedir. Çalıştığımız şeyi gözden kaçırma."
+    },
+    {
+      "id": "TaneOctaviusGenericMissionFailure",
+      "topic": "Tane Octavius Generic Mission Failure",
+      "en": "Do not blame yourself, my friend. Our foe is far stronger and more ancient than you could possibly conceive. There will be more opportunities to face it.",
+      "tr": "Kendini suçlama dostum. Düşmanımız hayal edebileceğinden çok daha güçlü ve kadim. Onunla yüzleşmek için daha fırsatlar olacak."
+    }
+  ]
+}

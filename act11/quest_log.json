@@ -1,0 +1,560 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "Pound of Flesh",
+      "en": "Quest Complete - You have created and defeated a Metamorph.",
+      "tr": "Görev Tamamlandı - Bir Metamorph yarattın ve yendin."
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Speak to Tane about the monster you defeated.",
+      "tr": "Yendiğin canavar hakkında Tane ile konuş."
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Talk to Tane",
+      "tr": "Tane ile konuş"
+    },
+    {
+      "context": "Pound of Flesh (map pin)",
+      "en": "Talk to Tane about the monster",
+      "tr": "Canavar hakkında Tane ile konuş"
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Your samples have summoned a Metamorph! Defeat it.",
+      "tr": "Örneklerin bir Metamorph'u çağırdı! Onu yen."
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Defeat the Monster",
+      "tr": "Canavarı yen"
+    },
+    {
+      "context": "Pound of Flesh (map pin)",
+      "en": "Slay the monster created from your samples",
+      "tr": "Örneklerinden yaratılan canavarı öldür"
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Place the samples you have collected in Tane's vial.",
+      "tr": "Topladığın örnekleri Tane'in şişesine yerleştir."
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Put the Samples in the Vial",
+      "tr": "Örnekleri şişeye koy"
+    },
+    {
+      "context": "Pound of Flesh (map pin)",
+      "en": "Place the samples in Tane's vial",
+      "tr": "Örnekleri Tane'in şişesine yerleştir"
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Show Tane that you have collected the samples he requested.",
+      "tr": "Tane'e istediği örnekleri topladığını göster."
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Show Tane the Samples",
+      "tr": "Tane'e örnekleri göster"
+    },
+    {
+      "context": "Pound of Flesh (map pin)",
+      "en": "Show Tane the samples you've collected",
+      "tr": "Tane'e topladığın örnekleri göster"
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Tane wants you to slay creatures and collect samples from them. You will need five different samples.",
+      "tr": "Tane, yaratıkları öldürüp onlardan örnek toplamanı istiyor. Beş farklı örneğe ihtiyacın olacak."
+    },
+    {
+      "context": "Pound of Flesh",
+      "en": "Collect Samples for Tane",
+      "tr": "Tane için örnek topla"
+    },
+    {
+      "context": "Pound of Flesh (map pin)",
+      "en": "Slay Enemies until you have collected enough samples for Tane",
+      "tr": "Tane için yeterince örnek toplayana dek düşman öldür"
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Quest Complete - You have completed the Trialmaster's challenge.",
+      "tr": "Görev Tamamlandı - Trialmaster'ın sınavını tamamladın."
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Challenge Failed. Find the Trialmaster in another area and attempt his challenges again.",
+      "tr": "Sınav Başarısız. Trialmaster'ı başka bir bölgede bul ve sınavlarını yeniden dene."
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Challenge Failed",
+      "tr": "Sınav Başarısız"
+    },
+    {
+      "context": "A Choice of Futures (map pin)",
+      "en": "Find the Trialmaster in another area and attempt his challenges again",
+      "tr": "Trialmaster'ı başka bir bölgede bul ve sınavlarını yeniden dene"
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Complete the Trialmaster's third challenge without leaving the trial circle or being slain.",
+      "tr": "Trialmaster'ın üçüncü sınavını, deneme çemberinden ayrılmadan ve ölmeden tamamla."
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Complete the Challenge",
+      "tr": "Sınavı tamamla"
+    },
+    {
+      "context": "A Choice of Futures (map pin)",
+      "en": "Complete the Trialmaster's challenge or leave with a reward",
+      "tr": "Trialmaster'ın sınavını tamamla ya da ödülle ayrıl"
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Choose one of the Trialmaster's challenges and advance the difficulty of the trial - or leave with your current reward.",
+      "tr": "Trialmaster'ın sınavlarından birini seçip denemenin zorluğunu artır ya da mevcut ödülle ayrıl."
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Make another choice",
+      "tr": "Bir seçim daha yap"
+    },
+    {
+      "context": "A Choice of Futures (map pin)",
+      "en": "Choose a greater challenge or leave with your reward",
+      "tr": "Daha büyük bir sınav seç ya da ödülle ayrıl"
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Complete the Trialmaster's second challenge without leaving the trial circle or being slain.",
+      "tr": "Trialmaster'ın ikinci sınavını, deneme çemberinden ayrılmadan ve ölmeden tamamla."
+    },
+    {
+      "context": "A Choice of Futures (map pin)",
+      "en": "Complete the Trialmaster's second challenge",
+      "tr": "Trialmaster'ın ikinci sınavını tamamla"
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Complete the Trialmaster's first challenge without leaving the trial circle or being slain.",
+      "tr": "Trialmaster'ın ilk sınavını, deneme çemberinden ayrılmadan ve ölmeden tamamla."
+    },
+    {
+      "context": "A Choice of Futures (map pin)",
+      "en": "Complete the Trialmaster's first challenge",
+      "tr": "Trialmaster'ın ilk sınavını tamamla"
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Choose one of the Trialmaster's challenges and begin the trial.",
+      "tr": "Trialmaster'ın sınavlarından birini seç ve denemeyi başlat."
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Choose a Challenge",
+      "tr": "Bir sınav seç"
+    },
+    {
+      "context": "A Choice of Futures (map pin)",
+      "en": "Choose a challenge at the Trialmaster's altar",
+      "tr": "Trialmaster'ın sunağında bir sınav seç"
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Your path has led you to an entity of Chaos. Approach him.",
+      "tr": "Yolun seni Chaos'un bir varlığına götürdü. Ona yaklaş."
+    },
+    {
+      "context": "A Choice of Futures",
+      "en": "Approach the Trialmaster",
+      "tr": "Trialmaster'a yaklaş"
+    },
+    {
+      "context": "A Choice of Futures (map pin)",
+      "en": "Speak to the Trialmaster",
+      "tr": "Trialmaster ile konuş"
+    },
+    {
+      "context": "Twisted Dreams",
+      "en": "Quest Complete - You have upgraded the Blood Crucible with the Dream Furnace and unlocked an extra Map slot.",
+      "tr": "Görev Tamamlandı - Blood Crucible'ı Dream Furnace ile yükselttin ve fazladan bir Map yuvasının kilidini açtın."
+    },
+    {
+      "context": "Twisted Dreams",
+      "en": "The device you found appears to be a mix of Vaal technologies and unknown designs. Bring it to the Last to Die to learn more.",
+      "tr": "Bulduğun aygıt Vaal teknolojileri ile bilinmeyen tasarımların bir karışımı gibi görünüyor. Daha fazlasını öğrenmek için onu Last to Die'a götür."
+    },
+    {
+      "context": "Twisted Dreams",
+      "en": "Give the Dream Furnace to The Last to Die",
+      "tr": "Dream Furnace'i The Last to Die'a ver"
+    },
+    {
+      "context": "Twisted Dreams",
+      "en": "You have come across a device comprised of a strange mixture of technologies. Pick it up.",
+      "tr": "Tuhaf bir teknoloji karışımından oluşan bir aygıtla karşılaştın. Onu al."
+    },
+    {
+      "context": "Twisted Dreams",
+      "en": "Pick up the Dream Furnace",
+      "tr": "Dream Furnace'i al"
+    },
+    {
+      "context": "Altered Flesh",
+      "en": "Quest Complete - You have upgraded the Blood Crucible with the Viscera Caldron and unlocked an extra item slot.",
+      "tr": "Görev Tamamlandı - Blood Crucible'ı Viscera Cauldron ile yükselttin ve fazladan bir eşya yuvasının kilidini açtın."
+    },
+    {
+      "context": "Altered Flesh",
+      "en": "Give the Viscera Cauldron to The Last to Die",
+      "tr": "Viscera Cauldron'ı The Last to Die'a ver"
+    },
+    {
+      "context": "Altered Flesh",
+      "en": "Pick up the Viscera Cauldron",
+      "tr": "Viscera Cauldron'ı al"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Lani has rewarded you with {0}.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Lani seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Lani has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Lani seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "An End to Hunger (map pin)",
+      "en": "Use the Skill Book from Lani",
+      "tr": "Lani'nin verdiği Yetenek Kitabı'nı kullan"
+    },
+    {
+      "context": "An End to Hunger",
+      "en": "You have finally defeated Kitava and gained access to the Epilogue. Talk to Lani for a reward.",
+      "tr": "Sonunda Kitava'yı yendin ve Epilog'a erişim kazandın. Ödül için Lani ile konuş."
+    },
+    {
+      "context": "An End to Hunger (map pin)",
+      "en": "Talk to Lani for a reward",
+      "tr": "Ödül için Lani ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Quest Complete - You have learned the operations of Kingsmarch.",
+      "tr": "Görev Tamamlandı - Kingsmarch'ın işleyişini öğrendin."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Speak to Johan in Kingsmarch.",
+      "tr": "Kingsmarch'ta Johan ile konuş."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Speak to Johan",
+      "tr": "Johan ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Speak to Johan in Kingsmarch",
+      "tr": "Kingsmarch'ta Johan ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Invest in your Recruitment infrastructure by upgrading it near Raulf.",
+      "tr": "Raulf'un yanında İşe Alım altyapısını yükselterek ona yatırım yap."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Upgrade Recruitment",
+      "tr": "İşe Alımı yükselt"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Invest in Recruitment infrastructure by upgrading it near Raulf",
+      "tr": "Raulf'un yanında İşe Alım altyapısını yükselterek yatırım yap"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Open the town management screen and add gold to the Treasury of Kingsmarch.",
+      "tr": "Kasaba yönetim ekranını aç ve Kingsmarch Hazinesi'ne altın ekle."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Add gold to the Treasury",
+      "tr": "Hazine'ye altın ekle"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Manage the town with Johan and add gold to the Treasury",
+      "tr": "Johan ile kasabayı yönet ve Hazine'ye altın ekle"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Speak to Johan in Kingsmarch and allocate a Worker to a Job.",
+      "tr": "Kingsmarch'ta Johan ile konuş ve bir İşçiyi bir göreve ata."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Allocate a Worker",
+      "tr": "Bir İşçi ata"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Speak to Johan in Kingsmarch and allocate a Worker to a Job",
+      "tr": "Kingsmarch'ta Johan ile konuş ve bir İşçiyi bir göreve ata"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Hire a Recruit in Kingsmarch by speaking to Raulf and spending Gold. Gold can be found throughout Wraeclast by killing monsters.",
+      "tr": "Raulf ile konuşup Altın harcayarak Kingsmarch'ta bir Eleman işe al. Altın, Wraeclast'ın her yerinde canavar öldürerek bulunabilir."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Hire a Recruit",
+      "tr": "Bir Eleman işe al"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Hire a Recruit by speaking to Raulf and investing Gold",
+      "tr": "Raulf ile konuşup Altın yatırarak bir Eleman işe al"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Establish recruitment in the tavern at Kingsmarch by interacting with the hammer icon.",
+      "tr": "Çekiç simgesiyle etkileşime girerek Kingsmarch'taki meyhanede işe alım kur."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Establish Recruitment",
+      "tr": "İşe Alım Kur"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Establish Recruitment by interacting with the hammer icon in the Tavern",
+      "tr": "Meyhanedeki çekiç simgesiyle etkileşime girerek İşe Alım Kur"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Speak to Raulf in Kingsmarch.",
+      "tr": "Kingsmarch'ta Raulf ile konuş."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Speak to Raulf",
+      "tr": "Raulf ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Speak to Raulf in Kingsmarch",
+      "tr": "Kingsmarch'ta Raulf ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "You have traveled to Kingsmarch. Speak to Johan to find out more.",
+      "tr": "Kingsmarch'a seyahat ettin. Daha fazlasını öğrenmek için Johan ile konuş."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Speak to Faustus in Kingsmarch.",
+      "tr": "Kingsmarch'ta Faustus ile konuş."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Speak to Faustus",
+      "tr": "Faustus ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Speak to Faustus in Kingsmarch",
+      "tr": "Kingsmarch'ta Faustus ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Talk to Johan in the Karui Shores. He can take you to Kingsmarch.",
+      "tr": "Karui Shores'ta Johan ile konuş. Seni Kingsmarch'a götürebilir."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Talk to Johan and go to Kingsmarch",
+      "tr": "Johan ile konuş ve Kingsmarch'a git"
+    },
+    {
+      "context": "Exploring Kingsmarch (map pin)",
+      "en": "Talk to Johan in the Karui Shores to visit Kingsmarch",
+      "tr": "Kingsmarch'ı ziyaret etmek için Karui Shores'ta Johan ile konuş"
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Talk to Johan in the Karui Shores.",
+      "tr": "Karui Shores'ta Johan ile konuş."
+    },
+    {
+      "context": "Exploring Kingsmarch",
+      "en": "Talk to Johan in the Karui Shores",
+      "tr": "Karui Shores'ta Johan ile konuş"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Quest Complete - You have started a mining operation in Kingsmarch.",
+      "tr": "Görev Tamamlandı - Kingsmarch'ta bir madencilik işletmesi başlattın."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Return to Johan, the King's Hand, and speak to him for a reward.",
+      "tr": "Kralın Eli Johan'a dön ve ödül için onunla konuş."
+    },
+    {
+      "context": "Kingsmarch Prospecting (map pin)",
+      "en": "Speak to Johan for a reward",
+      "tr": "Ödül için Johan ile konuş"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Assign a Worker at the Mining Information board near the mining shack in Kingsmarch.",
+      "tr": "Kingsmarch'taki madencilik kulübesinin yanındaki Madencilik Bilgi panosunda bir İşçi ata."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Assign a Worker to Mining",
+      "tr": "Bir İşçiyi Madenciliğe ata"
+    },
+    {
+      "context": "Kingsmarch Prospecting (map pin)",
+      "en": "Assign a Worker to Mining at the Mining Information board",
+      "tr": "Madencilik Bilgi panosunda bir İşçiyi Madenciliğe ata"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Speak to Johan in the Karui Shores to visit Kingsmarch.",
+      "tr": "Kingsmarch'ı ziyaret etmek için Karui Shores'ta Johan ile konuş."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Speak to Johan in the Karui Shores",
+      "tr": "Karui Shores'ta Johan ile konuş"
+    },
+    {
+      "context": "Kingsmarch Prospecting (map pin)",
+      "en": "Speak to Johan in the Karui Shores to visit Kingsmarch",
+      "tr": "Kingsmarch'ı ziyaret etmek için Karui Shores'ta Johan ile konuş"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Return to Kingsmarch and show them the Ore you found.",
+      "tr": "Kingsmarch'a dön ve buldukları Cevheri onlara göster."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Return to Kingsmarch",
+      "tr": "Kingsmarch'a dön"
+    },
+    {
+      "context": "Kingsmarch Prospecting (map pin)",
+      "en": "Return to Kingsmarch and show them the Ore",
+      "tr": "Kingsmarch'a dön ve Cevheri göster"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Clear the area of monsters so that prospectors can mine the ore you found.",
+      "tr": "Maden arayıcıları bulduğun cevheri çıkarabilsin diye bölgedeki canavarları temizle."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Clear the Area for Prospectors",
+      "tr": "Bölgeyi Maden Arayıcıları İçin Temizle"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Explore the world to find some Strange Ore.",
+      "tr": "Biraz Strange Ore bulmak için dünyayı keşfet."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Find ore",
+      "tr": "Cevher bul"
+    },
+    {
+      "context": "Kingsmarch Prospecting (map pin)",
+      "en": "Find some Strange Ore",
+      "tr": "Biraz Strange Ore bul"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Build a mining shack at the appropriate spot on the west side of Kingsmarch.",
+      "tr": "Kingsmarch'ın batı yakasındaki uygun noktaya bir madencilik kulübesi inşa et."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Establish Mining",
+      "tr": "Madenciliği Kur"
+    },
+    {
+      "context": "Kingsmarch Prospecting (map pin)",
+      "en": "Establish Mining on the west side of Kingsmarch by investing Gold",
+      "tr": "Altın yatırarak Kingsmarch'ın batı yakasında Madenciliği Kur"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Ask around Kingsmarch to find a way to Establish Mining.",
+      "tr": "Madenciliği Kurmanın bir yolunu bulmak için Kingsmarch'ta etrafa sor."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Ask around Kingsmarch.",
+      "tr": "Kingsmarch'ta etrafa sor."
+    },
+    {
+      "context": "Kingsmarch Prospecting (map pin)",
+      "en": "Ask around in the Kingsmarch Tavern.",
+      "tr": "Kingsmarch Meyhanesi'nde etrafa sor."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Find a way to Kingsmarch.",
+      "tr": "Kingsmarch'a gitmenin bir yolunu bul."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Find a way to Kingsmarch",
+      "tr": "Kingsmarch'a gitmenin bir yolunu bul"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Clear the area of monsters around the Strange Ore.",
+      "tr": "Strange Ore'un çevresindeki canavarları temizle."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Clear the area of monsters",
+      "tr": "Bölgedeki canavarları temizle"
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Interact with the Strange Ore.",
+      "tr": "Strange Ore ile etkileşime gir."
+    },
+    {
+      "context": "Kingsmarch Prospecting",
+      "en": "Interact with the Strange Ore",
+      "tr": "Strange Ore ile etkileşime gir"
+    }
+  ]
+}

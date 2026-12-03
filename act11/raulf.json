@@ -1,0 +1,30 @@
+{
+  "npc": "Raulf",
+  "act": 11,
+  "dialogues": [
+    {
+      "id": "RaulfIntroQuest",
+      "topic": "Raulf Intro Quest",
+      "en": "Oh, Johan and Dannig brought you on? Don't worry, I'll get you all the necessary paperwork shortly. I'm Raulf. The Meridian Free Traders, my guild, sent me here to assist in executing the charter. I connect labourers and specialists with those who have available jobs and capital. I've heard you may be making some decisions around here, so we should definitely do business.",
+      "tr": "Aa, Johan ve Dannig seni mi getirdi? Merak etme, gerekli bütün evrakı kısa sürede hazırlarım. Ben Raulf. Loncam Meridian Free Traders beni sözleşmenin yürütülmesine yardım etmem için gönderdi. İşçileri ve uzmanları, iş ve sermayesi olanlarla buluşturuyorum. Burada bazı kararlar alabileceğini duydum, o yüzden mutlaka iş yapmalıyız."
+    },
+    {
+      "id": "RaulfIntroNonQuest",
+      "topic": "Raulf Intro Non Quest",
+      "en": "Welcome to Kingsmarch! I'm something of a people person. That's to say, I handle our talent pool! The Meridian Free Traders, my guild, sent me here to assist in executing the charter. I connect labourers and specialists with those who have available jobs and capital. I've heard you may be making some decisions around here, so we should definitely do business.",
+      "tr": "Kingsmarch'a hoş geldin! Ben biraz insan insanıyımdır. Yani yetenek havuzumuzu ben yönetirim! Loncam Meridian Free Traders beni sözleşmenin yürütülmesine yardım etmem için gönderdi. İşçileri ve uzmanları, iş ve sermayesi olanlarla buluşturuyorum. Burada bazı kararlar alabileceğini duydum, o yüzden mutlaka iş yapmalıyız."
+    },
+    {
+      "id": "RaulfIntroPostA4",
+      "topic": "Raulf Intro Post A4",
+      "en": "Ah, so you're the 'exile' I've heard so much about! Statistical deviations like you only come around every thousand years. They're sure to sing songs about your exploits! My best opportunity for being remembered is to support a great hero. I'll recruit others to the cause, as well. Once I explain the benefits of working in Kingsmarch, many people seem quite open to it! The key word seems to be 'gold.'",
+      "tr": "Ah, demek hakkında bu kadar çok şey duyduğum 'sürgün' sensin! Senin gibi istatistiksel sapmalar ancak bin yılda bir çıkar. Başarıların için şarkılar yazacaklarına eminim! Hatırlanmak için en iyi fırsatım büyük bir kahramanı desteklemek. Başkalarını da davaya çekeceğim. Kingsmarch'ta çalışmanın faydalarını anlatınca birçok insan epey açık oluyor! Anahtar sözcük 'altın' gibi görünüyor."
+    },
+    {
+      "id": "RaulfOfferRecruitment",
+      "topic": "Raulf Offer Recruitment",
+      "en": "You won't get very far without any workers. We should go through the official papers together. There may be some nominal fees, of course, but I promise it'll be worth it.",
+      "tr": "İşçi olmadan fazla yol alamazsın. Resmî evrakı birlikte gözden geçirelim. Tabii sembolik harçlar olabilir ama söz veriyorum buna değecek."
+    }
+  ]
+}
