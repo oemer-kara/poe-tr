@@ -1,0 +1,204 @@
+{
+  "npc": "Alva",
+  "league": "incursion",
+  "dialogues": [
+    {
+      "id": "AlvaTemplePortalRandom",
+      "topic": "Alva Temple Portal Random",
+      "en": "Let's begin.",
+      "tr": "Başlayalım."
+    },
+    {
+      "id": "AlvaTemplePortal2",
+      "topic": "Alva Temple Portal 2",
+      "en": "Let's begin.",
+      "tr": "Başlayalım."
+    },
+    {
+      "id": "AlvaTemplePortal3",
+      "topic": "Alva Temple Portal 3",
+      "en": "Let's go.",
+      "tr": "Hadi gidelim."
+    },
+    {
+      "id": "AlvaTemplePortal4",
+      "topic": "Alva Temple Portal 4",
+      "en": "Let's go.",
+      "tr": "Hadi gidelim."
+    },
+    {
+      "id": "AlvaTemplePortal5",
+      "topic": "Alva Temple Portal 5",
+      "en": "Get ready.",
+      "tr": "Hazırlan."
+    },
+    {
+      "id": "AlvaTemplePortal6",
+      "topic": "Alva Temple Portal 6",
+      "en": "Get ready.",
+      "tr": "Hazırlan."
+    },
+    {
+      "id": "AlvaTemplePortal7",
+      "topic": "Alva Temple Portal 7",
+      "en": "Let's make history.",
+      "tr": "Tarih yazalım."
+    },
+    {
+      "id": "AlvaTemplePortal8",
+      "topic": "Alva Temple Portal 8",
+      "en": "Let's make history.",
+      "tr": "Tarih yazalım."
+    },
+    {
+      "id": "AlvaTimeLoop",
+      "topic": "Alva Time Loop",
+      "en": "We found the temple, but our job isn't done. Vaal corruption has tangled time and space, and there's much to be gained by delving deeper.\r\n\r\nWe could learn vast amounts by experiencing more time cycles and seeing every possible outcome! We're back where we started, but that also means we have a fresh opportunity to forge Atzoatl exactly as we please - and reap its rewards.",
+      "tr": "Tapınağı bulduk ama işimiz bitmedi. Vaal yozlaşması zamanı ve mekânı birbirine dolamış, daha derine inmekle kazanılacak çok şey var.\r\n\r\nDaha çok zaman döngüsü yaşayıp bütün olası sonuçları görerek koskoca bilgiler edinebiliriz! Başladığımız yere döndük, ama bu Atzoatl'ı tam istediğimiz gibi şekillendirmek ve ödüllerini toplamak için yeni bir fırsat demek."
+    },
+    {
+      "id": "AlvaWildAttention",
+      "topic": "Alva Wild Attention",
+      "en": "Just in time.",
+      "tr": "Tam zamanında."
+    },
+    {
+      "id": "AlvaWrongCharacter",
+      "topic": "Alva Wrong Character",
+      "en": "Sorry, exile. I'm busy.",
+      "tr": "Kusura bakma sürgün. Meşgulüm."
+    },
+    {
+      "id": "AlvaNotifyHideout",
+      "topic": "Alva Notify Hideout",
+      "en": "You've found yourself a hideout! Could be a good staging ground once we've found the temple in the present-day. Let me know if you've got space for me.",
+      "tr": "Kendine bir sığınak bulmuşsun! Günümüzde tapınağı bulduğumuzda iyi bir üs olabilir. Yerin varsa haber ver."
+    },
+    {
+      "id": "AlvaJoinHideout",
+      "topic": "Alva Join Hideout",
+      "en": "Great! I'll see you there.",
+      "tr": "Harika! Orada görüşürüz."
+    },
+    {
+      "id": "AlvaDismissHideout",
+      "topic": "Alva Dismiss Hideout",
+      "en": "Another time, perhaps?",
+      "tr": "Başka zaman belki?"
+    },
+    {
+      "id": "AlvaGeneralFailure",
+      "topic": "Alva General Failure",
+      "en": "Something's not right. Come back later?",
+      "tr": "Bir şey ters gidiyor. Sonra tekrar gelsene?"
+    },
+    {
+      "id": "AlvaPortalRandom",
+      "topic": "Alva Portal Random",
+      "en": "It's time!",
+      "tr": "Zamanı geldi!"
+    },
+    {
+      "id": "AlvaPortal2",
+      "topic": "Alva Portal 2",
+      "en": "It's time!",
+      "tr": "Zamanı geldi!"
+    },
+    {
+      "id": "AlvaPortal3",
+      "topic": "Alva Portal 3",
+      "en": "Let's go.",
+      "tr": "Hadi gidelim."
+    },
+    {
+      "id": "AlvaPortal4",
+      "topic": "Alva Portal 4",
+      "en": "Let's go.",
+      "tr": "Hadi gidelim."
+    },
+    {
+      "id": "AlvaPortal5",
+      "topic": "Alva Portal 5",
+      "en": "Time to go.",
+      "tr": "Gitme vakti."
+    },
+    {
+      "id": "AlvaPortal6",
+      "topic": "Alva Portal 6",
+      "en": "Time to go.",
+      "tr": "Gitme vakti."
+    },
+    {
+      "id": "AlvaIncursionCongratsRandom",
+      "topic": "Alva Incursion Congrats Random",
+      "en": "Good job.",
+      "tr": "Güzel iş."
+    },
+    {
+      "id": "AlvaIncursionCongrats2",
+      "topic": "Alva Incursion Congrats 2",
+      "en": "Good job, exile.",
+      "tr": "Güzel iş sürgün."
+    },
+    {
+      "id": "AlvaAboutAlva",
+      "topic": "Alva About Alva",
+      "en": "When I was young, my father gave me my first call to adventure by enlisting me in the employ of Dominus' navy. I used to love the sea. The way it smelled. The freshness of the air... but, some 'stuff' happened and I returned to Theopolis, intent on living a ladies life. Ha, it was not to be, obviously. \r\n\r\nMy lust for excitement brought me to the Reliquarians - a secret society of treasure hunters, funded by those cold and greedy societal uppercrusts. I had my father pull some strings and before I knew it, I was amongst it all, raiding temples and tombs across the land. But, well... you're an exile, you know how the Templars are. Untrustworthy is one way to describe them. When I came across a manual of Vaal blood thaumaturgy, I knew I couldn't let it fall into their hands. And it never did. \r\n\r\nThough that damned High Templar knew I was keeping something secret... And so, no longer welcome amongst the nobility, here I am. Luckily there's a fortune to be made here and a few of my old clients still remain loyal to me when it comes to spending what they have inside their purses.",
+      "tr": "Gençken babam beni Dominus'un donanmasında işe yazdırıp ilk macera çağrımı yaptı. Denizi severdim. Kokusunu. Havanın tazeliğini... Ama bazı 'olaylar' yaşandı ve Theopolis'e döndüm, hanımefendi gibi yaşamaya niyetliydim. Ha, olmadı tabii.\r\n\r\nHeyecan tutkum beni Reliquarian'lara getirdi. Soğuk, açgözlü üst tabakanın para yatırdığı, define avcılarından oluşan gizli bir cemiyet. Babama biraz torpil yaptırdım, daha ne olduğunu anlamadan ülke ülke tapınakları, mezarları basıyordum. Ama sen de sürgünsün, Tapınakçıların nasıl olduğunu bilirsin. Güvenilmez demek en hafifi. Bir Vaal kan thaumaturgy'si el kitabı bulduğumda onun onların eline geçmemesi gerektiğini anladım. Geçmedi de.\r\n\r\nAma o lanet Yüce Tapınakçı bir şey sakladığımı sezdi... Soylular arasında artık istenmeyen biri olarak işte buradayım. Neyse ki burada kazanılacak bir servet var, eski müşterilerimden birkaçı da keselerindekini harcamaya gelince bana sadık kaldı."
+    },
+    {
+      "id": "AlvaAboutTemple",
+      "topic": "Alva About Temple",
+      "en": "The lost Temple of Atzoatl is said to be the most famed in all Vaal history and myth. Best I can tell, the Temple began its construction in the final years of the Vaal Empire. The exact date of its completion has been hard to ascertain as it occurred shortly before the events which brought about the civilisation's extinction.\r\n\r\nPerhaps it is the fragility of the timeline that has made Atzoatl such a staple of Vaal mythology. Some say it was a place of darkness, home to the most vile of sacrifices. But there are others who claim the temple to be the birthplace of technology - even our own is said to pale in comparison to what was being forged within those walls.\r\n\r\nScholars today have even suggested that it was the treasure house for Queen Atziri herself. Whichever is true, it was bound to have been fiercely protected by fanatics and royalty alike. And if something's worth protecting, well, then it's worth bloody taking!",
+      "tr": "Kayıp Atzoatl Tapınağı'nın bütün Vaal tarihinin ve mitinin en ünlüsü olduğu söylenir. Anladığım kadarıyla tapınağın inşası Vaal İmparatorluğu'nun son yıllarında başlamış. Bitiş tarihini tam bilmek zor, çünkü medeniyetin yok oluşuna yol açan olaylardan hemen önce olmuş.\r\n\r\nBelki Atzoatl'ı Vaal mitolojisinin baş köşesine koyan şey zaman çizgisinin kırılganlığıdır. Kimi karanlık bir yer, en iğrenç kurbanların yurdu diyor. Kimi de tapınağın teknolojinin doğduğu yer olduğunu söylüyor; bizimki bile o duvarların içinde yapılanların yanında sönük kalırmış.\r\n\r\nGünümüz bilginleri tapınağın Kraliçe Atziri'nin kendi hazine odası olduğunu bile öne sürdü. Hangisi doğru olursa olsun, fanatikler de kraliyet de onu hayatları pahasına korumuştur. Korunmaya değer bir şey varsa, alınmaya da değer!"
+    },
+    {
+      "id": "AlvaAboutOriath",
+      "topic": "Alva About Oriath",
+      "en": "Well, most of my market no longer exists... but, I'm an adaptable type, and there are plenty of pirates, thieves, tyrants and nutters who will pay good coin for my finds.\r\n\r\nI may just have to do a little extra legwork to find 'em.",
+      "tr": "Eh, pazarımın çoğu artık yok... ama ben uyum sağlayan biriyim, bulduklarıma iyi para verecek korsan, hırsız, zorba ve kaçık da çok.\r\n\r\nOnları bulmak için biraz fazladan yürümem gerekecek, o kadar."
+    },
+    {
+      "id": "AlvaOnRogueExilesEquippedWithUniques",
+      "topic": "Alva On Rogue Exiles Equipped With Uniques",
+      "en": "I'm not the only one interested in the past. Every now and then, I run into an exile digging up history at my intended site. Sometimes, they've found something uniquely powerful, usually belonging to some ancient hero or champion. That's when I turn on the charm and make a new friend. You, on the other hand... in that situation, you should probably fight. No offence.",
+      "tr": "Geçmişe ilgi duyan tek ben değilim. Ara sıra kazmayı planladığım yerde tarih kazan bir sürgüne rastlıyorum. Bazen özel güçlü bir şey bulmuş oluyorlar, genelde eski bir kahramanın ya da şampiyonun. İşte o zaman cazibemi devreye sokup yeni bir arkadaş edinirim. Sen ise... öyle bir durumda herhalde dövüşmelisin. Alınma."
+    },
+    {
+      "id": "AlvaOnIncreasinglyDangerousShrines",
+      "topic": "Alva On Increasingly Dangerous Shrines",
+      "en": "Once, when I was digging through ruins in search of treasure, I came across a group of shrines. Horrific, ritualistic structures, shrouded in blood and darkness. I've seen monsters worshipping these things before, but this was different. The further I went into the ruin, the more elaborate and powerful these shrines seemed to be. If you ever see anything like that, tread carefully. The monsters there were unlike anything I've seen.",
+      "tr": "Bir keresinde define aramak için harabeleri kazarken bir grup sunağa rastladım. Kana ve karanlığa bulanmış, korkunç, törensel yapılar. Canavarların bunlara taptığını daha önce de görmüştüm ama bu farklıydı. Harabenin içinde ilerledikçe sunaklar daha da süslü ve güçlü görünüyordu. Böyle bir şey görürsen dikkatli bas. Oradaki canavarlar gördüğüm hiçbir şeye benzemiyordu."
+    },
+    {
+      "id": "AlvaOnDescendingStrongboxes",
+      "topic": "Alva On Descending Strongboxes",
+      "en": "Sometimes, you don't have to go searching for treasure. Sometimes, it's laid out for you invitingly. You know what that means, don't you? It's a trap. If you ever encounter a series of strongboxes like I once did, know that somebody is definitely looking to ambush you. They're counting on your inability to resist shiny things. Can't say I blame you, though!",
+      "tr": "Bazen hazineyi aramana gerek kalmaz. Bazen önüne davetkâr bir şekilde serilir. Bunun ne demek olduğunu biliyorsun, değil mi? Tuzak demek. Benim bir keresinde yaşadığım gibi bir sıra strongbox'a rastlarsan, birinin seni pusuya düşürmek istediğinden emin ol. Parlak şeylere karşı koyamayacağına güveniyorlar. Seni suçlayamam ama!"
+    },
+    {
+      "id": "AlvaOnStrongboxesContainingMapBosses",
+      "topic": "Alva On Strongboxes Containing Map Bosses",
+      "en": "Treasure hunting can be a dangerous business. On my fourth excursion into the Atlas, I encountered a trapped strongbox. A typical encounter, one would think. This one, though, released a formidable foe. The ringleader of the threats in the area had hidden himself in there! That wasn't the only trap, either. After that, I knew they were not just mindless monsters. They were actually trying to outsmart me... too bad for them, I'm a reliquarian extraordinaire!",
+      "tr": "Define avcılığı tehlikeli iştir. Atlas'a dördüncü seferimde tuzaklı bir strongbox'a rastladım. Sıradan bir karşılaşma sanırsın. Ama bundan müthiş bir düşman çıktı. Bölgedeki tehditlerin elebaşı kendini oraya saklamıştı! Tek tuzak da o değildi. Ondan sonra anladım, bunlar aklı olmayan canavar değildi. Beni kurnazlıkla alt etmeye çalışıyorlardı... ne yazık ki onlar için ben müstesna bir reliquarian'ım!"
+    },
+    {
+      "id": "AlvaOnReverseIncursion",
+      "topic": "Alva On Reverse Incursion",
+      "en": "The Vaal were endlessly clever. I use one of their secret rituals to open portals to the past. That means, long ago, they were of course experimenting with that same kind of blood magic. Sometimes, they're back there waiting for me to accidentally open the other end of their portal, and they come charging out the moment I do! That's no problem for me, since I'm distantly of Vaalish descent, but they might not treat you so kindly, since you're... I mean, you know.",
+      "tr": "Vaal'lar sonsuz derecede kurnazdı. Onların gizli ritüellerinden birini kullanarak geçmişe portal açıyorum. Yani çok eskiden onlar da aynı kan büyüsüyle deneyler yapıyordu tabii. Bazen oradan beni bekliyorlar, ben portalın öbür ucunu yanlışlıkla açtığım an üzerime hücum ediyorlar! Benim için sorun değil, çünkü uzaktan Vaal soyundanım ama sana o kadar nazik davranmayabilirler, çünkü sen... yani, bilirsin."
+    },
+    {
+      "id": "AlvaOnRogueBetrayalInterventions",
+      "topic": "Alva On Rogue Betrayal Interventions",
+      "en": "Not too long ago, I somehow managed to offend a powerful exile. Can you imagine that? Me, offending someone? They took it rather hard, and they had friends. They kept attacking my camp in greater and greater numbers, until eventually I was forced to abandon my dig and head home. Bullies. I'd like to see them try that with someone like you!",
+      "tr": "Çok olmadı, güçlü bir sürgünü nasıl olduysa gücendirdim. Düşünebiliyor musun? Ben, birini gücendirdim? Çok kötü karşıladı, üstelik arkadaşları da vardı. Kampıma her seferinde daha kalabalık saldırdılar, sonunda kazımı bırakıp eve dönmek zorunda kaldım. Zorbalar. Senin gibi biriyle de deneyip görmelerini isterdim!"
+    },
+    {
+      "id": "AlvaOnKirac",
+      "topic": "Alva On Kirac",
+      "en": "He's got quite a commanding presence. He makes me almost believe we can actually defend Wraeclast from the horrors of the Atlas, and beyond. Thankfully, I don't have to worry about the future. All my work is focussed on the past!",
+      "tr": "Karizması var. Neredeyse Wraeclast'ı Atlas'ın ve ötesinin dehşetlerinden gerçekten koruyabileceğimize inandıracak. Neyse ki gelecek benim derdim değil. Bütün işim geçmişe bağlı!"
+    }
+  ]
+}

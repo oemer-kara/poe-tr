@@ -1,0 +1,1002 @@
+{
+  "npc": "Undertaker",
+  "league": "necropolis",
+  "dialogues": [
+    {
+      "id": "UndertakerIntroCoast",
+      "topic": "Undertaker Intro Coast",
+      "en": "An exile with a talent for killing? Colour me shocked. I'll make you the same offer I made the others. Take this lantern. I think you'll appreciate what you can see by its ghastly light. You go ahead and do what you do, and I'll collect the most interesting bodies you fell. Once you've got one, we'll talk...",
+      "tr": "Öldürme yeteneği olan bir sürgün mü? Şaşırdım desem yalan olur. Diğerlerine yaptığım teklifi sana da yapacağım. Şu feneri al. Onun ürpertici ışığında göreceklerini beğeneceğini düşünüyorum. Sen yaptığın işi yap, ben de devirdiklerinin en ilginç cesetlerini toplarım. Bir tane aldığımızda konuşuruz..."
+    },
+    {
+      "id": "UndertakerWildCollectFirstCorpse",
+      "topic": "Undertaker Wild Collect First Corpse",
+      "en": "Well well, this one's got quite the unfinished business.",
+      "tr": "Vay vay, bunun yarım kalmış epey işi var."
+    },
+    {
+      "id": "UndertakerFirstCorpseTalk",
+      "topic": "Undertaker First Corpse Talk",
+      "en": "This corpse'll do. Full of anguish, just how we need. Keep making them, and I'll keep scooping them. When we've got enough, we can perform certain rites at the Necropolis... visit me, and there'll be something in it for you. No questions asked.",
+      "tr": "Bu ceset iş görür. Acıyla dolu, tam ihtiyacımız olduğu gibi. Üretmeye devam et, ben de toplamaya devam ederim. Yeterince biriktirdiğimizde Necropolis'te bazı ayinler yapabiliriz... bana uğra, bunun sana da bir getirisi olur. Soru sormadan."
+    },
+    {
+      "id": "UndertakerWildSummon_Random",
+      "topic": "Undertaker Wild Summon_Random",
+      "en": "It's dirty work, but somebody's gotta do it.",
+      "tr": "Kirli iş ama birinin yapması lazım."
+    },
+    {
+      "id": "UndertakerWildSummon_2",
+      "topic": "Undertaker Wild Summon_2",
+      "en": "It's dirty work, but somebody's gotta do it.",
+      "tr": "Kirli iş ama birinin yapması lazım."
+    },
+    {
+      "id": "UndertakerWildSummon_3",
+      "topic": "Undertaker Wild Summon_3",
+      "en": "It's dirty work, but somebody's gotta do it.",
+      "tr": "Kirli iş ama birinin yapması lazım."
+    },
+    {
+      "id": "UndertakerWildSummon_4",
+      "topic": "Undertaker Wild Summon_4",
+      "en": "Another day, another death.",
+      "tr": "Bir gün daha, bir ölüm daha."
+    },
+    {
+      "id": "UndertakerWildSummon_5",
+      "topic": "Undertaker Wild Summon_5",
+      "en": "Another day, another death.",
+      "tr": "Bir gün daha, bir ölüm daha."
+    },
+    {
+      "id": "UndertakerWildSummon_6",
+      "topic": "Undertaker Wild Summon_6",
+      "en": "Another day, another death.",
+      "tr": "Bir gün daha, bir ölüm daha."
+    },
+    {
+      "id": "UndertakerWildSummon_7",
+      "topic": "Undertaker Wild Summon_7",
+      "en": "The work continues!",
+      "tr": "İş devam ediyor!"
+    },
+    {
+      "id": "UndertakerWildSummon_8",
+      "topic": "Undertaker Wild Summon_8",
+      "en": "The work continues!",
+      "tr": "İş devam ediyor!"
+    },
+    {
+      "id": "UndertakerWildSummon_9",
+      "topic": "Undertaker Wild Summon_9",
+      "en": "What have you got for me today, exile?",
+      "tr": "Bugün ne getirdin bana, sürgün?"
+    },
+    {
+      "id": "UndertakerWildSummon_10",
+      "topic": "Undertaker Wild Summon_10",
+      "en": "What have you got for me today, exile?",
+      "tr": "Bugün ne getirdin bana, sürgün?"
+    },
+    {
+      "id": "UndertakerWildSummon_11",
+      "topic": "Undertaker Wild Summon_11",
+      "en": "What have you got for me today, exile?",
+      "tr": "Bugün ne getirdin bana, sürgün?"
+    },
+    {
+      "id": "UndertakerWildSummon_12",
+      "topic": "Undertaker Wild Summon_12",
+      "en": "More fodder for the pile.",
+      "tr": "Yığına bir yem daha."
+    },
+    {
+      "id": "UndertakerWildSummon_13",
+      "topic": "Undertaker Wild Summon_13",
+      "en": "More fodder for the pile.",
+      "tr": "Yığına bir yem daha."
+    },
+    {
+      "id": "UndertakerWildSummon_14",
+      "topic": "Undertaker Wild Summon_14",
+      "en": "More fodder for the pile.",
+      "tr": "Yığına bir yem daha."
+    },
+    {
+      "id": "UndertakerWildSummon_15",
+      "topic": "Undertaker Wild Summon_15",
+      "en": "This'll do nicely.",
+      "tr": "Bu iş görür."
+    },
+    {
+      "id": "UndertakerWildSummon_16",
+      "topic": "Undertaker Wild Summon_16",
+      "en": "This'll do nicely.",
+      "tr": "Bu iş görür."
+    },
+    {
+      "id": "UndertakerWildSummon_17",
+      "topic": "Undertaker Wild Summon_17",
+      "en": "This'll do nicely.",
+      "tr": "Bu iş görür."
+    },
+    {
+      "id": "UndertakerWildSummon_18",
+      "topic": "Undertaker Wild Summon_18",
+      "en": "Oh, it's a ripe one!",
+      "tr": "Ooo, bu olgunlaşmış!"
+    },
+    {
+      "id": "UndertakerWildSummon_19",
+      "topic": "Undertaker Wild Summon_19",
+      "en": "Oh, it's a ripe one!",
+      "tr": "Ooo, bu olgunlaşmış!"
+    },
+    {
+      "id": "UndertakerWildSummon_20",
+      "topic": "Undertaker Wild Summon_20",
+      "en": "Ugh.",
+      "tr": "Öf."
+    },
+    {
+      "id": "UndertakerWildSummon_21",
+      "topic": "Undertaker Wild Summon_21",
+      "en": "Ugh.",
+      "tr": "Öf."
+    },
+    {
+      "id": "UndertakerWildSummon_22",
+      "topic": "Undertaker Wild Summon_22",
+      "en": "Ugh.",
+      "tr": "Öf."
+    },
+    {
+      "id": "UndertakerWildSummon_23",
+      "topic": "Undertaker Wild Summon_23",
+      "en": "Sometimes I tire of this job.",
+      "tr": "Bazen bu işten bıkıyorum."
+    },
+    {
+      "id": "UndertakerWildSummon_24",
+      "topic": "Undertaker Wild Summon_24",
+      "en": "Sometimes I tire of this job.",
+      "tr": "Bazen bu işten bıkıyorum."
+    },
+    {
+      "id": "UndertakerWildSummon_25",
+      "topic": "Undertaker Wild Summon_25",
+      "en": "Sometimes I tire of this job.",
+      "tr": "Bazen bu işten bıkıyorum."
+    },
+    {
+      "id": "UndertakerWildSummonMaps_Random",
+      "topic": "Undertaker Wild Summon Maps_Random",
+      "en": "Where in the bloody boondocks have you taken us?",
+      "tr": "Bizi nerenin lanet ücra köşesine getirdin?"
+    },
+    {
+      "id": "UndertakerWildSummonMaps_2",
+      "topic": "Undertaker Wild Summon Maps_2",
+      "en": "Where in the bloody boondocks have you taken us?",
+      "tr": "Bizi nerenin lanet ücra köşesine getirdin?"
+    },
+    {
+      "id": "UndertakerWildSummonMaps_3",
+      "topic": "Undertaker Wild Summon Maps_3",
+      "en": "Where in the bloody boondocks have you taken us?",
+      "tr": "Bizi nerenin lanet ücra köşesine getirdin?"
+    },
+    {
+      "id": "UndertakerWildSummonMaps_4",
+      "topic": "Undertaker Wild Summon Maps_4",
+      "en": "How'd you find a corpse in all this misty emptiness? Oh... I see now... how strange...",
+      "tr": "Bu sisli boşlukta nasıl ceset buldun? Ah... şimdi anlıyorum... ne garip..."
+    },
+    {
+      "id": "UndertakerWildSummonMaps_5",
+      "topic": "Undertaker Wild Summon Maps_5",
+      "en": "How'd you find a corpse in all this misty emptiness? Oh... I see now... how strange...",
+      "tr": "Bu sisli boşlukta nasıl ceset buldun? Ah... şimdi anlıyorum... ne garip..."
+    },
+    {
+      "id": "UndertakerWildSummonMaps_6",
+      "topic": "Undertaker Wild Summon Maps_6",
+      "en": "How'd you find a corpse in all this misty emptiness? Oh... I see now... how strange...",
+      "tr": "Bu sisli boşlukta nasıl ceset buldun? Ah... şimdi anlıyorum... ne garip..."
+    },
+    {
+      "id": "UndertakerWildAlmostFull_Random",
+      "topic": "Undertaker Wild Almost Full_Random",
+      "en": "We're almost full up, exile. Might want to make use of our stored corpses. They're starting to... smell.",
+      "tr": "Neredeyse doldu sürgün. Depoladığımız cesetleri kullanmak isteyebilirsin. Kokmaya... başladılar."
+    },
+    {
+      "id": "UndertakerWildAlmostFull_2",
+      "topic": "Undertaker Wild Almost Full_2",
+      "en": "We're almost full up, exile. Might want to make use of our stored corpses. They're starting to... smell.",
+      "tr": "Neredeyse doldu sürgün. Depoladığımız cesetleri kullanmak isteyebilirsin. Kokmaya... başladılar."
+    },
+    {
+      "id": "UndertakerWildAlmostFull_3",
+      "topic": "Undertaker Wild Almost Full_3",
+      "en": "Morgue's almost full, exile. Might want to take care of that.",
+      "tr": "Morg neredeyse dolu sürgün. Bir bakmak isteyebilirsin."
+    },
+    {
+      "id": "UndertakerWildAlmostFull_4",
+      "topic": "Undertaker Wild Almost Full_4",
+      "en": "Morgue's almost full, exile. Might want to take care of that.",
+      "tr": "Morg neredeyse dolu sürgün. Bir bakmak isteyebilirsin."
+    },
+    {
+      "id": "UndertakerWildAlmostFull_5",
+      "topic": "Undertaker Wild Almost Full_5",
+      "en": "Running out of room at the Necropolis...",
+      "tr": "Necropolis'te yer azalıyor..."
+    },
+    {
+      "id": "UndertakerWildMorgueFull_Random",
+      "topic": "Undertaker Wild Morgue Full_Random",
+      "en": "Got no more room in the morgue. Let's talk. See what we want to dump or keep.",
+      "tr": "Morgda yer kalmadı. Konuşalım. Neyi atıp neyi tutacağımıza bakalım."
+    },
+    {
+      "id": "UndertakerWildMorgueFull_2",
+      "topic": "Undertaker Wild Morgue Full_2",
+      "en": "Got no more room in the morgue. Let's talk. See what we want to dump or keep.",
+      "tr": "Morgda yer kalmadı. Konuşalım. Neyi atıp neyi tutacağımıza bakalım."
+    },
+    {
+      "id": "UndertakerWildMorgueFull_3",
+      "topic": "Undertaker Wild Morgue Full_3",
+      "en": "Morgue's full. What do you want me to do? We can dump some.",
+      "tr": "Morg dolu. Ne yapmamı istiyorsun? Bir kısmını atabiliriz."
+    },
+    {
+      "id": "UndertakerWildMorgueFull_4",
+      "topic": "Undertaker Wild Morgue Full_4",
+      "en": "Morgue's full. What do you want me to do? We can dump some.",
+      "tr": "Morg dolu. Ne yapmamı istiyorsun? Bir kısmını atabiliriz."
+    },
+    {
+      "id": "UndertakerWildMorgueFull_5",
+      "topic": "Undertaker Wild Morgue Full_5",
+      "en": "Dead man's locker is overflowing. Time to make some tough choices.",
+      "tr": "Ölü adamın dolabı taşıyor. Zor kararlar verme vakti."
+    },
+    {
+      "id": "UndertakerWildMorgueFull_6",
+      "topic": "Undertaker Wild Morgue Full_6",
+      "en": "Dead man's locker is overflowing. Time to make some tough choices.",
+      "tr": "Ölü adamın dolabı taşıyor. Zor kararlar verme vakti."
+    },
+    {
+      "id": "UndertakerIntroNecropolis",
+      "topic": "Undertaker Intro Necropolis",
+      "en": "Welcome to my little slice of Wraeclast, exile. Got a morgue that can hold a number of bodies, but if it gets full, we'll have to choose what we want to keep. While you're here, we can do some burials... free some spirits. I think you'll be mighty interested in what happens when we do.",
+      "tr": "Wraeclast'taki küçük köşeme hoş geldin, sürgün. Bir sürü ceset alabilen bir morgum var ama dolarsa neyi tutacağımıza karar vermemiz gerekecek. Buradayken bazı gömme işleri yapabiliriz... bazı ruhları özgür bırakabiliriz. Bunu yaptığımızda olacaklar çok ilgini çekecek."
+    },
+    {
+      "id": "UndertakerOnFirstBuryCorpse",
+      "topic": "Undertaker On First Bury Corpse",
+      "en": "When we bury our anguished friends, the pattern matters. Exorcisms are all about patterns, you see? Patterns of angst, patterns of pain... patterns of Corruption. Choose our plots carefully.",
+      "tr": "Acı çeken dostlarımızı gömerken desen önemli. Ruh kovma işi tamamen desenle ilgili, anladın mı? Dert desenleri, acı desenleri... Corruption desenleri. Parsellerimizi dikkatli seçmeliyiz."
+    },
+    {
+      "id": "UndertakerOnHimself",
+      "topic": "Undertaker On Himself",
+      "en": "You might call me the last true citizen of the Eternal Empire. Or you can call me Arimor, my actual name, but I suppose I do just call you exile, so fair's fair. Most exiles don't live very long, so I don't bother learning names, but yours is... well, I'll just say, your parents must have been quite strange.",
+      "tr": "Eternal Empire'ın son gerçek vatandaşı diyebilirsin bana. Ya da Arimor diyebilirsin, gerçek adım bu, ama ben de sana sadece sürgün diyorum, hakkaniyet böyle. Çoğu sürgün uzun yaşamaz, o yüzden isim öğrenmekle uğraşmam, ama seninki... şey, anne babanın epey garip olduğunu söylemekle yetineyim."
+    },
+    {
+      "id": "UndertakerOnLantern",
+      "topic": "Undertaker On Lantern",
+      "en": "It's no Allflame, but it gets the job done. Let's leave it at that.",
+      "tr": "Allflame değil ama işi görüyor. Bu kadarıyla yetinelim."
+    },
+    {
+      "id": "UndertakerOnTheJob",
+      "topic": "Undertaker On The Job",
+      "en": "You don't really want to know. A withered old man, hanging out by himself in a graveyard, collecting corpses... I have to assume you're not <i>{actually} asking... after all, none of the other exiles I work with have ever shown an interest.",
+      "tr": "Bilmek istemezsin. Bir mezarlıkta tek başına takılan, ceset toplayan bir ihtiyar... <i>{Gerçekten} sorduğunu sanmıyorum... zaten birlikte çalıştığım sürgünlerin hiçbiri hiç ilgi göstermedi."
+    },
+    {
+      "id": "UndertakerOnTheJob2",
+      "topic": "Undertaker On The Job 2",
+      "en": "I'm not up to anything nefarious or disgusting, I can promise you that. Best leave well enough alone.",
+      "tr": "Kötü ya da iğrenç bir şey peşinde değilim, buna söz verebilirim. Bırak olduğu gibi kalsın."
+    },
+    {
+      "id": "UndertakerOnTheJob3",
+      "topic": "Undertaker On The Job 3",
+      "en": "What's this obsession with the meaning behind our work? Aren't the baubles unearthed here enough to satiate you? Just kill things, and stop asking questions! ",
+      "tr": "Yaptığımız işin ardındaki anlama bu ne takıntı? Burada çıkan süs eşyaları seni doyurmuyor mu? Sadece bir şeyleri öldür, soru sormayı bırak!"
+    },
+    {
+      "id": "UndertakerOnPlayerAllflame",
+      "topic": "Undertaker On Player Allflame",
+      "en": "Is that... the Allflame? You've brought it <i>{here?} Fool! Don't you know what the Allflame is capable of? Its long and storied history of tragedy and misery—no, no, I shouldn't blame you. No way for an uncivilised exile to know. Just keep it away from me, and definitely don't let its light fall upon the graves! I'm sure even a wanderer like you has heard about <i>{that} little disaster...",
+      "tr": "Bu... Allflame mi? Onu <i>{buraya} mı getirdin? Aptal! Allflame'in neler yapabildiğini bilmiyor musun? Uzun ve acı dolu felaket ve sefalet tarihi... yok, yok, seni suçlamamalıyım. Medeni olmayan bir sürgünün bilmesine imkân yok. Sadece onu benden uzak tut, ışığı mezarların üzerine kesinlikle düşürme! Senin gibi bir serseri bile <i>{o} küçük felaketi duymuştur..."
+    },
+    {
+      "id": "UndertakerOnExorscisms",
+      "topic": "Undertaker On Exorscisms",
+      "en": "You can pilfer shiny things from a corpse, but you can pilfer <i>{glorious} things from a soul! Only source of plasm I've ever seen... love this old Wraeclast, I do... Damned fool he was, that Voll...",
+      "tr": "Bir cesetten parlak şeyler çalabilirsin, ama bir ruhtan <i>{muhteşem} şeyler çalabilirsin! Şimdiye kadar gördüğüm tek plasm kaynağı... bu eski Wraeclast'a bayılıyorum... Lanet aptalın tekiydi şu Voll..."
+    },
+    {
+      "id": "UndertakerOnPlasm",
+      "topic": "Undertaker On Plasm",
+      "en": "There's a white <i>{goo} that comes off properly exorcised souls. I've got a colleague I correspond with, he calls them humors, but I don't see anything funny about it. He's got plots, too, though I don't know what it is he's scheming. He's a strange one, that. Never quite makes sense. Loves his plants, hates warlocks. Now, what were we talking about? I can't quite remember. Back to work, I suppose.",
+      "tr": "Doğru dürüst kovulmuş ruhlardan sızan beyaz bir <i>{cıvık} var. Yazıştığım bir meslektaşım var, ona mizaç diyor ama bende komik bir yan görmüyorum. Onun da parselleri var ama ne plan yaptığını bilmiyorum. Tuhaf biri. Hiç mantıklı konuşmaz. Bitkilerini sever, büyücülerden nefret eder. Neyse, ne konuşuyorduk? Tam hatırlayamıyorum. İşe dönelim herhalde."
+    },
+    {
+      "id": "UndertakerOnOtherExiles",
+      "topic": "Undertaker On Other Exiles",
+      "en": "I've long had my fingers in quite a few... pies. I've learned to be discreet in my dealings, however. Few exiles can be truly trusted. There was a time when Torr Olgosso simply would not leave me alone. Everywhere I turned, there he was! He and I had to have a talk about boundaries... yes, boundaries... and I certainly did not appreciate Igna Phoenix accidentally setting my work on fire... but the greatest betrayal, of course... my former apprentice and I did not part on good terms, to put it mildly...",
+      "tr": "Uzun zamandır birçok... işe parmağım karışıyor. Ama ilişkilerimde ketum olmayı öğrendim. Çok az sürgüne gerçekten güvenilir. Torr Olgosso'nun beni rahat bırakmadığı bir dönem vardı. Nereye dönsem karşımdaydı! Onunla sınırlar hakkında konuşmak zorunda kaldık... evet, sınırlar... ve Igna Phoenix'in işimi yanlışlıkla ateşe vermesinden de hiç hoşlanmadım... ama en büyük ihanet tabii... eski çırağımla iyi şartlarda ayrılmadık, en hafif deyimle..."
+    },
+    {
+      "id": "UndertakerOnApprentice",
+      "topic": "Undertaker On Apprentice",
+      "en": "Fancies herself a Master of Undeath these days... or would the term be Mistress of Undeath? No, that doesn't sound right... but she's meddling with forces beyond mortal control, and it will not end well for any of us. I won't betray her, though, no matter what she did to me. You'll have to find her yourself.",
+      "tr": "Bugünlerde kendini Ölümsüzlüğün Ustası sanıyor... yoksa Ölümsüzlüğün Metresi mi demeliydi? Yok, kulağa doğru gelmiyor... ama ölümlülerin kontrolünün ötesindeki güçlerle oynuyor ve bu hiçbirimiz için iyi bitmeyecek. Yine de ona ihanet etmem, bana ne yapmış olursa olsun. Onu kendin bulmak zorundasın."
+    },
+    {
+      "id": "UndertakerOnCatarina",
+      "topic": "Undertaker On Catarina",
+      "en": "It was you who slew Catarina? I suppose it had to be done. My former apprentice forged her own path, and her own doom. I begrudge you nothing. I did find and retrieve her body, but I'll not allow it to be part of this sordid business. Sod off. I've work to do... rites to perform...",
+      "tr": "Catarina'yı öldüren sendin demek? Sanırım yapılması gerekiyordu. Eski çırağım kendi yolunu çizdi, kendi sonunu da. Sana bir şey borçlu değilim. Cesedini bulup aldım ama onun bu kirli işin parçası olmasına izin vermem. Defol. Yapacak işlerim var... yapacak ayinlerim..."
+    },
+    {
+      "id": "UndertakerOnChitus",
+      "topic": "Undertaker On Chitus",
+      "en": "Chitus could have led the Empire to greatness, had he not been viciously betrayed. He was a visionary! My line has worked tirelessly for three centuries to enact this—ah, you clever fox! You almost had me spilling my secrets! The solitude really must be getting to me. This old man'll never talk!",
+      "tr": "Chitus ihanete uğramasaydı İmparatorluğu büyüklüğe taşıyabilirdi. Bir vizyonerdi! Soyum bunu gerçekleştirmek için üç yüzyıl yorulmadan çalıştı... ah, seni kurnaz tilki! Neredeyse sırlarımı döktürecektin! Yalnızlık gerçekten bana dokunuyor. Bu ihtiyar asla konuşmaz!"
+    },
+    {
+      "id": "UndertakerChantGeneric_1",
+      "topic": "Undertaker Chant Generic_1",
+      "en": "May the great Emperor Chitus free you of your anguish and aid this soldier,",
+      "tr": "Yüce İmparator Chitus seni ıstırabından kurtarsın ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_2",
+      "topic": "Undertaker Chant Generic_2",
+      "en": "May the Shine of Solaris burn away your anguish and aid this soldier,",
+      "tr": "Solaris'in Parıltısı ıstırabını yakıp kül etsin ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_3",
+      "topic": "Undertaker Chant Generic_3",
+      "en": "May the Shine of Solaris burn away your anguish and aid this soldier,",
+      "tr": "Solaris'in Parıltısı ıstırabını yakıp kül etsin ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_4",
+      "topic": "Undertaker Chant Generic_4",
+      "en": "May the Glow of Lunaris heal your pains and aid this soldier,",
+      "tr": "Lunaris'in Aydınlığı acılarını iyileştirsin ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_5",
+      "topic": "Undertaker Chant Generic_5",
+      "en": "May the Glow of Lunaris heal your pains and aid this soldier,",
+      "tr": "Lunaris'in Aydınlığı acılarını iyileştirsin ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_6",
+      "topic": "Undertaker Chant Generic_6",
+      "en": "May the Grace of Prospero relieve you of your anguish and aid this soldier,",
+      "tr": "Prospero'nun Lütfu seni ıstırabından kurtarsın ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_7",
+      "topic": "Undertaker Chant Generic_7",
+      "en": "May the Grace of Prospero relieve you of your anguish and aid this soldier,",
+      "tr": "Prospero'nun Lütfu seni ıstırabından kurtarsın ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_8",
+      "topic": "Undertaker Chant Generic_8",
+      "en": "May the Tides of Tsoagoth wash away your anguish and aid this soldier,",
+      "tr": "Tsoagoth'un Gelgitleri ıstırabını yıkayıp götürsün ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_9",
+      "topic": "Undertaker Chant Generic_9",
+      "en": "May the Tides of Tsoagoth wash away your anguish and aid this soldier,",
+      "tr": "Tsoagoth'un Gelgitleri ıstırabını yıkayıp götürsün ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_10",
+      "topic": "Undertaker Chant Generic_10",
+      "en": "May the Love of Ryslatha free you of your anguish and aid this soldier,",
+      "tr": "Ryslatha'nın Sevgisi seni ıstırabından kurtarsın ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_11",
+      "topic": "Undertaker Chant Generic_11",
+      "en": "May the Love of Ryslatha free you of your anguish and aid this soldier,",
+      "tr": "Ryslatha'nın Sevgisi seni ıstırabından kurtarsın ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_12",
+      "topic": "Undertaker Chant Generic_12",
+      "en": "May the Ferocity of Thruldana free you of your anguish and aid this soldier,",
+      "tr": "Thruldana'nın Vahşeti seni ıstırabından kurtarsın ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantGeneric_13",
+      "topic": "Undertaker Chant Generic_13",
+      "en": "May the Ferocity of Thruldana free you of your anguish and aid this soldier,",
+      "tr": "Thruldana'nın Vahşeti seni ıstırabından kurtarsın ve bu askere yardım etsin,"
+    },
+    {
+      "id": "UndertakerChantHelmet_Random",
+      "topic": "Undertaker Chant Helmet_Random",
+      "en": "so that you may allow them to be headstrong!",
+      "tr": "böylece onun dik başlı olmasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantHelmet_2",
+      "topic": "Undertaker Chant Helmet_2",
+      "en": "so that you may allow them to be headstrong!",
+      "tr": "böylece onun dik başlı olmasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantBody_Random",
+      "topic": "Undertaker Chant Body_Random",
+      "en": "so that you may house their valiant soul!",
+      "tr": "böylece onun yiğit ruhuna yuva olursun!"
+    },
+    {
+      "id": "UndertakerChantGloves_Random",
+      "topic": "Undertaker Chant Gloves_Random",
+      "en": "so that you may allow them to grip their destiny!",
+      "tr": "böylece onun kaderini kavramasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantGloves_2",
+      "topic": "Undertaker Chant Gloves_2",
+      "en": "so that you may allow them to grip their destiny!",
+      "tr": "böylece onun kaderini kavramasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantBoots_Random",
+      "topic": "Undertaker Chant Boots_Random",
+      "en": "so that you may grace them with fleetness!",
+      "tr": "böylece ona çevikliği bahşedersin!"
+    },
+    {
+      "id": "UndertakerChantBoots_2",
+      "topic": "Undertaker Chant Boots_2",
+      "en": "so that you may grace them with fleetness!",
+      "tr": "böylece ona çevikliği bahşedersin!"
+    },
+    {
+      "id": "UndertakerChantShield_Random",
+      "topic": "Undertaker Chant Shield_Random",
+      "en": "so that you may shield them from harm!",
+      "tr": "böylece onu zarardan korursun!"
+    },
+    {
+      "id": "UndertakerChantShield_2",
+      "topic": "Undertaker Chant Shield_2",
+      "en": "so that you may shield them from harm!",
+      "tr": "böylece onu zarardan korursun!"
+    },
+    {
+      "id": "UndertakerChantBelt_Random",
+      "topic": "Undertaker Chant Belt_Random",
+      "en": "so that you may be the bond that holds them!",
+      "tr": "böylece onu bir arada tutan bağ olursun!"
+    },
+    {
+      "id": "UndertakerChantBelt_2",
+      "topic": "Undertaker Chant Belt_2",
+      "en": "so that you may be the bond that holds them!",
+      "tr": "böylece onu bir arada tutan bağ olursun!"
+    },
+    {
+      "id": "UndertakerChantAmulet_Random",
+      "topic": "Undertaker Chant Amulet_Random",
+      "en": "so that you may guide their heart to glory!",
+      "tr": "böylece kalbini zafere yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantAmulet_2",
+      "topic": "Undertaker Chant Amulet_2",
+      "en": "so that you may guide their heart to glory!",
+      "tr": "böylece kalbini zafere yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantRing_Random",
+      "topic": "Undertaker Chant Ring_Random",
+      "en": "so that you may guide their hands to success!",
+      "tr": "böylece ellerini başarıya yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantRing_2",
+      "topic": "Undertaker Chant Ring_2",
+      "en": "so that you may guide their hands to success!",
+      "tr": "böylece ellerini başarıya yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantDagger_Random",
+      "topic": "Undertaker Chant Dagger_Random",
+      "en": "so that you may pierce the heart of corruption!",
+      "tr": "böylece yozlaşmanın kalbini delersin!"
+    },
+    {
+      "id": "UndertakerChantDagger_2",
+      "topic": "Undertaker Chant Dagger_2",
+      "en": "so that you may pierce the heart of corruption!",
+      "tr": "böylece yozlaşmanın kalbini delersin!"
+    },
+    {
+      "id": "UndertakerChantDagger_3",
+      "topic": "Undertaker Chant Dagger_3",
+      "en": "so that you may empower a Dagger the Powerful Grattus would wield!",
+      "tr": "böylece Güçlü Grattus'un kullanacağı türden bir hançere güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantDagger_4",
+      "topic": "Undertaker Chant Dagger_4",
+      "en": "so that you may empower a Dagger the Powerful Grattus would wield!",
+      "tr": "böylece Güçlü Grattus'un kullanacağı türden bir hançere güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantDagger_5",
+      "topic": "Undertaker Chant Dagger_5",
+      "en": "and become a weapon to pierce the heart of corruption!",
+      "tr": "ve yozlaşmanın kalbini delecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantDagger_6",
+      "topic": "Undertaker Chant Dagger_6",
+      "en": "and become a weapon to pierce the heart of corruption!",
+      "tr": "ve yozlaşmanın kalbini delecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantBow_Random",
+      "topic": "Undertaker Chant Bow_Random",
+      "en": "so that you may help them find their target!",
+      "tr": "böylece onun hedefini bulmasına yardım edersin!"
+    },
+    {
+      "id": "UndertakerChantBow_2",
+      "topic": "Undertaker Chant Bow_2",
+      "en": "so that you may help them find their target!",
+      "tr": "böylece onun hedefini bulmasına yardım edersin!"
+    },
+    {
+      "id": "UndertakerChantBow_3",
+      "topic": "Undertaker Chant Bow_3",
+      "en": "so that you may empower a Bow the Mighty Lioneye would be proud of!",
+      "tr": "böylece Kudretli Lioneye'ın gurur duyacağı bir yaya güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantBow_4",
+      "topic": "Undertaker Chant Bow_4",
+      "en": "so that you may empower a Bow the Mighty Lioneye would be proud of!",
+      "tr": "böylece Kudretli Lioneye'ın gurur duyacağı bir yaya güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantBow_5",
+      "topic": "Undertaker Chant Bow_5",
+      "en": "and become a weapon that shan't miss!",
+      "tr": "ve hedefini şaşmayan bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantBow_6",
+      "topic": "Undertaker Chant Bow_6",
+      "en": "and become a weapon that shan't miss!",
+      "tr": "ve hedefini şaşmayan bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantQuiver_Random",
+      "topic": "Undertaker Chant Quiver_Random",
+      "en": "so that you may house their tools of justice!",
+      "tr": "böylece onun adalet araçlarını barındırırsın!"
+    },
+    {
+      "id": "UndertakerChantQuiver_2",
+      "topic": "Undertaker Chant Quiver_2",
+      "en": "so that you may house their tools of justice!",
+      "tr": "böylece onun adalet araçlarını barındırırsın!"
+    },
+    {
+      "id": "UndertakerChantQuiver_3",
+      "topic": "Undertaker Chant Quiver_3",
+      "en": "so that you may empower a Quiver touched by the Great Lioneye!",
+      "tr": "böylece Büyük Lioneye'ın dokunduğu bir ok kılıfına güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantQuiver_4",
+      "topic": "Undertaker Chant Quiver_4",
+      "en": "so that you may empower a Quiver touched by the Great Lioneye!",
+      "tr": "böylece Büyük Lioneye'ın dokunduğu bir ok kılıfına güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantSword_Random",
+      "topic": "Undertaker Chant Sword_Random",
+      "en": "and become a weapon to cut the wicked!",
+      "tr": "ve habisleri kesecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantSword_2",
+      "topic": "Undertaker Chant Sword_2",
+      "en": "and become a weapon to cut the wicked!",
+      "tr": "ve habisleri kesecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantMace_Random",
+      "topic": "Undertaker Chant Mace_Random",
+      "en": "and become a weapon to crush the unjust!",
+      "tr": "ve adaletsizleri ezecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantMace_2",
+      "topic": "Undertaker Chant Mace_2",
+      "en": "and become a weapon to crush the unjust!",
+      "tr": "ve adaletsizleri ezecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantAxe_Random",
+      "topic": "Undertaker Chant Axe_Random",
+      "en": "so that you can sever the threads of Corruption!",
+      "tr": "böylece Corruption'ın iplerini koparabilirsin!"
+    },
+    {
+      "id": "UndertakerChantAxe_2",
+      "topic": "Undertaker Chant Axe_2",
+      "en": "so that you can sever the threads of Corruption!",
+      "tr": "böylece Corruption'ın iplerini koparabilirsin!"
+    },
+    {
+      "id": "UndertakerChantStaff_Random",
+      "topic": "Undertaker Chant Staff_Random",
+      "en": "so that you may sweep away the filth that threatens the Empire's return!",
+      "tr": "böylece İmparatorluk'un dönüşünü tehdit eden pisliği süpürüp atarsın!"
+    },
+    {
+      "id": "UndertakerChantStaff_2",
+      "topic": "Undertaker Chant Staff_2",
+      "en": "so that you may sweep away the filth that threatens the Empire's return!",
+      "tr": "böylece İmparatorluk'un dönüşünü tehdit eden pisliği süpürüp atarsın!"
+    },
+    {
+      "id": "UndertakerChantClaw_Random",
+      "topic": "Undertaker Chant Claw_Random",
+      "en": "so that you can rip out the hearts of heretics!",
+      "tr": "böylece sapkınların kalplerini sökebilirsin!"
+    },
+    {
+      "id": "UndertakerChantWand_Random",
+      "topic": "Undertaker Chant Wand_Random",
+      "en": "so that you may become the guiding light of the Empire; walking in the footsteps of the Brave Alano Phrecia!",
+      "tr": "böylece İmparatorluk'un yol gösteren ışığı olursun; Yiğit Alano Phrecia'nın izinde yürürsün!"
+    },
+    {
+      "id": "UndertakerChantWand_2",
+      "topic": "Undertaker Chant Wand_2",
+      "en": "so that you may become the guiding light of the Empire; walking in the footsteps of the Brave Alano Phrecia!",
+      "tr": "böylece İmparatorluk'un yol gösteren ışığı olursun; Yiğit Alano Phrecia'nın izinde yürürsün!"
+    },
+    {
+      "id": "UndertakerChantPerandus_Random",
+      "topic": "Undertaker Chant Perandus_Random",
+      "en": "May the Prosperity granted to the Eternal Empire remain forevermore, ensuring our descendants have the means to return to greatness!",
+      "tr": "Eternal Empire'a bahşedilen Refah ilelebet sürsün, torunlarımız yeniden büyüklüğe dönecek imkâna sahip olsun!"
+    },
+    {
+      "id": "UndertakerChantPerandus_2",
+      "topic": "Undertaker Chant Perandus_2",
+      "en": "May the Prosperity granted to the Eternal Empire remain forevermore, ensuring our descendants have the means to return to greatness!",
+      "tr": "Eternal Empire'a bahşedilen Refah ilelebet sürsün, torunlarımız yeniden büyüklüğe dönecek imkâna sahip olsun!"
+    },
+    {
+      "id": "UndertakerChantPhrecia_Random",
+      "topic": "Undertaker Chant Phrecia_Random",
+      "en": "May the Shine of Solaris the Grand Phrecia returned to the Eternal Empire blaze ever-brightly; lighting the way for generations to come!",
+      "tr": "Büyük Phrecia'nın Eternal Empire'a geri getirdiği Solaris'in Parıltısı ilelebet parlak yansın; gelecek nesillere yolu aydınlatsın!"
+    },
+    {
+      "id": "UndertakerChantPhrecia_2",
+      "topic": "Undertaker Chant Phrecia_2",
+      "en": "May the Shine of Solaris the Grand Phrecia returned to the Eternal Empire blaze ever-brightly; lighting the way for generations to come!",
+      "tr": "Büyük Phrecia'nın Eternal Empire'a geri getirdiği Solaris'in Parıltısı ilelebet parlak yansın; gelecek nesillere yolu aydınlatsın!"
+    },
+    {
+      "id": "UndertakerChantVeruso_Random",
+      "topic": "Undertaker Chant Veruso_Random",
+      "en": "May the Empire founded by the Mighty Veruso prosper Eternally; walking the path of the just, so that we may follow!",
+      "tr": "Kudretli Veruso'nun kurduğu İmparatorluk Ebediyen gelişsin; adaletlilerin yolunda yürüsün ki biz de onu izleyelim!"
+    },
+    {
+      "id": "UndertakerChantVeruso_2",
+      "topic": "Undertaker Chant Veruso_2",
+      "en": "May the Empire founded by the Mighty Veruso prosper Eternally; walking the path of the just, so that we may follow!",
+      "tr": "Kudretli Veruso'nun kurduğu İmparatorluk Ebediyen gelişsin; adaletlilerin yolunda yürüsün ki biz de onu izleyelim!"
+    },
+    {
+      "id": "UndertakerChantNevalius_Random",
+      "topic": "Undertaker Chant Nevalius_Random",
+      "en": "May the painters and poets of the Nevalius family spread the story of the Eternal Empire far and wide, so that all may awe at our glory!",
+      "tr": "Nevalius ailesinin ressamları ve şairleri Eternal Empire'ın hikâyesini uzaklara yaysın, herkes şanımız karşısında hayran kalsın!"
+    },
+    {
+      "id": "UndertakerChantNevalius_2",
+      "topic": "Undertaker Chant Nevalius_2",
+      "en": "May the painters and poets of the Nevalius family spread the story of the Eternal Empire far and wide, so that all may awe at our glory!",
+      "tr": "Nevalius ailesinin ressamları ve şairleri Eternal Empire'ın hikâyesini uzaklara yaysın, herkes şanımız karşısında hayran kalsın!"
+    },
+    {
+      "id": "UndertakerChantGrattus_Random",
+      "topic": "Undertaker Chant Grattus_Random",
+      "en": "May the unseen hand of the Tactful Grattus protect the Eternal Empire from harm and toil; caring for our kin and disposing of the wicked!",
+      "tr": "Sağduyulu Grattus'un görünmez eli Eternal Empire'ı zarardan ve zahmetten korusun; akrabalarımıza sahip çıksın, habisleri ortadan kaldırsın!"
+    },
+    {
+      "id": "UndertakerChantGrattus_2",
+      "topic": "Undertaker Chant Grattus_2",
+      "en": "May the unseen hand of the Tactful Grattus protect the Eternal Empire from harm and toil; caring for our kin and disposing of the wicked!",
+      "tr": "Sağduyulu Grattus'un görünmez eli Eternal Empire'ı zarardan ve zahmetten korusun; akrabalarımıza sahip çıksın, habisleri ortadan kaldırsın!"
+    },
+    {
+      "id": "UndertakerChantHelmetShort_Random",
+      "topic": "Undertaker Chant Helmet Short_Random",
+      "en": "So that you may allow them to be headstrong!",
+      "tr": "Böylece onun dik başlı olmasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantHelmetShort_2",
+      "topic": "Undertaker Chant Helmet Short_2",
+      "en": "So that you may allow them to be headstrong!",
+      "tr": "Böylece onun dik başlı olmasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantBodyShort_Random",
+      "topic": "Undertaker Chant Body Short_Random",
+      "en": "So that you may house their valiant soul!",
+      "tr": "Böylece onun yiğit ruhuna yuva olursun!"
+    },
+    {
+      "id": "UndertakerChantGlovesShort_Random",
+      "topic": "Undertaker Chant Gloves Short_Random",
+      "en": "So that you may allow them to grip their destiny!",
+      "tr": "Böylece onun kaderini kavramasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantGlovesShort_2",
+      "topic": "Undertaker Chant Gloves Short_2",
+      "en": "So that you may allow them to grip their destiny!",
+      "tr": "Böylece onun kaderini kavramasına izin verirsin!"
+    },
+    {
+      "id": "UndertakerChantBootsShort_Random",
+      "topic": "Undertaker Chant Boots Short_Random",
+      "en": "So that you may grace them with fleetness!",
+      "tr": "Böylece ona çevikliği bahşedersin!"
+    },
+    {
+      "id": "UndertakerChantBootsShort_2",
+      "topic": "Undertaker Chant Boots Short_2",
+      "en": "So that you may grace them with fleetness!",
+      "tr": "Böylece ona çevikliği bahşedersin!"
+    },
+    {
+      "id": "UndertakerChantShieldShort_Random",
+      "topic": "Undertaker Chant Shield Short_Random",
+      "en": "So that you may shield them from harm!",
+      "tr": "Böylece onu zarardan korursun!"
+    },
+    {
+      "id": "UndertakerChantShieldShort_2",
+      "topic": "Undertaker Chant Shield Short_2",
+      "en": "So that you may shield them from harm!",
+      "tr": "Böylece onu zarardan korursun!"
+    },
+    {
+      "id": "UndertakerChantBeltShort_Random",
+      "topic": "Undertaker Chant Belt Short_Random",
+      "en": "So that you may be the bond that holds them!",
+      "tr": "Böylece onu bir arada tutan bağ olursun!"
+    },
+    {
+      "id": "UndertakerChantBeltShort_2",
+      "topic": "Undertaker Chant Belt Short_2",
+      "en": "So that you may be the bond that holds them!",
+      "tr": "Böylece onu bir arada tutan bağ olursun!"
+    },
+    {
+      "id": "UndertakerChantAmuletShort_Random",
+      "topic": "Undertaker Chant Amulet Short_Random",
+      "en": "So that you may guide their heart to glory!",
+      "tr": "Böylece kalbini zafere yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantAmuletShort_2",
+      "topic": "Undertaker Chant Amulet Short_2",
+      "en": "So that you may guide their heart to glory!",
+      "tr": "Böylece kalbini zafere yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantRingShort_Random",
+      "topic": "Undertaker Chant Ring Short_Random",
+      "en": "So that you may guide their hands to success!",
+      "tr": "Böylece ellerini başarıya yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantRingShort_2",
+      "topic": "Undertaker Chant Ring Short_2",
+      "en": "So that you may guide their hands to success!",
+      "tr": "Böylece ellerini başarıya yöneltirsin!"
+    },
+    {
+      "id": "UndertakerChantDaggerShort_Random",
+      "topic": "Undertaker Chant Dagger Short_Random",
+      "en": "So that you may pierce the heart of corruption!",
+      "tr": "Böylece yozlaşmanın kalbini delersin!"
+    },
+    {
+      "id": "UndertakerChantDaggerShort_2",
+      "topic": "Undertaker Chant Dagger Short_2",
+      "en": "So that you may pierce the heart of corruption!",
+      "tr": "Böylece yozlaşmanın kalbini delersin!"
+    },
+    {
+      "id": "UndertakerChantDaggerShort_3",
+      "topic": "Undertaker Chant Dagger Short_3",
+      "en": "So that you may empower a Dagger the Powerful Grattus would wield!",
+      "tr": "Böylece Güçlü Grattus'un kullanacağı türden bir hançere güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantDaggerShort_4",
+      "topic": "Undertaker Chant Dagger Short_4",
+      "en": "So that you may empower a Dagger the Powerful Grattus would wield!",
+      "tr": "Böylece Güçlü Grattus'un kullanacağı türden bir hançere güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantDaggerShort_5",
+      "topic": "Undertaker Chant Dagger Short_5",
+      "en": "And become a weapon to pierce the heart of corruption!",
+      "tr": "Ve yozlaşmanın kalbini delecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantDaggerShort_6",
+      "topic": "Undertaker Chant Dagger Short_6",
+      "en": "And become a weapon to pierce the heart of corruption!",
+      "tr": "Ve yozlaşmanın kalbini delecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantBowShort_Random",
+      "topic": "Undertaker Chant Bow Short_Random",
+      "en": "So that you may help them find their target!",
+      "tr": "Böylece onun hedefini bulmasına yardım edersin!"
+    },
+    {
+      "id": "UndertakerChantBowShort_2",
+      "topic": "Undertaker Chant Bow Short_2",
+      "en": "So that you may help them find their target!",
+      "tr": "Böylece onun hedefini bulmasına yardım edersin!"
+    },
+    {
+      "id": "UndertakerChantBowShort_3",
+      "topic": "Undertaker Chant Bow Short_3",
+      "en": "So that you may empower a Bow the Mighty Lioneye would be proud of!",
+      "tr": "Böylece Kudretli Lioneye'ın gurur duyacağı bir yaya güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantBowShort_4",
+      "topic": "Undertaker Chant Bow Short_4",
+      "en": "So that you may empower a Bow the Mighty Lioneye would be proud of!",
+      "tr": "Böylece Kudretli Lioneye'ın gurur duyacağı bir yaya güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantBowShort_5",
+      "topic": "Undertaker Chant Bow Short_5",
+      "en": "And become a weapon that shan't miss!",
+      "tr": "Ve hedefini şaşmayan bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantBowShort_6",
+      "topic": "Undertaker Chant Bow Short_6",
+      "en": "And become a weapon that shan't miss!",
+      "tr": "Ve hedefini şaşmayan bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantQuiverShort_Random",
+      "topic": "Undertaker Chant Quiver Short_Random",
+      "en": "So that you may house their tools of justice!",
+      "tr": "Böylece onun adalet araçlarını barındırırsın!"
+    },
+    {
+      "id": "UndertakerChantQuiverShort_2",
+      "topic": "Undertaker Chant Quiver Short_2",
+      "en": "So that you may house their tools of justice!",
+      "tr": "Böylece onun adalet araçlarını barındırırsın!"
+    },
+    {
+      "id": "UndertakerChantQuiverShort_3",
+      "topic": "Undertaker Chant Quiver Short_3",
+      "en": "So that you may empower a Quiver touched by the Great Lioneye!",
+      "tr": "Böylece Büyük Lioneye'ın dokunduğu bir ok kılıfına güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantQuiverShort_4",
+      "topic": "Undertaker Chant Quiver Short_4",
+      "en": "So that you may empower a Quiver touched by the Great Lioneye!",
+      "tr": "Böylece Büyük Lioneye'ın dokunduğu bir ok kılıfına güç verirsin!"
+    },
+    {
+      "id": "UndertakerChantSwordShort_Random",
+      "topic": "Undertaker Chant Sword Short_Random",
+      "en": "And become a weapon to cut the wicked!",
+      "tr": "Ve habisleri kesecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantSwordShort_2",
+      "topic": "Undertaker Chant Sword Short_2",
+      "en": "And become a weapon to cut the wicked!",
+      "tr": "Ve habisleri kesecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantMaceShort_Random",
+      "topic": "Undertaker Chant Mace Short_Random",
+      "en": "And become a weapon to crush the unjust!",
+      "tr": "Ve adaletsizleri ezecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantMaceShort_2",
+      "topic": "Undertaker Chant Mace Short_2",
+      "en": "And become a weapon to crush the unjust!",
+      "tr": "Ve adaletsizleri ezecek bir silah olursun!"
+    },
+    {
+      "id": "UndertakerChantAxeShort_Random",
+      "topic": "Undertaker Chant Axe Short_Random",
+      "en": "So that you can sever the threads of Corruption!",
+      "tr": "Böylece Corruption'ın iplerini koparabilirsin!"
+    },
+    {
+      "id": "UndertakerChantAxeShort_2",
+      "topic": "Undertaker Chant Axe Short_2",
+      "en": "So that you can sever the threads of Corruption!",
+      "tr": "Böylece Corruption'ın iplerini koparabilirsin!"
+    },
+    {
+      "id": "UndertakerChantStaffShort_Random",
+      "topic": "Undertaker Chant Staff Short_Random",
+      "en": "So that you may sweep away the filth that threatens the Empire's return!",
+      "tr": "Böylece İmparatorluk'un dönüşünü tehdit eden pisliği süpürüp atarsın!"
+    },
+    {
+      "id": "UndertakerChantStaffShort_2",
+      "topic": "Undertaker Chant Staff Short_2",
+      "en": "So that you may sweep away the filth that threatens the Empire's return!",
+      "tr": "Böylece İmparatorluk'un dönüşünü tehdit eden pisliği süpürüp atarsın!"
+    },
+    {
+      "id": "UndertakerChantClawShort_Random",
+      "topic": "Undertaker Chant Claw Short_Random",
+      "en": "So that you can rip out the hearts of heretics!",
+      "tr": "Böylece sapkınların kalplerini sökebilirsin!"
+    },
+    {
+      "id": "UndertakerChantWandShort_Random",
+      "topic": "Undertaker Chant Wand Short_Random",
+      "en": "So that you may become the guiding light of the Empire; walking in the footsteps of the Brave Alano Phrecia!",
+      "tr": "Böylece İmparatorluk'un yol gösteren ışığı olursun; Yiğit Alano Phrecia'nın izinde yürürsün!"
+    },
+    {
+      "id": "UndertakerChantWandShort_2",
+      "topic": "Undertaker Chant Wand Short_2",
+      "en": "So that you may become the guiding light of the Empire; walking in the footsteps of the Brave Alano Phrecia!",
+      "tr": "Böylece İmparatorluk'un yol gösteren ışığı olursun; Yiğit Alano Phrecia'nın izinde yürürsün!"
+    }
+  ]
+}

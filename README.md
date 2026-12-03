@@ -182,15 +182,15 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `synthesis` | 10 / 415 | 🚧 Devam ediyor |
 | `affliction` | 0 / 323 | ⏳ Bekliyor |
 | `legion` | 0 / 318 | ⏳ Bekliyor |
-| `unsorted-boss-shouts` | 0 / 237 | ⏳ Bekliyor |
-| `delve` | 0 / 191 | ⏳ Bekliyor |
-| `delirium` | 0 / 168 | ⏳ Bekliyor |
-| `necropolis` | 0 / 166 | ⏳ Bekliyor |
-| `harvest` | 0 / 104 | ⏳ Bekliyor |
-| `blight` | 0 / 72 | ⏳ Bekliyor |
-| `incursion` | 0 / 62 | ⏳ Bekliyor |
-| `bestiary` | 0 / 46 | ⏳ Bekliyor |
-| `abyss` | 0 / 3 | ⏳ Bekliyor |
+| `bestiary` | 46 / 46 | ✅ Tamamlandı |
+| `incursion` | 62 / 62 | ✅ Tamamlandı |
+| `delve` | 191 / 191 | ✅ Tamamlandı |
+| `blight` | 72 / 72 | ✅ Tamamlandı |
+| `delirium` | 168 / 168 | ✅ Tamamlandı |
+| `harvest` | 104 / 104 | ✅ Tamamlandı |
+| `unsorted-boss-shouts` | 237 / 237 | ✅ Tamamlandı |
+| `necropolis` | 166 / 166 | ✅ Tamamlandı |
+| `abyss` | 3 / 3 | ✅ Tamamlandı |
 <!-- leagues:end -->
 
 Tablo `node tools/extract_league.mjs` ile güncellenir. Çalışma şekli aşağıdaki Lig Mekanikleri bölümünde.

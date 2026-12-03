@@ -1,0 +1,720 @@
+{
+  "npc": "Niko",
+  "league": "delve",
+  "dialogues": [
+    {
+      "id": "NikoIntro",
+      "topic": "Niko Intro",
+      "en": "Seems like the rain's brought out a few worms! Don't think I'm an easy mark, exile. I've spent more than enough time around exiles to know which way the dagger's pointing, and I'll happily give it a shove in your direction if you try anything... wormy. \r\n\r\nI'm conducting a little dig... The sort of enterprise that could make someone with your particular 'skill set' a very handsome living. Don't worry, you'll not be moving much dirt. No, no... Why smash rocks when you could smash skulls, eh?",
+      "tr": "Yağmur birkaç solucan çıkarmış ortaya! Beni kolay lokma sanma, sürgün. Sürgünlerin arasında hanginin hançerinin nereye baktığını anlayacak kadar vakit geçirdim, solucanlık edersen ben de hançeri senin tarafa sokmaktan çekinmem.\r\n\r\nKüçük bir kazı işi yürütüyorum... Senin gibi 'yetenekleri' olan birine epey kazançlı bir iş çıkaracak türden. Merak etme, fazla toprak taşımayacaksın. Yok yok... Kafatası kırmak varken niye taş kırasın insan, ha?"
+    },
+    {
+      "id": "NikoFindFirstOre",
+      "topic": "Niko Find First Ore",
+      "en": "Before I can take you to my mining operation I need a little something from you. Mining's dangerous at the best of times, but it's suicidal without a proper source of light. I've got lights, just ain't got no power. Run on Voltaxic Sulphite, they do. Nasty rocks. Stink like a dozen eggs rotting in the summer sun on the back of a whale carcass, and they're less stable than the High Templar on a bad day. Bloody toxic too. \r\n\r\nI can smell some nearby, actually. How 'bout you follow your nose and find it, eh?",
+      "tr": "Seni madenime götürmeden önce senden ufak bir şey lazım. Madencilik en iyi zamanında bile tehlikelidir, düzgün ışık olmadan intihar. Işıklarım var, gücüm yok. Voltaxic Sulphite'la çalışıyorlar. Berbat taşlar. Yaz güneşinde balina leşinin sırtında çürüyen bir düzine yumurta gibi kokar, Yüce Tapınakçı'dan bile kararsızdırlar, kötü gününde. Lanet zehirli de.\r\n\r\nHatta yakınlarda kokusunu alıyorum. Ne dersin, burnunun peşinden gidip bulsan, ha?"
+    },
+    {
+      "id": "NikoFirstOreFound",
+      "topic": "Niko First Ore Found",
+      "en": "Ah, this is the stuff. Good nose, exile. You find more and I'll come right over. Don't touch it though. Stuff'll send you mad without the right precautions. You think I want to be dressed like this?\r\n\r\nTell you what - how about we take a look around my mine. Talk to me when you're ready to go.",
+      "tr": "Ah, işte bu. İyi burun, sürgün. Daha fazla bulursan hemen gelirim. Dokunma ama. Doğru önlemler olmadan bu şey seni delirtir. Bu kılıkta dolaşmaktan zevk aldığımı mı sanıyorsun?\r\n\r\nŞöyle yapalım, madenime bir göz atalım. Hazır olunca bana söyle."
+    },
+    {
+      "id": "NikoMineIntro",
+      "topic": "Niko Mine Intro",
+      "en": "Looks like shite, eh? Well, don't judge a mine by its entrance. Eternals used to pull all sorts of goodies out of these rocks, and they never had my secret weapon. \r\n\r\nJust inside the mineshaft is my creaky little Crawler. Took one of the ol' Eternal torture devices and... repurposed it. Oh, it can still tear your skin off like peeling a fruit, but hopefully it won't try to. Instead, it can lay down a daisy chain of lights powered by that Voltaxic Sulphite. You'll want to be on the lookout for more of that, mind you.\r\n\r\nThis big beauty next to me? My pride and joy. Feeds Crawler with refined and purified sulphite. And it's capable of taking all sorts of the raw materials strewn below ground and turning 'em into sources of light and explosives.\r\n\r\nHow 'bout you head underground and follow the mechanical little bugger to an azurite vein, eh?",
+      "tr": "Berbat görünüyor, ha? Eh, madeni girişine göre yargılama. Eternal'lar bu kayalardan bir sürü şey çıkarırdı, benim gizli silahım ise onlarda hiç yoktu.\r\n\r\nMaden kuyusunun hemen içinde gıcırtılı küçük Crawler'ım duruyor. Eski bir Eternal işkence aletini alıp... yeniden düzenledim. Hâlâ derini meyve gibi soyabilir, ama umarım bunu denemez. Onun yerine o Voltaxic Sulphite'la çalışan bir ışık zinciri döşer. Bundan daha fazlasını aramalısın, dikkat et.\r\n\r\nYanımdaki bu güzellik mi? Göz bebeğim. Crawler'ı rafine ve arıtılmış sulphite ile besler. Yer altına saçılmış her türlü ham maddeyi ışık ve patlayıcı kaynaklarına çevirebiliyor.\r\n\r\nYer altına inip bu küçük mekanik şeyin ardından bir azurite damarına gitsen nasıl olur, ha?"
+    },
+    {
+      "id": "NikoActivateCrawler",
+      "topic": "Niko Activate Crawler",
+      "en": "This is Crawler. Capable of scouting out a few of the valuables hidden down here, but needs your muscle to get to 'em. Tell it where you want to go, and try to stay alive 'til you get there. Crawler will burn through sulphite on the way, and we ain't made of sulphite, so choose carefully.\r\n\r\nHow about you follow it to a nearby Azurite vein, eh? Make sure you stick near Crawler's light. Believe me... you don't want to get dragged into the darkness.",
+      "tr": "Bu Crawler. Burada saklı değerlilerin birkaçını bulabilir ama oraya varmak için senin kasına ihtiyacı var. Gideceğin yeri söyle, oraya varana kadar hayatta kalmaya bak. Crawler yolda sulphite yakacak, biz de sulphiteten yapılmadık, o yüzden dikkatli seç.\r\n\r\nŞuradaki yakın Azurite damarına onu takip etsen nasıl olur, ha? Crawler'ın ışığının yanında kalmaya bak. İnan bana... karanlığa sürüklenmek istemezsin."
+    },
+    {
+      "id": "NikoAzuriteAcquired",
+      "topic": "Niko Azurite Acquired",
+      "en": "Beauty. Look at it sparkle. Glows like blue embers in the dark. My machine here can turn these rocks into something a little more useful. You might need some extra light down there, so how 'bout you put a few flares together. \r\n\r\nMine's also full of dead ends and things that oughta be dead themselves, so get a blasting stick while you're at it. Should have enough for both on ya.",
+      "tr": "Güzellik. Parıltısına bak. Karanlıkta mavi kor gibi parlıyor. Buradaki makinem bu taşları biraz daha işe yarar bir şeye çevirebilir. Aşağıda ekstra ışığa ihtiyacın olabilir, birkaç flare yapsan nasıl olur.\r\n\r\nMaden çıkmaz sokaklarla ve kendileri ölü olması gereken şeylerle dolu, o yüzden bir de patlayıcı çubuk al. İkisine de yetecek kadar var üstünde."
+    },
+    {
+      "id": "NikoFlares",
+      "topic": "Niko Flares",
+      "en": "Hot little pair of sticks you got. Mind you don't get 'em mixed up. Don't want to have to mop you up... though I suppose blowing yourself to bits is better than getting lost in the dark down there. \r\n\r\nI suggest you bring a few sticks of dynamite and a few flares when you venture down there. Crawler will guide you to some large ore veins, but tossing a flare into the gloom might reveal some very pretty little treasures. \r\n\r\nSince the mine's been around for so long, all the easy pickings have already been pinched. Might have to do some excavating of your own if you want something truly precious. \r\n\r\nThere're some fragile-looking walls down there. Reckon a well-placed stick of dynamite will turn those walls to rubble. Why don't you give that a go, eh? I'll let you keep whatever you find on the other side.",
+      "tr": "Güzel bir çift çubuğun var. Birbirine karıştırma. Seni silip süpürmek zorunda kalmak istemem... Gerçi kendini parçalara ayırmak aşağıda karanlıkta kaybolmaktan iyidir herhalde.\r\n\r\nAşağı inerken birkaç dinamit çubuğu ve birkaç flare getirmeni öneririm. Crawler seni büyük cevher damarlarına götürür ama karanlığa bir flare atmak çok güzel küçük hazineleri ortaya çıkarabilir.\r\n\r\nMaden o kadar eskiden beri var ki bütün kolay işler çoktan çalındı. Gerçekten değerli bir şey istiyorsan kendi kazını kendin yapman gerekebilir.\r\n\r\nOrada kırılgan görünen duvarlar var. İyi yerleştirilmiş bir dinamit çubuğu o duvarları moloza çevirir. Bir dene bakalım, ha? Öbür tarafta ne bulursan senin olsun."
+    },
+    {
+      "id": "NikoMine1",
+      "topic": "Niko Mine 1",
+      "en": "Not the prettiest spot in Wraeclast, but relatively dry and safe as long as you stay in the light. Never cared about a good view anyway. Much prefer a cozy spot indoors. Not many of those on Wraeclast that aren't filled with bloody flesheaters though, eh?",
+      "tr": "Wraeclast'ın en güzel yeri değil ama ışıkta kaldığın sürece görece kuru ve güvenli. Zaten hiç manzaraya önem vermedim. İçerisi rahat bir köşeyi çok daha çok severim. Wraeclast'ta böyle yerlerin çoğu da lanet et yiyen yaratıklarla dolu, değil mi?"
+    },
+    {
+      "id": "NikoCongrats",
+      "topic": "Niko Congrats",
+      "en": "Blew up a wall, did you? And you're back in one piece! Impressive. Hope you found something nice on the other side. \r\n\r\nWell, exile, that's all there really is to it. Simple, really. So... bugger off to find more ore for us, eh?",
+      "tr": "Bir duvarı patlattın, ha? Üstelik bir parça halinde dönmüşsün! Etkileyici. Umarım öbür tarafta güzel bir şey bulmuşsundur.\r\n\r\nEh sürgün, işin özü bu kadar. Basit aslında. Hadi şimdi defol, bize daha çok cevher bul, ha?"
+    },
+    {
+      "id": "NikoClaimOreFirstRandom",
+      "topic": "Niko Claim Ore First Random",
+      "en": "Good find, exile.",
+      "tr": "İyi buluş, sürgün."
+    },
+    {
+      "id": "NikoClaimOreFirst2",
+      "topic": "Niko Claim Ore First 2",
+      "en": "Good find, exile.",
+      "tr": "İyi buluş, sürgün."
+    },
+    {
+      "id": "NikoClaimOreFirst3",
+      "topic": "Niko Claim Ore First 3",
+      "en": "This'll do nicely, exile.",
+      "tr": "Bu iş görür, sürgün."
+    },
+    {
+      "id": "NikoClaimOreFirst4",
+      "topic": "Niko Claim Ore First 4",
+      "en": "This'll do nicely, exile.",
+      "tr": "Bu iş görür, sürgün."
+    },
+    {
+      "id": "NikoClaimOreFirst5",
+      "topic": "Niko Claim Ore First 5",
+      "en": "This'll do nicely, exile.",
+      "tr": "Bu iş görür, sürgün."
+    },
+    {
+      "id": "NikoClaimOreFirst6",
+      "topic": "Niko Claim Ore First 6",
+      "en": "Another good find.",
+      "tr": "Bir iyi buluş daha."
+    },
+    {
+      "id": "NikoClaimOreFirst7",
+      "topic": "Niko Claim Ore First 7",
+      "en": "Another good find.",
+      "tr": "Bir iyi buluş daha."
+    },
+    {
+      "id": "NikoClaimOreFirst8",
+      "topic": "Niko Claim Ore First 8",
+      "en": "Another good find.",
+      "tr": "Bir iyi buluş daha."
+    },
+    {
+      "id": "NikoDarkness1",
+      "topic": "Niko Darkness 1",
+      "en": "The darkness within those walls is unnatural. It does not fade in the presence of light... It retreats. Like a living beast. I'd not wander too far from the lamps if I were you.",
+      "tr": "O duvarların içindeki karanlık doğal değil. Işığın varlığında silinmiyor... Çekiliyor. Canlı bir hayvan gibi. Senin yerinde olsam lambalardan fazla uzaklaşmazdım."
+    },
+    {
+      "id": "NikoAboutSulphite1",
+      "topic": "Niko About Sulphite 1",
+      "en": "Used to mine the stuff for the Templar. Dunno why they needed all that power. Didn't really care to find out, neither. Less I know about their business, the better. Stopped mining it for a while when my brain turned to mush. Heard and saw things that weren't really there. All better now, though.",
+      "tr": "Eskiden Tapınakçılar için çıkarırdım bu şeyi. O kadar güce niye ihtiyaçları vardı, bilmiyorum. Öğrenmek de istemedim. Onların işini ne kadar az bilirsem o kadar iyi. Beynim ezilip pelteye dönünce bir süre bıraktım. Orada olmayan şeyler duydum, gördüm. Şimdi hepsi iyi ama."
+    },
+    {
+      "id": "NikoBackground1",
+      "topic": "Niko Background 1",
+      "en": "Grew up in Oriath. Used to love the city... Spent my youth combing the woods around it for Sulphite. No one else knew how to handle the stuff, but the Templar had a voracious appetite for it. Needed it to power whatever god-forsaken machines they were building. Made a very healthy living for myself until... \r\n\r\nWell, let's just say, for a while I thought I was a... a prophet. The Templar don't take so kindly to people calling themselves prophets. Locked me up in a madhouse, but I dug my way out. The Templar like escapees even less than they like false prophets, so here I am, digging around in Eternal rubble.",
+      "tr": "Oriath'ta büyüdüm. Şehri severdim... Gençliğimi etrafındaki ormanlarda Sulphite arayarak geçirdim. Bu şeyi kimse nasıl taşıyacağını bilmezdi ama Tapınakçıların onunla boğazına kadar iştahı vardı. Yaptıkları o tanrının belası makineleri çalıştırmak için lazımdı. Kendime çok sağlıklı bir hayat kurdum, ta ki...\r\n\r\nNeyse, bir ara kendimi... bir peygamber sandım diyelim. Tapınakçılar insanların kendilerine peygamber demesinden hiç hoşlanmaz. Beni bir tımarhaneye tıktılar, ben de kazıp çıktım. Tapınakçılar kaçakları sahte peygamberlerden bile az sever, işte buradayım, Eternal molozunu eşeliyorum."
+    },
+    {
+      "id": "NikoGenerator1",
+      "topic": "Niko Generator 1",
+      "en": "Been working on this machine on and off for years. Hard to really test it without the raw materials from the mine. You're here now, though, so maybe that'll change. \r\n\r\nThis beauty can take the azurite you find in there and turn it into flares and dynamite. Enough azurite, and I can make this thing more efficient than it already is. Able to hold a lot more sulphite, and able to make better flares and dynamite.",
+      "tr": "Bu makine üzerinde yıllardır ara ara çalışıyorum. Madenden hammadde olmadan gerçekten denemek zor. Ama sen buradasın, belki bu değişir.\r\n\r\nBu güzellik oradan bulduğun azurite'i alıp flare ve dinamite çevirebilir. Yeterince azurite olursa bu şeyi şimdikinden de verimli yapabilirim. Çok daha fazla sulphite tutar, daha iyi flare ve dinamit yapar."
+    },
+    {
+      "id": "NikoCities1",
+      "topic": "Niko Cities 1",
+      "en": "Whole Eternal Empire was built on the ruins of the Vaal, so it ain't surprising that we'd run up against Vaal ruins down there. Seen some other traces, though. People who weren't Eternals or Vaal. Thought I'd just hit an old Vaal burial ground, 'til I realised just how many bones there were... and that they were used to build. Ain't a historian, but never heard of the Vaal using human bones to make buildings.",
+      "tr": "Bütün Eternal Empire Vaal'ların harabeleri üzerine kurulmuştu, yani oralarda Vaal harabelerine rastlamamız şaşırtıcı değil. Başka izler de gördüm ama. Eternal ya da Vaal olmayan insanların. Eski bir Vaal mezarlığına denk geldim sandım, ta ki ne kadar çok kemik olduğunu fark edene kadar... hem de bunlarla inşaat yapılmış. Tarihçi değilim ama Vaal'ların insan kemiğiyle bina yaptığını hiç duymadım."
+    },
+    {
+      "id": "NikoProspero1",
+      "topic": "Niko Prospero 1",
+      "en": "Piles of gold, eh? Ain't a goldmine, so sounds like you stumbled across an old shrine to Prospero. Any miner worth his rocksalt knows Prospero. Might've even tried to make a deal with him for riches or life. Prospero's followers think the two are more or less interchangeable. If you believe in that stuff, I've got a flying rhoa to sell you.",
+      "tr": "Altın yığınları, ha? Altın madeni değil, yani Prospero'nun eski bir türbesine denk gelmişsin. Tuzuna değer her madenci Prospero'yu bilir. Zenginlik ya da can için onunla pazarlık etmeye bile kalkmış olabilir. Prospero'nun müritleri ikisini aşağı yukarı aynı sayar. Bu şeylere inanıyorsan sana uçan bir rhoa satarım."
+    },
+    {
+      "id": "NikoFullGeneratorFirstRandom",
+      "topic": "Niko Full Generator First Random",
+      "en": "Beautiful find, exile. Generator's full-up though. Might be a good time to go for a dig, eh?",
+      "tr": "Güzel buluş, sürgün. Ama jeneratör dolu. Kazıya çıkmanın tam sırası olabilir, ha?"
+    },
+    {
+      "id": "NikoFullGeneratorFirst2",
+      "topic": "Niko Full Generator First 2",
+      "en": "Beautiful find, exile. Generator's full-up though. Might be a good time to go for a dig, eh?",
+      "tr": "Güzel buluş, sürgün. Ama jeneratör dolu. Kazıya çıkmanın tam sırası olabilir, ha?"
+    },
+    {
+      "id": "NikoMine2",
+      "topic": "Niko Mine 2",
+      "en": "Huh... Thought I heard you in there earlier. Went to check because I didn't see you, and sure enough, you weren't there. Could've sworn I heard something down there in the shafts though.",
+      "tr": "Hı... Az önce orada senin sesini duyduğumu sandım. Seni görmediğim için bakmaya gittim, tabii orada yoktun. Yemin edebilirim ki kuyularda bir şey duydum."
+    },
+    {
+      "id": "NikoClaimOreSecondRandom",
+      "topic": "Niko Claim Ore Second Random",
+      "en": "This... This is good stuff.",
+      "tr": "Bu... Bu iyi şey."
+    },
+    {
+      "id": "NikoClaimOreSecond2",
+      "topic": "Niko Claim Ore Second 2",
+      "en": "This... This is good stuff.",
+      "tr": "Bu... Bu iyi şey."
+    },
+    {
+      "id": "NikoClaimOreSecond3",
+      "topic": "Niko Claim Ore Second 3",
+      "en": "Packed with energy, exile. Packed with energy.",
+      "tr": "Enerji dolu, sürgün. Enerji dolu."
+    },
+    {
+      "id": "NikoClaimOreSecond4",
+      "topic": "Niko Claim Ore Second 4",
+      "en": "Packed with energy, exile. Packed with energy.",
+      "tr": "Enerji dolu, sürgün. Enerji dolu."
+    },
+    {
+      "id": "NikoClaimOreSecond5",
+      "topic": "Niko Claim Ore Second 5",
+      "en": "Another nice vein eh? Heheh.",
+      "tr": "Bir güzel damar daha, ha? Heheh."
+    },
+    {
+      "id": "NikoClaimOreSecond6",
+      "topic": "Niko Claim Ore Second 6",
+      "en": "Another nice vein eh? Heheh.",
+      "tr": "Bir güzel damar daha, ha? Heheh."
+    },
+    {
+      "id": "NikoClaimOreSecond7",
+      "topic": "Niko Claim Ore Second 7",
+      "en": "Whew. Whiff that.",
+      "tr": "Vay. Şunu kokla."
+    },
+    {
+      "id": "NikoClaimOreSecond8",
+      "topic": "Niko Claim Ore Second 8",
+      "en": "Whew. Whiff that.",
+      "tr": "Vay. Şunu kokla."
+    },
+    {
+      "id": "NikoClaimOreSecond9",
+      "topic": "Niko Claim Ore Second 9",
+      "en": "Whew. Whiff that.",
+      "tr": "Vay. Şunu kokla."
+    },
+    {
+      "id": "NikoDarkness2",
+      "topic": "Niko Darkness 2",
+      "en": "The deeper we go, the more the darkness scares me. I've seen nothing like it before, and I hope to see nothing like it again. Stay in the light, exile, unless you wish to die.",
+      "tr": "Derine indikçe karanlıktan daha çok korkuyorum. Böylesini daha önce görmedim, bir daha da görmek istemiyorum. Işıkta kal, sürgün, ölmek istemiyorsan."
+    },
+    {
+      "id": "NikoAboutSulphite2",
+      "topic": "Niko About Sulphite 2",
+      "en": "You'll get used to the smell after a bit. Might even start to miss it. Curious rock, that sulphite. Only found near the surface. Can't think of any other rock quite like it.\r\n\r\nIts... interesting properties make it tricky to handle. Not many people want or need it. Not many people can stomach the smell. Kept me in business for a good long while 'til I ended up in the madhouse. Mostly better now, though. Mostly.",
+      "tr": "Biraz sonra kokuya alışırsın. Hatta özleyebilirsin bile. Garip taş şu sulphite. Sadece yüzeye yakın bulunur. Ona benzeyen başka bir taş aklıma gelmiyor.\r\n\r\nTuhaf... özellikleri onu taşımayı zorlaştırıyor. Çok az kişi isteyip ihtiyaç duyuyor. Çok az kişi kokuya dayanabiliyor. Tımarhaneye düşene kadar uzun süre işimi döndürdü. Çoğunlukla iyiyim artık. Çoğunlukla."
+    },
+    {
+      "id": "NikoGenerator2",
+      "topic": "Niko Generator 2",
+      "en": "Impressive ain't she? It's where Crawler gets its power, and what keeps the lights down there lit. \r\n\r\nFind some Azurite down there, you can toss it in this, and out comes something a little more deadly. Or bright, if that's your style.",
+      "tr": "Etkileyici, ha? Crawler'ın gücünü aldığı yer burası, aşağıda ışıkları yanık tutan da bu.\r\n\r\nAşağıda biraz Azurite bul, buna at, çıkan şey biraz daha ölümcül olur. İstersen daha parlak da."
+    },
+    {
+      "id": "NikoBackground2",
+      "topic": "Niko Background 2",
+      "en": "If you knew how to handle Voltaxic Sulphite without blowing your arms off, you could make a lot of money in Oriath. As you can see, I still have my arms. Sold piles of Sulphite to the Templar. Knew better than to ask what they needed it for. But when people who weren't really there started talking to me, I didn't know better than to ask the Templar for help.\r\n\r\nEver break out of a Templar-run mental-asylum? Easier than ya think. Easier than hiding from the Templar when they go looking for ya. They shipped me off to Wraeclast as soon as they found me. Easier to forget I exist than to help me get rid of the voices, eh?",
+      "tr": "Voltaxic Sulphite'ı kollarını uçurmadan nasıl taşıyacağını bilsen Oriath'ta çok para kazanırdın. Gördüğün gibi hâlâ kollarım yerinde. Tapınakçılara yığınla Sulphite sattım. Ne için istediklerini sormayacak kadar akıllıydım. Ama orada olmayan insanlar benimle konuşmaya başlayınca Tapınakçılardan yardım isteyecek kadar akıllı değildim.\r\n\r\nTapınakçıların işlettiği bir akıl hastanesinden hiç kaçtın mı? Sandığından kolay. Onlar seni ararken saklanmaktan kolay. Beni bulur bulmaz Wraeclast'a gönderdiler. Sesleri susturmama yardım etmektense varlığımı unutmak kolay, ha?"
+    },
+    {
+      "id": "NikoCities2",
+      "topic": "Niko Cities 2",
+      "en": "Don't be surprised if you find yourself surrounded by Vaal ruins when you get deep enough. Whole Eternal Empire was built on their ruins. Might even see some of their cursed dead wandering the halls. But if you see... other ruins... best watch yourself. Nothin' collects that many bones peacefully.",
+      "tr": "Yeterince derine inince kendini Vaal harabeleriyle çevrili bulursan şaşırma. Bütün Eternal Empire onların harabeleri üzerine kurulmuştu. Hatta lanetli ölülerinden bazılarının koridorlarda dolaştığını bile görebilirsin. Ama başka... harabeler görürsen dikkat et. O kadar kemiği hiçbir şey huzur içinde toplamaz."
+    },
+    {
+      "id": "NikoProspero2",
+      "topic": "Niko Prospero 2",
+      "en": "Thought most of the old cults died with the Eternal Empire, but it sounds like you found a shrine to Prospero. He was supposedly in charge of all things that came out of the earth. Miners left him tributes. Guess they were hoping Prospero would protect them from a cave-in. Or an explosion. Or toxic gases.\r\n\r\nHave I mentioned how dangerous this job is?",
+      "tr": "Eski tarikatların çoğunun Eternal Empire'la birlikte öldüğünü sanırdım ama Prospero'ya ait bir türbe bulmuşsun. Güya topraktan çıkan her şeyden o sorumluymuş. Madenciler ona hediye bırakırdı. Herhalde göçükten korunmayı umuyorlardı. Ya da patlamadan. Ya da zehirli gazdan.\r\n\r\nBu işin ne kadar tehlikeli olduğunu söylemiş miydim?"
+    },
+    {
+      "id": "NikoFullGeneratorSecondRandom",
+      "topic": "Niko Full Generator Second Random",
+      "en": "Plenty of energy in this one, but the generator is at capacity. How about you visit the mine?",
+      "tr": "Bunda bir sürü enerji var ama jeneratör dolu. Madene uğrasan nasıl olur?"
+    },
+    {
+      "id": "NikoFullGeneratorSecond2",
+      "topic": "Niko Full Generator Second 2",
+      "en": "Plenty of energy in this one, but the generator is at capacity. How about you visit the mine?",
+      "tr": "Bunda bir sürü enerji var ama jeneratör dolu. Madene uğrasan nasıl olur?"
+    },
+    {
+      "id": "NikoMine3",
+      "topic": "Niko Mine 3",
+      "en": "I think they're back, exile. The voices. I can hear them talking to me down there. Just whispers, here and there. Whispers, and scratching. Like they're buried somewhere deep. Can't make out any words, but I can feel their emotions. They're not happy. Not happy at all.",
+      "tr": "Sanırım geri döndüler, sürgün. Sesler. Aşağıda benimle konuştuklarını duyabiliyorum. Sadece fısıltı, şurada burada. Fısıltı ve tırmalama. Sanki derinde bir yere gömülüler. Kelimeleri seçemiyorum ama duygularını hissediyorum. Mutlu değiller. Hiç mutlu değiller."
+    },
+    {
+      "id": "NikoClaimOreThirdRandom",
+      "topic": "Niko Claim Ore Third Random",
+      "en": "Heheheh... Good eye, exile...",
+      "tr": "Heheheh... İyi göz, sürgün..."
+    },
+    {
+      "id": "NikoClaimOreThird2",
+      "topic": "Niko Claim Ore Third 2",
+      "en": "Heheheh... Good eye, exile...",
+      "tr": "Heheheh... İyi göz, sürgün..."
+    },
+    {
+      "id": "NikoClaimOreThird3",
+      "topic": "Niko Claim Ore Third 3",
+      "en": "Heheheh... Good eye, exile...",
+      "tr": "Heheheh... İyi göz, sürgün..."
+    },
+    {
+      "id": "NikoClaimOreThird4",
+      "topic": "Niko Claim Ore Third 4",
+      "en": "Food for the machine, heheh!",
+      "tr": "Makineye yem, heheh!"
+    },
+    {
+      "id": "NikoClaimOreThird5",
+      "topic": "Niko Claim Ore Third 5",
+      "en": "Food for the machine, heheh!",
+      "tr": "Makineye yem, heheh!"
+    },
+    {
+      "id": "NikoClaimOreThird6",
+      "topic": "Niko Claim Ore Third 6",
+      "en": "Pretty little rocks, just for me...",
+      "tr": "Güzel küçük taşlar, hepsi bana..."
+    },
+    {
+      "id": "NikoClaimOreThird7",
+      "topic": "Niko Claim Ore Third 7",
+      "en": "Pretty little rocks, just for me...",
+      "tr": "Güzel küçük taşlar, hepsi bana..."
+    },
+    {
+      "id": "NikoClaimOreThird8",
+      "topic": "Niko Claim Ore Third 8",
+      "en": "Pretty little rocks, just for me...",
+      "tr": "Güzel küçük taşlar, hepsi bana..."
+    },
+    {
+      "id": "NikoDarkness3",
+      "topic": "Niko Darkness 3",
+      "en": "It's out there, exile. Watching us. It's all around us. Can you feel it? The darkness wants our flesh. Wants to devour us like all that came before. Something is fuelling it. Something... Or someone.",
+      "tr": "Dışarıda, sürgün. Bizi izliyor. Her yanımızı sarmış. Hissediyor musun? Karanlık etimizi istiyor. Bizden öncekilerin hepsi gibi bizi de yutmak istiyor. Bir şey onu besliyor. Bir şey... ya da biri."
+    },
+    {
+      "id": "NikoAboutSulphite3",
+      "topic": "Niko About Sulphite 3",
+      "en": "Love the stuff, really. The weight, the roughness... The way it makes my hands and brain tingle, like they're covered in hundreds of tiny little ants. Need more and more to keep the lights in the mine going, which is fine by me.",
+      "tr": "Bayılıyorum bu şeye, gerçekten. Ağırlığına, pürüzlülüğüne... Ellerimi ve beynimi karıncalandırma şekline, sanki yüzlerce minik karınca üstümde geziyormuş gibi. Madendeki ışıkları yanık tutmak için gitgide daha çoğu lazım, bana uyar."
+    },
+    {
+      "id": "NikoGenerator3",
+      "topic": "Niko Generator 3",
+      "en": "With the right materials, you can make some very nice things with my machine. Put a lot of work into making it do what it does.\r\n\r\nHonestly... Think someone's been tampering with it. Might be trying to steal my designs.\r\n\r\nOver my dead and rotting body, eh?",
+      "tr": "Doğru malzemelerle makinemle çok güzel şeyler yapabilirsin. Onu yaptığı işi yapar hâle getirmek için çok emek verdim.\r\n\r\nDoğrusu... galiba biri onunla oynuyor. Tasarımlarımı çalmaya çalışıyor olabilir.\r\n\r\nÖlü ve çürümüş bedenimin üstünden, ha?"
+    },
+    {
+      "id": "NikoBackground3",
+      "topic": "Niko Background 3",
+      "en": "Probably heard about all the weird experiments the Templar were doin' back in Oriath, eh? Probably seen some of the results around here. Need a lot of power to do something like that, I imagine... It just so happens I used to be the supplier of that power. Knew no one else who could handle Voltaxic Sulphite in Oriath. Made a lot of money selling the stuff to the Templar.\r\n\r\nWhen I started hearing things... people... I went to the Templar for help. Thought they'd do a favour for their favourite miner. Locked me up instead! Me! In a bloody mental asylum! Should've bought them off, but I dug out instead. Should've bought them off when they caught up to me and tried to ship me off to Wraeclast, but my head wasn't right. Still might not be.",
+      "tr": "Herhalde Tapınakçıların Oriath'ta yaptığı o tuhaf deneyleri duymuşsundur, ha? Belki sonuçlarından bazılarını burada da görmüşsündür. Böyle bir şey için çok güç lazım diye tahmin ediyorum... O gücü sağlayan ben oldum işte. Oriath'ta Voltaxic Sulphite'ı taşıyabilen başka kimseyi tanımazdım. Tapınakçılara satarak çok para kazandım.\r\n\r\nSesler duymaya başlayınca... insanlar... yardım için Tapınakçılara gittim. En sevdikleri madenciye bir iyilik yaparlar sandım. Onun yerine kapattılar! Beni! Lanet bir akıl hastanesine! Onlara rüşvet vermeliydim ama ben kazıp çıktım. Yetişip beni Wraeclast'a göndermeye çalıştıklarında da rüşvet vermeliydim, ama kafam yerinde değildi. Belki hâlâ değildir."
+    },
+    {
+      "id": "NikoCities3",
+      "topic": "Niko Cities 3",
+      "en": "You'll run across plenty of ruins down there. Eternal, Vaal, and... others. You'd know if you'd seen them. Bones everywhere. Walls of bones. Pillars. Piles and piles and piles. All different sizes. Child-sized bones. The Vaal were bloody and merciless, but they were better than what came before. Went no deeper once I saw that. Wish I'd not gone that deep in the first place.",
+      "tr": "Orada bol bol harabeye rastlayacaksın. Eternal, Vaal ve... başkaları. Görürsen anlarsın. Her yerde kemik. Kemikten duvarlar. Sütunlar. Yığınlar yığınlar yığınlar. Her boydan. Çocuk boyunda kemikler. Vaal'lar kanlı ve acımasızdı ama önceki gelenden iyiydiler. Bunu görünce daha derine inmedim. Keşke baştan o kadar derine inmeseydim."
+    },
+    {
+      "id": "NikoProspero3",
+      "topic": "Niko Prospero 3",
+      "en": "A dirty deal made deep in the dirt. That's what the gold piles down there mean. A bargain with the God of Wealth and the Underworld, Prospero. That it remains there is proof that Prospero is no more. Or... maybe the offering was recent. Hope you left it undisturbed. Wouldn't want to tempt a god's wrath, would you? Eh?",
+      "tr": "Yerin derinliklerinde yapılmış kirli bir anlaşma. Oradaki altın yığınları bunu anlatıyor. Zenginliğin ve Yeraltı Dünyası'nın Tanrısı Prospero'yla bir pazarlık. Orada durması Prospero'nun artık olmadığını gösterir. Ya da... belki adak yenidir. Umarım ellemeden bırakmışsındır. Bir tanrının gazabını çekmek istemezsin, değil mi? Ha?"
+    },
+    {
+      "id": "NikoFullGeneratorThirdRandom",
+      "topic": "Niko Full Generator Third Random",
+      "en": "No room for this right now with the generator as full as it is, but better I take it than someone else.",
+      "tr": "Jeneratör bu kadar doluyken buna yer yok ama başkası almasındansa ben alayım."
+    },
+    {
+      "id": "NikoFullGeneratorThird2",
+      "topic": "Niko Full Generator Third 2",
+      "en": "No room for this right now with the generator as full as it is, but better I take it than someone else.",
+      "tr": "Jeneratör bu kadar doluyken buna yer yok ama başkası almasındansa ben alayım."
+    },
+    {
+      "id": "NikoMine4",
+      "topic": "Niko Mine 4",
+      "en": "Layers on layers on layers. That's how we build. Sarn built over the ruins of the Vaal. The Vaal built over an abyss of bones. What's below the bones, exile? \r\n\r\nI can still hear them down there, rattling around, pawing at the rocks. They want out. Want what we have. Want to take our lives over. Want to take our minds over.",
+      "tr": "Katman katman katman. Böyle inşa ederiz. Sarn, Vaal'ların harabeleri üzerine kuruldu. Vaal'lar kemiklerden bir uçurumun üzerine kurulmuştu. Kemiklerin altında ne var, sürgün?\r\n\r\nHâlâ aşağıdan duyuyorum onları, tıkırdıyor, kayalara pençe atıyor. Çıkmak istiyorlar. Bizdeki şeyi istiyorlar. Hayatımızı ele geçirmek istiyorlar. Aklımızı ele geçirmek istiyorlar."
+    },
+    {
+      "id": "NikoClaimOreFourthRandom",
+      "topic": "Niko Claim Ore Fourth Random",
+      "en": "Come, come, pretty little rocks.",
+      "tr": "Gel, gel güzel küçük taşlar."
+    },
+    {
+      "id": "NikoClaimOreFourth2",
+      "topic": "Niko Claim Ore Fourth 2",
+      "en": "Come, come, pretty little rocks.",
+      "tr": "Gel, gel güzel küçük taşlar."
+    },
+    {
+      "id": "NikoClaimOreFourth3",
+      "topic": "Niko Claim Ore Fourth 3",
+      "en": "Gotta grab 'em before someone else does, eh?",
+      "tr": "Başkası almadan önce kapmalı, ha?"
+    },
+    {
+      "id": "NikoClaimOreFourth4",
+      "topic": "Niko Claim Ore Fourth 4",
+      "en": "Gotta grab 'em before someone else does, eh?",
+      "tr": "Başkası almadan önce kapmalı, ha?"
+    },
+    {
+      "id": "NikoClaimOreFourth5",
+      "topic": "Niko Claim Ore Fourth 5",
+      "en": "Heheheheheheheheh...",
+      "tr": "Heheheheheheheheh..."
+    },
+    {
+      "id": "NikoClaimOreFourth6",
+      "topic": "Niko Claim Ore Fourth 6",
+      "en": "Heheheheheheheheh...",
+      "tr": "Heheheheheheheheh..."
+    },
+    {
+      "id": "NikoClaimOreFourth7",
+      "topic": "Niko Claim Ore Fourth 7",
+      "en": "Heheheheheheheheh...",
+      "tr": "Heheheheheheheheh..."
+    },
+    {
+      "id": "NikoDarkness4",
+      "topic": "Niko Darkness 4",
+      "en": "Can you hear them, exile? They're locked away down there. The darkness has them imprisoned... Bait, trying to coax us out of the light. But we're not so dumb, are we, exile? No no no... We'll not be lured into the darkness so easily.",
+      "tr": "Duyuyor musun onları, sürgün? Orada kilitliler. Karanlık hapsetmiş onları... Yem, bizi ışıktan çıkarmak için. Ama biz o kadar aptal değiliz, değil mi sürgün? Yok yok yok... Bizi karanlığa öyle kolay çekemezler."
+    },
+    {
+      "id": "NikoAboutSulphite4",
+      "topic": "Niko About Sulphite 4",
+      "en": "Been a long time since I was around this much sulphite. Forgot how it made me feel. Strong! But... Forgot how many others want it. How loud they are. They're after it. Might try to kill me to get it. Tear me apart, squeeze the dust from my skin. Might try to do the same to you, exile.",
+      "tr": "Bu kadar sulphite'ın yanında bulunmayalı çok oldu. Beni nasıl hissettirdiğini unutmuşum. Güçlü! Ama... Kaç kişinin onu istediğini unutmuşum. Ne kadar gürültülüler. Onun peşindeler. Almak için beni öldürmeye çalışabilirler. Beni parçalara ayırıp derimden tozunu sıkabilirler. Aynısını sana da yapmaya çalışabilirler, sürgün."
+    },
+    {
+      "id": "NikoGenerator4",
+      "topic": "Niko Generator 4",
+      "en": "Tell me, what do you think is worth more: this machine, or the power and light it can create? Suppose you know the answer already. Wouldn't be stupid enough to try and take it from me, would they? \r\n\r\nCouldn't use it even if they did. Needs azurite ores, and they're deep in the darkness. Even they'd not be stupid enough to wander in there... Ha! Love to see them try.",
+      "tr": "Söylesene, sence hangisi daha değerli: bu makine mi, yoksa yaratabildiği güç ve ışık mı? Cevabı biliyorsundur herhalde. Onu benden almaya kalkacak kadar aptal olmazlar, değil mi?\r\n\r\nAlsalar da kullanamazlar. Azurite cevheri lazım, o da karanlığın derinliklerinde. Onlar bile oraya dalacak kadar aptal olmaz... Ha! Denemelerini görmek isterdim."
+    },
+    {
+      "id": "NikoBackground4",
+      "topic": "Niko Background 4",
+      "en": "Made myself very rich selling Voltaxic Sulphite to the Templar. Didn't know what they were doing with it, but it wasn't hard to guess. Was a couple years ago that I started hearing... them. The voices. Talking to me. Telling me things about the people around me. Things I shouldn't know. Secrets. Wonderful, violent secrets.\r\n\r\nWent to the Templar and told 'em what I knew. What I was getting told. Who was telling it. Templar didn't bloody believe me. Locked me up in a... in a prison! But my little messenger told me how to escape. Told me to dig. Dig, dig, dig. Dug my way to freedom. Templar didn't like that, no no. Sent an army after me. Tossed me on a slaver's ship and sent me to Wraeclast to rot. But I'm not rotting, am I, exile? I'm healthier than I've ever been, heheheh.",
+      "tr": "Tapınakçılara Voltaxic Sulphite satarak kendimi çok zengin ettim. Onunla ne yaptıklarını bilmiyordum ama tahmin etmek zor değildi. Birkaç yıl önceydi, onları... duymaya başladım. Sesleri. Benimle konuşuyorlardı. Çevremdeki insanlar hakkında şeyler söylüyorlardı. Bilmemem gereken şeyler. Sırlar. Harika, şiddet dolu sırlar.\r\n\r\nTapınakçılara gidip bildiklerimi anlattım. Bana ne söylendiğini. Kimin söylediğini. Tapınakçılar lanet olası inanmadı. Beni bir... hapishaneye tıktılar! Ama küçük ulağım nasıl kaçacağımı söyledi. Kaz dedi. Kaz, kaz, kaz. Özgürlüğe kadar kazdım. Tapınakçılar bundan hoşlanmadı, yok yok. Peşime ordu saldılar. Beni bir köle gemisine atıp Wraeclast'a çürümeye gönderdiler. Ama ben çürümüyorum, değil mi sürgün? Hiç olmadığım kadar sağlıklıyım, heheheh."
+    },
+    {
+      "id": "NikoCities4",
+      "topic": "Niko Cities 4",
+      "en": "Can you hear 'em walking around down there? The Vaal, holed up in their ruins, still scrabbling at the walls and floors. Empire's been dead for thousands of years, but they ain't. Not dead enough for me, anyway. They're below us, but what's below them? I know... Can you hear them rattling their bones, exile? Beckoning us deeper and deeper, into their pit of bones? What's below the bones, exile? What's below the bones?",
+      "tr": "Aşağıda dolaştıklarını duyuyor musun? Vaal'lar, harabelerine kapanmış, hâlâ duvarları ve zeminleri tırmalıyor. İmparatorluk binlerce yıl önce öldü ama onlar ölmedi. Bana göre yeterince ölü değil. Bizim altımızdalar ama onların altında ne var? Biliyorum... Kemiklerini tıkırdattıklarını duyuyor musun sürgün? Bizi daha da derine, kemik çukurlarına çağırıyorlar? Kemiklerin altında ne var, sürgün? Kemiklerin altında ne var?"
+    },
+    {
+      "id": "NikoProspero4",
+      "topic": "Niko Prospero 4",
+      "en": "Tried to make a trade with Prospero, they did. That's why you saw gold down there. Someone wanted to avoid a dark fate. Gave away all their wealth. But it's still there, so... the God of Wealth must be full-up. Or the god never existed. Bunch of myths and stories to scare children and sap money from the mad and stupid. I'm not stupid though, am I? No... Not stupid.",
+      "tr": "Prospero'yla bir takas yapmaya kalkmışlar. Aşağıda altını bu yüzden gördün. Biri karanlık bir kaderden kaçmak istedi. Bütün servetini verdi. Ama hâlâ orada, demek ki... Zenginlik Tanrısı doymuş. Ya da tanrı hiç yoktu. Çocukları korkutmak, deliden ve aptaldan para sızdırmak için bir yığın mit ve masal. Ben aptal değilim ama, değil mi? Hayır... Aptal değilim."
+    },
+    {
+      "id": "NikoFullGeneratorFourthRandom",
+      "topic": "Niko Full Generator Fourth Random",
+      "en": "Trying to overload the generator, are ya? Thing's full-up. Full to the tippy top! How about you use some of this sulphite we've collected.",
+      "tr": "Jeneratörü aşırı yüklemeye mi çalışıyorsun? Dolu o. Tepeye kadar dolu! Topladığımız sulphite'tan biraz kullansana."
+    },
+    {
+      "id": "NikoFullGeneratorFourth2",
+      "topic": "Niko Full Generator Fourth 2",
+      "en": "Trying to overload the generator, are ya? Thing's full-up. Full to the tippy top! How about you use some of this sulphite we've collected.",
+      "tr": "Jeneratörü aşırı yüklemeye mi çalışıyorsun? Dolu o. Tepeye kadar dolu! Topladığımız sulphite'tan biraz kullansana."
+    },
+    {
+      "id": "NikoMine5",
+      "topic": "Niko Mine 5",
+      "en": "Got to keep digging, exile. Got to keep digging! Need to let them out. Need to stop the chatter. They're too loud, exile. And they're all angry. Shouting at us. Can't understand a word. Probably get more done if they would be quiet for just one moment.\r\n\r\nHow do you stand the noise, exile? Can't even think with the bloody racket they're making. Wish someone would make 'em... disappear.",
+      "tr": "Kazmaya devam etmeliyiz, sürgün. Kazmaya devam! Onları çıkarmalıyız. Gürültüyü kesmeliyiz. Çok yüksek sesliler, sürgün. Hepsi de kızgın. Bize bağırıyorlar. Tek kelime anlamıyorum. Bir an sussalar belki daha çok iş çıkarırız.\r\n\r\nBu gürültüye nasıl katlanıyorsun, sürgün? Çıkardıkları lanet gürültüden düşünemiyorum bile. Keşke biri onları... yok etse."
+    },
+    {
+      "id": "NikoClaimOreFifthRandom",
+      "topic": "Niko Claim Ore Fifth Random",
+      "en": "We need more of this, exile. A lot more.",
+      "tr": "Bundan daha çok lazım, sürgün. Çok daha çok."
+    },
+    {
+      "id": "NikoClaimOreFifth2",
+      "topic": "Niko Claim Ore Fifth 2",
+      "en": "We need more of this, exile. A lot more.",
+      "tr": "Bundan daha çok lazım, sürgün. Çok daha çok."
+    },
+    {
+      "id": "NikoClaimOreFifth3",
+      "topic": "Niko Claim Ore Fifth 3",
+      "en": "More, exile. Go find more.",
+      "tr": "Daha çok, sürgün. Git daha çok bul."
+    },
+    {
+      "id": "NikoClaimOreFifth4",
+      "topic": "Niko Claim Ore Fifth 4",
+      "en": "More, exile. Go find more.",
+      "tr": "Daha çok, sürgün. Git daha çok bul."
+    },
+    {
+      "id": "NikoClaimOreFifth5",
+      "topic": "Niko Claim Ore Fifth 5",
+      "en": "Quickly, Niko, quickly... they're waiting!",
+      "tr": "Çabuk, Niko, çabuk... bekliyorlar!"
+    },
+    {
+      "id": "NikoClaimOreFifth6",
+      "topic": "Niko Claim Ore Fifth 6",
+      "en": "Quickly, Niko, quickly... they're waiting!",
+      "tr": "Çabuk, Niko, çabuk... bekliyorlar!"
+    },
+    {
+      "id": "NikoClaimOreFifth7",
+      "topic": "Niko Claim Ore Fifth 7",
+      "en": "Good good good good.",
+      "tr": "İyi iyi iyi iyi."
+    },
+    {
+      "id": "NikoClaimOreFifth8",
+      "topic": "Niko Claim Ore Fifth 8",
+      "en": "Good good good good.",
+      "tr": "İyi iyi iyi iyi."
+    },
+    {
+      "id": "NikoDarkness5",
+      "topic": "Niko Darkness 5",
+      "en": "They're calling us... They're calling us again, exile. And we have to answer. Need to get to them. Free them. They need us, exile. You need to hurry. The darkness is crowding around us, exile. It's so hungry. It licks at our minds, tasting our fear. Lick lick lick! Only a taste though, exile. Only a taste for now.",
+      "tr": "Bizi çağırıyorlar... Yine çağırıyorlar, sürgün. Ve cevap vermeliyiz. Onlara ulaşmalıyız. Kurtarmalıyız. Bize ihtiyaçları var, sürgün. Acele etmelisin. Karanlık etrafımızı sarıyor, sürgün. Çok aç. Aklımızı yalıyor, korkumuzun tadına bakıyor. Yala yala yala! Ama sadece bir tadım, sürgün. Şimdilik sadece bir tadım."
+    },
+    {
+      "id": "NikoAboutSulphite5",
+      "topic": "Niko About Sulphite 5",
+      "en": "They're definitely after it, exile. Want our pretty little rocks. Circling us like a pack of wolves. Like the darkness deep down in the mine. They want to swallow us both up and take our rocks. But we will have the last laugh. \"HA!\" We'll say. HA! HA! \r\n\r\nThe sulphite's ours. Pumping light into the darkness with our pretty little rocks. Carrying us deeper and deeper into the unknown and unknowable. \r\n\r\nCloser and closer... to them.",
+      "tr": "Kesinlikle onun peşindeler, sürgün. Güzel küçük taşlarımızı istiyorlar. Kurt sürüsü gibi dönüyorlar etrafımızda. Madenin derinlerindeki karanlık gibi. İkimizi de yutup taşlarımızı almak istiyorlar. Ama son gülen biz olacağız. \"HA!\" diyeceğiz. HA! HA!\r\n\r\nSulphite bizim. Güzel küçük taşlarımızla karanlığa ışık pompalıyoruz. Bizi bilinmeyenin ve bilinemeyenin daha da derinlerine taşıyor.\r\n\r\nOnlara... gitgide yaklaşıyoruz."
+    },
+    {
+      "id": "NikoGenerator5",
+      "topic": "Niko Generator 5",
+      "en": "Machine's worth more than my life. Or yours, should it come to that, exile. No man or woman alive today could replicate it. They'll try, though. Oh, they'll try. They'll crack her open like an egg. Let her goo run across the ground and back into the mines. Back into the darkness. Gobbled up. \r\n\r\nWon't let that happen. Would kill anyone who tries to take her in a heartbeat. Even you, exile. Even you.",
+      "tr": "Makine hayatımdan daha kıymetli. Gerekirse seninkinden de, sürgün. Bugün yaşayan hiçbir erkek ya da kadın onu kopyalayamaz. Yine de deneyecekler. Oh, deneyecekler. Yumurta gibi kıracaklar onu. Sıvısı yere akıp madene geri dönecek. Karanlığa geri. Yutulacak.\r\n\r\nBuna izin vermem. Onu almaya çalışan herkesi göz açıp kapayıncaya kadar öldürürüm. Sen bile, sürgün. Sen bile."
+    },
+    {
+      "id": "NikoBackground5",
+      "topic": "Niko Background 5",
+      "en": "Heheheh, they thought they could put ol' Niko to rest. Thought I'd die out here. Thought I'd keep the Templar's dirty little secret to myself! But I'm still breathin'. Still digging their beautiful rocks out of the ground, just like I was back in Oriath. But they ain't getting a single. Bloody. One. \r\n\r\nThey thought they'd lock me away from the angry voices in that dark room, but I got out. Ran through the square in my bloody prison garb. Hands bleeding everywhere. Must've tracked my blood to find me. Couldn't kill me though, could they. Had to send me to the cursed continent to die. Think they're still trying to get me, exile? Sending their ugly little spies my way?\r\n\r\nMaybe we'll feed them to the darkness.",
+      "tr": "Heheheh, eski Niko'yu gömdüklerini sandılar. Burada öleceğimi sandılar. Tapınakçıların kirli küçük sırrını kendime saklayacağımı sandılar! Ama hâlâ nefes alıyorum. Oriath'tayken olduğu gibi onların güzel taşlarını hâlâ topraktan çıkarıyorum. Ama tek. Bir. Tanesini. Bile alamazlar.\r\n\r\nO karanlık odada beni öfkeli seslerden uzak tutacaklarını sandılar ama çıktım. Lanet hapishane kıyafetimle meydandan koştum. Her yerde kanayan ellerim. Beni bulmak için kanımı izlemiş olmalılar. Öldürememişlerdi tabii. Beni ölmem için lanetli kıtaya göndermek zorunda kaldılar. Sence hâlâ beni yakalamaya çalışıyorlar mı, sürgün? Çirkin küçük casuslarını bana mı gönderiyorlar?\r\n\r\nBelki onları karanlığa yem ederiz."
+    },
+    {
+      "id": "NikoCities5",
+      "topic": "Niko Cities 5",
+      "en": "Eternal relics on Vaal ruins. Vaal ruins on a living graveyard. Down and down and down. Layers and layers. Years and years. Never stopped building up so we never stop digging down, eh? Only a matter of time until we're buried too, exile. What secrets will be buried with us? What secrets remain to be dug up? heeheehee... I know a secret, exile. Do you?",
+      "tr": "Vaal harabeleri üzerinde Eternal kalıntıları. Yaşayan bir mezarlığın üzerinde Vaal harabeleri. Aşağı, aşağı, aşağı. Katman katman. Yıl yıl. Hiç yukarı inşa etmeyi bırakmadık, o yüzden aşağı kazmayı da bırakmıyoruz, ha? Bizi de gömmelerine ramak kaldı, sürgün. Bizimle hangi sırlar gömülecek? Hangi sırlar kazılmayı bekliyor? hehehe... Bir sır biliyorum, sürgün. Sen biliyor musun?"
+    },
+    {
+      "id": "NikoProspero5",
+      "topic": "Niko Prospero 5",
+      "en": "What good is gold to the dead? Can't spend if you can't move or breath. Can't line the pockets of your betters, can you? Prospero, God of the Shining Rocks! He'll keep you alive down there... for a price. That's what they say, anyway. That's what they keep saying. Keep telling me to give more. Give away my beauties. But what do I get for it? Can't prove I didn't die already, can they? Can't prove we're not all already dead! Until I'm dead, the rocks are mine. \r\n\r\nProspero can come and get them if he wants them so badly... Heheheheheh... Wonder what the blood of a god tastes like.",
+      "tr": "Ölüye altın neye yarar? Kıpırdayamayan, nefes alamayan harcayamaz. Üstlerinin ceplerini dolduramaz, değil mi? Prospero, Parlak Taşların Tanrısı! Seni orada tutar canlı... bir bedel karşılığı. Öyle diyorlar yani. Hep böyle söyleyip duruyorlar. Daha çok ver diyorlar. Güzelliklerimi ver. Ama karşılığında ne alıyorum? Zaten ölmediğimi kanıtlayamazlar, değil mi? Hepimizin zaten ölü olmadığını kanıtlayamazlar! Ben ölene kadar taşlar benim.\r\n\r\nProspero bu kadar istiyorsa gelsin alsın... Heheheheheh... Bir tanrının kanı nasıl tadar acaba."
+    },
+    {
+      "id": "NikoFullGeneratorFifthRandom",
+      "topic": "Niko Full Generator Fifth Random",
+      "en": "Lovely sulphite, all for me. Brimming with sulphite already, the generator is. Couldn't fit more if I wanted to! Come and see, exile! Come and see!",
+      "tr": "Güzel sulphite, hepsi bana. Jeneratör zaten sulphiteyle ağzına kadar dolu. İstesem de daha fazla sığmaz! Gel de gör, sürgün! Gel de gör!"
+    },
+    {
+      "id": "NikoFullGeneratorFifth2",
+      "topic": "Niko Full Generator Fifth 2",
+      "en": "Lovely sulphite, all for me. Brimming with sulphite already, the generator is. Couldn't fit more if I wanted to! Come and see, exile! Come and see!",
+      "tr": "Güzel sulphite, hepsi bana. Jeneratör zaten sulphiteyle ağzına kadar dolu. İstesem de daha fazla sığmaz! Gel de gör, sürgün! Gel de gör!"
+    },
+    {
+      "id": "NikoLightRadiusLow1",
+      "topic": "Niko Light Radius Low 1",
+      "en": "Deeper you go, the more claustrophobic it feels. Like the darkness is closing in. Might be, exile. Might be trying to strangle ya. Might be time we try to squeeze a little more juice out of those lights. If you've got any Azurite spare, could be worth upgrading the lights at the generator.",
+      "tr": "Derine indikçe daha boğucu geliyor. Sanki karanlık kapanıyor. Olabilir, sürgün. Seni boğmaya çalışıyor olabilir. Bu lambalardan biraz daha fazla ışık sıkma zamanı olabilir. Fazladan Azurite'in varsa ışıkları jeneratörden yükseltmek iyi olabilir."
+    },
+    {
+      "id": "NikoDarknessResistLow1",
+      "topic": "Niko Darkness Resist Low 1",
+      "en": "The depths you're exploring are dangerous, exile. Not talking about the bloody monsters - if you stray into the darkness in your state, you'll be torn to shreds. Reckon you should use a little Azurite to insulate yourself from the darkness. Won't completely protect you, but... well, you won't die quite so fast. Generator ought to be able to take care of it for you, if you have the ore. Well... Go on.",
+      "tr": "Keşfettiğin derinlikler tehlikeli, sürgün. Lanet canavarlardan söz etmiyorum, o halde karanlığa dalarsan parçalanırsın. Bence karanlıktan yalıtmak için biraz Azurite kullanmalısın. Seni tamamen korumaz ama... yani bu kadar çabuk ölmezsin. Cevherin varsa jeneratör bunu senin için halledebilir. Hadi... git."
+    },
+    {
+      "id": "NikoGetMoreAzurite",
+      "topic": "Niko Get More Azurite",
+      "en": "Beauty. Look at it sparkle. Glows like blue embers in the dark. My machine here can turn these rocks into something a little more useful, but you'll need more than you've currently got. Come back once you've found more Azurite, eh?",
+      "tr": "Güzellik. Parıltısına bak. Karanlıkta mavi kor gibi parlıyor. Buradaki makinem bu taşları biraz daha işe yarar bir şeye çevirebilir ama şu an elindekinden fazlası lazım. Daha çok Azurite bulunca gel, ha?"
+    },
+    {
+      "id": "NikoErrorRandom",
+      "topic": "Niko Error Random",
+      "en": "Eh? Oh. I'm busy right now.",
+      "tr": "Hı? Ah. Şu an meşgulüm."
+    },
+    {
+      "id": "NikoError2",
+      "topic": "Niko Error 2",
+      "en": "Eh? Oh. I'm busy right now.",
+      "tr": "Hı? Ah. Şu an meşgulüm."
+    },
+    {
+      "id": "NikoError3",
+      "topic": "Niko Error 3",
+      "en": "Eh? Oh. I'm busy right now.",
+      "tr": "Hı? Ah. Şu an meşgulüm."
+    },
+    {
+      "id": "NikoLightRadiusLow2",
+      "topic": "Niko Light Radius Low 2",
+      "en": "Thought I was imagining things the first time I saw it. The darkness... squeezing in. Wish I was just imagining it, but... The deeper you go, the harder it squeezes. You oughta put some of your azurite towards making our lights a bit brighter at the generator.",
+      "tr": "İlk gördüğümde hayal gördüğümü sandım. Karanlık... sıkışıyor. Keşke hayal olsaydı ama... Derine indikçe daha sıkı sıkıyor. Azurite'inin bir kısmını jeneratörde ışıklarımızı biraz daha parlatmak için kullansan iyi edersin."
+    },
+    {
+      "id": "NikoDarknessResistLow2",
+      "topic": "Niko Darkness Resist Low 2",
+      "en": "Wasn't long ago I went too deep into the mine too quickly. Chasing glittering riches, I was. Lost track of me light. Strayed into the dark. Felt as if my skin was being eaten from the inside of my body. I was lucky to make it back. The deeper you go, the quicker the darkness will kill you. You need to insulate yourself at the generator. No amount of Azurite's worth your life.",
+      "tr": "Çok olmadı, madenin fazla derinine çok çabuk indim. Parıldayan zenginliklerin peşindeydim. Işığımı gözden kaçırdım. Karanlığa saptım. Derimin vücudumun içinden yeniliyormuş gibi hissettim. Geri dönebildiğim için şanslıydım. Derine indikçe karanlık seni daha çabuk öldürür. Jeneratörde kendini yalıtmalısın. Hiçbir miktar Azurite canına değmez."
+    },
+    {
+      "id": "NikoLightRadiusLow3",
+      "topic": "Niko Light Radius Low 3",
+      "en": "You've seen it. I know you have. The darkness deep down there... it's growing stronger. Squeezing the light. Can't survive without the light though, can ya? Need to give it a kick up the arse. Use some of the azurite you've collected to make the lights shine brighter, else you'll have no room to bloody move.",
+      "tr": "Gördün. Biliyorum gördün. Aşağıdaki karanlık... güçleniyor. Işığı sıkıştırıyor. Işıksız yaşayamazsın, değil mi? Ona bir tekme atmalı. Topladığın azurite'in bir kısmını ışıkları daha parlak yapmak için kullan yoksa kımıldayacak yerin kalmaz."
+    },
+    {
+      "id": "NikoDarknessResistLow3",
+      "topic": "Niko Darkness Resist Low 3",
+      "en": "It's angry now, exile. The darkness is angry. Angry that you are walking among it, alive. It wants you dead, and the deeper you go, the stronger it gets. Don't let it get you. Use some azurite at the generator to insulate yourself from it. Didn't hire you just to feed you to the bloody darkness.",
+      "tr": "Öfkeli artık, sürgün. Karanlık öfkeli. Onun içinde canlı yürüdüğün için öfkeli. Seni ölü istiyor, derine indikçe de güçleniyor. Seni yakalamasına izin verme. Jeneratörde biraz azurite kullanıp kendini ondan yalıt. Seni lanet karanlığa yem etmek için tutmadım."
+    },
+    {
+      "id": "NikoLightRadiusLow4",
+      "topic": "Niko Light Radius Low 4",
+      "en": "You've done it now, exile. You've really done it now. Look how the darkness crowds around the light, waiting to pounce on you. The deeper you go, the stronger it gets. Pushes in towards the light. Only one way to fight back, exile. More light. Brighter light! Upgrade it at the generator with your ore. See how the darkness feels about that, eh? Heheheheh.",
+      "tr": "Şimdi yaptın, sürgün. Gerçekten yaptın. Karanlığın ışığın çevresinde nasıl kümelendiğine bak, üstüne atlamak için bekliyor. Derine indikçe güçleniyor. Işığa doğru itiyor. Karşı koymanın tek yolu var, sürgün. Daha çok ışık. Daha parlak ışık! Cevherinle jeneratörde yükselt. Karanlık buna ne diyecek bakalım, ha? Heheheheh."
+    },
+    {
+      "id": "NikoDarknessResistLow4",
+      "topic": "Niko Darkness Resist Low 4",
+      "en": "Look at yourself. Think you're ready to face whatever lies deeper in those mines, do ya? Think the equipment you're wearing will keep you alive? Ha! The darkness will eat right through that. It's strong, exile. Stronger than you. Only thing that might keep you standing is using some azurite to insulate yourself. I'd do that if I were you. Generator can take care of it for ya. Or if you'd rather, you can just submit to the darkness like all the others, heheheheh.",
+      "tr": "Şuna bak. Madenlerin derinliklerinde ne varsa onunla yüzleşmeye hazırım sanıyorsun, ha? Giydiğin teçhizatın seni hayatta tutacağını mı sanıyorsun? Ha! Karanlık onu delip geçer. Güçlü, sürgün. Senden güçlü. Ayakta kalmanı sağlayabilecek tek şey kendini biraz azurite ile yalıtmak. Senin yerinde olsam yapardım. Jeneratör senin için halledebilir. İstersen diğer herkes gibi karanlığa teslim de olabilirsin, heheheheh."
+    },
+    {
+      "id": "NikoLightRadiusLow5",
+      "topic": "Niko Light Radius Low 5",
+      "en": "The darkness is coming for you, exile. The deeper you go, the stronger it pushes in towards the light. Can't stop it, either. Can only slow it down by making the lights shine brighter. Brighter and brighter they shine with the generator's help. Will it be enough? No way of knowing!",
+      "tr": "Karanlık sana geliyor, sürgün. Derine indikçe ışığa doğru daha sert itiyor. Durduramazsın da. Sadece ışıkları daha parlak yaparak yavaşlatabilirsin. Jeneratörün yardımıyla daha parlak, daha parlak parlıyorlar. Yeter mi? Bilmenin yolu yok!"
+    },
+    {
+      "id": "NikoDarknessResistLow5",
+      "topic": "Niko Darkness Resist Low 5",
+      "en": "Felt the sting of the hungering gloom yet? All in due time. It's hungrier than it has ever been, the darkness. Hungrier than it's ever been, and there's nothing that will sate it. You can only try to make yourself taste rotten to it. Use some of your ore at the generator, and maybe, just maybe, you'll live a little longer. Heheheh.",
+      "tr": "Aç karanlığın acısını hissettin mi daha? Zamanı gelince. Hiç olmadığı kadar aç karanlık. Hiç olmadığı kadar aç ve onu doyuracak bir şey yok. Tek yapabileceğin ona çürük tadı vermeyi denemek. Cevherinin bir kısmını jeneratörde kullan, belki, sadece belki biraz daha uzun yaşarsın. Heheheh."
+    },
+    {
+      "id": "NikoMysteriousMan",
+      "topic": "Niko Mysterious Man",
+      "en": "You... didn't happen to see him did you? Masked man, reeking of blood and beasts. Walked right up to me. Told me the end was coming, like I didn't already know. Laughed right in his face. Called me stupid, so I left to get some dynamite... show him just how stupid I am. Only left for a moment but he was gone by the time I got back.\r\n\r\nHe comes back, I'll be here. Ready for him. Boom! Hahahaha.",
+      "tr": "Sen... onu görmedin, değil mi? Maskeli adam, kan ve canavar kokan. Dosdoğru bana yürüdü. Sonun geldiğini söyledi, sanki bilmiyormuşum gibi. Yüzüne karşı güldüm. Aptal dedi, ben de dinamit almaya gittim... ne kadar aptal olduğumu göstermek için. Bir anlığına gittim ama döndüğümde gitmişti.\r\n\r\nDönerse buradayım. Hazır bekliyorum. Güm! Hahahaha."
+    },
+    {
+      "id": "NikoDismissedFromHideout",
+      "topic": "Niko Dismissed From Hideout",
+      "en": "See you later!",
+      "tr": "Sonra görüşürüz!"
+    },
+    {
+      "id": "NikoOnBreachOnslaught_SanityLevel4",
+      "topic": "Niko On Breach Onslaught_Sanity Level 4",
+      "en": "Not too long ago, I came upon the telltale purple light that usually precedes a bit of demonic terror. Ol' Niko knew what to do, right? Just hide and wait it out. Thing is, it didn't fade like usual. The glow remained, and the demons crept about freely, more and more of them as the minutes wore on. Thought I was a goner for sure. Thankfully, I had some sulphite with me. Burned so brightly that a few of the fiends began to recoil, then catalysed an explosion. I was coated in soot and demon-giblets, running for my life. Wouldn't go back there, not even if you paid me. Voltaxic sulphite has saved my life many times over. There's a reason I hold the stuff in such high regard, heh.",
+      "tr": "Çok olmadı, genelde şeytani dehşetin habercisi olan o mor ışığı gördüm. Eski Niko ne yapacağını biliyordu, değil mi? Saklan, bekle geçsin. Mesele şu ki, her zamanki gibi sönmedi. Parıltı kaldı, şeytanlar serbestçe dolaştı, dakikalar geçtikçe daha çoğu çıktı. Kesin öldüm sandım. Neyse ki yanımda biraz sulphite vardı. O kadar parlak yandı ki iblislerin bir kısmı geri çekildi, sonra patlamayı tetikledi. Kurum ve şeytan sakatatıyla kaplı, canımı kurtarmak için koşuyordum. Bana para verseler bile oraya geri dönmem. Voltaxic sulphite hayatımı defalarca kurtardı. Onu bu kadar yüce tutmamın sebebi var, he."
+    },
+    {
+      "id": "NikoOnBreachOnslaught_SanityLevel5",
+      "topic": "Niko On Breach Onslaught_Sanity Level 5",
+      "en": "They're getting through, exile. The demons! I saw them... when one hole rips into another, the whole tears apart... whole holes... holes within holes... but you know, they've been trying to get out for so very long. I had to see, had to know. The deeper I crept, the more it became their domain... Their domain!",
+      "tr": "Geçiyorlar, sürgün. İblisler! Gördüm onları... bir delik bir başkasına yırtılınca bütün parçalanıyor... bütün delikler... deliklerin içinde delikler... ama bilirsin, çok uzun zamandır çıkmaya çalışıyorlar. Görmeliydim, bilmeliydim. Daha derine sürünüp girdikçe orası onların alanı oldu... Onların alanı!"
+    },
+    {
+      "id": "NikoOnBreachMiniHands_SanityLevel4",
+      "topic": "Niko On Breach Mini Hands_Sanity Level 4",
+      "en": "At the behest of Kirac and his brigade, I found myself deep within the Atlas. I was minding my own business, as I usually do. And then I saw not one, but two... hands. Horrific, inhuman hands... At first, I thought it might be a mirage, but before I knew it, I was surrounded, and damn near gutted by one of them – which snapped me out of my reverie good and proper, heh. Then I realised there were hands popping up all over the place... and a deluge of demons coming for me. I had no choice but to run.",
+      "tr": "Kirac ve ekibinin isteği üzerine kendimi Atlas'ın derinliklerinde buldum. Her zamanki gibi kendi işimle uğraşıyordum. Sonra bir değil, iki... el gördüm. Korkunç, insan olmayan eller... Önce serap sandım ama ne olduğunu anlamadan sarıldım, birinin neredeyse bağırsaklarımı deşmesiyle de öyle iyi bir şekilde hayalimden çıktım, he. Sonra her yerde ellerin belirdiğini fark ettim... ve üstüme akın eden bir iblis seli. Kaçmaktan başka çarem yoktu."
+    },
+    {
+      "id": "NikoOnBreachMiniHands_SanityLevel5",
+      "topic": "Niko On Breach Mini Hands_Sanity Level 5",
+      "en": "They're forcing their way in, exile. Demons pressing their faces against the skin of the world. They almost got me. Don't you see? They were pulled back... snapped back as their claws sliced the air and nicked my clothes. They're all around us! Countless hands, emerging from nowhere, more and more of them every moment!",
+      "tr": "Zorla giriyorlar, sürgün. İblisler yüzlerini dünyanın derisine bastırıyor. Neredeyse beni yakaladılar. Görmüyor musun? Geri çekildiler... pençeleri havayı kesip giysilerimi sıyırırken geri sıçradılar. Her yerimizdeler! Hiçbir yerden çıkan sayısız el, her an daha çoğu!"
+    },
+    {
+      "id": "NikoOnTormentedSpirits_SanityLevel4",
+      "topic": "Niko On Tormented Spirits_Sanity Level 4",
+      "en": "I don't often go into the Atlas, but when I do, I'm there for one thing: sulphite. Mind you, it's not the most pleasant place to be, heh, especially not when the monsters are behaving... shall we say, erratically? They seemed to be possessed by unseen forces, and were spouting all kinds of gibberish. It was very... unnerving.",
+      "tr": "Atlas'a pek girmem ama girdiğimde tek bir şey için girerim: sulphite. Gerçi orası en hoş yer değil, he, hele canavarlar... diyelim ki, düzensiz davranırken. Görünmez güçlerin ele geçirdiği gibiydiler ve her türden saçmalık sayıklıyorlardı. Çok... tedirgin ediciydi."
+    },
+    {
+      "id": "NikoOnTormentedSpirits_SanityLevel5",
+      "topic": "Niko On Tormented Spirits_Sanity Level 5",
+      "en": "There are many voices. Sometimes, they speak to the monsters... from inside. I saw a mania about them, a spectral light in the eyes, and I knew they were not normal. Tormented souls, screaming in the dark, heh... more and more of them, controlling the leaders, controlling those in charge... pulling the strings...",
+      "tr": "Çok ses var. Bazen canavarlarla konuşuyorlar... içeriden. Üzerlerinde bir çılgınlık gördüm, gözlerinde hayalet gibi bir ışık, normal olmadıklarını anladım. Karanlıkta çığlık atan eziyet çeken ruhlar, he... gitgide daha çok, liderleri kontrol ediyor, yönetenleri kontrol ediyor... ipleri çekiyor..."
+    },
+    {
+      "id": "NikoOnBeyondMonsters_SanityLevel4",
+      "topic": "Niko On Beyond Monsters_Sanity Level 4",
+      "en": "While traversing the far reaches of the Atlas, I came upon vast chasms that shone with a ruddy light. Strange creatures emerged; bizarre monstrosities, heh, emblazoned in unearthly fire. The flames smelt foul, as if these creatures had somehow managed to ignite pure sulphite and were wreathed in it. They began to chitter at me in discordant tones, haunting the very marrow of my bones. Reminded me of my days in the Templar asylum. I knew I had to run...",
+      "tr": "Atlas'ın uzak köşelerinde dolaşırken kızıl bir ışıkla parlayan engin uçurumlara rastladım. Garip yaratıklar çıktı; tuhaf canavarlar, he, dünya dışı ateşe bulanmış. Alevler pis kokuyordu, sanki bu yaratıklar saf sulphite'ı nasılsa tutuşturmuş, ona sarılmış gibiydi. Ahenksiz seslerle bana cıyaklamaya başladılar, kemiklerimin iliğini bile ürpertti. Tapınakçı tımarhanesindeki günlerimi hatırlattı. Kaçmam gerektiğini anladım..."
+    },
+    {
+      "id": "NikoOnBeyondMonsters_SanityLevel5",
+      "topic": "Niko On Beyond Monsters_Sanity Level 5",
+      "en": "There were vast chasms of ghastly light... monstrosities poured forth. Bizarre. Bizarre! They wanted to eat me, exile. I saw them, and they saw me, and they swarmed after me. You know what they really are, don't ya? It's obvious. That's why we have to be careful...",
+      "tr": "Korkunç ışıktan devasa uçurumlar vardı... canavarlar dökülüyordu. Tuhaf. Tuhaf! Beni yemek istediler, sürgün. Onları gördüm, onlar da beni gördü ve sürü halinde peşime düştüler. Aslında ne olduklarını biliyorsun, değil mi? Apaçık. O yüzden dikkatli olmalıyız..."
+    },
+    {
+      "id": "NikoOnKirac_SanityLevel4",
+      "topic": "Niko On Kirac_Sanity Level 4",
+      "en": "Kirac's a good egg, don't get me wrong. I just think it's mighty suspicious... nope, nope. I'm here because I want to help out. I have to remember that, heh. I have bad thoughts sometimes. I can usually tell the difference between the voices and my own thoughts, but spending time in the Atlas makes everything feel surreal. All I know is, there are good people here, and I want to do my part. Kirac's been kind to me.",
+      "tr": "Kirac iyi biri, yanlış anlama. Sadece çok şüpheli buluyorum... yok, yok. Buradayım çünkü yardım etmek istiyorum. Bunu hatırlamalıyım, he. Bazen kötü düşüncelerim oluyor. Seslerle kendi düşüncelerimi çoğunlukla ayırt edebilirim ama Atlas'ta vakit geçirmek her şeyi gerçekdışı hissettiriyor. Bildiğim tek şey, burada iyi insanlar var ve ben de payıma düşeni yapmak istiyorum. Kirac bana iyi davrandı."
+    },
+    {
+      "id": "NikoOnKirac_SanityLevel5",
+      "topic": "Niko On Kirac_Sanity Level 5",
+      "en": "Have you ever noticed Kirac doesn't go into the Atlas himself anymore? He's more than happy to send us all into danger from the safety of his base. He never leaves it, in fact. Have you seen the explosives lining the place? I bet he's planning something. He bloody well might just blow us all up if we refuse to do his bidding, ohoho! Hush, hush, he might hear us... can't let him know we're onto him... just keep acting like everything's normal, right? Everything's normal, exile...",
+      "tr": "Kirac'ın artık Atlas'a kendisinin girmediğini fark ettin mi? Hepimizi üssünün güvenliğinden tehlikeye göndermekten çok memnun. Hatta hiç ayrılmıyor. Buranın etrafını saran patlayıcıları gördün mü? Bahse girerim bir şey planlıyor. Dediğini yapmazsak hepimizi havaya uçurabilir, ohoho! Şşş, şşş, duyabilir... onu fark ettiğimizi bilmesin... hiçbir şey olmamış gibi davranmaya devam edelim, tamam mı? Her şey normal, sürgün..."
+    }
+  ]
+}

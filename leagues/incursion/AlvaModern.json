@@ -1,0 +1,180 @@
+{
+  "npc": "AlvaModern",
+  "league": "incursion",
+  "dialogues": [
+    {
+      "id": "AlvaTempleArrival",
+      "topic": "Alva Temple Arrival",
+      "en": "No wonder it's lost. It's in the middle of the jungle! Shouldn't be too far from here though.",
+      "tr": "Kayıp olmasına şaşmamak lazım. Koskoca ormanın ortasında! Ama buradan çok uzakta olmamalı."
+    },
+    {
+      "id": "AlvaTempleArrivalRepeat",
+      "topic": "Alva Temple Arrival Repeat",
+      "en": "Hmm... dust and rot. Smells like... treasure. We're close. Time to make history!",
+      "tr": "Hmm... toz ve çürüme. Kokusu... hazine gibi. Yaklaştık. Tarih yazma vakti!"
+    },
+    {
+      "id": "AlvaTempleEntranceArrival",
+      "topic": "Alva Temple Entrance Arrival",
+      "en": "At last... Atzoatl.",
+      "tr": "Sonunda... Atzoatl."
+    },
+    {
+      "id": "AlvaBossFightRandom",
+      "topic": "Alva Boss Fight Random",
+      "en": "Time to fight!",
+      "tr": "Dövüş vakti!"
+    },
+    {
+      "id": "AlvaBossFight2",
+      "topic": "Alva Boss Fight 2",
+      "en": "No risk, no reward!",
+      "tr": "Risk yoksa ödül yok!"
+    },
+    {
+      "id": "AlvaBossFight3",
+      "topic": "Alva Boss Fight 3",
+      "en": "This better be worth it!",
+      "tr": "Değse iyi olur!"
+    },
+    {
+      "id": "AlvaBossFight4",
+      "topic": "Alva Boss Fight 4",
+      "en": "You better be filled with gold!",
+      "tr": "Altın dolu olsan iyi olur!"
+    },
+    {
+      "id": "AlvaTempleFeature_PoisonRoomIII",
+      "topic": "Alva Temple Feature_Poison Room III",
+      "en": "Maybe they'd not have killed so many of each other if they'd grown fruit instead.",
+      "tr": "Belki meyve yetiştirselerdi birbirlerini bu kadar öldürmezlerdi."
+    },
+    {
+      "id": "AlvaTempleFeature_SacrificeRoomIII",
+      "topic": "Alva Temple Feature_Sacrifice Room III",
+      "en": "So many dead... Let's please not end up like that.",
+      "tr": "Ne çok ölü... Lütfen biz öyle bitmeyelim."
+    },
+    {
+      "id": "AlvaTempleFeature_StormRoomIII",
+      "topic": "Alva Temple Feature_Storm Room III",
+      "en": "There was so much potential for good here. What a waste.",
+      "tr": "Burada iyilik için o kadar çok imkân vardı. Ne yazık."
+    },
+    {
+      "id": "AlvaTempleFeature_TrapRoomIII",
+      "topic": "Alva Temple Feature_Trap Room III",
+      "en": "Remind me again why you let them fill this place with traps?",
+      "tr": "Bu yeri neden tuzakla doldurmalarına izin verdiğini bir daha söyler misin?"
+    },
+    {
+      "id": "AlvaTempleFeature_CartographyRoomIII",
+      "topic": "Alva Temple Feature_Cartography Room III",
+      "en": "Madness spread. These maps, all the places on them... None of them exist!",
+      "tr": "Delilik yayıldı. Bu haritalar, üstündeki bütün yerler... Hiçbiri yok!"
+    },
+    {
+      "id": "AlvaTempleFeature_QueensChambersIII",
+      "topic": "Alva Temple Feature_Queens Chambers III",
+      "en": "How is this possible!?",
+      "tr": "Bu nasıl mümkün!?"
+    },
+    {
+      "id": "AlvaTempleFeature_ChestsIII",
+      "topic": "Alva Temple Feature_Chests III",
+      "en": "What a pack-rat! These relics will fetch a pretty penny back home!",
+      "tr": "Ne istifçi! Bu kalıntılar memlekette hatırı sayılır para eder!"
+    },
+    {
+      "id": "AlvaTempleFeature_CorruptionRoomIII",
+      "topic": "Alva Temple Feature_Corruption Room III",
+      "en": "Ugh... Something about this place feels... wrong.",
+      "tr": "Of... Bu yerde bir şey... yanlış."
+    },
+    {
+      "id": "AlvaTempleFeature_ExplosivesRoomIII",
+      "topic": "Alva Temple Feature_Explosives Room III",
+      "en": "I suppose they wanted to use these explosives to mine more gems.",
+      "tr": "Herhalde bu patlayıcılarla daha çok mücevher çıkarmak istemişler."
+    },
+    {
+      "id": "AlvaTempleFeature_ArmourRoomIII",
+      "topic": "Alva Temple Feature_Armour Room III",
+      "en": "You must've really shaken them, exile. Look how much they wanted to protect themselves.",
+      "tr": "Onları gerçekten sarsmış olmalısın sürgün. Kendilerini korumak için ne kadar uğraşmışlar bak."
+    },
+    {
+      "id": "AlvaTempleFeature_WeaponRoomIII",
+      "topic": "Alva Temple Feature_Weapon Room III",
+      "en": "For a relatively peaceful empire they sure made a lot of weapons.",
+      "tr": "Görece barışçıl bir imparatorluk için epey silah yapmışlar."
+    },
+    {
+      "id": "AlvaTempleFeature_BreedingRoomIII",
+      "topic": "Alva Temple Feature_Breeding Room III",
+      "en": "They trained an army. But why? To protect from you?",
+      "tr": "Bir ordu yetiştirmişler. Ama niye? Senden korunmak için mi?"
+    },
+    {
+      "id": "AlvaTempleFeature_BreachRoomIII",
+      "topic": "Alva Temple Feature_Breach Room III",
+      "en": "From crimson blood to purple flame, this cult must be put to rest.",
+      "tr": "Kızıl kandan mor alevlere, bu tarikatın işi bitirilmeli."
+    },
+    {
+      "id": "AlvaTempleFeature_GemRoomIII",
+      "topic": "Alva Temple Feature_Gem Room III",
+      "en": "Goodness, if Chitus had ever found these... he'd have been unstoppable.",
+      "tr": "Aman tanrım, Chitus bunları bulsaydı... önü alınmaz olurdu."
+    },
+    {
+      "id": "AlvaTempleFeature_CurrencyVaultIII",
+      "topic": "Alva Temple Feature_Currency Vault III",
+      "en": "By the gods... Exile, you're a genius.",
+      "tr": "Tanrılar aşkına... Sürgün, sen bir dehasın."
+    },
+    {
+      "id": "AlvaTempleFeature_TrinketRoomIII",
+      "topic": "Alva Temple Feature_Trinket Room III",
+      "en": "I'm not one for stereotypes, but damn, I do love jewellery.",
+      "tr": "Basmakalıpçı değilimdir ama, vallahi mücevhere bayılıyorum."
+    },
+    {
+      "id": "AlvaTempleFeature_WorkshopIII",
+      "topic": "Alva Temple Feature_Workshop III",
+      "en": "Colour me impressed, exile. This is elaborate.",
+      "tr": "Etkilendim sürgün. Bu çok ince bir iş."
+    },
+    {
+      "id": "AlvaTempleFeature_EmpoweringRoomIII",
+      "topic": "Alva Temple Feature_Empowering Room III",
+      "en": "I just got goosebumps.",
+      "tr": "Tüylerim diken diken oldu."
+    },
+    {
+      "id": "AlvaTempleFeature_HealingRoomIII",
+      "topic": "Alva Temple Feature_Healing Room III",
+      "en": "The waters look clean enough. Couldn't pay me to drink it, though.",
+      "tr": "Sular yeterince temiz görünüyor. Ama bana para verseler içmem."
+    },
+    {
+      "id": "AlvaTempleFeature_BossMinionsIII",
+      "topic": "Alva Temple Feature_Boss Minions III",
+      "en": "Oh gods, eggs everywhere! Why would you want this, exile!?",
+      "tr": "Aman tanrılar, her yerde yumurta! Sürgün, bunu neden istiyorsun!?"
+    },
+    {
+      "id": "AlvaTempleFeature_BossFireIII",
+      "topic": "Alva Temple Feature_Boss Fire III",
+      "en": "Whew... I'm sweating like a hog in heat.",
+      "tr": "Off... Kızgın domuz gibi terliyorum."
+    },
+    {
+      "id": "AlvaTempleFeature_BossLightningIII",
+      "topic": "Alva Temple Feature_Boss Lightning III",
+      "en": "What on earth did they need this much energy for?",
+      "tr": "Bu kadar enerjiyi ne için istemişler ki?"
+    }
+  ]
+}

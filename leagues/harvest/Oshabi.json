@@ -1,0 +1,462 @@
+{
+  "npc": "Oshabi",
+  "league": "harvest",
+  "dialogues": [
+    {
+      "id": "OshabiFirstWildGreeting",
+      "topic": "Oshabi First Wild Greeting",
+      "en": "Do you seek to grow your power, exile?",
+      "tr": "Gücünü büyütmek mi istiyorsun, sürgün?"
+    },
+    {
+      "id": "OshabiIntroduction",
+      "topic": "Oshabi Introduction",
+      "en": "I am Oshabi. I was born on this land. I have lived my whole life on this land. I will die on this land. And when that day comes, with its blessing, I hope I will stay dead. \r\n\r\nWe Azmeri are few, but when the land's whispers grew silent, my brothers and sisters turned their backs on me. In that, exile, we have something in common.",
+      "tr": "Ben Oshabi. Bu toprakta doğdum. Bütün ömrümü bu toprakta geçirdim. Bu toprakta öleceğim. O gün geldiğinde, onun lütfuyla, umarım ölü kalırım.\r\n\r\nBiz Azmeriler azız, ama toprağın fısıltıları sustuğunda kardeşlerim bana sırt çevirdi. Sürgün, bu konuda ikimizin ortak bir yanı var."
+    },
+    {
+      "id": "OshabiFirstMissionStepOne",
+      "topic": "Oshabi First Mission Step One",
+      "en": "If you wish to do more than feed the shambling dead, you will need to grow strong. I have seen what you are capable of. You show promise, but you are a sapling, not yet shaped by the savage winds that break most. \r\n\r\nIf you wish to stand where others fall, ensure you've collected all the seeds and follow me. I have something to show you.\r\n",
+      "tr": "Sürüngen ölüleri doyurmaktan fazlasını yapmak istiyorsan güçlenmen gerek. Neler yapabildiğini gördüm. Umut vaat ediyorsun ama henüz bir fidansın, çoğunu kıran vahşi rüzgârlarla şekillenmedin.\r\n\r\nBaşkalarının düştüğü yerde ayakta kalmak istiyorsan bütün tohumları topladığından emin ol ve beni izle. Sana göstereceğim bir şey var."
+    },
+    {
+      "id": "OshabiFirstMissionStepTwo",
+      "topic": "Oshabi First Mission Step Two",
+      "en": "This is the Sacred Grove. I am its warden, and you are its guest. Within its soils lay great secrets. Powerful secrets. You have seen the animating forces of Wraeclast, yes? The dead do not stay dead. The living are shaped and twisted by unseen forces. Here, in this garden, we may peer into the patterns of life. We may separate the monster from its creator, and, if the garden allows, we may wield its creative energies. \r\n\r\nDo you see what grows near here? Something sleeps within, and it grows restless. Wake it. Kill it. This is what the garden asks of you.",
+      "tr": "Burası Sacred Grove. Ben bekçisiyim, sen de misafirisin. Toprağında büyük sırlar yatar. Güçlü sırlar. Wraeclast'ı canlandıran güçleri gördün, değil mi? Ölüler ölü kalmıyor. Yaşayanlar görünmez güçlerle biçimleniyor, bükülüyor. Burada, bu bahçede, yaşamın örüntülerine göz atabiliriz. Canavarı yaratıcısından ayırabiliriz, bahçe izin verirse de onun yaratıcı enerjilerini kullanabiliriz.\r\n\r\nŞurada yakında neyin büyüdüğünü görüyor musun? İçinde bir şey uyuyor, huzursuzlanıyor. Uyandır onu. Öldür. Bahçe senden bunu istiyor."
+    },
+    {
+      "id": "OshabiFirstMissionStepThree",
+      "topic": "Oshabi First Mission Step Three",
+      "en": "Separated from its creator, that creature will not rise again. The collector that draws upon the bloom siphons a power that normally runs undetected through all living things on Wraeclast. The Lifeforce. It is this which brings the dead back, hungry and fearless. It is this which twists and breaks the living, because we do not know how to wield it. But that is changing.\r\n\r\nTake the seeds you found outside and plant them in the sacred soils around the collector. We shall draw out the Lifeforce once more.",
+      "tr": "Yaratıcısından ayrılan o yaratık bir daha kalkmaz. Çiçeğin üzerindeki collector, normalde Wraeclast'taki bütün canlıların içinde fark edilmeden akan bir gücü emer. Lifeforce'u. Ölüleri aç ve korkusuz geri getiren o. Yaşayanları büküp kıran da o, çünkü onu nasıl kullanacağımızı bilmiyoruz. Ama bu değişiyor.\r\n\r\nDışarıda bulduğun tohumları al, collector'ın çevresindeki kutsal toprağa ek. Lifeforce'u bir kez daha çekip çıkaracağız."
+    },
+    {
+      "id": "OshabiFirstMissionStepFour",
+      "topic": "Oshabi First Mission Step Four",
+      "en": "Good. The garden sings with approval. You are a welcome guest here, exile. The seeds planted here will be safe as they take root. I will ensure this. In time, they too will bear fruit.\r\n\r\nYou may find other seeds, and when you do, I ask that you gather them and return. If we are to wield these wild energies, we will need a great many seeds. I will see you soon.",
+      "tr": "İyi. Bahçe onaylayarak şarkı söylüyor. Burada hoş geldin, sürgün. Buraya ekilen tohumlar kök salarken güvende olacak. Ben bunu sağlarım. Zamanla onlar da meyve verir.\r\n\r\nBaşka tohumlar bulabilirsin, bulduğunda toplayıp dönmeni isterim. Bu vahşi enerjileri kullanacaksak çok sayıda tohuma ihtiyacımız olacak. Yakında görüşürüz."
+    },
+    {
+      "id": "OshabiCollectorMissionStepOne",
+      "topic": "Oshabi Collector Mission Step One",
+      "en": "The garden is large, but the net we use to capture the Lifeforce is small. This we can change. Take these collectors and place them where you wish to grow more seeds. Without a collector, the seed may grow but the Lifeforce will go free. What we do not have we cannot use.",
+      "tr": "Bahçe büyük ama Lifeforce'u yakaladığımız ağ küçük. Bunu değiştirebiliriz. Bu collector'ları al, daha çok tohum yetiştirmek istediğin yerlere koy. Collector yoksa tohum büyüyebilir ama Lifeforce serbest kalır. Elimizde olmayanı kullanamayız."
+    },
+    {
+      "id": "OshabiCollectorMissionStepTwo",
+      "topic": "Oshabi Collector Mission Step Two",
+      "en": "Good. We have our own creative force within us. The convergence of human invention and natural creation can give birth to great and terrible things. It is our responsibility to guide it, for nature has no concept of justice.",
+      "tr": "İyi. İçimizde kendi yaratıcı gücümüz var. İnsan buluşuyla doğal yaratımın kesişmesi büyük ve korkunç şeyler doğurabilir. Onu yönlendirmek bizim sorumluluğumuz, çünkü doğa adalet nedir bilmez."
+    },
+    {
+      "id": "OshabiStorageMissionStepOne",
+      "topic": "Oshabi Storage Mission Step One",
+      "en": "The garden hums with energy. Do you feel it? \r\n\r\nWe must ensure that we have Lifeforce on hand for seeds that refuse to take root without it.",
+      "tr": "Bahçe enerjiyle uğulduyor. Hissediyor musun?\r\n\r\nLifeforce'u elimizin altında tutmalıyız, çünkü bazı tohumlar onsuz kök salmayı reddediyor."
+    },
+    {
+      "id": "OshabiDisperserStepOne",
+      "topic": "Oshabi Disperser Step One",
+      "en": "Some seeds must be coaxed before they will take root. Sometimes, a small sacrifice must be made to bring about great change. To draw out the animating force from such seeds, we must use the animating force. \r\n\r\nA disperser can direct the flow of stored energies to where they are needed. Plant your greater seed near a disperser. Then, connect the disperser to the storage with the use of conduits. The Lifeforce we use now will be repaid many times over later.",
+      "tr": "Bazı tohumlar kök salmadan önce kandırılmalı. Bazen büyük bir değişim için küçük bir fedakârlık gerekir. Böyle tohumlardaki canlandırıcı gücü çıkarmak için canlandırıcı gücü kullanmamız lazım.\r\n\r\nBir disperser, depolanmış enerjilerin akışını gerektiği yere yönlendirebilir. Büyük tohumunu bir disperser'ın yanına ek. Sonra disperser'ı conduit'lerle depoya bağla. Şimdi kullandığımız Lifeforce ileride kat kat geri dönecek."
+    },
+    {
+      "id": "OshabiDisperserStepTwo",
+      "topic": "Oshabi Disperser Step Two",
+      "en": "New seeds, new growth, new opportunities, but the responsibility of care grows too. \r\n\r\nProgress is not without cost. You see this now.",
+      "tr": "Yeni tohumlar, yeni büyüme, yeni fırsatlar, ama bakım sorumluluğu da büyüyor.\r\n\r\nİlerleme bedelsiz değil. Bunu şimdi görüyorsun."
+    },
+    {
+      "id": "OshabiDifferentSeedsOne",
+      "topic": "Oshabi Different Seeds One",
+      "en": "Strange... you have seeds unlike any we have seen before. Though filled with the same Lifeforce, it is as though the energies dance to a different tune. We should establish a separate structure for these seeds. Take these collectors and arrange them to best bring these new seeds to harvest.",
+      "tr": "Garip... daha önce görmediğimiz türden tohumların var. Aynı Lifeforce'la dolu olsalar da sanki enerjileri başka bir ezgiye oynuyor. Bu tohumlar için ayrı bir yapı kurmalıyız. Şu collector'ları al, bu yeni tohumları en iyi hasada getirecek şekilde diz."
+    },
+    {
+      "id": "OshabiDifferentSeedsTwo",
+      "topic": "Oshabi Different Seeds Two",
+      "en": "The land continues to surprise us. The Lifeforce that swirls within these seeds is in some way different once again to that which we've seen before. We will use a third set of collectors. Ensure you do your utmost to honour the Grove's intent.",
+      "tr": "Toprak bizi şaşırtmaya devam ediyor. Bu tohumların içinde dönen Lifeforce yine bir önceki gördüğümüzden bir yönüyle farklı. Üçüncü bir collector takımı kullanacağız. Grove'un niyetine saygı göstermek için elinden geleni yap."
+    },
+    {
+      "id": "OshabiOnSeeds",
+      "topic": "Oshabi On Seeds",
+      "en": "I do not recall seeing the seeds in my childhood. They are new to me. New to Wraeclast. They are unlike any seed I've ever seen. They do not need the fruit or the flower. No, they are born of the land itself. Outpourings of this land's very lifeforce. A gift for us, if we can peer behind the veil.",
+      "tr": "Çocukluğumda tohumları gördüğümü hatırlamıyorum. Benim için yeniler. Wraeclast için yeni. Bildiğim hiçbir tohuma benzemiyorlar. Meyveye de çiçeğe de ihtiyaçları yok. Hayır, bunlar toprağın kendisinden doğuyor. Bu toprağın yaşam gücünün taşması. Perdenin ardına bakabilirsek bize bir armağan."
+    },
+    {
+      "id": "OshabiOnGrove",
+      "topic": "Oshabi On Grove",
+      "en": "It is beautiful, yes? I believe it to be older than the Eternal Empire. Older than the Vaal? I am not so sure. But it does not look like their work. I like to believe it is a work of my ancestral Azmeri. Carved from the land to serve the land, equal parts monument and penance. \r\n\r\nI was once blessed with a deep connection to the land. It would speak to me, and nourish me. But that connection was severed. And in turn, my tribe severed their connection to me. I was alone. Lost. The land spoke no more... until I found this place.\r\n\r\nThe garden restored my connection. Strengthened it. I do not hear whispers, but singing.\r\n\r\nI wish to honour this place by utilising it to its fullest. And I want you to join me in this.",
+      "tr": "Güzel, değil mi? Eternal Empire'dan eski olduğuna inanıyorum. Vaal'lardan eski mi? Pek emin değilim. Ama onların işine benzemiyor. Ata Azmerilerimin eseri olduğuna inanmak hoşuma gidiyor. Topraktan, toprağa hizmet etmek için oyulmuş; yarı anıt, yarı kefaret.\r\n\r\nBir zamanlar toprakla derin bir bağım vardı. Benimle konuşur, beni doyururdu. Ama o bağ koptu. Karşılığında kabilem de benimle bağını kopardı. Yalnızdım. Kayıptım. Toprak artık konuşmuyordu... ta ki burayı bulana dek.\r\n\r\nBahçe bağımı geri verdi. Güçlendirdi. Artık fısıltı değil, şarkı duyuyorum.\r\n\r\nBu yeri sonuna kadar kullanarak onurlandırmak istiyorum. Bu yolda benimle olmanı istiyorum."
+    },
+    {
+      "id": "OshabiOnLifeforce",
+      "topic": "Oshabi On Lifeforce",
+      "en": "It is the name I have given to the invisible force that breathes life back into the dead, that twists and shapes beast and bush. The soils of this sacred place release this energy from the seeds that grow here. The collectors and conduits allow us to collect it, and redirect it to more... useful endeavours.",
+      "tr": "Ölülere yeniden can veren, canavarı da çalıyı da büken, biçimlendiren görünmez güce verdiğim ad. Bu kutsal yerin toprağı, burada yetişen tohumlardan bu enerjiyi salıyor. Collector'lar ve conduit'ler onu toplamamıza, daha... yararlı işlere yönlendirmemize izin veriyor."
+    },
+    {
+      "id": "OshabiOnCorruption",
+      "topic": "Oshabi On Corruption",
+      "en": "I had not heard of Corruption or Malachai before. Azmeri do not speak of the Eternals if they can avoid it. It strikes me that Malachai's pursuits were not so different from our own. He simply handled them as only an iron-fisted Eternal could. \r\n\r\nThe Corruption's similarities to the Lifeforce do not escape me. But you slew the source of the Corruption, and yet the Lifeforce continues to dance through all life, as if this land has been deeply imbued with its essence.\r\n\r\nPerhaps they are the same, perhaps they are different. Perhaps they are two sides of the same leaf. As long as the Lifeforce continues to radiate from all things in Wraeclast both living and dead, it does not matter. We will learn from Malachai's errors and adapt. That is what the Grove teaches us.",
+      "tr": "Daha önce Corruption'ı da Malachai'yi de duymamıştım. Azmeriler, kaçınabiliyorlarsa Eternal'lardan söz etmez. Malachai'nin peşinde olduğu şeyler bizimkilerden pek farklı değilmiş. Sadece bir Eternal'ın demir yumruğuyla ele almış.\r\n\r\nCorruption'ın Lifeforce'a benzerliği gözümden kaçmıyor. Ama sen Corruption'ın kaynağını öldürdün, yine de Lifeforce bütün canlıların içinde dans etmeye devam ediyor, sanki bu topraklar özüyle derinden yoğrulmuş.\r\n\r\nBelki aynıdırlar, belki farklı. Belki aynı yaprağın iki yüzü. Lifeforce Wraeclast'taki her şeyden, yaşayandan da ölüden de yayılmaya devam ettiği sürece fark etmez. Malachai'nin hatalarından ders alıp uyum sağlayacağız. Grove bize bunu öğretiyor."
+    },
+    {
+      "id": "OshabiOnCorruptionTwo",
+      "topic": "Oshabi On Corruption Two",
+      "en": "The rise and fall of the gods, the ebb and flow of Corruption... The Lifeforce... These things are all interconnected, roots woven beneath all of life. Be it divine, dark or natural energies, it seems those who seek to use such power to dominate others are destined to be humbled. \r\n\r\nWe should not seek to use this power to change those around us, no... This power is a means for us to change ourselves. To be reborn as Wraeclast intends us to be.",
+      "tr": "Tanrıların yükselişi ve çöküşü, Corruption'ın gelgiti... Lifeforce... Hepsi birbirine bağlı, bütün yaşamın altında örülmüş kökler. İster ilahi, ister karanlık, ister doğal enerji olsun, bu gücü başkalarına hükmetmek için kullanmak isteyenlerin sonu alçalmak gibi görünüyor.\r\n\r\nBu gücü çevremizdekileri değiştirmek için kullanmamalıyız, hayır... Bu güç kendimizi değiştirmenin yolu. Wraeclast'ın bizi olmamızı istediği şeye yeniden doğmanın."
+    },
+    {
+      "id": "OshabiOnChange",
+      "topic": "Oshabi On Change",
+      "en": "Something within this Grove has changed. Something about your actions here... The Grove has taken notice. It beckons me.\r\n\r\nThe Lifeforce reshapes that which it touches. Adapts. Improves them. We have seen it. Wielded it. Now I must experience it for myself. I must feel the Lifeforce flow over and through me.\r\n\r\nThe Grove wills that I act as the next seed, exile. I am to be the ultimate expression of what life can and should be. To be born anew, in Wraeclast's image. The first of my kind. And when I am complete, exile, you shall be the second.",
+      "tr": "Bu Grove'da bir şey değişti. Buradaki eylemlerinle ilgili bir şey... Grove dikkat kesildi. Beni çağırıyor.\r\n\r\nLifeforce dokunduğu şeyi yeniden biçimlendirir. Uyarlar. Geliştirir. Bunu gördük. Kullandık. Şimdi bizzat yaşamalıyım. Lifeforce'un üzerimden ve içimden akışını hissetmeliyim.\r\n\r\nGrove bir sonraki tohum olmamı istiyor, sürgün. Yaşamın olabileceği ve olması gereken en yüce hâli ben olacağım. Wraeclast'ın suretinde yeniden doğmak. Türümün ilki. Ben tamamlandığımda sürgün, ikincisi sen olacaksın."
+    },
+    {
+      "id": "OshabiOnMonsters",
+      "topic": "Oshabi On Monsters",
+      "en": "Even the simplest little worms struggle and fight to survive in the face of a threat. The Lifeforce is the desire for survival in its purest form, so of course its struggle is more... visceral. It does not want to be wielded by us, so it creates monsters with which to defend itself. And I have you to defend me. That, and your wonderful social presence.",
+      "tr": "En basit solucanlar bile tehdit karşısında hayatta kalmak için çırpınır, savaşır. Lifeforce en saf hâliyle hayatta kalma arzusudur, o yüzden direnişi de elbette daha... iç organlara işleyen. Bizim tarafımızdan kullanılmak istemiyor, kendini savunmak için canavarlar yaratıyor. Benim de beni savunacak senin var. Bir de harika sosyal varlığın."
+    },
+    {
+      "id": "OshabiOnRiverEncampment",
+      "topic": "Oshabi On River Encampment",
+      "en": "Those who drove me from my home have been driven from theirs. Sometimes nature is cruel, and sometimes nature is fair. I think this is an example of both.\r\n\r\nI suppose Yeena still claims to be the chosen oracle for this \"Spirit.\" Let us refuse to speak of them, the way they refuse to speak of me - and any others they have banished. That is how they remain pure, you see. It is no miracle. They merely banish any who they deem tainted. I imagine they never told you that, did they?",
+      "tr": "Beni yurdumdan sürenler kendi yurtlarından sürüldü. Bazen doğa zalimdir, bazen adildir. Bence bu ikisinin de örneği.\r\n\r\nYeena herhalde hâlâ bu \"Ruh\"un seçilmiş kâhini olduğunu iddia ediyordur. Onlardan söz etmeyelim, tıpkı onların benden ve sürdükleri herkesten söz etmediği gibi. Böyle saf kalıyorlar, anlıyor musun? Mucize değil. Kirlenmiş saydıkları herkesi sürüyorlar. Sana bunu hiç söylememişlerdir, değil mi?"
+    },
+    {
+      "id": "OshabiOnExile",
+      "topic": "Oshabi On Exile",
+      "en": "They could not hear the whispers. The Azmeri were deaf to the land, but for me. They did not understand why I took the child, why I offered her to the earth. I felt the land demand a sacrifice. And when they stopped it, that is when the land withdrew. They did not believe that it was necessary. The child's blood would feed countless others with the blessing of fertility.\r\n\r\nThe Azmeri exiled me. My name to be spoken no more. And with that, I was alone. No tribe, no whispers. \r\n\r\nBut it was all to lead me to the Grove.",
+      "tr": "Fısıltıları duyamıyorlardı. Azmeriler topraktan sağırdı, bir ben hariç. Çocuğu neden aldığımı, neden toprağa sunduğumu anlamadılar. Toprağın kurban istediğini hissettim. Onu durdurduklarında toprak çekildi. Bunun gerekli olduğuna inanmadılar. Çocuğun kanı sayısız başkasını bereketle besleyecekti.\r\n\r\nAzmeriler beni sürdü. Adım bir daha anılmayacaktı. Ve böylece yalnız kaldım. Kabilem yok, fısıltı yok.\r\n\r\nAma hepsi beni Grove'a götürmek içinmiş."
+    },
+    {
+      "id": "OshabiOnInnocence",
+      "topic": "Oshabi On Innocence",
+      "en": "A divine man is still a man. Those who envision themselves as golden gods soaring above mankind can never return to the humility of a pauper. He will go to the south, and he will serve his penance, but I do not doubt he will return newly absolved by his own heart. He will seek to 'help' those he considers inferior. We both understand that no good end comes of this.",
+      "tr": "İlahi adam da yine bir adam. Kendini insanlığın üstünde süzülen altın bir tanrı sanan biri bir dilenci alçakgönüllülüğüne asla dönemez. Güneye gidecek, kefaretini ödeyecek, ama kendi yüreğiyle yeniden aklanıp döneceğinden şüphem yok. Aşağı gördüğü kimselere 'yardım' etmeye kalkacak. İkimiz de bundan iyi bir sonuç çıkmayacağını biliyoruz."
+    },
+    {
+      "id": "OshabiOnSin",
+      "topic": "Oshabi On Sin",
+      "en": "The Thief of Virtue aided you greatly, but I doubt his path ends here. From what you have told me, it appears he retains a true conscience. For that, his suffering will be the subject of legends, and he will walk with pain in his attempts to help humanity. Futile attempts, of that I am certain.",
+      "tr": "Erdem Hırsızı sana çok yardım etti ama yolunun burada bitmediğinden şüpheliyim. Anlattıklarına göre gerçek bir vicdanı olan biri. Bunun için çilesi efsanelere konu olacak, insanlığa yardım etme çabalarında acıyla yürüyecek. Boşuna çabalar, bundan eminim."
+    },
+    {
+      "id": "OshabiOnWieldingTheLifeforce",
+      "topic": "Oshabi On Wielding The Lifeforce",
+      "en": "The Lifeforce is at its most malleable as soon as it is released. Take the time to use it as best you can. Though it is not without its uses when we store it, it is far harder to wield for the transformative purposes we seek.",
+      "tr": "Lifeforce serbest kaldığı an en işlenebilir hâlindedir. Onu elinden geldiğince kullanmak için zaman ayır. Depolamanın da yararı var ama aradığımız dönüştürücü amaçlar için kullanmak çok daha zor."
+    },
+    {
+      "id": "OshabiOnFoundInfrastructure",
+      "topic": "Oshabi On Found Infrastructure",
+      "en": "The Eternals found ways to squeeze the land dry of all life with their inventions. You need only look to the land that surrounds Mount Veruso to see the consequences of their ingenuity. Even so, you may find relics among the ruins of their empire that are suitable for use in the Grove. I will not begrudge you for using them. \r\n\r\nBut do not expect antiques to last forever.",
+      "tr": "Eternal'lar icatlarıyla toprağı bütün yaşamdan kurutmanın yollarını buldu. Mount Veruso'yu çevreleyen topraklara bakman yeter, ustalıklarının sonuçlarını görürsün. Yine de imparatorluklarının harabelerinde Grove'da kullanılabilecek kalıntılar bulabilirsin. Kullandığın için sana kızmam.\r\n\r\nAma antikaların sonsuza dek dayanmasını bekleme."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest1",
+      "topic": "Oshabi Greeting No Harvest 1",
+      "en": "Gather this bounty and bring it to the Grove.",
+      "tr": "Bu nimeti topla, Grove'a getir."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest2",
+      "topic": "Oshabi Greeting No Harvest 2",
+      "en": "Wraeclast blesses us once more.",
+      "tr": "Wraeclast bizi bir kez daha kutsuyor."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest3",
+      "topic": "Oshabi Greeting No Harvest 3",
+      "en": "Take these to the Grove.",
+      "tr": "Bunları Grove'a götür."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest4",
+      "topic": "Oshabi Greeting No Harvest 4",
+      "en": "Those seeds won't grow out here, exile.",
+      "tr": "O tohumlar burada büyümez, sürgün."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest5",
+      "topic": "Oshabi Greeting No Harvest 5",
+      "en": "Come. The Grove awaits.",
+      "tr": "Gel. Grove bekliyor."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest6",
+      "topic": "Oshabi Greeting No Harvest 6",
+      "en": "Gather this bounty and bring it to the Grove.",
+      "tr": "Bu nimeti topla, Grove'a getir."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest7",
+      "topic": "Oshabi Greeting No Harvest 7",
+      "en": "Wraeclast blesses us once more.",
+      "tr": "Wraeclast bizi bir kez daha kutsuyor."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest8",
+      "topic": "Oshabi Greeting No Harvest 8",
+      "en": "Take these to the Grove.",
+      "tr": "Bunları Grove'a götür."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest9",
+      "topic": "Oshabi Greeting No Harvest 9",
+      "en": "Those seeds won't grow out here, exile.",
+      "tr": "O tohumlar burada büyümez, sürgün."
+    },
+    {
+      "id": "OshabiGreetingNoHarvest10",
+      "topic": "Oshabi Greeting No Harvest 10",
+      "en": "Come. The Grove awaits.",
+      "tr": "Gel. Grove bekliyor."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady1",
+      "topic": "Oshabi Greeting Harvest Ready 1",
+      "en": "Gather them quickly. A harvest is ready.",
+      "tr": "Çabuk topla. Hasat hazır."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady2",
+      "topic": "Oshabi Greeting Harvest Ready 2",
+      "en": "Our garden swells with Lifeforce. Come.",
+      "tr": "Bahçemiz Lifeforce'la dolup taşıyor. Gel."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady3",
+      "topic": "Oshabi Greeting Harvest Ready 3",
+      "en": "Our crop is ready. Return to the garden.",
+      "tr": "Ekinimiz hazır. Bahçeye dön."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady4",
+      "topic": "Oshabi Greeting Harvest Ready 4",
+      "en": "The harvest is ready at last.",
+      "tr": "Hasat sonunda hazır."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady5",
+      "topic": "Oshabi Greeting Harvest Ready 5",
+      "en": "To the Grove, exile. A harvest awaits.",
+      "tr": "Grove'a sürgün. Hasat bekliyor."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady6",
+      "topic": "Oshabi Greeting Harvest Ready 6",
+      "en": "Gather them quickly. A harvest is ready.",
+      "tr": "Çabuk topla. Hasat hazır."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady7",
+      "topic": "Oshabi Greeting Harvest Ready 7",
+      "en": "Our garden swells with Lifeforce. Come.",
+      "tr": "Bahçemiz Lifeforce'la dolup taşıyor. Gel."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady8",
+      "topic": "Oshabi Greeting Harvest Ready 8",
+      "en": "Our crop is ready. Return to the garden.",
+      "tr": "Ekinimiz hazır. Bahçeye dön."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady9",
+      "topic": "Oshabi Greeting Harvest Ready 9",
+      "en": "The harvest is ready at last.",
+      "tr": "Hasat sonunda hazır."
+    },
+    {
+      "id": "OshabiGreetingHarvestReady10",
+      "topic": "Oshabi Greeting Harvest Ready 10",
+      "en": "To the Grove, exile. A harvest awaits.",
+      "tr": "Grove'a sürgün. Hasat bekliyor."
+    },
+    {
+      "id": "OshabiHighLevelFirstWildGreeting",
+      "topic": "Oshabi High Level First Wild Greeting",
+      "en": "You've found some seeds, exile.",
+      "tr": "Bazı tohumlar bulmuşsun, sürgün."
+    },
+    {
+      "id": "OshabiGardenWildGreeting",
+      "topic": "Oshabi Garden Wild Greeting",
+      "en": "This way, exile.",
+      "tr": "Bu taraftan, sürgün."
+    },
+    {
+      "id": "OshabiWhenPlantingRandom",
+      "topic": "Oshabi When Planting Random",
+      "en": "Perhaps not as thrilling as killing someone in cold blood, but you must admit there is a satisfaction to be had.",
+      "tr": "Belki soğukkanlılıkla birini öldürmek kadar heyecanlı değil, ama kabul etmelisin ki bir tatmin var."
+    },
+    {
+      "id": "OshabiWhenPlanting2",
+      "topic": "Oshabi When Planting 2",
+      "en": "Giving something life can be nearly as enjoyable as taking it, yes?",
+      "tr": "Bir şeye can vermek, can almak kadar keyifli olabilir, değil mi?"
+    },
+    {
+      "id": "OshabiWhenPlanting3",
+      "topic": "Oshabi When Planting 3",
+      "en": "Have you ever considered trading the sword for the plow, exile?",
+      "tr": "Hiç kılıcı pulluğa değişmeyi düşündün mü, sürgün?"
+    },
+    {
+      "id": "OshabiWhenPlanting4",
+      "topic": "Oshabi When Planting 4",
+      "en": "Not too different from burying the dead, is it?",
+      "tr": "Ölü gömmekten pek farklı değil, değil mi?"
+    },
+    {
+      "id": "OshabiWhenPlanting5",
+      "topic": "Oshabi When Planting 5",
+      "en": "You cannot pave a road with just one stone.",
+      "tr": "Tek taşla yol döşenmez."
+    },
+    {
+      "id": "OshabiWhenPlanting6",
+      "topic": "Oshabi When Planting 6",
+      "en": "Perhaps not as thrilling as killing someone in cold blood, but you must admit there is a satisfaction to be had.",
+      "tr": "Belki soğukkanlılıkla birini öldürmek kadar heyecanlı değil, ama kabul etmelisin ki bir tatmin var."
+    },
+    {
+      "id": "OshabiWhenPlanting7",
+      "topic": "Oshabi When Planting 7",
+      "en": "Giving something life can be nearly as enjoyable as taking it, yes?",
+      "tr": "Bir şeye can vermek, can almak kadar keyifli olabilir, değil mi?"
+    },
+    {
+      "id": "OshabiWhenPlanting8",
+      "topic": "Oshabi When Planting 8",
+      "en": "Have you ever considered trading the sword for the plow, exile?",
+      "tr": "Hiç kılıcı pulluğa değişmeyi düşündün mü, sürgün?"
+    },
+    {
+      "id": "OshabiWhenPlanting9",
+      "topic": "Oshabi When Planting 9",
+      "en": "Not too different from burying the dead, is it?",
+      "tr": "Ölü gömmekten pek farklı değil, değil mi?"
+    },
+    {
+      "id": "OshabiWhenPlanting10",
+      "topic": "Oshabi When Planting 10",
+      "en": "You cannot pave a road with just one stone.",
+      "tr": "Tek taşla yol döşenmez."
+    },
+    {
+      "id": "OshabiWhenHarvesting1",
+      "topic": "Oshabi When Harvesting 1",
+      "en": "Put down the spawn.",
+      "tr": "Yavruyu bırak."
+    },
+    {
+      "id": "OshabiWhenHarvesting2",
+      "topic": "Oshabi When Harvesting 2",
+      "en": "We need not the fruit, just the juice.",
+      "tr": "Meyveye değil, suyuna ihtiyacımız var."
+    },
+    {
+      "id": "OshabiWhenHarvesting3",
+      "topic": "Oshabi When Harvesting 3",
+      "en": "Kill it, exile. Quickly.",
+      "tr": "Öldür onu sürgün. Çabuk."
+    },
+    {
+      "id": "OshabiWhenHarvesting4",
+      "topic": "Oshabi When Harvesting 4",
+      "en": "Don't let it make a mess.",
+      "tr": "Ortalığı batırmasına izin verme."
+    },
+    {
+      "id": "OshabiWhenHarvesting5",
+      "topic": "Oshabi When Harvesting 5",
+      "en": "Put down the spawn.",
+      "tr": "Yavruyu bırak."
+    },
+    {
+      "id": "OshabiWhenHarvesting6",
+      "topic": "Oshabi When Harvesting 6",
+      "en": "We need not the fruit, just the juice.",
+      "tr": "Meyveye değil, suyuna ihtiyacımız var."
+    },
+    {
+      "id": "OshabiWhenHarvesting7",
+      "topic": "Oshabi When Harvesting 7",
+      "en": "Kill it, exile. Quickly.",
+      "tr": "Öldür onu sürgün. Çabuk."
+    },
+    {
+      "id": "OshabiWhenHarvesting8",
+      "topic": "Oshabi When Harvesting 8",
+      "en": "Don't let it make a mess.",
+      "tr": "Ortalığı batırmasına izin verme."
+    },
+    {
+      "id": "OshabiWhenFightEnds1",
+      "topic": "Oshabi When Fight Ends 1",
+      "en": "Hmph.",
+      "tr": "Hmph."
+    },
+    {
+      "id": "OshabiWhenFightEnds2",
+      "topic": "Oshabi When Fight Ends 2",
+      "en": "I'll get this cleaned up.",
+      "tr": "Ben burayı toplarım."
+    },
+    {
+      "id": "OshabiWhenFightEnds3",
+      "topic": "Oshabi When Fight Ends 3",
+      "en": "Plenty of fertiliser.",
+      "tr": "Bol bol gübre."
+    },
+    {
+      "id": "OshabiWhenFightEnds4",
+      "topic": "Oshabi When Fight Ends 4",
+      "en": "What a mess.",
+      "tr": "Ne pislik."
+    },
+    {
+      "id": "OshabiWhenFightEnds5",
+      "topic": "Oshabi When Fight Ends 5",
+      "en": "Hmph.",
+      "tr": "Hmph."
+    },
+    {
+      "id": "OshabiWhenFightEnds6",
+      "topic": "Oshabi When Fight Ends 6",
+      "en": "I'll get this cleaned up.",
+      "tr": "Ben burayı toplarım."
+    },
+    {
+      "id": "OshabiWhenFightEnds7",
+      "topic": "Oshabi When Fight Ends 7",
+      "en": "Plenty of fertiliser.",
+      "tr": "Bol bol gübre."
+    },
+    {
+      "id": "OshabiWhenFightEnds8",
+      "topic": "Oshabi When Fight Ends 8",
+      "en": "What a mess.",
+      "tr": "Ne pislik."
+    },
+    {
+      "id": "OshabiHighLevelIntroduction",
+      "topic": "Oshabi High Level Introduction",
+      "en": "I am Oshabi, a child of the Azmeri. I was born on Wraeclast, I have lived my whole life on Wraeclast, and I will die on Wraeclast. And when that day comes, with its blessing, I hope I will stay dead. \r\n\r\nWe Azmeri are few, but when the land's whispers grew silent, my brothers and sisters turned their backs on me. In that, exile, we have something in common.\r\n\r\nI have made this long journey in search of one like yourself. You possess might and power. Though you are in no need of a job, I have one to offer you anyway. \r\n\r\nOn your journeys, you may come across a blister in the land, within which hide seeds. Seek these seeds out, and when you do, I will seek you out.",
+      "tr": "Ben Oshabi, Azmerilerin bir çocuğuyum. Wraeclast'ta doğdum, bütün ömrümü Wraeclast'ta geçirdim, Wraeclast'ta öleceğim. O gün geldiğinde, onun lütfuyla, umarım ölü kalırım.\r\n\r\nBiz Azmeriler azız, ama toprağın fısıltıları sustuğunda kardeşlerim bana sırt çevirdi. Sürgün, bu konuda ikimizin ortak bir yanı var.\r\n\r\nBu uzun yolculuğu senin gibi birini aramak için yaptım. Kudretin ve gücün var. İşe ihtiyacın olmasa da yine de sana bir iş önereceğim.\r\n\r\nYolculuklarında toprakta, içinde tohum saklayan bir kabarcığa rastlayabilirsin. O tohumları ara, bulduğunda ben de seni ararım."
+    },
+    {
+      "id": "OshabiHighLevelFirstMissionOne",
+      "topic": "Oshabi High Level First Mission One",
+      "en": "These are the very seeds we discussed. Take the seeds and follow me. I have something to show you.",
+      "tr": "Konuştuğumuz tohumlar bunlar. Tohumları al ve beni izle. Sana göstereceğim bir şey var."
+    }
+  ]
+}

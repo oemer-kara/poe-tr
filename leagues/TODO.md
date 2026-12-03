@@ -22,12 +22,12 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `synthesis` | 10 / 415 | 4 | [ ] |
 | `affliction` | 0 / 323 | 6 | [ ] |
 | `legion` | 0 / 318 | 7 | [ ] |
-| `unsorted-boss-shouts` | 0 / 237 | 16 | [ ] |
-| `delve` | 0 / 191 | 5 | [ ] |
-| `delirium` | 0 / 168 | 1 | [ ] |
-| `necropolis` | 0 / 166 | 1 | [ ] |
-| `harvest` | 0 / 104 | 2 | [ ] |
-| `blight` | 0 / 72 | 2 | [ ] |
-| `incursion` | 0 / 62 | 2 | [ ] |
-| `bestiary` | 0 / 46 | 1 | [ ] |
-| `abyss` | 0 / 3 | 1 | [ ] |
+| `bestiary` | 46 / 46 | 1 | [x] |
+| `incursion` | 62 / 62 | 2 | [x] |
+| `delve` | 191 / 191 | 5 | [x] |
+| `blight` | 72 / 72 | 2 | [x] |
+| `delirium` | 168 / 168 | 1 | [x] |
+| `harvest` | 104 / 104 | 2 | [x] |
+| `unsorted-boss-shouts` | 237 / 237 | 16 | [x] |
+| `necropolis` | 166 / 166 | 1 | [x] |
+| `abyss` | 3 / 3 | 1 | [x] |

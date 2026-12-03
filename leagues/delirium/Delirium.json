@@ -1,0 +1,1014 @@
+{
+  "npc": "Delirium",
+  "league": "delirium",
+  "dialogues": [
+    {
+      "id": "DeliriumVoiceEventOne",
+      "topic": "Delirium Voice Event One",
+      "en": "Someone wants you dead...",
+      "tr": "Biri ölmeni istiyor..."
+    },
+    {
+      "id": "DeliriumVoiceEventTwo",
+      "topic": "Delirium Voice Event Two",
+      "en": "And the rivers ran red with the blood of innocents...",
+      "tr": "Ve nehirler masumların kanıyla kızıla boyandı..."
+    },
+    {
+      "id": "DeliriumVoiceEventThree",
+      "topic": "Delirium Voice Event Three",
+      "en": "You are being followed...",
+      "tr": "Peşindeler..."
+    },
+    {
+      "id": "DeliriumVoiceEventFour",
+      "topic": "Delirium Voice Event Four",
+      "en": "Fear controls you.",
+      "tr": "Seni korku yönetiyor."
+    },
+    {
+      "id": "DeliriumVoiceEventFive",
+      "topic": "Delirium Voice Event Five",
+      "en": "You are completely alone.",
+      "tr": "Tamamen yalnızsın."
+    },
+    {
+      "id": "DeliriumVoiceEventSix",
+      "topic": "Delirium Voice Event Six",
+      "en": "Guilt is weighing you down.",
+      "tr": "Suçluluk seni aşağı çekiyor."
+    },
+    {
+      "id": "DeliriumVoiceEventSeven",
+      "topic": "Delirium Voice Event Seven",
+      "en": "No one will remember you.",
+      "tr": "Seni kimse hatırlamayacak."
+    },
+    {
+      "id": "DeliriumVoiceEventEight",
+      "topic": "Delirium Voice Event Eight",
+      "en": "Time is an illusion.",
+      "tr": "Zaman bir yanılsama."
+    },
+    {
+      "id": "DeliriumVoiceEventNine",
+      "topic": "Delirium Voice Event Nine",
+      "en": "This world is an illusion.",
+      "tr": "Bu dünya bir yanılsama."
+    },
+    {
+      "id": "DeliriumVoiceEventTen",
+      "topic": "Delirium Voice Event Ten",
+      "en": "Your greed will be your downfall.",
+      "tr": "Açgözlülüğün sonun olacak."
+    },
+    {
+      "id": "DeliriumVoiceEventEleven",
+      "topic": "Delirium Voice Event Eleven",
+      "en": "Your actions serve no one.",
+      "tr": "Yaptıkların kimseye yaramıyor."
+    },
+    {
+      "id": "DeliriumVoiceEventTwelve",
+      "topic": "Delirium Voice Event Twelve",
+      "en": "You are your own worst enemy.",
+      "tr": "En kötü düşmanın sensin."
+    },
+    {
+      "id": "DeliriumVoiceEventThirteen",
+      "topic": "Delirium Voice Event Thirteen",
+      "en": "Rich and poor alike are destined to rot.",
+      "tr": "Zengin de fakir de çürümeye mahkûm."
+    },
+    {
+      "id": "DeliriumVoiceArea1-",
+      "topic": "Delirium Voice Area 1-",
+      "en": "Farewell Innocence, and hello, my agent of anarchy. It appears I've returned just in time for the party...",
+      "tr": "Elveda Innocence, hoş geldin anarşi ajanım. Görünüşe göre partiye tam vaktinde döndüm..."
+    },
+    {
+      "id": "DeliriumVoiceArea2-",
+      "topic": "Delirium Voice Area 2-",
+      "en": "I know you can hear me, exile. You're not mad... not yet...",
+      "tr": "Beni duyabildiğini biliyorum sürgün. Deli değilsin... henüz..."
+    },
+    {
+      "id": "DeliriumVoiceArea3-",
+      "topic": "Delirium Voice Area 3-",
+      "en": "What magnificent monuments to mortal absurdity. Yet it is somehow... aspirational.",
+      "tr": "Ölümlü saçmalığına ne muhteşem anıtlar. Yine de nasılsa... özendirici."
+    },
+    {
+      "id": "DeliriumVoiceArea4-",
+      "topic": "Delirium Voice Area 4-",
+      "en": "If only you knew what this place truly hides...",
+      "tr": "Keşke bu yerin gerçekte neyi sakladığını bilseydin..."
+    },
+    {
+      "id": "DeliriumVoiceArea5-",
+      "topic": "Delirium Voice Area 5-",
+      "en": "Flames and madness. I'm so glad I didn't miss the fun.",
+      "tr": "Alevler ve delilik. Eğlenceyi kaçırmadığıma çok sevindim."
+    },
+    {
+      "id": "DeliriumVoiceArea6-",
+      "topic": "Delirium Voice Area 6-",
+      "en": "One person's beginning is another's end. I wonder what your end will begin...",
+      "tr": "Birinin başı, bir başkasının sonu. Senin sonun neyi başlatacak, merak ediyorum..."
+    },
+    {
+      "id": "DeliriumVoiceArea7-",
+      "topic": "Delirium Voice Area 7-",
+      "en": "Death still crashes upon the sands. But who are these new inhabitants?",
+      "tr": "Ölüm hâlâ kumlara çarpıyor. Peki bu yeni sakinler kim?"
+    },
+    {
+      "id": "DeliriumVoiceArea8-",
+      "topic": "Delirium Voice Area 8-",
+      "en": "Feel compelled to stride beneath the waves? Perhaps you should.",
+      "tr": "Dalgaların altında yürümek için bir dürtü mü duyuyorsun? Belki yürümelisin."
+    },
+    {
+      "id": "DeliriumVoiceArea9-",
+      "topic": "Delirium Voice Area 9-",
+      "en": "The God of War has reshaped this region. He's always been... unimaginative.",
+      "tr": "Savaş Tanrısı bu bölgeyi yeniden biçimlendirmiş. Hep... hayal gücünden yoksundu."
+    },
+    {
+      "id": "DeliriumVoiceArea10-",
+      "topic": "Delirium Voice Area 10-",
+      "en": "Tukohama is expecting you... Don't keep him waiting.",
+      "tr": "Tukohama seni bekliyor... Onu bekletme."
+    },
+    {
+      "id": "DeliriumVoiceArea11-",
+      "topic": "Delirium Voice Area 11-",
+      "en": "New paths lead to new nightmares.",
+      "tr": "Yeni yollar yeni kâbuslara çıkar."
+    },
+    {
+      "id": "DeliriumVoiceArea12-",
+      "topic": "Delirium Voice Area 12-",
+      "en": "Are you any more free than the bones trapped down here? Or are you caught in a prison of a different kind?",
+      "tr": "Burada hapsolmuş kemiklerden daha mı özgürsün? Yoksa başka türden bir hapishanede mi yakalandın?"
+    },
+    {
+      "id": "DeliriumVoiceArea13-",
+      "topic": "Delirium Voice Area 13-",
+      "en": "Climb to great heights, only to leap... You feel the temptation, do you not?",
+      "tr": "Büyük yüksekliklere tırman, sadece atlamak için... Cazibeyi hissediyorsun, değil mi?"
+    },
+    {
+      "id": "DeliriumVoiceArea14-",
+      "topic": "Delirium Voice Area 14-",
+      "en": "The Soul Drinker... Abberath awaits...",
+      "tr": "Ruh İçen... Abberath bekliyor..."
+    },
+    {
+      "id": "DeliriumVoiceArea15-",
+      "topic": "Delirium Voice Area 15-",
+      "en": "The Puppet Mistress is calling your name...",
+      "tr": "Kukla Hanım adını çağırıyor..."
+    },
+    {
+      "id": "DeliriumVoiceArea16-",
+      "topic": "Delirium Voice Area 16-",
+      "en": "Can you hear it, exile? Madness approaches.",
+      "tr": "Duyuyor musun sürgün? Delilik yaklaşıyor."
+    },
+    {
+      "id": "DeliriumVoiceArea17-",
+      "topic": "Delirium Voice Area 17-",
+      "en": "Life would be so much simpler if you accepted Ryslatha's offer...",
+      "tr": "Ryslatha'nın teklifini kabul etsen hayat çok daha basit olurdu..."
+    },
+    {
+      "id": "DeliriumVoiceArea18-",
+      "topic": "Delirium Voice Area 18-",
+      "en": "Salt on the wind... The river sours. The King has returned.",
+      "tr": "Rüzgârda tuz... Nehir ekşiyor. Kral döndü."
+    },
+    {
+      "id": "DeliriumVoiceArea19-",
+      "topic": "Delirium Voice Area 19-",
+      "en": "Are you being led into a trap?",
+      "tr": "Bir tuzağa mı sürükleniyorsun?"
+    },
+    {
+      "id": "DeliriumVoiceArea20-",
+      "topic": "Delirium Voice Area 20-",
+      "en": "He calls to you from beyond the horizon...",
+      "tr": "Ufkun ötesinden sana sesleniyor..."
+    },
+    {
+      "id": "DeliriumVoiceArea21-",
+      "topic": "Delirium Voice Area 21-",
+      "en": "The Lord of Salt and Sea shall set you free... Well, your soul anyway.",
+      "tr": "Tuzun ve Denizin Efendisi seni özgür bırakacak... Neyse, ruhunu."
+    },
+    {
+      "id": "DeliriumVoiceArea22-",
+      "topic": "Delirium Voice Area 22-",
+      "en": "All these rotten rattlers were brought down by your hand. Will they return the favour?",
+      "tr": "Bu çürümüş çıngıraklıların hepsini senin elin yıktı. Onlar da iyiliğine karşılık verecek mi?"
+    },
+    {
+      "id": "DeliriumVoiceArea23-",
+      "topic": "Delirium Voice Area 23-",
+      "en": "It was madness which strangled this place. You can feel it, can't you?",
+      "tr": "Burayı boğan delilikti. Hissedebiliyorsun, değil mi?"
+    },
+    {
+      "id": "DeliriumVoiceArea24-",
+      "topic": "Delirium Voice Area 24-",
+      "en": "Look what faith does. Ignore not this lesson.",
+      "tr": "İnancın neler yaptığına bak. Bu dersi gözden kaçırma."
+    },
+    {
+      "id": "DeliriumVoiceArea25-",
+      "topic": "Delirium Voice Area 25-",
+      "en": "Noplace better to hide your heresy than right beneath the bishop's nose...",
+      "tr": "Sapkınlığını saklamak için piskoposun burnunun dibinden iyi yer yok..."
+    },
+    {
+      "id": "DeliriumVoiceArea26-",
+      "topic": "Delirium Voice Area 26-",
+      "en": "Skill bound by logic built this grim sanctuary. Madness tore it down.",
+      "tr": "Mantığa bağlı beceri bu kasvetli sığınağı kurdu. Delilik yıktı."
+    },
+    {
+      "id": "DeliriumVoiceArea27-",
+      "topic": "Delirium Voice Area 27-",
+      "en": "Such magnificent talent. And you wish to ruin it...",
+      "tr": "Ne muhteşem yetenek. Ve sen onu mahvetmek istiyorsun..."
+    },
+    {
+      "id": "DeliriumVoiceArea28-",
+      "topic": "Delirium Voice Area 28-",
+      "en": "Deeper still, exile. Deeper still.",
+      "tr": "Daha derine sürgün. Daha derine."
+    },
+    {
+      "id": "DeliriumVoiceArea29-",
+      "topic": "Delirium Voice Area 29-",
+      "en": "The walls are closing in...",
+      "tr": "Duvarlar daralıyor..."
+    },
+    {
+      "id": "DeliriumVoiceArea30-",
+      "topic": "Delirium Voice Area 30-",
+      "en": "Ralakesh... My brother has been busy, hasn't he...",
+      "tr": "Ralakesh... Kardeşim meşgulmüş, değil mi..."
+    },
+    {
+      "id": "DeliriumVoiceArea31-",
+      "topic": "Delirium Voice Area 31-",
+      "en": "Can you feel it? Despair, thick as cloth.",
+      "tr": "Hissediyor musun? Umutsuzluk, kumaş kadar kalın."
+    },
+    {
+      "id": "DeliriumVoiceArea32-",
+      "topic": "Delirium Voice Area 32-",
+      "en": "Gruthkul got a lot less fun after, you know, all her children died. Not my fault.",
+      "tr": "Gruthkul, hani, bütün çocukları öldükten sonra pek eğlenceli olmaktan çıktı. Benim suçum değil."
+    },
+    {
+      "id": "DeliriumVoiceArea33-",
+      "topic": "Delirium Voice Area 33-",
+      "en": "Great works require a touch of insanity.",
+      "tr": "Büyük işler biraz delilik ister."
+    },
+    {
+      "id": "DeliriumVoiceArea34-",
+      "topic": "Delirium Voice Area 34-",
+      "en": "An entire civilization caught in a blood-hungry frenzy. What a delight it was to witness.",
+      "tr": "Bütün bir medeniyet kana susamış bir çılgınlığa kapılmış. Tanık olmak ne zevkti."
+    },
+    {
+      "id": "DeliriumVoiceArea35-",
+      "topic": "Delirium Voice Area 35-",
+      "en": "The Mother of Shadows makes herself known.",
+      "tr": "Gölgelerin Anası kendini belli ediyor."
+    },
+    {
+      "id": "DeliriumVoiceArea36-",
+      "topic": "Delirium Voice Area 36-",
+      "en": "Nice of you to help rid Sin of his former lover. I'd have told him exactly where he could put such a request.",
+      "tr": "Sin'in eski sevgilisinden kurtulmasına yardım etmen ne kadar nazik. Ben ona böyle bir isteği nereye sokabileceğini tam olarak söylerdim."
+    },
+    {
+      "id": "DeliriumVoiceArea37-",
+      "topic": "Delirium Voice Area 37-",
+      "en": "What were such large walls trying to keep out? Or... keep in...?",
+      "tr": "O kadar büyük duvarlar neyi dışarıda tutmaya çalışıyordu? Ya da... içeride...?"
+    },
+    {
+      "id": "DeliriumVoiceArea38-",
+      "topic": "Delirium Voice Area 38-",
+      "en": "Take a deep breath, exile. That is the smell of civilised society.",
+      "tr": "Derin bir nefes al sürgün. Medeni toplumun kokusu bu."
+    },
+    {
+      "id": "DeliriumVoiceArea39-",
+      "topic": "Delirium Voice Area 39-",
+      "en": "Why do mortals insist on burying all the fun things?",
+      "tr": "Ölümlüler neden bütün eğlenceli şeyleri gömmekte ısrar ediyor?"
+    },
+    {
+      "id": "DeliriumVoiceArea40-",
+      "topic": "Delirium Voice Area 40-",
+      "en": "My greatest regret is not being there to witness the bedlam that led to the state of this city.",
+      "tr": "En büyük pişmanlığım, bu şehri bu hâle getiren kargaşaya tanık olamamak."
+    },
+    {
+      "id": "DeliriumVoiceArea41-",
+      "topic": "Delirium Voice Area 41-",
+      "en": "Run through your tunnels, ugly little rat! Pick up your scraps! Beware of the cat!",
+      "tr": "Tünellerinde koş çirkin küçük fare! Kırıntılarını topla! Kediye dikkat et!"
+    },
+    {
+      "id": "DeliriumVoiceArea42-",
+      "topic": "Delirium Voice Area 42-",
+      "en": "This looks like a lovely spot to lay down and die, exile.",
+      "tr": "Burası uzanıp ölmek için hoş bir yere benziyor sürgün."
+    },
+    {
+      "id": "DeliriumVoiceArea43-",
+      "topic": "Delirium Voice Area 43-",
+      "en": "Oh, this brings back memories. Solaris was not so gaudy when I knew her.",
+      "tr": "Ah, bu bana anıları getiriyor. Solaris'i tanıdığımda bu kadar gösterişli değildi."
+    },
+    {
+      "id": "DeliriumVoiceArea44-",
+      "topic": "Delirium Voice Area 44-",
+      "en": "They used to be so close, you know... The Celestial Sisters.",
+      "tr": "Bilirsin, eskiden ne kadar yakındılar... Gök Kardeşler."
+    },
+    {
+      "id": "DeliriumVoiceArea45-",
+      "topic": "Delirium Voice Area 45-",
+      "en": "Such grand monuments built to honour a petty hot-head.",
+      "tr": "Ufak tefek bir sıcak kafayı yüceltmek için ne görkemli anıtlar dikmişler."
+    },
+    {
+      "id": "DeliriumVoiceArea46-",
+      "topic": "Delirium Voice Area 46-",
+      "en": "Parade your victories, hide your defeats. Mortals are so insecure.",
+      "tr": "Zaferlerini sergile, yenilgilerini sakla. Ölümlüler çok güvensiz."
+    },
+    {
+      "id": "DeliriumVoiceArea47-",
+      "topic": "Delirium Voice Area 47-",
+      "en": "That little creep is near. How exciting.",
+      "tr": "O küçük sürüngen yakın. Ne heyecanlı."
+    },
+    {
+      "id": "DeliriumVoiceArea48-",
+      "topic": "Delirium Voice Area 48-",
+      "en": "Yugul, the silver terror. Now we shall see what you're made of, exile.",
+      "tr": "Yugul, gümüş dehşet. Şimdi neyden yapıldığını göreceğiz sürgün."
+    },
+    {
+      "id": "DeliriumVoiceArea49-",
+      "topic": "Delirium Voice Area 49-",
+      "en": "I'd not have wasted so much stone on these sisters.",
+      "tr": "Ben bu kardeşlere bu kadar taş harcamazdım."
+    },
+    {
+      "id": "DeliriumVoiceArea50-",
+      "topic": "Delirium Voice Area 50-",
+      "en": "Lunaris was always the moody one.",
+      "tr": "Lunaris hep huysuz olandı."
+    },
+    {
+      "id": "DeliriumVoiceArea51-",
+      "topic": "Delirium Voice Area 51-",
+      "en": "It wasn't hard to turn them against each other. A little nudge here and there. That's all it took.",
+      "tr": "Onları birbirine düşürmek zor olmadı. Şuradan buradan ufak bir dürtü. Hepsi bu kadar."
+    },
+    {
+      "id": "DeliriumVoiceArea52-",
+      "topic": "Delirium Voice Area 52-",
+      "en": "You wish to fight the very skies themselves. Win or lose, this will be a pleasure to see.",
+      "tr": "Göklerin kendisiyle savaşmak istiyorsun. Kazansan da kaybetsen de izlemesi bir zevk olacak."
+    },
+    {
+      "id": "DeliriumVoiceArea53-",
+      "topic": "Delirium Voice Area 53-",
+      "en": "Take a sip. What's the worst that could happen?",
+      "tr": "Bir yudum al. En kötü ne olabilir ki?"
+    },
+    {
+      "id": "DeliriumVoiceArea54-",
+      "topic": "Delirium Voice Area 54-",
+      "en": "You're quite the slaughterer. Should I be wary of you?",
+      "tr": "Tam bir katliamcısın. Senden çekinmeli miyim?"
+    },
+    {
+      "id": "DeliriumVoiceArea55-",
+      "topic": "Delirium Voice Area 55-",
+      "en": "Savour the sand that stings your face. It is a reminder that I still let you live.",
+      "tr": "Yüzünü yakan kumun tadını çıkar. Seni hâlâ yaşattığımın hatırlatıcısı."
+    },
+    {
+      "id": "DeliriumVoiceArea56-",
+      "topic": "Delirium Voice Area 56-",
+      "en": "You cannot slay gods. Gods are immortal. Do you question what you are told?",
+      "tr": "Tanrıları öldüremezsin. Tanrılar ölümsüzdür. Sana söylenenleri sorguluyor musun?"
+    },
+    {
+      "id": "DeliriumVoiceArea57-",
+      "topic": "Delirium Voice Area 57-",
+      "en": "Sin is sending you to slay his daughter now, too? You'd think he would be more upset...",
+      "tr": "Sin şimdi kendi kızını da mı öldürmen için gönderiyor? Daha çok üzülmesini beklerdin..."
+    },
+    {
+      "id": "DeliriumVoiceArea58-",
+      "topic": "Delirium Voice Area 58-",
+      "en": "Why do you believe Sin can be trusted?",
+      "tr": "Sin'e neden güvenilebileceğine inanıyorsun?"
+    },
+    {
+      "id": "DeliriumVoiceArea59-",
+      "topic": "Delirium Voice Area 59-",
+      "en": "It was Sin's creation that brought about Wraeclast's ruin. We are simply here to restore it.",
+      "tr": "Wraeclast'ın yıkımına yol açan Sin'in yaratımıydı. Biz sadece onu onarmaya geldik."
+    },
+    {
+      "id": "DeliriumVoiceArea60-",
+      "topic": "Delirium Voice Area 60-",
+      "en": "Garukhan nests near. What I wouldn't give to relive the halcyon days of ancient Keth, when we kept mortals in their rightful place.",
+      "tr": "Garukhan yakında yuva yapmış. Antik Keth'in o altın günlerini yeniden yaşamak için neler vermezdim, ölümlüleri hak ettikleri yerde tuttuğumuz zamanlar."
+    },
+    {
+      "id": "DeliriumVoiceArea61-",
+      "topic": "Delirium Voice Area 61-",
+      "en": "Technology is a poor substitute for power.",
+      "tr": "Teknoloji güce zayıf bir alternatif."
+    },
+    {
+      "id": "DeliriumVoiceArea62-",
+      "topic": "Delirium Voice Area 62-",
+      "en": "I will not miss this thing's strangling slumber.",
+      "tr": "Bu şeyin boğucu uykusunu özlemeyeceğim."
+    },
+    {
+      "id": "DeliriumVoiceArea63-",
+      "topic": "Delirium Voice Area 63-",
+      "en": "The smell is bad, but the tenants are worse...",
+      "tr": "Koku kötü ama kiracılar daha kötü..."
+    },
+    {
+      "id": "DeliriumVoiceArea64-",
+      "topic": "Delirium Voice Area 64-",
+      "en": "Once more into the bleeding heart of fury and depravity.",
+      "tr": "Bir kez daha öfke ve sapkınlığın kanayan kalbine."
+    },
+    {
+      "id": "DeliriumVoiceArea65-",
+      "topic": "Delirium Voice Area 65-",
+      "en": "You seek to end the madness, yet you were its herald. It was you who allowed Kitava's return.",
+      "tr": "Delilik bitsin istiyorsun ama onun habercisi sendin. Kitava'nın dönüşüne izin veren sendin."
+    },
+    {
+      "id": "DeliriumVoiceArea66-",
+      "topic": "Delirium Voice Area 66-",
+      "en": "Faith is born in the strangest of places.",
+      "tr": "İnanç en tuhaf yerlerde doğar."
+    },
+    {
+      "id": "DeliriumVoiceArea67-",
+      "topic": "Delirium Voice Area 67-",
+      "en": "Such fine trinkets show their true value in times of crisis.",
+      "tr": "Böyle güzel süs eşyaları gerçek değerini kriz zamanlarında gösterir."
+    },
+    {
+      "id": "DeliriumVoiceArea68-",
+      "topic": "Delirium Voice Area 68-",
+      "en": "Order is ephemeral. Chaos is the natural state of things.",
+      "tr": "Düzen geçici. Kaos şeylerin doğal hâli."
+    },
+    {
+      "id": "DeliriumVoiceArea69-",
+      "topic": "Delirium Voice Area 69-",
+      "en": "Nothing shatters sanity quite like blind faith.",
+      "tr": "Hiçbir şey akıl sağlığını kör inanç kadar paramparça etmez."
+    },
+    {
+      "id": "DeliriumVoiceArea70-",
+      "topic": "Delirium Voice Area 70-",
+      "en": "How deep do the dead dwell? How many will stand atop your own bones?",
+      "tr": "Ölüler ne kadar derinde yaşıyor? Kaç kişi senin kemiklerinin üzerinde duracak?"
+    },
+    {
+      "id": "DeliriumVoiceArea71-",
+      "topic": "Delirium Voice Area 71-",
+      "en": "Kitava will welcome you with open jaws.",
+      "tr": "Kitava seni açık çenelerle karşılayacak."
+    },
+    {
+      "id": "DeliriumVoiceArea72-",
+      "topic": "Delirium Voice Area 72-",
+      "en": "You walk through the corridors of madness and into the mouth of death itself. I do believe you have finally lost your mind.",
+      "tr": "Delilik koridorlarından geçip ölümün ağzına yürüyorsun. Sanırım nihayet aklını kaçırdın."
+    },
+    {
+      "id": "DeliriumVoiceRandomRandom",
+      "topic": "Delirium Voice Random Random",
+      "en": "Your tolerance of the intolerable is admirable.",
+      "tr": "Katlanılmaz olana katlanman takdire şayan."
+    },
+    {
+      "id": "DeliriumVoiceRandom2",
+      "topic": "Delirium Voice Random 2",
+      "en": "What will be the straw that finally breaks you? I will find it.",
+      "tr": "Seni sonunda kıracak son damla ne olacak? Onu bulacağım."
+    },
+    {
+      "id": "DeliriumVoiceRandom3",
+      "topic": "Delirium Voice Random 3",
+      "en": "I will never stop searching for that which sends you spiralling into the abyss.",
+      "tr": "Seni uçuruma sürükleyecek şeyi aramaktan asla vazgeçmeyeceğim."
+    },
+    {
+      "id": "DeliriumVoiceRandom4",
+      "topic": "Delirium Voice Random 4",
+      "en": "You cannot stop death.",
+      "tr": "Ölümü durduramazsın."
+    },
+    {
+      "id": "DeliriumVoiceRandom5",
+      "topic": "Delirium Voice Random 5",
+      "en": "Your life will end, and you will be forgotten.",
+      "tr": "Hayatın sona erecek ve unutulacaksın."
+    },
+    {
+      "id": "DeliriumVoiceRandom6",
+      "topic": "Delirium Voice Random 6",
+      "en": "This is all in your head.",
+      "tr": "Hepsi kafanın içinde."
+    },
+    {
+      "id": "DeliriumVoiceRandom7",
+      "topic": "Delirium Voice Random 7",
+      "en": "This is all an illusion.",
+      "tr": "Hepsi bir yanılsama."
+    },
+    {
+      "id": "DeliriumVoiceRandom8",
+      "topic": "Delirium Voice Random 8",
+      "en": "Nothing you do will be remembered.",
+      "tr": "Yaptığın hiçbir şey hatırlanmayacak."
+    },
+    {
+      "id": "DeliriumVoiceRandom9",
+      "topic": "Delirium Voice Random 9",
+      "en": "They <i>{are} out to get you.",
+      "tr": "Seni <i>{gerçekten} avlıyorlar."
+    },
+    {
+      "id": "DeliriumVoiceRandom10",
+      "topic": "Delirium Voice Random 10",
+      "en": "They are plotting against you.",
+      "tr": "Sana karşı komplo kuruyorlar."
+    },
+    {
+      "id": "DeliriumVoiceRandom11",
+      "topic": "Delirium Voice Random 11",
+      "en": "You are the only one who matters.",
+      "tr": "Önemli olan tek kişi sensin."
+    },
+    {
+      "id": "DeliriumVoiceRandom12",
+      "topic": "Delirium Voice Random 12",
+      "en": "You are greater than a god. Untouchable.",
+      "tr": "Bir tanrıdan da büyüksün. Dokunulmazsın."
+    },
+    {
+      "id": "DeliriumVoiceRandom13",
+      "topic": "Delirium Voice Random 13",
+      "en": "You have already done this before. You are caught in a loop.",
+      "tr": "Bunu daha önce yaptın. Bir döngüye yakalandın."
+    },
+    {
+      "id": "DeliriumVoiceRandom14",
+      "topic": "Delirium Voice Random 14",
+      "en": "Your life will leave no trace.",
+      "tr": "Hayatın iz bırakmayacak."
+    },
+    {
+      "id": "DeliriumVoiceRandom15",
+      "topic": "Delirium Voice Random 15",
+      "en": "You will die alone and afraid.",
+      "tr": "Yalnız ve korkmuş öleceksin."
+    },
+    {
+      "id": "DeliriumVoiceRandom16",
+      "topic": "Delirium Voice Random 16",
+      "en": "Everything you have done has only made things worse.",
+      "tr": "Yaptığın her şey durumu sadece kötüleştirdi."
+    },
+    {
+      "id": "DeliriumVoiceRandom17",
+      "topic": "Delirium Voice Random 17",
+      "en": "You will be remembered as a traitor and a tyrant.",
+      "tr": "Hain ve zorba olarak anılacaksın."
+    },
+    {
+      "id": "DeliriumVoiceRandom18",
+      "topic": "Delirium Voice Random 18",
+      "en": "You are the cause of great misery.",
+      "tr": "Büyük sefaletin sebebi sensin."
+    },
+    {
+      "id": "DeliriumVoiceRandom19",
+      "topic": "Delirium Voice Random 19",
+      "en": "You have fabricated your entire memory.",
+      "tr": "Bütün hafızanı sen uydurdun."
+    },
+    {
+      "id": "DeliriumVoiceRandom20",
+      "topic": "Delirium Voice Random 20",
+      "en": "You are being controlled by greater forces.",
+      "tr": "Daha büyük güçler seni kontrol ediyor."
+    },
+    {
+      "id": "DeliriumVoiceRandom21",
+      "topic": "Delirium Voice Random 21",
+      "en": "Nothing you have done was real.",
+      "tr": "Yaptığın hiçbir şey gerçek değildi."
+    },
+    {
+      "id": "DeliriumVoiceRandom22",
+      "topic": "Delirium Voice Random 22",
+      "en": "Your life has been one long lie.",
+      "tr": "Hayatın tek bir uzun yalan oldu."
+    },
+    {
+      "id": "DeliriumVoiceRandom23",
+      "topic": "Delirium Voice Random 23",
+      "en": "They are using you. Everyone is simply using you.",
+      "tr": "Seni kullanıyorlar. Herkes seni sadece kullanıyor."
+    },
+    {
+      "id": "DeliriumVoiceRandom24",
+      "topic": "Delirium Voice Random 24",
+      "en": "You will never get that which you seek.",
+      "tr": "Aradığına asla ulaşamayacaksın."
+    },
+    {
+      "id": "DeliriumVoiceRandom25",
+      "topic": "Delirium Voice Random 25",
+      "en": "They are getting closer. They will find you and they will destroy you.",
+      "tr": "Yaklaşıyorlar. Seni bulup yok edecekler."
+    },
+    {
+      "id": "DeliriumVoiceRandom26",
+      "topic": "Delirium Voice Random 26",
+      "en": "They know all your secrets. Nothing is hidden from their view.",
+      "tr": "Bütün sırlarını biliyorlar. Gözlerinden hiçbir şey saklı değil."
+    },
+    {
+      "id": "DeliriumVoiceRandom27",
+      "topic": "Delirium Voice Random 27",
+      "en": "You have experienced no real pain. That will soon change.",
+      "tr": "Henüz gerçek acı çekmedin. Bu yakında değişecek."
+    },
+    {
+      "id": "DeliriumVoiceRandom28",
+      "topic": "Delirium Voice Random 28",
+      "en": "All suffering in this world stems from your actions.",
+      "tr": "Bu dünyadaki bütün acılar senin eylemlerinden doğuyor."
+    },
+    {
+      "id": "DeliriumVoiceRandom29",
+      "topic": "Delirium Voice Random 29",
+      "en": "Feeling OK...? You're looking a little pale, exile...",
+      "tr": "İyi misin...? Biraz solgun görünüyorsun sürgün..."
+    },
+    {
+      "id": "DeliriumVoiceRandom30",
+      "topic": "Delirium Voice Random 30",
+      "en": "Ohh, the weary traveller draws close to the end of its life!",
+      "tr": "Ohh, yorgun yolcu ömrünün sonuna yaklaşıyor!"
+    },
+    {
+      "id": "DeliriumVoiceRandom31",
+      "topic": "Delirium Voice Random 31",
+      "en": "Still alive, exile? For now...",
+      "tr": "Hâlâ hayatta mısın sürgün? Şimdilik..."
+    },
+    {
+      "id": "DeliriumVoiceRandom32",
+      "topic": "Delirium Voice Random 32",
+      "en": "You are rotting from the inside out.",
+      "tr": "İçeriden dışarıya doğru çürüyorsun."
+    },
+    {
+      "id": "DeliriumVoiceRandom33",
+      "topic": "Delirium Voice Random 33",
+      "en": "Everyone you trust has been replaced by illusions. They are trying to get you.",
+      "tr": "Güvendiğin herkes yanılsamalarla değiştirildi. Seni yakalamaya çalışıyorlar."
+    },
+    {
+      "id": "DeliriumVoiceRandom34",
+      "topic": "Delirium Voice Random 34",
+      "en": "My lord, you are murdering innocent souls!",
+      "tr": "Lordum, masum ruhları öldürüyorsunuz!"
+    },
+    {
+      "id": "DeliriumVoiceRandom35",
+      "topic": "Delirium Voice Random 35",
+      "en": "Time is a veil. You exist in the singular eternity.",
+      "tr": "Zaman bir perde. Sen tekil sonsuzlukta var olursun."
+    },
+    {
+      "id": "DeliriumVoiceRandom36",
+      "topic": "Delirium Voice Random 36",
+      "en": "You can never die. Why don't you test it...?",
+      "tr": "Asla ölemezsin. Neden denemiyorsun...?"
+    },
+    {
+      "id": "DeliriumVoiceRandom37",
+      "topic": "Delirium Voice Random 37",
+      "en": "The face that stares back in the mirror is a stranger.",
+      "tr": "Aynadan sana bakan yüz bir yabancı."
+    },
+    {
+      "id": "DeliriumVoiceRandom38",
+      "topic": "Delirium Voice Random 38",
+      "en": "Why don't you lay down your weapons and talk it over...?",
+      "tr": "Silahlarını bırakıp konuşsak nasıl olur...?"
+    },
+    {
+      "id": "DeliriumVoiceRandom39",
+      "topic": "Delirium Voice Random 39",
+      "en": "You are destined to bring ruin to all you touch.",
+      "tr": "Dokunduğun her şeye yıkım getirmeye mahkûmsun."
+    },
+    {
+      "id": "DeliriumVoiceRandom40",
+      "topic": "Delirium Voice Random 40",
+      "en": "They will all abandon you when they learn the truth.",
+      "tr": "Gerçeği öğrenince hepsi seni terk edecek."
+    },
+    {
+      "id": "DeliriumVoiceRandom41",
+      "topic": "Delirium Voice Random 41",
+      "en": "You will be captured, stupid beast.",
+      "tr": "Yakalanacaksın, aptal canavar."
+    },
+    {
+      "id": "DeliriumVoiceRandom42",
+      "topic": "Delirium Voice Random 42",
+      "en": "You are just another stumbling corpse.",
+      "tr": "Sen de sendeleyen bir cesetten başka bir şey değilsin."
+    },
+    {
+      "id": "DeliriumVoiceRandom43",
+      "topic": "Delirium Voice Random 43",
+      "en": "You are lost in the middle of the jungle.",
+      "tr": "Ormanın ortasında kaybolmuşsun."
+    },
+    {
+      "id": "DeliriumVoiceRandom44",
+      "topic": "Delirium Voice Random 44",
+      "en": "The unrighteous will be turned to ash.",
+      "tr": "Haksızlar küle dönecek."
+    },
+    {
+      "id": "DeliriumVoiceRandom45",
+      "topic": "Delirium Voice Random 45",
+      "en": "Still sane, exile?",
+      "tr": "Hâlâ aklın yerinde mi sürgün?"
+    },
+    {
+      "id": "DeliriumVoiceRandom46",
+      "topic": "Delirium Voice Random 46",
+      "en": "They are watching you from beyond this world. Can you feel them?",
+      "tr": "Bu dünyanın ötesinden seni izliyorlar. Hissedebiliyor musun?"
+    },
+    {
+      "id": "DeliriumVoiceRandom47",
+      "topic": "Delirium Voice Random 47",
+      "en": "They will turn you into red milk.",
+      "tr": "Seni kırmızı süte çevirecekler."
+    },
+    {
+      "id": "DeliriumVoiceRandom48",
+      "topic": "Delirium Voice Random 48",
+      "en": "No one knows your name. No one but me.",
+      "tr": "Kimse adını bilmiyor. Benden başka kimse."
+    },
+    {
+      "id": "DeliriumVoiceRandom49",
+      "topic": "Delirium Voice Random 49",
+      "en": "You will never know my name.",
+      "tr": "Adımı asla öğrenemeyeceksin."
+    },
+    {
+      "id": "DeliriumVoiceRandom50",
+      "topic": "Delirium Voice Random 50",
+      "en": "You are free to explore this vast world, yet here you are doing the bidding of others.",
+      "tr": "Bu uçsuz bucaksız dünyayı keşfetmekte özgürsün, ama işte burada başkalarının dediğini yapıyorsun."
+    },
+    {
+      "id": "DeliriumVoiceRandom51",
+      "topic": "Delirium Voice Random 51",
+      "en": "Warriors far greater than you ever will be are long forgotten.",
+      "tr": "Senin hiçbir zaman olamayacağın kadar büyük savaşçılar çoktan unutuldu."
+    },
+    {
+      "id": "DeliriumVoiceRandom52",
+      "topic": "Delirium Voice Random 52",
+      "en": "You can't leave this dream.",
+      "tr": "Bu rüyadan ayrılamazsın."
+    },
+    {
+      "id": "DeliriumVoiceRandom53",
+      "topic": "Delirium Voice Random 53",
+      "en": "You will never escape this nightmare.",
+      "tr": "Bu kâbustan asla kurtulamayacaksın."
+    },
+    {
+      "id": "DeliriumVoiceRandom54",
+      "topic": "Delirium Voice Random 54",
+      "en": "This is your eternity.",
+      "tr": "Bu senin sonsuzluğun."
+    },
+    {
+      "id": "DeliriumVoiceRandom55",
+      "topic": "Delirium Voice Random 55",
+      "en": "True strength comes from within, and I know for a fact you are empty.",
+      "tr": "Gerçek güç içeriden gelir ve senin boş olduğunu kesin biliyorum."
+    },
+    {
+      "id": "DeliriumVoiceRandom56",
+      "topic": "Delirium Voice Random 56",
+      "en": "Everyone you have slain had a life, had a family. Your turn will come one day.",
+      "tr": "Öldürdüğün herkesin bir hayatı, bir ailesi vardı. Bir gün sıra sana gelecek."
+    },
+    {
+      "id": "DeliriumVoiceRandom57",
+      "topic": "Delirium Voice Random 57",
+      "en": "You destroy that which you cannot control.",
+      "tr": "Kontrol edemediğini yok ediyorsun."
+    },
+    {
+      "id": "DeliriumVoiceRandom58",
+      "topic": "Delirium Voice Random 58",
+      "en": "Are you the hunter or are you the prey?",
+      "tr": "Avcı mısın, av mı?"
+    },
+    {
+      "id": "DeliriumVoiceRandom59",
+      "topic": "Delirium Voice Random 59",
+      "en": "Stupid dog, you are chasing your own tail.",
+      "tr": "Aptal köpek, kendi kuyruğunun peşinde koşuyorsun."
+    },
+    {
+      "id": "DeliriumVoiceRandom60",
+      "topic": "Delirium Voice Random 60",
+      "en": "They've come to you to die. You are their mercy.",
+      "tr": "Sana ölmek için geldiler. Sen onların merhametisin."
+    },
+    {
+      "id": "DeliriumVoiceRandom61",
+      "topic": "Delirium Voice Random 61",
+      "en": "Are you the fisherman or are you the bait?",
+      "tr": "Balıkçı mısın, yem mi?"
+    },
+    {
+      "id": "DeliriumVoiceBoss1-",
+      "topic": "Delirium Voice Boss 1-",
+      "en": "Can't keep still...? Neither can he...",
+      "tr": "Yerinde duramıyor musun...? O da duramaz..."
+    },
+    {
+      "id": "DeliriumVoiceBoss2-",
+      "topic": "Delirium Voice Boss 2-",
+      "en": "Do you hear it? Your misery manifest now seeks you out.",
+      "tr": "Duyuyor musun? Cisimleşmiş sefaletin şimdi seni arıyor."
+    },
+    {
+      "id": "DeliriumVoiceBoss3-",
+      "topic": "Delirium Voice Boss 3-",
+      "en": "Panic builds within you. You can feel it hunting you, can't you?",
+      "tr": "İçinde panik büyüyor. Seni avladığını hissedebiliyorsun, değil mi?"
+    },
+    {
+      "id": "DeliriumVoiceBoss4-",
+      "topic": "Delirium Voice Boss 4-",
+      "en": "Your eyes do not deceive you. That demon has come for your head.",
+      "tr": "Gözlerin seni yanıltmıyor. O iblis senin kellen için geldi."
+    },
+    {
+      "id": "DeliriumVoiceBoss5-",
+      "topic": "Delirium Voice Boss 5-",
+      "en": "I wonder... what horrid visions will this being bring?",
+      "tr": "Merak ediyorum... bu varlık hangi korkunç görüntüleri getirecek?"
+    },
+    {
+      "id": "DeliriumVoiceBoss6-",
+      "topic": "Delirium Voice Boss 6-",
+      "en": "Not dead yet? You'll soon wish you were...",
+      "tr": "Henüz ölmedin mi? Yakında ölmeyi dileyeceksin..."
+    },
+    {
+      "id": "DeliriumVoiceBoss7-",
+      "topic": "Delirium Voice Boss 7-",
+      "en": "Have you met my friend? He is so eager to meet you...",
+      "tr": "Arkadaşımla tanıştın mı? Seninle tanışmaya can atıyor..."
+    },
+    {
+      "id": "DeliriumVoiceBoss8-",
+      "topic": "Delirium Voice Boss 8-",
+      "en": "It seems we have a visitor. Why don't you welcome them?",
+      "tr": "Görünüşe göre bir ziyaretçimiz var. Neden onu karşılamıyorsun?"
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum1-",
+      "topic": "Delirium Voice Simulacrum 1-",
+      "en": "Remember this ramshackle place? A second home... And yet, something seems off, does it not?",
+      "tr": "Bu derme çatma yeri hatırlıyor musun? İkinci bir ev... Yine de bir şey ters görünüyor, değil mi?"
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum2-",
+      "topic": "Delirium Voice Simulacrum 2-",
+      "en": "You've stood against so many horrors and survived. I think it is time to at last test your limits.",
+      "tr": "Bunca dehşetin karşısında durup hayatta kaldın. Sanırım sınırlarını sonunda sınama vakti geldi."
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum3-",
+      "topic": "Delirium Voice Simulacrum 3-",
+      "en": "This is only the beginning.",
+      "tr": "Bu daha başlangıç."
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum4-",
+      "topic": "Delirium Voice Simulacrum 4-",
+      "en": "Let yourself be drawn into the mire!",
+      "tr": "Bırak bataklığa çekilsin!"
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum5-",
+      "topic": "Delirium Voice Simulacrum 5-",
+      "en": "Are you trying to cleanse yourself of me?",
+      "tr": "Benden arınmaya mı çalışıyorsun?"
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum6-",
+      "topic": "Delirium Voice Simulacrum 6-",
+      "en": "You can't get rid of me, exile. I am you.",
+      "tr": "Benden kurtulamazsın sürgün. Ben sensin."
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum7-",
+      "topic": "Delirium Voice Simulacrum 7-",
+      "en": "Nothing you do matters. The dream will end, and the dreamer will pass into the next world.",
+      "tr": "Yaptığın hiçbir şeyin önemi yok. Rüya bitecek, rüya gören de bir sonraki dünyaya geçecek."
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum8-",
+      "topic": "Delirium Voice Simulacrum 8-",
+      "en": "Do you not wonder what tugs at the strings of fate? What stands astride the abyss and beckons you to fall?",
+      "tr": "Kaderin iplerini kimin çektiğini merak etmiyor musun? Uçurumun kenarında durup düşmeni çağıran kim?"
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum9-",
+      "topic": "Delirium Voice Simulacrum 9-",
+      "en": "Believe me, you will fall, exile.",
+      "tr": "İnan bana, düşeceksin sürgün."
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum10-",
+      "topic": "Delirium Voice Simulacrum 10-",
+      "en": "I will break you.",
+      "tr": "Seni kıracağım."
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum11-",
+      "topic": "Delirium Voice Simulacrum 11-",
+      "en": "I will not be made the fool!",
+      "tr": "Beni aptal yerine koyamazsın!"
+    },
+    {
+      "id": "DeliriumVoiceSimulacrum12-",
+      "topic": "Delirium Voice Simulacrum 12-",
+      "en": "So be it. Keep your precious sanity, my agent of chaos. You shall serve me, whether you like it or not. I'm not going anywhere...",
+      "tr": "Öyle olsun. Değerli aklını sakla, kaos ajanım. Beğenmesen de bana hizmet edeceksin. Hiçbir yere gitmiyorum..."
+    },
+    {
+      "id": "DeliriumVoiceQuestState1-",
+      "topic": "Delirium Voice Quest State 1-",
+      "en": "Pleased with yourself? Feel all high and mighty, o powerful 'Godslayer?'",
+      "tr": "Kendinden memnun musun? Büyük ve yüce hissediyor musun, ey güçlü 'Tanrı Katili?'"
+    },
+    {
+      "id": "DeliriumVoiceQuestState2-",
+      "topic": "Delirium Voice Quest State 2-",
+      "en": "With all the gods dead, I suppose I should turn my full attention to you. We shall see how far you can be pushed.",
+      "tr": "Bütün tanrılar ölünce sanırım bütün dikkatimi sana vermeliyim. Ne kadar zorlanabileceğini göreceğiz."
+    }
+  ]
+}

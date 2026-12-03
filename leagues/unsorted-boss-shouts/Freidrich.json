@@ -1,0 +1,30 @@
+{
+  "npc": "Freidrich",
+  "league": "unsorted-boss-shouts",
+  "dialogues": [
+    {
+      "id": "TarolloIntro",
+      "topic": "Tarollo Intro",
+      "en": "You shouldn't have come here!  Now I can't let you leave...",
+      "tr": "Buraya gelmemeliydin! Şimdi gitmene izin veremem..."
+    },
+    {
+      "id": "TarolloPhaseOne",
+      "topic": "Tarollo Phase One",
+      "en": "Trying to save these worthless slaves? They'd just as soon cut your throat!",
+      "tr": "Bu değersiz köleleri kurtarmaya mı çalışıyorsun? Onlar da senin boğazını keserdi!"
+    },
+    {
+      "id": "TarolloPhaseTwo",
+      "topic": "Tarollo Phase Two",
+      "en": "They're good for only one thing... Blood.",
+      "tr": "Tek işe yararlar... Kan."
+    },
+    {
+      "id": "TarolloDeath",
+      "topic": "Tarollo Death",
+      "en": "You... Stupid fools...",
+      "tr": "Siz... aptal budalalar..."
+    }
+  ]
+}

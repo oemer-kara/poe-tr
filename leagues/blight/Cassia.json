@@ -1,0 +1,330 @@
+{
+  "npc": "Cassia",
+  "league": "blight",
+  "dialogues": [
+    {
+      "id": "BlightBuilderIntroduction",
+      "topic": "Blight Builder Introduction",
+      "en": "Hm? What do we have here? Yet another of Oriath's cast-offs? With the problems we're facing here, I do wish they'd send someone with a little more... utility. Alas, we have useless exiles blowing in like spores on the wind.\r\n\r\nCassia, by the by. Pleasure.",
+      "tr": "Hm? Bu da kim? Oriath'ın artıklarından biri daha mı? Burada bu kadar dert varken biraz daha... işe yarar birini göndermelerini isterdim. Ama olmuyor, rüzgârda savrulan sporlar gibi başıboş sürgünler dolanıyor.\r\n\r\nBen Cassia, bu arada. Memnun oldum."
+    },
+    {
+      "id": "BlightBuilderQuest",
+      "topic": "Blight Builder Quest",
+      "en": "See this growth? Not on me, you--... The fruiting body. The-... the big mushroom. Strange, is it not? Wouldn't expect something of this scale in a place like this. Stands out like a sin during a sermon. Unfortunately, this is one of many, and they're all filled with an extremely toxic fluid. Quite dangerous to one's health, and no one is paying any attention. No one but I, of course. That's why I've attached this purification pump to the gleba. The spore mass. ...The big yellow round part. \r\n\r\nI plan to pump the toxic fluids from the mycelium -- the rooty looking parts -- through the spore mass, robbing this growth of the fluids that allow it to thrive. Even if I can't find a use for it, at least it won't get into dangerous or clumsy hands.\r\n\r\nIn response, the mycelium is going to react. Violently. This is where you enter. \r\n\r\nMy Mother Superior used to tell us that 'God helps those who help each other'. I'm dubious of the sort of help you might provide, as it has not escaped me that you are, for lack of a better term, drenched in viscera. Even so...\r\n\r\nI've some devices we can deploy to help protect my purification pump here. When you're ready, start the pump, then choose a place along the mycelium to deploy a device. Then get yourself ready, as I expect there will be more viscera.",
+      "tr": "Şu büyümeyi görüyor musun? Bende değil, sen... Meyve gövdesi. Şu... koca mantar. Garip, değil mi? Böyle bir yerde bu ölçekte bir şey beklemezdi insan. Vaazda günah gibi göze batıyor. Maalesef bundan çok var, hepsi son derece zehirli bir sıvıyla dolu. Sağlığa çok tehlikeli ama kimse oralı olmuyor. Tabii ben hariç. O yüzden bu arıtma pompasını gleba'ya taktım. Spor kütlesine. ...Şu büyük, sarı, yuvarlak kısma.\r\n\r\nZehirli sıvıları miselyumdan, yani şu köke benzeyen kısımlardan, spor kütlesinin içinden pompalayıp bu büyümenin yaşamasını sağlayan sıvıları ondan çalmayı planlıyorum. Bir işe yarayacak bir şey bulamasam bile en azından tehlikeli ya da beceriksiz ellere düşmez.\r\n\r\nKarşılığında miselyum tepki verecek. Şiddetle. İşte senin işin burada başlıyor.\r\n\r\nRahibe Başı eskiden bize 'Tanrı birbirine yardım edenlere yardım eder' derdi. Senin edeceğin yardımın cinsinden kuşkuluyum, çünkü fark ettim ki sen, daha iyi bir söz bulamadım, sakatat içinde yüzüyorsun. Yine de...\r\n\r\nArıtma pompamı korumamıza yardım edecek birkaç düzeneğim var. Hazır olunca pompayı çalıştır, sonra miselyum boyunca bir yer seç ve düzeneği kur. Sonra hazırlan, çünkü sanırım yine sakatat olacak."
+    },
+    {
+      "id": "BlightBuilderQuestComplete",
+      "topic": "Blight Builder Quest Complete",
+      "en": "Success! And I couldn't have done it without God. I suppose you were of some help as well. Don't get a big head. \r\n\r\nAlas, this is but one of many impure growths. We have much work ahead of ourselves if we are to banish this blight from Wraeclast. Since you performed... adequately... I believe we should make our partnership ongoing. You'll know where to find me.",
+      "tr": "Başardık! Tanrı olmasa yapamazdım. Sanırım senin de bir yardımın dokundu. Şımarma sakın.\r\n\r\nAma bu, pis büyümelerden yalnızca biri. Bu Blight'ı Wraeclast'tan def etmek için önümüzde çok iş var. Sen... idare eder... bir iş çıkardığına göre, ortaklığımızı sürdürmemiz gerektiğini düşünüyorum. Beni nerede bulacağını biliyorsun."
+    },
+    {
+      "id": "BlightBuilderQuestFailed",
+      "topic": "Blight Builder Quest Failed",
+      "en": "It was I who tasked you with protecting the pump, so ultimately we know where the blame lies. On <i>{you}. For not protecting the pump. It's in terrible shape. It may take weeks to fix it. Months even. I--... Oh, no, I've fixed it, thank God. Consider yourself extremely lucky.\r\n\r\nYou're not ready for this yet, I suppose. I'll pray that you will be soon, as you now owe me. Get better at this, then find me. You know how to find me, right? Just go to the nearest pulsating growth.",
+      "tr": "Pompayı korumanı sana ben verdim, yani suçun kimde olduğu belli. <i>{Sende.} Pompayı korumadığın için. Berbat durumda. Onarması haftalar sürebilir. Hatta aylar. Ben... Ah, yok, onardım, çok şükür. Kendini çok şanslı say.\r\n\r\nSanırım bu iş için henüz hazır değilsin. Yakında olursun diye dua edeceğim, çünkü artık bana borçlusun. Daha iyi ol, sonra beni bul. Beni nasıl bulacağını biliyorsun, değil mi? En yakın zonklayan büyümeye git."
+    },
+    {
+      "id": "BlightBuilderExile",
+      "topic": "Blight Builder Exile",
+      "en": "Yes, it's true, I, like you, am an exile. I caught the High Templar's eye several years ago. I showed an interest in the mechanical arts, and he had need for someone like myself for some highly secret projects he had started. He sought ways to tap into the power contained within the virtue gems in ways that I'm not sure were in line with God's plan. I did not openly refuse his orders; I simply... interpreted them differently. The mechanisms I built were brilliant and powerful, and totally useless for his desires. I may have kept some of them. \r\n\r\nUnfortunately, as you know, little slips past Dominus. I was exiled as a matter of secrecy. Rapidly replaced by some little whore. \r\n\r\nWhat? She <i>{is} a whore.",
+      "tr": "Evet doğru, ben de senin gibi sürgünüm. Birkaç yıl önce Yüce Tapınakçı'nın dikkatini çektim. Mekanik sanatlara ilgi duyuyordum, o da başlattığı çok gizli projeler için benim gibi birine ihtiyaç duyuyordu. Erdem taşlarının içindeki gücü, Tanrı'nın planına uyup uymadığından emin olmadığım yollarla kullanmanın peşindeydi. Emirlerini açıkça reddetmedim; sadece... başka yorumladım. Yaptığım mekanizmalar muhteşem ve güçlüydü, onun arzuları için de tamamen işe yaramazdı. Bazılarını kendime saklamış olabilirim.\r\n\r\nNe yazık ki bildiğin gibi, Dominus'un gözünden pek bir şey kaçmaz. Gizlilik uğruna sürgün edildim. Yerime hemen bir ufaklık geçirildi.\r\n\r\nNe? O <i>{gerçekten} bir fahişe."
+    },
+    {
+      "id": "BlightBuilderReplacement",
+      "topic": "Blight Builder Replacement",
+      "en": "You likely know her by the name High Templar Dominus gave her -- Piety. A whore-turned-thaumaturgist-turned-inventor. Or at least, she wishes she were. I've seen some of her work. Unimpressive, considering the resources she has available to her.\r\n\r\nNot that I'm envious. I'm not. Really, good for her. But, you know, creators have a habit of getting caught in the teeth of their own creations, and Piety seems to favour creations with many, many teeth.",
+      "tr": "Muhtemelen onu Yüce Tapınakçı Dominus'un verdiği adla tanıyorsun: Piety. Fahişeyken thaumaturg olan, sonra mucit olan biri. Ya da en azından olmak istiyor. Bazı işlerini gördüm. Elindeki imkânlara göre etkileyici değil.\r\n\r\nKıskanıyor değilim. Hayır. Gerçekten, aferin ona. Ama bilirsin, yaratıcıların kendi yarattıklarının dişlerine takılma huyu vardır, Piety de çok ama çok dişli yaratıkları seviyor."
+    },
+    {
+      "id": "BlightBuilderDevices",
+      "topic": "Blight Builder Devices",
+      "en": "I've worked on many beautiful little machines in my time. Let's see... There was the one that was originally designed to rapidly peel and pith fruit. That one is now called the Descalper.\r\n\r\nThe portable oven turned out to be less of an oven and more of a red-hot ember dispenser. Still quite popular.\r\n\r\nAnd of course, the towers I have been assembling for use in protecting the portable-purifying-pumping unit. Those I am particularly proud of. Powered by the toxic fluid that runs through the fungal fibres. Surprisingly robust, and safe! Relatively safe. Almost no one has died yet who wasn't meant to.",
+      "tr": "Zamanında bir sürü güzel küçük makine üzerinde çalıştım. Bakalım... Meyveyi çabuk soyup çekirdeğini çıkarmak için tasarlanan bir tane vardı. Şimdi adı Descalper.\r\n\r\nPortatif fırın fırından çok kızgın kor dağıtan bir şeye dönüştü. Yine de gayet popüler.\r\n\r\nVe tabii taşınabilir arıtma pompası ünitesini korumak için kurduğum kuleler. Onlarla özellikle gurur duyuyorum. Mantar liflerinden akan zehirli sıvıyla çalışıyorlar. Şaşırtıcı derecede sağlam ve güvenli! Görece güvenli. Ölmesi gerekmeyen neredeyse kimse ölmedi şimdiye kadar."
+    },
+    {
+      "id": "BlightBuilderFungi",
+      "topic": "Blight Builder Fungi",
+      "en": "I've not seen anything like it before. The growths show no sign of intelligent thought, no clear ambition, yet the moment the pump's needle pierces the fungal flesh, creatures of all shapes and sizes begin to emerge from the mycelium -- and they never stray away from it. \r\n\r\nThe fluid within those growths may hold the key to controlling the minds of creatures... And hopefully, something to protect us from such a power. Too many already vie for control of our wills, but that is the domain of the divine.",
+      "tr": "Böylesini hiç görmedim. Büyümelerde zekâ belirtisi yok, belirgin bir hırs yok, ama pompanın iğnesi mantar etini deldiği an her biçim ve boyuttan yaratıklar miselyumdan çıkmaya başlıyor, ve ondan hiç uzaklaşmıyorlar.\r\n\r\nO büyümelerin içindeki sıvı yaratıkların zihinlerini kontrol etmenin anahtarı olabilir... Umarım bir de böyle bir güçten korunmanın yolu çıkar. Zaten çok kişi irademizi ele geçirmeye uğraşıyor, ama o ilahi olanın işi."
+    },
+    {
+      "id": "BlightBuilderTemplars",
+      "topic": "Blight Builder Templars",
+      "en": "You've no doubt heard me singing some of the Templar hymns. One of the many habits that stuck with me, other than the one I still wear. Though the Templar have their... 'issues', they are not without merit. They are, after all, doing God's work. And by Innocence, their hymns are truly catchy little earworms. Singing them helps me focus.",
+      "tr": "Tapınakçı ilahilerinden bazılarını mırıldandığımı duymuşsundur. Hâlâ giydiğim bu kıyafetin yanında bende kalan alışkanlıklardan biri. Tapınakçıların... 'sorunları' olsa da değersiz değiller. Ne de olsa Tanrı'nın işini yapıyorlar. Ve Innocence aşkına, ilahileri gerçekten kulağa yapışıyor. Söylemek odaklanmama yardım ediyor."
+    },
+    {
+      "id": "BlightBuilderInfectedMaps",
+      "topic": "Blight Builder Infected Maps",
+      "en": "I'm starting to believe that these growths have some sort of central... well, brain isn't exactly the right word, but it isn't far off.\r\n\r\nThese larger growths, these \"blighted maps\" you've found, they may lead us to the original source of the Blight.\r\n\r\nNot long ago, I believed they were a symptom of Wraeclast's death. Fungal growths feeding on a rotting carcass. Now? I'm certain they're a parasite. Wraeclast isn't dead, but it is dying, weakened by its violent history, and being overpowered and smothered by the blight. \r\n\r\nGod has laid out all the puzzle pieces. All we need to do now is put them together. I hope you're good at puzzles.",
+      "tr": "Bu büyümelerin bir tür merkezi olduğuna inanmaya başlıyorum... yani beyin tam doğru kelime değil ama uzağı da değil.\r\n\r\nBulduğun bu büyük büyümeler, bu \"blighted map\"ler bizi Blight'ın asıl kaynağına götürebilir.\r\n\r\nÇok olmadı, bunların Wraeclast'ın ölümünün belirtisi olduğunu sanıyordum. Çürüyen bir leşle beslenen mantarlar. Şimdi mi? Eminim, bunlar bir asalak. Wraeclast ölü değil ama ölüyor, şiddet dolu tarihiyle zayıflamış, blight'ın altında eziliyor, boğuluyor.\r\n\r\nTanrı bütün bulmaca parçalarını ortaya koydu. Şimdi tek yapmamız gereken onları birleştirmek. Umarım bulmaca çözmekte iyisindir."
+    },
+    {
+      "id": "CassiaFirstEncounterOne",
+      "topic": "Cassia First Encounter One",
+      "en": "Well done. Now be a good assistant and find a place to deploy a tower.",
+      "tr": "Aferin. Şimdi uslu bir yardımcı ol da bir kule kuracak yer bul."
+    },
+    {
+      "id": "CassiaFirstEncounterTwo",
+      "topic": "Cassia First Encounter Two",
+      "en": "Exile? Are you going to build a tower as I've so kindly requested?",
+      "tr": "Sürgün? Rica ettiğim gibi bir kule kuracak mısın?"
+    },
+    {
+      "id": "CassiaFirstEncounterThree",
+      "topic": "Cassia First Encounter Three",
+      "en": "Hellooooo? Please do not test my limits. Patience is not something I possess great quantities of. Build the tower, exile. <i>{Now.}",
+      "tr": "Aloooo? Sınırlarımı zorlama lütfen. Sabır bende pek bulunmaz. Kuleyi kur sürgün. <i>{Şimdi.}"
+    },
+    {
+      "id": "CassiaAfterTowerBuilt",
+      "topic": "Cassia After Tower Built",
+      "en": "By His flame, the blight is reacting...",
+      "tr": "Onun alevine and olsun, blight tepki veriyor..."
+    },
+    {
+      "id": "CassiaAfterPumpTakesDamage",
+      "topic": "Cassia After Pump Takes Damage",
+      "en": "Protect the pump, exile.",
+      "tr": "Pompayı koru sürgün."
+    },
+    {
+      "id": "CassiaFurtherPumpDamage",
+      "topic": "Cassia Further Pump Damage",
+      "en": "For the love of Innocence, protect the pump!",
+      "tr": "Innocence aşkına, pompayı koru!"
+    },
+    {
+      "id": "CassiaPietyAndDominus",
+      "topic": "Cassia Piety And Dominus",
+      "en": "Strange as it may sound, I'm somewhat sad. I know in my heart of hearts that they were not good people, but they were still people. I knew Dominus well. We worked together. Ate together. There was a time when I would have called him my friend. And Piety was fighting her own demons. \r\n\r\nI hope God sees fit to forgive their souls... And mine.",
+      "tr": "Kulağa garip gelse de biraz üzgünüm. İçimin içinde onların iyi insanlar olmadığını biliyorum ama yine de insandılar. Dominus'u iyi tanırdım. Birlikte çalıştık. Birlikte yemek yedik. Ona arkadaşım diyeceğim bir dönem vardı. Piety de kendi iblisleriyle savaşıyordu.\r\n\r\nUmarım Tanrı ruhlarını bağışlamayı uygun görür... Benimkini de."
+    },
+    {
+      "id": "CassiaTheGods",
+      "topic": "Cassia The Gods",
+      "en": "The Innocence you slew was not the God I know. My God is selfless. Humble. Yes, he is prone to burning sinners, but who among us isn't?\r\n\r\nYou just wait, exile. Eternity will prove me right.",
+      "tr": "Öldürdüğün Innocence benim tanıdığım Tanrı değildi. Benim Tanrım özverili. Alçakgönüllü. Evet, günahkârları yakmaya meyilli, ama hangimiz değiliz?\r\n\r\nSen bekle sürgün. Sonsuzluk beni haklı çıkaracak."
+    },
+    {
+      "id": "CassiaTheBlightHeart",
+      "topic": "Cassia The Blight Heart",
+      "en": "You've done well, my little apostle. Ahead of us lies the moment of truth. Where are you looking? I'm being metaphorical. We'll work on that.\r\n\r\nBefore we strike at the heart of the Blight, please make sure you're ready for what awaits us. This would be a very inconvenient time for you to die. I may even miss you. \r\n\r\nI suggest you limber up, because you're going to be doing some running.",
+      "tr": "İyi iş çıkardın, küçük havarim. Önümüzde hakikat anı var. Nereye bakıyorsun? Mecaz yapıyorum. Üzerinde çalışırız.\r\n\r\nBlight'ın kalbine saldırmadan önce lütfen bizi bekleyene hazır olduğundan emin ol. Şu an ölmen çok sakat bir zamanlama olurdu. Hatta özleyebilirim bile.\r\n\r\nIsınmanı öneririm, çünkü epey koşacaksın."
+    },
+    {
+      "id": "CassiaAnointingOils",
+      "topic": "Cassia Anointing Oils",
+      "en": "I see you've scavenged some oils with your sticky little hands. What in God's name are you planning to do with them? Don't bother answering -- I don't actually care, as I have a much better use than whatever nonsense you had planned.\r\n\r\nBring me a few phials of those oils and I'll anoint your amulet and rings, as is tradition among the clergy. Such a blessing will unlock gifts within you that you may not even know you had. God helps those who help each other, after all.",
+      "tr": "Yapışkan ellerinle birkaç yağ toplamışsın. Tanrı aşkına onlarla ne yapmayı planlıyorsun? Cevap vermeye zahmet etme, umurumda değil, benim planladığın saçmalıktan çok daha iyi bir kullanımım var.\r\n\r\nBana şu yağlardan birkaç şişe getir, ruhban geleneğinde olduğu gibi tılsımını ve yüzüklerini kutsayayım. Böyle bir nimet içindeki farkında bile olmayabileceğin yetenekleri açar. Ne de olsa Tanrı birbirine yardım edenlere yardım eder."
+    },
+    {
+      "id": "CassiaAfterBlightHeartDefeat",
+      "topic": "Cassia After Blight Heart Defeat",
+      "en": "Exile, I--... I can't believe it. We destroyed it. We destroyed the source of the blight! This may not cleanse Wraeclast immediately, but it is the turning point in the war against this foul rot. \r\n\r\nGrowths are still out there, spreading and consuming and possessing, but without the beating black heart, it's simply a matter of time until Wraeclast is free once and for all. And it's all thanks to me.",
+      "tr": "Sürgün, ben... İnanamıyorum. Yok ettik. Blight'ın kaynağını yok ettik! Bu Wraeclast'ı hemen temizlemeyebilir ama bu iğrenç çürüğe karşı savaşın dönüm noktası.\r\n\r\nBüyümeler hâlâ dışarıda, yayılıyor, tüketiyor, ele geçiriyor, ama atan kara kalp olmadan Wraeclast'ın bir daha asla esir olmaması an meselesi. Ve hepsi benim sayemde."
+    },
+    {
+      "id": "CassiaInviteToHideout",
+      "topic": "Cassia Invite To Hideout",
+      "en": "Research is best done from a safe location. Such places are few and far between out here. If you know of one, I'd be grateful.",
+      "tr": "Araştırma en iyi güvenli bir yerden yapılır. Burada öyle yerler seyrek. Biliyorsan sevinirim."
+    },
+    {
+      "id": "CassiaDismissHideout",
+      "topic": "Cassia Dismiss Hideout",
+      "en": "So be it. It was getting cramped in here anyway.",
+      "tr": "Peki. Zaten burası daralmaya başlamıştı."
+    },
+    {
+      "id": "CassiaCombatRandom",
+      "topic": "Cassia Combat Random",
+      "en": "Filth!",
+      "tr": "Pislik!"
+    },
+    {
+      "id": "CassiaCombat1",
+      "topic": "Cassia Combat 1",
+      "en": "Filth!",
+      "tr": "Pislik!"
+    },
+    {
+      "id": "CassiaCombat2",
+      "topic": "Cassia Combat 2",
+      "en": "Filth!",
+      "tr": "Pislik!"
+    },
+    {
+      "id": "CassiaCombat3",
+      "topic": "Cassia Combat 3",
+      "en": "Vile little...",
+      "tr": "Alçak küçük..."
+    },
+    {
+      "id": "CassiaCombat4",
+      "topic": "Cassia Combat 4",
+      "en": "Vile little...",
+      "tr": "Alçak küçük..."
+    },
+    {
+      "id": "CassiaCombat5",
+      "topic": "Cassia Combat 5",
+      "en": "Vile little...",
+      "tr": "Alçak küçük..."
+    },
+    {
+      "id": "CassiaCombat6",
+      "topic": "Cassia Combat 6",
+      "en": "You must be cleansed!",
+      "tr": "Arınmalısın!"
+    },
+    {
+      "id": "CassiaCombat7",
+      "topic": "Cassia Combat 7",
+      "en": "You must be cleansed!",
+      "tr": "Arınmalısın!"
+    },
+    {
+      "id": "CassiaCombat8",
+      "topic": "Cassia Combat 8",
+      "en": "You must be cleansed!",
+      "tr": "Arınmalısın!"
+    },
+    {
+      "id": "CassiaCombat9",
+      "topic": "Cassia Combat 9",
+      "en": "Disgusting!",
+      "tr": "İğrenç!"
+    },
+    {
+      "id": "CassiaCombat10",
+      "topic": "Cassia Combat 10",
+      "en": "Disgusting!",
+      "tr": "İğrenç!"
+    },
+    {
+      "id": "CassiaCombat11",
+      "topic": "Cassia Combat 11",
+      "en": "Disgusting!",
+      "tr": "İğrenç!"
+    },
+    {
+      "id": "CassiaTowersRandom",
+      "topic": "Cassia Towers Random",
+      "en": "Let's see what this tower can really do.",
+      "tr": "Bakalım bu kule gerçekte neler yapabiliyor."
+    },
+    {
+      "id": "CassiaTowers1",
+      "topic": "Cassia Towers 1",
+      "en": "Let's see what this tower can really do.",
+      "tr": "Bakalım bu kule gerçekte neler yapabiliyor."
+    },
+    {
+      "id": "CassiaTowers2",
+      "topic": "Cassia Towers 2",
+      "en": "Let's see what this tower can really do.",
+      "tr": "Bakalım bu kule gerçekte neler yapabiliyor."
+    },
+    {
+      "id": "CassiaTowers3",
+      "topic": "Cassia Towers 3",
+      "en": "Divine power!",
+      "tr": "İlahi güç!"
+    },
+    {
+      "id": "CassiaTowers4",
+      "topic": "Cassia Towers 4",
+      "en": "Divine power!",
+      "tr": "İlahi güç!"
+    },
+    {
+      "id": "CassiaTowers5",
+      "topic": "Cassia Towers 5",
+      "en": "Divine power!",
+      "tr": "İlahi güç!"
+    },
+    {
+      "id": "CassiaNewLane1",
+      "topic": "Cassia New Lane 1",
+      "en": "It's put out new mycelium! ... New roots!",
+      "tr": "Yeni miselyum çıkardı! ...Yeni kökler!"
+    },
+    {
+      "id": "CassiaNewLane2",
+      "topic": "Cassia New Lane 2",
+      "en": "It's put out new mycelium! ... New roots!",
+      "tr": "Yeni miselyum çıkardı! ...Yeni kökler!"
+    },
+    {
+      "id": "CassiaNewLane3",
+      "topic": "Cassia New Lane 3",
+      "en": "It's put out new mycelium! ... New roots!",
+      "tr": "Yeni miselyum çıkardı! ...Yeni kökler!"
+    },
+    {
+      "id": "CassiaNewLane4",
+      "topic": "Cassia New Lane 4",
+      "en": "The Blight is trying to spread!",
+      "tr": "Blight yayılmaya çalışıyor!"
+    },
+    {
+      "id": "CassiaNewLane5",
+      "topic": "Cassia New Lane 5",
+      "en": "The Blight is trying to spread!",
+      "tr": "Blight yayılmaya çalışıyor!"
+    },
+    {
+      "id": "CassiaNewLane6",
+      "topic": "Cassia New Lane 6",
+      "en": "The Blight is trying to spread!",
+      "tr": "Blight yayılmaya çalışıyor!"
+    },
+    {
+      "id": "CassiaNewLane7",
+      "topic": "Cassia New Lane 7",
+      "en": "It's branching, exile!",
+      "tr": "Dallanıyor sürgün!"
+    },
+    {
+      "id": "CassiaNewLane8",
+      "topic": "Cassia New Lane 8",
+      "en": "It's branching, exile!",
+      "tr": "Dallanıyor sürgün!"
+    },
+    {
+      "id": "CassiaMonsterNearPump1",
+      "topic": "Cassia Monster Near Pump 1",
+      "en": "Those fiends are getting too close to my pump.",
+      "tr": "O canavarlar pompama fazla yaklaşıyor."
+    },
+    {
+      "id": "CassiaMonsterNearPump2",
+      "topic": "Cassia Monster Near Pump 2",
+      "en": "You're making me nervous.",
+      "tr": "Beni geriyorsun."
+    },
+    {
+      "id": "CassiaMonsterNearPump3",
+      "topic": "Cassia Monster Near Pump 3",
+      "en": "Do not let them reach the purification pump!",
+      "tr": "Arıtma pompasına ulaşmalarına izin verme!"
+    },
+    {
+      "id": "CassiaMonsterNearPump4",
+      "topic": "Cassia Monster Near Pump 4",
+      "en": "Do not let them reach the purification pump!",
+      "tr": "Arıtma pompasına ulaşmalarına izin verme!"
+    },
+    {
+      "id": "CassiaMonsterNearPump5",
+      "topic": "Cassia Monster Near Pump 5",
+      "en": "Do not let them reach the purification pump!",
+      "tr": "Arıtma pompasına ulaşmalarına izin verme!"
+    }
+  ]
+}

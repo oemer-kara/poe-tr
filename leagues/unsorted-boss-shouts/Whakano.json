@@ -1,0 +1,210 @@
+{
+  "npc": "Whakano",
+  "league": "unsorted-boss-shouts",
+  "dialogues": [
+    {
+      "id": "WhakanoIntroduction",
+      "topic": "Whakano Introduction",
+      "en": "Tala moana and good tidings! I'm Whakano, though most people know me as the Barber. If you need a trim and tidy then take a seat. But a little fishy told me you may be more interested in a conversation than a cut.\r\n\r\nA man like myself, travelling around as much as I do, hears a lot of things. Everyone needs their hair cut once in a while, and I am a very attentive listener.\r\n\r\nSome of the things I hear could be very lucrative to people with certain, shall we say, unscrupulous ambitions. \r\n\r\nDrop a few markers in the tip jar, and I may accidentally drop some of my meticulously well-kept notes.",
+      "tr": "Tala moana ve hayırlı akıntılar! Ben Whakano, ama çoğu kişi bana Berber der. Traş ve bakım lazımsa otur. Ama küçük bir balık kulağıma çalındı, kesimden çok sohbete meraklı olabilirmişsin.\r\n\r\nBenim gibi bir adam, bu kadar dolaşınca çok şey duyar. Herkesin bir ara saçı kesilmeli, ben de çok dikkatli bir dinleyiciyim.\r\n\r\nDuyduklarımdan bazıları belirli, diyelim ki, vicdansız hırsları olanlar için çok kazançlı olabilir.\r\n\r\nBahşiş kavanozuna birkaç işaret at, itinayla tuttuğum notlardan bazıları yanlışlıkla düşebilir."
+    },
+    {
+      "id": "WhakanoAboutBoss",
+      "topic": "Whakano About Boss",
+      "en": "Interesting man. Very interesting indeed. Hairless as the day he came into this world. No need for a man of my trade, you see. Yet, bald as he may be, he knows the value of a good barber. \r\n\r\nNo one here knows much about the Boss's past, except maybe Kurai, and she won't tell you much, not even for a mountain of markers. Loyalty is the most valuable currency, and she and the Boss have a lifetime supply.\r\n\r\nI tried to find out what I could. Conflicting tales of a smuggler kingpin, a Theopolan aristocrat, and, strange enough, a retired arena champion. Then Kurai told me to stop sniffing around, else I end up like the last barber. Or maybe she said I'd end up <i>{the} last barber. Either way, I value my life and my work more than I value gossiping about an old, bald, gladiatorial smuggler.",
+      "tr": "İlginç adam. Gerçekten çok ilginç. Dünyaya geldiği gün kadar tüysüz. Benim gibi bir meslek sahibine ihtiyacı yok, anlıyorsun. Yine de kel olsa da iyi bir berberin değerini bilir.\r\n\r\nBurada Patron'un geçmişini Kurai dışında pek kimse bilmiyor, o da çok bir şey söylemez, bir dağ işaret verseniz bile. Sadakat en değerli para birimi, o ve Patron'da ömür boyu yetecek kadar var.\r\n\r\nElimden geleni öğrenmeye çalıştım. Bir kaçakçı elebaşı, bir Theopolisli aristokrat ve garip bir şekilde emekli bir arena şampiyonu hakkında birbiriyle çelişen hikâyeler. Sonra Kurai etrafı koklamayı bırakmamı yoksa son berber gibi biteceğimi söyledi. Ya da <i>{son} berber olacağımı söyledi. Hangisi olursa olsun hayatımı ve işimi yaşlı, kel, gladyatör bir kaçakçıyı dedikodu etmekten daha değerli buluyorum."
+    },
+    {
+      "id": "WhakanoAboutKitava",
+      "topic": "Whakano About Kitava",
+      "en": "Troubling news coming out of Oriath. I know you weren't just involved, but smack-dab in the middle of things. I also know you aren't to blame. Not directly, anyway. \r\n\r\nStill, you might imagine that I feel some... animosity about the whole situation. Not least of all because the presence of Kitava is quite literally a doomsday scenario for my people. \r\n\r\nI trust you'll sort it out, 'cause if you don't, we're through. And I don't just mean no more business.",
+      "tr": "Oriath'tan rahatsız edici haberler geliyor. İşin içinde olmakla kalmayıp tam ortasında olduğunu biliyorum. Suçlu olmadığını da biliyorum. Doğrudan değil en azından.\r\n\r\nYine de bütün bu durumdan biraz... düşmanlık hissettiğimi tahmin edebilirsin. Kitava'nın varlığı kelimenin tam anlamıyla halkım için kıyamet senaryosu olduğu için özellikle.\r\n\r\nHalledeceğine güveniyorum, çünkü halletmezsen hepimiz bitiriz. Sadece iş bitmez demiyorum."
+    },
+    {
+      "id": "WhakanoAboutTukohama",
+      "topic": "Whakano About Tukohama",
+      "en": "Listen, I don't want to be a nay-sayer, but before you started coming around here, we didn't have none of this god nonsense. They were just characters in stories. Ways to get the kiddos to eat their greens. And that was fine! In fact, I preferred it that way! \r\n\r\nNow? We've got characters coming to life! And then you're killing 'em! You're killing our heroes! Tukohama was one of the good guys! You better finish what you started.",
+      "tr": "Bak, kötümser olmak istemem ama sen buralara gelmeye başlamadan önce bu tanrı saçmalıklarının hiçbiri yoktu. Sadece hikâyelerdeki karakterlerdi. Çocuklara sebzelerini yedirmenin yolları. Ve iyiydi! Hatta öyle olmasını tercih ederdim!\r\n\r\nŞimdi mi? Karakterler hayat buluyor! Sonra sen onları öldürüyorsun! Kahramanlarımızı öldürüyorsun! Tukohama iyi adamlardandı! Başladığın işi bitirsen iyi olur."
+    },
+    {
+      "id": "WhakanoAboutKitavaTwo",
+      "topic": "Whakano About Kitava Two",
+      "en": "Well, at least you followed through eh? I'd have preferred if my gods stayed tucked away neatly in their tales, but if we're going to have the Ravenous One up and about, at least we have you to put him back to bed for good.",
+      "tr": "Neyse, en azından sözünü tuttun, ha? Tanrılarımın hikâyelerinde güzelce saklanmalarını tercih ederdim ama Obur'un ayağa kalkacaksa en azından onu bir daha yatıracak sen varsın."
+    },
+    {
+      "id": "WhakanoAboutSlaves",
+      "topic": "Whakano About Slaves",
+      "en": "The rebellion was a long time coming, if you ask me, which you did. And if you ask me, which you didn't, I reckon the bloodshed was inevitable. The gods rising up? That one, I will admit, took me by surprise. So now the Karui are sailing back home -- good. But anger has a tendency to linger like a bad smell, and the enslaved are justifiably angry. It may take a long time before that anger fades. It may never.",
+      "tr": "Bana kalırsa isyan çok önceden geliyordu, sen de sordun zaten. Bana kalırsa, sormadın, kan dökülmesi kaçınılmazdı. Tanrıların ayaklanması mı? Bu beni şaşırttı, kabul ediyorum. Şimdi Karui'ler eve dönüyor, iyi. Ama öfke kötü koku gibi kalma eğiliminde, köleleştirilenler de haklı olarak öfkeli. Öfkenin dinmesi uzun zaman alabilir. Hiç dinmeyebilir."
+    },
+    {
+      "id": "WhakanoAboutVigilantes",
+      "topic": "Whakano About Vigilantes",
+      "en": "Let's say you're a wealthy Oriathan slave merchant. You're out there, selling people to other people, really raking in the coin off the back of racial divides. Then one day, those people you've been selling start killing the people you've been selling 'em to! That's gotta be bad for business, right? Time to cut your losses?\r\n\r\nSadly, no. Slavers have had their pride badly bruised. They're out there -- right now -- looking for Karui men, women, even children, and kidnapping 'em. No one's heard from the taken since. You think they're getting sold to new owners? Not a chance. They're being tortured. Murdered. The slavers see this as revenge, but it is nothing more than evil for evil's sake.\r\n\r\nA lot of bad things have come from the rise of Kitava, but this... for me, this is the worst.",
+      "tr": "Diyelim ki zengin bir Oriathlı köle taciriysin. Dışarıda insanları başka insanlara satıyorsun, ırk ayrımının sırtında para kazanıyorsun. Sonra bir gün sattığın insanlar, sattığın insanları öldürmeye başlıyor! Bu işe zarar olmalı, değil mi? Zararı kesme zamanı?\r\n\r\nMaalesef hayır. Köle taciri gururu hasar gördü. Şu anda dışarıdalar, Karui erkek, kadın, hatta çocuk arıyor ve kaçırıyorlar. Alınanlardan bir daha haber alınmadı. Yeni sahiplere mi satılıyorlar sanıyorsun? Asla. İşkence ediliyorlar. Öldürülüyorlar. Köle tacirleri bunu intikam görüyor ama bu kötülük uğruna kötülükten başka bir şey değil.\r\n\r\nKitava'nın yükselişinden çok kötü şey çıktı ama bu... benim için bu en kötüsü."
+    },
+    {
+      "id": "WhakanoContractOne",
+      "topic": "Whakano Contract One",
+      "en": "Kitava's rebirth has heralded countless tragedies, but there has been one shining light to come from it -- the unshackling of my brothers and sisters. Freed Karui slaves were among the first survivors to reach the shores of Wraeclast. I watched them kiss the sand, sing, dance. I watched them finally enjoy the freedom they should have had all along. Then it started coming unwound. \r\n\r\nA man by the name of Hapihapi who was helping the returnees resettle has gone missing. A witness claims he was taken aboard a slaver's ship. I know where that ship took him. I want you to go there. I want you to find him. I want you to free him.",
+      "tr": "Kitava'nın yeniden doğuşu sayısız trajedinin habercisi oldu ama ondan çıkan tek bir parlak ışık var: kardeşlerimin zincirlerinden kurtulması. Özgürleşen Karui köleleri Wraeclast kıyılarına ulaşan ilk hayatta kalanlar arasındaydı. Kumu öpüşlerini, şarkı söyleyip dans edişlerini izledim. Sonunda hep sahip olmaları gereken özgürlüğün tadını çıkarışlarını izledim. Sonra bozulmaya başladı.\r\n\r\nDönenlerin yerleşmesine yardım eden Hapihapi adında biri kayboldu. Bir tanık onun bir köle taciri gemisine alındığını söylüyor. O geminin onu nereye götürdüğünü biliyorum. Oraya gitmeni istiyorum. Onu bulmanı istiyorum. Onu özgür bırakmanı istiyorum."
+    },
+    {
+      "id": "WhakanoContractOneEnd",
+      "topic": "Whakano Contract One End",
+      "en": "Wish I was surprised by this turn of events. I really do. This is just another line on a page, in a book writ only of atrocities against the Karui people. I fear this is not some aberrant event, but is the beginning of a pattern.\r\n\r\nI appreciate your effort, though. I will stay vigilant. I hope you do, as well.\r\n\r\nI will send a message to Hapihapi's friends and family. They will give him an honourable send-off.",
+      "tr": "Bu gelişmeye şaşırsam keşke. Gerçekten. Bu sadece Karui halkına karşı vahşetlerin yazıldığı bir kitabın sayfasında bir satır daha. Korkarım bu uç bir olay değil, bir örüntünün başlangıcı.\r\n\r\nYine de çabanı takdir ediyorum. Tetikte olacağım. Umarım sen de olursun.\r\n\r\nHapihapi'nin arkadaşlarına ve ailesine haber göndereceğim. Ona onurlu bir uğurlama yapacaklar."
+    },
+    {
+      "id": "WhakanoContractTwo",
+      "topic": "Whakano Contract Two",
+      "en": "Sometimes I hate being right. Hapihapi's kidnapping was followed by a string of similar kidnappings. All Karui, some barely old enough to walk. Even in this time of madness and upheaval, as dead Oriathans are still being put to rest, slavers are taking my brothers and sisters. Different ships, but the methods they're using are too similar to be coincidence. Someone is in charge of this, and I want to know who.\r\n\r\nThe Oriath Records Office holds a lot of documents, including sales records of slaves, slaver licenses, and records of the whereabouts and ownership of every known slave. Get me those documents.",
+      "tr": "Bazen haklı olmaktan nefret ediyorum. Hapihapi'nin kaçırılmasının ardından bir dizi benzer kaçırma oldu. Hepsi Karui, bazıları yürümeye zar zor yetecek yaşta. Bu delilik ve kargaşa döneminde bile, ölü Oriathlılar hâlâ toprağa verilirken, köle tacirleri kardeşlerimi alıyor. Farklı gemiler ama kullandıkları yöntemler tesadüf olmayacak kadar benzer. Bunun başında biri var ve kim olduğunu bilmek istiyorum.\r\n\r\nOriath Kayıt Dairesi'nde köle satış kayıtları, köle tacir ruhsatları ve bilinen her kölenin yeri ve sahibine dair kayıtlar dahil bir sürü belge var. O belgeleri bana getir."
+    },
+    {
+      "id": "WhakanoContractTwoEnd",
+      "topic": "Whakano Contract Two End",
+      "en": "Many thanks, exile. Leave these documents with me. I'll send a few little fishies upstream and see what they come back with.",
+      "tr": "Çok sağ ol, sürgün. Belgeleri bende bırak. Birkaç küçük balığı akıntıya salıp ne getireceklerine bakacağım."
+    },
+    {
+      "id": "WhakanoContractThree",
+      "topic": "Whakano Contract Three",
+      "en": "Here's the thing about slavers; without the blessing of the Templar authorities, they collapse under pressure like a sandcastle. \r\n\r\nMy little fishies have come back, and they've brought with them a name: Friedrich Tarollo. \r\n\r\nNot surprised you haven't heard of him. He was small-time. But even in a career known for callousness and cruelty, Friedrich was a real bastard. Loved the chase. Loved the struggle. Left his mark on the backs of many of my brothers and sisters.\r\n\r\nIt seems he has holed himself up in a cave somewhere, declared himself the supreme ruler of the slavers, and is enjoying the lawlessness Oriath's collapse has brought to a sickening degree. Find him and bring him to justice.",
+      "tr": "Köle tacirleriyle ilgili şu: Tapınakçı otoritelerinin lütfu olmadan baskı altında kum kale gibi çöküyorlar.\r\n\r\nKüçük balıklarım döndü ve bir isimle geldi: Friedrich Tarollo.\r\n\r\nDuymamana şaşırmam. Küçük bir isimdi. Ama acımasızlık ve zalimlikle tanınan bir meslekte bile Friedrich gerçek bir alçaktı. Kovalamayı severdi. Mücadeleyi severdi. Kardeşlerimin çoğunun sırtında izini bıraktı.\r\n\r\nGörünüşe göre bir yerde bir mağaraya kapanmış, kendini köle tacirlerinin yüce hükümdarı ilan etmiş ve Oriath'ın çöküşünün getirdiği kanunsuzluğun midemi bulandıran derecede tadını çıkarıyor. Onu bul ve adalete teslim et."
+    },
+    {
+      "id": "WhakanoContractThreeEnd",
+      "topic": "Whakano Contract Three End",
+      "en": "I heard the news, exile. Tarollo is dead. The message is loud and clear to those who care to listen; the Karui people are a free people, and will not bend to threats and terror, not now, not ever.\r\n\r\nMaybe this was just a job for you, maybe it was more. I don't much care either way. What matters is that you enacted change. For that, you have earned my markers and my respect.",
+      "tr": "Haberi duydum sürgün. Tarollo öldü. Dinlemek isteyenler için mesaj açık ve net; Karui halkı özgür bir halk ve tehdit ve terör karşısında eğilmeyecek, ne şimdi ne de asla.\r\n\r\nBelki senin için sadece bir işti, belki daha fazlası. Pek umurumda değil. Önemli olan değişimi sen sağladın. Bunun için işaretlerimi ve saygımı hak ettin."
+    },
+    {
+      "id": "WhakanoContractThreeEndAlternative",
+      "topic": "Whakano Contract Three End Alternative",
+      "en": "I heard the news, exile. Tarollo is dead. The message is loud and clear to those who care to listen; the Karui are a free people, and will not bend to threats and terror, not now, not ever.\r\n\r\nBut what you found there... If Tarollo can use it to fuel his hate, maybe it can be used for protection. Yet... Just being near it unsettles me. I don't know what it is, but it needs to be in safe hands.\r\n\r\nI'll hold onto it for now. I don't trust anyone else with it, not even you. Sorry... and, I suppose, thank you.",
+      "tr": "Haberi duydum sürgün. Tarollo öldü. Dinlemek isteyenler için mesaj açık ve net; Karui özgür bir halk ve tehdit ve terör karşısında eğilmeyecek, ne şimdi ne de asla.\r\n\r\nAma orada bulduğun şey... Tarollo onu nefretini beslemek için kullanabiliyorsa belki korunmak için de kullanılabilir. Yine de... Yakınında olmak bile beni huzursuz ediyor. Ne olduğunu bilmiyorum ama güvenli ellerde olması lazım.\r\n\r\nŞimdilik bende kalsın. Başkasına, seni bile güvenmiyorum. Kusura bakma... ve sanırım, teşekkürler."
+    },
+    {
+      "id": "WhakanoBanterAFaustus",
+      "topic": "Whakano Banter AFaustus",
+      "en": "How are things aboard your ship, sir?",
+      "tr": "Gemide işler nasıl efendim?"
+    },
+    {
+      "id": "WhakanoBanterAFaustusTwo",
+      "topic": "Whakano Banter AFaustus Two",
+      "en": "Do they mind you spending all this time here, sir?",
+      "tr": "Burada bu kadar vakit geçirmenize aldırıyorlar mı efendim?"
+    },
+    {
+      "id": "WhakanoBanterAFaustusThree",
+      "topic": "Whakano Banter AFaustus Three",
+      "en": "You must've met the lash when your captain came back, eh?",
+      "tr": "Kaptanınız döndüğünde kırbacı yemişsinizdir, ha?"
+    },
+    {
+      "id": "FaustusBanterAWhakanoReply",
+      "topic": "Faustus Banter AWhakano Reply",
+      "en": "Barbers, sir?",
+      "tr": "Berberler mi efendim?"
+    },
+    {
+      "id": "FaustusBanterAWhakanoReplyTwo",
+      "topic": "Faustus Banter AWhakano Reply Two",
+      "en": "Kitava is no saviour. Far from it. Kitava is symbolic of death, of the end of all things.",
+      "tr": "Kitava kurtarıcı değil. Hiç değil. Kitava ölümün, her şeyin sonunun simgesidir."
+    },
+    {
+      "id": "FaustusBanterAWhakanoReplyThree",
+      "topic": "Faustus Banter AWhakano Reply Three",
+      "en": "Hinekora? The Mother of Death is the steward of our souls, but she has no great desire to destroy us. It's a common misunderstanding among your people.",
+      "tr": "Hinekora mı? Ölüm Anası ruhlarımızın kâhyasıdır ama bizi yok etmeye pek hevesli değildir. Sizin halkınızda yaygın bir yanlış anlama."
+    },
+    {
+      "id": "FaustusBanterAWhakanoReplyFour",
+      "topic": "Faustus Banter AWhakano Reply Four",
+      "en": "Captains. I cannot speak for all Karui, but personally, I feel a great sadness for Oriath. Many people lost their lives, their homes, their families. Good people. Bad people too, but even bad people should have the opportunity to reflect on their misdeeds and change. Kitava took that opportunity away.",
+      "tr": "Kaptanlar. Bütün Karui'ler adına konuşamam ama şahsen Oriath için derin bir üzüntü duyuyorum. Çok insan hayatını, evini, ailesini kaybetti. İyi insanlar. Kötü insanlar da, ama kötü insanlar bile yaptıkları hataları düşünüp değişme fırsatını hak eder. Kitava bu fırsatı elinden aldı."
+    },
+    {
+      "id": "FaustusBanterBWhakanoReply",
+      "topic": "Faustus Banter BWhakano Reply",
+      "en": "Are you speaking to me, sir?",
+      "tr": "Bana mı söylüyorsunuz efendim?"
+    },
+    {
+      "id": "FaustusBanterBWhakanoReplyTwo",
+      "topic": "Faustus Banter BWhakano Reply Two",
+      "en": "No? Some would say you've been living on Karui islands for generations.",
+      "tr": "Hayır mı? Kimileri nesillerdir Karui adalarında yaşadığınızı söyler."
+    },
+    {
+      "id": "FaustusBanterBWhakanoReplyThree",
+      "topic": "Faustus Banter BWhakano Reply Three",
+      "en": "Me?",
+      "tr": "Ben mi?"
+    },
+    {
+      "id": "FaustusBanterBWhakanoReplyFour",
+      "topic": "Faustus Banter BWhakano Reply Four",
+      "en": "I didn't do any of that, sir.",
+      "tr": "Ben bunların hiçbirini yapmadım efendim."
+    },
+    {
+      "id": "FaustusBanterBWhakanoReplyFive",
+      "topic": "Faustus Banter BWhakano Reply Five",
+      "en": "I'm sorry, sir. Allow me to return a compliment: Thank you for not trampling our homes, taking our children, our brothers and sisters, our wives and husbands, and binding their arms and legs when you washed ashore. Thank you for limiting your recolonisation to one island, and for breaking only a few of our laws and traditions in these early days.",
+      "tr": "Üzgünüm efendim. Bir iltifatla karşılık vereyim: Kıyıya vurduğunuzda evlerimizi çiğnemediğiniz, çocuklarımızı, kardeşlerimizi, eşlerimizi almadığınız ve kollarını bacaklarını bağlamadığınız için teşekkürler. Yeniden sömürgeleştirmeyi tek bir adayla sınırladığınız ve bu ilk günlerde yasalarımızdan ve geleneklerimizden sadece birkaçını çiğnediğiniz için teşekkürler."
+    },
+    {
+      "id": "WhakanoRevealBlueprintOne",
+      "topic": "Whakano Reveal Blueprint One",
+      "en": "Here's what I know.",
+      "tr": "Bildiğim bu."
+    },
+    {
+      "id": "WhakanoRevealBlueprintTwo",
+      "topic": "Whakano Reveal Blueprint Two",
+      "en": "Little fishies told me it's a little bit like this.",
+      "tr": "Küçük balıklar biraz böyle olduğunu söyledi."
+    },
+    {
+      "id": "WhakanoRevealBlueprintThree",
+      "topic": "Whakano Reveal Blueprint Three",
+      "en": "Heard it looks like this.",
+      "tr": "Böyle göründüğünü duydum."
+    },
+    {
+      "id": "WhakanoRevealBlueprintFour",
+      "topic": "Whakano Reveal Blueprint Four",
+      "en": "No, no. More like this.",
+      "tr": "Yok, yok. Daha çok şöyle."
+    },
+    {
+      "id": "WhakanoBuyContractOne",
+      "topic": "Whakano Buy Contract One",
+      "en": "Need a job?",
+      "tr": "İş lazım mı?"
+    },
+    {
+      "id": "WhakanoBuyContractTwo",
+      "topic": "Whakano Buy Contract Two",
+      "en": "Got a few contracts on offer.",
+      "tr": "Birkaç sözleşme var."
+    },
+    {
+      "id": "WhakanoBuyContractThree",
+      "topic": "Whakano Buy Contract Three",
+      "en": "Have some contracts, if you need one.",
+      "tr": "İstersen birkaç sözleşmem var."
+    },
+    {
+      "id": "WhakanoBuyContractFour",
+      "topic": "Whakano Buy Contract Four",
+      "en": "Need to keep busy?",
+      "tr": "Meşgul olmak ister misin?"
+    }
+  ]
+}
