@@ -1,0 +1,720 @@
+{
+  "npc": "Izaro",
+  "act": 3,
+  "dialogues": [
+    {
+      "id": "LabyrinthGlyph0",
+      "topic": "Labyrinth Glyph 0",
+      "en": "\"The Just Goddess presides over us all. The future of the Empire rests in her even hands.\"\r\n\r\nThe Lord's Labyrinth, opened by Emperor Izaro Phrecius on the second Galvano of Azmeri, 1317 IC.",
+      "tr": "\"Adil Tanrıça hepimizin üzerinde hüküm sürer. İmparatorluğun geleceği onun eşit ellerinde.\"\r\n\r\nLord's Labyrinth, İmparator Izaro Phrecius tarafından 1317 IC'nin Azmeri ayının ikinci Galvano'sunda açıldı."
+    },
+    {
+      "id": "LabyrinthGlyph1",
+      "topic": "Labyrinth Glyph 1",
+      "en": "\"In the impressionable youth of my reign, I was encouraged to believe in the precious nature of my imperial blood. The 'divine claret', as one fool of a courtier would repeat with tiresome regularity.\r\n\r\nUnfortunately, my divine claret refused to pour from one cup to another. Try as I might, with a lovely procession of young and ever dutiful wives, my noble seed simply would not sprout.\r\n\r\nWho, then, to choose as my worthy successor? With the candidates on hand either mediocre at best, or maniacal at worst, I found myself in quite the quandary.\r\n\r\nThat's when Fortune took me by the hand and led me to a forgotten tome on a forgotten shelf in the quietest corner of Sarn Library. A tome entitled, 'Ancient Traditions of Azmerian Ascendancy'.\r\n\r\nThe rest, one might say, is history.\"\r\n\r\n- Emperor Izaro Phrecius",
+      "tr": "\"Saltanatımın etkilenmeye açık gençliğinde, imparatorluk kanımın kıymetli olduğuna inanmaya teşvik edildim. 'İlahi kırmızı şarap', diyordu sıkıcı bir düzenlilikle tekrar eden bir saray budalası.\r\n\r\nNe yazık ki ilahi kırmızı şarabım bir kaptan ötekine akmayı reddetti. Bir dizi güzel, daima itaatkâr genç eşle ne denesem, soylu tohumum bir türlü filizlenmedi.\r\n\r\nO hâlde layık halefim olarak kimi seçecektim? Eldeki adaylar ya en iyi ihtimalle vasat ya da en kötü ihtimalle manyaktı; epey bir ikilemde kalmıştım.\r\n\r\nİşte o zaman Talih elimden tutup beni Sarn Kütüphanesi'nin en sessiz köşesinde, unutulmuş bir rafta unutulmuş bir cilde götürdü. Adı, 'Azmeri Yükselişinin Kadim Gelenekleri' idi.\r\n\r\nGerisi, denebilir ki, tarihtir.\"\r\n\r\n- İmparator Izaro Phrecius"
+    },
+    {
+      "id": "LabyrinthGlyph2",
+      "topic": "Labyrinth Glyph 2",
+      "en": "\"The Azmeri were the first culture known in history to use trials of strength, wisdom and spirit to select its chieftains.\r\n\r\nThe first Lord's Trial was a rough-hewn maze festooned with wild animals and brutal traps, crafted to test aspiring Azmerian leaders' body, mind and soul.\r\n\r\nIn conquering the adversities of the maze, a champion proved they were capable of bearing the crushing burden of chieftainship.\r\n\r\nThe first trials were simple contraptions reflecting simple times. As the Azmerian civilisation grew in number and complexity, so did the trials, from treacherous mazes to bewildering labyrinths.\r\n\r\nAlas, there are no surviving descriptions of the labyrinth that tested and proved the worth of Veruso, Prima Imperialus. I imagine it was quite something to behold.\"\r\n\r\n- Emperor Izaro Phrecius",
+      "tr": "\"Azmeri, tarihte bilinen şefini güç, bilgelik ve ruh sınavlarıyla seçen ilk kültürdü.\r\n\r\nİlk Lord Sınavı, azılı hayvanlarla ve acımasız tuzaklarla süslü, kaba saba yontulmuş bir labirentti; Azmeri liderliğine talip olanların bedenini, zihnini ve ruhunu sınamak için yapılmıştı.\r\n\r\nLabirentin zorluklarını yenen bir şampiyon, şeflik yükünün ezici ağırlığını taşıyabileceğini kanıtlıyordu.\r\n\r\nİlk sınavlar basit zamanları yansıtan basit düzeneklerdi. Azmeri medeniyeti sayıca ve karmaşıklıkça büyüdükçe sınavlar da, hain labirentlerden şaşırtıcı labirentlere doğru büyüdü.\r\n\r\nNe yazık ki Prima Imperialus Veruso'nun değerini sınayıp kanıtlayan labirentin hayatta kalan bir tarifi yok. Görülmeye değer bir şey olduğunu hayal ediyorum.\"\r\n\r\n- İmparator Izaro Phrecius"
+    },
+    {
+      "id": "LabyrinthGlyph3",
+      "topic": "Labyrinth Glyph 3",
+      "en": "\"The Azmeri were consummate survivors. They had to be, having been sired in the most inhospitable range of mountains in all of Wraeclast.\r\n\r\nUnfortunate, some might say. I do not. I believe it was the making of them. And of us, their descendants.\r\n\r\nSo it is no wonder that they developed the Lord's Trial. With survival being a moment-by-moment concern, that harried people grew to understand power quite intimately.\r\n\r\nStrong leadership is able to bridge the chasm between existence and extinction. Poor leadership might see an entire tribe vanish into that same chasm.\r\n\r\nWhen the Azmeri descended from their mountains to conquer the fecund lands of central Wraeclast, they thrived and multiplied with utmost alacrity in those more forgiving climes.\r\n\r\nFor is it not poverty that teaches us how we might excel in times of plenty?\"\r\n\r\n- Emperor Izaro Phrecius",
+      "tr": "\"Azmeri mükemmel hayatta kalanlardı. Olmak zorundaydılar; Wraeclast'ın en konuksuz dağ silsilesinde doğmuşlardı.\r\n\r\nTalihsizlik, diyenler olabilir. Ben demem. Bence onları yapan buydu. Ve onların soyundan gelen bizi.\r\n\r\nDolayısıyla Lord Sınavı'nı geliştirmeleri şaşırtıcı değil. Hayatta kalmak her anın derdi olunca, bu telaşlı halk güç kavramını çok yakından tanıdı.\r\n\r\nGüçlü liderlik, varoluş ile yok oluş arasındaki uçurumu aşabilir. Zayıf liderlik ise bütün bir kabilenin o uçuruma yutulmasına yol açabilir.\r\n\r\nAzmeri dağlarından inip Wraeclast'ın ortasındaki verimli toprakları fethettiğinde, o daha müsamahakâr ikliminde büyük bir hızla gelişti ve çoğaldı.\r\n\r\nZira bolluk zamanlarında nasıl üstün olacağımızı bize öğreten yoksulluk değil midir?\"\r\n\r\n- İmparator Izaro Phrecius"
+    },
+    {
+      "id": "LabyrinthGlyph4",
+      "topic": "Labyrinth Glyph 4",
+      "en": "\"The custom of the Lord's Trial was upheld throughout the founding years of the Empire. Veruso's successor, Caspiro, was a low-born legionnaire, the lone survivor of a labyrinth that claimed the lives of every high-born contender, including Veruso's only son.\r\n\r\nCaspiro proved to be every bit the emperor that Veruso was.\r\n\r\nAlas, the Lord's Labyrinth was corrupted by those with the vanity to consider their blood more precious than their Empire. Selfish blood breeds selfish times, and the Empire paid for it with its own blood. With the Night of a Thousand Ribbons. With that most regal of cannibals, Emperor Romira.\r\n\r\nNot any more. I, Izaro Phrecius, shall return us to Justice. I shall build the greatest Lord's Labyrinth in Azmerian history, and my successor shall be chosen by the Goddess herself.\r\n\r\nOnly when the Lord's Labyrinth is drenched in selfish blood can a true leader ascend the throne.\"\r\n\r\n- Emperor Izaro Phrecius",
+      "tr": "\"Lord Sınavı geleneği İmparatorluk'un kuruluş yılları boyunca sürdürüldü. Veruso'nun halefi Caspiro, alt tabakadan bir lejyonerdi; Veruso'nun tek oğlu dahil, soylu doğumlu her adayın canını alan bir labirentten tek sağ çıkandı.\r\n\r\nCaspiro, Veruso kadar imparator olduğunu eksiksiz kanıtladı.\r\n\r\nNe yazık ki Lord's Labyrinth, kanını İmparatorluğundan daha kıymetli sayacak kadar kibirli olanlarca yozlaştırıldı. Bencil kan bencil zamanlar doğurur ve İmparatorluk bunun bedelini kendi kanıyla ödedi. Bin Kurdele Gecesi'yle. Bütün kanibalların en asili olan İmparator Romira'yla.\r\n\r\nArtık değil. Ben, Izaro Phrecius, bizi Adalet'e geri götüreceğim. Azmeri tarihinin en büyük Lord's Labyrinth'ini inşa edeceğim ve halefimi bizzat Tanrıça seçecek.\r\n\r\nLord's Labyrinth bencil kanla sırılsıklam olduğunda, tahta gerçek bir lider çıkabilir.\"\r\n\r\n- İmparator Izaro Phrecius"
+    },
+    {
+      "id": "LabyrinthTrialGlyphPrison",
+      "topic": "Labyrinth Trial Glyph Prison",
+      "en": "In the court of the Goddess, every man and woman is deemed worthy of redemption.\r\n\r\nThough you might be shackled by the tribulations of the past, the trials ahead offer you both freedom and glory.\r\n\r\nThe future is yours, if you are bold enough to reach out for it.",
+      "tr": "Tanrıça'nın sarayında her erkek ve kadın kurtuluşa layık görülür.\r\n\r\nGeçmişin sıkıntılarıyla zincirlenmiş olabilirsin, ama önündeki sınavlar sana hem özgürlük hem şan sunar.\r\n\r\nGelecek senin, ona uzanacak kadar cesursan."
+    },
+    {
+      "id": "LabyrinthTrialGlyphSins",
+      "topic": "Labyrinth Trial Glyph Sins",
+      "en": "The path to Justice is slender and perfidious, fraught with missteps of ambition and despair, egotism and doubt.\r\n\r\nShould you choose this road, beware those who would waylay your hopes and disembowel your dreams.\r\n\r\nRemain sure and remain true.",
+      "tr": "Adalet'in yolu ince ve sinsidir; hırs ve umutsuzluğun, benlik ve şüphenin hatalı adımlarıyla doludur.\r\n\r\nBu yolu seçersen, umutlarını pusuya düşürüp hayallerinin karnını deşecek olanlara karşı dikkatli ol.\r\n\r\nEmin ol ve sadık kal."
+    },
+    {
+      "id": "LabyrinthTrialGlyphChurch",
+      "topic": "Labyrinth Trial Glyph Church",
+      "en": "Fear gnaws at the entrails of the faithful and the faithless alike. Fear of the unknown. Fear of the future.\r\n\r\nAn empire requires leadership that can assuage those fears, through example, through wisdom, through strength.\r\n\r\nAn emperor lights the way through the darkened caverns of uncertainty.",
+      "tr": "Korku, inananların da inanmayanların da bağırsaklarını kemirir. Bilinmeyenden korku. Gelecekten korku.\r\n\r\nBir imparatorluk, bu korkuları örnekle, bilgelikle, güçle yatıştırabilecek bir liderlik ister.\r\n\r\nİmparator, belirsizliğin karanlık mağaralarında yolu aydınlatır."
+    },
+    {
+      "id": "LabyrinthTrialGlyphCrematorium",
+      "topic": "Labyrinth Trial Glyph Crematorium",
+      "en": "On the Night of a Thousand Ribbons, our finest city burned. It burned with fires lit by cruelty and neglect. It burned with shame for giving the title of 'Emperor' to a man who did not deserve it.",
+      "tr": "Bin Kurdele Gecesi'nde en güzel şehrimiz yandı. Zulmün ve ihmalin yaktığı ateşlerle yandı. 'İmparator' unvanını hak etmeyen bir adama verdiği için utançla yandı."
+    },
+    {
+      "id": "LabyrinthTrialGlyphHedge",
+      "topic": "Labyrinth Trial Glyph Hedge",
+      "en": "A leader cannot simply stride forward into the future and expect his people to be able to follow.\r\n\r\nA leader must look over his shoulder so that he can witness and understand the consequences of the path he has chosen.\r\n\r\nTo ensure that his people are still with him. To ensure that he has not become lost.",
+      "tr": "Bir lider, halkının peşinden gelebileceğini umarak öylece geleceğe doğru yürüyemez.\r\n\r\nSeçtiği yolun sonuçlarını görüp anlayabilmek için omzunun üzerinden arkaya bakmalıdır.\r\n\r\nHalkının hâlâ kendisiyle birlikte olduğundan emin olmak için. Kendisinin kaybolmadığından emin olmak için."
+    },
+    {
+      "id": "LabyrinthTrialGlyphCatacombs",
+      "topic": "Labyrinth Trial Glyph Catacombs",
+      "en": "An emperor cannot allow himself to become buried in the shadowed vaults of self-doubt.\r\n\r\nCannot allow thoughts of imagined disaster to spin about inside his mind like so many strife-splintered wheels.\r\n\r\nAn emperor navigates his way through the terrors of perplexity with his eyes set firmly on the rising sun.",
+      "tr": "Bir imparator kendini şüphenin gölgeli kasalarına gömülmeye bırakamaz.\r\n\r\nHayalî felaket düşüncelerinin zihninde, çatışmada kırılmış tekerlekler gibi dönmesine izin veremez.\r\n\r\nBir imparator, şaşkınlığın dehşeti içinde yolunu, gözleri doğan güneşe sımsıkı çevrili hâlde bulur."
+    },
+    {
+      "id": "IzaroSpeechAirlock",
+      "topic": "Izaro Speech Airlock",
+      "en": "You stand before the gates of the Lord's Labyrinth. Within these walls, the Lady of Justice doth preside. She shall weigh your Mind in one hand, your Heart in the other. Should she find you wanting, death shall be your sentence. Should she find you worthy, you will be given the loyalty and love of an empire. The Lord's Labyrinth awaits you. Choose wisely. Strike quickly. Trust completely. And may you find the ending that you deserve.",
+      "tr": "Lord's Labyrinth'in kapılarının önündesin. Bu duvarların içinde Adalet Leydisi hüküm sürer. Zihnini bir elinde, yüreğini ötekinde tartacak. Seni eksik bulursa cezan ölüm olacak. Layık bulursa sana bir imparatorluğun sadakati ve sevgisi verilecek. Lord's Labyrinth seni bekliyor. Akıllıca seç. Çabuk vur. Tamamen güven. Ve hak ettiğin sonu bul."
+    },
+    {
+      "id": "IzaroSpeechComplete",
+      "topic": "Izaro Speech Complete",
+      "en": "Before your emperor, you are worthy. Before the Goddess of Justice, you are worthy. Receive our blessings. Embrace our gifts. And rise, ascendant, for this is the ending that we all deserve.",
+      "tr": "İmparatorunun önünde layıksın. Adalet Tanrıçası'nın önünde layıksın. Kutsamamızı al. Armağanlarımızı kucakla. Ve yüksel, yükselen; çünkü hepimizin hak ettiği son bu."
+    },
+    {
+      "id": "IzaroSpeechOpenDoorRandom",
+      "topic": "Izaro Speech Open Door Random",
+      "en": "Ascend with precision.",
+      "tr": "Hassasiyetle yüksel."
+    },
+    {
+      "id": "IzaroSpeechOpenDoor2",
+      "topic": "Izaro Speech Open Door 2",
+      "en": "The Goddess is watching.",
+      "tr": "Tanrıça seni izliyor."
+    },
+    {
+      "id": "IzaroSpeechOpenDoor3",
+      "topic": "Izaro Speech Open Door 3",
+      "en": "Justice will prevail.",
+      "tr": "Adalet galip gelecek."
+    },
+    {
+      "id": "IzaroFlee1",
+      "topic": "Izaro Flee 1",
+      "en": "By the Goddess! What ambition!",
+      "tr": "Tanrıça aşkına! Ne hırs!"
+    },
+    {
+      "id": "IzaroFlee2",
+      "topic": "Izaro Flee 2",
+      "en": "By the Goddess! What ambition!",
+      "tr": "Tanrıça aşkına! Ne hırs!"
+    },
+    {
+      "id": "IzaroFlee3",
+      "topic": "Izaro Flee 3",
+      "en": "Such resilience!",
+      "tr": "Ne dayanıklılık!"
+    },
+    {
+      "id": "IzaroFlee4",
+      "topic": "Izaro Flee 4",
+      "en": "Such resilience!",
+      "tr": "Ne dayanıklılık!"
+    },
+    {
+      "id": "IzaroFlee5",
+      "topic": "Izaro Flee 5",
+      "en": "You were born for this!",
+      "tr": "Bunun için doğmuşsun!"
+    },
+    {
+      "id": "IzaroFlee6",
+      "topic": "Izaro Flee 6",
+      "en": "You were born for this!",
+      "tr": "Bunun için doğmuşsun!"
+    },
+    {
+      "id": "IzaroFlee7",
+      "topic": "Izaro Flee 7",
+      "en": "You are inexhaustible!",
+      "tr": "Tükenmezsin!"
+    },
+    {
+      "id": "IzaroFlee8",
+      "topic": "Izaro Flee 8",
+      "en": "You are inexhaustible!",
+      "tr": "Tükenmezsin!"
+    },
+    {
+      "id": "IzaroDeath1",
+      "topic": "Izaro Death 1",
+      "en": "Triumphant at last!",
+      "tr": "Sonunda zafer!"
+    },
+    {
+      "id": "IzaroDeath2",
+      "topic": "Izaro Death 2",
+      "en": "You are free!",
+      "tr": "Özgürsün!"
+    },
+    {
+      "id": "IzaroDeath3",
+      "topic": "Izaro Death 3",
+      "en": "I die for the Empire!",
+      "tr": "İmparatorluk için ölüyorum!"
+    },
+    {
+      "id": "IzaroDeath4",
+      "topic": "Izaro Death 4",
+      "en": "The trap of tyranny is inescapable.",
+      "tr": "Tiranlığın tuzağından kurtuluş yoktur."
+    },
+    {
+      "id": "IzaroDeath5",
+      "topic": "Izaro Death 5",
+      "en": "Delight in your gilded dungeon, ascendant.",
+      "tr": "Yaldızlı zindanının tadını çıkar, yükselen."
+    },
+    {
+      "id": "IzaroDeath6",
+      "topic": "Izaro Death 6",
+      "en": "Your destination is more dangerous than the journey, ascendant.",
+      "tr": "Varış noktan yolculuğundan daha tehlikeli, yükselen."
+    },
+    {
+      "id": "Izaro1_Prefight",
+      "topic": "Izaro 1_Prefight",
+      "en": "Oh, the weary traveller draws close to the end of the path.",
+      "tr": "Ah, yorgun yolcu yolun sonuna yaklaşıyor."
+    },
+    {
+      "id": "Izaro2_Prefight",
+      "topic": "Izaro 2_Prefight",
+      "en": "When the time comes to strike, an emperor strikes without hesitation. To entertain doubt is to dance with death.",
+      "tr": "Vurma zamanı geldiğinde bir imparator tereddütsüz vurur. Şüpheyi eğlemek, ölümle dans etmektir."
+    },
+    {
+      "id": "Izaro3_Prefight",
+      "topic": "Izaro 3_Prefight",
+      "en": "An aspirant can afford to be promising. An emperor must keep those promises.",
+      "tr": "Bir aday vaat edici olabilir. Bir imparator o vaatleri tutmak zorundadır."
+    },
+    {
+      "id": "IzaroPlayerDeath1",
+      "topic": "Izaro Player Death 1",
+      "en": "Apparently, this is the ending that you deserve.",
+      "tr": "Anlaşılan hak ettiğin son bu."
+    },
+    {
+      "id": "IzaroPlayerDeath2",
+      "topic": "Izaro Player Death 2",
+      "en": "For those who ascend too quickly, the fall is inevitable.",
+      "tr": "Çok hızlı yükselenler için düşüş kaçınılmazdır."
+    },
+    {
+      "id": "IzaroPlayerDeath3",
+      "topic": "Izaro Player Death 3",
+      "en": "Justice is served.",
+      "tr": "Adalet yerini buldu."
+    },
+    {
+      "id": "IzaroStartLieutenants",
+      "topic": "Izaro Start Lieutenants",
+      "en": "An emperor is only as efficient as those he commands.",
+      "tr": "Bir imparator, komuta ettiği kişiler kadar etkilidir."
+    },
+    {
+      "id": "IzaroAllLieutenantsDead",
+      "topic": "Izaro All Lieutenants Dead",
+      "en": "Must I do everything myself!?",
+      "tr": "Her şeyi ben mi yapmak zorundayım!?"
+    },
+    {
+      "id": "IzaroFinishLieutenants0",
+      "topic": "Izaro Finish Lieutenants 0",
+      "en": "Determination overcomes domination. This is the one law of sovereignty!",
+      "tr": "Kararlılık hâkimiyeti aşar. Egemenliğin tek yasası bu!"
+    },
+    {
+      "id": "IzaroFinishLieutenants1",
+      "topic": "Izaro Finish Lieutenants 1",
+      "en": "They say that two out of three isn't bad. They couldn't be more wrong.",
+      "tr": "Üçte ikisi fena değil, derler. Daha yanlış olamazlar."
+    },
+    {
+      "id": "IzaroFinishLieutenants2",
+      "topic": "Izaro Finish Lieutenants 2",
+      "en": "Only one of your lessons was completed, ascendant.",
+      "tr": "Derslerinden yalnızca biri tamamlandı, yükselen."
+    },
+    {
+      "id": "IzaroFinishLieutenants3",
+      "topic": "Izaro Finish Lieutenants 3",
+      "en": "My three lieutenants remain. Misery loves company, I suppose.",
+      "tr": "Üç teğmenim hâlâ ayakta. Dert ortağı dert arkadaşıdır herhâlde."
+    },
+    {
+      "id": "IzaroStartToggleStatues",
+      "topic": "Izaro Start Toggle Statues",
+      "en": "When one defiles the effigy, one defiles the emperor.",
+      "tr": "Heykeli kirleten, imparatoru kirletmiş olur."
+    },
+    {
+      "id": "IzaroFinishToggleStatues0",
+      "topic": "Izaro Finish Toggle Statues 0",
+      "en": "The people kneel before their true sovereign.",
+      "tr": "Halk gerçek hükümdarının önünde diz çöküyor."
+    },
+    {
+      "id": "IzaroFinishToggleStatues1Lightning",
+      "topic": "Izaro Finish Toggle Statues 1Lightning",
+      "en": "An empire must be built to weather any storm.",
+      "tr": "Bir imparatorluk her fırtınaya dayanacak biçimde kurulmalıdır."
+    },
+    {
+      "id": "IzaroFinishToggleStatues1Cold",
+      "topic": "Izaro Finish Toggle Statues 1Cold",
+      "en": "An empire should sparkle like ice upon the winter stone.",
+      "tr": "Bir imparatorluk, kış taşı üzerindeki buz gibi parlamalıdır."
+    },
+    {
+      "id": "IzaroFinishToggleStatues1Fire",
+      "topic": "Izaro Finish Toggle Statues 1Fire",
+      "en": "Empires are forged in stone and fire.",
+      "tr": "İmparatorluklar taşta ve ateşte dövülür."
+    },
+    {
+      "id": "IzaroFinishToggleStatues2",
+      "topic": "Izaro Finish Toggle Statues 2",
+      "en": "Those who stand should never outnumber those who kneel.",
+      "tr": "Ayakta duranlar, diz çökenlerden asla çok olmamalı."
+    },
+    {
+      "id": "IzaroFinishToggleStatues3",
+      "topic": "Izaro Finish Toggle Statues 3",
+      "en": "You are not an emperor if none will kneel before you.",
+      "tr": "Önünde kimse diz çökmüyorsa imparator değilsin."
+    },
+    {
+      "id": "IzaroStartPylons",
+      "topic": "Izaro Start Pylons",
+      "en": "It is the sovereign who empowers the sceptre. Not the other way round.",
+      "tr": "Asayı güçlendiren hükümdardır. Tersi değil."
+    },
+    {
+      "id": "IzaroAllPylonsDestroyed",
+      "topic": "Izaro All Pylons Destroyed",
+      "en": "One day, even the great Sceptre of God shall fall.",
+      "tr": "Bir gün Tanrı'nın büyük Asası bile düşecek."
+    },
+    {
+      "id": "IzaroFinishPylons0",
+      "topic": "Izaro Finish Pylons 0",
+      "en": "Sweep the trappings of past emperors aside. Make your empire anew!",
+      "tr": "Geçmiş imparatorların süslerini süpürüp at. İmparatorluğunu yeniden kur!"
+    },
+    {
+      "id": "IzaroFinishPylons1",
+      "topic": "Izaro Finish Pylons 1",
+      "en": "Above all else, an emperor needs to finish what he started.",
+      "tr": "Her şeyden önce bir imparator başladığı işi bitirmelidir."
+    },
+    {
+      "id": "IzaroFinishPylons2",
+      "topic": "Izaro Finish Pylons 2",
+      "en": "A partial victory is no victory at all.",
+      "tr": "Kısmi zafer, hiç zafer değildir."
+    },
+    {
+      "id": "IzaroFinishPylons3",
+      "topic": "Izaro Finish Pylons 3",
+      "en": "Where the weapons remain, a new enemy will simply take the place of the old.",
+      "tr": "Silahlar kaldığı yerde, yeni bir düşman eskisinin yerini alır."
+    },
+    {
+      "id": "IzaroStartGargoyles",
+      "topic": "Izaro Start Gargoyles",
+      "en": "Some things that slumber should never be awoken.",
+      "tr": "Uyuyan bazı şeyler asla uyandırılmamalı."
+    },
+    {
+      "id": "IzaroAllGargoylesDead",
+      "topic": "Izaro All Gargoyles Dead",
+      "en": "The loyal must be avenged!",
+      "tr": "Sadıkların öcü alınmalı!"
+    },
+    {
+      "id": "IzaroFinishGargoyles0",
+      "topic": "Izaro Finish Gargoyles 0",
+      "en": "Pity the emperor who sits alone on his throne.",
+      "tr": "Tahtında tek başına oturan imparatora yazık."
+    },
+    {
+      "id": "IzaroFinishGargoyles1",
+      "topic": "Izaro Finish Gargoyles 1",
+      "en": "To lose a retainer is to lose a dear friend.",
+      "tr": "Bir yardımcıyı kaybetmek, sevgili bir dostu kaybetmektir."
+    },
+    {
+      "id": "IzaroFinishGargoyles2",
+      "topic": "Izaro Finish Gargoyles 2",
+      "en": "To lose a retainer is to lose a dear friend.",
+      "tr": "Bir yardımcıyı kaybetmek, sevgili bir dostu kaybetmektir."
+    },
+    {
+      "id": "IzaroFinishGargoyles3",
+      "topic": "Izaro Finish Gargoyles 3",
+      "en": "The Empire lives on, and so do its most loyal of servants.",
+      "tr": "İmparatorluk yaşıyor, en sadık hizmetkârları da."
+    },
+    {
+      "id": "IzaroStartElementals",
+      "topic": "Izaro Start Elementals",
+      "en": "The essence of an empire must be shared equally amongst all of its citizens.",
+      "tr": "Bir imparatorluğun özü, bütün vatandaşları arasında eşit paylaşılmalıdır."
+    },
+    {
+      "id": "IzaroAllElementalsDead",
+      "topic": "Izaro All Elementals Dead",
+      "en": "The Empire's essence must be saved for the people.",
+      "tr": "İmparatorluğun özü halk için kurtarılmalı."
+    },
+    {
+      "id": "IzaroFinishElementals0",
+      "topic": "Izaro Finish Elementals 0",
+      "en": "The last emperor is always the worst emperor.",
+      "tr": "Son imparator her zaman en kötü imparatordur."
+    },
+    {
+      "id": "IzaroFinishElementals1",
+      "topic": "Izaro Finish Elementals 1",
+      "en": "The sovereign leech leaves but a husk for its descendants.",
+      "tr": "Asalak hükümdar, halefleri için yalnızca bir kabuk bırakır."
+    },
+    {
+      "id": "IzaroFinishElementals2",
+      "topic": "Izaro Finish Elementals 2",
+      "en": "The sovereign leech leaves but a husk for its descendants.",
+      "tr": "Asalak hükümdar, halefleri için yalnızca bir kabuk bırakır."
+    },
+    {
+      "id": "IzaroFinishElementals3",
+      "topic": "Izaro Finish Elementals 3",
+      "en": "A wise emperor recognises that life and empire are the same.",
+      "tr": "Bilge bir imparator, hayatla imparatorluğun aynı şey olduğunu bilir."
+    },
+    {
+      "id": "IzaroStartChronosStatues",
+      "topic": "Izaro Start Chronos Statues",
+      "en": "Slowness lends strength to one's enemies.",
+      "tr": "Yavaşlık, düşmanlara güç verir."
+    },
+    {
+      "id": "IzaroFinishChronosStatues0",
+      "topic": "Izaro Finish Chronos Statues 0",
+      "en": "Wisdom is the offspring of Suffering and Time.",
+      "tr": "Bilgelik, Acı ile Zaman'ın çocuğudur."
+    },
+    {
+      "id": "IzaroFinishChronosStatues1",
+      "topic": "Izaro Finish Chronos Statues 1",
+      "en": "Time is the champion of second chances.",
+      "tr": "Zaman, ikinci şansların şampiyonudur."
+    },
+    {
+      "id": "IzaroFinishChronosStatues2",
+      "topic": "Izaro Finish Chronos Statues 2",
+      "en": "Time is the champion of second chances.",
+      "tr": "Zaman, ikinci şansların şampiyonudur."
+    },
+    {
+      "id": "IzaroFinishChronosStatues3",
+      "topic": "Izaro Finish Chronos Statues 3",
+      "en": "Time is not to be wasted.",
+      "tr": "Zaman boşa harcanmamalıdır."
+    },
+    {
+      "id": "IzaroStartChargeDisruptors",
+      "topic": "Izaro Start Charge Disruptors",
+      "en": "Complex machinations converge to a single act of power.",
+      "tr": "Karmaşık tezgâhlar tek bir güç eyleminde birleşir."
+    },
+    {
+      "id": "IzaroMaxCharges",
+      "topic": "Izaro Max Charges",
+      "en": "Behold the machinery at maximum efficiency!",
+      "tr": "Makineyi azami verimde izle!"
+    },
+    {
+      "id": "IzaroFinishChargeDisruptors0",
+      "topic": "Izaro Finish Charge Disruptors 0",
+      "en": "Even the grandest designs can be dismantled.",
+      "tr": "En büyük tasarımlar bile sökülebilir."
+    },
+    {
+      "id": "IzaroFinishChargeDisruptors5",
+      "topic": "Izaro Finish Charge Disruptors 5",
+      "en": "While the cogs believe, the Imperial machine marches on.",
+      "tr": "Dişliler inandığı sürece İmparatorluk makinesi yürümeye devam eder."
+    },
+    {
+      "id": "IzaroFinishChargeDisruptors10",
+      "topic": "Izaro Finish Charge Disruptors 10",
+      "en": "For some, the machine is too complex to comprehend.",
+      "tr": "Kimileri için makine anlamak için fazla karmaşık."
+    },
+    {
+      "id": "IzaroFinishChargeDisruptors15",
+      "topic": "Izaro Finish Charge Disruptors 15",
+      "en": "To the glorious apparatus of empire!",
+      "tr": "İmparatorluğun şanlı aygıtına!"
+    },
+    {
+      "id": "IzaroStartPortals",
+      "topic": "Izaro Start Portals",
+      "en": "The Emperor beckons and the world attends.",
+      "tr": "İmparator işaret eder, dünya dinler."
+    },
+    {
+      "id": "IzaroAllPortalsDead",
+      "topic": "Izaro All Portals Dead",
+      "en": "You can't stem <i>{this} tide!",
+      "tr": "<i>{Bu} dalgayı durduramazsın!"
+    },
+    {
+      "id": "IzaroFinishPortals0",
+      "topic": "Izaro Finish Portals 0",
+      "en": "An emperor alone is just a man.",
+      "tr": "Tek başına bir imparator sadece bir adamdır."
+    },
+    {
+      "id": "IzaroFinishPortals1",
+      "topic": "Izaro Finish Portals 1",
+      "en": "Loyalty is a fire that spreads quickly if the forest is dry.",
+      "tr": "Sadakat, orman kuruysa hızla yayılan bir ateştir."
+    },
+    {
+      "id": "IzaroFinishPortals2",
+      "topic": "Izaro Finish Portals 2",
+      "en": "Loyalty is a fire that spreads quickly if the forest is dry.",
+      "tr": "Sadakat, orman kuruysa hızla yayılan bir ateştir."
+    },
+    {
+      "id": "IzaroFinishPortals3",
+      "topic": "Izaro Finish Portals 3",
+      "en": "This Empire remains filled with emperors in waiting.",
+      "tr": "Bu İmparatorluk hâlâ sırasını bekleyen imparatorlarla dolu."
+    },
+    {
+      "id": "IzaroStartTraps1",
+      "topic": "Izaro Start Traps 1",
+      "en": "A throne is the most devious trap of them all.",
+      "tr": "Taht, hepsinin en hain tuzağıdır."
+    },
+    {
+      "id": "IzaroStartTraps2",
+      "topic": "Izaro Start Traps 2",
+      "en": "The Empire awaits you with open jaws.",
+      "tr": "İmparatorluk seni açık çenelerle bekliyor."
+    },
+    {
+      "id": "IzaroStartTraps3",
+      "topic": "Izaro Start Traps 3",
+      "en": "You must navigate your empire through troubled waters.",
+      "tr": "İmparatorluğunu çalkantılı sulardan geçirmelisin."
+    },
+    {
+      "id": "IzaroPlaquePrison",
+      "topic": "Izaro Plaque Prison",
+      "en": "Belief is the strongest metal of them all.",
+      "tr": "İnanç, hepsinin en sağlam madenidir."
+    },
+    {
+      "id": "IzaroPlaqueChamber",
+      "topic": "Izaro Plaque Chamber",
+      "en": "There is a fine line between consideration and hesitation. The former is wisdom, the latter is fear.",
+      "tr": "Düşünmek ile tereddüt etmek arasında ince bir çizgi var. Biri bilgelik, öteki korku."
+    },
+    {
+      "id": "IzaroPlaqueChurch",
+      "topic": "Izaro Plaque Church",
+      "en": "Shine boldly so that all might find you when the night falls.",
+      "tr": "Gece çöktüğünde herkes seni bulabilsin diye cesurca parla."
+    },
+    {
+      "id": "IzaroPlaqueCrematorium",
+      "topic": "Izaro Plaque Crematorium",
+      "en": "Allow your wisdom to be tempered by the flames of the past.",
+      "tr": "Bilgeliğin geçmişin alevlerinde tavlansın."
+    },
+    {
+      "id": "IzaroPlaqueHedge",
+      "topic": "Izaro Plaque Hedge",
+      "en": "An emperor must know precisely where he stands.",
+      "tr": "Bir imparator tam olarak nerede durduğunu bilmelidir."
+    },
+    {
+      "id": "IzaroPlaqueCatacombs",
+      "topic": "Izaro Plaque Catacombs",
+      "en": "An emperor must bear two blades. Hope in the left hand. Surety in the right.",
+      "tr": "Bir imparator iki bıçak taşımalıdır. Sol elinde umut. Sağ elinde güven."
+    },
+    {
+      "id": "IzaroOpenGoldChest",
+      "topic": "Izaro Open Gold Chest",
+      "en": "Where there's a golden key there must be a golden door.",
+      "tr": "Altın anahtar varsa altın kapı da olmalı."
+    },
+    {
+      "id": "IzaroOpenSilverChest",
+      "topic": "Izaro Open Silver Chest",
+      "en": "Where there's a silver key there must be a silver door.",
+      "tr": "Gümüş anahtar varsa gümüş kapı da olmalı."
+    },
+    {
+      "id": "IzaroOpenGoldDoorRandom",
+      "topic": "Izaro Open Gold Door Random",
+      "en": "Gold is the most liberating of metals.",
+      "tr": "Altın, madenlerin en özgürleştiricisi."
+    },
+    {
+      "id": "IzaroOpenGoldDoor2",
+      "topic": "Izaro Open Gold Door 2",
+      "en": "Let the day dawn golden with possibility.",
+      "tr": "Gün olasılığın altın rengiyle doğsun."
+    },
+    {
+      "id": "IzaroOpenSilverDoor",
+      "topic": "Izaro Open Silver Door",
+      "en": "Any mystery can be unlocked, if one has the right key.",
+      "tr": "Doğru anahtara sahipsen her gizem açılır."
+    },
+    {
+      "id": "IzaroGargoyleDoorRandom",
+      "topic": "Izaro Gargoyle Door Random",
+      "en": "Time to feed, my pet!",
+      "tr": "Beslenme vakti, evcil dostum!"
+    },
+    {
+      "id": "IzaroGargoyleDoor2",
+      "topic": "Izaro Gargoyle Door 2",
+      "en": "Argus does enjoy new playthings!",
+      "tr": "Argus yeni oyuncakları sever!"
+    },
+    {
+      "id": "IzaroGargoyleDoor3",
+      "topic": "Izaro Gargoyle Door 3",
+      "en": "Enjoy your little treat, my dear Argus!",
+      "tr": "Küçük ikramının tadını çıkar, sevgili Argus'um!"
+    },
+    {
+      "id": "IzaroGargoyleDoor4",
+      "topic": "Izaro Gargoyle Door 4",
+      "en": "Argus? Fetch!",
+      "tr": "Argus? Getir!"
+    },
+    {
+      "id": "IzaroGargoyleDeathRandom",
+      "topic": "Izaro Gargoyle Death Random",
+      "en": "You killed my poor little Argus.",
+      "tr": "Zavallı küçük Argus'umu öldürdün."
+    },
+    {
+      "id": "IzaroGargoyleDeath2",
+      "topic": "Izaro Gargoyle Death 2",
+      "en": "Goodbye, Argus. I couldn't have asked for a more faithful and loving companion.",
+      "tr": "Elveda, Argus. Daha sadık ve sevgi dolu bir yoldaş isteyemezdim."
+    },
+    {
+      "id": "IzaroGargoyleDeath3",
+      "topic": "Izaro Gargoyle Death 3",
+      "en": "Oh, Argus. I shall miss you.",
+      "tr": "Ah, Argus. Seni özleyeceğim."
+    },
+    {
+      "id": "IzaroDoorLockedRandom",
+      "topic": "Izaro Door Locked Random",
+      "en": "There is nothing quite so enticing as a locked door.",
+      "tr": "Kilitli bir kapı kadar ayartıcı bir şey yoktur."
+    },
+    {
+      "id": "IzaroDoorLocked2",
+      "topic": "Izaro Door Locked 2",
+      "en": "A locked door merely encourages curiosity.",
+      "tr": "Kilitli kapı merakı yalnızca körükler."
+    },
+    {
+      "id": "IzaroDoorLocked3",
+      "topic": "Izaro Door Locked 3",
+      "en": "A locked door merely encourages curiosity.",
+      "tr": "Kilitli kapı merakı yalnızca körükler."
+    },
+    {
+      "id": "IzaroShrineTagRandom",
+      "topic": "Izaro Shrine Tag Random",
+      "en": "The pursuit of power can be a grotesque affair.",
+      "tr": "Güç peşinde koşmak grotesk bir iş olabilir."
+    },
+    {
+      "id": "IzaroShrineTag2",
+      "topic": "Izaro Shrine Tag 2",
+      "en": "The pursuit of power can be a grotesque affair.",
+      "tr": "Güç peşinde koşmak grotesk bir iş olabilir."
+    },
+    {
+      "id": "IzaroShrineTag3",
+      "topic": "Izaro Shrine Tag 3",
+      "en": "Dark influences reside in dark places.",
+      "tr": "Karanlık etkiler karanlık yerlerde yaşar."
+    },
+    {
+      "id": "IzaroShrineTag4",
+      "topic": "Izaro Shrine Tag 4",
+      "en": "Dark influences reside in dark places.",
+      "tr": "Karanlık etkiler karanlık yerlerde yaşar."
+    },
+    {
+      "id": "IzaroShrineTag5",
+      "topic": "Izaro Shrine Tag 5",
+      "en": "A potent little gift from our primitive past.",
+      "tr": "İlkel geçmişimizden gelen güçlü küçük bir armağan."
+    },
+    {
+      "id": "IzaroShrineTag6",
+      "topic": "Izaro Shrine Tag 6",
+      "en": "A potent little gift from our primitive past.",
+      "tr": "İlkel geçmişimizden gelen güçlü küçük bir armağan."
+    },
+    {
+      "id": "WeylinGlyph1",
+      "topic": "Weylin Glyph 1",
+      "en": "The Son of Ezomyr met the Son of Sarn\r\nUpon the road to the Imperial throne.\r\nThe Eternal offered his cunning,\r\nHis eyes and ears, bought and paid for.\r\nThe Ezomyte offered his strength,\r\nHis sword, earned in the arena.\r\nA pact was forged,\r\nWith the Labyrinth as witness.\r\nTwo men separated by blood.\r\nTwo men bound by hope.\r\nTwo men, and only one emperor.",
+      "tr": "Ezomyr'in Oğlu, Sarn'ın Oğlu'yla buluştu\r\nİmparatorluk tahtına giden yolda.\r\nEternal kurnazlığını sundu,\r\nSatın alınmış, bedeli ödenmiş gözlerini ve kulaklarını.\r\nEzomyt gücünü sundu,\r\nArenada kazandığı kılıcını.\r\nBir ant içildi,\r\nLabirent tanık olarak.\r\nKanla ayrılmış iki adam.\r\nUmutla bağlanmış iki adam.\r\nİki adam ve yalnızca bir imparator."
+    },
+    {
+      "id": "WeylinGlyph2",
+      "topic": "Weylin Glyph 2",
+      "en": "The Ezomyte and the Eternal took their rest\r\nIn the lee of strife's gale,\r\nAnd remembered the travelled road.\r\nBeast and fiend had fallen and bled,\r\nTo the Ezomyte's sword, swift and true.\r\nTrap and trial had risen and succumbed,\r\nTo the Eternal's wits, quick and shrewd.\r\nTwo men had cried their triumph,\r\nA Warrior and his Guide,\r\nWhilst other ascendants echoed their pride,\r\nWith anguish and agony.",
+      "tr": "Ezomyt ile Eternal mola verdi\r\nÇatışmanın fırtınasının kıyısında,\r\nVe yürüdükleri yolu andılar.\r\nCanavar ve iblis düşmüş, kanamıştı\r\nEzomyt'in kılıcının altında, çevik ve isabetli.\r\nTuzak ve sınav yükselmiş, boyun eğmişti\r\nEternal'ın aklı karşısında, hızlı ve kurnaz.\r\nİki adam zaferini haykırmıştı,\r\nBir Savaşçı ve Rehberi,\r\nÖteki yükselenler gururlarına yankı verirken\r\nAcı ve ızdırapla."
+    },
+    {
+      "id": "WeylinGlyph3",
+      "topic": "Weylin Glyph 3",
+      "en": "The Warrior bled upon Izaro's stones,\r\nAnd cursed Izaro's ilk.\r\nHe looked upon the walls of his tomb,\r\nBuilt by his masters, his enemies,\r\nAnd called for the First Ones to carry him,\r\nTo the forest and fields of his Ezomyr.\r\nYet while the First Ones remained silent,\r\nThe Guide did speak\r\nOf secrets planted by clever hands \r\nEnslaved by gold.\r\nAnd with one such secret,\r\nPlucked the life of the Warrior\r\nFrom the First Ones' jaws.",
+      "tr": "Savaşçı Izaro'nun taşlarında kanadı\r\nVe Izaro'nun soyunu lanetledi.\r\nEfendilerinin, düşmanlarının\r\nKurduğu mezarının duvarlarına baktı\r\nVe Birinciler'i çağırdı onu taşısınlar diye\r\nEzomyr'in ormanlarına ve tarlalarına.\r\nAma Birinciler sessiz kalırken\r\nRehber konuştu,\r\nAltınla köleleştirilmiş\r\nBecerikli ellerin diktiği sırlardan.\r\nVe öyle bir sırla\r\nSavaşçı'nın canını kopardı\r\nBirinciler'in çenelerinden."
+    },
+    {
+      "id": "WeylinGlyph4",
+      "topic": "Weylin Glyph 4",
+      "en": "A Guide, cornered and quailing,\r\nA Warrior, watching,\r\nThe moment bathed in the shadow\r\nOf doubt,\r\nOf ambition,\r\nOf an imperial throne.\r\nAnd a people made free\r\nBy an Emperor of Ezomyr.\r\nThe Warrior threw off that cold and cloying shadow,\r\nAnd struck down the slavering beasts.\r\nThe Guide looked to the Warrior\r\nWith gratitude in his eyes.\r\nAnd spoke of doubt,\r\nOf ambition,\r\nOf an imperial throne,\r\nAnd a people made free\r\nBy an Emperor of Sarn.",
+      "tr": "Bir Rehber, köşeye sıkışmış, titreyen,\r\nBir Savaşçı, izleyen,\r\nAn, gölgesine batmıştı\r\nŞüphenin,\r\nHırsın,\r\nBir imparatorluk tahtının.\r\nVe bir halk özgür kılınmıştı\r\nEzomyr İmparatoru'yla.\r\nSavaşçı o soğuk ve yapışkan gölgeyi üzerinden attı\r\nVe salyalı canavarları devirdi.\r\nRehber Savaşçı'ya baktı\r\nGözlerinde şükranla.\r\nVe şüpheden söz etti,\r\nHırstan,\r\nBir imparatorluk tahtından,\r\nVe bir halkın\r\nSarn İmparatoru'yla özgür kılınışından."
+    },
+    {
+      "id": "WeylinGlyph5",
+      "topic": "Weylin Glyph 5",
+      "en": "The Guide led the Warrior down a path\r\nThat wound and twisted\r\nThrough fields of blossoming promises.\r\nGreen-bladed hopes.\r\nThe Warrior closed his eyes.\r\nA mere moment\r\nTo feel the warmth of the sun on his back,\r\nAnd to drink from the Guide's proffered flask.\r\nNow the Warrior staggers and crawls\r\nDown the wounded, tortured causeway.\r\nThe bitterness stings his weeping eyes.\r\nThe fire roars in his belly,\r\nConsuming him.\r\nThe Warrior will not ascend.\r\nInstead he hunts.\r\nGuided by his love for Ezomyr.",
+      "tr": "Rehber Savaşçı'yı bir yola sürükledi\r\nKıvrılan, bükülen\r\nÇiçeklenen vaatlerin tarlalarından.\r\nYeşil bıçaklı umutlardan.\r\nSavaşçı gözlerini kapadı.\r\nYalnızca bir an,\r\nGüneşin sıcaklığını sırtında duymak\r\nVe Rehber'in uzattığı matarayı içmek için.\r\nŞimdi Savaşçı sendeliyor, sürünüyor\r\nYaralı, işkence görmüş yolda.\r\nAcı, ağlayan gözlerini yakıyor.\r\nAteş karnında kükrüyor,\r\nOnu tüketiyor.\r\nSavaşçı yükselmeyecek.\r\nOnun yerine avlanıyor.\r\nEzomyr aşkı yol gösteriyor."
+    }
+  ]
+}

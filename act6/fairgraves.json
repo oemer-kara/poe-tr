@@ -1,0 +1,84 @@
+{
+  "npc": "Fairgraves",
+  "act": 6,
+  "dialogues": [
+    {
+      "id": "Fairgraves2Introduction",
+      "topic": "Fairgraves 2Introduction",
+      "en": "Now there's a familiar face! Before you say anything... yes, I did try to kill you. Inexcusable! I allowed pragmatism to overcome honour in a moment of desperation.\r\n\r\nPlease accept my deepest apologies and... what do you say? Can the two of us make a fresh start?\r\n\r\nMarvellous!\r\n\r\nNow, as you've clearly noticed, the Allflame has given me another respite from oblivion. Alas, it's a partial success only. I am neither man nor spirit, living nor dead. A state that comes with some rather frustrating restrictions.\r\n\r\nI know we've only just been reacquainted but to put no finer point on it, I... I need your help.",
+      "tr": "İşte tanıdık bir yüz! Bir şey demeden önce... evet, seni öldürmeye çalıştım. Affedilir gibi değil! Çaresiz bir anda pratikliğin onurun önüne geçmesine izin verdim.\r\n\r\nLütfen en içten özürlerimi kabul et ve... ne dersin? İkimiz yeniden başlayabilir miyiz?\r\n\r\nHarika!\r\n\r\nFark ettiğin gibi, Allflame bana yokluktan bir mühlet daha bağışladı. Ama ne yazık ki yarım bir başarı bu. Ne insanım ne ruh, ne yaşıyorum ne ölüyorum. Hâl böyle olunca da epey sinir bozucu kısıtlamalar geliyor.\r\n\r\nYeni tanıştık biri, farkındayım, ama lafı dolandırmadan söyleyeyim: yardımına ihtiyacım var."
+    },
+    {
+      "id": "Fairgraves2HopeQuest",
+      "topic": "Fairgraves 2Hope Quest",
+      "en": "Interested are we? Oh, splendid!\r\n\r\nIn return, I have a gift or two that I may bestow upon you with a click of my translucent fingers.\r\n\r\nAll you need do is furnish me with a crystal decanter and a juicy piece of fruit, two humble items that remain agonizingly out of reach for a man in my... peculiar situation.",
+      "tr": "İlgilendik mi? Ah, mükemmel!\r\n\r\nKarşılığında, şeffaf parmaklarımı şıklatarak bahşedebileceğim bir iki armağanım var.\r\n\r\nTek yapman gereken bana kristal bir sürahi ve sulu bir meyve getirmek. İki sade şey, ama benim içinde bulunduğum tuhaf durumdaki bir adam için işkence gibi uzak."
+    },
+    {
+      "id": "Fairgraves2Delivered",
+      "topic": "Fairgraves 2Delivered",
+      "en": "Wondrous! Nothing bonds two souls more soundly than murder. For that reason alone, I knew you could be relied upon.\r\n\r\nNow, for a little amateur vintnering. A quick squeeze of the plum like so into the decanter... oh my, look how it transmutes the juice so swiftly. From material to spectral. Effortless. And what an aroma! Imminent death never smelled so sweet. I believe I shall call this fine concoction 'the Imperial Nightcap'.\r\n\r\nNow, before I get too carried away, there's the small matter of your recompense.",
+      "tr": "Muhteşem! Cinayet kadar iki ruhu sağlamca bağlayan bir şey yoktur. Sırf bu yüzden sana güvenebileceğimi biliyordum.\r\n\r\nŞimdi biraz amatör şarapçılık. Eriği şöyle sürahiye sıkıyoruz... aman, bak suyu ne çabuk dönüştürüyor. Maddeden ruha. Zahmetsizce. Ya şu koku! Yaklaşan ölüm hiç bu kadar tatlı kokmamıştı. Bu güzel karışıma 'Imperial Nightcap' demeyi düşünüyorum.\r\n\r\nFazla kaptırmadan önce, ödülünün küçük meselesi var."
+    },
+    {
+      "id": "Fairgraves2Delivered2",
+      "topic": "Fairgraves 2Delivered 2",
+      "en": "Wondrous! Nothing bonds two souls more soundly than murder. For that reason alone, I knew you could be relied upon.\r\n\r\nNow, before I get too carried away, there's the small matter of your recompense.",
+      "tr": "Muhteşem! Cinayet kadar iki ruhu sağlamca bağlayan bir şey yoktur. Sırf bu yüzden sana güvenebileceğimi biliyordum.\r\n\r\nFazla kaptırmadan önce, ödülünün küçük meselesi var."
+    },
+    {
+      "id": "Fairgraves2Farewell1",
+      "topic": "Fairgraves 2Farewell 1",
+      "en": "A toast, to swift endings and promising new beginnings. Oh, and you might want to avert your gaze once I have quaffed this diabolical brew. I doubt that my return to solidarity will be a pretty one.\r\n\r\nRight! As I used to say in the love dens of Trarthus... bottoms up, girls!",
+      "tr": "Bir kadeh, çabuk sonlara ve gelecek vadeden yeni başlangıçlara. Ha, bir de bu şeytani karışımı kafama diktikten sonra bakışlarını kaçırsan iyi olur. Yeniden katı hâle dönüşümün pek hoş olacağını sanmıyorum.\r\n\r\nHaydi! Trarthus'un eğlence evlerinde dediğim gibi... dibine kadar, kızlar!"
+    },
+    {
+      "id": "Fairgraves2Farewell2",
+      "topic": "Fairgraves 2Farewell 2",
+      "en": "Oh my, now that's an unusual sensation. I... oh dear... something is amiss. The Allflame, it's... no... no, no, no, it's gone out! What have I...\r\n\r\nWhat <i>{are} you? No... you cannot be... I will... not...",
+      "tr": "Aman, ne tuhaf bir his. Ben... ah, tüh... bir terslik var. Allflame... hayır... hayır, hayır, hayır, söndü! Ben ne...\r\n\r\nSen <i>{nesin}? Hayır... olamazsın... ben... olmayacak..."
+    },
+    {
+      "id": "Fairgraves2PlumDelivered",
+      "topic": "Fairgraves 2Plum Delivered",
+      "en": "Look at the sheen on that plum. Is it not the most delectable fruit that you've ever seen? No? Perhaps the gloss of hope is for my eyes only.",
+      "tr": "Şu eriğin parlaklığına bak. Gördüğün en lezzetli meyve değil mi? Değil mi? Belki umudun cilası yalnızca benim gözüme görünüyor."
+    },
+    {
+      "id": "Fairgraves2DecanterDelivered",
+      "topic": "Fairgraves 2Decanter Delivered",
+      "en": "Will you look at that: the Decanter Spiritus. As exquisite today as when I found it all those years ago. You may fault the man, but you can't fault his craftsmanship.",
+      "tr": "Şuna bak, Decanter Spiritus. Onu yıllar önce bulduğum gün kadar bugün de nefis. Adamı suçlayabilirsin ama işçiliğini suçlayamazsın."
+    },
+    {
+      "id": "Fairgraves2OnDecanter",
+      "topic": "Fairgraves 2On Decanter",
+      "en": "I'm sure you've heard of Malachai by now? Ever the heterodox, he often sought otherworldly inspiration by imbibing a substance called 'Ghost Wine'. For the purpose, he created the Decanter Spiritus. I found it on my last visit here. Liquid placed in this crystal decanter becomes quasi-apparitional in nature.\r\n\r\nI'm sure you can glean the Decanter's usefulness to me. Conventional liquids simply don't hit the spot. I am one sorely parched revenant.\r\n\r\nI hid the Decanter Spiritus in the Marketplace so as not to cause temptation for the less morally steadfast in my crew. Look to the carven heraldry there and find a lion dancing upon the waves.",
+      "tr": "Malachai'yi artık duymuşsundur? Hep ters düşünceli biri olarak, 'Ghost Wine' denen bir maddeyi içerek öte dünyadan ilham aradı. Bunun için Decanter Spiritus'u yarattı. Onu son gelişimde buldum. Bu kristal sürahiye konan sıvı yarı hayaletimsi bir hâle gelir.\r\n\r\nBunun bana ne kadar yararlı olduğunu çıkarabilirsin. Sıradan sıvılar işimi görmüyor. Ben susuzluktan kavrulan bir hortlağım.\r\n\r\nMürettebatımdaki ahlakı pek sağlam olmayanları ayartmamak için Decanter Spiritus'u Marketplace'e sakladım. Orada oyma armaları ara, dalgalar üzerinde dans eden bir aslan bul."
+    },
+    {
+      "id": "Fairgraves2OnFruit",
+      "topic": "Fairgraves 2On Fruit",
+      "en": "Emperor Chitus was stabbed in the posterior by his own Lord Mayor on the eve of the Purity Rebellion. Chitus' grieving gemlings buried him in the Imperial Gardens and a plum tree was planted upon his resting place, so that his mourners might taste of his glory for years to come.\r\n\r\nI found that tree, and one of my men tasted its fruit. I've never seen so much agony crammed into such a brief moment.\r\n\r\nThis... may seem a peculiar request but please, bring me one of Chitus' plums.",
+      "tr": "İmparator Chitus, Purity Rebellion arifesinde kendi Lord Mayor'ı tarafından arkadan bıçaklandı. Yaslı Gemling'leri onu Imperial Gardens'a gömdü, mezarına bir erik ağacı dikti ki yas tutanlar onun şanını yıllarca tatsın.\r\n\r\nO ağacı buldum, adamlarımdan biri meyvesinden tattı. Bu kadar acıyı bu kadar kısa bir ana sığdırılmış hiç görmemiştim.\r\n\r\nBu... tuhaf bir istek olabilir ama lütfen, bana Chitus'un eriklerinden birini getir."
+    },
+    {
+      "id": "Fairgraves2OnResurrection",
+      "topic": "Fairgraves 2On Resurrection",
+      "en": "This current form comes with rather frustrating restrictions. It's a small improvement on my last incarnation, but I'm a man who used to poke his sticky beak into the furthest corners of the world. Now I can barely cross the road. It was no mean feat getting here from Siren's Cove, I can tell you!\r\n\r\nSo here's the truth of it. I intend to sup upon mine own death. Oh, fear not. The Allflame will resurrect me and - with luck - will restore my full freedom. But, for that to happen I must <i>{die}, and in such a manner as to excite the Allflame to utmost ferocity. I am convinced that only the fruit of Chitus can provide a demise of sufficient tragedy.\r\n\r\nLife is full of painful choices, is it not?",
+      "tr": "Bu şimdiki hâlimin epey sinir bozucu kısıtlamaları var. Önceki bedenimden küçük bir ilerleme, ama dünyanın en uzak köşelerine yapışkan burnunu sokan bir adamdım ben. Şimdi yolun karşısına ancak geçiyorum. Siren's Cove'dan buraya gelmek hiç de kolay olmadı, söyleyeyim!\r\n\r\nİşin doğrusu şu: kendi ölümümden beslenmek niyetindeyim. Ah, korkma. Allflame beni diriltecek ve şansım yaverse özgürlüğümü tamamen geri verecek. Ama bunun olması için <i>{ölmem} gerek, hem de Allflame'i en azgın öfkesine getirecek bir şekilde. Bana yeterince trajik bir ölümü yalnızca Chitus'un meyvesinin sağlayabileceğine ikna oldum.\r\n\r\nHayat acı seçimlerle dolu, değil mi?"
+    },
+    {
+      "id": "Fairgraves2OnUndying",
+      "topic": "Fairgraves 2On Undying",
+      "en": "I visited Sarn some thirty odd years ago. Those ghasts, the Undying you call them, scurried up from the sewers near the river and slaughtered all but a few of my most stalwart lads.\r\n\r\nOh, they're a foul parody of humanity, those Undying. Nothing in common with a fine, upstanding revenant like myself.",
+      "tr": "Sarn'ı yaklaşık otuz küsur yıl önce ziyaret ettim. Şu gul'ler, sizin Undying dediğiniz şeyler, nehir kıyısındaki lağımlardan fırlayıp en yiğit adamlarımın birkaçı dışında hepsini katletti.\r\n\r\nAh, insanlığın pis bir parodisi onlar, o Undying'ler. Benim gibi şık, dik duruşlu bir hortlakla alakaları yok."
+    },
+    {
+      "id": "Fairgraves2OnEmpire",
+      "topic": "Fairgraves 2On Empire",
+      "en": "I came to Sarn looking for an answer. The question? How did the Eternal Empire die?\r\n\r\nOn a previous excursion I picked up a few notes from Axiom Prison, written by the witch, Shavronne of Umbra. They pointed to Sarn and Malachai as being the height of all things preternatural at the time.\r\n\r\nNever did find out if Malachai was the instigator of the cataclysm, but I'd be damned surprised if he didn't play at least some part in it.",
+      "tr": "Sarn'a bir cevap aramaya geldim. Soru mu? Eternal Empire nasıl öldü?\r\n\r\nÖnceki bir seferimde Axiom Prison'dan Umbra'lı cadı Shavronne'un yazdığı birkaç not aldım. O notlar Sarn'ı ve Malachai'yi o dönemin doğaüstü her şeyinin zirvesi olarak gösteriyordu.\r\n\r\nMalachai'nin felaketin müsebbibi olup olmadığını hiçbir zaman öğrenemedim, ama en azından bir rolü olmadıysa çok şaşırırım."
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "npc": "Jamanra",
+  "act": 9,
+  "dialogues": [
+    {
+      "id": "JamanraIntro",
+      "topic": "Jamanra Intro",
+      "en": "The Scourge of the Vastiri will ride once more. All will bow - or die!",
+      "tr": "Vastiri'nin Belası yeniden at sürecek. Herkes boyun eğecek, ya da ölecek!"
+    },
+    {
+      "id": "JamanraPhaseOne",
+      "topic": "Jamanra Phase One",
+      "en": "We who have nothing need nothing.",
+      "tr": "Hiçbir şeyi olmayanın hiçbir şeye ihtiyacı yoktur."
+    },
+    {
+      "id": "JamanraPhaseTwo",
+      "topic": "Jamanra Phase Two",
+      "en": "We who need nothing have everything!",
+      "tr": "Hiçbir şeye ihtiyacı olmayanın her şeyi vardır!"
+    },
+    {
+      "id": "JamanraAllShallServe",
+      "topic": "Jamanra All Shall Serve",
+      "en": "All shall serve!",
+      "tr": "Herkes hizmet edecek!"
+    },
+    {
+      "id": "JamanraBeForgotten",
+      "topic": "Jamanra Be Forgotten",
+      "en": "Be forgotten!",
+      "tr": "Unutul!"
+    },
+    {
+      "id": "JamanraBeUndone",
+      "topic": "Jamanra Be Undone",
+      "en": "Be undone!",
+      "tr": "Bozul!"
+    },
+    {
+      "id": "JamanraCower",
+      "topic": "Jamanra Cower",
+      "en": "Cower before Jamanra!",
+      "tr": "Jamanra'nın önünde titre!"
+    },
+    {
+      "id": "JamanraWeChoose",
+      "topic": "Jamanra We Choose",
+      "en": "We choose might!",
+      "tr": "Biz kudreti seçiyoruz!"
+    },
+    {
+      "id": "JamanraDeath",
+      "topic": "Jamanra Death",
+      "en": "We will... rise... again...",
+      "tr": "Yeniden... yükseleceğiz..."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "npc": "Lore",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "StatueOfHillock",
+      "topic": "Statue Of Hillock",
+      "en": "Hillock of Slaugh\r\n<i>{\"Slayer of the forsaken. Felled by the Hero of Lioneye's Watch in 1599 IC.\"}",
+      "tr": "Slaugh'lu Hillock\r\n<i>{\"Terk edilmişlerin Katili. 1599 IC'de Lioneye's Watch Kahramanı tarafından devrildi.\"}"
+    },
+    {
+      "id": "StatueOfVaalOversoul",
+      "topic": "Statue Of Vaal Oversoul",
+      "en": "Vaal Oversoul\r\n<i>{\"The Bringer of Night. Banished by the Wandering One, returning the Sun to Wraeclast.\"}",
+      "tr": "Vaal Oversoul\r\n<i>{\"Gecenin Getirici. Gezgin tarafından sürgün edildi, Güneş'i Wraeclast'a geri getirdi.\"}"
+    },
+    {
+      "id": "StatueOfDominus",
+      "topic": "Statue Of Dominus",
+      "en": "High Templar Dominus\r\n<i>{\"Dominus, High Templar, 1579-1599 IC. Beheaded by one of the very Oriathans he exiled; justice served.\"}",
+      "tr": "Yüce Tapınakçı Dominus\r\n<i>{\"Dominus, Yüce Tapınakçı, 1579-1599 IC. Sürgün ettiği Oriathlılardan biri tarafından kafası kesildi; adalet yerini buldu.\"}"
+    },
+    {
+      "id": "StatueOfMalachai",
+      "topic": "Statue Of Malachai",
+      "en": "Malachai\r\n<i>{\"Laureate Thaumaturge to the Eternal Empire, the Father of Dreams, would-be conqueror of Death itself. In the end, Death won.\"}",
+      "tr": "Malachai\r\n<i>{\"Eternal Empire'ın Ödüllü Thaumaturge'i, Rüyaların Babası, Ölümü bile fethetmek isteyen. Sonunda Ölüm kazandı.\"}"
+    }
+  ]
+}

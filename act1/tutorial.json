@@ -1,0 +1,30 @@
+{
+  "npc": "Tutorial NPC",
+  "act": 1,
+  "dialogues": [
+    {
+      "id": "TutorialNPCBrutus",
+      "topic": "Tutorial NPCBrutus",
+      "en": "Well done on defeating Brutus.\r\n\r\nHe was a strong foe. Powerful enemies will telegraph their attacks, rearing back to strike or summoning powerful magic. This shows they are about deal a lot of damage. It is good to learn their telegraph, so you can avoid the damage before it hits you.\r\n\r\nHere is a reward that should help you on your journey.",
+      "tr": "Brutus'u yendiğin için aferin.\r\n\r\nGüçlü bir düşmandı. Güçlü düşmanlar saldırılarını önceden belli eder; vurmak için geri çekilir ya da güçlü büyüler çağırır. Bu, çok hasar vereceklerini gösterir. Bu işaretleri öğrenmek iyidir, böylece hasar sana gelmeden önce kaçınabilirsin.\r\n\r\nİşte yolculuğunda sana yardımcı olacak bir ödül."
+    },
+    {
+      "id": "TutorialNPCBuildAdvice",
+      "topic": "Tutorial NPCBuild Advice",
+      "en": "Everyone has different problems when they face enemies. To some people, enemies have high health. To others, some monsters deal lots of damage. Remember what you are strong at. Learn what you are weak at. It is good to review your equipment often, as you can change it to improve your weaknesses.",
+      "tr": "Herkesin düşmanlarla karşılaştığında farklı sorunları vardır. Bazılarına göre düşmanların canı çok yüksektir. Bazılarına göre bazı canavarlar çok hasar verir. Hangi konuda güçlü olduğunu hatırla. Hangi konuda zayıf olduğunu öğren. Ekipmanını sık sık gözden geçirmek iyidir, çünkü zayıflıklarını gidermek için değiştirebilirsin."
+    },
+    {
+      "id": "TutorialNPCResistAdvice",
+      "topic": "Tutorial NPCResist Advice",
+      "en": "Most bosses focus on a single type of damage. It is good to review and change your equipment if you have trouble against a boss. Gear with powerful elemental resistance is valuable to keep. You can equip it later for dangerous bosses.",
+      "tr": "Çoğu boss tek bir hasar türüne odaklanır. Bir boss karşısında zorlanıyorsan ekipmanını gözden geçirip değiştirmek iyidir. Güçlü element direncine sahip teçhizatı saklamak değerlidir. Tehlikeli bosslar için sonradan kuşanabilirsin."
+    },
+    {
+      "id": "TutorialNPCOtherNPCs",
+      "topic": "Tutorial NPCOther NPCs",
+      "en": "I won't always be around. It is good to talk to the others, as they will often need your help. They will offer rewards in exchange for your help with quests.\r\n\r\nYou can also buy and sell items from some NPCs. It is good to check their items after quests. Some even offer old gems from quest rewards, or new gems you haven't seen before.",
+      "tr": "Hep burada olmayacağım. Diğerleriyle konuşmak iyidir, çünkü çoğu zaman senin yardımına ihtiyaç duyarlar. Görevlerde yardımın karşılığında ödül sunarlar.\r\n\r\nBazı NPC'lerden eşya alıp satabilirsin. Görevlerden sonra eşyalarına bakmak iyidir. Bazıları görev ödüllerinden eski mücevherler ya da daha önce görmediğin yeni mücevherler bile sunar."
+    }
+  ]
+}

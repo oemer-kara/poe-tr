@@ -1,0 +1,66 @@
+{
+  "npc": "Divinia",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "DiviniaAct2FellshrineQuest",
+      "topic": "Divinia Act 2Fellshrine Quest",
+      "en": "I am Divinia, a Templar academic and relic enthusiast. This little settlement is... quaint. Not the most respectable place, but I'm grateful that they've given me a warm welcome.\r\n\r\nI've been waiting for a fellow explorer to make their way here. I've discovered an abandoned Templar enclave beneath the ruins of Fellshrine. Will you join me in uncovering its secrets?",
+      "tr": "Ben Divinia, bir Tapınakçı akademisyen ve kalıntı meraklısı. Bu küçük yerleşim... şirin. En saygın yer değil, ama bana sıcak bir karşılama yaptıkları için minnettarım.\r\n\r\nBir keşif arkadaşının buraya gelmesini bekliyordum. Fellshrine harabelerinin altında terk edilmiş bir Tapınakçı topluluğu buldum. Sırlarını ortaya çıkarmak için bana katılır mısın?"
+    },
+    {
+      "id": "DiviniaAct2OnFellshrine",
+      "topic": "Divinia Act 2On Fellshrine",
+      "en": "Investigating this historical site is not an opportunity I can afford to miss, although it may be dangerous. It's fortunate that you're here.",
+      "tr": "Bu tarihî mekânı araştırmak kaçırmayı göze alamayacağım bir fırsat, tehlikeli olsa da. Burada olman çok şanslı."
+    },
+    {
+      "id": "DiviniaAct2OnEramir",
+      "topic": "Divinia Act 2On Eramir",
+      "en": "Eramir is very kindly. We were discussing holy scripture, and he had many enlightening things to say. Our conversation brought a fresh perspective.",
+      "tr": "Eramir çok nazik biri. Kutsal yazıları konuşuyorduk ve söyleyecek çok aydınlatıcı şeyi vardı. Sohbetimiz taze bir bakış açısı getirdi."
+    },
+    {
+      "id": "DiviniaAct2OnGreust",
+      "topic": "Divinia Act 2On Greust",
+      "en": "Greust seems... wholly unsavoury. He spat on me!\r\n",
+      "tr": "Greust... tamamen çirkin biri gibi görünüyor. Üstüme tükürdü!\r\n"
+    },
+    {
+      "id": "DiviniaAct2OnHelenaIfPresent",
+      "topic": "Divinia Act 2On Helena If Present",
+      "en": "I recognise Helena from many years ago. We met during our studies, having pursued similar fields of research. I've always thought fondly of her.",
+      "tr": "Helena'yı yıllar öncesinden tanıyorum. Çalışmalarımız sırasında tanıştık; benzer araştırma alanlarına yönelmiştik. Ondan hep hoşlandım."
+    },
+    {
+      "id": "DiviniaAct7FellshrineSanctum",
+      "topic": "Divinia Act 7Fellshrine Sanctum",
+      "en": "Something seems different in the Sanctum beneath Fellshrine. I think you should go and investigate it for yourself.",
+      "tr": "Fellshrine'ın altındaki Sanctum'da bir şeyler farklı görünüyor. Gidip kendin araştırmalısın bence."
+    },
+    {
+      "id": "DiviniaAct7OnWildlife",
+      "topic": "Divinia Act 7On Wildlife",
+      "en": "Every time I took a stroll in the wilderness, I encountered vicious, mutated animals. It seems that the effects of the Cataclysm aren't solely limited to people.",
+      "tr": "Vahşi doğada her yürüyüşe çıktığımda azgın, mutasyona uğramış hayvanlarla karşılaştım. Görünüşe göre Cataclysm'in etkileri yalnızca insanlarla sınırlı değil."
+    },
+    {
+      "id": "DiviniaAct7OnGreust",
+      "topic": "Divinia Act 7On Greust",
+      "en": "The man who spat on me is now leading brigands? I'd believe it.",
+      "tr": "Bana tükürenin şimdi haydutlara önderlik ettiğini mi söylüyorsun? İnanırım."
+    },
+    {
+      "id": "DiviniaAct7OnSupplyShortages",
+      "topic": "Divinia Act 7On Supply Shortages",
+      "en": "I miss the bittersweet tang of oranges. We can't grow them anymore, for even the soil is corrupted.",
+      "tr": "Portakalların buruk tatlı ekşiliğini özlüyorum. Artık yetiştiremiyoruz, çünkü toprak bile yozlaşmış."
+    },
+    {
+      "id": "Divina322Varakath",
+      "topic": "Divina 322Varakath",
+      "en": "A woman spoke to you through Varakath? Then that means my most recent attempt at breaking the pact failed once again. Her name is Lycia, and she is the darkness at the heart of this place. If you reach the bottom, you will have to face her. Many exiles have gotten that far, but even if you manage to kill her, it doesn't matter. Just like you and me, she's immortal while she's here. If we are ever to truly defeat her, I must use the Mortinomicon's knowledge to break the black pact that makes death here impossible...",
+      "tr": "Varakath aracılığıyla bir kadın seninle konuştu mu? O zaman paktı bozma konusundaki en son denemem de yine başarısız oldu demektir. Adı Lycia ve buranın kalbindeki karanlık o. En dibe ulaşırsan onunla yüzleşmen gerekecek. Pek çok sürgün o kadar ileri gitti, ama onu öldürmeyi başarsan bile önemi yok. Tıpkı seninle benim gibi, o da burada olduğu sürece ölümsüz. Onu gerçekten yenmek istiyorsak, buradaki ölümü imkânsız kılan kara paktı bozmak için Mortinomicon'un bilgisini kullanmalıyım..."
+    }
+  ]
+}

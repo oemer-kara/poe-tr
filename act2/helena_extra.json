@@ -1,0 +1,114 @@
+{
+  "npc": "Helena",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "HelenaSinsHelp",
+      "topic": "Helena Sins Help",
+      "en": "That thing... it slaughtered everyone. Help me!",
+      "tr": "O şey... herkesi kesti. Yardım edin bana!"
+    },
+    {
+      "id": "HelenaPiety2",
+      "topic": "Helena Piety 2",
+      "en": "Piety was after a creation of Maligaro's called the 'Baleful Gem'. It's nearby, and it's something that heartless bitch must never get her hands on. \r\n\r\nPlease, find it and meet me at that Azmeri village by the river. My days with the Ebony Legion are done!",
+      "tr": "Piety, Maligaro'nun yarattığı 'Baleful Gem' denen bir şeyin peşindeydi. Burada, yakınlarda bir yerde. O kalpsiz orospunun eline asla geçmemeli.\r\n\r\nLütfen bul onu ve nehir kenarındaki Azmeri köyünde benimle buluş. Ebony Legion'daki günlerim bitti!"
+    },
+    {
+      "id": "HelenaPiety1",
+      "topic": "Helena Piety 1",
+      "en": "Piety was after a creation of Maligaro's called the 'Baleful Gem'. It's nearby, and it's something that heartless bitch must never get her hands on.\r\n\r\nYou have it already? Thank Innocence. Alright, take it to the Azmeri village by the river. I'll meet you there, for my days with the Ebony Legion are done!",
+      "tr": "Piety, Maligaro'nun yarattığı 'Baleful Gem' denen bir şeyin peşindeydi. Burada, yakınlarda bir yerde. O kalpsiz orospunun eline asla geçmemeli.\r\n\r\nBulmuşsun bile? Innocence'a şükür. Pekâlâ, nehir kenarındaki Azmeri köyüne götür. Orada buluşuruz, çünkü Ebony Legion'daki günlerim bitti!"
+    },
+    {
+      "id": "HelenaWakeUp",
+      "topic": "Helena Wake Up",
+      "en": "Exile... Exile, wake up!",
+      "tr": "Sürgün... Sürgün, uyan!"
+    },
+    {
+      "id": "HelenaRequestYourPresence",
+      "topic": "Helena Request Your Presence",
+      "en": "Commander Kirac has requested your presence in the War Room.",
+      "tr": "Komutan Kirac, War Room'da huzurunu istedi."
+    },
+    {
+      "id": "HelenaThroughTheTunnel",
+      "topic": "Helena Through The Tunnel",
+      "en": "It's through the tunnel.",
+      "tr": "Tünelin içinden."
+    },
+    {
+      "id": "HelenaOnKitavaDefeat",
+      "topic": "Helena On Kitava Defeat",
+      "en": "It's hard to believe it's been a full year since you slew Kitava. This place is almost starting to feel like home. I left behind a piece of my heart in Oriath, even though I know we can never return there. Too many terrible things took place on that island. I think I agree with the popular sentiment that it was somehow cursed.",
+      "tr": "Kitava'yı öldürdüğünün üzerinden tam bir yıl geçtiğine inanmak zor. Burası neredeyse yuva gibi hissettirmeye başladı. Oriath'ta yüreğimin bir parçasını bıraktım, oraya asla dönemeyeceğimizi bilsem de. O adada çok fazla korkunç şey yaşandı. Bir şekilde lanetli olduğu yönündeki yaygın görüşe katılıyorum sanırım."
+    },
+    {
+      "id": "HelenaOnOriathCurse",
+      "topic": "Helena On Oriath Curse",
+      "en": "When I really think on it, Oriath's suffering was almost entirely the fault of its people. Not the common folk, mind you. The ones with the power. The Templars fostered a society in which monsters like Dominus and Piety could not only rise to power, but then wield that power to harm all of Wraeclast. Enslaving the Karui directly led to the cult of Kitava unleashing mayhem, and of course the tyranny of Innocence stemmed from the blind zealous faith they gave him. Then, there was the whole business with Sirus...",
+      "tr": "Gerçekten düşününce, Oriath'ın çektiği acının neredeyse tamamı halkının suçu. Halkın değil, unutma. Güç sahiplerinin. Tapınakçılar, Dominus ve Piety gibi canavarların yalnızca iktidara yükselmesine değil, o gücü bütün Wraeclast'a zarar vermek için kullanmasına izin veren bir toplum yarattı. Karui'nin köleleştirilmesi doğrudan Kitava tarikatının kaos çıkarmasına yol açtı ve tabii Innocence'ın zorbalığı ona verdikleri kör ve gayretli inançtan doğdu. Sonra bir de Sirus meselesi vardı..."
+    },
+    {
+      "id": "HelenaOnSirus",
+      "topic": "Helena On Sirus",
+      "en": "That was the final nail in the coffin for Oriath. We might have been able to rebuild things after Kitava's rampage, if not for the surprise attack by Sirus. Kirac was a lesser officer in the Vanguard then, and had to work with exiles and radicals in strange exotic realms to try to control the situation... but Sirus was far too dangerous to be contained. I'm not sure even you could have stopped him, had you been there. I don't know exactly how they won the day, because Kirac never talks about it, but I do know a great many people died.",
+      "tr": "Oriath için son çivi buydu. Kitava'nın azgınlığından sonra bir şeyleri yeniden kurabilirdik, Sirus'un sürpriz saldırısı olmasaydı. Kirac o zaman Vanguard'ın alt rütbeli bir subayıydı ve durumu kontrol etmek için garip, egzotik diyarlarda sürgünler ve radikallerle çalışmak zorunda kaldı... ama Sirus çevrelenemeyecek kadar tehlikeliydi. Orada olsan bile onu senin durdurabileceğinden emin değilim. Günü nasıl kazandıklarını tam bilmiyorum, çünkü Kirac asla bundan söz etmez, ama çok kişinin öldüğünü biliyorum."
+    },
+    {
+      "id": "HelenaOnCitizenVanguard",
+      "topic": "Helena On Citizen Vanguard",
+      "en": "We are the people's response to the madness of Wraeclast. We've had enough of corruption, gods, and would-be dictators. The last year or so, the Citizen Vanguard has embarked upon a celestial war in secret in a realm called the Atlas, and we've lost many valiant men in battle. We need all the soldiers we can get, so it's time for you to put your strength and wits to good use.",
+      "tr": "Biz halkın Wraeclast'ın çılgınlığına yanıtıyız. Yozlaşmadan, tanrılardan ve diktatör adaylarından bıktık. Son bir yıl kadardır Citizen Vanguard, Atlas denen bir diyarda gizlice göksel bir savaşa girişti ve savaşta çok yiğit adam kaybettik. Bulabileceğimiz her askere ihtiyacımız var, o yüzden gücünü ve aklını iyi kullanma vakti geldi."
+    },
+    {
+      "id": "HelenaOnNewRole",
+      "topic": "Helena On New Role",
+      "en": "Serving under Kirac in the Citizen Vanguard this past year has certainly been rewarding. This is a nobler cause by far than aiding the Blackguards. I don't know if Piety's atrocities can ever truly be made right, but I will keep trying until the day I die.",
+      "tr": "Geçen yıl Citizen Vanguard'da Kirac'ın emrinde hizmet etmek kesinlikle tatmin edici oldu. Bu, Blackguard'lara yardım etmekten çok daha asil bir dava. Piety'nin vahşetlerinin bir gün gerçekten telafi edilip edilemeyeceğini bilmiyorum, ama öldüğüm güne dek denemeye devam edeceğim."
+    },
+    {
+      "id": "HelenaOnTheMapDevice",
+      "topic": "Helena On The Map Device",
+      "en": "History, as I was taught it in Oriath, seems very skewed now. There were a great many events that were hidden from the public eye, and the use of map devices throughout the ages was one of those secrets. We know Maligaro experimented with one. There was also a map device in the possession of the Templars, though they did not know what they had. As far as we know, map devices can open portals to almost anywhere, even locations not of this world. We generally use it to enter the Atlas, although some of the exiles we worked with travelled to the domains of the Breach Lords. Those exiles were never heard from again, of course, but the portals worked.",
+      "tr": "Oriath'ta öğretildiği şekliyle tarih şimdi çok çarpık görünüyor. Halkın gözünden gizlenen pek çok olay vardı ve harita cihazlarının çağlar boyunca kullanımı bu sırlardan biriydi. Maligaro'nun bir tanesiyle deney yaptığını biliyoruz. Tapınakçıların elinde de bir harita cihazı vardı, ama neye sahip olduklarını bilmiyorlardı. Bildiğimiz kadarıyla harita cihazları neredeyse her yere, bu dünyadan olmayan yerlere bile portal açabilir. Genelde Atlas'a girmek için kullanıyoruz, ancak birlikte çalıştığımız bazı sürgünler Breach Lord'ların diyarlarına gitti. O sürgünlerden tabii bir daha haber alınamadı, ama portallar çalıştı."
+    },
+    {
+      "id": "HelenaOnZanaCaeserius",
+      "topic": "Helena On Zana Caeserius",
+      "en": "Where do I begin? That woman has had a very uncommon life. When she was a child, her father was tasked by High Templar Venarius to work on what would end up becoming a map device. Both her father and the High Templar would eventually disappear into the portals of that device, leaving her to grow up an orphan. That experience left her very focussed on learning the secrets of the map device, as you can imagine. It was her work that enabled all of this. The Vanguard's foothold on the Atlas. The efforts against the mad Elderslayers. She even did some initial work with the exile The Maven first fancied as a plaything. But when Sirus died... she quit. She walked off into the Atlas, and we haven't seen her since.",
+      "tr": "Nereden başlasam? O kadının çok sıra dışı bir hayatı oldu. Çocukken babasına Yüce Tapınakçı Venarius, sonunda bir harita cihazı olacak şey üzerinde çalışma görevi verdi. Hem babası hem Yüce Tapınakçı sonunda o cihazın portallarında kayboldu ve onu yetim büyümeye bıraktı. Tahmin edebileceğin gibi o deneyim onu harita cihazının sırlarını öğrenmeye çok odakladı. Bunların hepsini mümkün kılan onun çalışmasıydı. Vanguard'ın Atlas'taki dayanak noktası. Çılgın Elderslayer'lara karşı çabalar. Hatta Maven'in ilk başta oyuncağı olarak gördüğü sürgünle de bazı ilk çalışmalar yaptı. Ama Sirus öldüğünde... bıraktı. Atlas'a doğru yürüyüp gitti ve onu bir daha görmedik."
+    },
+    {
+      "id": "HelenaOnVenarius",
+      "topic": "Helena On Venarius",
+      "en": "I don't know much about High Templar Venarius, unfortunately. The history I study is generally older than that. However, as an Oriathan, I've heard the same decades-old rumors as everyone else. It was an awful thing they did to his mother... if it's true.",
+      "tr": "Yüce Tapınakçı Venarius hakkında ne yazık ki fazla şey bilmiyorum. Çalıştığım tarih genelde ondan daha eski. Ancak bir Oriathlı olarak herkes gibi on yıllardır süren aynı söylentileri duydum. Annesine yaptıkları korkunç bir şeydi... doğruysa."
+    },
+    {
+      "id": "HelenaOnTheElder",
+      "topic": "Helena On The Elder",
+      "en": "I'm less studied on The Elder than I should be, but from what I understand, it was an otherworldly entity that preyed on humanity for thousands of years. It served a force called Decay. Not too long ago, the Elderslayers defeated The Elder with the help of Zana Caeserius, but that seems to have simply led to another problem. The Elder's absence means the Atlas is a prize trophy left undefended against a cosmos full of hungry horrors.",
+      "tr": "Elder hakkında olması gerekenden az çalıştım, ama anladığım kadarıyla binlerce yıl insanlığı avlayan başka bir diyar varlığıydı. Decay denen bir güce hizmet ediyordu. Çok önce olmayan bir zamanda Elderslayer'lar, Zana Caeserius'un yardımıyla Elder'ı yendi, ama bu başka bir soruna yol açmış gibi görünüyor. Elder'ın yokluğu, Atlas'ın aç dehşetlerle dolu bir evrene karşı savunmasız bırakılmış değerli bir ganimet olduğu anlamına geliyor."
+    },
+    {
+      "id": "HelenaOnTheFirstWar",
+      "topic": "Helena On The First War",
+      "en": "While it may seem like control of the Atlas is constantly under contention, the first war of ownership was actually not too long ago. It's hard to say whether The Elder created it or simply found it in ancient times, but the realm served as a haven from which humanity could be preyed upon for thousands of years. Twenty years ago, a man named Valdo Caeserius, Zana's father, was trapped in the Atlas by the actions of High Templar Venarius. Zana's father learned some measure of power over the Atlas, and became what we call The Shaper. He waged war against The Elder for as long as he could, until his daughter led the Elderslayers to a final triumphant victory. Unfortunately, Valdo was too far gone by then.",
+      "tr": "Atlas'ın kontrolü sürekli çekişme konusuymuş gibi görünse de ilk sahiplik savaşı aslında çok önce değildi. Elder'ın onu yarattığını mı yoksa kadim zamanlarda mı bulduğunu söylemek zor, ama o diyar, insanlığın binlerce yıl avlanabileceği bir sığınak olarak hizmet etti. Yirmi yıl önce Zana'nın babası Valdo Caeserius, Yüce Tapınakçı Venarius'un eylemleri yüzünden Atlas'ta mahsur kaldı. Zana'nın babası Atlas üzerinde bir miktar güç elde etti ve Shaper dediğimiz kişiye dönüştü. Kızı Elderslayer'ları nihai zafere götürene dek Elder'a karşı elinden geldiğince savaş verdi. Ne yazık ki Valdo o zamana kadar çok ileri gitmişti."
+    },
+    {
+      "id": "HelenaOnTheConquerors",
+      "topic": "Helena On The Conquerors",
+      "en": "They are probably better referred to as the Elderslayers now, but for a time, the Vanguard battled Baran, Veritania, Drox, and Al-Hezmin for control of the Atlas. The leader of the Elderslayers, Sirus, was far more powerful than the rest. Before they all went mad, he sacrificed himself to help seal The Elder, and they thought him dead... until he somehow returned, full of pain and ennui. He alone managed to escape the Atlas, and he took out his despair on Oriath, during our rebuilding efforts. As you can see, that triggered the evacuation, and we haven't returned. ",
+      "tr": "Onlara artık Elderslayer demek daha doğru olur, ama bir süre Vanguard, Atlas'ın kontrolü için Baran, Veritania, Drox ve Al-Hezmin'le savaştı. Elderslayer'ların lideri Sirus diğerlerinden çok daha güçlüydü. Hepsi çıldırmadan önce Elder'ı mühürlemek için kendini feda etti ve onu öldü sandılar... ta ki bir şekilde acı ve sıkıntı dolu geri dönene dek. Atlas'tan kaçmayı yalnızca o başardı ve umutsuzluğunu yeniden inşa çabalarımız sırasında Oriath'tan çıkardı. Gördüğün gibi bu tahliyeyi tetikledi ve geri dönmedik. "
+    },
+    {
+      "id": "HelenaOnThesePeople2",
+      "topic": "Helena On These People 2",
+      "en": "I can't help but feel a sense of hope that the people we have gathered are part of something greater. We're all utterly different, but something has brought us together here and now. Alva, with her blood thaumaturgy. Tane, with his dark science. Einhar, with his natural wisdom. Niko, with his machinery skills. Jun, with her combat prowess. Kirac's leadership, and your strength, make me confident that we can handle whatever the future brings.",
+      "tr": "Bir araya getirdiğimiz insanların daha büyük bir şeyin parçası olduğuna dair bir umut hissetmeden edemiyorum. Hepimiz tamamen farklıyız ama bir şey bizi şimdi ve burada bir araya getirdi. Kan thaumaturgy'siyle Alva. Karanlık bilimiyle Tane. Doğal bilgeliğiyle Einhar. Makine becerileriyle Niko. Dövüş yeteneğiyle Jun. Kirac'ın liderliği ve senin gücün, geleceğin getirdiği her şeyin üstesinden gelebileceğimize beni inandırıyor."
+    }
+  ]
+}

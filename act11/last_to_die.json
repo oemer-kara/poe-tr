@@ -1,0 +1,78 @@
+{
+  "npc": "The Last to Die",
+  "act": 11,
+  "dialogues": [
+    {
+      "id": "HellscapeNPCIntroduction",
+      "topic": "Hellscape NPCIntroduction",
+      "en": "There's no time. I've become too weak to sustain the Blood Crucible. Take it... make its power your own.",
+      "tr": "Vakit yok. Blood Crucible'ı ayakta tutamayacak kadar zayıfladım. Al onu... gücünü kendi gücün yap."
+    },
+    {
+      "id": "HellscapeNPCDeliverDreamFurnace",
+      "topic": "Hellscape NPCDeliver Dream Furnace",
+      "en": "You found the Dream Furnace? It was an ill-fated invention from a more hopeful time. It brought us only sorrow... but perhaps, in your hands, things will go differently.",
+      "tr": "Dream Furnace'i buldun mu? Daha umutlu bir zamandan kalma uğursuz bir buluştu. Bize yalnızca keder getirdi... ama belki senin ellerinde işler farklı gider."
+    },
+    {
+      "id": "HellscapeNPCBloodCrucibleInstalled",
+      "topic": "Hellscape NPCBlood Crucible Installed",
+      "en": "It likes the taste of you. The wound around it will never fully heal, because the Crucible is hungry. You've got to feed it with what you do best: spilling blood. If you don't, it'll thirst for yours.\r\n\r\nWe are out of time. Go, activate the Blood Crucible. Shift into the Nightmare. Discover the horrible truth for yourself.",
+      "tr": "Senin tadını sevdi. Etrafındaki yara asla tam iyileşmeyecek, çünkü Crucible aç. Onu en iyi yaptığın şeyle beslemelisin: kan dökmekle. Yapmazsan, seninkine susayacak.\r\n\r\nVaktimiz tükendi. Git, Blood Crucible'ı etkinleştir. Kâbus'a geç. Korkunç gerçeği kendin keşfet."
+    },
+    {
+      "id": "HellscapeNPCMoreInformation",
+      "topic": "Hellscape NPCMore Information",
+      "en": "You see now, don't you? The Scourge are countless in number and infinite in hunger. I've fought them for most of my life, and accomplished nothing except outliving... everyone else. The Crucible is yours now. You must carry on the war. When you assault them in the ravaged lands, you can steal some of their power. The Crucible will absorb the Corruption of those you slay. Do what you know you must.",
+      "tr": "Şimdi görüyorsun, değil mi? Scourge sayıca sonsuz, açlıkları sınırsız. Hayatımın çoğunu onlarla savaşarak geçirdim ve herkesten uzun yaşamaktan başka bir şey başaramadım. Crucible artık senin. Savaşı sen sürdürmelisin. Onlara harap topraklarda saldırdığında gücünden bir parçasını çalabilirsin. Crucible, öldürdüklerinin Yozlaşma'sını emecek. Yapman gerektiğini bildiğin şeyi yap."
+    },
+    {
+      "id": "HellscapeNPCDemonFaction",
+      "topic": "Hellscape NPCDemon Faction",
+      "en": "Those horrific creatures... I look at them and I wonder... what part of them thinks? Some don't have heads. Some are just monstrous claws or mouths... what if they don't think at all? What if something else does the thinking, and they're just drones? Stomping a few ants on the surface does nothing to harm the underground hive...",
+      "tr": "O korkunç yaratıklar... Onlara bakıyorum ve merak ediyorum... hangi parçaları düşünüyor? Bazılarının kafası yok. Bazıları yalnızca canavar pençeleri ya da ağızları... ya hiç düşünmüyorlarsa? Ya düşünen başka bir şeyse ve onlar yalnızca kovan işçileriyse? Yüzeyde birkaç karıncayı ezmek yeraltındaki kovana zarar vermez..."
+    },
+    {
+      "id": "HellscapeNPCFleshFaction",
+      "topic": "Hellscape NPCFlesh Faction",
+      "en": "They hunger for flesh. That's their primary drive. They do seem capable of thought, but I've never been able to communicate with them. I suppose I wouldn't have much to say to a rabbit if I was starving...",
+      "tr": "Etlerine açlar. Birincil dürtüleri bu. Düşünebiliyor gibi görünüyorlar ama onlarla hiç iletişim kuramadım. Açlıktan ölüyor olsam bir tavşana pek söyleyecek bir şeyim olmazdı herhâlde..."
+    },
+    {
+      "id": "HellscapeNPCPaleFaction",
+      "topic": "Hellscape NPCPale Faction",
+      "en": "The pale demons are blind, but that just makes them more dangerous. They have other ways of finding their victims... they are especially drawn to the smell of fear. They'll still sense you, though, no matter what.",
+      "tr": "Soluk iblisler kör, ama bu onları daha tehlikeli yapıyor. Kurbanlarını bulmanın başka yolları var... özellikle korku kokusuna çekiliyorlar. Ne olursa olsun seni yine de sezecekler."
+    },
+    {
+      "id": "HellscapeNPCBloodCrucibleGossip",
+      "topic": "Hellscape NPCBlood Crucible Gossip",
+      "en": "They're out there, exile. The demons. They're ravaging and pillaging and consuming all around us, even as we speak. You can't see them yet... but you will. The Blood Crucible will take you to them, and perhaps that killing talent of yours can make a difference.",
+      "tr": "Oradalar, sürgün. İblisler. Biz konuşurken bile etrafımızdaki her şeyi talan ediyor, yağmalıyor, tüketiyorlar. Onları henüz göremezsin... ama göreceksin. Blood Crucible seni onlara götürecek ve belki o öldürme yeteneğin bir fark yaratır."
+    },
+    {
+      "id": "HellscapeNPCChaos",
+      "topic": "Hellscape NPCChaos",
+      "en": "The Blood Crucible represents a pact between the entity known as Chaos and the bloodlines of the High Priests of the Vaal, forged long ago in the height of the empire's madness. I am the last of the sole remaining bloodline, so if I die, the Crucible will cease to function. That is why you must continue on in my place.",
+      "tr": "Blood Crucible, Chaos denen varlıkla Vaal Yüce Rahipleri'nin soyları arasında, çok önce, imparatorluğun çılgınlığının doruğunda yapılmış bir anlaşmayı temsil eder. Ben tek kalan soyun sonuncusuyum; ben ölürsem Crucible çalışmayı bırakır. Bu yüzden benim yerime devam etmelisin."
+    },
+    {
+      "id": "HellscapeNPCOtherWraeclasts",
+      "topic": "Hellscape NPCOther Wraeclasts",
+      "en": "Countless times, I have seen the works of man reduced to nothing under a colossal tide of horror. Through countless Shifts, I only saw one Wraeclast survive. It was a world dominated by the shade of High Templar Venarius. You don't want to go there, believe me.\r\n\r\nWe're on our own.",
+      "tr": "Sayısız kez insan eserlerinin devasa bir dehşet dalgası altında hiçliğe indirildiğini gördüm. Sayısız Shift boyunca yalnızca bir Wraeclast'ın ayakta kaldığını gördüm. Yüce Tapınakçı Venarius'un gölgesinin hâkim olduğu bir dünyaydı. Oraya gitmek istemezsin, inan bana.\r\n\r\nYalnızız."
+    },
+    {
+      "id": "HellscapeNPCGreetingShout",
+      "topic": "Hellscape NPCGreeting Shout",
+      "en": "Exile! Hurry!",
+      "tr": "Sürgün! Çabuk!"
+    },
+    {
+      "id": "HellscapeNPCVisceraCauldron",
+      "topic": "Hellscape NPCViscera Cauldron",
+      "en": "Ah, the Viscera Cauldron. Hold still. I can implant it inside you. Never mind the pain, it's only... making room. Unrelated fact, a person can live a normal life with just one kidney. Or just one lung. You never know what Vaal technology will cost you...",
+      "tr": "Ah, Viscera Cauldron. Kıpırdama. Onu içine yerleştirebilirim. Acıya aldırma, yalnızca... yer açıyorum. Alakasız bir bilgi: bir insan tek böbrekle normal bir hayat yaşayabilir. Ya da tek akciğerle. Vaal teknolojisinin sana neye mal olacağını asla bilemezsin..."
+    }
+  ]
+}

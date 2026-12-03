@@ -150,6 +150,10 @@ Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çe
 
 Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşuyor (Kingsmarch, Metamorph, Trialmaster, Blood Crucible). Görev adları (8), görev günlüğü (110) ve diyalog seçenekleri (75) çevrildi. Diyaloglardan yalnızca bu görevleri yürüten satırlar çevrildi; Kingsmarch, Tane ve Trialmaster'ın geri kalan sohbet satırları (yüzlerce) çevrilmedi.
 
+### Kampanya artıkları (act klasörlerine dağılmış)
+
+Hikâye boyunca karşılaşılan, daha önce çevrilmemiş 400 kadar tekil metin (1.874 diyalog satırı birlikte): boss replikleri (Brutus, Gravicius, Dominus, Piety, Izaro, Jamanra, Darnaw), Lab sınav tabletleri, Karui taşları, Beach Encampment sürgün belgeleri, Sarn Kütüphanesi kitapları, Vaal mektupları, vitray pencereler, Tutorial NPC ve Tane, Weylam, Helena, Divinia, Fairgraves, Lilly, Rigwald, Victario gibi NPC'lerin kalan satırları. Dosyalar `*_extra.json`, `lore.json` ve NPC adlarıyla ilgili act klasörlerinde. Lig, Atlas, MTX ve tekrar eden savaş çığlıkları çevrilmedi.
+
 ## Proje Yapısı
 
 ```

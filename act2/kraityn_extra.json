@@ -1,0 +1,18 @@
+{
+  "npc": "Kraityn",
+  "act": 2,
+  "dialogues": [
+    {
+      "id": "KraitynOnDarkness",
+      "topic": "Kraityn On Darkness",
+      "en": "The world gets all bent out of shape, and suddenly here you are. Doesn't take a genius to add that one up. I'm the kind that cleans up his own messes. What kind are you?",
+      "tr": "Dünya birden altüst oluyor, sonra bir de bakıyorsun karşımdasın. Bunu toplamak için dâhi olmaya gerek yok. Ben kendi bulaştırdığı pisliği kendi temizleyenlerdenim. Sen hangi cinstensin?"
+    },
+    {
+      "id": "KraitynOnLight",
+      "topic": "Kraityn On Light",
+      "en": "Never thought I'd be so happy to see that old sun baring its shiny ass at me.\r\n\r\nI think I'll take credit for this one. Tell the boys it was <italic>{my} doing. It'd be good for them to have a strong role model. I'm sure you understand.",
+      "tr": "Şu eski güneşin parlak kıçını bana göstermesine bu kadar sevineceğimi hiç düşünmezdim.\r\n\r\nBunun hakkını ben alacağım gibi. Çocuklara söyle, <italic>{benim} işimmiş. Güçlü bir örnek görmeleri onlara iyi gelir. Anlarsın sen."
+    }
+  ]
+}

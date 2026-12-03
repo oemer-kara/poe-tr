@@ -1,0 +1,60 @@
+{
+  "npc": "Weylam Roth",
+  "act": 10,
+  "dialogues": [
+    {
+      "id": "WeylamCallOut",
+      "topic": "Weylam Call Out",
+      "en": "If it ain't our favourite scallywag! What're you doing out there in that bloody drink?",
+      "tr": "Bakın kimler gelmiş, gözdemiz haylaz! Orada o lanet içkinin içinde ne işin var senin?"
+    },
+    {
+      "id": "WeylamOnRescue",
+      "topic": "Weylam On Rescue",
+      "en": "I ain't gonna lie to yer, friend, you look like actual shite! Like a real big steamy pile of goat droppings. What in the bloody hell happened to yer since we last crossed compasses?\r\n\r\nWell, never fear, your favourite captain, ol' Rot-Tooth is here to save the day. I guess I owes yer a bit on account o' bringing Lilly and I back together.",
+      "tr": "Sana yalan söylemem, ahbap, resmen bok gibi görünüyorsun! Koskoca buharı tüten bir keçi tersi yığını gibi. Pusulalarımız en son kesiştiğinden beri başına ne geldi, ne bok yedin?\r\n\r\nNeyse, korkma, en sevdiğin kaptan, eski Çürük Diş seni kurtarmaya geldi. Lilly'yle beni yeniden bir araya getirdiğin için sana biraz borçlu sayılırım."
+    },
+    {
+      "id": "WeylamOnReunited",
+      "topic": "Weylam On Reunited",
+      "en": "Arr, as yer can see, finally found the missing powder in me shot-pouch - by that I mean me courage. Managed to make me way over to Lioneye's Watch to see me grandaughter finally. Tell yer, I don't know what in the blazes I was fretting about. She took to me like a fish to water and 'twas as if no time had passed at all.\r\n\r\nAnyhow, it be lucky for you that we did so, as we were out looking fer ya, to offer our thanks. Followed me compass, listened to the thaumaturgical whisperings of me ship, next we know, we be following a trail of blood and guts, leading straight to you, wasting yer time in the middle of god-knows-where!",
+      "tr": "Arr, gördüğün gibi, mermi kesemdeki kayıp barutu nihayet buldum; yani cesaretimi diyorum. Torunumu sonunda görmek için Lioneye's Watch'a gitmeyi başardım. Söyleyeyim, neyi bu kadar dert ettiğimi anlamıyorum. Suya atılmış balık gibi benimsedi beni, sanki hiç zaman geçmemiş gibiydi.\r\n\r\nNeyse, bizim için şanslı çıktı, çünkü seni aramaya, teşekkür etmeye çıkmıştık. Pusulamı izledik, geminin thaumaturgy fısıltılarını dinledik, sonra bir de baktık kan ve bağırsak izi sürüyoruz, doğru sana çıkıyor; Tanrı bilir nerenin ortasında vaktini harcıyorsun!"
+    },
+    {
+      "id": "WeylamOnLani",
+      "topic": "Weylam On Lani",
+      "en": "Now there's a woman who can hold her own! Look at her! A marvelous specimen of the female persuasion.\r\n\r\nArr, reminds me of Meredith, me long lost sweetheart... Would it be that I could have a woman like that at me side once more. Someone to stare out over the bow into the salt spray of the sea with, someone to warm the cockles of me heart - and a few other things, in me bed; at night... Ah, now that'd be the dream...",
+      "tr": "İşte kendi ayakları üzerinde duran bir kadın! Şuna bak! Kadın cinsinin muhteşem bir örneği.\r\n\r\nArr, kayıp sevgilim Meredith'i hatırlatıyor... Bir kez daha yanımda öyle bir kadın olsaydı. Tuzlu deniz serpintisine bakmak için pruvaya birlikte dikilebileceğim, yüreğimin köşesini ısıtacak biri, bir de gece yatağımda birkaç şeyi... Ah, hayal bu olurdu..."
+    },
+    {
+      "id": "WeylamOnBannon",
+      "topic": "Weylam On Bannon",
+      "en": "Lousy good for nothing blackguard. In all me years at sea, never have I ever serviced a filthy blackguard on my lovely ship. If the Brine King still drew breath, I'd tell you having this Bannon aboard would be an affront to the lord of salt and scale... Him and his kind have hung drawn and quartered too many of ours. I don't rightly trust him. Not at all.",
+      "tr": "Aşağılık, işe yaramaz Blackguard. Bütün deniz yıllarımda güzel gemimde bir pis Blackguard'a hizmet etmedim. Brine King hâlâ nefes alıyor olsaydı, bu Bannon'ı gemide tutmanın tuz ve pul efendisine hakaret olacağını söylerdim... O ve onun gibiler bizimkilerden çok fazlasını astı, boğdu, parçaladı. Ona tam olarak güvenmiyorum. Hiç."
+    },
+    {
+      "id": "WeylamOnTrading",
+      "topic": "Weylam On Trading",
+      "en": "Say, yer not in the market for a new cutlass or anything are yer? Recently unlocked the Black Crest's old armoury, found a whole shite load of weaponry down there from another time. If you fancy it, be glad to show yer me stock, see if there's anything in there you'd like to pick up.",
+      "tr": "De bakalım, yeni bir palaya falan ihtiyacın yok, değil mi? Yakın zamanda Black Crest'in eski cephaneliğini açtım, aşağıda başka bir zamandan kalma bir sürü silah buldum. İstersen stoğumu göstermekten memnun olurum, alacağın bir şey olur belki."
+    },
+    {
+      "id": "WeylamLovePotionQuest",
+      "topic": "Weylam Love Potion Quest",
+      "en": "Was a time where the ladies'd be begging for a bit of ol' Weylam. But I ain't felt the warm caress of a woman in a long time and it wounding me dreadful. During me time on the sea, I heard tale of Queen Atziri and her penchant fer using this land as a kinda vault for all her special shinies.\r\n\r\nOne such shiny be her famed love potion - s'posed to attract the drinker's ideal mate to their loins, even if that mate be far across the sea. Ol' Queen Atziri kept the liquid in the skull of her favourite lover.\r\n\r\nThem damned Templars probably got their hands on it by now and the potion's bizarre container has me thinking they probably went and tossed it in the Ossuary along with the rest of the bones they got lying around.\r\n\r\nExile, be yer the friend I believe you to be, then find the potion for me, so that I can experience true love once more.",
+      "tr": "Zamanında hanımlar eski Weylam'a bir parça yalvarırdı. Ama uzun zamandır bir kadının sıcak okşayışını hissetmedim ve bu beni korkunç yaralıyor. Denizdeyken, Kraliçe Atziri'nin bu toprağı bütün özel parıltılı şeyleri için bir tür kasa olarak kullanma eğilimini duydum.\r\n\r\nBu parıltılı şeylerden biri de meşhur aşk iksiri; içeni, ideal eşini, deniz ötesinde bile olsa, kasığına çekmesi gerekiyormuş. Eski Kraliçe Atziri sıvıyı en sevdiği sevgilisinin kafatasında saklıyormuş.\r\n\r\nŞu lanet Tapınakçılar muhtemelen şimdiye kadar ele geçirmiştir ve iksirin tuhaf kabı bana, muhtemelen onu Ossuary'ye, orada yatan öteki kemiklerin yanına attıklarını düşündürüyor.\r\n\r\nSürgün, düşündüğüm dost sensen, o iksiri bul bana, ki gerçek aşkı bir kez daha yaşayayım."
+    },
+    {
+      "id": "WeylamLovePotionReward",
+      "topic": "Weylam Love Potion Reward",
+      "en": "Yer found it! Bless yer boots exile! Me lady problems will be over at last! Let's give her a go then...\r\n\r\nHmm, hmmmm... I feel nothing... Blast it all to the ocean depths! Ruined! All them years sitting 'round in that damned Ossuary, the love magic's fizzled right outta the damn thing.\r\n\r\nAh well... can't blame a man fer trying. Anyway, here's a little something for yer effort...",
+      "tr": "Bulmuşsun! Çizmelerine bereket, sürgün! Kadın dertlerim sonunda bitecek! Hadi bir deneyelim bakalım...\r\n\r\nHmm, hmmm... Hiçbir şey hissetmiyorum... Hepsi okyanus dibine! Mahvoldu! O lanet Ossuary'de geçen yıllar boyunca aşk büyüsü şuncacık kalmamış.\r\n\r\nAh, neyse... Adamı denemekten suçlayamazsın. Her neyse, çabana karşılık küçük bir şey..."
+    },
+    {
+      "id": "WeylamOnKitavaDead",
+      "topic": "Weylam On Kitava Dead",
+      "en": "Thank the sea! That bloody sod is gone from our world! Can't tell ya how many times I've heard them Karui savages gibbering in fear over that cannibal god.\r\n\r\nAnd of course, there's ah... all of this horror to account for as well. Aye, don't think there's a man, woman or child in the world that won't be praising yer name tonight over a glass of their finest grog.\r\n\r\nSpeaking of which, where's a man to go to find a little fire water around these parts?",
+      "tr": "Denize şükür! O lanet adam dünyamızdan gitti! O Karui vahşilerinin o yamyam tanrının korkusuyla kaç kez zırvaladığını sana anlatamam.\r\n\r\nTabii bir de şu... bütün bu dehşetin hesabı var. Evet, bu gece dünyada en iyi grogundan bir kadeh kaldırıp adını övmeyecek bir adam, kadın ya da çocuk olduğunu sanmıyorum.\r\n\r\nLafın gelişi, buralarda bir adam biraz ateş suyu nerede bulur?"
+    }
+  ]
+}

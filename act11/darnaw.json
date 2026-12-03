@@ -1,0 +1,36 @@
+{
+  "npc": "Darnaw",
+  "act": 11,
+  "dialogues": [
+    {
+      "id": "DarnawIntro",
+      "topic": "Darnaw Intro",
+      "en": "How did you--... Faustus. Damn him! An admiral never cowers to threats. You want the fleet? Come and take it!",
+      "tr": "Nasıl--... Faustus. Lanet olsun ona! Bir amiral tehditler karşısında büzülmez. Filoyu mu istiyorsun? Gel de al!"
+    },
+    {
+      "id": "DarnawPhaseOne",
+      "topic": "Darnaw Phase One",
+      "en": "The High Templar left me a few... gifts.",
+      "tr": "Yüce Tapınakçı bana birkaç... armağan bıraktı."
+    },
+    {
+      "id": "DarnawPhaseTwo",
+      "topic": "Darnaw Phase Two",
+      "en": "The seas are mine!",
+      "tr": "Denizler benim!"
+    },
+    {
+      "id": "DarnawPhaseThree",
+      "topic": "Darnaw Phase Three",
+      "en": "I'll sooner sink the whole damn fleet than give it up!",
+      "tr": "Bütün lanet filoyu vermektense batırırım!"
+    },
+    {
+      "id": "DarnawDeath",
+      "topic": "Darnaw Death",
+      "en": "That... damn... tyrant.",
+      "tr": "O... lanet... zorba."
+    }
+  ]
+}
