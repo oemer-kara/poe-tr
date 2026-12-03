@@ -1,0 +1,48 @@
+{
+  "npc": "Loyal Companion",
+  "act": 9,
+  "dialogues": [
+    {
+      "id": "LoyalCompanion_Happy_Act9Start_Random",
+      "topic": "Loyal Companion_Happy_Act9 Start_Random",
+      "en": "Sibling fights are never pretty eh?",
+      "tr": "Kardeş kavgaları hiç güzel olmaz, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act9Start_2",
+      "topic": "Loyal Companion_Happy_Act9 Start_2",
+      "en": "Ooh, sibling fights are never pretty eh?",
+      "tr": "Ooh, kardeş kavgaları hiç güzel olmaz, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Sad_Act9Start_Random",
+      "topic": "Loyal Companion_Sad_Act9 Start_Random",
+      "en": "I never really got along with me brother either...",
+      "tr": "Ben de kardeşimle hiç anlaşamadım..."
+    },
+    {
+      "id": "LoyalCompanion_Sad_Act9Start_2",
+      "topic": "Loyal Companion_Sad_Act9 Start_2",
+      "en": "I never really got along with me brother either...",
+      "tr": "Ben de kardeşimle hiç anlaşamadım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act9Start_Random",
+      "topic": "Loyal Companion_Angry_Act9 Start_Random",
+      "en": "Why don't you try take a little dip in the 'water'?",
+      "tr": "Neden o 'suya' bir dalış yapmayı denemiyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act9Start_2",
+      "topic": "Loyal Companion_Angry_Act9 Start_2",
+      "en": "Why don't you try take a little dip in the 'water'?",
+      "tr": "Neden o 'suya' bir dalış yapmayı denemiyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act9Start_3",
+      "topic": "Loyal Companion_Angry_Act9 Start_3",
+      "en": "Why don't you try take a little dip in the 'water', ey?",
+      "tr": "Neden o 'suya' bir dalış yapmayı denemiyorsun, ha?"
+    }
+  ]
+}

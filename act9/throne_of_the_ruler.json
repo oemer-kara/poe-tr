@@ -1,0 +1,270 @@
+{
+  "npc": "Throne of the Ruler",
+  "act": 9,
+  "dialogues": [
+    {
+      "id": "ThroneOfTheRulerOpen_Random",
+      "topic": "Throne Of The Ruler Open_Random",
+      "en": "Our salvation is at hand!",
+      "tr": "Kurtuluşumuz yakın!"
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_2",
+      "topic": "Throne Of The Ruler Open_2",
+      "en": "Our salvation is at hand!",
+      "tr": "Kurtuluşumuz yakın!"
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_3",
+      "topic": "Throne Of The Ruler Open_3",
+      "en": "May Divine Flame light your way.",
+      "tr": "Divine Flame yolunu aydınlatsın."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_4",
+      "topic": "Throne Of The Ruler Open_4",
+      "en": "May Divine Flame light your way.",
+      "tr": "Divine Flame yolunu aydınlatsın."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_5",
+      "topic": "Throne Of The Ruler Open_5",
+      "en": "Let faith guide you.",
+      "tr": "İnanç sana yol göstersin."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_6",
+      "topic": "Throne Of The Ruler Open_6",
+      "en": "Let faith guide you.",
+      "tr": "İnanç sana yol göstersin."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_7",
+      "topic": "Throne Of The Ruler Open_7",
+      "en": "Let faith be your guiding light.",
+      "tr": "İnanç yol gösteren ışığın olsun."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_8",
+      "topic": "Throne Of The Ruler Open_8",
+      "en": "Let faith be your guiding light.",
+      "tr": "İnanç yol gösteren ışığın olsun."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_9",
+      "topic": "Throne Of The Ruler Open_9",
+      "en": "Fear not the heretics and unbelievers.",
+      "tr": "Sapkınlardan ve inançsızlardan korkma."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_10",
+      "topic": "Throne Of The Ruler Open_10",
+      "en": "Fear not the heretics and unbelievers.",
+      "tr": "Sapkınlardan ve inançsızlardan korkma."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_11",
+      "topic": "Throne Of The Ruler Open_11",
+      "en": "Salvation awaits!",
+      "tr": "Kurtuluş seni bekliyor!"
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_12",
+      "topic": "Throne Of The Ruler Open_12",
+      "en": "Salvation awaits!",
+      "tr": "Kurtuluş seni bekliyor!"
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_13",
+      "topic": "Throne Of The Ruler Open_13",
+      "en": "Should courage fail you, there is always faith...",
+      "tr": "Cesaretin tükenirse inanç her zaman var..."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_14",
+      "topic": "Throne Of The Ruler Open_14",
+      "en": "Should courage fail you, there is always faith...",
+      "tr": "Cesaretin tükenirse inanç her zaman var..."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_15",
+      "topic": "Throne Of The Ruler Open_15",
+      "en": "Steel yourself.",
+      "tr": "Kendini sağlamlaştır."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_16",
+      "topic": "Throne Of The Ruler Open_16",
+      "en": "Steel yourself.",
+      "tr": "Kendini sağlamlaştır."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_17",
+      "topic": "Throne Of The Ruler Open_17",
+      "en": "There is no justice but divine justice.",
+      "tr": "İlahi adaletten başka adalet yoktur."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_18",
+      "topic": "Throne Of The Ruler Open_18",
+      "en": "There is no justice but divine justice.",
+      "tr": "İlahi adaletten başka adalet yoktur."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_19",
+      "topic": "Throne Of The Ruler Open_19",
+      "en": "Go forth, and fear no evil.",
+      "tr": "İlerle ve hiçbir kötülükten korkma."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_20",
+      "topic": "Throne Of The Ruler Open_20",
+      "en": "Go forth, and fear no evil.",
+      "tr": "İlerle ve hiçbir kötülükten korkma."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_21",
+      "topic": "Throne Of The Ruler Open_21",
+      "en": "Do not hesitate to mete out justice.",
+      "tr": "Adaleti uygulamaktan çekinme."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_22",
+      "topic": "Throne Of The Ruler Open_22",
+      "en": "Do not hesitate to mete out justice.",
+      "tr": "Adaleti uygulamaktan çekinme."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_23",
+      "topic": "Throne Of The Ruler Open_23",
+      "en": "May you be bathed in divine light.",
+      "tr": "İlahi ışığa gark ol."
+    },
+    {
+      "id": "ThroneOfTheRulerOpen_24",
+      "topic": "Throne Of The Ruler Open_24",
+      "en": "May you be bathed in divine light.",
+      "tr": "İlahi ışığa gark ol."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_Random",
+      "topic": "Throne Of The Ruler Player Revive_Random",
+      "en": "I had thought you a Believer... Perhaps not.",
+      "tr": "Seni bir İnanan sanmıştım... Belki de değilsin."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_2",
+      "topic": "Throne Of The Ruler Player Revive_2",
+      "en": "I had thought you a Believer... Perhaps not.",
+      "tr": "Seni bir İnanan sanmıştım... Belki de değilsin."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_3",
+      "topic": "Throne Of The Ruler Player Revive_3",
+      "en": "You have been Judged and found... wanting.",
+      "tr": "Yargılandın ve... eksik bulundun."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_4",
+      "topic": "Throne Of The Ruler Player Revive_4",
+      "en": "You have been Judged and found... wanting.",
+      "tr": "Yargılandın ve... eksik bulundun."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_5",
+      "topic": "Throne Of The Ruler Player Revive_5",
+      "en": "Our saviour, you are not.",
+      "tr": "Bizim kurtarıcımız değilsin."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_6",
+      "topic": "Throne Of The Ruler Player Revive_6",
+      "en": "Our saviour, you are not.",
+      "tr": "Bizim kurtarıcımız değilsin."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_7",
+      "topic": "Throne Of The Ruler Player Revive_7",
+      "en": "It seems we must wait a little longer for salvation, then...",
+      "tr": "Demek kurtuluş için biraz daha beklememiz gerekecek..."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_8",
+      "topic": "Throne Of The Ruler Player Revive_8",
+      "en": "It seems we must wait a little longer for salvation, then...",
+      "tr": "Demek kurtuluş için biraz daha beklememiz gerekecek..."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_9",
+      "topic": "Throne Of The Ruler Player Revive_9",
+      "en": "I had hoped for better...",
+      "tr": "Daha iyisini ummuştum..."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_10",
+      "topic": "Throne Of The Ruler Player Revive_10",
+      "en": "I had hoped for better...",
+      "tr": "Daha iyisini ummuştum..."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_11",
+      "topic": "Throne Of The Ruler Player Revive_11",
+      "en": "I find your lack of faith... disappointing.",
+      "tr": "İnançsızlığını... hayal kırıklığı verici buluyorum."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_12",
+      "topic": "Throne Of The Ruler Player Revive_12",
+      "en": "I find your lack of faith... disappointing.",
+      "tr": "İnançsızlığını... hayal kırıklığı verici buluyorum."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_13",
+      "topic": "Throne Of The Ruler Player Revive_13",
+      "en": "The hour grows late. Perhaps we are in need of a new champion.",
+      "tr": "Vakit geç oluyor. Belki yeni bir şampiyona ihtiyacımız var."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_14",
+      "topic": "Throne Of The Ruler Player Revive_14",
+      "en": "The hour grows late. Perhaps we are in need of a new champion.",
+      "tr": "Vakit geç oluyor. Belki yeni bir şampiyona ihtiyacımız var."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_15",
+      "topic": "Throne Of The Ruler Player Revive_15",
+      "en": "Hmmm... Perhaps next time.",
+      "tr": "Hmmm... Belki bir dahaki sefere."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_16",
+      "topic": "Throne Of The Ruler Player Revive_16",
+      "en": "Hmmm... Perhaps next time.",
+      "tr": "Hmmm... Belki bir dahaki sefere."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_17",
+      "topic": "Throne Of The Ruler Player Revive_17",
+      "en": "Salvation remains - as ever - out of your grasp.",
+      "tr": "Kurtuluş, her zamanki gibi, erişiminin dışında kalıyor."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_18",
+      "topic": "Throne Of The Ruler Player Revive_18",
+      "en": "Salvation remains - as ever - out of your grasp.",
+      "tr": "Kurtuluş, her zamanki gibi, erişiminin dışında kalıyor."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_19",
+      "topic": "Throne Of The Ruler Player Revive_19",
+      "en": "It seems I have over-estimated you.",
+      "tr": "Görünen o ki seni olduğundan fazla takdir etmişim."
+    },
+    {
+      "id": "ThroneOfTheRulerPlayerRevive_20",
+      "topic": "Throne Of The Ruler Player Revive_20",
+      "en": "It seems I have over-estimated you.",
+      "tr": "Görünen o ki seni olduğundan fazla takdir etmişim."
+    }
+  ]
+}

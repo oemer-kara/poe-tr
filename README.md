@@ -124,7 +124,7 @@ Görev adları (8), görev günlüğü (104) ve diyalog seçenekleri (35) de çe
 | Petarus ve Vanja | 15 | ✅ Tamamlandı |
 | Tasuni | 8 | ✅ Tamamlandı |
 
-Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çevrildi. Quest eşyaları (Storm Blade, Bottled Storm, Sekhema Feather, Calendar of Fortune, Trarthan Powder, Basilisk Acid) oyundaki adlarıyla İngilizce kalır. Act 9'daki Sin satırlarından Act 10'a ait olanlar (Kitava, Lilly, Bannon) Act 10'a bırakıldı.
+Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çevrildi. Quest eşyaları (Storm Blade, Bottled Storm, Sekhema Feather, Calendar of Fortune, Trarthan Powder, Basilisk Acid) oyundaki adlarıyla İngilizce kalır.  Lig satırları da çevrildi: Niko (Betrayal), Jun, Zana ve Venarius (Synthesis anıları), Loyal Companion, Throne of the Ruler ve Varashta'nın Oasis dileği. Act 10'a ait Sin satırları Act 10'a bırakıldı.
 
 Henüz çevrilmemiş: Act 10 ve sonrası.
 
