@@ -1,0 +1,108 @@
+{
+  "npc": "Irasha",
+  "act": 9,
+  "dialogues": [
+    {
+      "id": "IrashaIntroduction",
+      "topic": "Irasha Introduction",
+      "en": "You must be the outsider, the \"Beast Killer\". I am Irasha, and while our soft-hearted chieftainess is gone wandering, it falls to me to make sure this <i>{akhara} doesn't suffer for it. \r\n\r\nI've heard the stories they tell of you, and I know better than to pluck the feathers from a sleeping roc. Yet, for the sake of my people, I ask that you keep your peace while among us. Our customs have too often been threatened. Your ways are not our ways. Let's keep it like that.",
+      "tr": "Demek sen yabancısın, \"Canavar Katili\". Ben Irasha. Yumuşak kalpli reisimiz başıboş dolaşırken bu <i>{akhara}'nın bedel ödememesini sağlamak bana düşüyor. \r\n\r\nSeninle ilgili anlatılanları duydum ve uyuyan bir roc'un tüyünü yolmamayı bilirim. Yine de halkım adına şunu istiyorum: aramızdayken sakin ol. Geleneklerimiz çok sık tehdit altına girdi. Senin yolun bizim yolumuz değil. Öyle de kalsın."
+    },
+    {
+      "id": "IrashaOyunQuest",
+      "topic": "Irasha Oyun Quest",
+      "en": "Oyun is gone for but a few days and already Tasuni sniffs at the throne like it's a bitch in heat. Ruled by a man... You need only walk amongst the ruins of Sarn to understand that folly. Well, his desires are but wanton lusts while Oyun still lives.\r\n\r\nOne of my scouts saw Kira and her <i>{dekhara} near the foothills. They had Oyun bound to the back of a rhoa like a hunter's prize, and the Sekhema Feather, our symbol of leadership, worn by her captor. Whether Kira works alone or in pact with her brother Tasuni, I know not. Yet I fear she means to sacrifice our Sekhema to the Vulture of the Wastes. Garukhan. \r\n\r\nPlease, this <i>{akhara} has helped you in the past. Return our kindness. Free Oyun and return her safely to us. And if this quest is lost... remove the traitorous bitch, Kira, from this world and retrieve our Feather. As long as we have that, the throne of Maraketh will remain safe.",
+      "tr": "Oyun birkaç gündür yok, Tasuni şimdiden tahtı kızışmış dişi köpek gibi kokluyor. Bir erkeğin yönetimi... Sarn'ın harabelerinde bir tur atman bu budalalığı anlamana yeter. Neyse, Oyun yaşadığı sürece onun arzuları sadece sorumsuz şehvetten ibaret.\r\n\r\nGözcülerimden biri Kira'yı ve <i>{dekhara}'sını eteklerde görmüş. Oyun'u bir avcı ganimeti gibi bir rhoa'nın sırtına bağlamışlar, liderlik simgemiz Sekhema Feather'ı da esir alan taşıyormuş. Kira yalnız mı çalışıyor, yoksa kardeşi Tasuni'yle anlaşma mı yapmış, bilmiyorum. Ama Sekhema'mızı Çöllerin Akbabası'na, Garukhan'a kurban etmeyi planlamasından korkuyorum.\r\n\r\nLütfen, bu <i>{akhara} geçmişte sana yardım etti. İyiliğimize karşılık ver. Oyun'u kurtar ve sağ salim bize getir. Bu görev kaybedilirse... hain Kira'yı bu dünyadan sil ve Tüyümüzü geri al. O bizde olduğu sürece Maraketh tahtı güvende kalır."
+    },
+    {
+      "id": "IrashaTakeFeather",
+      "topic": "Irasha Take Feather",
+      "en": "Not since the fall of Deshret has this <i>{akhara} seen so sad a moment. Our gods are false. Our Sekhema is dead. But you, Outsider, you offer hope. \r\n\r\nWithout the Feather, Tasuni will be unable to take control of Highgate, no matter how much he lies and whines. My people will never allow it.\r\n\r\nAnd Oyun's passing leaves me with only one course of action. I will take the Sekhema Feather and mount the saddle of Highgate. It will be a difficult journey ahead. Our faith has died with the gods you have slain, yet I know in my heart that we will find a way to go on.\r\n\r\nFor your troubles, outsider. Perhaps I was wrong, and good can come from beyond our borders.",
+      "tr": "Deshret'in düşüşünden beri bu <i>{akhara} bu kadar acıklı bir an görmedi. Tanrılarımız yalancı. Sekhema'mız öldü. Ama sen, Yabancı, umut sunuyorsun.\r\n\r\nTüy olmadan Tasuni ne kadar yalan söyleyip sızlansa da Highgate'in denetimini ele geçiremez. Halkım buna asla izin vermez.\r\n\r\nOyun'un göçüşü bana tek bir yol bırakıyor. Sekhema Feather'ı alıp Highgate'in eyerine oturacağım. Önümüzde zor bir yolculuk var. İnancımız, öldürdüğün tanrılarla birlikte öldü. Yine de yüreğimde biliyorum ki devam etmenin yolunu buluruz.\r\n\r\nZahmetlerin için bu senin, yabancı. Belki yanılmışım ve sınırlarımızın ötesinden de iyilik gelebilirmiş."
+    },
+    {
+      "id": "IrashaLostFeather",
+      "topic": "Irasha Lost Feather",
+      "en": "My poor Oyun... Tell me, exile, did she suffer? No, I don't desire to know. She was a good ruler, wise and benevolent. Our people will miss her, and I shall grieve her as if she were my own flesh and blood.\r\n\r\nBut now, Tasuni, with feather in hand, moves to take Highgate for himself. His followers are as blind as he, and so must you be, for it's clear to my eyes that Tasuni desires but one wish. To rise up as a god. \r\n\r\nWe have seen our old gods born anew from the sand, flesh and blood where once there was only song and story. Tasuni would turn his weak flesh and watery blood into law and legend. To think that Highgate might fall to the whims of that shriveled cock! \r\n\r\nYou have brought me grief... then, that is typical of outsiders, is it not?",
+      "tr": "Zavallı Oyun'um... Söyle bana sürgün, çok acı çekti mi? Hayır, bilmek istemiyorum. İyi bir hükümdardı, bilge ve merhametliydi. Halkımız onu özleyecek, ben de onun için öz kanımdan canımdan biriymiş gibi yas tutacağım.\r\n\r\nAma şimdi Tasuni, tüy elinde, Highgate'i kendine almaya kalkıyor. Takipçileri de onun kadar kör, sen de öyle olmalısın, çünkü gözlerime açıkça görünüyor ki Tasuni'nin tek bir dileği var: tanrı olarak yükselmek.\r\n\r\nEski tanrılarımızın kumdan yeniden doğduğunu gördük; bir zamanlar sadece şarkı ve hikâye olan şey et ve kan oldu. Tasuni zayıf etini, sulu kanını yasaya ve efsaneye çevirmek istiyor. Highgate'in o buruşmuş heriften gelecek heveslere kalabileceğini düşünmek bile!\r\n\r\nBana keder getirdin... gerçi yabancılardan beklenen de bu, değil mi?"
+    },
+    {
+      "id": "IrashaOnMarakethTradition",
+      "topic": "Irasha On Maraketh Tradition",
+      "en": "No matter where you come from, or who you might be, we were all birthed by a mother. Our mothers protected us and gave us nourishment. It is our duty in life to honour that great task. Without a mother, none would tread this dirt today.\r\n\r\nThe most important commandment in our people's tradition is this: Honour the Mother, Honour the Life.",
+      "tr": "Nereden gelirsen gel, kim olursan ol, hepimizi bir anne doğurdu. Annelerimiz bizi korudu ve besledi. Bu büyük görevi onurlandırmak hayattaki ödevimiz. Anne olmasa bugün bu toprakta kimse yürümezdi.\r\n\r\nHalkımızın geleneğindeki en önemli buyruk şudur: Anneyi onurlandır, Hayatı onurlandır."
+    },
+    {
+      "id": "IrashaOnTasuni",
+      "topic": "Irasha On Tasuni",
+      "en": "Arrogant men always seek to control that which they should not, as if that dangling piece of meat between their legs is somehow meant to lead them to power and glory. \r\n\r\nMen don't have the mind for leadership. Without guidance, they destroy all they touch. Leave the trials of power to women, we who know how to nurture, how to grow, how to protect.",
+      "tr": "Küstah erkekler hep sahip olmamaları gereken şeyi denetlemeye çalışır; sanki bacaklarının arasında sallanan et parçası onları güce ve şana götürecekmiş gibi.\r\n\r\nErkeklerde liderlik aklı yok. Yol gösterilmezse dokundukları her şeyi mahveder. Güç denemelerini kadınlara bırakın; beslemeyi, büyütmeyi, korumayı bilen biziz."
+    },
+    {
+      "id": "IrashaOnPetarusVanja",
+      "topic": "Irasha On Petarus Vanja",
+      "en": "Two of a very few outsiders I've met worth a lick of salt.\r\n\r\nI'm not saying I think they should have as much sway in the <i>{akhara} as they do, but the fact is, the people like them. Oyun liked them, and despite their clumsy attempts to adopt some of our traditions, I like them as well.",
+      "tr": "Tanıdığım çok az yabancıdan, tuza değer iki tanesi.\r\n\r\nBu <i>{akhara}'da bu kadar sözleri geçsin demiyorum ama gerçek şu: halk onları seviyor. Oyun onları severdi ve geleneklerimizden bazılarını benimsemeye çalışırken beceriksiz kalsalar da ben de onları seviyorum."
+    },
+    {
+      "id": "IrashaOnKira",
+      "topic": "Irasha On Kira",
+      "en": "My head is still reeling from what Kira has done to Oyun. That bitch looked at me day in and day out and proclaimed herself loyal unto death. She has shown her true face in the end. \r\n\r\nOnce I thought the old gods were worthy of honour, and I can still see how one might think there are boons to be gained courting their favour, but if such favour comes at the price of Maraketh lives, then I spit on the old gods and Kira as well. May they all rot in the endless desert.",
+      "tr": "Kira'nın Oyun'a yaptıkları yüzünden başım hâlâ dönüyor. O kaltak gün gün yüzüme baktı ve ölünceye dek bağlı olduğunu ilan etti. Sonunda gerçek yüzünü gösterdi.\r\n\r\nBir zamanlar eski tanrıların saygıya layık olduğunu düşünürdüm, lütuflarını kazanmaktan fayda gelebileceğini düşünenleri de hâlâ anlayabiliyorum; ama bu lütuf Maraketh canlarına mal oluyorsa ben de eski tanrılara da Kira'ya da tükürürüm. Hepsi bitmeyen çölde çürüsün."
+    },
+    {
+      "id": "IrashaOnGarukhan",
+      "topic": "Irasha On Garukhan",
+      "en": "I would offer prayers up to the goddess of the breeze as a child, and listen to her voice sing and whisper as she danced through my family's windchimes. She was my favourite, but in light of recent time, I can only believe that some immortal madness has laid waste to her mind.",
+      "tr": "Çocukken meltem tanrıçasına dualar ederdim; ailemin rüzgâr çanlarının arasında dans ederken şarkı söyleyip fısıldayan sesini dinlerdim. En sevdiğim oydu. Ama son zamanlardakilere bakınca ölümsüz bir deliliğin aklını harap ettiğine inanmaktan başka çare kalmıyor."
+    },
+    {
+      "id": "IrashaOnGarukhanDead",
+      "topic": "Irasha On Garukhan Dead",
+      "en": "As a child, my mother told me stories of the old gods, that they were to be feared and venerated, that they embodied the everlasting spirit of the Maraketh people. But this false queen, Garukhan, she was nothing but a goddess of lies. \r\n\r\nBy accepting Kira's slaughter of Oyun as a sacrifice of worth, the goddess has played her part in forsaking our most sacred tenet. Honour the Mother, Honour the Life. The bones of our tribe-mother, have been ground into the dust by this divine insanity.\r\n\r\nIf the old gods can't follow the very traditions they themselves set forth, then how can we? Perhaps the time has come to forge our customs anew, in our image, not those of false and selfish gods.",
+      "tr": "Çocukken annem bana eski tanrıları anlatırdı; onlardan korkulması ve onlara saygı gösterilmesi gerektiğini, Maraketh halkının sonsuz ruhunu temsil ettiklerini. Ama bu sahte kraliçe Garukhan yalan tanrıçasından başka bir şey değilmiş.\r\n\r\nKira'nın Oyun'u katletmesini değerli bir kurban olarak kabul ederek tanrıça, en kutsal ilkemizi terk etmekte payına düşeni yaptı. Anneyi onurlandır, Hayatı onurlandır. Kabile annemizin kemikleri bu ilahi delilik yüzünden toza dönüştü.\r\n\r\nEski tanrılar kendi koydukları geleneklere uymuyorsa biz nasıl uyacağız? Belki gelenekleri baştan şekillendirmenin vakti geldi; kendi suretimizde, sahte ve bencil tanrılarınkinde değil."
+    },
+    {
+      "id": "IrashaOnDialla",
+      "topic": "Irasha On Dialla",
+      "en": "Through treacherous deeds and blind love, the Gemling Queen has taught us much. Her body remains here, surrounded by flowers, a reminder to all of us that we ought to tread lightly when chasing desire.\r\n\r\nWho can say, after all, where the line is drawn between bold ambition and foolish pride?",
+      "tr": "Hain eylemler ve kör bir aşkla Gemling Kraliçesi bize çok şey öğretti. Bedeni burada, çiçeklerle çevrili duruyor; arzunun peşinden koşarken hafif basmamız gerektiğini hepimize hatırlatan bir anıt.\r\n\r\nCesur hırsla budalaca gururun arasındaki çizginin nerede çekildiğini ne de olsa kim söyleyebilir?"
+    },
+    {
+      "id": "IrashaOnMarakethJustice",
+      "topic": "Irasha On Maraketh Justice",
+      "en": "When I was twelve, three men came out of the Vastiri plains and set their eyes upon me. They asked me for water, but took much more.\r\n\r\nWhen the women of Highgate finally caught them, I was given an opportunity to enact the execution myself, an offer I gladly took. Even at twelve, I knew the price for betraying the <i>{akhara}.\r\n\r\nTasuni knew Oyun was to perish at the hands of that overreaching bitch, yet he did nothing to save her. Should I ever be in a position to punish such treachery, I shall do so... with pleasure.",
+      "tr": "On iki yaşındayken Vastiri ovalarından üç adam çıkıp gözlerini bana dikti. Benden su istediler ama çok daha fazlasını aldılar.\r\n\r\nSonunda Highgate'in kadınları onları yakalayınca idamı kendi elimle gerçekleştirme fırsatı verildi bana; sevinçle kabul ettim. On iki yaşında bile <i>{akhara}'ya ihanetin bedelini biliyordum.\r\n\r\nTasuni, Oyun'un o haddini aşmış kaltağın elinde öleceğini biliyordu, ama onu kurtarmak için hiçbir şey yapmadı. Böyle bir hainliği cezalandıracak bir konumda olursam bunu... zevkle yaparım."
+    },
+    {
+      "id": "IrashaOnTrading",
+      "topic": "Irasha On Trading",
+      "en": "My <i>{dekhara} and I have vowed to protect our people, and so we keep our eyes sharp, and our blades even sharper. As such, I have plenty of weapons on hand. If you perhaps needed to replenish your arsenal, I'm sure we can come to some agreement.",
+      "tr": "<i>{dekhara}'mla birlikte halkımızı korumaya yemin ettik; bu yüzden gözlerimiz keskin, bıçaklarımız daha da keskin. Bu yüzden elimde bol silah var. Cephaneni tazelemen gerekiyorsa eminim bir anlaşmaya varırız."
+    },
+    {
+      "id": "IrashaOnBeastQuake",
+      "topic": "Irasha On Beast Quake",
+      "en": "There I was, tending to the animals when the ground moved beneath me. It was like the whole earth groaned in pain, a cry unlike I've ever heard. The mountain trembled, and for a moment it seemed as if Death was due to visit us, here in Highgate...\r\n\r\nI don't know what you did, Outsider, but I hope you did not hurt the Mountain, she is our mother and if a stranger were to wound her, I would slit their throat myself.",
+      "tr": "Ben hayvanlara bakarken yer ayaklarımın altında kıpırdadı. Sanki bütün dünya acıyla inledi, daha önce hiç duymadığım bir çığlıkla. Dağ titredi ve bir an Ölüm'ün bizi, burada, Highgate'te ziyaret edeceğini sandım...\r\n\r\nNe yaptığını bilmiyorum, Yabancı, ama umarım Dağ'a zarar vermemişsindir. O bizim annemiz ve bir yabancı ona zarar verecek olursa boğazını kendi ellerimle keserim."
+    },
+    {
+      "id": "IrashaOnBeastBlood",
+      "topic": "Irasha On Beast Blood",
+      "en": "Though you showed a mighty bravery when you slew that horrendous Beast, by the thoughtlessness of your actions, you have caused great trouble to fall upon our home. The water runs red with toxic, corrupted blood.\r\n\r\nNow our people must travel far to fill their flasks and feed their livestock. It's as if we are in the midst of a great drought, while the water mocks us from within our own village...",
+      "tr": "O dehşet verici Canavar'ı öldürürken büyük cesaret gösterdin ama düşüncesizce yaptıkların yüzünden yurdumuza büyük dert açtın. Su zehirli, yozlaşmış kanla kıpkırmızı akıyor.\r\n\r\nŞimdi halkımız şişelerini doldurmak ve sürülerini sulamak için uzaklara gitmek zorunda. Sanki büyük bir kıtlığın ortasındayız, oysa su kendi köyümüzün içinde bizimle alay ediyor..."
+    },
+    {
+      "id": "IrashaShakariQuest",
+      "topic": "Irasha Shakari Quest",
+      "en": "When I received my first flower of blood, I was given to the ritual of womanhood. All young Maraketh women have to dance with the scorpion, to prove themselves worthy of carrying the <i>{dekhara's} spear. \r\n\r\nIt is no easy task, to catch a black Maraketh Scorpion. Their tails are swift, their stingers sharp, their poison lethal. I made my way through the trial unscathed, but my sister... We shared a womb, came into this world together. She left it, thrashing and foaming at the mouth. \r\n\r\nSince that day, I have slept with one eye open, for fear of the scorpion's sting. And now Shakari, the mother of all black bugs rises from the sands! \r\n\r\nFind that scuttling bitch and kill her for me... and for every child, every little girl who has suffered and died by the barb of her countless poisoned tails.",
+      "tr": "İlk kan çiçeğimi aldığımda kadınlık törenine verildim. Bütün genç Maraketh kadınları, <i>{dekhara}'nın mızrağını taşımaya layık olduklarını kanıtlamak için akrepyle dans etmek zorunda.\r\n\r\nKara bir Maraketh Akrebi'ni yakalamak kolay iş değil. Kuyrukları çevik, iğneleri keskin, zehirleri öldürücü. Ben sınavdan sağ salim çıktım, ama kız kardeşim... Aynı rahmi paylaştık, bu dünyaya birlikte geldik. O, ağzı köpürerek ve çırpınarak çıktı.\r\n\r\nO günden beri her an bir gözüm açık uyudum, akrebin sokmasından korkarak. Şimdi de bütün kara böceklerin annesi Shakari kumların arasından yükseliyor!\r\n\r\nO sürünen kaltağı bul ve benim için öldür... ve sayısız zehirli kuyruğunun dikeniyle acı çekip ölen her çocuk, her küçük kız için."
+    },
+    {
+      "id": "IrashaShakariReward",
+      "topic": "Irasha Shakari Reward",
+      "en": "You killed Shakari? My sister's death has finally been avenged. Shakari was supposed to be our divine teacher, said to guide us into womanhood. All she ever gave was death. \r\n \r\nI suppose it's fitting that the teacher has learned that mortal lesson for herself. Our whole lives, we have lived for the blessings of our goddesses, yet here they are, in the flesh, proving to us that they are only monsters.\r\n \r\nPlease, let me reward you for your efforts.",
+      "tr": "Shakari'yi öldürdün mü? Kız kardeşimin ölümü sonunda öç aldı. Shakari bizim ilahi öğretmenimiz olacaktı, bizi kadınlığa yönlendirdiği söylenirdi. Verdiği tek şey ölüm oldu.\r\n\r\nSanırım öğretmenin bu ölümlü dersi kendi başına öğrenmesi yerinde. Hayatımız boyunca tanrıçalarımızın lütfu için yaşadık, ama işte karşımızdalar, etleriyle kemikleriyle, bize yalnızca canavar olduklarını kanıtlayarak.\r\n\r\nLütfen, çabaların için seni ödüllendirmeme izin ver."
+    }
+  ]
+}

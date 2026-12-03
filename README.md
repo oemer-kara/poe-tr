@@ -116,7 +116,17 @@ Görev adları (12), görev günlüğü (163) ve diyalog seçenekleri (57) de ç
 
 Görev adları (8), görev günlüğü (104) ve diyalog seçenekleri (35) de çevrildi. Quest eşyaları (Sun Orb, Moon Orb, Ankh of Eternity, Wings of Vastiri) oyundaki adlarıyla İngilizce kalır.
 
-Henüz çevrilmemiş: Act 9 ve sonrası.
+### Act 9 — Highgate
+| NPC | Diyalog | Durum |
+|-----|---------|-------|
+| Sin | 25 | ✅ Tamamlandı |
+| Irasha | 17 | ✅ Tamamlandı |
+| Petarus ve Vanja | 15 | ✅ Tamamlandı |
+| Tasuni | 8 | ✅ Tamamlandı |
+
+Görev adları (7), görev günlüğü (146) ve diyalog seçenekleri (77) de çevrildi. Quest eşyaları (Storm Blade, Bottled Storm, Sekhema Feather, Calendar of Fortune, Trarthan Powder, Basilisk Acid) oyundaki adlarıyla İngilizce kalır. Act 9'daki Sin satırlarından Act 10'a ait olanlar (Kitava, Lilly, Bannon) Act 10'a bırakıldı.
+
+Henüz çevrilmemiş: Act 10 ve sonrası.
 
 ## Proje Yapısı
 
@@ -228,6 +238,7 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Sin**: Unutulmuş tanrı. Ağır, şiirsel, kehanet gibi konuşur.
   - **Avarius**: Innocence'a teslim olmuş Yüce Tapınakçı. Kısa, ürpertici, kendinden geçmiş konuşur.
   - **Lilly Roth**: Kaba, işine bakan kaptan. Kısa ve sert konuşur.
+  - **Irasha**: Geleneklere bağlı, sert ve dobra Maraketh savaşçısı. Erkeklere ve yabancılara kuşkuyla bakar; kısa, keskin, bazen küfürlü konuşur.
 - Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
 - Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun

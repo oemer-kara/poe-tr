@@ -1,0 +1,740 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete all the Trials to access the Merciless Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz. Merciless Labyrinth'e girmek için bütün Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area",
+      "tr": "Bu bölgedeki Ascendancy Sınavını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all of the Trials of Ascendancy. You may now access the Lord's Labyrinth from the Sarn Encampment.",
+      "tr": "Bütün Ascendancy Sınavlarını çözdün. Artık Sarn Encampment'tan Lord'un Labirenti'ne girebilirsin."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Enter the Labyrinth",
+      "tr": "Labirente gir"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Lord's Labyrinth.",
+      "tr": "Lord'un Labirenti'ne girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trials of Ascendancy",
+      "tr": "Ascendancy Sınavlarını çöz"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Lord's Labyrinth from the Sarn Encampment. Complete it to earn your Ascendancy.",
+      "tr": "Sarn Encampment'tan Lord'un Labirenti'ne girme hakkı kazandın. Ascendancy'ni kazanmak için labirenti tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Complete the Labyrinth",
+      "tr": "Labirenti tamamla"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Cruel Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Cruel Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Cruel Labyrinth.",
+      "tr": "Zalim Labirent'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have gained access to the Merciless Labyrinth from the Sarn Encampment. Complete it to earn additional Ascendancy Points.",
+      "tr": "Sarn Encampment'tan Merciless Labyrinth'e girme hakkı kazandın. Ek Ascendancy Puanları kazanmak için onu tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve all the Trials of Ascendancy to access the Merciless Labyrinth.",
+      "tr": "Merciless Labyrinth'e girmek için bütün Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Quest Complete - You have killed the Depraved Trinity and gained access to Act 10.",
+      "tr": "Görev Tamamlandı - Depraved Trinity'yi öldürdün ve Act 10'a erişim kazandın."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have killed the Depraved Trinity. Now talk to Lilly to access Act 10.",
+      "tr": "Depraved Trinity'yi öldürdün. Şimdi Act 10'a geçmek için Lilly ile konuş."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Return to Oriath",
+      "tr": "Oriath'a Dönüş"
+    },
+    {
+      "context": "Recurring Nightmare (map pin)",
+      "en": "Talk to Lilly to return to Oriath",
+      "tr": "Oriath'a dönmek için Lilly ile konuş"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have killed the Depraved Trinity. Now talk to Lilly to gain access to Act 10.",
+      "tr": "Depraved Trinity'yi öldürdün. Şimdi Act 10'a erişmek için Lilly ile konuş."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Talk to Lilly",
+      "tr": "Lilly ile konuş"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Sin has manifested the Depraved Trinity. Kill it to find the Dark Ember.",
+      "tr": "Sin, Depraved Trinity'yi ortaya çıkardı. Dark Ember'ı bulmak için onu öldür."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Kill the Depraved Trinity",
+      "tr": "Depraved Trinity'yi öldür"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Talk to Sin to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Sin ile konuş."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Talk to Sin",
+      "tr": "Sin ile konuş"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Shavronne to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Shavronne'un ruhunu yen."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Shavronne",
+      "tr": "Shavronne'un ruhunu yen"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Maligaro to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Maligaro'nun ruhunu yen."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Maligaro",
+      "tr": "Maligaro'nun ruhunu yen"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Doedre to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Doedre'nin ruhunu yen."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Doedre",
+      "tr": "Doedre'nin ruhunu yen"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirits of Doedre and Shavronne to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Doedre'nin ve Shavronne'un ruhlarını yen."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirits of Doedre and Shavronne",
+      "tr": "Doedre'nin ve Shavronne'un ruhlarını yen"
+    },
+    {
+      "context": "Recurring Nightmare (map pin)",
+      "en": "Defeat the spirit of Doedre\nDefeat the spirit of Shavronne",
+      "tr": "Doedre'nin ruhunu yen\nShavronne'un ruhunu yen"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Maligaro and Shavronne to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Maligaro'nun ve Shavronne'un ruhlarını yen."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Maligaro and Shavronne",
+      "tr": "Maligaro'nun ve Shavronne'un ruhlarını yen"
+    },
+    {
+      "context": "Recurring Nightmare (map pin)",
+      "en": "Defeat the spirit of Maligaro\nDefeat the spirit of Shavronne",
+      "tr": "Maligaro'nun ruhunu yen\nShavronne'un ruhunu yen"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Maligaro and Doedre to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Maligaro'nun ve Doedre'nin ruhlarını yen."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirit of Maligaro and Doedre",
+      "tr": "Maligaro'nun ve Doedre'nin ruhlarını yen"
+    },
+    {
+      "context": "Recurring Nightmare (map pin)",
+      "en": "Defeat the spirit of Maligaro\nDefeat the spirit of Doedre",
+      "tr": "Maligaro'nun ruhunu yen\nDoedre'nin ruhunu yen"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirits of Shavronne, Maligaro, and Doedre to manifest the Depraved Trinity.",
+      "tr": "Depraved Trinity'yi ortaya çıkarmak için Shavronne'un, Maligaro'nun ve Doedre'nin ruhlarını yen."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Defeat the spirits of Shavronne, Maligaro, and Doedre",
+      "tr": "Shavronne'un, Maligaro'nun ve Doedre'nin ruhlarını yen"
+    },
+    {
+      "context": "Recurring Nightmare (map pin)",
+      "en": "Defeat the spirit of Doedre\nDefeat the spirit of Shavronne\nDefeat the spirit of Maligaro",
+      "tr": "Doedre'nin ruhunu yen\nShavronne'un ruhunu yen\nMaligaro'nun ruhunu yen"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Sin has burned open a new entrance into the Belly of the Beast. Enter, and meet Sin at the Black Core.",
+      "tr": "Sin, Belly of the Beast'e yeni bir giriş yaktı. İçeri gir ve Sin ile Black Core'da buluş."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Reach the Black Core",
+      "tr": "Black Core'a ulaş"
+    },
+    {
+      "context": "Recurring Nightmare (map pin)",
+      "en": "Meet Sin at the Black Core",
+      "tr": "Sin ile Black Core'da buluş"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Enter the Belly of the Beast",
+      "tr": "Belly of the Beast'e gir"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Meet Sin at the Quarry, where he will burn open a new entrance into the Belly of the Beast.",
+      "tr": "Sin ile Quarry'de buluş; Belly of the Beast'e yeni bir giriş yakacak."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Meet Sin at the Quarry",
+      "tr": "Sin ile Quarry'de buluş"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have given Sin some Trartan Powder and Basilisk Acid. Talk to him to find out what to do next.",
+      "tr": "Sin'e biraz Trarthan Powder ve Basilisk Acid verdin. Sonraki adımı öğrenmek için onunla konuş."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have found the Trarthan Powder and Basilisk Acid. Now deliver the two ingredients to Sin.",
+      "tr": "Trarthan Powder'ı ve Basilisk Acid'i buldun. Şimdi iki malzemeyi Sin'e ulaştır."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Deliver the ingredients to Sin",
+      "tr": "Malzemeleri Sin'e ulaştır"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have found some Trarthan Powder. Now deliver it to Sin.",
+      "tr": "Biraz Trarthan Powder buldun. Şimdi onu Sin'e ulaştır."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Deliver the Trarthan Powder to Sin",
+      "tr": "Trarthan Powder'ı Sin'e ulaştır"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have found some Basilisk Acid. Now deliver it to Sin.",
+      "tr": "Biraz Basilisk Acid buldun. Şimdi onu Sin'e ulaştır."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Deliver the Basilisk Acid to Sin",
+      "tr": "Basilisk Acid'i Sin'e ulaştır"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have found some Trarthan Powder. Now you just need to find some Basilisk Acid in the Boiling Lake and then give the two ingredients to Sin.",
+      "tr": "Biraz Trarthan Powder buldun. Şimdi Boiling Lake'te biraz Basilisk Acid bulup iki malzemeyi Sin'e vermen gerekiyor."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Find the Basilisk Acid",
+      "tr": "Basilisk Acid'i bul"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have found some Basilisk Acid. Now you just need to find some Trarthan Powder in the Refinery and then give the two ingredients to Sin.",
+      "tr": "Biraz Basilisk Acid buldun. Şimdi Refinery'de biraz Trarthan Powder bulup iki malzemeyi Sin'e vermen gerekiyor."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Find the Trarthan Powder",
+      "tr": "Trarthan Powder'ı bul"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have given Sin some Trarthan Powder. Now you just need to find him some Basilisk Acid in the Boiling Lake.",
+      "tr": "Sin'e biraz Trarthan Powder verdin. Şimdi ona Boiling Lake'ten biraz Basilisk Acid bulman gerekiyor."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have given Sin some Basilisk Acid. Now you just need to find him some Trarthan Powder in the Refinery.",
+      "tr": "Sin'e biraz Basilisk Acid verdin. Şimdi ona Refinery'den biraz Trarthan Powder bulman gerekiyor."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Sin needs you to find some Trarthan Powder and Basilisk Acid so he can burn a new entrance into the Beast. Search the Refinery and the Boiling Lake for these ingredients.",
+      "tr": "Sin, Canavar'a yeni bir giriş yakabilmek için biraz Trarthan Powder ve Basilisk Acid bulmanı istiyor. Bu malzemeler için Refinery'yi ve Boiling Lake'i ara."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Find the Basilisk Acid and Trarthan Powder",
+      "tr": "Basilisk Acid'i ve Trarthan Powder'ı bul"
+    },
+    {
+      "context": "Recurring Nightmare (map pin)",
+      "en": "Find the Basilisk Acid\nFind the Trarthan Powder",
+      "tr": "Basilisk Acid'i bul\nTrarthan Powder'ı bul"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have found some Trarthan Powder. Take to Sin to find out what to do with it.",
+      "tr": "Biraz Trarthan Powder buldun. Onunla ne yapılacağını öğrenmek için Sin'e götür."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Take the Trarthan Powder to Sin",
+      "tr": "Trarthan Powder'ı Sin'e götür"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "You have found some Basilisk Acid. Take to Sin to find out what to do with it.",
+      "tr": "Biraz Basilisk Acid buldun. Onunla ne yapılacağını öğrenmek için Sin'e götür."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Take the Basilisk Acid to Sin",
+      "tr": "Basilisk Acid'i Sin'e götür"
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Talk to Sin in Highgate about the Beast and what to do.",
+      "tr": "Canavar'ı ve yapılacakları konuşmak için Highgate'te Sin ile konuş."
+    },
+    {
+      "context": "Recurring Nightmare",
+      "en": "Meet Sin in Highgate",
+      "tr": "Highgate'te Sin ile buluş"
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Quest Complete - You have killed Kira and Garukhan but failed to save Oyun. You have given the Sekhema Feather to Tasuni and he now rules Highgate. He has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı Tasuni'ye verdin ve artık Highgate'i o yönetiyor. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Quest Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Quest Complete - You have killed Kira and Garukhan but failed to save Oyun. You have given the Sekhema Feather to Irasha and she now rules Highgate. She has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı Irasha'ya verdin ve artık Highgate'i o yönetiyor. Seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "You have killed Kira and Garukhan but failed to save Oyun. You have given the Sekhema Feather to Tasuni and he now rules Highgate. He has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı Tasuni'ye verdin ve artık Highgate'i o yönetiyor. Seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "You have killed Kira and Garukhan but failed to save Oyun. You have given the Sekhema Feather to Irasha and she now rules Highgate. She has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı Irasha'ya verdin ve artık Highgate'i o yönetiyor. Seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "You have killed Kira and Garukhan but failed to save Oyun. You have given the Sekhema Feather to Tasuni and he now rules Highgate. Talk to him for your reward.",
+      "tr": "Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı Tasuni'ye verdin ve artık Highgate'i o yönetiyor. Ödülün için onunla konuş."
+    },
+    {
+      "context": "The Ruler of Highgate (map pin)",
+      "en": "Talk to Tasuni for your reward",
+      "tr": "Ödülün için Tasuni ile konuş"
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "You have killed Kira and Garukhan but failed to save Oyun. You have given the Sekhema Feather to Irasha and she now rules Highgate. Talk to her for your reward.",
+      "tr": "Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı Irasha'ya verdin ve artık Highgate'i o yönetiyor. Ödülün için onunla konuş."
+    },
+    {
+      "context": "The Ruler of Highgate (map pin)",
+      "en": "Talk to Irasha for your reward",
+      "tr": "Ödülün için Irasha ile konuş"
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "You have killed Kira and Garukhan but failed to save Oyun. Give the Sekhema Feather to either Tasuni or Irasha. Whoever gets the Feather will rule Highgate.",
+      "tr": "Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı Tasuni'ye ya da Irasha'ya ver. Tüyü kim alırsa Highgate'i o yönetecek."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Deliver the Sekhema Feather to Tasuni or Irasha",
+      "tr": "Sekhema Feather'ı Tasuni'ye ya da Irasha'ya ver"
+    },
+    {
+      "context": "The Ruler of Highgate (map pin)",
+      "en": "Deliver the Sekhema Feather to Tasuni or Irasha\nWhoever gets the Feather will rule Highgate",
+      "tr": "Sekhema Feather'ı Tasuni'ye ya da Irasha'ya ver\nTüyü kim alırsa Highgate'i o yönetecek"
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "You have killed Kira and Garukhan but failed to save Oyun. Take the Sekhema Feather and give to either Tasuni or Irasha.",
+      "tr": "Kira'yı ve Garukhan'ı öldürdün ama Oyun'u kurtaramadın. Sekhema Feather'ı alıp Tasuni'ye ya da Irasha'ya ver."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Take the Sekhema Feather",
+      "tr": "Sekhema Feather'ı al"
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Kira has sacrificed Oyun and summoned Garukhan. Kill both of them and take the Sekhema Feather.",
+      "tr": "Kira, Oyun'u kurban etti ve Garukhan'ı çağırdı. İkisini de öldür ve Sekhema Feather'ı al."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Kill Kira and Garukhan",
+      "tr": "Kira'yı ve Garukhan'ı öldür"
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Kira has kidnapped Oyun and plans to sacrifice her to Garukhan, a Maraketh Goddess. Kill Kira and save Oyun.",
+      "tr": "Kira, Oyun'u kaçırdı ve onu bir Maraketh tanrıçası olan Garukhan'a kurban etmeyi planlıyor. Kira'yı öldür ve Oyun'u kurtar."
+    },
+    {
+      "context": "The Ruler of Highgate",
+      "en": "Find Oyun and save her from Kira",
+      "tr": "Oyun'u bul ve Kira'dan kurtar"
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "Quest Complete - You have delivered the Storm Blade to Petarus and Vanja. They have rewarded you.",
+      "tr": "Görev Tamamlandı - Storm Blade'i Petarus ve Vanja'ya teslim ettin. Seni ödüllendirdiler."
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "Quest Complete - You have delivered the Storm Blade to Petarus and Vanja. Talk to them for your reward.",
+      "tr": "Görev Tamamlandı - Storm Blade'i Petarus ve Vanja'ya teslim ettin. Ödülün için onlarla konuş."
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "You have delivered the Storm Blade to Petarus and Vanja. Talk to them for your reward.",
+      "tr": "Storm Blade'i Petarus ve Vanja'ya teslim ettin. Ödülün için onlarla konuş."
+    },
+    {
+      "context": "The Storm Blade (map pin)",
+      "en": "Talk to Petarus and Vanja for your reward",
+      "tr": "Ödülün için Petarus ve Vanja ile konuş"
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "You have found the Storm Blade in the Desert. Deliver it to Petarus and Vanja for your reward.",
+      "tr": "Storm Blade'i çölde buldun. Ödülün için onu Petarus ve Vanja'ya teslim et."
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "Deliver the Storm Blade to Petarus and Vanja",
+      "tr": "Storm Blade'i Petarus ve Vanja'ya teslim et"
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "You have found the Storm Blade in the Desert. Take it and deliver it to Petarus and Vanja for your reward.",
+      "tr": "Storm Blade'i çölde buldun. Onu alıp ödülün için Petarus ve Vanja'ya teslim et."
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "Take the Storm Blade",
+      "tr": "Storm Blade'i al"
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "You have found the Storm Blade in the Desert. Defeat the waves of Mummies guarding it.",
+      "tr": "Storm Blade'i çölde buldun. Onu koruyan Mumya dalgalarını yen."
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "Defeat the Mummies",
+      "tr": "Mumyaları yen"
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "Find the Storm Blade in the Desert and deliver it to Petarus and Vanja in Highgate.",
+      "tr": "Storm Blade'i çölde bul ve Highgate'teki Petarus ve Vanja'ya teslim et."
+    },
+    {
+      "context": "The Storm Blade",
+      "en": "Find the Storm Blade",
+      "tr": "Storm Blade'i bul"
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "Quest Complete - You have delivered the Calendar of Fortune to Petarus and Vanja. They have rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Calendar of Fortune'u Petarus ve Vanja'ya teslim ettin. Seni {0} ile ödüllendirdiler."
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "You have delivered the Calendar of Fortune to Petarus and Vanja. They have rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Calendar of Fortune'u Petarus ve Vanja'ya teslim ettin. Seni bir Yetenek Kitabı ile ödüllendirdiler. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "You have delivered the Calendar of Fortune to Petarus and Vanja. Talk to them in Highgate for a reward.",
+      "tr": "Calendar of Fortune'u Petarus ve Vanja'ya teslim ettin. Ödül için Highgate'te onlarla konuş."
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "You have found the Calendar of Fortune. Deliver it to Petarus and Vanja in Highgate for a reward.",
+      "tr": "Calendar of Fortune'u buldun. Ödül için Highgate'teki Petarus ve Vanja'ya teslim et."
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "Deliver the Calendar of Fortune to Petarus and Vanja",
+      "tr": "Calendar of Fortune'u Petarus ve Vanja'ya teslim et"
+    },
+    {
+      "context": "Fastis Fortuna (map pin)",
+      "en": "Deliver the Calendar of Fortune to Petarus and Vanja in town",
+      "tr": "Calendar of Fortune'u kasabadaki Petarus ve Vanja'ya teslim et"
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "You have killed Boulderback. Take the Calendar of Fortune and deliver to Petarus and Vanja in Highgate.",
+      "tr": "Boulderback'i öldürdün. Calendar of Fortune'u alıp Highgate'teki Petarus ve Vanja'ya teslim et."
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "Take the Calendar of Fortune",
+      "tr": "Calendar of Fortune'u al"
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "Kill Boulderback to obtain the Calendar of Fortune.",
+      "tr": "Calendar of Fortune'u ele geçirmek için Boulderback'i öldür."
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "Kill Boulderback",
+      "tr": "Boulderback'i öldür"
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "Petarus and Vanja have asked you to find the fabled Maraketh relic, the Calendar of Fortune, somewhere in the Foothills.",
+      "tr": "Petarus ve Vanja, Foothills'te bir yerde efsanevi Maraketh kalıntısı Calendar of Fortune'u bulmanı istedi."
+    },
+    {
+      "context": "Fastis Fortuna",
+      "en": "Find the Calendar of Fortune",
+      "tr": "Calendar of Fortune'u bul"
+    },
+    {
+      "context": "Fastis Fortuna (map pin)",
+      "en": "Travel to the Foothills\nFind the Calendar of Fortune",
+      "tr": "Foothills'e git\nCalendar of Fortune'u bul"
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Quest Complete - You have killed Sin's corrupted daughter, Shakari. Irasha has rewarded you with {0}.",
+      "tr": "Görev Tamamlandı - Sin'in yozlaşmış kızı Shakari'yi öldürdün. Irasha seni {0} ile ödüllendirdi."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Quest Complete - You have killed Sin's corrupted daughter, Shakari. Irasha has rewarded you with a Book of Skill. Use it to gain {0}.",
+      "tr": "Görev Tamamlandı - Sin'in yozlaşmış kızı Shakari'yi öldürdün. Irasha seni bir Yetenek Kitabı ile ödüllendirdi. {0} kazanmak için onu kullan."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "You have killed Sin's corrupted daughter, Shakari. Talk to Irasha in Highgate for a reward.",
+      "tr": "Sin'in yozlaşmış kızı Shakari'yi öldürdün. Ödül için Highgate'te Irasha ile konuş."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "You have found Sin's corrupted daughter, Shakari, in the Oasis. Kill her.",
+      "tr": "Sin'in yozlaşmış kızı Shakari'yi Oasis'te buldun. Onu öldür."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Kill Shakari",
+      "tr": "Shakari'yi öldür"
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Sin has asked you to destroy his corrupted daughter, the goddess Shakari. Search the Oasis for her and kill her.",
+      "tr": "Sin, yozlaşmış kızı tanrıça Shakari'yi yok etmeni istedi. Oasis'te onu ara ve öldür."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Sin has asked you to destroy his corrupted daughter, the goddess Shakari. Now that the sandstorm has cleared, enter the Oasis and kill her.",
+      "tr": "Sin, yozlaşmış kızı tanrıça Shakari'yi yok etmeni istedi. Kum fırtınası dağıldığına göre Oasis'e gir ve onu öldür."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Enter the Oasis",
+      "tr": "Oasis'e gir"
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Sin has asked you to destroy his corrupted daughter, the goddess Shakari. Use the Bottled Storm to clear the sandstorm in the Vastiri Desert and enter the Oasis where she resides.",
+      "tr": "Sin, yozlaşmış kızı tanrıça Shakari'yi yok etmeni istedi. Vastiri Desert'taki kum fırtınasını dağıtmak ve onun yaşadığı Oasis'e girmek için Bottled Storm'u kullan."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Clear the sandstorm blocking the Oasis",
+      "tr": "Oasis'i kapatan kum fırtınasını dağıt"
+    },
+    {
+      "context": "Queen of the Sands (map pin)",
+      "en": "Use the Bottled Storm to clear the sandstorm in the Vastiri Desert",
+      "tr": "Vastiri Desert'taki kum fırtınasını dağıtmak için Bottled Storm'u kullan"
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Sin has asked you to destroy his corrupted daughter, the goddess Shakari. First you must find a way to clear the sandstorms blocking access to the Oasis where she resides. Ask Petarus and Vanja for advice.",
+      "tr": "Sin, yozlaşmış kızı tanrıça Shakari'yi yok etmeni istedi. Önce, onun yaşadığı Oasis'in girişini kapatan kum fırtınalarını dağıtmanın bir yolunu bulmalısın. Tavsiye için Petarus ve Vanja'ya danış."
+    },
+    {
+      "context": "Queen of the Sands (map pin)",
+      "en": "Talk to Petarus and Vanja",
+      "tr": "Petarus ve Vanja ile konuş"
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Sin has asked you to destroy his corrupted daughter, the goddess Shakari. First you must find a way to clear the sandstorms blocking access to the Oasis where she resides. Complete the Storm Blade quest to find a way to access the Oasis.",
+      "tr": "Sin, yozlaşmış kızı tanrıça Shakari'yi yok etmeni istedi. Önce, onun yaşadığı Oasis'in girişini kapatan kum fırtınalarını dağıtmanın bir yolunu bulmalısın. Oasis'e girmenin bir yolunu bulmak için Storm Blade görevini tamamla."
+    },
+    {
+      "context": "Queen of the Sands (map pin)",
+      "en": "Complete the Storm Blade quest",
+      "tr": "Storm Blade görevini tamamla"
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "You have found a strange sandstorm in the Vastiri Desert blocking the way to the Oasis. Talk to Sin in Highgate about clearing it.",
+      "tr": "Vastiri Desert'ta Oasis'e giden yolu kapatan tuhaf bir kum fırtınası buldun. Onu dağıtmak için Highgate'te Sin ile konuş."
+    },
+    {
+      "context": "Queen of the Sands",
+      "en": "Talk to Sin about the sandstorm",
+      "tr": "Kum fırtınası hakkında Sin ile konuş"
+    },
+    {
+      "context": "Queen of the Sands (map pin)",
+      "en": "Talk to Sin about clearing the sandstorm",
+      "tr": "Kum fırtınasını dağıtmak için Sin ile konuş"
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Quest Complete - You have defeated the Immortal Syndicate member with Jun's help.",
+      "tr": "Görev Tamamlandı - Jun'un yardımıyla Immortal Syndicate üyesini yendin."
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "You have defeated the Immortal Syndicate member. Now you must talk to them and decide how to proceed.",
+      "tr": "Immortal Syndicate üyesini yendin. Şimdi onunla konuşup nasıl ilerleyeceğine karar vermelisin."
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Talk to the Immortal Syndicate member",
+      "tr": "Immortal Syndicate üyesiyle konuş"
+    },
+    {
+      "context": "The Immortal Syndicate (map pin)",
+      "en": "Talk to the Immortal Syndicate member and decide how you want to deal with them",
+      "tr": "Immortal Syndicate üyesiyle konuş ve onunla nasıl başa çıkmak istediğine karar ver"
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "You have defeated the Immortal Syndicate member. Talk to Jun about how to proceed.",
+      "tr": "Immortal Syndicate üyesini yendin. Nasıl ilerleyeceğin konusunda Jun ile konuş."
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Talk to Jun",
+      "tr": "Jun ile konuş"
+    },
+    {
+      "context": "The Immortal Syndicate (map pin)",
+      "en": "Talk to Jun about investigating the Immortal Syndicate",
+      "tr": "Immortal Syndicate'i araştırmak için Jun ile konuş"
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Jun wants you to help her defeat the Immortal Syndicate member dwelling in the Maraketh Desert.",
+      "tr": "Jun, Maraketh Desert'ta yaşayan Immortal Syndicate üyesini yenmesine yardım etmeni istiyor."
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Defeat the Immortal Syndicate member",
+      "tr": "Immortal Syndicate üyesini yen"
+    },
+    {
+      "context": "The Immortal Syndicate (map pin)",
+      "en": "Defeat the Immortal Syndicate member guarding this fort\nYou may have to break down the door",
+      "tr": "Bu kaleyi koruyan Immortal Syndicate üyesini yen\nKapıyı kırman gerekebilir"
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Jun wants you to help her find and dismantle the Immortal Syndicate fortifications in the Maraketh Desert.",
+      "tr": "Jun, Maraketh Desert'taki Immortal Syndicate tahkimatlarını bulup yıkmasına yardım etmeni istiyor."
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Find the Immortal Syndicate Fortification",
+      "tr": "Immortal Syndicate tahkimatını bul"
+    },
+    {
+      "context": "The Immortal Syndicate (map pin)",
+      "en": "Find the Immortal Syndicate Fortification somewhere in the Maraketh Desert",
+      "tr": "Maraketh Desert'ta bir yerde Immortal Syndicate tahkimatını bul"
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Jun wants you to help her defeat the Immortal Syndicate.",
+      "tr": "Jun, Immortal Syndicate'i yenmesine yardım etmeni istiyor."
+    },
+    {
+      "context": "The Immortal Syndicate (map pin)",
+      "en": "Defeat the Immortal Syndicate",
+      "tr": "Immortal Syndicate'i yen"
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Jun wants you to help her find the Immortal Syndicate.",
+      "tr": "Jun, Immortal Syndicate'i bulmasına yardım etmeni istiyor."
+    },
+    {
+      "context": "The Immortal Syndicate",
+      "en": "Find the Immortal Syndicate",
+      "tr": "Immortal Syndicate'i bul"
+    }
+  ]
+}
