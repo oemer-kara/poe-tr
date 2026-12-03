@@ -263,7 +263,12 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Avarius**: Innocence'a teslim olmuş Yüce Tapınakçı. Kısa, ürpertici, kendinden geçmiş konuşur.
   - **Lilly Roth**: Kaba, işine bakan kaptan. Kısa ve sert konuşur.
   - **Weylam Roth**: Kaba, küfürbaz hayalet korsan. Kısa, hırçın cümleler; denizci ağzı ("yiğidim", "ahbap") ve sövgüyle konuşur.
-  - **Irasha**: Geleneklere bağlı, sert ve dobra Maraketh savaşçısı. Erkeklere ve yabancılara kuşkuyla bakar; kısa, keskin, bazen küfürlü konuşur.
+  - **Irasha**: Geleneklere bağlı, sert ve dobra Maraketh savaşçısı. Erkeklere ve yabancılara kuşkuyla bakar; kısa, keskin, bazen küfürlü konuşur.
+  - **Johan**: Kalguurlu Kralın Eli, Kingsmarch Hazinedarı. Ölçülü, nazik, resmî ama sıcak; düzgün cümleler kurar.
+  - **Tane**: Azatlı, kuşkucu simyacı. Soğuk, kitabi ve felsefi konuşur; acı geçmişine kuru bir sesle değinir.
+  - **Raulf**: Meridian Free Traders loncasından neşeli işe alım memuru. Konuşkan, ticari, biraz kendini beğenmiş.
+  - **Faustus**: Fair Marylene Kaptanı, kendinden memnun tüccar. Süslü, iğneleyici, tatlı dilli konuşur.
+  - **Trialmaster**: Chaos'un sınav ustası. Ağır, törensi, tehditkâr ve kısa cümlelerle konuşur.
 - Karakter isimleri ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır
 - Proper Turkish: İ/ı, ö, ü, ç, ş, ğ — düzgün Türkçe karakterler kullanın
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun
