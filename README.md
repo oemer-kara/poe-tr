@@ -368,3 +368,11 @@ Testler: `npm test`
 ## Lisans
 
 MIT
+  - **Zana**: Meraklı, kitapları arasında büyümüş haritacı. Sıcak, içten ve biraz telaşlı konuşur; yası ve suçluluğu kuru bir esprinin arkasına saklar.
+  - **Kirac**: Tek gözlü, görmüş geçirmiş Citizen Vanguard komutanı. Asker ağzıyla, dobra ve esprili konuşur; kardeşinden söz ederken yumuşar.
+  - **Cadiro**: Perandus ailesinden süslü, gösterişli tüccar. Uzun, ağdalı cümleler kurar; her şeyi paraya ve pazarlığa bağlar.
+  - **Leo Redmane**: Arena organizatörü, tek eli kancalı dövüşçü. Esnaf ağzıyla, neşeli ve laf kalabalığıyla konuşur ("kıyamet" = ruckus).
+  - **Sirus**: Boşluğa teslim olmuş eski sürgün. Soğuk, duygusuz, kısa cümleler; savaş çığlıkları tek kelimelik hükümler.
+  - **Baran, Veritania, Drox, Al-Hezmin**: Atlas'ta aklını yitirmiş dört eski sürgün. Baran dindar ve kendini tanrı sanır; Veritania arı ve tiksintiyle yargılar; Drox kanun ve krallıktan söz eder; Al-Hezmin avcı kibriyle alay eder.
+  - **Shaper (anlatıcı)**: Kopuk, özdeyiş gibi kısa cümleler; rüya ve uyarı dili. Düşmanlara "küçük fare" der.
+  - **Cleansing Fire, Eater of Worlds, Infinite Hunger, Molten One**: Atlas boss'ları. Cleansing Fire "yavru" diye alaycı yukarıdan konuşur; Infinite Hunger yutma ve açlık sözcükleriyle; Molten One titan ağırlığıyla.
