@@ -1,0 +1,786 @@
+{
+  "npc": "Navali",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "NavaliBackroomCallForward1",
+      "topic": "Navali Backroom Call Forward 1",
+      "en": "Come closer, mortal.",
+      "tr": "Yaklaş, fani."
+    },
+    {
+      "id": "NavaliBackroomCallForward2",
+      "topic": "Navali Backroom Call Forward 2",
+      "en": "Come closer, mortal.",
+      "tr": "Yaklaş, fani."
+    },
+    {
+      "id": "NavaliBackroomAboutDeath",
+      "topic": "Navali Backroom About Death",
+      "en": "Have no fear. The Water of Sight does not slay the living, just nearly so. You may resume your mortal life, such as it is, once you return your spirit to your body.",
+      "tr": "Korkma. Görüş Suyu yaşayanı öldürmez, neredeyse öldürür. Ruhunu bedenine döndürdüğünde fani hayatına, nasılsa, devam edebilirsin."
+    },
+    {
+      "id": "NavaliBackroomIntroduction",
+      "topic": "Navali Backroom Introduction",
+      "en": "Your coming was foretold, but you are decades early. How odd. I am Navali, once a <i>{hatungo} for my people, now a revenant in service of the Mother of Death. Here you shall be tested by the greatest warriors that ever lived. You will be weighed and measured on the scales of Fate, and we shall determine your true worth.",
+      "tr": "Gelişin önceden haber verilmişti ama on yıllar erken geldin. Ne tuhaf. Ben Navali, bir zamanlar halkımın <i>{hatungo}'suydum, şimdi Ölüm Anası'na hizmet eden bir hayaletim. Burada yaşamış en büyük savaşçılar seni sınayacak. Kaderin terazisinde tartılıp ölçüleceksin ve gerçek değerini belirleyeceğiz."
+    },
+    {
+      "id": "NavaliBackroomAboutHallsOfTheDead",
+      "topic": "Navali Backroom About Halls Of The Dead",
+      "en": "Here in the Halls of the Dead, we wile away our days by holding grand competitions of skill and daring. You may participate in these Trials, but be warned, the warriors of the Karui never hold back.",
+      "tr": "Halls of the Dead'de günlerimizi büyük beceri ve cesaret yarışmaları düzenleyerek geçiriyoruz. Bu Trials'a katılabilirsin ama uyarayım, Karui savaşçıları asla kendilerini tutmaz."
+    },
+    {
+      "id": "NavaliAnnouncerBeginsAnnouncement",
+      "topic": "Navali Announcer Begins Announcement",
+      "en": "Noble Ancestors! A new challenger has arrived!",
+      "tr": "Soylu Atalar! Yeni bir rakip geldi!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesWitch",
+      "topic": "Navali Announcer Announces Witch",
+      "en": "A Witch, banished from her coven for her ambitions, seeks to prove herself. ",
+      "tr": "Hırsları yüzünden cemaatinden sürülmüş bir Witch, kendini kanıtlamak istiyor."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesTemplar",
+      "topic": "Navali Announcer Announces Templar",
+      "en": "A Templar, full of righteous anger, seeks a worthy opponent.",
+      "tr": "Haklı öfkeyle dolu bir Templar, layık bir rakip arıyor."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesMarauder",
+      "topic": "Navali Announcer Announces Marauder",
+      "en": "A Marauder, one of our proud sons returned, has come to prove himself.",
+      "tr": "Gururlu oğullarımızdan biri olan Marauder geri döndü, kendini kanıtlamaya geldi."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesDuelist",
+      "topic": "Navali Announcer Announces Duelist",
+      "en": "A Duelist, lonely and hollow, seeks to put on a show for us.",
+      "tr": "Yalnız ve içi boş bir Duelist, bizim için gösteri yapmak istiyor."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesRanger",
+      "topic": "Navali Announcer Announces Ranger",
+      "en": "A Ranger, swift and solitary, has come from the living realm to hone her skills here.",
+      "tr": "Çevik ve yalnız bir Ranger, yaşayanlar âleminden buraya becerilerini bilemeye geldi."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesShadow",
+      "topic": "Navali Announcer Announces Shadow",
+      "en": "A Shadow, master of the unseen arts, seeks to learn from us.",
+      "tr": "Görünmeyen sanatların ustası bir Shadow, bizden öğrenmek istiyor."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesScion",
+      "topic": "Navali Announcer Announces Scion",
+      "en": "A Scion has come to us, to realize her potential.",
+      "tr": "Bir Scion bize geldi, potansiyelini fark etmek için."
+    },
+    {
+      "id": "NavaliAnnouncerReinforcesWorthy",
+      "topic": "Navali Announcer Reinforces Worthy",
+      "en": "Do you doubt the foresight of the Mother of Death? Hinekora wills it, so it must be done. If you are so sure of your own superiority, then make the challenge yourself!",
+      "tr": "Ölüm Anası'nın öngörüsünden mi şüphe ediyorsun? Hinekora öyle istiyor, yani öyle olmalı. Kendi üstünlüğünden bu kadar eminsen meydan okumayı sen yap!"
+    },
+    {
+      "id": "NavaliAnnouncesAkoyaFirstTime",
+      "topic": "Navali Announces Akoya First Time",
+      "en": "Step forward, then, Akoya of the Tukohama Tribe! Show this newcomer the might of the Karui! ",
+      "tr": "Öyleyse öne çık, Tukohama Kabilesi'nden Akoya! Bu yeni geleni Karui'nin gücüyle tanıştır!"
+    },
+    {
+      "id": "NavaliAnnouncerFirstBattleIntroEver",
+      "topic": "Navali Announcer First Battle Intro Ever",
+      "en": "The outsider steps forth! Let us see what skills a foreign warrior brings to the battlefield!",
+      "tr": "Yabancı öne çıkıyor! Yabancı bir savaşçının savaş alanına hangi becerileri getirdiğini görelim!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerNew1",
+      "topic": "Navali Announcer Announces Player New 1",
+      "en": "The newcomer girds for battle. Will this be their victory to claim?",
+      "tr": "Yeni gelen savaşa hazırlanıyor. Bu zafer onun mu olacak?"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerNew2",
+      "topic": "Navali Announcer Announces Player New 2",
+      "en": "Fate conspires to set the stage for a legendary battle. Will the newcomer be up to the task?",
+      "tr": "Kader, efsanevi bir savaşın sahnesini hazırlamak için el ele veriyor. Yeni gelen bu göreve hazır mı?"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampion1",
+      "topic": "Navali Announces Player Champion 1",
+      "en": "Our mortal challenger will seek to retain the title of Champion!",
+      "tr": "Fani rakibimiz Şampiyon unvanını korumaya çalışacak!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampion2",
+      "topic": "Navali Announces Player Champion 2",
+      "en": "Defending their title, the Champion, once more into the fray!",
+      "tr": "Unvanını savunan Şampiyon, bir kez daha savaşa!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampionTwoTimes",
+      "topic": "Navali Announces Player Champion Two Times",
+      "en": "Defending, we have our twice Champion. Will there be a third victory?",
+      "tr": "Savunan iki kez Şampiyonumuz var. Üçüncü bir zafer olacak mı?"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampionThreeTimes",
+      "topic": "Navali Announces Player Champion Three Times",
+      "en": "Our Champion of three trials seeks a fourth.",
+      "tr": "Üç Trial Şampiyonumuz dördüncüyü arıyor."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampionFourTimes",
+      "topic": "Navali Announces Player Champion Four Times",
+      "en": "Our four-time Champion has much to defend in this Trial.",
+      "tr": "Dört kez Şampiyonumuzun bu Trial'da savunacak çok şeyi var."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampionFiveTimes",
+      "topic": "Navali Announces Player Champion Five Times",
+      "en": "After five Trials and five victories, our Champion fights for a sixth!",
+      "tr": "Beş Trial ve beş zaferden sonra Şampiyonumuz altıncı için savaşıyor!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampionSixTimes",
+      "topic": "Navali Announces Player Champion Six Times",
+      "en": "Six Trials. Six victories. Can the Champion maintain this streak?",
+      "tr": "Altı Trial. Altı zafer. Şampiyon bu seriyi sürdürebilir mi?"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampionSevenTimes",
+      "topic": "Navali Announces Player Champion Seven Times",
+      "en": "The Champion of seven Trials will defend their title.",
+      "tr": "Yedi Trial'ın Şampiyonu unvanını savunacak."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerChampionEightOrMoreTimes",
+      "topic": "Navali Announces Player Champion Eight Or More Times",
+      "en": "With so many victories in a row, can anyone stop this Champion?",
+      "tr": "Üst üste bu kadar zaferle kimse bu Şampiyon'u durdurabilir mi?"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesFinalMatchPlayerIsChampion",
+      "topic": "Navali Announcer Announces Final Match Player Is Champion",
+      "en": "In this final match of the Trial, the Champion seeks another victory!",
+      "tr": "Trial'ın bu son maçında Şampiyon bir zafer daha arıyor!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesFinalMatchPlayerIsNotChampion",
+      "topic": "Navali Announcer Announces Final Match Player Is Not Champion",
+      "en": "In this final match of the Trial, the newcomer seeks to become Champion!",
+      "tr": "Trial'ın bu son maçında yeni gelen Şampiyon olmak istiyor!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerLostLastTournament",
+      "topic": "Navali Announcer Announces Player Lost Last Tournament",
+      "en": "Can our mortal challenger make a comeback?",
+      "tr": "Fani rakibimiz geri dönüş yapabilir mi?"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerMoreFieldItems",
+      "topic": "Navali Announcer Announces Player More Field Items",
+      "en": "A master of strategy enters the battlefield!",
+      "tr": "Bir strateji ustası savaş alanına giriyor!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerMoreWarriors1",
+      "topic": "Navali Announcer Announces Player More Warriors 1",
+      "en": "As challenger, we have a master of talent, leader of warriors!",
+      "tr": "Rakip olarak karşımızda bir yetenek ustası, savaşçıların lideri var!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerMoreEquipment",
+      "topic": "Navali Announcer Announces Player More Equipment",
+      "en": "Our challenger appears well-equipped. Will it be enough?",
+      "tr": "Rakibimiz iyi donatılmış görünüyor. Yeter mi acaba?"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerLostLastMatch",
+      "topic": "Navali Announcer Announces Player Lost Last Match",
+      "en": "Our mortal challenger faces total defeat if they lose again. Can they recover? Only Hinekora knows!",
+      "tr": "Fani rakibimiz bir daha kaybederse tam bir yenilgiyle karşılaşacak. Toparlanabilir mi? Bunu yalnızca Hinekora bilir!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerMoreWarriors2",
+      "topic": "Navali Announcer Announces Player More Warriors 2",
+      "en": "Hoping to overwhelm the opposition with sheer numbers, our mortal challenger brings more warriors to the field!",
+      "tr": "Muhalefeti salt sayıyla ezmeyi uman fani rakibimiz sahaya daha çok savaşçı getiriyor!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerMoreWarriors3",
+      "topic": "Navali Announcer Announces Player More Warriors 3",
+      "en": "Seeking victory, the outsider has brought many great warriors!",
+      "tr": "Zafer arayan yabancı birçok büyük savaşçı getirdi!"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerLessWarriors1",
+      "topic": "Navali Announcer Announces Player Less Warriors 1",
+      "en": "Our mortal challenger enters the field with less warriors than the opposition. Can they still win?",
+      "tr": "Fani rakibimiz sahaya karşıdan daha az savaşçıyla çıkıyor. Yine de kazanabilir mi?"
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerLessWarriors2",
+      "topic": "Navali Announcer Announces Player Less Warriors 2",
+      "en": "The newcomer brings a smaller warband to the field. An interesting strategy. ",
+      "tr": "Yeni gelen sahaya daha küçük bir savaş birliği getiriyor. İlginç bir strateji."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerIsDisliked1",
+      "topic": "Navali Announcer Announces Player Is Disliked 1",
+      "en": "The outsider prepares to face off against their hated rival! This will surely be heated.",
+      "tr": "Yabancı nefret ettiği rakibiyle karşı karşıya gelmeye hazırlanıyor! Bu kesinlikle kızışacak."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerIsDisliked2",
+      "topic": "Navali Announcer Announces Player Is Disliked 2",
+      "en": "Our mortal challenger faces the ire of a hated rival. This match may get bloody.",
+      "tr": "Fani rakibimiz nefret ettiği bir rakibin öfkesiyle karşı karşıya. Bu maç kanlı olabilir."
+    },
+    {
+      "id": "NavaliAnnouncerAnnouncesPlayerIsLiked1",
+      "topic": "Navali Announcer Announces Player Is Liked 1",
+      "en": "The outsider prepares to face off against a friendly tribe! An easygoing match, perhaps?",
+      "tr": "Yabancı dost bir kabileyle karşı karşıya gelmeye hazırlanıyor! Belki rahat bir maç olur?"
+    },
+    {
+      "id": "NavaliAnnouncementPrefixPiece1",
+      "topic": "Navali Announcement Prefix Piece 1",
+      "en": "Seeking to dethrone the Champion shall be...",
+      "tr": "Şampiyon'u tahtından indirmeye çalışacak olan..."
+    },
+    {
+      "id": "NavaliAnnouncementPrefixPiece2",
+      "topic": "Navali Announcement Prefix Piece 2",
+      "en": "Challenging them shall be...",
+      "tr": "Ona meydan okuyacak olan..."
+    },
+    {
+      "id": "NavaliAnnouncementPrefixPiece3",
+      "topic": "Navali Announcement Prefix Piece 3",
+      "en": "Facing off against the outsider is...",
+      "tr": "Yabancıyla karşı karşıya gelecek olan..."
+    },
+    {
+      "id": "NavaliAnnouncementPrefixPiece4",
+      "topic": "Navali Announcement Prefix Piece 4",
+      "en": "Continuing the challenge is...",
+      "tr": "Meydan okumaya devam edecek olan..."
+    },
+    {
+      "id": "NavaliAnnouncementPrefixPiece5",
+      "topic": "Navali Announcement Prefix Piece 5",
+      "en": "The other challenger for the final battle of this tournament will be...",
+      "tr": "Bu turnuvanın son savaşı için diğer rakip..."
+    },
+    {
+      "id": "NavaliAnnouncementPrefixPiece6",
+      "topic": "Navali Announcement Prefix Piece 6",
+      "en": "Opposite we have...",
+      "tr": "Karşısında..."
+    },
+    {
+      "id": "NavaliAnnouncementSuffixKaom1",
+      "topic": "Navali Announcement Suffix Kaom 1",
+      "en": "The Slayer of Lioneye, the Chieftain of Chieftains, the Mighty Volcano, the second Herald of War, the legendary Kaom!",
+      "tr": "Lioneye'ın Katili, Şeflerin Şefi, Güçlü Yanardağ, ikinci Savaş Elçisi, efsanevi Kaom!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixRakiata1",
+      "topic": "Navali Announcement Suffix Rakiata 1",
+      "en": "Unstoppable like the very sea itself, Rakiata of the Tasalio Tribe!",
+      "tr": "Denizin kendisi gibi durdurulamaz, Tasalio Kabilesi'nden Rakiata!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixIkiaho1",
+      "topic": "Navali Announcement Suffix Ikiaho 1",
+      "en": "Deadly by moonlight, swift like the owl's strike, Ikiaho of the Arohongui Tribe!",
+      "tr": "Ay ışığında ölümcül, baykuşun darbesi gibi çevik, Arohongui Kabilesi'nden Ikiaho!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixKiloava1",
+      "topic": "Navali Announcement Suffix Kiloava 1",
+      "en": "The oncoming storm, the first Herald of War, Kiloava of the Valako Tribe!",
+      "tr": "Yaklaşan fırtına, ilk Savaş Elçisi, Valako Kabilesi'nden Kiloava!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixTawhanuku1",
+      "topic": "Navali Announcement Suffix Tawhanuku 1",
+      "en": "The Champion of Death, the Bringer of Silence, Tawhanuku of the Hinekora Tribe!",
+      "tr": "Ölümün Şampiyonu, Sessizlik Getiren, Hinekora Kabilesi'nden Tawhanuku!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixMaata1",
+      "topic": "Navali Announcement Suffix Maata 1",
+      "en": "Mighty like an ancient tree, strong as the oak, Maata of the Tawhoa Tribe!",
+      "tr": "Kadim bir ağaç gibi güçlü, meşe gibi sağlam, Tawhoa Kabilesi'nden Maata!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixUtula1",
+      "topic": "Navali Announcement Suffix Utula 1",
+      "en": "Slayer of Templars, Ravager of Oriath, Utula of the Kitava Tribe!",
+      "tr": "Templar'ların Katili, Oriath'ın Yıkıcısı, Kitava Kabilesi'nden Utula!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixAhuana1",
+      "topic": "Navali Announcement Suffix Ahuana 1",
+      "en": "Fiery like the sun, and just as deadly, Ahuana of the Ramako Tribe!",
+      "tr": "Güneş gibi ateşli ve onun kadar ölümcül, Ramako Kabilesi'nden Ahuana!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixAkoya1",
+      "topic": "Navali Announcement Suffix Akoya 1",
+      "en": "The Chainbreaker, the Rage-Mother, Akoya of the Tukohama Tribe!",
+      "tr": "Zincir Kıran, Öfke Anası, Tukohama Kabilesi'nden Akoya!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixKahuturoa1",
+      "topic": "Navali Announcement Suffix Kahuturoa 1",
+      "en": "The Crusher, the Night Mauler, Kahuturoa of the Rongokurai Tribe!",
+      "tr": "Ezici, Gece Parçalayıcı, Rongokurai Kabilesi'nden Kahuturoa!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixKaom2",
+      "topic": "Navali Announcement Suffix Kaom 2",
+      "en": "Kaom of the Ngamahu Tribe!",
+      "tr": "Ngamahu Kabilesi'nden Kaom!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixRakiata2",
+      "topic": "Navali Announcement Suffix Rakiata 2",
+      "en": "Rakiata of the Tasalio Tribe!",
+      "tr": "Tasalio Kabilesi'nden Rakiata!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixIkiaho2",
+      "topic": "Navali Announcement Suffix Ikiaho 2",
+      "en": "Ikiaho of the Arohongui Tribe!",
+      "tr": "Arohongui Kabilesi'nden Ikiaho!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixKiloava2",
+      "topic": "Navali Announcement Suffix Kiloava 2",
+      "en": "Kiloava of the Valako Tribe!",
+      "tr": "Valako Kabilesi'nden Kiloava!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixTawhanuku2",
+      "topic": "Navali Announcement Suffix Tawhanuku 2",
+      "en": "Tawhanuku of the Hinekora Tribe!",
+      "tr": "Hinekora Kabilesi'nden Tawhanuku!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixMaata2",
+      "topic": "Navali Announcement Suffix Maata 2",
+      "en": "Maata of the Tawhoa Tribe!",
+      "tr": "Tawhoa Kabilesi'nden Maata!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixUtula2",
+      "topic": "Navali Announcement Suffix Utula 2",
+      "en": "Utula of the Kitava Tribe!",
+      "tr": "Kitava Kabilesi'nden Utula!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixAhuana2",
+      "topic": "Navali Announcement Suffix Ahuana 2",
+      "en": "Ahuana of the Ramako Tribe!",
+      "tr": "Ramako Kabilesi'nden Ahuana!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixAkoya2",
+      "topic": "Navali Announcement Suffix Akoya 2",
+      "en": "Akoya of the Tukohama Tribe!",
+      "tr": "Tukohama Kabilesi'nden Akoya!"
+    },
+    {
+      "id": "NavaliAnnouncementSuffixKahuturoa2",
+      "topic": "Navali Announcement Suffix Kahuturoa 2",
+      "en": "Kahuturoa of the Rongokurai Tribe!",
+      "tr": "Rongokurai Kabilesi'nden Kahuturoa!"
+    },
+    {
+      "id": "NavaliSaysGo1",
+      "topic": "Navali Says Go 1",
+      "en": "Begin!",
+      "tr": "Başla!"
+    },
+    {
+      "id": "NavaliSaysGo2",
+      "topic": "Navali Says Go 2",
+      "en": "Fight!",
+      "tr": "Dövüş!"
+    },
+    {
+      "id": "NavaliSaysGo3",
+      "topic": "Navali Says Go 3",
+      "en": "Attack!",
+      "tr": "Saldırın!"
+    },
+    {
+      "id": "NavaliSaysGo4",
+      "topic": "Navali Says Go 4",
+      "en": "Go!",
+      "tr": "Hadi!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerDefeatInMatch1",
+      "topic": "Navali Announces Player Defeat In Match 1",
+      "en": "There is no shame in defeat... at least, not yet.",
+      "tr": "Yenilgide utanılacak bir şey yok... en azından henüz."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerDefeatInMatch2",
+      "topic": "Navali Announces Player Defeat In Match 2",
+      "en": "Defeat is inevitable, as is the rematch.",
+      "tr": "Yenilgi kaçınılmaz, rövanş da öyle."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerDefeatInMatch3",
+      "topic": "Navali Announces Player Defeat In Match 3",
+      "en": "The Trial is not over. Not yet.",
+      "tr": "Trial bitmedi. Henüz değil."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerDefeatInMatch4",
+      "topic": "Navali Announces Player Defeat In Match 4",
+      "en": "You will have another chance in this Trial.",
+      "tr": "Bu Trial'da bir şansın daha olacak."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryMatch1",
+      "topic": "Navali Announces Player Victory Match 1",
+      "en": "The outsider claims another victory!",
+      "tr": "Yabancı bir zafer daha kazandı!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryMatch2",
+      "topic": "Navali Announces Player Victory Match 2",
+      "en": "Our mortal challenger wins!",
+      "tr": "Fani rakibimiz kazandı!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryMatch3",
+      "topic": "Navali Announces Player Victory Match 3",
+      "en": "The reigning Champion emerges triumphant once more!",
+      "tr": "Hükümdar Şampiyon bir kez daha galip çıkıyor!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryMatch4",
+      "topic": "Navali Announces Player Victory Match 4",
+      "en": "The Trial continues, and the outsider moves forward!",
+      "tr": "Trial sürüyor ve yabancı ilerliyor!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournament1",
+      "topic": "Navali Announces Player Victory Tournament 1",
+      "en": "The tournament is over. The outsider... has won.",
+      "tr": "Turnuva bitti. Yabancı... kazandı."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournament2",
+      "topic": "Navali Announces Player Victory Tournament 2",
+      "en": "The tournament is over. The outsider has done well.",
+      "tr": "Turnuva bitti. Yabancı iyi iş çıkardı."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournament3",
+      "topic": "Navali Announces Player Victory Tournament 3",
+      "en": "The tournament is over.",
+      "tr": "Turnuva bitti."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournament4",
+      "topic": "Navali Announces Player Victory Tournament 4",
+      "en": "We have our new Champion... the outsider!",
+      "tr": "Yeni Şampiyonumuz var... yabancı!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournamentWitch",
+      "topic": "Navali Announces Player Victory Tournament Witch",
+      "en": "The Witch is our new Champion!",
+      "tr": "Witch yeni Şampiyonumuz!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournamentTemplar",
+      "topic": "Navali Announces Player Victory Tournament Templar",
+      "en": "The Templar... is our new Champion.",
+      "tr": "Templar... yeni Şampiyonumuz."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournamentMarauder",
+      "topic": "Navali Announces Player Victory Tournament Marauder",
+      "en": "Our proud son, the Marauder, is our new Champion.",
+      "tr": "Gururlu oğlumuz Marauder yeni Şampiyonumuz."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournamentDuelist",
+      "topic": "Navali Announces Player Victory Tournament Duelist",
+      "en": "The Duelist is our new Champion!",
+      "tr": "Duelist yeni Şampiyonumuz!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournamentRanger",
+      "topic": "Navali Announces Player Victory Tournament Ranger",
+      "en": "The Ranger has bested our warriors, and is now our new Champion!",
+      "tr": "Ranger savaşçılarımızı yendi ve artık yeni Şampiyonumuz!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournamentShadow",
+      "topic": "Navali Announces Player Victory Tournament Shadow",
+      "en": "The Shadow has proven his skills, and become our Champion!",
+      "tr": "Shadow becerilerini kanıtladı ve Şampiyonumuz oldu!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerVictoryTournamentScion",
+      "topic": "Navali Announces Player Victory Tournament Scion",
+      "en": "The Scion is our new Champion!",
+      "tr": "Scion yeni Şampiyonumuz!"
+    },
+    {
+      "id": "NavaliAnnouncesPlayerRepeatTournamentVictoryMale1",
+      "topic": "Navali Announces Player Repeat Tournament Victory Male 1",
+      "en": "Our Champion has defended his title.",
+      "tr": "Şampiyonumuz unvanını savundu."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerRepeatTournamentVictoryFemale1",
+      "topic": "Navali Announces Player Repeat Tournament Victory Female 1",
+      "en": "Our Champion has defended her title.",
+      "tr": "Şampiyonumuz unvanını savundu."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerRepeatTournamentVictoryMale2",
+      "topic": "Navali Announces Player Repeat Tournament Victory Male 2",
+      "en": "The reigning Champion has defended his title.",
+      "tr": "Hükümdar Şampiyon unvanını savundu."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerRepeatTournamentVictoryFemale2",
+      "topic": "Navali Announces Player Repeat Tournament Victory Female 2",
+      "en": "The reigning Champion has defended her title.",
+      "tr": "Hükümdar Şampiyon unvanını savundu."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerTournamentLoss1",
+      "topic": "Navali Announces Player Tournament Loss 1",
+      "en": "A painful defeat. Time to rest and recover for the next tournament.",
+      "tr": "Acı bir yenilgi. Bir sonraki turnuva için dinlenme ve toparlanma zamanı."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerTournamentLoss2",
+      "topic": "Navali Announces Player Tournament Loss 2",
+      "en": "The war is over for the outsider.",
+      "tr": "Yabancı için savaş bitti."
+    },
+    {
+      "id": "NavaliAnnouncesPlayerTournamentLoss3",
+      "topic": "Navali Announces Player Tournament Loss 3",
+      "en": "The outsider has been eliminated from the tournament.",
+      "tr": "Yabancı turnuvadan elendi."
+    },
+    {
+      "id": "NavaliAnnouncesStepForwardForReward1",
+      "topic": "Navali Announces Step Forward For Reward 1",
+      "en": "You are worthy. Approach Hinekora and receive her blessing.",
+      "tr": "Layıksın. Hinekora'ya yaklaş ve onun nimetini al."
+    },
+    {
+      "id": "NavaliAnnouncesStepForwardForReward2",
+      "topic": "Navali Announces Step Forward For Reward 2",
+      "en": "You are worthy. Approach Hinekora and receive her blessing.",
+      "tr": "Layıksın. Hinekora'ya yaklaş ve onun nimetini al."
+    },
+    {
+      "id": "NavaliAnnouncesStepForwardForRewardHinekoraAsleep1",
+      "topic": "Navali Announces Step Forward For Reward Hinekora Asleep 1",
+      "en": "You are worthy. Approach.",
+      "tr": "Layıksın. Yaklaş."
+    },
+    {
+      "id": "NavaliAnnouncesStepForwardForRewardHinekoraAsleep2",
+      "topic": "Navali Announces Step Forward For Reward Hinekora Asleep 2",
+      "en": "Choose your reward. Though Hinekora sleeps, she foresaw this, and prepared rewards for you long ago.",
+      "tr": "Ödülünü seç. Hinekora uyuyor olsa da bunu önceden gördü ve çok önce senin için ödüller hazırladı."
+    },
+    {
+      "id": "NavaliAnnouncesStepForwardForRewardHinekoraAwake1",
+      "topic": "Navali Announces Step Forward For Reward Hinekora Awake 1",
+      "en": "Hinekora smiles upon you. Choose your reward.",
+      "tr": "Hinekora sana gülümsüyor. Ödülünü seç."
+    },
+    {
+      "id": "NavaliBackroomSilverCoin1",
+      "topic": "Navali Backroom Silver Coin 1",
+      "en": "By the grace of a silver coin, you will know when the time is right to return.",
+      "tr": "Gümüş bir paranın lütfuyla dönme zamanının geldiğini bileceksin."
+    },
+    {
+      "id": "NavaliBackroomSilverCoin2",
+      "topic": "Navali Backroom Silver Coin 2",
+      "en": "Return with a silver coin, and we shall continue our clashes.",
+      "tr": "Gümüş bir parayla dön, çatışmalarımıza devam edelim."
+    },
+    {
+      "id": "NavaliBackroomSilverCoin3",
+      "topic": "Navali Backroom Silver Coin 3",
+      "en": "Should you wish to continue, you will need to return with silver coins.",
+      "tr": "Devam etmek istersen gümüş paralarla dönmen gerekecek."
+    },
+    {
+      "id": "NavaliBackroomSilverCoinPlayerLost1",
+      "topic": "Navali Backroom Silver Coin Player Lost 1",
+      "en": "Though you did not win, you carried yourself well. If you wish to fight in another Trial, return with a silver coin.",
+      "tr": "Kazanamamış olsan da kendini iyi taşıdın. Başka bir Trial'da dövüşmek istersen gümüş bir parayla dön."
+    },
+    {
+      "id": "NavaliBackroomSilverCoinPlayerWon1",
+      "topic": "Navali Backroom Silver Coin Player Won 1",
+      "en": "You have earned your place here, Champion. If you wish to fight in another Trial, return with a silver coin.",
+      "tr": "Buradaki yerini kazandın, Şampiyon. Başka bir Trial'da dövüşmek istersen gümüş bir parayla dön."
+    },
+    {
+      "id": "NavaliBackroomSilverCoinPlayerWon2",
+      "topic": "Navali Backroom Silver Coin Player Won 2",
+      "en": "The tribes are itching for a rematch. Return soon with a silver coin.",
+      "tr": "Kabileler rövanş için sabırsızlanıyor. Yakında gümüş bir parayla dön."
+    },
+    {
+      "id": "NavaliBackroomSilverCoinPlayerLost2",
+      "topic": "Navali Backroom Silver Coin Player Lost 2",
+      "en": "Return with a silver coin, and we shall start another Trial.",
+      "tr": "Gümüş bir parayla dön, başka bir Trial başlatalım."
+    },
+    {
+      "id": "NavaliGossipKaom",
+      "topic": "Navali Gossip Kaom",
+      "en": "When you slew Kaom and freed him from his unending nightmare, you sent his purified soul to join us here in the Halls of the Dead. Some challenged his place here because he slaughtered his own men in life, but such is the right of a Chieftain. His might, and his victories, speak for themselves. Thus, he has earned a place here in competition with the greatest of our warriors.",
+      "tr": "Kaom'u öldürüp onu bitmeyen kâbusundan kurtardığında, arınmış ruhunu burada, Halls of the Dead'de bize katılmaya gönderdin. Bazıları, hayattayken kendi adamlarını katlettiği için buradaki yerine itiraz etti ama bu bir Şef'in hakkı. Gücü ve zaferleri kendi adına konuşuyor. Bu yüzden en büyük savaşçılarımızla yarışmada burada bir yer kazandı."
+    },
+    {
+      "id": "NavaliGossipUtula",
+      "topic": "Navali Gossip Utula",
+      "en": "When you slew Utula's body, you separated his spirit from his altered flesh. This freed him to join us as a purified soul in these Halls of the Dead. We are very grateful to you for this, as he is a true hero in our eyes. He brought Karui vengeance against the Templars, and helmed a rebellion that freed our people held in bondage in Oriath. He has earned a place here in competition with the greatest of our warriors.",
+      "tr": "Utula'nın bedenini öldürdüğünde ruhunu değişmiş etinden ayırdın. Bu onu, arınmış bir ruh olarak Halls of the Dead'de bize katılması için özgür bıraktı. Bunun için sana çok minnettarız, çünkü o gözümüzde gerçek bir kahraman. Templar'lara karşı Karui intikamını getirdi ve Oriath'ta esaret altındaki halkımızı kurtaran isyana önderlik etti. En büyük savaşçılarımızla yarışmada burada bir yer kazandı."
+    },
+    {
+      "id": "NavaliGossipTheBeastsDeath",
+      "topic": "Navali Gossip The Beasts Death",
+      "en": "When you slew the Beast, you ended the Slumber of the Gods. Hinekora is finally awake, and the Halls of the Dead clamour with the joyous songs of our people. You cannot possibly understand the import of this change. The greater sum of our people, countless generations of Karui warriors, have never known their goddess. I myself have only ever spoken to her in her dreams. To hear her voice is to know that every sacrifice I made for my people was justified. This is the gift that you have given us... that you have given me.",
+      "tr": "Canavar'ı öldürdüğünde Tanrıların Uykusu'na son verdin. Hinekora sonunda uyandı ve Halls of the Dead halkımızın coşkulu şarkılarıyla çınlıyor. Bu değişimin önemini anlaman imkânsız. Halkımızın büyük çoğunluğu, sayısız nesil Karui savaşçısı, tanrıçasını hiç tanımadı. Ben ona yalnızca rüyalarında konuştum. Sesini duymak, halkım için yaptığım her fedakârlığın haklı olduğunu bilmek demek. Bize verdiğin armağan bu... bana verdiğin armağan."
+    },
+    {
+      "id": "NavaliGossipTukohamasDeath",
+      "topic": "Navali Gossip Tukohamas Death",
+      "en": "How is it that a mortal defeated our Father of War in his domain? No, it was not solely you. Your alliance with the Thief of Virtue is a ghastly one. However, your prowess in combat cannot be denied. You have earned our respect, not our ire, for this victory. Such is our Way.",
+      "tr": "Bir fani Savaş Babamız'ı kendi diyarında nasıl yenebildi? Hayır, yalnızca sen değildin. Erdemin Hırsızı'yla ittifakın korkunç. Ancak dövüşteki gücün inkâr edilemez. Bu zaferle öfkemizi değil, saygımızı kazandın. Yolumuz böyle."
+    },
+    {
+      "id": "NavaliGossipKitavaAlive",
+      "topic": "Navali Gossip Kitava Alive",
+      "en": "We do not despise Kitava. He is a blind child, cursed with endless hunger, and he knows no better. Hinekora foresaw his fall, and we have already mourned his passing.",
+      "tr": "Kitava'dan nefret etmiyoruz. O, sonsuz açlıkla lanetlenmiş kör bir çocuk ve daha iyisini bilmiyor. Hinekora onun düşüşünü önceden gördü ve biz onun ölümüne çoktan yas tuttuk."
+    },
+    {
+      "id": "NavaliGossipKitavaDead",
+      "topic": "Navali Gossip Kitava Dead",
+      "en": "We did not despise Kitava. He was a blind child, cursed with endless hunger, and he knew no better. Hinekora foresaw his fall, and we mourned his passing long ago. Hinekora made no move to prevent these events, for they had to happen so that the future could be guided down a certain path. As she spoke while in a painful trance, for Wraeclast to survive, Kitava's grin must be bared to the bone...",
+      "tr": "Kitava'dan nefret etmedik. O, sonsuz açlıkla lanetlenmiş kör bir çocuktu ve daha iyisini bilmiyordu. Hinekora onun düşüşünü önceden gördü ve biz onun ölümüne çok önce yas tuttuk. Hinekora bu olayları engellemek için hiçbir şey yapmadı, çünkü gelecek belirli bir yola yönlendirilebilsin diye olmaları gerekiyordu. Acılı bir trans içinde söylediği gibi, Wraeclast'in hayatta kalması için Kitava'nın sırıtışı kemiğine kadar ortaya çıkmalıydı..."
+    },
+    {
+      "id": "NavaliGossipHinekoraAsleep",
+      "topic": "Navali Gossip Hinekora Asleep",
+      "en": "The Mother of Death has slept for thousands of years, but her domain remains. It is all that stands between us and oblivion. Before she embraced us, those that died simply ceased to be. Now, the souls of the Karui people continue on, lending their wisdom and strength to those that follow.",
+      "tr": "Ölüm Anası binlerce yıldır uyuyor ama diyarı ayakta. Bizimle yok oluş arasında duran tek şey o. Bizi kucaklamadan önce ölenler basitçe var olmaktan çıkardı. Şimdi Karui halkının ruhları devam ediyor, bilgeliklerini ve güçlerini ardıllarına veriyor."
+    },
+    {
+      "id": "NavaliGossipHinekoraAwake",
+      "topic": "Navali Gossip Hinekora Awake",
+      "en": "The Mother of Death is all that stands between us and oblivion. Before she embraced us, those that died simply ceased to be. Now, the souls of the Karui people continue on, lending their wisdom and strength to those that follow. When you slew the Beast and allowed her to awaken, you did the Karui people a great service. We will weave you into the sung tales of our heroes.",
+      "tr": "Ölüm Anası bizimle yok oluş arasında duran tek şey. Bizi kucaklamadan önce ölenler basitçe var olmaktan çıkardı. Şimdi Karui halkının ruhları devam ediyor, bilgeliklerini ve güçlerini ardıllarına veriyor. Canavar'ı öldürüp onun uyanmasına izin verdiğinde Karui halkına büyük bir hizmette bulundun. Seni kahramanlarımızın söylenen hikâyelerine dokuyacağız."
+    },
+    {
+      "id": "NavaliGossipTheFuturePast",
+      "topic": "Navali Gossip The Future Past",
+      "en": "Hinekora does not see the future. That is the domain of Chaos. The Mother of Death is gifted with the ability to see into the past, not very clearly, but far deeper into the murk than mortals can comprehend. Before Wraeclast, before the Lake, before the primordial molten world, before the stars themselves, Time circled upon itself into infinity. She sees not what you <i>{will} do, only what you <i>{did}, and what you shall do again... probably.",
+      "tr": "Hinekora geleceği görmez. O Chaos'un alanıdır. Ölüm Anası geçmişi görme yeteneğiyle armağanlanmıştır; pek net değil, ama fanilerin anlayabileceğinden çok daha derin bir bulanıklığa kadar. Wraeclast'ten önce, Göl'den önce, ilkel erimiş dünyadan önce, yıldızların kendisinden önce, Zaman sonsuzluğa kadar kendi üzerine dönüyordu. O <i>{yapacağını} değil, <i>{yaptığını} ve tekrar yapacağını görür... muhtemelen."
+    },
+    {
+      "id": "NavaliGossipTheBeast",
+      "topic": "Navali Gossip The Beast",
+      "en": "Thousands of years ago, Hinekora foresaw the coming time of emptiness, the Slumber of the Gods, and built her domain to function while she lay dreaming. Had she not done this, any Karui who died during that emptiness would have been lost forever. Her foresight guarded our people for generations.",
+      "tr": "Binlerce yıl önce Hinekora gelecek boşluk zamanını, Tanrıların Uykusu'nu önceden gördü ve kendisi rüya görerek yatarken işlesin diye diyarını kurdu. Bunu yapmamış olsaydı, o boşluk sırasında ölen her Karui sonsuza dek kaybolacaktı. Öngörüsü halkımızı nesiller boyu korudu."
+    },
+    {
+      "id": "NavaliGossipHatungo",
+      "topic": "Navali Gossip Hatungo",
+      "en": "Long ago, my people called me a <i>{hatungo}, yes. Now I am an interpreter of death, and a faithful servant of prophecy.",
+      "tr": "Çok önce halkım bana <i>{hatungo} derdi, evet. Şimdi ben bir ölüm yorumcusu ve kehanetin sadık bir hizmetkârıyım."
+    },
+    {
+      "id": "NavaliGossipTheTrials",
+      "topic": "Navali Gossip The Trials",
+      "en": "The souls of our people were on the verge of madness from isolation and ennui until the Trials were devised. Before the Slumber of the Gods, Hinekora devised this mock warfare to engage us, and she succeeded. The Halls of the Dead have never been so full of life... so to speak. We know the games will eventually lose their amusement, but eternity is not forever. We need only entertain ourselves until Time ends.",
+      "tr": "Halkımızın ruhları, Trials icat edilene dek yalnızlıktan ve bıkkınlıktan delirmenin eşiğindeydi. Tanrıların Uykusu'ndan önce Hinekora bizi meşgul etmek için bu sahte savaşı tasarladı ve başardı. Halls of the Dead hiç bu kadar canlı olmamıştı... deyim yerindeyse. Oyunların eninde sonunda eğlencesinin biteceğini biliyoruz ama sonsuzluk sonsuza dek değil. Zaman bitene dek kendimizi oyalamamız yeter."
+    },
+    {
+      "id": "NavaliGossipTheEndOfTime",
+      "topic": "Navali Gossip The End Of Time",
+      "en": "One day, Time will end. Then, Time will begin again. All the pains of a long and weary existence will fall away from us, and we shall see the world with innocent eyes once more. You do not remember our previous meetings... but I do, by the grace of Hinekora's sight. She bears the burden of knowledge so that you may live unencumbered by the inevitable despairs of age and wisdom.",
+      "tr": "Bir gün Zaman bitecek. Sonra Zaman yeniden başlayacak. Uzun ve yorucu bir varoluşun bütün acıları üzerimizden dökülecek ve dünyaya bir kez daha masum gözlerle bakacağız. Önceki görüşmelerimizi hatırlamıyorsun... ama ben hatırlıyorum, Hinekora'nın görüşü sayesinde. Bilginin yükünü o taşıyor ki sen yaşın ve bilgeliğin kaçınılmaz umutsuzluklarından yük almadan yaşayabilesin."
+    },
+    {
+      "id": "NavaliGossipChaos",
+      "topic": "Navali Gossip Chaos",
+      "en": "Fear that which remains awake when even the gods slumber. Chaos sees what Hinekora cannot, the myriad span of all that has yet to happen. Chaos takes selfish amusement in unlikelihoods and surprising events. Hinekora serves Order, ensuring that what must happen, happens. Two Impulses, as unlike each other as any twins could ever be, locked in eternal conflict by their very nature...",
+      "tr": "Tanrılar bile uyurken uyanık kalandan kork. Chaos, Hinekora'nın göremediğini görür; henüz olmamış her şeyin sayısız genişliğini. Chaos ihtimalsizliklerden ve şaşırtıcı olaylardan bencilce keyif alır. Hinekora Order'a hizmet eder, olması gerekenin olmasını sağlar. İkiz kadar birbirine benzemeyen iki Impulse, doğaları gereği ebedi çatışmaya kilitlenmiş..."
+    },
+    {
+      "id": "NavaliGossipOrder",
+      "topic": "Navali Gossip Order",
+      "en": "The Mother of Death has pledged herself to a higher Impulse. She seeks to perpetuate Order, by ensuring her foreseen prophecies come to pass. There are only twelve futures in which Wraeclast survives the coming darkness. All twelve involve the arrival of someone like yourself to this place. She foretold it, and you have found your way to us. That is a good sign that we are on one of the right paths... for now.",
+      "tr": "Ölüm Anası kendini daha yüksek bir Impulse'a adadı. Önceden gördüğü kehanetlerin gerçekleşmesini sağlayarak Order'ı sürdürmeye çalışıyor. Wraeclast'in gelen karanlıktan sağ çıktığı yalnızca on iki gelecek var. On ikisinde de senin gibi birinin buraya gelişi var. Onu önceden söyledi ve sen bize yolunu buldun. Bu, doğru yollardan birinde olduğumuzun iyi bir işareti... şimdilik."
+    },
+    {
+      "id": "NavaliGossipHyrrisSoul",
+      "topic": "Navali Gossip Hyrris Soul",
+      "en": "You have <i>{seen} Queen Hyrri? You did battle with her? Then her soul lives on! When she did not arrive in the Halls of the Dead at the end of her life, we thought she might have chosen to wander. When we realised she was beyond even Hinekora's sight, we feared the worst. Now, we know where she is. This... Domain of Timeless Conflict... we Karui will find a way to invade it and rescue her. Then, we will lay waste to the entity that controls it, for daring to disrespect our people so grievously!",
+      "tr": "Kraliçe Hyrri'yi <i>{gördün} mü? Onunla savaştın mı? Demek ruhu yaşıyor! Ömrünün sonunda Halls of the Dead'e gelmeyince dolaşmayı seçmiş olabileceğini düşündük. Hinekora'nın görüşünün bile ötesinde olduğunu fark ettiğimizde en kötüsünden korktuk. Şimdi nerede olduğunu biliyoruz. Bu... Domain of Timeless Conflict... biz Karui bunu işgal edip onu kurtarmanın bir yolunu bulacağız. Sonra halkımıza bu kadar ağır saygısızlık etmeye cüret ettiği için onu yöneten varlığı yerle bir edeceğiz!"
+    },
+    {
+      "id": "NavaliPrepareYourselves",
+      "topic": "Navali Prepare Yourselves",
+      "en": "Prepare yourselves!",
+      "tr": "Hazırlanın!"
+    },
+    {
+      "id": "NavaliReadyYourWeapons",
+      "topic": "Navali Ready Your Weapons",
+      "en": "Ready your weapons!",
+      "tr": "Silahlarınızı hazırlayın!"
+    },
+    {
+      "id": "AzmeriWardenTest",
+      "topic": "Azmeri Warden Test",
+      "en": "[DNT]",
+      "tr": ""
+    },
+    {
+      "id": "AzmeriShamanTest",
+      "topic": "Azmeri Shaman Test",
+      "en": "[DNT]",
+      "tr": ""
+    },
+    {
+      "id": "AzmeriPrimalistTest",
+      "topic": "Azmeri Primalist Test",
+      "en": "[DNT]",
+      "tr": ""
+    }
+  ]
+}

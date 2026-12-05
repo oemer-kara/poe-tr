@@ -1,0 +1,786 @@
+{
+  "npc": "Ikiaho",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralIkiahoMoonsGraceRandom",
+      "topic": "Ancestral Ikiaho Moons Grace Random",
+      "en": "Moon's grace!",
+      "tr": "Ay'ın lütfu!"
+    },
+    {
+      "id": "AncestralIkiahoMoonsGrace2",
+      "topic": "Ancestral Ikiaho Moons Grace 2",
+      "en": "Moon's grace!",
+      "tr": "Ay'ın lütfu!"
+    },
+    {
+      "id": "AncestralIkiahoMoonsGrace3",
+      "topic": "Ancestral Ikiaho Moons Grace 3",
+      "en": "Moon's grace!",
+      "tr": "Ay'ın lütfu!"
+    },
+    {
+      "id": "AncestralIkiahoSilverCometRandom",
+      "topic": "Ancestral Ikiaho Silver Comet Random",
+      "en": "Silver comet!",
+      "tr": "Gümüş kuyruklu yıldız!"
+    },
+    {
+      "id": "AncestralIkiahoSilverComet2",
+      "topic": "Ancestral Ikiaho Silver Comet 2",
+      "en": "Silver comet!",
+      "tr": "Gümüş kuyruklu yıldız!"
+    },
+    {
+      "id": "AncestralIkiahoSilverComet3",
+      "topic": "Ancestral Ikiaho Silver Comet 3",
+      "en": "Silver comet!",
+      "tr": "Gümüş kuyruklu yıldız!"
+    },
+    {
+      "id": "AncestralIkiahoLunarGaleRandom",
+      "topic": "Ancestral Ikiaho Lunar Gale Random",
+      "en": "Lunar gale!",
+      "tr": "Ay fırtınası!"
+    },
+    {
+      "id": "AncestralIkiahoLunarGale2",
+      "topic": "Ancestral Ikiaho Lunar Gale 2",
+      "en": "Lunar gale!",
+      "tr": "Ay fırtınası!"
+    },
+    {
+      "id": "AncestralIkiahoLunarGale3",
+      "topic": "Ancestral Ikiaho Lunar Gale 3",
+      "en": "Lunar gale!",
+      "tr": "Ay fırtınası!"
+    },
+    {
+      "id": "IkiahoLikesPlayerIsChampion",
+      "topic": "Ikiaho Likes Player Is Champion",
+      "en": "The makanga will win again. I am sure of it.",
+      "tr": "Makanga yine kazanacak. Eminim."
+    },
+    {
+      "id": "IkiahoNeutralPlayerIsChampion",
+      "topic": "Ikiaho Neutral Player Is Champion",
+      "en": "Makanga or not, this one's up in the air.",
+      "tr": "Makanga olsun olmasın, bu iş belirsiz."
+    },
+    {
+      "id": "IkiahoDislikesPlayerIsChampion",
+      "topic": "Ikiaho Dislikes Player Is Champion",
+      "en": "Will someone please take down this makanga already?",
+      "tr": "Biri şu makanga'yı artık indirsin!"
+    },
+    {
+      "id": "IkiahoLikesPlayerLostLast",
+      "topic": "Ikiaho Likes Player Lost Last",
+      "en": "Win this time, outsider.",
+      "tr": "Bu sefer kazan, yabancı."
+    },
+    {
+      "id": "IkiahoNeutralPlayerLostLast",
+      "topic": "Ikiaho Neutral Player Lost Last",
+      "en": "The outsider might be able to take this one.",
+      "tr": "Yabancı bunu alabilir belki."
+    },
+    {
+      "id": "IkiahoDislikesPlayerLostLast",
+      "topic": "Ikiaho Dislikes Player Lost Last",
+      "en": "There's no way the outsider wins this battle.",
+      "tr": "Yabancının bu savaşı kazanması imkânsız."
+    },
+    {
+      "id": "IkiahoLikesPlayerNoRecord",
+      "topic": "Ikiaho Likes Player No Record",
+      "en": "I will be watching your fighting style carefully, outsider.",
+      "tr": "Dövüş tarzını dikkatle izleyeceğim, yabancı."
+    },
+    {
+      "id": "IkiahoNeutralPlayerNoRecord",
+      "topic": "Ikiaho Neutral Player No Record",
+      "en": "If nothing else, this will be new.",
+      "tr": "Başka bir şey olmasa da bu yeni olacak."
+    },
+    {
+      "id": "IkiahoDislikesPlayerNoRecord",
+      "topic": "Ikiaho Dislikes Player No Record",
+      "en": "I'm not convinced letting an outsider participate is a good idea.",
+      "tr": "Bir yabancının katılmasına izin vermenin iyi bir fikir olduğuna ikna olmadım."
+    },
+    {
+      "id": "IkiahoCommentsOnAkoya",
+      "topic": "Ikiaho Comments On Akoya",
+      "en": "Surely the followers of the God of War can handle a simple battle.",
+      "tr": "Savaş Tanrısı'nın takipçileri basit bir savaşın üstesinden gelebilir elbette."
+    },
+    {
+      "id": "IkiahoCommentsOnKahuturoa",
+      "topic": "Ikiaho Comments On Kahuturoa",
+      "en": "The Night is all-encompassing. It cannot be defeated.",
+      "tr": "Gece her şeyi kuşatır. Yenilemez."
+    },
+    {
+      "id": "IkiahoCommentsOnKaom",
+      "topic": "Ikiaho Comments On Kaom",
+      "en": "Look at all those warriors following Kaom! Have they not heard what happens to his men?",
+      "tr": "Kaom'u izleyen şu savaşçılara bak! Adamlarının başına gelenleri duymadılar mı?"
+    },
+    {
+      "id": "IkiahoCommentsOnKiloava",
+      "topic": "Ikiaho Comments On Kiloava",
+      "en": "Bluster like thunder, strike like lightning, Kiloava.",
+      "tr": "Gök gürültüsü gibi gürle, yıldırım gibi vur, Kiloava."
+    },
+    {
+      "id": "IkiahoCommentsOnMaata",
+      "topic": "Ikiaho Comments On Maata",
+      "en": "Maata's probably got this one. Uses his head.",
+      "tr": "Bunu muhtemelen Maata alır. Kafasını kullanıyor."
+    },
+    {
+      "id": "IkiahoCommentsOnRakiata",
+      "topic": "Ikiaho Comments On Rakiata",
+      "en": "The sea is most beautiful when it reflects the Moon!",
+      "tr": "Deniz en güzel hâlini Ay'ı yansıttığında alır!"
+    },
+    {
+      "id": "IkiahoCommentsOnTawhanuku",
+      "topic": "Ikiaho Comments On Tawhanuku",
+      "en": "Tawhanuku! Bring death to the field!",
+      "tr": "Tawhanuku! Meydana ölümü getir!"
+    },
+    {
+      "id": "IkiahoCommentsOnUtula",
+      "topic": "Ikiaho Comments On Utula",
+      "en": "It's amazing the Kitavans can move at all with such gorged bellies.",
+      "tr": "Kitavalıların böyle tıka basa dolu karınlarla hareket edebilmesi şaşırtıcı."
+    },
+    {
+      "id": "IkiahoCommentsOnAhuana",
+      "topic": "Ikiaho Comments On Ahuana",
+      "en": "How does such a heavy ego stay hanging in the sky? Ramako should fall, so that the Moon may rise instead.",
+      "tr": "Bu kadar ağır bir ego gökte nasıl asılı kalıyor? Ramako düşmeli ki Ay yerine yükselsin."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerWonLast1",
+      "topic": "Ikiaho Fight Begins Player Won Last 1",
+      "en": "You reached your apex in our last fight. Now, you will fall.",
+      "tr": "Son dövüşümüzde zirveni gördün. Şimdi düşeceksin."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerWonLast2",
+      "topic": "Ikiaho Fight Begins Player Won Last 2",
+      "en": "You reached your apex in our last fight. Now, you will fall.",
+      "tr": "Son dövüşümüzde zirveni gördün. Şimdi düşeceksin."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLostLast1",
+      "topic": "Ikiaho Fight Begins Player Lost Last 1",
+      "en": "Let us see what you have learned since our last conflict.",
+      "tr": "Son çatışmamızdan beri neler öğrendiğini görelim."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLostLast2",
+      "topic": "Ikiaho Fight Begins Player Lost Last 2",
+      "en": "Let us see what you have learned since our last conflict.",
+      "tr": "Son çatışmamızdan beri neler öğrendiğini görelim."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerMoreSoldiers1",
+      "topic": "Ikiaho Fight Begins Player More Soldiers 1",
+      "en": "You may have more warriors than us, but the Moon has always shined alone.",
+      "tr": "Bizden çok savaşçın olabilir ama Ay hep yalnız parlamıştır."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerMoreSoldiers2",
+      "topic": "Ikiaho Fight Begins Player More Soldiers 2",
+      "en": "You may have more warriors than us, but the Moon has always shined alone.",
+      "tr": "Bizden çok savaşçın olabilir ama Ay hep yalnız parlamıştır."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLessSoldiers1",
+      "topic": "Ikiaho Fight Begins Player Less Soldiers 1",
+      "en": "You think you can defeat us while outnumbered? Intriguing.",
+      "tr": "Sayıca azken bizi yenebileceğini mi sanıyorsun? İlginç."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLessSoldiers2",
+      "topic": "Ikiaho Fight Begins Player Less Soldiers 2",
+      "en": "You think you can defeat us while outnumbered? Intriguing.",
+      "tr": "Sayıca azken bizi yenebileceğini mi sanıyorsun? İlginç."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerMoreItems1",
+      "topic": "Ikiaho Fight Begins Player More Items 1",
+      "en": "A well-equipped enemy is more satisfying to defeat.",
+      "tr": "İyi donatılmış bir düşmanı yenmek daha tatmin edici."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerMoreItems2",
+      "topic": "Ikiaho Fight Begins Player More Items 2",
+      "en": "A well-equipped enemy is more satisfying to defeat.",
+      "tr": "İyi donatılmış bir düşmanı yenmek daha tatmin edici."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLessItems1",
+      "topic": "Ikiaho Fight Begins Player Less Items 1",
+      "en": "Curious choice of equipment...",
+      "tr": "Tuhaf bir ekipman seçimi..."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLessItems2",
+      "topic": "Ikiaho Fight Begins Player Less Items 2",
+      "en": "Curious choice of equipment...",
+      "tr": "Tuhaf bir ekipman seçimi..."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerMoreFieldItems1",
+      "topic": "Ikiaho Fight Begins Player More Field Items 1",
+      "en": "I appreciate your battlefield strategy. That will make this interesting.",
+      "tr": "Savaş alanı stratejini takdir ediyorum. Bu işi ilginç kılacak."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerMoreFieldItems2",
+      "topic": "Ikiaho Fight Begins Player More Field Items 2",
+      "en": "I appreciate your battlefield strategy. That will make this interesting.",
+      "tr": "Savaş alanı stratejini takdir ediyorum. Bu işi ilginç kılacak."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLessFieldItems1",
+      "topic": "Ikiaho Fight Begins Player Less Field Items 1",
+      "en": "Battles are often won or lost based on the field itself. We seem to have put more thought into our strategy...",
+      "tr": "Savaşlar çoğu zaman savaş alanının kendisine göre kazanılır ya da kaybedilir. Biz stratejimize daha çok kafa yormuş gibiyiz..."
+    },
+    {
+      "id": "IkiahoFightBeginsPlayerLessFieldItems2",
+      "topic": "Ikiaho Fight Begins Player Less Field Items 2",
+      "en": "Battles are often won or lost based on the field itself. We seem to have put more thought into our strategy...",
+      "tr": "Savaşlar çoğu zaman savaş alanının kendisine göre kazanılır ya da kaybedilir. Biz stratejimize daha çok kafa yormuş gibiyiz..."
+    },
+    {
+      "id": "IkiahoWarcry1",
+      "topic": "Ikiaho Warcry 1",
+      "en": "For Arohongui!",
+      "tr": "Arohongui için!"
+    },
+    {
+      "id": "IkiahoWarcry2",
+      "topic": "Ikiaho Warcry 2",
+      "en": "For Arohongui!",
+      "tr": "Arohongui için!"
+    },
+    {
+      "id": "IkiahoWarcry3",
+      "topic": "Ikiaho Warcry 3",
+      "en": "By moonlight!",
+      "tr": "Ay ışığında!"
+    },
+    {
+      "id": "IkiahoWarcry4",
+      "topic": "Ikiaho Warcry 4",
+      "en": "By moonlight!",
+      "tr": "Ay ışığında!"
+    },
+    {
+      "id": "IkiahoWarcry5",
+      "topic": "Ikiaho Warcry 5",
+      "en": "We fight!",
+      "tr": "Dövüşüyoruz!"
+    },
+    {
+      "id": "IkiahoWarcry6",
+      "topic": "Ikiaho Warcry 6",
+      "en": "We fight!",
+      "tr": "Dövüşüyoruz!"
+    },
+    {
+      "id": "IkiahoTeamTotemDestroyed1",
+      "topic": "Ikiaho Team Totem Destroyed 1",
+      "en": "Ugh!",
+      "tr": "Ugh!"
+    },
+    {
+      "id": "IkiahoTeamTotemDestroyed2",
+      "topic": "Ikiaho Team Totem Destroyed 2",
+      "en": "Ugh!",
+      "tr": "Ugh!"
+    },
+    {
+      "id": "IkiahoTeamTotemDestroyed3",
+      "topic": "Ikiaho Team Totem Destroyed 3",
+      "en": "They got one!",
+      "tr": "Birini aldılar!"
+    },
+    {
+      "id": "IkiahoTeamTotemDestroyed4",
+      "topic": "Ikiaho Team Totem Destroyed 4",
+      "en": "They got one!",
+      "tr": "Birini aldılar!"
+    },
+    {
+      "id": "IkiahoTeamTotemDestroyed5",
+      "topic": "Ikiaho Team Totem Destroyed 5",
+      "en": "We'll have to fight harder!",
+      "tr": "Daha sert dövüşmeliyiz!"
+    },
+    {
+      "id": "IkiahoTeamTotemDestroyed6",
+      "topic": "Ikiaho Team Totem Destroyed 6",
+      "en": "We'll have to fight harder!",
+      "tr": "Daha sert dövüşmeliyiz!"
+    },
+    {
+      "id": "IkiahoTotemDestroyed1",
+      "topic": "Ikiaho Totem Destroyed 1",
+      "en": "Ah! I'm out!",
+      "tr": "Ah! Ben çıktım!"
+    },
+    {
+      "id": "IkiahoTotemDestroyed2",
+      "topic": "Ikiaho Totem Destroyed 2",
+      "en": "Ah! I'm out!",
+      "tr": "Ah! Ben çıktım!"
+    },
+    {
+      "id": "IkiahoTotemDestroyed3",
+      "topic": "Ikiaho Totem Destroyed 3",
+      "en": "They got me!",
+      "tr": "Beni yakaladılar!"
+    },
+    {
+      "id": "IkiahoTotemDestroyed4",
+      "topic": "Ikiaho Totem Destroyed 4",
+      "en": "They got me!",
+      "tr": "Beni yakaladılar!"
+    },
+    {
+      "id": "IkiahoTotemDestroyed5",
+      "topic": "Ikiaho Totem Destroyed 5",
+      "en": "Fight harder, my warriors!",
+      "tr": "Daha sert dövüşün, savaşçılarım!"
+    },
+    {
+      "id": "IkiahoTotemDestroyed6",
+      "topic": "Ikiaho Totem Destroyed 6",
+      "en": "Fight harder, my warriors!",
+      "tr": "Daha sert dövüşün, savaşçılarım!"
+    },
+    {
+      "id": "IkiahoYourTeamTotemDestroyed1",
+      "topic": "Ikiaho Your Team Totem Destroyed 1",
+      "en": "That's one for us!",
+      "tr": "Bu bir bizden!"
+    },
+    {
+      "id": "IkiahoYourTeamTotemDestroyed2",
+      "topic": "Ikiaho Your Team Totem Destroyed 2",
+      "en": "That's one for us!",
+      "tr": "Bu bir bizden!"
+    },
+    {
+      "id": "IkiahoYourTeamTotemDestroyed3",
+      "topic": "Ikiaho Your Team Totem Destroyed 3",
+      "en": "Now is the time!",
+      "tr": "Zamanı geldi!"
+    },
+    {
+      "id": "IkiahoYourTeamTotemDestroyed4",
+      "topic": "Ikiaho Your Team Totem Destroyed 4",
+      "en": "Now is the time!",
+      "tr": "Zamanı geldi!"
+    },
+    {
+      "id": "IkiahoYourTeamTotemDestroyed5",
+      "topic": "Ikiaho Your Team Totem Destroyed 5",
+      "en": "We have the advantage!",
+      "tr": "Avantaj bizde!"
+    },
+    {
+      "id": "IkiahoYourTeamTotemDestroyed6",
+      "topic": "Ikiaho Your Team Totem Destroyed 6",
+      "en": "We have the advantage!",
+      "tr": "Avantaj bizde!"
+    },
+    {
+      "id": "IkiahoYourTotemDestroyed1",
+      "topic": "Ikiaho Your Totem Destroyed 1",
+      "en": "Their leader is down!",
+      "tr": "Liderleri yere düştü!"
+    },
+    {
+      "id": "IkiahoYourTotemDestroyed2",
+      "topic": "Ikiaho Your Totem Destroyed 2",
+      "en": "Their leader is down!",
+      "tr": "Liderleri yere düştü!"
+    },
+    {
+      "id": "IkiahoYourTotemDestroyed3",
+      "topic": "Ikiaho Your Totem Destroyed 3",
+      "en": "They are vulnerable!",
+      "tr": "Savunmasızlar!"
+    },
+    {
+      "id": "IkiahoYourTotemDestroyed4",
+      "topic": "Ikiaho Your Totem Destroyed 4",
+      "en": "They are vulnerable!",
+      "tr": "Savunmasızlar!"
+    },
+    {
+      "id": "IkiahoYourTotemDestroyed5",
+      "topic": "Ikiaho Your Totem Destroyed 5",
+      "en": "Get the rest!",
+      "tr": "Gerisini alın!"
+    },
+    {
+      "id": "IkiahoYourTotemDestroyed6",
+      "topic": "Ikiaho Your Totem Destroyed 6",
+      "en": "Get the rest!",
+      "tr": "Gerisini alın!"
+    },
+    {
+      "id": "IkiahoCommentDefeatedYou1",
+      "topic": "Ikiaho Comment Defeated You 1",
+      "en": "Victory is ours!",
+      "tr": "Zafer bizim!"
+    },
+    {
+      "id": "IkiahoCommentDefeatedYou2",
+      "topic": "Ikiaho Comment Defeated You 2",
+      "en": "Victory is ours!",
+      "tr": "Zafer bizim!"
+    },
+    {
+      "id": "IkiahoCommentWhenDefeated1",
+      "topic": "Ikiaho Comment When Defeated 1",
+      "en": "I thought we had that one...",
+      "tr": "Bunu aldığımızı sanıyordum..."
+    },
+    {
+      "id": "IkiahoCommentWhenDefeated2",
+      "topic": "Ikiaho Comment When Defeated 2",
+      "en": "I thought we had that one...",
+      "tr": "Bunu aldığımızı sanıyordum..."
+    },
+    {
+      "id": "IkiahoCommentsFromStandsOnMatch1",
+      "topic": "Ikiaho Comments From Stands On Match 1",
+      "en": "That was an interesting match.",
+      "tr": "İlginç bir maçtı."
+    },
+    {
+      "id": "IkiahoCommentsFromStandsOnMatch2",
+      "topic": "Ikiaho Comments From Stands On Match 2",
+      "en": "That was an interesting match.",
+      "tr": "İlginç bir maçtı."
+    },
+    {
+      "id": "IkiahoCommentPurchaseItem1",
+      "topic": "Ikiaho Comment Purchase Item 1",
+      "en": "That was made with care.",
+      "tr": "Bu özenle yapıldı."
+    },
+    {
+      "id": "IkiahoCommentPurchaseItem2",
+      "topic": "Ikiaho Comment Purchase Item 2",
+      "en": "That was made with care.",
+      "tr": "Bu özenle yapıldı."
+    },
+    {
+      "id": "IkiahoCommentPurchaseItem3",
+      "topic": "Ikiaho Comment Purchase Item 3",
+      "en": "Employ it wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "IkiahoCommentPurchaseItem4",
+      "topic": "Ikiaho Comment Purchase Item 4",
+      "en": "Employ it wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "IkiahoCommentPurchaseFieldItem1",
+      "topic": "Ikiaho Comment Purchase Field Item 1",
+      "en": "That will help you win, if used well.",
+      "tr": "İyi kullanılırsa kazanmana yardım eder."
+    },
+    {
+      "id": "IkiahoCommentPurchaseFieldItem2",
+      "topic": "Ikiaho Comment Purchase Field Item 2",
+      "en": "That will help you win, if used well.",
+      "tr": "İyi kullanılırsa kazanmana yardım eder."
+    },
+    {
+      "id": "IkiahoCommentPurchaseFieldItem3",
+      "topic": "Ikiaho Comment Purchase Field Item 3",
+      "en": "Deal.",
+      "tr": "Anlaştık."
+    },
+    {
+      "id": "IkiahoCommentPurchaseFieldItem4",
+      "topic": "Ikiaho Comment Purchase Field Item 4",
+      "en": "Deal.",
+      "tr": "Anlaştık."
+    },
+    {
+      "id": "IkiahoCommentInspectRecruits1",
+      "topic": "Ikiaho Comment Inspect Recruits 1",
+      "en": "This is what we have to offer.",
+      "tr": "Sunabileceğimiz bu."
+    },
+    {
+      "id": "IkiahoCommentInspectRecruits2",
+      "topic": "Ikiaho Comment Inspect Recruits 2",
+      "en": "This is what we have to offer.",
+      "tr": "Sunabileceğimiz bu."
+    },
+    {
+      "id": "IkiahoCommentInspectRecruits3",
+      "topic": "Ikiaho Comment Inspect Recruits 3",
+      "en": "What you see is what you get.",
+      "tr": "Gördüğün neyse odur."
+    },
+    {
+      "id": "IkiahoCommentInspectRecruits4",
+      "topic": "Ikiaho Comment Inspect Recruits 4",
+      "en": "What you see is what you get.",
+      "tr": "Gördüğün neyse odur."
+    },
+    {
+      "id": "IkiahoCommentRecruitRecruit1",
+      "topic": "Ikiaho Comment Recruit Recruit 1",
+      "en": "Your choice is made.",
+      "tr": "Seçimin yapıldı."
+    },
+    {
+      "id": "IkiahoCommentRecruitRecruit2",
+      "topic": "Ikiaho Comment Recruit Recruit 2",
+      "en": "Your choice is made.",
+      "tr": "Seçimin yapıldı."
+    },
+    {
+      "id": "IkiahoCommentRecruitRecruit3",
+      "topic": "Ikiaho Comment Recruit Recruit 3",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "IkiahoCommentRecruitRecruit4",
+      "topic": "Ikiaho Comment Recruit Recruit 4",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "IkiahoLikesHerTurtle1",
+      "topic": "Ikiaho Likes Her Turtle 1",
+      "en": "Tortoises are nature's armoured knights.",
+      "tr": "Kaplumbağalar doğanın zırhlı şövalyeleridir."
+    },
+    {
+      "id": "IkiahoPlayerWonVsAhuana",
+      "topic": "Ikiaho Player Won Vs Ahuana",
+      "en": "Ahuana is very positive, even in defeat. I don't despise positivity, I just don't often feel it.",
+      "tr": "Ahuana yenilgide bile çok olumlu. Olumluluktan nefret etmem, sadece pek hissetmem."
+    },
+    {
+      "id": "IkiahoPlayerLostVsAhuana",
+      "topic": "Ikiaho Player Lost Vs Ahuana",
+      "en": "It doesn't matter that you lost to Ahuana. You'll have plenty of chances to try again.",
+      "tr": "Ahuana'ya kaybetmen önemli değil. Tekrar denemek için bolca şansın olacak."
+    },
+    {
+      "id": "IkiahoPlayerWonVsKaom",
+      "topic": "Ikiaho Player Won Vs Kaom",
+      "en": "Kaom will not learn humility from his defeat.",
+      "tr": "Kaom yenilgisinden alçakgönüllülük öğrenmeyecek."
+    },
+    {
+      "id": "IkiahoPlayerLostVsKaom",
+      "topic": "Ikiaho Player Lost Vs Kaom",
+      "en": "Defeating you likely just grew Kaom's ego three sizes.",
+      "tr": "Seni yenmek muhtemelen Kaom'un egosunu üç beden büyüttü."
+    },
+    {
+      "id": "IkiahoPlayerWonVsUtula",
+      "topic": "Ikiaho Player Won Vs Utula",
+      "en": "Utula needs a lesson enforced by strength. I won't let him tear this place down.",
+      "tr": "Utula'nın güçle uygulanan bir derse ihtiyacı var. Burayı yıkmasına izin vermeyeceğim."
+    },
+    {
+      "id": "IkiahoPlayerLostVsUtula",
+      "topic": "Ikiaho Player Lost Vs Utula",
+      "en": "Don't let Utula defeat you again. He might think he can take us all on.",
+      "tr": "Utula'nın seni bir daha yenmesine izin verme. Hepimize kafa tutabileceğini sanabilir."
+    },
+    {
+      "id": "IkiahoPlayerWonVsKahuturoa",
+      "topic": "Ikiaho Player Won Vs Kahuturoa",
+      "en": "Your victory against Kahuturoa would not have happened a thousand years ago. He's fighting with less interest these days.",
+      "tr": "Kahuturoa'ya karşı zaferin bin yıl önce olmazdı. Bu günlerde daha az ilgiyle dövüşüyor."
+    },
+    {
+      "id": "IkiahoPlayerLostVsKahuturoa",
+      "topic": "Ikiaho Player Lost Vs Kahuturoa",
+      "en": "Kahuturoa defeated you, as expected. You'll have to strategise to win against him.",
+      "tr": "Kahuturoa seni yendi, beklendiği gibi. Ona karşı kazanmak için strateji kurman gerek."
+    },
+    {
+      "id": "IkiahoPlayerWonVsKiloava",
+      "topic": "Ikiaho Player Won Vs Kiloava",
+      "en": "The first Herald of War does not enjoy losing.",
+      "tr": "İlk Savaş Elçisi kaybetmekten hoşlanmaz."
+    },
+    {
+      "id": "IkiahoPlayerLostVsKiloava",
+      "topic": "Ikiaho Player Lost Vs Kiloava",
+      "en": "Kiloava greatly enjoys battle. I'm sure he enjoyed defeating you, too.",
+      "tr": "Kiloava savaştan çok keyif alır. Eminim seni yenmekten de zevk almıştır."
+    },
+    {
+      "id": "IkiahoPlayerWonVsRakiata",
+      "topic": "Ikiaho Player Won Vs Rakiata",
+      "en": "I'm rather amazed you managed to defeat Rakiata. I'll be watching you, outsider.",
+      "tr": "Rakiata'yı yenebilmene şaşırdım. Seni izleyeceğim, yabancı."
+    },
+    {
+      "id": "IkiahoPlayerLostVsRakiata",
+      "topic": "Ikiaho Player Lost Vs Rakiata",
+      "en": "Rakiata has a strength most aren't expecting. I'm sure you felt that, though, when you got hit in the face.",
+      "tr": "Rakiata'nın çoğu kişinin beklemediği bir gücü var. Yüzüne yediğinde sen de hissetmişsindir."
+    },
+    {
+      "id": "IkiahoPlayerWonVsTawhanuku",
+      "topic": "Ikiaho Player Won Vs Tawhanuku",
+      "en": "Hmm. Tawhanuku lost a battle. Curious.",
+      "tr": "Hmm. Tawhanuku bir savaş kaybetti. İlginç."
+    },
+    {
+      "id": "IkiahoPlayerLostVsTawhanuku",
+      "topic": "Ikiaho Player Lost Vs Tawhanuku",
+      "en": "I expected Tawhanuku to defeat you. She chooses her battles carefully.",
+      "tr": "Tawhanuku'nun seni yenmesini bekliyordum. Savaşlarını dikkatle seçer."
+    },
+    {
+      "id": "IkiahoPlayerWonAgainstThem",
+      "topic": "Ikiaho Player Won Against Them",
+      "en": "The Moon can't stay high in the sky forever. I didn't expect to win every time.",
+      "tr": "Ay gökte sonsuza kadar yüksekte kalamaz. Her seferinde kazanmayı beklemiyordum."
+    },
+    {
+      "id": "IkiahoPlayerLostAgainstThem",
+      "topic": "Ikiaho Player Lost Against Them",
+      "en": "The Moon soars high above the mortal world. So it is with battle as well.",
+      "tr": "Ay fani dünyanın çok üstünde süzülür. Savaş da böyledir."
+    },
+    {
+      "id": "IkiahoPlayerWonNeutral",
+      "topic": "Ikiaho Player Won Neutral",
+      "en": "That was certainly a victory, outsider.",
+      "tr": "Bu kesinlikle bir zaferdi, yabancı."
+    },
+    {
+      "id": "IkiahoPlayerLostNeutral",
+      "topic": "Ikiaho Player Lost Neutral",
+      "en": "You lost, outsider. You must do better.",
+      "tr": "Kaybettin, yabancı. Daha iyisini yapmalısın."
+    },
+    {
+      "id": "IkiahoCommentOnPurchaseItemKahuturoa",
+      "topic": "Ikiaho Comment On Purchase Item Kahuturoa",
+      "en": "Rongokurai, ally to the night, ally to mortals!",
+      "tr": "Rongokurai, gecenin müttefiki, fanilerin müttefiki!"
+    },
+    {
+      "id": "IkiahoCommentOnPurchaseItemRakiata",
+      "topic": "Ikiaho Comment On Purchase Item Rakiata",
+      "en": "They'll never let you down.",
+      "tr": "Seni asla yarı yolda bırakmazlar."
+    },
+    {
+      "id": "IkiahoCommentOnPurchaseEliteKahuturoa",
+      "topic": "Ikiaho Comment On Purchase Elite Kahuturoa",
+      "en": "A strong choice.",
+      "tr": "Güçlü bir seçim."
+    },
+    {
+      "id": "IkiahoCommentOnPurchaseEliteRakiata",
+      "topic": "Ikiaho Comment On Purchase Elite Rakiata",
+      "en": "No one can fight the sea and win!",
+      "tr": "Denizle kimse savaşıp kazanamaz!"
+    },
+    {
+      "id": "IkiahoConversationWithKahuturoaOne",
+      "topic": "Ikiaho Conversation With Kahuturoa One",
+      "en": "The answer's still no, Kahu!",
+      "tr": "Cevap hâlâ hayır, Kahu!"
+    },
+    {
+      "id": "IkiahoConversationWithRakiataOne",
+      "topic": "Ikiaho Conversation With Rakiata One",
+      "en": "I wish I could see the Moon from here.",
+      "tr": "Keşke buradan Ay'ı görebilsem."
+    },
+    {
+      "id": "IkiahoConversationWithRakiataTwo",
+      "topic": "Ikiaho Conversation With Rakiata Two",
+      "en": "That would be nice...",
+      "tr": "Bu güzel olurdu..."
+    },
+    {
+      "id": "IkiahoRandomShout1",
+      "topic": "Ikiaho Random Shout 1",
+      "en": "Does anyone have any meat left over from today's meal? I'm still hungry.",
+      "tr": "Bugünkü yemekten artan et olan var mı? Hâlâ açım."
+    },
+    {
+      "id": "IkiahoGossipArohongui",
+      "topic": "Ikiaho Gossip Arohongui",
+      "en": "The Daughter of the Moon has my tribe's eternal loyalty. Alone among the gods, she has no agenda of her own. The rest all seek something endlessly—whatever it was that gave each of them a divine spark—but Arohongui was born divine, and chose to aid the Karui people as much as she could. She did not ask us for loyalty, and that is why she has it.",
+      "tr": "Ay'ın Kızı kabilemin sonsuz sadakatine sahiptir. Tanrılar arasında yalnızca onun kendi gündemi yok. Diğerlerinin hepsi, her birine ilahi kıvılcımı veren her neyse onu durmaksızın arıyor; ama Arohongui ilahi doğdu ve Karui halkına elinden geldiğince yardım etmeyi seçti. Bizden sadakat istemedi, sadakatimiz de bu yüzden onun."
+    },
+    {
+      "id": "IkiahoGossipTheDeceiver",
+      "topic": "Ikiaho Gossip The Deceiver",
+      "en": "Ramako's claim that someone impersonated him and visited with Lani Hua in his guise... may be true. We follow Arohongui with utmost loyalty, but my tribe certainly noticed that she never expressed any divine abilities having to do with light or warmth. When tending wounded warriors, she would often give them visions of beautiful landscapes and shining waters to help calm them. When tending the dying, she gave them visions of their family, until the spirits of their Ancestors truly greeted them here in the Halls of the Dead. These are acts of mercy and kindness, but they are not powers of the Sun or the Moon.\r\n\r\nI have long suspected that there is something within each of us, some pattern or essence of who we are, that each parent passes down to a child. If my suspicion is correct, then it is not possible that Ramako is Arohongui's father. There is only one sensible conclusion, and that, we keep to ourselves, so as not to disrupt the balance of the skies.",
+      "tr": "Ramako'nun biri kılığına girip Lani Hua'yı ziyaret etti iddiası... doğru olabilir. Arohongui'ye sonsuz sadakatle bağlıyız ama kabilem onun ışıkla ya da sıcaklıkla ilgili hiçbir ilahi yetenek göstermediğini elbette fark etti. Yaralı savaşçılara bakarken sakinleşmelerine yardım etmek için sık sık onlara güzel manzaralar ve ışıl ışıl sular gösterirdi. Ölenlere bakarken, Halls of the Dead'de Ataları'nın ruhları onları gerçekten karşılayana dek onlara aile görüntüleri verirdi. Bunlar merhamet ve iyilik eylemleri ama Güneş'in ya da Ay'ın güçleri değil.\r\n\r\nUzun zamandır, her birimizin içinde, kim olduğumuzu belirleyen bir örüntü ya da öz bulunduğundan ve her ebeveynin bunu çocuğuna geçirdiğinden şüpheleniyorum. Şüphem doğruysa Ramako'nun Arohongui'nin babası olması mümkün değil. Mantıklı tek sonuç var ve gökyüzünün dengesini bozmamak için onu kendimize saklıyoruz."
+    },
+    {
+      "id": "IkiahoGossipLaniHua",
+      "topic": "Ikiaho Gossip Lani Hua",
+      "en": "Many believe that the Mother of the Moon has been off fighting a war against the Mother of the Sun for thousands of years. While Lani Hua is indeed absent, it is not to fight against her sister. The wounded souls from that war are sent to the silver palace, where Arohongui tends to them until they may rejoin the fight. Those warrior souls cry out in fear and torment as they lay in hospice. They speak not of war with Sione, but of a war with the stars themselves. They have been sworn to silence by both Sione and Lani Hua, but the feverish ones cannot help but rant. Apparently, the two sisters did go out into the night sky to wage war upon one another, but when they got there, they encountered something horrible, something that drives even the strongest warrior to madness and panic. We have not been abandoned by our two strongest gods. They are out there protecting us every single minute of every single day, and they cannot rest for even a moment.\r\n\r\nThat's what the tales say, in any case. I don't know how much of that I actually believe.",
+      "tr": "Pek çoğu Ay Anası'nın binlerce yıldır Güneş Anası'na karşı bir savaşta olduğuna inanır. Lani Hua gerçekten yok ama kız kardeşine karşı savaşmak için değil. O savaşın yaralı ruhları, Arohongui'nin yeniden savaşa dönebilecekleri zamana dek bakım gördüğü gümüş saraya gönderilir. Bu savaşçı ruhlar bakım evinde yatarken korku ve işkence içinde bağırır. Sione'yle bir savaştan söz etmezler; yıldızların kendisiyle bir savaştan söz ederler. Hem Sione hem Lani Hua onları susmaya yemin ettirmiştir ama ateşli olanlar sayıklamaktan kendini alamaz. Anlaşılan iki kız kardeş birbirine savaş açmak için gece göğüne çıkmış, ama orada korkunç bir şeyle karşılaşmışlar, en güçlü savaşçıyı bile çılgınlığa ve paniğe sürükleyen bir şeyle. İki en güçlü tanrımız tarafından terk edilmedik. Dışarıda, her günün her dakikasında bizi koruyorlar ve bir an bile dinlenemiyorlar.\r\n\r\nHikâyeler en azından böyle diyor. Ne kadarına gerçekten inandığımı bilmiyorum."
+    },
+    {
+      "id": "IkiahoGossipRamako",
+      "topic": "Ikiaho Gossip Ramako",
+      "en": "The Ramako Tribe, like us, often uses ice and cold in their warmaking. That is because Ramako has long loved Lani Hua, Arohongui's mother, in secret. He fights not for himself, but for her. His people do the same. I don't understand it at all, but it is what it is.",
+      "tr": "Ramako Kabilesi de bizim gibi savaşta sık sık buz ve soğuk kullanır. Çünkü Ramako uzun zamandır, Arohongui'nin annesi Lani Hua'yı gizlice seviyor. Kendisi için değil, onun için savaşıyor. Halkı da aynısını yapıyor. Hiç anlamıyorum ama durum bu."
+    },
+    {
+      "id": "IkiahoGossipTraditions",
+      "topic": "Ikiaho Gossip Traditions",
+      "en": "They never stop asking. How arrogant! Even if we remain here for ten thousand years, I will never go through the traditions with them. I will participate in the battles because I enjoy fighting, but this is <i>{their} culture. They seem unaware that I do not intend to fit their expectations. My heart warms for no one. I do not know what love is, only that it motivates others to act like fools and monsters, depending on their inclinations. Perhaps I do have a frozen heart, but that doesn't mean I feel nothing. Their words still hurt me, perhaps even more than their weapons.",
+      "tr": "Sormayı hiç bırakmıyorlar. Ne kibir! Burada on bin yıl kalsak bile onlarla gelenekleri asla yaşamayacağım. Dövüşmeyi sevdiğim için savaşlara katılacağım ama bu <i>{onların} kültürü. Beklentilerine uymaya niyetim olmadığını fark etmiyorlar gibi. Yüreğim kimseye ısınmaz. Aşkın ne olduğunu bilmiyorum; yalnızca başkalarını eğilimlerine göre budala ve canavar gibi davranmaya ittiğini biliyorum. Belki gerçekten donmuş bir kalbim var ama bu hiçbir şey hissetmediğim anlamına gelmez. Sözleri hâlâ canımı yakıyor, belki silahlarından bile çok."
+    },
+    {
+      "id": "IkiahoGossipRakiata",
+      "topic": "Ikiaho Gossip Rakiata",
+      "en": "There are few here who understand. Karui culture can often be excessively focused on having certain traits, such as strength or bravado. Certain duties are expected of each of us, whether or not we want to fulfil them. I died long before Rakiata, so we never met in life, but here in the Halls of the Dead, they're my closest friend. In death, I actually feel understood. For that, I can never begrudge this place.",
+      "tr": "Burada anlayan az kişi var. Karui kültürü çoğu zaman güç ya da cesaret gibi belirli özelliklere aşırı odaklanabilir. Her birimizden, isteyelim istemeyelim, belirli görevler beklenir. Ben Rakiata'dan çok önce öldüm, yani hayatta hiç tanışmadık ama burada, Halls of the Dead'de, en yakın dostum onlar. Ölümde gerçekten anlaşıldığımı hissediyorum. Bunun için bu yere asla kin duyamam."
+    },
+    {
+      "id": "IkiahoGossipTheEndOfTime",
+      "topic": "Ikiaho Gossip The End Of Time",
+      "en": "There are many fables about the end of the world, but those are just metaphors. My tribe knows how it will really happen. The Moon, in the sky above, follows a roughly oval path around us. Did you know that our world is actually shaped like the Moon? Most believe that Wraeclast is flat, because that is the obvious interpretation of what we see. However, in studying the Moon, my tribe has discovered the truth. Also, we realised that the Moon's path is not exact. Over many, <i>{many} thousands of years, it is changing slightly... toward us. We have come to understand that the world will end when the Moon comes too close and falls upon us. This is not myth. This is knowledge. What else could possibly happen when two such titanic spheres of stone crash into each other?",
+      "tr": "Dünyanın sonuyla ilgili pek çok masal var ama onlar yalnızca mecaz. Kabilem bunun gerçekte nasıl olacağını biliyor. Yukarıdaki Ay, çevremizde kabaca oval bir yörüngeyi izler. Dünyamızın aslında Ay gibi şekillendiğini biliyor muydun? Çoğu kişi Wraeclast'in düz olduğuna inanır, çünkü gördüklerimizin apaçık yorumu bu. Ama kabilem, Ay'ı inceleyerek gerçeği keşfetti. Ayrıca Ay'ın yörüngesinin tam olmadığını fark ettik. <i>{Pek} çok bin yıl içinde hafifçe değişiyor... bize doğru. Dünyanın, Ay çok yaklaşıp üzerimize düştüğünde biteceğini anladık. Bu efsane değil. Bu bilgi. İki dev taş küre çarpışınca başka ne olabilir ki?"
+    },
+    {
+      "id": "IkiahoGossipKnowledge",
+      "topic": "Ikiaho Gossip Knowledge",
+      "en": "I have always been fascinated by the pursuit of knowledge. There is a pattern underneath everything we see. This pattern preceded even the gods. If something in the world around you works a certain way, it will always work that way. If it does not, something else is happening, and you must investigate. In life, I followed these questions to the heart of the pattern, and it took me to a vast lake... but I do not remember what I found there...",
+      "tr": "Bilgi arayışı beni hep büyüledi. Gördüğümüz her şeyin altında bir örüntü var. Bu örüntü tanrılardan bile önce vardı. Çevrendeki dünyada bir şey belli bir biçimde işliyorsa hep öyle işler. İşlemiyorsa başka bir şey oluyordur ve araştırmalısın. Yaşarken bu soruları örüntünün kalbine kadar izledim ve beni geniş bir göle götürdü... ama orada ne bulduğumu hatırlamıyorum..."
+    }
+  ]
+}

@@ -172,7 +172,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `cosmetic` | 13 / 1990 | 🚧 Devam ediyor |
 | `atlas` | 2 / 1794 | 🚧 Devam ediyor |
 | `settlers-of-kalguur` | 17 / 1478 | 🚧 Devam ediyor |
-| `trial-of-the-ancestors` | 0 / 1445 | ⏳ Bekliyor |
+| `trial-of-the-ancestors` | 1442 / 1445 | 🚧 Devam ediyor |
 | `breach` | 626 / 627 | 🚧 Devam ediyor |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
 | `bestiary` | 46 / 46 | ✅ Tamamlandı |

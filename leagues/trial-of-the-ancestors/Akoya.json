@@ -1,0 +1,780 @@
+{
+  "npc": "Akoya",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralAkoyaCutDownRandom",
+      "topic": "Ancestral Akoya Cut Down Random",
+      "en": "Cut down!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "AncestralAkoyaCutDown2",
+      "topic": "Ancestral Akoya Cut Down 2",
+      "en": "Cut down!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "AncestralAkoyaCutDown3",
+      "topic": "Ancestral Akoya Cut Down 3",
+      "en": "Cut down!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "AncestralAkoyaCutDown4",
+      "topic": "Ancestral Akoya Cut Down 4",
+      "en": "Cut down!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "AncestralAkoyaNoneCanStandRandom",
+      "topic": "Ancestral Akoya None Can Stand Random",
+      "en": "None can stand against us!",
+      "tr": "Kimse bize karşı duramaz!"
+    },
+    {
+      "id": "AncestralAkoyaNoneCanStand2",
+      "topic": "Ancestral Akoya None Can Stand 2",
+      "en": "None can stand against us!",
+      "tr": "Kimse bize karşı duramaz!"
+    },
+    {
+      "id": "AncestralAkoyaForTukohamaRandom",
+      "topic": "Ancestral Akoya For Tukohama Random",
+      "en": "For Tukohama!",
+      "tr": "Tukohama için!"
+    },
+    {
+      "id": "AncestralAkoyaForTukohama2",
+      "topic": "Ancestral Akoya For Tukohama 2",
+      "en": "For Tukohama!",
+      "tr": "Tukohama için!"
+    },
+    {
+      "id": "AncestralAkoyaForTukohama3",
+      "topic": "Ancestral Akoya For Tukohama 3",
+      "en": "For Tukohama!",
+      "tr": "Tukohama için!"
+    },
+    {
+      "id": "AncestralAkoyaForTukohama4",
+      "topic": "Ancestral Akoya For Tukohama 4",
+      "en": "For Tukohama!",
+      "tr": "Tukohama için!"
+    },
+    {
+      "id": "AkoyaObjectsToPlayer",
+      "topic": "Akoya Objects To Player",
+      "en": "Why should we allow an outsider to participate in our sacred traditions? This has always been a place for Karui warriors to hone their mettle against the best that ever lived. This outsider cannot possibly stand against us!",
+      "tr": "Kutsal geleneklerimize neden bir yabancının katılmasına izin verelim? Burası her zaman Karui savaşçılarının, yaşamış en iyilere karşı cesaretlerini bilemeleri için bir yer oldu. Bu yabancı bize karşı duramaz!"
+    },
+    {
+      "id": "AkoyaDoesFirstChallenge",
+      "topic": "Akoya Does First Challenge",
+      "en": "Very well. I shall make the challenge myself. I will be the first to fight!",
+      "tr": "Pekâlâ. Meydan okumayı ben yapacağım. İlk ben dövüşeceğim!"
+    },
+    {
+      "id": "AkoyaAfterPlayerWinsFirstFight",
+      "topic": "Akoya After Player Wins First Fight",
+      "en": "I am impressed. It seems you may be worthy to participate here after all. Next time, of course, I shall not go so easy on you.",
+      "tr": "Etkilendim. Anlaşılan buraya katılmaya layıkmışsın. Elbette bir dahaki sefere sana bu kadar yumuşak davranmayacağım."
+    },
+    {
+      "id": "AkoyaAfterPlayerLosesFirstFight",
+      "topic": "Akoya After Player Loses First Fight",
+      "en": "You have some skill, outsider. Perhaps you may be worthy to participate here after all. I withdraw my objection, on the assumption that you will train and improve.",
+      "tr": "Biraz becerin var, yabancı. Belki buraya katılmaya layıksın. İtirazımı geri çekiyorum; gelişip eğitileceğin varsayımıyla."
+    },
+    {
+      "id": "AkoyaLikesPlayerIsChampion",
+      "topic": "Akoya Likes Player Is Champion",
+      "en": "Honour our ways, makanga! Win again, on pure strength!",
+      "tr": "Yolumuza saygı göster, makanga! Yine kazan, saf güçle!"
+    },
+    {
+      "id": "AkoyaNeutralPlayerIsChampion",
+      "topic": "Akoya Neutral Player Is Champion",
+      "en": "Makanga or not, you must prove yourself!",
+      "tr": "Makanga olsan da olmasan da kendini kanıtlamalısın!"
+    },
+    {
+      "id": "AkoyaDislikesPlayerIsChampion",
+      "topic": "Akoya Dislikes Player Is Champion",
+      "en": "The title of makanga means nothing for one who cannot defend it!",
+      "tr": "Makanga unvanı, onu savunamayacak biri için hiçbir şey ifade etmez!"
+    },
+    {
+      "id": "AkoyaLikesPlayerLostLast",
+      "topic": "Akoya Likes Player Lost Last",
+      "en": "It is the duty of the weak to become stronger, outsider!",
+      "tr": "Zayıfın görevi güçlenmektir, yabancı!"
+    },
+    {
+      "id": "AkoyaNeutralPlayerLostLast",
+      "topic": "Akoya Neutral Player Lost Last",
+      "en": "The strongest will win this battle!",
+      "tr": "En güçlü olan bu savaşı kazanacak!"
+    },
+    {
+      "id": "AkoyaDislikesPlayerLostLast",
+      "topic": "Akoya Dislikes Player Lost Last",
+      "en": "This is a waste of our time, and I say that knowing we have forever!",
+      "tr": "Bu zaman kaybı, ve bunu sonsuza dek vaktimiz olduğunu bilerek söylüyorum!"
+    },
+    {
+      "id": "AkoyaLikesPlayerNoRecord",
+      "topic": "Akoya Likes Player No Record",
+      "en": "I am eager to see whether this outsider has the strength needed!",
+      "tr": "Bu yabancının gerekli güce sahip olup olmadığını merak ediyorum!"
+    },
+    {
+      "id": "AkoyaNeutralPlayerNoRecord",
+      "topic": "Akoya Neutral Player No Record",
+      "en": "I have no idea what to expect here...",
+      "tr": "Burada ne bekleyeceğime dair hiçbir fikrim yok..."
+    },
+    {
+      "id": "AkoyaDislikesPlayerNoRecord",
+      "topic": "Akoya Dislikes Player No Record",
+      "en": "The old ways demand only the best warriors!",
+      "tr": "Eski yollar yalnızca en iyi savaşçıları ister!"
+    },
+    {
+      "id": "AkoyaCommentsOnRakiata",
+      "topic": "Akoya Comments On Rakiata",
+      "en": "Impress us once again, Rakiata!",
+      "tr": "Bizi bir kez daha etkile, Rakiata!"
+    },
+    {
+      "id": "AkoyaCommentsOnIkiaho",
+      "topic": "Akoya Comments On Ikiaho",
+      "en": "Fight for the honour of your tribe, Ikiaho!",
+      "tr": "Kabilenin onuru için dövüş, Ikiaho!"
+    },
+    {
+      "id": "AkoyaCommentsOnKahuturoa",
+      "topic": "Akoya Comments On Kahuturoa",
+      "en": "The oldest among us will show us the Way!",
+      "tr": "Aramızdaki en yaşlı bize Yol'u gösterecek!"
+    },
+    {
+      "id": "AkoyaCommentsOnKaom",
+      "topic": "Akoya Comments On Kaom",
+      "en": "I'm eager to see how you snatch defeat from the jaws of victory, Kaom!",
+      "tr": "Zaferin çenesinden yenilgiyi nasıl kapacağını merak ediyorum, Kaom!"
+    },
+    {
+      "id": "AkoyaCommentsOnKiloava",
+      "topic": "Akoya Comments On Kiloava",
+      "en": "Show us how you earned the title, first Herald of War!",
+      "tr": "İlk Savaş Elçisi unvanını nasıl kazandığını göster bize!"
+    },
+    {
+      "id": "AkoyaCommentsOnMaata",
+      "topic": "Akoya Comments On Maata",
+      "en": "What is your grand strategy this time, Maata?",
+      "tr": "Bu sefer büyük stratejin ne, Maata?"
+    },
+    {
+      "id": "AkoyaCommentsOnTawhanuku",
+      "topic": "Akoya Comments On Tawhanuku",
+      "en": "Have you foreseen the victor of this battle, Tawhanuku? How boring!",
+      "tr": "Bu savaşın galibini önceden gördün mü, Tawhanuku? Ne sıkıcı!"
+    },
+    {
+      "id": "AkoyaCommentsOnUtula",
+      "topic": "Akoya Comments On Utula",
+      "en": "Utula, you will lose, because you do not honour the Way!",
+      "tr": "Utula, kaybedeceksin, çünkü Yol'a saygı göstermiyorsun!"
+    },
+    {
+      "id": "AkoyaCommentsOnAhuana",
+      "topic": "Akoya Comments On Ahuana",
+      "en": "As you would say, Ahuana, have fun!",
+      "tr": "Senin deyişinle, Ahuana, iyi eğlenceler!"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerWonLast",
+      "topic": "Akoya Fight Begins Player Won Last",
+      "en": "I will put your strength to the test!",
+      "tr": "Gücünü sınayacağım!"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerLostLast",
+      "topic": "Akoya Fight Begins Player Lost Last",
+      "en": "I hope you've improved since last we fought!",
+      "tr": "Umarım son dövüştüğümüzden beri gelişmişsindir!"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerMoreSoldiers",
+      "topic": "Akoya Fight Begins Player More Soldiers",
+      "en": "Numbers mean nothing. Only strength matters!",
+      "tr": "Sayılar bir şey ifade etmez. Yalnızca güç önemli!"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerLessSoldiers",
+      "topic": "Akoya Fight Begins Player Less Soldiers",
+      "en": "Fighting outnumbered is a bold choice!",
+      "tr": "Sayıca az dövüşmek cesur bir seçim!"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerMoreItems",
+      "topic": "Akoya Fight Begins Player More Items",
+      "en": "Equipment cannot compensate for weakness!",
+      "tr": "Ekipman zayıflığı telafi edemez!"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerLessItems",
+      "topic": "Akoya Fight Begins Player Less Items",
+      "en": "Did you even prepare for this battle?",
+      "tr": "Bu savaşa hiç hazırlandın mı?"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerMoreFieldItems",
+      "topic": "Akoya Fight Begins Player More Field Items",
+      "en": "Your battlefield strategy won't matter if you're not strong enough to win!",
+      "tr": "Yeterince güçlü değilsen savaş alanı stratejin hiçbir işe yaramaz!"
+    },
+    {
+      "id": "AkoyaFightBeginsPlayerLessFieldItems",
+      "topic": "Akoya Fight Begins Player Less Field Items",
+      "en": "Even if you're strong, you can't ignore the battlefield!",
+      "tr": "Güçlü olsan bile savaş alanını göz ardı edemezsin!"
+    },
+    {
+      "id": "AkoyaWarcry1",
+      "topic": "Akoya Warcry 1",
+      "en": "Vala Tukohama!",
+      "tr": "Vala Tukohama!"
+    },
+    {
+      "id": "AkoyaWarcry2",
+      "topic": "Akoya Warcry 2",
+      "en": "Makanui, ha!",
+      "tr": "Makanui, ha!"
+    },
+    {
+      "id": "AkoyaWarcry3",
+      "topic": "Akoya Warcry 3",
+      "en": "Do battle!",
+      "tr": "Savaş!"
+    },
+    {
+      "id": "AkoyaWarcry4",
+      "topic": "Akoya Warcry 4",
+      "en": "Vala Tukohama!",
+      "tr": "Vala Tukohama!"
+    },
+    {
+      "id": "AkoyaWarcry5",
+      "topic": "Akoya Warcry 5",
+      "en": "Makanui, ha!",
+      "tr": "Makanui, ha!"
+    },
+    {
+      "id": "AkoyaWarcry6",
+      "topic": "Akoya Warcry 6",
+      "en": "Do battle!",
+      "tr": "Savaş!"
+    },
+    {
+      "id": "AkoyaTeamTotemDestroyed1",
+      "topic": "Akoya Team Totem Destroyed 1",
+      "en": "Come on, team!",
+      "tr": "Hadi ekip!"
+    },
+    {
+      "id": "AkoyaTeamTotemDestroyed2",
+      "topic": "Akoya Team Totem Destroyed 2",
+      "en": "Come on, team!",
+      "tr": "Hadi ekip!"
+    },
+    {
+      "id": "AkoyaTeamTotemDestroyed3",
+      "topic": "Akoya Team Totem Destroyed 3",
+      "en": "They got us!",
+      "tr": "Bizi yakaladılar!"
+    },
+    {
+      "id": "AkoyaTeamTotemDestroyed4",
+      "topic": "Akoya Team Totem Destroyed 4",
+      "en": "They got us!",
+      "tr": "Bizi yakaladılar!"
+    },
+    {
+      "id": "AkoyaTeamTotemDestroyed5",
+      "topic": "Akoya Team Totem Destroyed 5",
+      "en": "Let's rally!",
+      "tr": "Toparlanalım!"
+    },
+    {
+      "id": "AkoyaTeamTotemDestroyed6",
+      "topic": "Akoya Team Totem Destroyed 6",
+      "en": "Let's rally!",
+      "tr": "Toparlanalım!"
+    },
+    {
+      "id": "AkoyaTotemDestroyed1",
+      "topic": "Akoya Totem Destroyed 1",
+      "en": "Good move!",
+      "tr": "İyi hamle!"
+    },
+    {
+      "id": "AkoyaTotemDestroyed2",
+      "topic": "Akoya Totem Destroyed 2",
+      "en": "Good move!",
+      "tr": "İyi hamle!"
+    },
+    {
+      "id": "AkoyaTotemDestroyed3",
+      "topic": "Akoya Totem Destroyed 3",
+      "en": "Hah, got me!",
+      "tr": "Hah, beni yakaladın!"
+    },
+    {
+      "id": "AkoyaTotemDestroyed4",
+      "topic": "Akoya Totem Destroyed 4",
+      "en": "Hah, got me!",
+      "tr": "Hah, beni yakaladın!"
+    },
+    {
+      "id": "AkoyaTotemDestroyed5",
+      "topic": "Akoya Totem Destroyed 5",
+      "en": "Oops!",
+      "tr": "Hoppala!"
+    },
+    {
+      "id": "AkoyaTotemDestroyed6",
+      "topic": "Akoya Totem Destroyed 6",
+      "en": "Oops!",
+      "tr": "Hoppala!"
+    },
+    {
+      "id": "AkoyaYourTeamTotemDestroyed1",
+      "topic": "Akoya Your Team Totem Destroyed 1",
+      "en": "Keep fighting!",
+      "tr": "Dövüşmeye devam!"
+    },
+    {
+      "id": "AkoyaYourTeamTotemDestroyed2",
+      "topic": "Akoya Your Team Totem Destroyed 2",
+      "en": "Keep fighting!",
+      "tr": "Dövüşmeye devam!"
+    },
+    {
+      "id": "AkoyaYourTeamTotemDestroyed3",
+      "topic": "Akoya Your Team Totem Destroyed 3",
+      "en": "You should have guarded your totems more carefully!",
+      "tr": "Totemlerini daha dikkatli korumalıydın!"
+    },
+    {
+      "id": "AkoyaYourTeamTotemDestroyed4",
+      "topic": "Akoya Your Team Totem Destroyed 4",
+      "en": "You should have guarded your totems more carefully!",
+      "tr": "Totemlerini daha dikkatli korumalıydın!"
+    },
+    {
+      "id": "AkoyaYourTeamTotemDestroyed5",
+      "topic": "Akoya Your Team Totem Destroyed 5",
+      "en": "Continue the assault!",
+      "tr": "Saldırıya devam!"
+    },
+    {
+      "id": "AkoyaYourTeamTotemDestroyed6",
+      "topic": "Akoya Your Team Totem Destroyed 6",
+      "en": "Continue the assault!",
+      "tr": "Saldırıya devam!"
+    },
+    {
+      "id": "AkoyaYourTotemDestroyed1",
+      "topic": "Akoya Your Totem Destroyed 1",
+      "en": "Not strong enough!",
+      "tr": "Yeterince güçlü değil!"
+    },
+    {
+      "id": "AkoyaYourTotemDestroyed2",
+      "topic": "Akoya Your Totem Destroyed 2",
+      "en": "Not strong enough!",
+      "tr": "Yeterince güçlü değil!"
+    },
+    {
+      "id": "AkoyaYourTotemDestroyed3",
+      "topic": "Akoya Your Totem Destroyed 3",
+      "en": "The Way prevails!",
+      "tr": "Yol galip gelir!"
+    },
+    {
+      "id": "AkoyaYourTotemDestroyed4",
+      "topic": "Akoya Your Totem Destroyed 4",
+      "en": "The Way prevails!",
+      "tr": "Yol galip gelir!"
+    },
+    {
+      "id": "AkoyaYourTotemDestroyed5",
+      "topic": "Akoya Your Totem Destroyed 5",
+      "en": "This battle nears its end!",
+      "tr": "Bu savaş sonuna yaklaşıyor!"
+    },
+    {
+      "id": "AkoyaYourTotemDestroyed6",
+      "topic": "Akoya Your Totem Destroyed 6",
+      "en": "This battle nears its end!",
+      "tr": "Bu savaş sonuna yaklaşıyor!"
+    },
+    {
+      "id": "AkoyaCommentDefeatedYou1",
+      "topic": "Akoya Comment Defeated You 1",
+      "en": "The true victor emerges.",
+      "tr": "Gerçek galip ortaya çıkıyor."
+    },
+    {
+      "id": "AkoyaCommentDefeatedYou2",
+      "topic": "Akoya Comment Defeated You 2",
+      "en": "The true victor emerges.",
+      "tr": "Gerçek galip ortaya çıkıyor."
+    },
+    {
+      "id": "AkoyaCommentWhenDefeated1",
+      "topic": "Akoya Comment When Defeated 1",
+      "en": "Not bad, outsider. Not bad at all.",
+      "tr": "Fena değil, yabancı. Hiç fena değil."
+    },
+    {
+      "id": "AkoyaCommentWhenDefeated2",
+      "topic": "Akoya Comment When Defeated 2",
+      "en": "Not bad, outsider. Not bad at all.",
+      "tr": "Fena değil, yabancı. Hiç fena değil."
+    },
+    {
+      "id": "AkoyaCommentsFromStandsOnMatch1",
+      "topic": "Akoya Comments From Stands On Match 1",
+      "en": "You have honoured our Way!",
+      "tr": "Yolumuzu onurlandırdın!"
+    },
+    {
+      "id": "AkoyaCommentsFromStandsOnMatch2",
+      "topic": "Akoya Comments From Stands On Match 2",
+      "en": "You have honoured our Way!",
+      "tr": "Yolumuzu onurlandırdın!"
+    },
+    {
+      "id": "AkoyaCommentPurchaseItem1",
+      "topic": "Akoya Comment Purchase Item 1",
+      "en": "Our equipment is forged solely for war.",
+      "tr": "Ekipmanımız yalnızca savaş için dövülür."
+    },
+    {
+      "id": "AkoyaCommentPurchaseItem2",
+      "topic": "Akoya Comment Purchase Item 2",
+      "en": "Our equipment is forged solely for war.",
+      "tr": "Ekipmanımız yalnızca savaş için dövülür."
+    },
+    {
+      "id": "AkoyaCommentPurchaseItem3",
+      "topic": "Akoya Comment Purchase Item 3",
+      "en": "It will never fail you.",
+      "tr": "Seni asla yarı yolda bırakmaz."
+    },
+    {
+      "id": "AkoyaCommentPurchaseItem4",
+      "topic": "Akoya Comment Purchase Item 4",
+      "en": "It will never fail you.",
+      "tr": "Seni asla yarı yolda bırakmaz."
+    },
+    {
+      "id": "AkoyaCommentPurchaseFieldItem1",
+      "topic": "Akoya Comment Purchase Field Item 1",
+      "en": "Strategy is a kind of strength.",
+      "tr": "Strateji de bir güçtür."
+    },
+    {
+      "id": "AkoyaCommentPurchaseFieldItem2",
+      "topic": "Akoya Comment Purchase Field Item 2",
+      "en": "Strategy is a kind of strength.",
+      "tr": "Strateji de bir güçtür."
+    },
+    {
+      "id": "AkoyaCommentPurchaseFieldItem3",
+      "topic": "Akoya Comment Purchase Field Item 3",
+      "en": "Bolster your strengths, guard your weaknesses.",
+      "tr": "Güçlü yanlarını pekiştir, zayıf yanlarını koru."
+    },
+    {
+      "id": "AkoyaCommentPurchaseFieldItem4",
+      "topic": "Akoya Comment Purchase Field Item 4",
+      "en": "Bolster your strengths, guard your weaknesses.",
+      "tr": "Güçlü yanlarını pekiştir, zayıf yanlarını koru."
+    },
+    {
+      "id": "AkoyaCommentInspectRecruits1",
+      "topic": "Akoya Comment Inspect Recruits 1",
+      "en": "The Tukohama Tribe's warriors cannot be matched.",
+      "tr": "Tukohama Kabilesi'nin savaşçılarıyla yarışılmaz."
+    },
+    {
+      "id": "AkoyaCommentInspectRecruits2",
+      "topic": "Akoya Comment Inspect Recruits 2",
+      "en": "The Tukohama Tribe's warriors cannot be matched.",
+      "tr": "Tukohama Kabilesi'nin savaşçılarıyla yarışılmaz."
+    },
+    {
+      "id": "AkoyaCommentInspectRecruits3",
+      "topic": "Akoya Comment Inspect Recruits 3",
+      "en": "These are the best that ever lived.",
+      "tr": "Bunlar yaşamış en iyiler."
+    },
+    {
+      "id": "AkoyaCommentInspectRecruits4",
+      "topic": "Akoya Comment Inspect Recruits 4",
+      "en": "These are the best that ever lived.",
+      "tr": "Bunlar yaşamış en iyiler."
+    },
+    {
+      "id": "AkoyaCommentInspectRecruits5",
+      "topic": "Akoya Comment Inspect Recruits 5",
+      "en": "Each one has been tested and proven true.",
+      "tr": "Her biri sınanmış ve doğruluğu kanıtlanmış."
+    },
+    {
+      "id": "AkoyaCommentInspectRecruits6",
+      "topic": "Akoya Comment Inspect Recruits 6",
+      "en": "Each one has been tested and proven true.",
+      "tr": "Her biri sınanmış ve doğruluğu kanıtlanmış."
+    },
+    {
+      "id": "AkoyaCommentRecruitRecruit1",
+      "topic": "Akoya Comment Recruit Recruit 1",
+      "en": "You honour us with your choice.",
+      "tr": "Seçimin bizi onurlandırıyor."
+    },
+    {
+      "id": "AkoyaCommentRecruitRecruit2",
+      "topic": "Akoya Comment Recruit Recruit 2",
+      "en": "You honour us with your choice.",
+      "tr": "Seçimin bizi onurlandırıyor."
+    },
+    {
+      "id": "AkoyaCommentRecruitRecruit3",
+      "topic": "Akoya Comment Recruit Recruit 3",
+      "en": "Now, you will most certainly win.",
+      "tr": "Artık kesinlikle kazanacaksın."
+    },
+    {
+      "id": "AkoyaCommentRecruitRecruit4",
+      "topic": "Akoya Comment Recruit Recruit 4",
+      "en": "Now, you will most certainly win.",
+      "tr": "Artık kesinlikle kazanacaksın."
+    },
+    {
+      "id": "AkoyaPlayerWonVsKaom",
+      "topic": "Akoya Player Won Vs Kaom",
+      "en": "It was good that you defeated Kaom in battle. Our Way is about true strength, not arrogant boasts. He needs to learn the difference.",
+      "tr": "Kaom'u savaşta yenmen iyi oldu. Yolumuz gerçek güçle ilgilidir, kibirli övünmelerle değil. Aradaki farkı öğrenmesi gerek."
+    },
+    {
+      "id": "AkoyaPlayerLostVsKaom",
+      "topic": "Akoya Player Lost Vs Kaom",
+      "en": "Kaom is one of the best I have ever seen. I will give him that. Next time, however, I would prefer that you find a way to defeat him.",
+      "tr": "Kaom gördüğüm en iyilerden biri. Bunu ona vereceğim. Ama bir dahaki sefere onu yenmenin yolunu bulmanı isterim."
+    },
+    {
+      "id": "AkoyaPlayerWonVsUtula",
+      "topic": "Akoya Player Won Vs Utula",
+      "en": "Thank you for defeating Utula. Perhaps this may teach him some humility. I doubt it, but I still have hope.",
+      "tr": "Utula'yı yendiğin için teşekkürler. Belki bu ona biraz alçakgönüllülük öğretir. Şüpheliyim ama yine de umudum var."
+    },
+    {
+      "id": "AkoyaPlayerLostVsUtula",
+      "topic": "Akoya Player Lost Vs Utula",
+      "en": "If that battle had happened in life, Utula would be carving out your heart right now.",
+      "tr": "O savaş hayatta olsaydı, Utula şu an yüreğini oyuyor olurdu."
+    },
+    {
+      "id": "AkoyaPlayerWonVsAhuana",
+      "topic": "Akoya Player Won Vs Ahuana",
+      "en": "Your battle with Ahuana was engaging to watch. I think she might have gone a bit easy on you, but you did win, and that is all that matters.",
+      "tr": "Ahuana'yla savaşını izlemek ilginçti. Bana biraz yumuşak davrandığını düşünüyorum ama kazandın ve önemli olan o."
+    },
+    {
+      "id": "AkoyaPlayerLostVsAhuana",
+      "topic": "Akoya Player Lost Vs Ahuana",
+      "en": "Ahuana may speak kindly, but she is a true follower of the Way. You will need great strength to defeat her.",
+      "tr": "Ahuana nazik konuşabilir ama gerçek bir Yol takipçisidir. Onu yenmek için büyük güce ihtiyacın olacak."
+    },
+    {
+      "id": "AkoyaPlayerWonVsTawhanuku",
+      "topic": "Akoya Player Won Vs Tawhanuku",
+      "en": "I hope Tawhanuku did not see her loss coming.",
+      "tr": "Umarım Tawhanuku kaybını önceden görmemiştir."
+    },
+    {
+      "id": "AkoyaPlayerLostVsTawhanuku",
+      "topic": "Akoya Player Lost Vs Tawhanuku",
+      "en": "How shameful of her, to take a battle while already knowing the outcome. You must defeat Tawhanuku next time, outsider.",
+      "tr": "Sonucu önceden bilerek bir savaşa girmek ne utanç verici. Bir dahaki sefere Tawhanuku'yu yenmelisin, yabancı."
+    },
+    {
+      "id": "AkoyaPlayerWonVsRakiata",
+      "topic": "Akoya Player Won Vs Rakiata",
+      "en": "I am surprised that you managed to defeat Rakiata. Well done.",
+      "tr": "Rakiata'yı yenebilmene şaşırdım. Aferin."
+    },
+    {
+      "id": "AkoyaPlayerLostVsRakiata",
+      "topic": "Akoya Player Lost Vs Rakiata",
+      "en": "Rakiata has a fighting style all her own. It will take some time to adapt to it. Train hard for next time.",
+      "tr": "Rakiata'nın kendine has bir dövüş tarzı var. Ona alışmak biraz zaman alacak. Bir dahaki sefere sıkı çalış."
+    },
+    {
+      "id": "AkoyaPlayerWonAgainstThem",
+      "topic": "Akoya Player Won Against Them",
+      "en": "Defeat stings, but I am pleased you have embraced our Way. You have my respect.",
+      "tr": "Yenilgi acıtır ama Yolumuzu benimsemene sevindim. Saygımı kazandın."
+    },
+    {
+      "id": "AkoyaPlayerLostAgainstThem",
+      "topic": "Akoya Player Lost Against Them",
+      "en": "Victory must be earned. It is not so easily achieved.",
+      "tr": "Zafer kazanılmalıdır. Bu kadar kolay elde edilmez."
+    },
+    {
+      "id": "AkoyaPlayerWonNeutral",
+      "topic": "Akoya Player Won Neutral",
+      "en": "You fight like no warrior I have ever seen. Perhaps we should invite more outsiders here, to bring us new knowledge.",
+      "tr": "Gördüğüm hiçbir savaşçıya benzemeyen bir dövüşün var. Belki bize yeni bilgiler getirsinler diye buraya daha çok yabancı davet etmeliyiz."
+    },
+    {
+      "id": "AkoyaPlayerLostNeutral",
+      "topic": "Akoya Player Lost Neutral",
+      "en": "Clearly, the Karui styles of fighting are superior, but I see potential in you. Perhaps, with enough training, you will have something to teach us.",
+      "tr": "Karui dövüş tarzları açıkça üstün ama sende potansiyel görüyorum. Belki yeterince eğitimle bize öğretecek bir şeyin olur."
+    },
+    {
+      "id": "AkoyaCommentOnPurchaseItemAhuana",
+      "topic": "Akoya Comment On Purchase Item Ahuana",
+      "en": "Interesting choice...",
+      "tr": "İlginç seçim..."
+    },
+    {
+      "id": "AkoyaCommentOnPurchaseItemKiloava",
+      "topic": "Akoya Comment On Purchase Item Kiloava",
+      "en": "Hmm... curious...",
+      "tr": "Hmm... merak uyandırıcı..."
+    },
+    {
+      "id": "AkoyaCommentOnPurchaseEliteAhuana",
+      "topic": "Akoya Comment On Purchase Elite Ahuana",
+      "en": "Ahuana's warriors always fight with honour.",
+      "tr": "Ahuana'nın savaşçıları hep onurla dövüşür."
+    },
+    {
+      "id": "AkoyaCommentOnPurchaseEliteKiloava",
+      "topic": "Akoya Comment On Purchase Elite Kiloava",
+      "en": "A formidable choice.",
+      "tr": "Müthiş bir seçim."
+    },
+    {
+      "id": "AkoyaConversationWithAhuanaOne",
+      "topic": "Akoya Conversation With Ahuana One",
+      "en": "Same as every other day down here.",
+      "tr": "Burada her gün aynı."
+    },
+    {
+      "id": "AkoyaConversationWithAhuanaTwo",
+      "topic": "Akoya Conversation With Ahuana Two",
+      "en": "Actually... yes!",
+      "tr": "Aslında... evet!"
+    },
+    {
+      "id": "AkoyaConversationWithKiloavaOne",
+      "topic": "Akoya Conversation With Kiloava One",
+      "en": "Can you believe Hinekora accepted Kaom here?",
+      "tr": "Hinekora'nın Kaom'u buraya kabul ettiğine inanabiliyor musun?"
+    },
+    {
+      "id": "AkoyaConversationWithKiloavaTwo",
+      "topic": "Akoya Conversation With Kiloava Two",
+      "en": "Perhaps it is a chance to enact our vengeance...",
+      "tr": "Belki intikamımızı almak için bir fırsattır..."
+    },
+    {
+      "id": "AkoyaRandomShout1",
+      "topic": "Akoya Random Shout 1",
+      "en": "Stop running! This is a sacred place!",
+      "tr": "Koşmayı bırak! Burası kutsal bir yer!"
+    },
+    {
+      "id": "AkoyaRandomShout2",
+      "topic": "Akoya Random Shout 2",
+      "en": "Stop running! This is a sacred place!",
+      "tr": "Koşmayı bırak! Burası kutsal bir yer!"
+    },
+    {
+      "id": "AkoyaGossipTukohamaPreDefeat",
+      "topic": "Akoya Gossip Tukohama Pre Defeat",
+      "en": "Our Father of War was the first to put axes in Karui hands. We learned that we could take from this world rather than accept what was given. Many of the other gods are generous, but why should we subsist in harmony with the land when we have the strength to be its masters?",
+      "tr": "Savaş Babamız, Karui ellerine baltaları veren ilk kişiydi. Bu dünyadan verileni kabul etmek yerine ondan alabileceğimizi öğrendik. Diğer tanrıların çoğu cömerttir ama toprağın efendisi olabilecek gücümüz varken neden onunla uyum içinde yaşayalım?"
+    },
+    {
+      "id": "AkoyaGossipTukohamaPostDefeat",
+      "topic": "Akoya Gossip Tukohama Post Defeat",
+      "en": "You have wounded us, outsider. Though he has slept for thousands of years, Tukohama plays a very real role in our cultural and spiritual lives. He helped create the Way, and he set the Ngakuramakoi on the proper path. With the defeat of our god, my tribe will suffer a mark of shame and a spiritual restlessness that I cannot overstate. I understand why you did what you did, and I will try to remain fair to you, but I am not certain I can ever forgive what you've done.",
+      "tr": "Bizi yaraladın, yabancı. Tukohama binlerce yıldır uyuyor olsa da kültürel ve manevi hayatımızda çok gerçek bir rolü var. Yol'un oluşmasına yardım etti ve Ngakuramakoi'yi doğru yola soktu. Tanrımızın yenilgisiyle kabilem bir utanç lekesi ve anlatamayacağım bir manevi huzursuzluk taşıyacak. Neden öyle yaptığını anlıyorum ve sana adil kalmaya çalışacağım ama yaptığını bir gün affedebileceğimden emin değilim."
+    },
+    {
+      "id": "AkoyaGossipNgakuramakoi",
+      "topic": "Akoya Gossip Ngakuramakoi",
+      "en": "That word, 'Karui,' is an informal name for anyone of the blood, whether a chieftain, a child, or a <i>{kaivana}. The Ngakuramakoi, however, are those who truly comprise our culture. They must be followers of the Way, and they must have passed their test of adulthood, at the Isle of Shrikes or elsewhere. A great warrior does not have to be Karui by blood to become Ngakuramakoi. It is rare, but it does happen. I shall be watching you with great interest.",
+      "tr": "O 'Karui' sözcüğü, ister şef ister çocuk ister <i>{kaivana} olsun, kandan gelen herkes için gayriresmî bir addır. Ngakuramakoi ise kültürümüzü gerçekten oluşturanlardır. Yol'un takipçisi olmalı ve Shrike Adası'nda ya da başka bir yerde yetişkinlik sınavını geçmiş olmalılar. Büyük bir savaşçının Ngakuramakoi olması için kanla Karui olması gerekmez. Nadirdir ama olur. Seni büyük bir ilgiyle izleyeceğim."
+    },
+    {
+      "id": "AkoyaGossipNgamahu",
+      "topic": "Akoya Gossip Ngamahu",
+      "en": "Thousands of years before I was born, the Tukohama Tribe and the Ngamahu Tribe were in continual conflict. A cycle of vengeance kept the two groups raiding each other, and they were beginning to lose their superior positions. There was a danger of the other tribes becoming dominant. To put an end to it, Ngamahu and Tukohama went through the traditions together. Tukohama aided her in the forging of a legendary axe, while her ring, a sign of fire and fertility, was given to us. Eventually, her ring passed down to me. Kaom took it, and my head, when he slew me in his bid to unite the tribes. It is our Way, but my defeat still stings.",
+      "tr": "Ben doğmadan binlerce yıl önce Tukohama Kabilesi ile Ngamahu Kabilesi sürekli çatışma içindeydi. Bir intikam döngüsü iki grubu birbirine akın etmeye sürüklüyor, üstün konumlarını kaybetmeye başlıyorlardı. Diğer kabilelerin baskın hâle gelme tehlikesi vardı. Buna son vermek için Ngamahu ve Tukohama gelenekleri birlikte yaşadı. Tukohama onun efsanevi bir balta dövmesine yardım etti, ateşin ve bereketin simgesi olan yüzüğü de bize verildi. Sonunda yüzüğü bana geçti. Kaom, kabileleri birleştirme çabasında beni öldürdüğünde onu da başımı da aldı. Bu bizim Yolumuz ama yenilgim hâlâ acıtıyor."
+    },
+    {
+      "id": "AkoyaGossipTawhanuku",
+      "topic": "Akoya Gossip Tawhanuku",
+      "en": "I don't know what to make of the Hinekora tribe. They have always lived halfway in death and halfway in life. Their eyes are elsewhere, and their words are meaningless. They have some kind of strength, but I don't know what to make of it, and I certainly don't feel they are passing down any wisdom to their descendants when they speak in riddles. Maybe it's just the particular warriors here? I can't imagine their children talking in prophecies and enigmas.",
+      "tr": "Hinekora kabilesini ne yapacağımı bilemiyorum. Hep yarı ölümde, yarı yaşamda yaşadılar. Gözleri başka yerde, sözleri anlamsız. Bir tür güçleri var ama ne olduğunu çözemiyorum ve bilmece gibi konuşurlarken torunlarına bir bilgelik aktardıklarını kesinlikle sanmıyorum. Belki de sadece buradaki belirli savaşçılar öyledir? Çocuklarının kehanetler ve muammalarla konuştuğunu hayal bile edemiyorum."
+    },
+    {
+      "id": "AkoyaGossipDeath",
+      "topic": "Akoya Gossip Death",
+      "en": "My battle with Kaom began at sunrise. Our warriors were assembled on either side, ready to slaughter each other, but neither of us gave the sign. By dawn's light, we fought on the sand, axe against axe. Kaom was strong, but arrogant, which showed through in his fighting style. When he overextended himself, I made him pay for it in blood. However, his greater strength kept me on the defensive. Every hour, the <i>{hatungo} called a truce, and we drank, ate, and were tended to. By nightfall, Kaom and I were moving like turtles, guarding ourselves behind our axes and taking only the most calculated movements. Eventually, he overextended again, and I dealt him a heavy wound to his chest—but this was an acceptable sacrifice he had made on purpose. He broke my knee with the end of his axe handle, and that was it. He gave me a warrior's death, rather than leave me broken on the sands. I would not have had it any other way.",
+      "tr": "Kaom'la savaşım gün doğarken başladı. Savaşçılarımız iki yanda dizilmişti, birbirini katletmeye hazırdı ama ikimiz de işareti vermedik. Şafak ışığında kumda baltaya karşı baltayla dövüştük. Kaom güçlüydü ama kibirliydi, bu dövüş tarzında belli oluyordu. Fazla uzandığında bunun bedelini kanla ödettim. Ancak üstün gücü beni savunmada tuttu. Her saat başı <i>{hatungo} ateşkes ilan etti, içtik, yedik, yaralarımız sarıldı. Gece olduğunda Kaom'la ben kaplumbağalar gibi hareket ediyorduk, baltalarımızın arkasında korunuyor, yalnızca en hesaplı hamleleri yapıyorduk. Sonunda yine fazla uzandı ve göğsüne ağır bir yara açtım; ama bu bilerek verdiği kabul edilebilir bir fedakârlıktı. Balta sapının ucuyla dizimi kırdı ve iş bitti. Beni kumda paramparça bırakmak yerine bana bir savaşçı ölümü verdi. Başka türlüsünü istemezdim."
+    },
+    {
+      "id": "AkoyaGossipUtula",
+      "topic": "Akoya Gossip Utula",
+      "en": "Now Utula has been accepted here, and his fiery words make me wary. I believe in the traditional and unchanging Way, but Utula wants to tear it all down. I fear he is seeking to fulfil Kitava's vow. We must show him how wrong he is.",
+      "tr": "Şimdi Utula buraya kabul edildi ve ateşli sözleri beni tedirgin ediyor. Ben geleneksel ve değişmez Yol'a inanırım ama Utula hepsini yıkmak istiyor. Kitava'nın yeminini yerine getirmeye çalıştığından korkuyorum. Ona ne kadar yanıldığını göstermeliyiz."
+    },
+    {
+      "id": "AkoyaGossipAhuana",
+      "topic": "Akoya Gossip Ahuana",
+      "en": "Like Ramako in stories, Ahuana is a ray of light in this dark place. The Halls of the Dead are a good thing, but the years keep passing, and weigh heavily on all of us. Kahuturoa was one of the first souls here, and I fear becoming like him. Right now, after only three centuries or so, I can still take the Way seriously and uphold all of our traditions with pride. What will I be like in thousands of years? With good friends like Ahuana remaining positive, perhaps I can make it to the end with my dignity.",
+      "tr": "Hikâyelerdeki Ramako gibi Ahuana da bu karanlık yerde bir ışık huzmesi. Halls of the Dead iyi bir şey ama yıllar geçiyor ve hepimizin üzerine ağır geliyor. Kahuturoa buradaki ilk ruhlardan biriydi ve onun gibi olmaktan korkuyorum. Şu an üç yüzyıl kadar geçmişken Yol'u hâlâ ciddiye alabiliyor, bütün geleneklerimizi gururla sürdürebiliyorum. Binlerce yıl sonra nasıl olacağım? Ahuana gibi iyi arkadaşlar olumlu kalırsa belki sonuna kadar onurumla ulaşabilirim."
+    },
+    {
+      "id": "AkoyaGossipKiloava",
+      "topic": "Akoya Gossip Kiloava",
+      "en": "Kiloava makes grand claims about his own abilities, but he backs them up with the strength to win. I care little for bluster, so long as the warriors in these Halls adhere to the Way.",
+      "tr": "Kiloava kendi becerileri hakkında büyük iddialarda bulunur ama bunları kazanma gücüyle destekler. Bu Halls'taki savaşçılar Yol'a bağlı kaldıkça gürültüye pek aldırmam."
+    },
+    {
+      "id": "AkoyaGossipTheEndOfTime",
+      "topic": "Akoya Gossip The End Of Time",
+      "en": "Personally, I hope it will not be too long before the end. I have already existed three centuries longer than I was alive. Each tribe has its own belief about how the world will end, but you must understand, these tales do not conflict. They are all correct. Our traditional expectations are not literal.\r\n\r\nOur <i>{hatungo} speaks of a time when all Ngakuramakoi will become so strong, and so skilled at warfare, that every man and woman will seek to become their own chieftain. Blood lust will take over the people, and war will continue until only one warrior remains. That warrior will be the strongest that ever lived in all of history, and he will die soon after from his wounds. His fallen body will become the new world, and his blood, the rivers. His dying warcry will become the sky, and his fierce eyes will become the new Sun and Moon. Of course, this is not a literal tale. It is meant to give us a sense of place in a chaotic existence. There is immense value in this. Our traditions give us meaning and purpose, that is why I have dedicated my life—and my death—to upholding them. Otherwise, we would be adrift, and full of fear.",
+      "tr": "Şahsen sonun çok uzakta olmamasını umuyorum. Yaşadığımdan üç yüzyıl fazla var oldum. Her kabilenin dünyanın nasıl biteceğine dair kendi inancı var, ama anlamalısın ki bu hikâyeler çelişmez. Hepsi doğru. Geleneksel beklentilerimiz harfi harfine değil.\r\n\r\n<i>{Hatungo}'muz tüm Ngakuramakoi'nin o kadar güçleneceği ve savaşta o kadar becerikli olacağı bir zamandan söz eder ki, her kadın ve erkek kendi şefi olmak isteyecek. Kan arzusu halkı ele geçirecek ve savaş tek bir savaşçı kalana dek sürecek. O savaşçı tarih boyunca yaşamış en güçlü olacak ve kısa süre sonra yaralarından ölecek. Düşen bedeni yeni dünya, kanı nehirler olacak. Ölürken attığı savaş çığlığı gökyüzü, azgın gözleri yeni Güneş ve Ay olacak. Elbette bu harfi harfine bir hikâye değil. Kaotik bir varoluşta bize bir yer duygusu vermek için. Bunun çok büyük bir değeri var. Gelenekler bize anlam ve amaç verir, bu yüzden hayatımı ve ölümümü onları sürdürmeye adadım. Yoksa başıboş ve korku dolu olurduk."
+    },
+    {
+      "id": "AkoyaGossipTheReturnOfTheGods",
+      "topic": "Akoya Gossip The Return Of The Gods",
+      "en": "Like many others, the Karui gods have awakened, but aside from Tukohama and Kitava, we have heard nothing of their activities. They walk Wraeclast like in times of old, so—where are they? Our descendants come to us and ask us when the gods will return home. For this, we have no answer. Even Hinekora seems unwilling to speak on what she sees.",
+      "tr": "Birçokları gibi Karui tanrıları da uyandı ama Tukohama ve Kitava dışında faaliyetleri hakkında hiçbir şey duymadık. Eski zamanlardaki gibi Wraeclast'te geziyorlar, öyleyse... neredeler? Torunlarımız bize gelip tanrıların ne zaman eve döneceğini soruyor. Buna cevabımız yok. Hinekora bile gördüklerinden söz etmek istemiyor."
+    }
+  ]
+}

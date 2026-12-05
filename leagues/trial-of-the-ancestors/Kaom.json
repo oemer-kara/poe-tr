@@ -1,0 +1,780 @@
+{
+  "npc": "Kaom",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralKaomWeaklingsRandom",
+      "topic": "Ancestral Kaom Weaklings Random",
+      "en": "Weaklings!",
+      "tr": "Zayıflar!"
+    },
+    {
+      "id": "AncestralKaomWeaklings2",
+      "topic": "Ancestral Kaom Weaklings 2",
+      "en": "Weaklings!",
+      "tr": "Zayıflar!"
+    },
+    {
+      "id": "AncestralKaomWeaklings3",
+      "topic": "Ancestral Kaom Weaklings 3",
+      "en": "Weaklings!",
+      "tr": "Zayıflar!"
+    },
+    {
+      "id": "AncestralKaomEnoughRandom",
+      "topic": "Ancestral Kaom Enough Random",
+      "en": "Enough!",
+      "tr": "Yeter!"
+    },
+    {
+      "id": "AncestralKaomEnough2",
+      "topic": "Ancestral Kaom Enough 2",
+      "en": "Enough!",
+      "tr": "Yeter!"
+    },
+    {
+      "id": "AncestralKaomEnough3",
+      "topic": "Ancestral Kaom Enough 3",
+      "en": "Enough!",
+      "tr": "Yeter!"
+    },
+    {
+      "id": "KaomLikesPlayerIsChampion",
+      "topic": "Kaom Likes Player Is Champion",
+      "en": "Entertain us once more, makanga!",
+      "tr": "Bizi bir kez daha eğlendir, makanga!"
+    },
+    {
+      "id": "KaomNeutralPlayerIsChampion",
+      "topic": "Kaom Neutral Player Is Champion",
+      "en": "This will be a glorious battle!",
+      "tr": "Bu görkemli bir savaş olacak!"
+    },
+    {
+      "id": "KaomDislikesPlayerIsChampion",
+      "topic": "Kaom Dislikes Player Is Champion",
+      "en": "The Karui will take back our honour!",
+      "tr": "Karui onurunu geri alacak!"
+    },
+    {
+      "id": "KaomLikesPlayerLostLast",
+      "topic": "Kaom Likes Player Lost Last",
+      "en": "Let your warrior spirit take over, outsider!",
+      "tr": "Savaşçı ruhunun seni ele geçirmesine izin ver, yabancı!"
+    },
+    {
+      "id": "KaomNeutralPlayerLostLast",
+      "topic": "Kaom Neutral Player Lost Last",
+      "en": "Make it quick!",
+      "tr": "Çabuk bitir!"
+    },
+    {
+      "id": "KaomDislikesPlayerLostLast",
+      "topic": "Kaom Dislikes Player Lost Last",
+      "en": "This is a waste of time.",
+      "tr": "Bu zaman kaybı."
+    },
+    {
+      "id": "KaomLikesPlayerNoRecord",
+      "topic": "Kaom Likes Player No Record",
+      "en": "Perhaps we shall witness a spectacle.",
+      "tr": "Belki bir gösteriye tanık oluruz."
+    },
+    {
+      "id": "KaomNeutralPlayerNoRecord",
+      "topic": "Kaom Neutral Player No Record",
+      "en": "Let's see something new.",
+      "tr": "Yeni bir şey görelim."
+    },
+    {
+      "id": "KaomDislikesPlayerNoRecord",
+      "topic": "Kaom Dislikes Player No Record",
+      "en": "This should be quick. Get it over with!",
+      "tr": "Bu çabuk olmalı. Bitir şunu!"
+    },
+    {
+      "id": "KaomCommentsOnRakiata",
+      "topic": "Kaom Comments On Rakiata",
+      "en": "Rakiata, try to keep your head this time!",
+      "tr": "Rakiata, bu sefer kafanı korumaya bak!"
+    },
+    {
+      "id": "KaomCommentsOnIkiaho",
+      "topic": "Kaom Comments On Ikiaho",
+      "en": "Ikiaho! Show them what that frozen heart of yours can do!",
+      "tr": "Ikiaho! O donmuş kalbinin neler yapabildiğini göster onlara!"
+    },
+    {
+      "id": "KaomCommentsOnKiloava",
+      "topic": "Kaom Comments On Kiloava",
+      "en": "Kiloava is a former Herald of War for a reason!",
+      "tr": "Kiloava'nın eski Savaş Elçisi olmasının bir sebebi var!"
+    },
+    {
+      "id": "KaomCommentsOnTawhanuku",
+      "topic": "Kaom Comments On Tawhanuku",
+      "en": "None can stand against the children of the Mother of Death!",
+      "tr": "Ölüm Anası'nın çocuklarına kimse karşı duramaz!"
+    },
+    {
+      "id": "KaomCommentsOnMaata",
+      "topic": "Kaom Comments On Maata",
+      "en": "Let's see how the peacemaker does battle!",
+      "tr": "Barışçının savaşı nasıl yaptığını görelim!"
+    },
+    {
+      "id": "KaomCommentsOnUtula",
+      "topic": "Kaom Comments On Utula",
+      "en": "Show them the savageness of a true warrior, Utula!",
+      "tr": "Gerçek bir savaşçının vahşetini göster onlara, Utula!"
+    },
+    {
+      "id": "KaomCommentsOnAhuana",
+      "topic": "Kaom Comments On Ahuana",
+      "en": "Fight with honour, daughter of Hyrri!",
+      "tr": "Onurla dövüş, Hyrri'nin kızı!"
+    },
+    {
+      "id": "KaomCommentsOnAkoya",
+      "topic": "Kaom Comments On Akoya",
+      "en": "Akoya! Honour the old ways!",
+      "tr": "Akoya! Eski yollara saygı göster!"
+    },
+    {
+      "id": "KaomCommentsOnKahuturoa",
+      "topic": "Kaom Comments On Kahuturoa",
+      "en": "Let's see what those cowardly night fighters can do!",
+      "tr": "Şu korkak gece savaşçılarının neler yapabildiğini görelim!"
+    },
+    {
+      "id": "KaomFightBeginsPlayerWonLast1",
+      "topic": "Kaom Fight Begins Player Won Last 1",
+      "en": "No one, living or dead, defeats Kaom twice.",
+      "tr": "Yaşayan ya da ölü, Kaom'u kimse iki kez yenemez."
+    },
+    {
+      "id": "KaomFightBeginsPlayerLostLast1",
+      "topic": "Kaom Fight Begins Player Lost Last 1",
+      "en": "Last we fought, you lost. Nothing has changed.",
+      "tr": "Son dövüştüğümüzde kaybettin. Hiçbir şey değişmedi."
+    },
+    {
+      "id": "KaomFightBeginsPlayerMoreSoldiers1",
+      "topic": "Kaom Fight Begins Player More Soldiers 1",
+      "en": "My warriors have always fought outnumbered. This will be no different.",
+      "tr": "Savaşçılarım hep sayıca az dövüştü. Bu da farklı olmayacak."
+    },
+    {
+      "id": "KaomFightBeginsPlayerLessSoldiers1",
+      "topic": "Kaom Fight Begins Player Less Soldiers 1",
+      "en": "You seek to take us on with so few warriors? You are a fool!",
+      "tr": "Bu kadar az savaşçıyla bize karşı mı çıkmak istiyorsun? Sen bir budalasın!"
+    },
+    {
+      "id": "KaomFightBeginsPlayerMoreItems1",
+      "topic": "Kaom Fight Begins Player More Items 1",
+      "en": "You are well-equipped. It won't help you.",
+      "tr": "İyi donatılmışsın. Bu sana yardım etmeyecek."
+    },
+    {
+      "id": "KaomFightBeginsPlayerLessItems1",
+      "topic": "Kaom Fight Begins Player Less Items 1",
+      "en": "You should have better prepared for battle.",
+      "tr": "Savaşa daha iyi hazırlanmalıydın."
+    },
+    {
+      "id": "KaomFightBeginsPlayerMoreFieldItems1",
+      "topic": "Kaom Fight Begins Player More Field Items 1",
+      "en": "Like you, the Eternals had the terrain advantage. They still died.",
+      "tr": "Senin gibi Eternals de arazi avantajına sahipti. Yine de öldüler."
+    },
+    {
+      "id": "KaomFightBeginsPlayerLessFieldItems1",
+      "topic": "Kaom Fight Begins Player Less Field Items 1",
+      "en": "We control this battlefield. The outcome is certain.",
+      "tr": "Bu savaş alanını biz kontrol ediyoruz. Sonuç kesin."
+    },
+    {
+      "id": "KaomWarcry1",
+      "topic": "Kaom Warcry 1",
+      "en": "Ngamahu, lend us your fire!",
+      "tr": "Ngamahu, ateşini bize ver!"
+    },
+    {
+      "id": "KaomWarcry2",
+      "topic": "Kaom Warcry 2",
+      "en": "Ngamahu, lend us your fire!",
+      "tr": "Ngamahu, ateşini bize ver!"
+    },
+    {
+      "id": "KaomWarcry3",
+      "topic": "Kaom Warcry 3",
+      "en": "To battle!",
+      "tr": "Savaşa!"
+    },
+    {
+      "id": "KaomWarcry4",
+      "topic": "Kaom Warcry 4",
+      "en": "To battle!",
+      "tr": "Savaşa!"
+    },
+    {
+      "id": "KaomWarcry5",
+      "topic": "Kaom Warcry 5",
+      "en": "Warriors, attack!",
+      "tr": "Savaşçılar, saldırın!"
+    },
+    {
+      "id": "KaomWarcry6",
+      "topic": "Kaom Warcry 6",
+      "en": "Warriors, attack!",
+      "tr": "Savaşçılar, saldırın!"
+    },
+    {
+      "id": "KaomTeamTotemDestroyed1",
+      "topic": "Kaom Team Totem Destroyed 1",
+      "en": "Victory requires sacrifice!",
+      "tr": "Zafer fedakârlık ister!"
+    },
+    {
+      "id": "KaomTeamTotemDestroyed2",
+      "topic": "Kaom Team Totem Destroyed 2",
+      "en": "Victory requires sacrifice!",
+      "tr": "Zafer fedakârlık ister!"
+    },
+    {
+      "id": "KaomTeamTotemDestroyed3",
+      "topic": "Kaom Team Totem Destroyed 3",
+      "en": "We will persevere!",
+      "tr": "Sebat edeceğiz!"
+    },
+    {
+      "id": "KaomTeamTotemDestroyed4",
+      "topic": "Kaom Team Totem Destroyed 4",
+      "en": "We will persevere!",
+      "tr": "Sebat edeceğiz!"
+    },
+    {
+      "id": "KaomTeamTotemDestroyed5",
+      "topic": "Kaom Team Totem Destroyed 5",
+      "en": "You've accomplished nothing!",
+      "tr": "Hiçbir şey başaramadın!"
+    },
+    {
+      "id": "KaomTeamTotemDestroyed6",
+      "topic": "Kaom Team Totem Destroyed 6",
+      "en": "You've accomplished nothing!",
+      "tr": "Hiçbir şey başaramadın!"
+    },
+    {
+      "id": "KaomTotemDestroyed1",
+      "topic": "Kaom Totem Destroyed 1",
+      "en": "My warriors cannot possibly win now...",
+      "tr": "Savaşçılarımın artık kazanması imkânsız..."
+    },
+    {
+      "id": "KaomTotemDestroyed2",
+      "topic": "Kaom Totem Destroyed 2",
+      "en": "My warriors cannot possibly win now...",
+      "tr": "Savaşçılarımın artık kazanması imkânsız..."
+    },
+    {
+      "id": "KaomTotemDestroyed3",
+      "topic": "Kaom Totem Destroyed 3",
+      "en": "Ridiculous!",
+      "tr": "Saçmalık!"
+    },
+    {
+      "id": "KaomTotemDestroyed4",
+      "topic": "Kaom Totem Destroyed 4",
+      "en": "Ridiculous!",
+      "tr": "Saçmalık!"
+    },
+    {
+      "id": "KaomTotemDestroyed5",
+      "topic": "Kaom Totem Destroyed 5",
+      "en": "Impossible!",
+      "tr": "İmkânsız!"
+    },
+    {
+      "id": "KaomTotemDestroyed6",
+      "topic": "Kaom Totem Destroyed 6",
+      "en": "Impossible!",
+      "tr": "İmkânsız!"
+    },
+    {
+      "id": "KaomYourTeamTotemDestroyed1",
+      "topic": "Kaom Your Team Totem Destroyed 1",
+      "en": "One less to stand against us!",
+      "tr": "Karşımıza çıkan bir eksildi!"
+    },
+    {
+      "id": "KaomYourTeamTotemDestroyed2",
+      "topic": "Kaom Your Team Totem Destroyed 2",
+      "en": "One less to stand against us!",
+      "tr": "Karşımıza çıkan bir eksildi!"
+    },
+    {
+      "id": "KaomYourTeamTotemDestroyed3",
+      "topic": "Kaom Your Team Totem Destroyed 3",
+      "en": "Our war has only just begun!",
+      "tr": "Savaşımız daha yeni başladı!"
+    },
+    {
+      "id": "KaomYourTeamTotemDestroyed4",
+      "topic": "Kaom Your Team Totem Destroyed 4",
+      "en": "Our war has only just begun!",
+      "tr": "Savaşımız daha yeni başladı!"
+    },
+    {
+      "id": "KaomYourTeamTotemDestroyed5",
+      "topic": "Kaom Your Team Totem Destroyed 5",
+      "en": "Keep up the assault!",
+      "tr": "Saldırıya devam!"
+    },
+    {
+      "id": "KaomYourTeamTotemDestroyed6",
+      "topic": "Kaom Your Team Totem Destroyed 6",
+      "en": "Keep up the assault!",
+      "tr": "Saldırıya devam!"
+    },
+    {
+      "id": "KaomYourTotemDestroyed1",
+      "topic": "Kaom Your Totem Destroyed 1",
+      "en": "Victory is inevitable now!",
+      "tr": "Zafer artık kaçınılmaz!"
+    },
+    {
+      "id": "KaomYourTotemDestroyed2",
+      "topic": "Kaom Your Totem Destroyed 2",
+      "en": "Victory is inevitable now!",
+      "tr": "Zafer artık kaçınılmaz!"
+    },
+    {
+      "id": "KaomYourTotemDestroyed3",
+      "topic": "Kaom Your Totem Destroyed 3",
+      "en": "You never had a chance.",
+      "tr": "Hiç şansın yoktu."
+    },
+    {
+      "id": "KaomYourTotemDestroyed4",
+      "topic": "Kaom Your Totem Destroyed 4",
+      "en": "You never had a chance.",
+      "tr": "Hiç şansın yoktu."
+    },
+    {
+      "id": "KaomYourTotemDestroyed5",
+      "topic": "Kaom Your Totem Destroyed 5",
+      "en": "The Karui always win.",
+      "tr": "Karui her zaman kazanır."
+    },
+    {
+      "id": "KaomYourTotemDestroyed6",
+      "topic": "Kaom Your Totem Destroyed 6",
+      "en": "The Karui always win.",
+      "tr": "Karui her zaman kazanır."
+    },
+    {
+      "id": "KaomCommentDefeatedYou1",
+      "topic": "Kaom Comment Defeated You 1",
+      "en": "How did you think this would go when you challenged me? You fought well. Just... not well enough.",
+      "tr": "Bana meydan okuduğunda bunun nasıl sonuçlanacağını sanmıştın? İyi dövüştün. Sadece... yeterince iyi değildin."
+    },
+    {
+      "id": "KaomCommentDefeatedYou2",
+      "topic": "Kaom Comment Defeated You 2",
+      "en": "How did you think this would go when you challenged me?",
+      "tr": "Bana meydan okuduğunda bunun nasıl sonuçlanacağını sanmıştın?"
+    },
+    {
+      "id": "KaomCommentsWhenDefeated1",
+      "topic": "Kaom Comments When Defeated 1",
+      "en": "Disgraceful!",
+      "tr": "Rezalet!"
+    },
+    {
+      "id": "KaomCommentPurchaseItem1",
+      "topic": "Kaom Comment Purchase Item 1",
+      "en": "You can always depend on that which was forged by the Mother of Fire.",
+      "tr": "Ateş Anası'nın dövdüğüne her zaman güvenebilirsin."
+    },
+    {
+      "id": "KaomCommentPurchaseItem2",
+      "topic": "Kaom Comment Purchase Item 2",
+      "en": "You can always depend on that which was forged by the Mother of Fire.",
+      "tr": "Ateş Anası'nın dövdüğüne her zaman güvenebilirsin."
+    },
+    {
+      "id": "KaomCommentPurchaseItem3",
+      "topic": "Kaom Comment Purchase Item 3",
+      "en": "It will serve you well.",
+      "tr": "Sana iyi hizmet edecek."
+    },
+    {
+      "id": "KaomCommentPurchaseItem4",
+      "topic": "Kaom Comment Purchase Item 4",
+      "en": "It will serve you well.",
+      "tr": "Sana iyi hizmet edecek."
+    },
+    {
+      "id": "KaomCommentPurchaseFieldItem1",
+      "topic": "Kaom Comment Purchase Field Item 1",
+      "en": "Strategy is everything.",
+      "tr": "Strateji her şeydir."
+    },
+    {
+      "id": "KaomCommentPurchaseFieldItem2",
+      "topic": "Kaom Comment Purchase Field Item 2",
+      "en": "Strategy is everything.",
+      "tr": "Strateji her şeydir."
+    },
+    {
+      "id": "KaomCommentPurchaseFieldItem3",
+      "topic": "Kaom Comment Purchase Field Item 3",
+      "en": "Control the battlefield, control the outcome.",
+      "tr": "Savaş alanını kontrol et, sonucu kontrol et."
+    },
+    {
+      "id": "KaomCommentPurchaseFieldItem4",
+      "topic": "Kaom Comment Purchase Field Item 4",
+      "en": "Control the battlefield, control the outcome.",
+      "tr": "Savaş alanını kontrol et, sonucu kontrol et."
+    },
+    {
+      "id": "KaomCommentInspectRecruits1",
+      "topic": "Kaom Comment Inspect Recruits 1",
+      "en": "There are no finer warriors.",
+      "tr": "Bunlardan daha iyi savaşçı yok."
+    },
+    {
+      "id": "KaomCommentInspectRecruits2",
+      "topic": "Kaom Comment Inspect Recruits 2",
+      "en": "There are no finer warriors.",
+      "tr": "Bunlardan daha iyi savaşçı yok."
+    },
+    {
+      "id": "KaomCommentInspectRecruits3",
+      "topic": "Kaom Comment Inspect Recruits 3",
+      "en": "Who do you wish to recruit?",
+      "tr": "Kimi işe almak istersin?"
+    },
+    {
+      "id": "KaomCommentInspectRecruits4",
+      "topic": "Kaom Comment Inspect Recruits 4",
+      "en": "Who do you wish to recruit?",
+      "tr": "Kimi işe almak istersin?"
+    },
+    {
+      "id": "KaomCommentInspectRecruits5",
+      "topic": "Kaom Comment Inspect Recruits 5",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "KaomCommentInspectRecruits6",
+      "topic": "Kaom Comment Inspect Recruits 6",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "KaomCommentRecruitRecruit1",
+      "topic": "Kaom Comment Recruit Recruit 1",
+      "en": "The correct choice.",
+      "tr": "Doğru seçim."
+    },
+    {
+      "id": "KaomCommentRecruitRecruit2",
+      "topic": "Kaom Comment Recruit Recruit 2",
+      "en": "The correct choice.",
+      "tr": "Doğru seçim."
+    },
+    {
+      "id": "KaomCommentRecruitRecruit3",
+      "topic": "Kaom Comment Recruit Recruit 3",
+      "en": "They will serve you well.",
+      "tr": "Sana iyi hizmet edecekler."
+    },
+    {
+      "id": "KaomCommentRecruitRecruit4",
+      "topic": "Kaom Comment Recruit Recruit 4",
+      "en": "They will serve you well.",
+      "tr": "Sana iyi hizmet edecekler."
+    },
+    {
+      "id": "KaomCommentRecruitRecruit5",
+      "topic": "Kaom Comment Recruit Recruit 5",
+      "en": "Victory is certain with one of my warriors at your side.",
+      "tr": "Savaşçılarımdan biri yanındayken zafer kesin."
+    },
+    {
+      "id": "KaomCommentRecruitRecruit6",
+      "topic": "Kaom Comment Recruit Recruit 6",
+      "en": "Victory is certain with one of my warriors at your side.",
+      "tr": "Savaşçılarımdan biri yanındayken zafer kesin."
+    },
+    {
+      "id": "KaomPlayerWonVsKahuturoa",
+      "topic": "Kaom Player Won Vs Kahuturoa",
+      "en": "It is always a pleasure seeing my enemies laid low.",
+      "tr": "Düşmanlarımın yere serildiğini görmek her zaman bir zevk."
+    },
+    {
+      "id": "KaomPlayerLostVsKahuturoa",
+      "topic": "Kaom Player Lost Vs Kahuturoa",
+      "en": "You lost to the cowardly night fighters. How disappointing.",
+      "tr": "Korkak gece savaşçılarına kaybettin. Ne hayal kırıklığı."
+    },
+    {
+      "id": "KaomPlayerWonVsKiloava",
+      "topic": "Kaom Player Won Vs Kiloava",
+      "en": "Seeing Kiloava humiliated was... satisfying. You fought well.",
+      "tr": "Kiloava'nın aşağılandığını görmek... tatmin ediciydi. İyi dövüştün."
+    },
+    {
+      "id": "KaomPlayerLostVsKiloava",
+      "topic": "Kaom Player Lost Vs Kiloava",
+      "en": "As much as I dislike Kiloava, your loss to him was not unexpected.",
+      "tr": "Kiloava'dan ne kadar hoşlanmasam da ona kaybetmen beklenmedik değildi."
+    },
+    {
+      "id": "KaomPlayerWonVsMaata",
+      "topic": "Kaom Player Won Vs Maata",
+      "en": "No surprise that you defeated the peacemaker.",
+      "tr": "Barışçıyı yenmen şaşırtıcı değil."
+    },
+    {
+      "id": "KaomPlayerLostVsMaata",
+      "topic": "Kaom Player Lost Vs Maata",
+      "en": "How did you manage to lose to the peacemaker?",
+      "tr": "Barışçıya nasıl kaybettin?"
+    },
+    {
+      "id": "KaomPlayerWonVsRakiata",
+      "topic": "Kaom Player Won Vs Rakiata",
+      "en": "You should have cut off Rakiata's head. I did.",
+      "tr": "Rakiata'nın kafasını kesmeliydin. Ben kestim."
+    },
+    {
+      "id": "KaomPlayerLostVsRakiata",
+      "topic": "Kaom Player Lost Vs Rakiata",
+      "en": "Train hard, and take on Rakiata again.",
+      "tr": "Sıkı çalış ve Rakiata'ya bir daha çık."
+    },
+    {
+      "id": "KaomPlayerWonVsAhuana",
+      "topic": "Kaom Player Won Vs Ahuana",
+      "en": "Ahuana goes too easy on newcomers. Don't think you won for any other reason.",
+      "tr": "Ahuana yeni gelenlere fazla yumuşak davranır. Başka bir sebeple kazandığını sanma."
+    },
+    {
+      "id": "KaomPlayerLostVsAhuana",
+      "topic": "Kaom Player Lost Vs Ahuana",
+      "en": "Only the greatest of warriors can take on Ahuana. Don't be ashamed of your loss.",
+      "tr": "Ahuana'yla yalnızca en büyük savaşçılar baş edebilir. Kaybına utanma."
+    },
+    {
+      "id": "KaomPlayerWonVsAkoya",
+      "topic": "Kaom Player Won Vs Akoya",
+      "en": "Akoya upholds our Way, even in defeat. It was an honourable battle.",
+      "tr": "Akoya yenilgide bile Yolumuzu savunur. Onurlu bir savaştı."
+    },
+    {
+      "id": "KaomPlayerLostVsAkoya",
+      "topic": "Kaom Player Lost Vs Akoya",
+      "en": "I enjoyed watching Akoya take you down. She's a very talented warrior.",
+      "tr": "Akoya'nın seni indirişini izlemekten hoşlandım. Çok yetenekli bir savaşçı."
+    },
+    {
+      "id": "KaomPlayerWonVsIkiaho",
+      "topic": "Kaom Player Won Vs Ikiaho",
+      "en": "That was rather impressive. I didn't expect you to defeat Ikiaho.",
+      "tr": "Bu oldukça etkileyiciydi. Ikiaho'yu yenmeni beklemiyordum."
+    },
+    {
+      "id": "KaomPlayerLostVsIkiaho",
+      "topic": "Kaom Player Lost Vs Ikiaho",
+      "en": "No one thaws Ikiaho. Do not be disheartened.",
+      "tr": "Ikiaho'yu kimse çözemez. Yüreğin kırılmasın."
+    },
+    {
+      "id": "KaomPlayerWonVsTawhanuku",
+      "topic": "Kaom Player Won Vs Tawhanuku",
+      "en": "That was a gripping battle against Tawhanuku. I'm certain she saw it coming.",
+      "tr": "Tawhanuku'ya karşı sürükleyici bir savaştı. Eminim o bunu önceden görmüştü."
+    },
+    {
+      "id": "KaomPlayerLostVsTawhanuku",
+      "topic": "Kaom Player Lost Vs Tawhanuku",
+      "en": "Tawhunuku serves Hinekora, and Hinekora sees all. She took that battle knowing she would win.",
+      "tr": "Tawhunuku Hinekora'ya hizmet eder, Hinekora da her şeyi görür. O savaşı kazanacağını bilerek kabul etti."
+    },
+    {
+      "id": "KaomPlayerWonVsUtula",
+      "topic": "Kaom Player Won Vs Utula",
+      "en": "Alright, I'm impressed. Defeating Utula was no small success.",
+      "tr": "Pekâlâ, etkilendim. Utula'yı yenmek küçük bir başarı değil."
+    },
+    {
+      "id": "KaomPlayerLostVsUtula",
+      "topic": "Kaom Player Lost Vs Utula",
+      "en": "Utula is a true Karui warrior. He will win time and time again!",
+      "tr": "Utula gerçek bir Karui savaşçısı. Defalarca kazanacak!"
+    },
+    {
+      "id": "KaomPlayerWonAgainstThem",
+      "topic": "Kaom Player Won Against Them",
+      "en": "You seemed like you needed a win, so I let you have one. It's as simple as that.",
+      "tr": "Bir galibiyete ihtiyacın var gibiydi, ben de bir tane verdim. Bu kadar basit."
+    },
+    {
+      "id": "KaomPlayerLostAgainstThem",
+      "topic": "Kaom Player Lost Against Them",
+      "en": "Do not be disheartened, outsider. You never had a chance against me. There was nothing you could have done.",
+      "tr": "Yüreğin kırılmasın, yabancı. Bana karşı hiç şansın yoktu. Yapabileceğin hiçbir şey yoktu."
+    },
+    {
+      "id": "KaomPlayerWonNeutral",
+      "topic": "Kaom Player Won Neutral",
+      "en": "Your victory was interesting to watch, at the very least.",
+      "tr": "Zaferin en azından izlemesi ilginçti."
+    },
+    {
+      "id": "KaomPlayerLostNeutral",
+      "topic": "Kaom Player Lost Neutral",
+      "en": "You held yourself well against the Karui's greatest warriors. That is all you can really hope for, outsider.",
+      "tr": "Karui'nin en büyük savaşçılarına karşı kendini iyi taşıdın. Umabileceğin tek şey bu, yabancı."
+    },
+    {
+      "id": "KaomCommentOnPurchaseItemMaata",
+      "topic": "Kaom Comment On Purchase Item Maata",
+      "en": "Peacemaker, your deals will only aid your enemy!",
+      "tr": "Barışçı, anlaşmaların yalnızca düşmanına yarayacak!"
+    },
+    {
+      "id": "KaomCommentOnPurchaseEliteAhuana",
+      "topic": "Kaom Comment On Purchase Elite Ahuana",
+      "en": "How original!",
+      "tr": "Ne özgün!"
+    },
+    {
+      "id": "KaomCommentOnPurchaseEliteAkoya",
+      "topic": "Kaom Comment On Purchase Elite Akoya",
+      "en": "The traditional Way leads to victory!",
+      "tr": "Geleneksel Yol zafere götürür!"
+    },
+    {
+      "id": "KaomCommentOnPurchaseEliteKiloava",
+      "topic": "Kaom Comment On Purchase Elite Kiloava",
+      "en": "My warriors would have been a better choice!",
+      "tr": "Savaşçılarım daha iyi bir seçim olurdu!"
+    },
+    {
+      "id": "KaomRandomShout1",
+      "topic": "Kaom Random Shout 1",
+      "en": "The outsider walks among us!",
+      "tr": "Yabancı aramızda yürüyor!"
+    },
+    {
+      "id": "KaomRandomShout2",
+      "topic": "Kaom Random Shout 2",
+      "en": "Today is a good day for battle.",
+      "tr": "Bugün savaş için iyi bir gün."
+    },
+    {
+      "id": "KaomGossipOnTrappedInADream",
+      "topic": "Kaom Gossip On Trapped In ADream",
+      "en": "My dream, my Nightmare, seemed without end. I couldn't think, couldn't hope, couldn't fight to escape. There was only madness and pain. I believed I had built a home and an empire for my people, but in truth, it was all a lie. You shattered my nightmare and slew Malachai, and for that, I have made no argument against your presence in this sacred place. Consider us even. I owe you nothing.",
+      "tr": "Rüyam, Kâbusum, sonsuz gibiydi. Düşünemiyor, umut edemiyor, kaçmak için savaşamıyordum. Yalnızca delilik ve acı vardı. Halkım için bir yuva ve imparatorluk kurduğuma inanmıştım ama aslında hepsi yalandı. Kâbusumu paramparça edip Malachai'yi öldürdün ve bunun için bu kutsal yerdeki varlığına karşı hiçbir itirazda bulunmadım. Berabere sayılırız. Sana hiçbir borcum yok."
+    },
+    {
+      "id": "KaomGossipOnTukohamasDefeat",
+      "topic": "Kaom Gossip On Tukohamas Defeat",
+      "en": "<i>{You} defeated Tukohama in battle? No, you defeated a shadow of the Father of War. He was weakened by his long sleep, or by the pervasive Corruption of Wraeclast. You struck when he was feeble and confused. Keep your ego small. \r\n\r\nHmm... perhaps <i>{I} could be the next Father of War... if such a thing is possible....",
+      "tr": "Tukohama'yı savaşta <i>{sen} mi yendin? Hayır, sen Savaş Babası'nın bir gölgesini yendin. Uzun uykusuyla ya da Wraeclast'in her yere yayılan Corruption'ıyla zayıflamıştı. Güçsüz ve şaşkınken vurdun. Egonu küçük tut.\r\n\r\nHmm... belki sıradaki Savaş Babası <i>{ben} olabilirim... böyle bir şey mümkünse..."
+    },
+    {
+      "id": "KaomGossipOnKitavasDefeat",
+      "topic": "Kaom Gossip On Kitavas Defeat",
+      "en": "I did hear that you 'defeated' Kitava. You should be aware that he was nothing more than a hungry blind child, propped up and fed by Utula's tribe. How exactly did you fear he would consume the whole world when he could hardly move from his cathedral cradle? Your great victory, 'Godslayer,' is nothing to brag about. We have not needed our gods to be personally present for thousands of years, and we will not be diminished by their loss. We have our own strength.",
+      "tr": "Kitava'yı 'yendiğini' duydum. O, Utula'nın kabilesinin ayakta tuttuğu ve beslediği aç, kör bir çocuktan başka bir şey değildi. Katedral beşiğinden güçlükle kıpırdayabilen birinin bütün dünyayı yutacağından nasıl korkabildin tam olarak? Büyük zaferin, 'Godslayer', övünülecek bir şey değil. Tanrılarımızın şahsen var olmasına binlerce yıldır ihtiyaç duymadık ve onların kaybıyla küçülmeyeceğiz. Kendi gücümüz var."
+    },
+    {
+      "id": "KaomGossipOnInvasionOfWraeclast",
+      "topic": "Kaom Gossip On Invasion Of Wraeclast",
+      "en": "Uniting the tribes was a worthy endeavour. Invading the mainland, however, was a fool's errand. Wraeclast has only ever been an accursed place that no true Karui should ever step foot on. I wish I had known how tainted it truly was. I would have set fire to it rather than try to claim it. Every empire that has ever arisen there eventually collapsed under the weight of its own disease.",
+      "tr": "Kabileleri birleştirmek değerli bir çabaydı. Ancak anakarayı işgal etmek budalaca bir işti. Wraeclast hep, hiçbir gerçek Karui'nin ayak basmaması gereken lanetli bir yer oldu. Ne kadar kirlenmiş olduğunu bilseydim. Onu ele geçirmeye çalışmak yerine ateşe verirdim. Orada ortaya çıkan her imparatorluk sonunda kendi hastalığının ağırlığı altında çöktü."
+    },
+    {
+      "id": "KaomGossipOnHyrri",
+      "topic": "Kaom Gossip On Hyrri",
+      "en": "Hyrri is not here... I hoped to greet her in the afterlife, but her soul has not found its way to the Halls of the Dead. My tribe's <i>{hatungo}, Lavianga, believed that Hyrri damned herself by breaking the <i>{tavukai}, but that is not a rule the Ramako Tribe follows. I was certain there would be no dishonour in the eyes of the gods, yet Navali remains cryptic on her absence. She should be here. I am... incensed.",
+      "tr": "Hyrri burada değil... onu ölümden sonra karşılamayı umuyordum ama ruhu Halls of the Dead'e yolunu bulamamış. Kabilemin <i>{hatungo}'su Lavianga, Hyrri'nin <i>{tavukai}'yi çiğneyerek kendini lanetlediğine inanıyordu ama Ramako Kabilesi'nin uyduğu bir kural bu değil. Tanrıların gözünde onursuzluk olmayacağından emindim, yine de Navali yokluğu hakkında bulmaca gibi konuşuyor. Burada olmalı. Ben... öfkeliyim."
+    },
+    {
+      "id": "KaomGossipOnHyrrisSoul",
+      "topic": "Kaom Gossip On Hyrris Soul",
+      "en": "So, you have found Hyrri's soul! Our <i>{hatungo} knows nothing of this Domain of Timeless Conflict, but it seems that we have a new realm to make war upon. We will find it and rescue Hyrri and her army, no matter the cost. Not a single Karui soul will be left behind. This is the promise I make to our Ancestors! We will have our vengeance!",
+      "tr": "Demek Hyrri'nin ruhunu buldun! <i>{Hatungo}'muz bu Domain of Timeless Conflict hakkında hiçbir şey bilmiyor ama savaş açacağımız yeni bir âlem var gibi. Onu bulup Hyrri'yi ve ordusunu, bedeli ne olursa olsun, kurtaracağız. Tek bir Karui ruhu geride bırakılmayacak. Atalarımıza verdiğim söz bu! İntikamımızı alacağız!"
+    },
+    {
+      "id": "KaomGossipOnTheKaruiWay",
+      "topic": "Kaom Gossip On The Karui Way",
+      "en": "I have already proven that the Karui Way is the one true path. I united the otherwise squabbling tribes into one mighty horde, the greatest the world has ever known, and I did that with the sheer force of my axe. There are chieftains among us here that experienced that firsthand. They know not to challenge me. You should know that as well.",
+      "tr": "Karui Yolu'nun tek gerçek yol olduğunu çoktan kanıtladım. Aksi hâlde kavga eden kabileleri tek güçlü bir orduda, dünyanın gördüğü en büyük orduda birleştirdim ve bunu baltamın saf gücüyle yaptım. Aramızdaki şeflerden bazıları bunu doğrudan yaşadı. Bana meydan okumamayı biliyorlar. Sen de bunu bilmelisin."
+    },
+    {
+      "id": "KaomGossipOnWraeclast",
+      "topic": "Kaom Gossip On Wraeclast",
+      "en": "Let Wraeclast fester in darkness. It is a diseased land not fit for life. My advice to future generations of Karui shall always be so: keep to the islands and their abundance. Let the ruins of the Eternal and the Vaal Empires rot like the corpses they are. If Wraeclast needs anything, it is fire, to burn away that which can never be pure again.",
+      "tr": "Wraeclast karanlıkta çürüsün. Yaşama elverişsiz, hastalıklı bir diyar. Gelecek Karui nesillerine tavsiyem hep aynı olacak: adalara ve bolluklarına bağlı kalın. Eternal ve Vaal İmparatorluklarının kalıntıları, birer ceset oldukları gibi çürüsün. Wraeclast'in ihtiyacı olan bir şey varsa, bir daha asla saf olamayacak olanı yakıp yok edecek ateştir."
+    },
+    {
+      "id": "KaomGossipOnTheHallsOfTheDead",
+      "topic": "Kaom Gossip On The Halls Of The Dead",
+      "en": "Even before I ventured to the Isle of the Shrikes, I knew I would earn my place here. Now, I will prove my might in each new Trial. I will never be deposed. This honour is mine forever... or until Time ends, as Navali claims it will one day. How absurd.",
+      "tr": "Shrike Adası'na gitmeden önce de burada yerimi kazanacağımı biliyordum. Şimdi her yeni Trial'da gücümü kanıtlayacağım. Asla tahttan indirilmeyeceğim. Bu onur sonsuza dek benim... ya da Navali'nin bir gün olacağını söylediği gibi Zaman bitene dek. Ne saçma."
+    },
+    {
+      "id": "KaomGossipOnTheEndOfTime",
+      "topic": "Kaom Gossip On The End Of Time",
+      "en": "The Hinekora Tribe thinks Time will simply stop one day. No. The Ngamahu Tribe believes the world will end, not with some pathetic unraveling of the seasons, but with a tremendous eruption. Wraeclast will stab itself and pour forth its lifeblood to burn away all life, both the mighty and the diseased, as it has done before. Then, the first of a new line of Karui will emerge from the molten caldera, as we did before. They will be different. Maybe better, in some sense, having learned from the wisdom our souls will carry forward. Theirs will be a savage new world to conquer all over again. I wish I could be there to see it... a glorious new challenge unlike any other... but my soul will be returned to the volcano with all the others here in the Halls of the Dead, to be melted and reforged into that entirely new Karui essence, that new line. I could wish for no better end.",
+      "tr": "Hinekora Kabilesi, Zaman'ın bir gün öylece duracağını sanıyor. Hayır. Ngamahu Kabilesi, dünyanın mevsimlerin acınası bir çözülmesiyle değil, muazzam bir patlamayla biteceğine inanır. Wraeclast kendini bıçaklayıp yaşam kanını akıtacak ve daha önce yaptığı gibi hem güçlüyü hem hastalıklıyı, bütün yaşamı yakıp yok edecek. Sonra yeni bir Karui soyunun ilki, daha önce olduğumuz gibi, erimiş kalderadan çıkacak. Onlar farklı olacak. Belki bir bakıma daha iyi, ruhlarımızın taşıyacağı bilgelikten öğrenmiş olarak. Onların yeni dünyası yeniden fethedilecek vahşi bir dünya olacak. Orada olmak, hiçbirine benzemeyen görkemli yeni bir meydan okuma görmek isterdim... ama ruhum, Halls of the Dead'deki diğer herkesinkiyle birlikte yanardağa geri dönecek, eritilip tümüyle yeni Karui özüne, o yeni soya yeniden dövülecek. Daha iyi bir son dileyemezdim."
+    },
+    {
+      "id": "KaomGossipOnHinekora",
+      "topic": "Kaom Gossip On Hinekora",
+      "en": "Hinekora shall always be honoured as the Mother of Death and the creator of this place, but she rarely speaks. I believe she is lost in her visions. It is unclear how much Navali communicates with her, and how much the <i>{hatungo} is saying on her own...",
+      "tr": "Hinekora her zaman Ölüm Anası ve burayı yaratan olarak onurlandırılacak ama nadiren konuşur. Görümlerinde kaybolduğuna inanıyorum. Navali'nin onunla ne kadar iletişim kurduğu, <i>{hatungo}'nun ne kadarını kendi başına söylediği belirsiz..."
+    },
+    {
+      "id": "KaomGossipOnNgamahu",
+      "topic": "Kaom Gossip On Ngamahu",
+      "en": "For countless generations, a small number of my tribe secretly watched over Ngamahu as she slept. She must have awoken by now, but I have heard nothing of her whereabouts or intent. It is frustrating having to remain here in the Halls of the Dead while the Mother of Fire walks the world in the flesh. I would very much like to meet her. Before I was of age, my father's father allowed me to look upon her sleeping face. It was only then that I understood that there are types of fire unknown to a mere boy.",
+      "tr": "Sayısız nesil boyunca kabilemden az sayıda kişi Ngamahu'yu uyurken gizlice kolladı. Şimdiye kadar uyanmış olmalı ama nerede olduğunu ya da niyetini hiç duymadım. Ateş Anası dünyada bedenen dolaşırken Halls of the Dead'de kalmak sinir bozucu. Onunla tanışmak isterdim. Ergenliğe ulaşmadan önce babamın babası uyuyan yüzüne bakmama izin verdi. Ancak o zaman, basit bir çocuğun bilmediği ateş türleri olduğunu anladım."
+    },
+    {
+      "id": "KaomGossipToMarauder",
+      "topic": "Kaom Gossip To Marauder",
+      "en": "You are a true son of the Karui. You honour the Way with your strength. Though I may challenge you in the Trials, you have my respect.",
+      "tr": "Sen gerçek bir Karui evladısın. Yolu gücünle onurlandırıyorsun. Trials'da sana meydan okuyabilsem de saygımı kazandın."
+    },
+    {
+      "id": "KaomConversationWithUtulaOne",
+      "topic": "Kaom Conversation With Utula One",
+      "en": "Utula! You are most welcome here. Tell me, how did you die?",
+      "tr": "Utula! Buraya hoş geldin. Söyle bana, nasıl öldün?"
+    },
+    {
+      "id": "KaomConversationWithUtulaTwo",
+      "topic": "Kaom Conversation With Utula Two",
+      "en": "I should have guessed. How... irritating.",
+      "tr": "Tahmin etmeliydim. Ne... sinir bozucu."
+    },
+    {
+      "id": "KaomConversationWithKiloavaOne",
+      "topic": "Kaom Conversation With Kiloava One",
+      "en": "Insult me all you want, but not like that. Never like that.",
+      "tr": "İstediğin kadar hakaret et ama öyle değil. Asla öyle değil."
+    }
+  ]
+}

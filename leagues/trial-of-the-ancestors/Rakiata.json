@@ -1,0 +1,582 @@
+{
+  "npc": "Rakiata",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralRakiataTsunamiRandom",
+      "topic": "Ancestral Rakiata Tsunami Random",
+      "en": "Tsunami!",
+      "tr": "Tsunami!"
+    },
+    {
+      "id": "AncestralRakiataTsunami2",
+      "topic": "Ancestral Rakiata Tsunami 2",
+      "en": "Tsunami!",
+      "tr": "Tsunami!"
+    },
+    {
+      "id": "AncestralRakiataTsunami3",
+      "topic": "Ancestral Rakiata Tsunami 3",
+      "en": "Tsunami!",
+      "tr": "Tsunami!"
+    },
+    {
+      "id": "AncestralRakiataVortexRandom",
+      "topic": "Ancestral Rakiata Vortex Random",
+      "en": "Vortex!",
+      "tr": "Girdap!"
+    },
+    {
+      "id": "AncestralRakiataVortex2",
+      "topic": "Ancestral Rakiata Vortex 2",
+      "en": "Vortex!",
+      "tr": "Girdap!"
+    },
+    {
+      "id": "AncestralRakiataVortex3",
+      "topic": "Ancestral Rakiata Vortex 3",
+      "en": "Vortex!",
+      "tr": "Girdap!"
+    },
+    {
+      "id": "AncestralRakiataSeasprayRandom",
+      "topic": "Ancestral Rakiata Seaspray Random",
+      "en": "Seaspray!",
+      "tr": "Deniz köpüğü!"
+    },
+    {
+      "id": "AncestralRakiataSeaspray2",
+      "topic": "Ancestral Rakiata Seaspray 2",
+      "en": "Seaspray!",
+      "tr": "Deniz köpüğü!"
+    },
+    {
+      "id": "AncestralRakiataSeaspray3",
+      "topic": "Ancestral Rakiata Seaspray 3",
+      "en": "Seaspray!",
+      "tr": "Deniz köpüğü!"
+    },
+    {
+      "id": "RakiataLikesPlayerIsChampion",
+      "topic": "Rakiata Likes Player Is Champion",
+      "en": "You are in control, makanga. Just keep your guard up.",
+      "tr": "Kontrol sende, makanga. Sadece savunmanı açık bırakma."
+    },
+    {
+      "id": "RakiataNeutralPlayerIsChampion",
+      "topic": "Rakiata Neutral Player Is Champion",
+      "en": "The title of makanga comes and goes. Do not fret.",
+      "tr": "Makanga unvanı gelir geçer. Üzülme."
+    },
+    {
+      "id": "RakiataDislikesPlayerIsChampion",
+      "topic": "Rakiata Dislikes Player Is Champion",
+      "en": "Perhaps the tide is about to turn against you, makanga.",
+      "tr": "Belki gelgit senin aleyhine dönmek üzere, makanga."
+    },
+    {
+      "id": "RakiataLikesPlayerLostLast",
+      "topic": "Rakiata Likes Player Lost Last",
+      "en": "This is your opportunity to seize back your honour, outsider!",
+      "tr": "Onurunu geri almak için fırsat bu, yabancı!"
+    },
+    {
+      "id": "RakiataNeutralPlayerLostLast",
+      "topic": "Rakiata Neutral Player Lost Last",
+      "en": "The outsider seems intent on winning this one.",
+      "tr": "Yabancı bunu kazanmaya kararlı görünüyor."
+    },
+    {
+      "id": "RakiataDislikesPlayerLostLast",
+      "topic": "Rakiata Dislikes Player Lost Last",
+      "en": "The outcome for this one seems clear.",
+      "tr": "Bunun sonucu belli gibi."
+    },
+    {
+      "id": "RakiataLikesPlayerNoRecord",
+      "topic": "Rakiata Likes Player No Record",
+      "en": "The waves often bring unexpected treasures.",
+      "tr": "Dalgalar çoğu zaman beklenmedik hazineler getirir."
+    },
+    {
+      "id": "RakiataNeutralPlayerNoRecord",
+      "topic": "Rakiata Neutral Player No Record",
+      "en": "I'm curious what skills you bring to our Halls, outsider.",
+      "tr": "Halls'ımıza hangi becerileri getirdiğini merak ediyorum, yabancı."
+    },
+    {
+      "id": "RakiataDislikesPlayerNoRecord",
+      "topic": "Rakiata Dislikes Player No Record",
+      "en": "I am unclear what the point of this is.",
+      "tr": "Bunun amacının ne olduğunu anlamıyorum."
+    },
+    {
+      "id": "RakiataCommentsOnAkoya",
+      "topic": "Rakiata Comments On Akoya",
+      "en": "Stuffy traditions make for poor warriors.",
+      "tr": "Katı gelenekler kötü savaşçı yapar."
+    },
+    {
+      "id": "RakiataCommentsOnIkiaho",
+      "topic": "Rakiata Comments On Ikiaho",
+      "en": "Take it all, Ikiaho! You are the strongest of all of us.",
+      "tr": "Hepsini al, Ikiaho! Hepimizin en güçlüsü sensin."
+    },
+    {
+      "id": "RakiataCommentsOnKahuturoa",
+      "topic": "Rakiata Comments On Kahuturoa",
+      "en": "We've got an immovable object. Who shall be his unstoppable force?",
+      "tr": "Karşımızda yerinden kımıldamaz bir nesne var. Onun durdurulamaz gücü kim olacak?"
+    },
+    {
+      "id": "RakiataCommentsOnKaom",
+      "topic": "Rakiata Comments On Kaom",
+      "en": "Eh, Kaom, recognize me? I'm cheering for you to lose your head this time.",
+      "tr": "Eh, Kaom, beni tanıdın mı? Bu sefer kafanı kaybetmen için tezahürat yapıyorum."
+    },
+    {
+      "id": "RakiataCommentsOnKiloava",
+      "topic": "Rakiata Comments On Kiloava",
+      "en": "Calm yourself, you great bag of wind.",
+      "tr": "Sakin ol, koca rüzgâr torbası."
+    },
+    {
+      "id": "RakiataCommentsOnMaata",
+      "topic": "Rakiata Comments On Maata",
+      "en": "Bring Tawhoa's peace to all of us, Maata.",
+      "tr": "Hepimize Tawhoa'nın huzurunu getir, Maata."
+    },
+    {
+      "id": "RakiataCommentsOnTawhanuku",
+      "topic": "Rakiata Comments On Tawhanuku",
+      "en": "The future is yours, Tawhanuku.",
+      "tr": "Gelecek senin, Tawhanuku."
+    },
+    {
+      "id": "RakiataCommentsOnUtula",
+      "topic": "Rakiata Comments On Utula",
+      "en": "Be the sea that puts out Utula's fire.",
+      "tr": "Utula'nın ateşini söndüren deniz ol."
+    },
+    {
+      "id": "RakiataCommentsOnAhuana",
+      "topic": "Rakiata Comments On Ahuana",
+      "en": "Such warmth and light, shining on the sea.",
+      "tr": "Denizde parlayan ne sıcaklık ne ışık."
+    },
+    {
+      "id": "RakiataFightBeginsPlayerWonLast",
+      "topic": "Rakiata Fight Begins Player Won Last",
+      "en": "You won last time. Perhaps it is my turn",
+      "tr": "Geçen sefer sen kazandın. Belki sıra bende"
+    },
+    {
+      "id": "RakiataFightBeginsPlayerLostLast",
+      "topic": "Rakiata Fight Begins Player Lost Last",
+      "en": "I expect you're highly motivated to face me after last time.",
+      "tr": "Geçen seferden sonra benimle karşılaşmak için çok hırslı olduğunu tahmin ediyorum."
+    },
+    {
+      "id": "RakiataFightBeginsPlayerMoreSoldiers",
+      "topic": "Rakiata Fight Begins Player More Soldiers",
+      "en": "A mighty host. I'll have to cut them all down.",
+      "tr": "Güçlü bir ordu. Hepsini biçmem gerekecek."
+    },
+    {
+      "id": "RakiataFightBeginsPlayerLessSoldiers",
+      "topic": "Rakiata Fight Begins Player Less Soldiers",
+      "en": "We are vast like the sea.",
+      "tr": "Deniz gibi uçsuz bucaksızız."
+    },
+    {
+      "id": "RakiataFightBeginsPlayerMoreItems",
+      "topic": "Rakiata Fight Begins Player More Items",
+      "en": "So many charms and bangles. I hope it works for you.",
+      "tr": "Bu kadar çok tılsım ve bilezik. Umarım işine yarar."
+    },
+    {
+      "id": "RakiataFightBeginsPlayerLessItems",
+      "topic": "Rakiata Fight Begins Player Less Items",
+      "en": "We seem to have more equipment than you.",
+      "tr": "Bizde senden fazla ekipman var gibi."
+    },
+    {
+      "id": "RakiataFightBeginsPlayerMoreFieldItems",
+      "topic": "Rakiata Fight Begins Player More Field Items",
+      "en": "Rocky shoals, placed in the hopes of breaking us.",
+      "tr": "Bizi kırmak umuduyla yerleştirilmiş kayalık sığlıklar."
+    },
+    {
+      "id": "RakiataFightBeginsPlayerLessFieldItems",
+      "topic": "Rakiata Fight Begins Player Less Field Items",
+      "en": "A battlefield swept clean by the sea.",
+      "tr": "Denizin süpürüp temizlediği bir savaş alanı."
+    },
+    {
+      "id": "RakiataWarcry1",
+      "topic": "Rakiata Warcry 1",
+      "en": "For Tasalio!",
+      "tr": "Tasalio için!"
+    },
+    {
+      "id": "RakiataWarcry2",
+      "topic": "Rakiata Warcry 2",
+      "en": "For Tasalio!",
+      "tr": "Tasalio için!"
+    },
+    {
+      "id": "RakiataWarcry3",
+      "topic": "Rakiata Warcry 3",
+      "en": "Make war!",
+      "tr": "Savaş açın!"
+    },
+    {
+      "id": "RakiataWarcry4",
+      "topic": "Rakiata Warcry 4",
+      "en": "Make war!",
+      "tr": "Savaş açın!"
+    },
+    {
+      "id": "RakiataWarcry5",
+      "topic": "Rakiata Warcry 5",
+      "en": "Crash like the waves!",
+      "tr": "Dalgalar gibi çarpın!"
+    },
+    {
+      "id": "RakiataWarcry6",
+      "topic": "Rakiata Warcry 6",
+      "en": "Crash like the waves!",
+      "tr": "Dalgalar gibi çarpın!"
+    },
+    {
+      "id": "RakiataTeamTotemDestroyed1",
+      "topic": "Rakiata Team Totem Destroyed 1",
+      "en": "The tide turns against us!",
+      "tr": "Gelgit bize karşı dönüyor!"
+    },
+    {
+      "id": "RakiataTeamTotemDestroyed2",
+      "topic": "Rakiata Team Totem Destroyed 2",
+      "en": "One's been downed!",
+      "tr": "Biri düştü!"
+    },
+    {
+      "id": "RakiataTeamTotemDestroyed3",
+      "topic": "Rakiata Team Totem Destroyed 3",
+      "en": "Cover our flank!",
+      "tr": "Kanadımızı koruyun!"
+    },
+    {
+      "id": "RakiataTotemDestroyed1",
+      "topic": "Rakiata Totem Destroyed 1",
+      "en": "All part of the plan. Continue the battle.",
+      "tr": "Hepsi planın parçası. Savaşa devam."
+    },
+    {
+      "id": "RakiataTotemDestroyed2",
+      "topic": "Rakiata Totem Destroyed 2",
+      "en": "A crashing wave cannot be stopped so easily.",
+      "tr": "Çarpan bir dalga bu kadar kolay durdurulamaz."
+    },
+    {
+      "id": "RakiataTotemDestroyed3",
+      "topic": "Rakiata Totem Destroyed 3",
+      "en": "No matter.",
+      "tr": "Önemli değil."
+    },
+    {
+      "id": "RakiataYourTeamTotemDestroyed1",
+      "topic": "Rakiata Your Team Totem Destroyed 1",
+      "en": "Nothing is decided yet.",
+      "tr": "Henüz hiçbir şey belli değil."
+    },
+    {
+      "id": "RakiataYourTeamTotemDestroyed2",
+      "topic": "Rakiata Your Team Totem Destroyed 2",
+      "en": "Continue the plan!",
+      "tr": "Plana devam!"
+    },
+    {
+      "id": "RakiataYourTeamTotemDestroyed3",
+      "topic": "Rakiata Your Team Totem Destroyed 3",
+      "en": "Onwards and over!",
+      "tr": "İleri ve ötesine!"
+    },
+    {
+      "id": "RakiataYourTotemDestroyed1",
+      "topic": "Rakiata Your Totem Destroyed 1",
+      "en": "We have struck a mighty blow.",
+      "tr": "Güçlü bir darbe indirdik."
+    },
+    {
+      "id": "RakiataYourTotemDestroyed2",
+      "topic": "Rakiata Your Totem Destroyed 2",
+      "en": "They begin to crumble.",
+      "tr": "Çökmeye başlıyorlar."
+    },
+    {
+      "id": "RakiataYourTotemDestroyed3",
+      "topic": "Rakiata Your Totem Destroyed 3",
+      "en": "The sea erodes even the mightiest fortress!",
+      "tr": "Deniz en güçlü kaleyi bile aşındırır!"
+    },
+    {
+      "id": "RakiataCommentDefeatedYou1",
+      "topic": "Rakiata Comment Defeated You 1",
+      "en": "Until next time.",
+      "tr": "Bir dahaki sefere."
+    },
+    {
+      "id": "RakiataCommentDefeatedYou2",
+      "topic": "Rakiata Comment Defeated You 2",
+      "en": "Victory comes and goes. We'll battle again.",
+      "tr": "Zafer gelir geçer. Yine savaşırız."
+    },
+    {
+      "id": "RakiataCommentDefeatedYou3",
+      "topic": "Rakiata Comment Defeated You 3",
+      "en": "A good fight.",
+      "tr": "İyi bir dövüş."
+    },
+    {
+      "id": "RakiataCommentWhenDefeated",
+      "topic": "Rakiata Comment When Defeated",
+      "en": "So it goes. Well done.",
+      "tr": "Hayat böyle. Aferin."
+    },
+    {
+      "id": "RakiataCommentsFromStandsOnMatch",
+      "topic": "Rakiata Comments From Stands On Match",
+      "en": "That was rather satisfying to watch!",
+      "tr": "İzlemesi oldukça tatmin ediciydi!"
+    },
+    {
+      "id": "RakiataCommentPurchaseItem1",
+      "topic": "Rakiata Comment Purchase Item 1",
+      "en": "You are welcome.",
+      "tr": "Rica ederim."
+    },
+    {
+      "id": "RakiataCommentPurchaseItem2",
+      "topic": "Rakiata Comment Purchase Item 2",
+      "en": "Fair choice.",
+      "tr": "Adil seçim."
+    },
+    {
+      "id": "RakiataCommentPurchaseFieldItem1",
+      "topic": "Rakiata Comment Purchase Field Item 1",
+      "en": "Make the battlefield your own.",
+      "tr": "Savaş alanını kendine mal et."
+    },
+    {
+      "id": "RakiataCommentPurchaseFieldItem2",
+      "topic": "Rakiata Comment Purchase Field Item 2",
+      "en": "Where we fight is often just as important as how.",
+      "tr": "Nerede dövüştüğümüz çoğu zaman nasıl dövüştüğümüz kadar önemlidir."
+    },
+    {
+      "id": "RakiataCommentInspectRecruits1",
+      "topic": "Rakiata Comment Inspect Recruits 1",
+      "en": "These are mine to offer.",
+      "tr": "Bunlar benim sunduklarım."
+    },
+    {
+      "id": "RakiataCommentInspectRecruits2",
+      "topic": "Rakiata Comment Inspect Recruits 2",
+      "en": "Take a look.",
+      "tr": "Bir bak."
+    },
+    {
+      "id": "RakiataCommentRecruitRecruit1",
+      "topic": "Rakiata Comment Recruit Recruit 1",
+      "en": "That'll work.",
+      "tr": "İş görür."
+    },
+    {
+      "id": "RakiataCommentRecruitRecruit2",
+      "topic": "Rakiata Comment Recruit Recruit 2",
+      "en": "Fair.",
+      "tr": "Adil."
+    },
+    {
+      "id": "RakiataPlayerWonVsAkoya",
+      "topic": "Rakiata Player Won Vs Akoya",
+      "en": "Akoya takes our traditions far too seriously. Maybe her defeat will give her time to relax.",
+      "tr": "Akoya geleneklerimizi fazla ciddiye alıyor. Belki yenilgisi ona rahatlama zamanı verir."
+    },
+    {
+      "id": "RakiataPlayerLostVsAkoya",
+      "topic": "Rakiata Player Lost Vs Akoya",
+      "en": "Too bad about losing to Akoya. I'm sure she won't rub it in.",
+      "tr": "Akoya'ya kaybetmen yazık. Eminim yüzüne vurmaz."
+    },
+    {
+      "id": "RakiataPlayerWonVsKaom",
+      "topic": "Rakiata Player Won Vs Kaom",
+      "en": "Kaom needed a reminder that he is not the sole bearer of the Karui way.",
+      "tr": "Kaom'un Karui yolunun tek taşıyıcısı olmadığına dair bir hatırlatmaya ihtiyacı vardı."
+    },
+    {
+      "id": "RakiataPlayerLostVsKaom",
+      "topic": "Rakiata Player Lost Vs Kaom",
+      "en": "You lost to Kaom? That's mildly disappointing.",
+      "tr": "Kaom'a mı kaybettin? Hafif bir hayal kırıklığı bu."
+    },
+    {
+      "id": "RakiataPlayerWonVsKiloava",
+      "topic": "Rakiata Player Won Vs Kiloava",
+      "en": "Kiloava won't be any quieter after his loss to you. In fact, he might get louder.",
+      "tr": "Kiloava sana kaybettikten sonra daha sessiz olmayacak. Hatta daha da yüksek sesle konuşabilir."
+    },
+    {
+      "id": "RakiataPlayerLostVsKiloava",
+      "topic": "Rakiata Player Lost Vs Kiloava",
+      "en": "Kiloava seems to be rather excited he defeated you.",
+      "tr": "Kiloava seni yendiği için oldukça heyecanlı görünüyor."
+    },
+    {
+      "id": "RakiataPlayerWonVsUtula",
+      "topic": "Rakiata Player Won Vs Utula",
+      "en": "If Utula sets this place on fire, it seems I can depend upon you to douse his flames.",
+      "tr": "Utula burayı ateşe verirse alevlerini söndürmek için sana güvenebileceğim anlaşılıyor."
+    },
+    {
+      "id": "RakiataPlayerLostVsUtula",
+      "topic": "Rakiata Player Lost Vs Utula",
+      "en": "Hmm. Losing to Utula might encourage him. Best not do that again.",
+      "tr": "Hmm. Utula'ya kaybetmek onu cesaretlendirebilir. Bir daha yapmasan iyi olur."
+    },
+    {
+      "id": "RakiataPlayerWonVsAhuana",
+      "topic": "Rakiata Player Won Vs Ahuana",
+      "en": "It's always enjoyable to battle against Ahuana, is it not?",
+      "tr": "Ahuana'ya karşı dövüşmek her zaman keyiflidir, değil mi?"
+    },
+    {
+      "id": "RakiataPlayerLostVsAhuana",
+      "topic": "Rakiata Player Lost Vs Ahuana",
+      "en": "Ahuana's tribe fights with the light of the Karui... and the chill pain of a forbidden love. That's how they defeated you.",
+      "tr": "Ahuana'nın kabilesi Karui'nin ışığı ve yasak bir aşkın soğuk acısıyla dövüşür. Seni böyle yendiler."
+    },
+    {
+      "id": "RakiataPlayerWonVsTawhanuku",
+      "topic": "Rakiata Player Won Vs Tawhanuku",
+      "en": "Fighting Tawhanuku was enjoyable, was it not? Something about subverting fate is quite satisfying.",
+      "tr": "Tawhanuku'yla dövüşmek keyifliydi, değil mi? Kaderi bozmanın insana verdiği bir tatmin var."
+    },
+    {
+      "id": "RakiataPlayerLostVsTawhanuku",
+      "topic": "Rakiata Player Lost Vs Tawhanuku",
+      "en": "Lost to Tawhanuku, eh? We've all done it.",
+      "tr": "Tawhanuku'ya mı kaybettin? Hepimizin başına geldi."
+    },
+    {
+      "id": "RakiataPlayerWonVsMaata",
+      "topic": "Rakiata Player Won Vs Maata",
+      "en": "Maata is a unique challenge among these chieftains. He uses his mind more than most.",
+      "tr": "Maata bu şefler arasında kendine özgü bir meydan okuma. Çoğundan fazla aklını kullanıyor."
+    },
+    {
+      "id": "RakiataPlayerLostVsMaata",
+      "topic": "Rakiata Player Lost Vs Maata",
+      "en": "Maata always has a strong plan going in. That's how he wins.",
+      "tr": "Maata her zaman güçlü bir planla girer. Bu yüzden kazanır."
+    },
+    {
+      "id": "RakiataPlayerWonAgainstThem",
+      "topic": "Rakiata Player Won Against Them",
+      "en": "I'm looking forward to our next bout.",
+      "tr": "Bir sonraki dövüşümüzü sabırsızlıkla bekliyorum."
+    },
+    {
+      "id": "RakiataPlayerLostAgainstThem",
+      "topic": "Rakiata Player Lost Against Them",
+      "en": "Can't win them all, can you?",
+      "tr": "Hepsini kazanamazsın, değil mi?"
+    },
+    {
+      "id": "RakiataPlayerWonNeutral",
+      "topic": "Rakiata Player Won Neutral",
+      "en": "Keep fighting like that, and you'll become a legend yourself.",
+      "tr": "Böyle dövüşmeye devam edersen sen de bir efsane olursun."
+    },
+    {
+      "id": "RakiataPlayerLostNeutral",
+      "topic": "Rakiata Player Lost Neutral",
+      "en": "Training is a warrior's best weapon.",
+      "tr": "Eğitim, savaşçının en iyi silahıdır."
+    },
+    {
+      "id": "RakiataCommentOnPurchaseItemIkiaho",
+      "topic": "Rakiata Comment On Purchase Item Ikiaho",
+      "en": "Trust anything you get from her.",
+      "tr": "Ondan aldığın her şeye güvenebilirsin."
+    },
+    {
+      "id": "RakiataCommentOnPurchaseEliteIkiaho",
+      "topic": "Rakiata Comment On Purchase Elite Ikiaho",
+      "en": "Ikiaho's warriors are unmatched.",
+      "tr": "Ikiaho'nun savaşçılarıyla yarışılmaz."
+    },
+    {
+      "id": "RakiataConversationWithIkiahoOne",
+      "topic": "Rakiata Conversation With Ikiaho One",
+      "en": "I wish I could smell the sea.",
+      "tr": "Keşke denizin kokusunu alabilsem."
+    },
+    {
+      "id": "RakiataConversationWithKahuOne",
+      "topic": "Rakiata Conversation With Kahu One",
+      "en": "That was a long time ago, Kahu. Leave it.",
+      "tr": "Bu çok eskilerde kaldı, Kahu. Bırak."
+    },
+    {
+      "id": "RakiataRandomShout1",
+      "topic": "Rakiata Random Shout 1",
+      "en": "Today is a good day to be dead.",
+      "tr": "Bugün ölü olmak için iyi bir gün."
+    },
+    {
+      "id": "RakiataGossipFirstBattle",
+      "topic": "Rakiata Gossip First Battle",
+      "en": "I was thirteen when an Eternal army attacked my tribe. They were in search of an ancient and powerful weapon from our myths, but we only had a single piece of it. Our chieftain was felled in his sleep. My father was as well. So, I took up his weapons, and I went about the work that needed to be done. Once they were dead, knowing that more would come if we had what they wanted, I entrusted Tasalio with our piece of that fabled spear. My tribe tried to put me in charge after that, but I refused the mantle. I just did what I thought was right, and they followed.\r\n\r\nAlthough... there was something to the myth of that spear's power. In the few moments I held just a piece of it, my hand was permanently scarred, as if I'd been burned by unseen and unfelt heat.",
+      "tr": "Bir Eternal ordusu kabileme saldırdığında on üç yaşındaydım. Mitlerimizdeki kadim ve güçlü bir silahı arıyorlardı ama bizde yalnızca bir parçası vardı. Şefimiz uykusunda öldürüldü. Babam da. Ben de onun silahlarını aldım ve yapılması gereken işe girişti. Onlar ölünce, istediklerine sahip olursak daha fazlasının geleceğini bilerek, o efsanevi mızrağın parçasını Tasalio'ya emanet ettim. Ondan sonra kabilem beni başa geçirmeye çalıştı ama ben o cüppeyi reddettim. Doğru olduğunu düşündüğümü yaptım, onlar da beni izledi.\r\n\r\nYine de o mızrağın gücü efsanede bir şey olmalı... parçasını yalnızca birkaç an tuttum ve elim, görülmeyen ve hissedilmeyen bir ısıyla yanmış gibi kalıcı biçimde yara izi aldı."
+    },
+    {
+      "id": "RakiataGossipTheWay",
+      "topic": "Rakiata Gossip The Way",
+      "en": "Even in my earliest memories, I was training for battle. I do enjoy fighting, but not the way others around me did. To them, it was a savage contest of dominance and manhood. To me, there was an elegance to warfare. It had an ebb and flow, like the tide. It was a kind of dance. When they say I have an unconventional fighting style, it is because they do not realize that I am not fighting. I am dancing. I may feel the bite of an axe at any moment, so why not enjoy each sweep, and each slash? They have their Way. What I have, I call the Flow.",
+      "tr": "En eski anılarımda bile savaşa hazırlanıyordum. Dövüşmekten hoşlanırım ama çevremdekilerin hoşlandığı şekilde değil. Onlar için bu, hükmetmek ve erkekliği ispatlamak için vahşi bir yarıştı. Benim için savaşta bir zarafet vardı. Gelgit gibi bir inişi çıkışı vardı. Bir tür dansa benziyordu. Alışılmadık bir dövüş tarzım olduğunu söylediklerinde, bunun sebebi dövüşmediğimi fark etmemeleri. Dans ediyorum. Her an bir baltanın ısırığını hissedebilirim, o halde neden her savurmanın, her kesişin tadını çıkarmayayım? Onların Yolu var. Bende olana Akış diyorum."
+    },
+    {
+      "id": "RakiataGossipTasalio",
+      "topic": "Rakiata Gossip Tasalio",
+      "en": "Tasalio has never spoken to me directly. I think I hear his influence in the waves, and the wind over the ocean. I found a ring on the shore one day, bearing his graven pattern. It had washed up from the ocean, and I still believe it was a gift from him. It had a great power within it, but I never used it. I didn't need to. There were no problems I could not face with my own strength and cunning.",
+      "tr": "Tasalio benimle hiç doğrudan konuşmadı. Etkisini dalgalarda ve okyanus üzerindeki rüzgârda duyduğumu sanıyorum. Bir gün kıyıda, üzerinde onun oyma deseni olan bir yüzük buldum. Okyanustan vurmuştu ve hâlâ onun bir armağanı olduğuna inanıyorum. İçinde büyük bir güç vardı ama hiç kullanmadım. Gerek yoktu. Kendi gücüm ve kurnazlığımla karşılaşamayacağım hiçbir sorun yoktu."
+    },
+    {
+      "id": "RakiataGossipIkiaho",
+      "topic": "Rakiata Gossip Ikiaho",
+      "en": "She's stronger than she knows. She doesn't need me to fight battles on her behalf, nor would she want me to. When I first arrived here, many of the other chieftains were hostile, and the most traditional among them outright rejected me. It was she who vouched for me. The opportunity to fight allowed me to prove myself, as I knew I could, and I have led Tasalio's warriors ever since. In Ikiaho, I could not have asked for a better friend. Sometimes, we even sneak out of here, for a glimpse at the Moon and the sea.",
+      "tr": "Bildiğinden daha güçlü. Onun adına savaş vermeme ihtiyacı yok, istemezdi de. Buraya ilk geldiğimde diğer şeflerin çoğu düşmanca davrandı ve en gelenekçileri açıkça reddetti. Bana kefil olan oydu. Savaşma fırsatı kendimi, bildiğim gibi, kanıtlamamı sağladı ve o zamandan beri Tasalio'nun savaşçılarına önderlik ediyorum. Ikiaho'dan daha iyi bir dost isteyemezdim. Bazen Ay'a ve denize bir göz atmak için buradan gizlice çıkarız bile."
+    },
+    {
+      "id": "RakiataGossipSneakOut",
+      "topic": "Rakiata Gossip Sneak Out",
+      "en": "There is a forgotten passage, a narrow but lengthy crack in the earth that leads to the main well, though the dead just find themselves back here after a few minutes. Still, that few minutes on the ocean, seeing the living world again... glorious. I go up there whenever I lose my tranquility.",
+      "tr": "Unutulmuş bir geçit var, ana kuyuya uzanan dar ama uzun bir yeryüzü çatlağı; gerçi ölüler birkaç dakika sonra kendilerini yine burada buluyor. Yine de okyanusta geçirilen o birkaç dakika, yaşayanlar dünyasını tekrar görmek... muhteşem. Huzurumu kaybettiğimde oraya çıkarım."
+    },
+    {
+      "id": "RakiataGossipTheEndOfTime",
+      "topic": "Rakiata Gossip The End Of Time",
+      "en": "You'll have to ask everyone else what they think. True followers of Tasalio do not trouble themselves with thoughts of such a far-flung future. Each day that you can recline on your <i>{waikoama}, feel the waves beneath you, and take in the sun and the sky... that is a day to treasure. I do not have those anymore, but I console myself with the knowledge that my descendants do. Live for today, outsider. Yesterday... tomorrow... they do not exist. You are only ever here, now.",
+      "tr": "Herkese ne düşündüğünü sormalısın. Tasalio'nun gerçek takipçileri böylesine uzak bir geleceği düşünmekle kendilerini yormaz. <i>{Waikoama}'nda uzanıp altındaki dalgaları hissedebildiğin, güneşi ve göğü içine çekebildiğin her gün... o gün değerli bir gündür. Artık bende bunlar yok ama torunlarımda olduğunu bilmek beni avutuyor. Bugün için yaşa, yabancı. Dün... yarın... yoklar. Yalnızca buradasın, şimdi."
+    },
+    {
+      "id": "RakiataGossipTheFlow",
+      "topic": "Rakiata Gossip The Flow",
+      "en": "There is a flow to the world, to the sea, and to battle. I could lose myself for hours in a war, just running, fighting, and hewing down my enemies. I sense that you know this joy as well. I have nothing to teach you, for you already know what makes you happy.",
+      "tr": "Dünyanın, denizin ve savaşın bir akışı var. Bir savaşta saatlerce kendimi kaybedebilirim; sadece koşmak, dövüşmek ve düşmanlarımı biçmek. Sen de bu zevki biliyorsun, hissediyorum. Sana öğretecek bir şeyim yok, çünkü seni neyin mutlu ettiğini zaten biliyorsun."
+    }
+  ]
+}

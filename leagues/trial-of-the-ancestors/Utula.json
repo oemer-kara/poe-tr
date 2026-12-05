@@ -1,0 +1,744 @@
+{
+  "npc": "Utula",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralUtulaHarvestRandom",
+      "topic": "Ancestral Utula Harvest Random",
+      "en": "Harvest!",
+      "tr": "Hasat!"
+    },
+    {
+      "id": "AncestralUtulaHarvest2",
+      "topic": "Ancestral Utula Harvest 2",
+      "en": "Harvest!",
+      "tr": "Hasat!"
+    },
+    {
+      "id": "AncestralUtulaHarvest3",
+      "topic": "Ancestral Utula Harvest 3",
+      "en": "Harvest!",
+      "tr": "Hasat!"
+    },
+    {
+      "id": "AncestralUtulaBonecrunchRandom",
+      "topic": "Ancestral Utula Bonecrunch Random",
+      "en": "Bonecrunch!",
+      "tr": "Kemik ezici!"
+    },
+    {
+      "id": "AncestralUtulaBonecrunch2",
+      "topic": "Ancestral Utula Bonecrunch 2",
+      "en": "Bonecrunch!",
+      "tr": "Kemik ezici!"
+    },
+    {
+      "id": "AncestralUtulaBonecrunch3",
+      "topic": "Ancestral Utula Bonecrunch 3",
+      "en": "Bonecrunch!",
+      "tr": "Kemik ezici!"
+    },
+    {
+      "id": "AncestralUtulaChargeRandom",
+      "topic": "Ancestral Utula Charge Random",
+      "en": "Charge!",
+      "tr": "Hücum!"
+    },
+    {
+      "id": "AncestralUtulaCharge2",
+      "topic": "Ancestral Utula Charge 2",
+      "en": "Charge!",
+      "tr": "Hücum!"
+    },
+    {
+      "id": "AncestralUtulaCharge3",
+      "topic": "Ancestral Utula Charge 3",
+      "en": "Charge!",
+      "tr": "Hücum!"
+    },
+    {
+      "id": "UtulaChallengesPlayer",
+      "topic": "Utula Challenges Player",
+      "en": "Come, fool. I will cut out your heart!",
+      "tr": "Gel, budala. Yüreğini oyacağım!"
+    },
+    {
+      "id": "UtulaLikesPlayerIsChampion",
+      "topic": "Utula Likes Player Is Champion",
+      "en": "Yes, 'Champion!' Embarrass these fools!",
+      "tr": "Evet, 'Şampiyon!' Şu budalaları rezil et!"
+    },
+    {
+      "id": "UtulaNeutralPlayerIsChampion",
+      "topic": "Utula Neutral Player Is Champion",
+      "en": "Tear it all down, 'Champion!'",
+      "tr": "Hepsini yık, 'Şampiyon!'"
+    },
+    {
+      "id": "UtulaDislikesPlayerIsChampion",
+      "topic": "Utula Dislikes Player Is Champion",
+      "en": "Humble this arrogant 'Champion!'",
+      "tr": "Şu kibirli 'Şampiyon'u küçült!"
+    },
+    {
+      "id": "UtulaLikesPlayerLostLast",
+      "topic": "Utula Likes Player Lost Last",
+      "en": "You can't change anything unless you win!",
+      "tr": "Kazanmadıkça hiçbir şeyi değiştiremezsin!"
+    },
+    {
+      "id": "UtulaNeutralPlayerLostLast",
+      "topic": "Utula Neutral Player Lost Last",
+      "en": "Put up a fight this time!",
+      "tr": "Bu sefer biraz direniş göster!"
+    },
+    {
+      "id": "UtulaDislikesPlayerLostLast",
+      "topic": "Utula Dislikes Player Lost Last",
+      "en": "This will be embarrassing to watch!",
+      "tr": "İzlemesi utanç verici olacak!"
+    },
+    {
+      "id": "UtulaLikesPlayerNoRecord",
+      "topic": "Utula Likes Player No Record",
+      "en": "Let's see if you have what it takes to defy this place!",
+      "tr": "Bu yere karşı koyacak güce sahip misin görelim!"
+    },
+    {
+      "id": "UtulaNeutralPlayerNoRecord",
+      "topic": "Utula Neutral Player No Record",
+      "en": "Is this what we're expected to do for all of eternity?",
+      "tr": "Bütün sonsuzluk boyunca bunu mu yapmamız bekleniyor?"
+    },
+    {
+      "id": "UtulaDislikesPlayerNoRecord",
+      "topic": "Utula Dislikes Player No Record",
+      "en": "You are too weak to change anything!",
+      "tr": "Bir şeyi değiştirmek için fazla zayıfsın!"
+    },
+    {
+      "id": "UtulaCommentsOnAkoya",
+      "topic": "Utula Comments On Akoya",
+      "en": "May this 'pillar of tradition' fall!",
+      "tr": "Şu 'gelenek direği' devrilsin!"
+    },
+    {
+      "id": "UtulaCommentsOnIkiaho",
+      "topic": "Utula Comments On Ikiaho",
+      "en": "Arrogant and aloof leaves one alone and ripe for defeat!",
+      "tr": "Kibirli ve ukalaysan yalnız kalırsın, yenilgiye hazır olursun!"
+    },
+    {
+      "id": "UtulaCommentsOnKahuturoa",
+      "topic": "Utula Comments On Kahuturoa",
+      "en": "I've never even heard of Kahuturoa! What are we watching?",
+      "tr": "Kahuturoa'yı hiç duymadım bile! Ne izliyoruz biz?"
+    },
+    {
+      "id": "UtulaCommentsOnKaom",
+      "topic": "Utula Comments On Kaom",
+      "en": "Burn it all down, Kaom the conqueror!",
+      "tr": "Hepsini yak, fatih Kaom!"
+    },
+    {
+      "id": "UtulaCommentsOnKiloava",
+      "topic": "Utula Comments On Kiloava",
+      "en": "Your bloodline was ended by Kaom, Kiloava! Why must we still put up with you?",
+      "tr": "Kan soyunu Kaom bitirdi, Kiloava! Neden hâlâ sana katlanmak zorundayız?"
+    },
+    {
+      "id": "UtulaCommentsOnMaata",
+      "topic": "Utula Comments On Maata",
+      "en": "Peacemaker and fool are the same thing!",
+      "tr": "Barışçı da budala da aynı şey!"
+    },
+    {
+      "id": "UtulaCommentsOnRakiata",
+      "topic": "Utula Comments On Rakiata",
+      "en": "Resign and make room for someone stronger, Rakiata!",
+      "tr": "İstifa et ve daha güçlü birine yer aç, Rakiata!"
+    },
+    {
+      "id": "UtulaCommentsOnTawhanuku",
+      "topic": "Utula Comments On Tawhanuku",
+      "en": "What cryptic nonsense do you have for us today, Tawhanuku?",
+      "tr": "Bugün bize hangi esrarengiz saçmalığın var, Tawhanuku?"
+    },
+    {
+      "id": "UtulaCommentsOnAhuana",
+      "topic": "Utula Comments On Ahuana",
+      "en": "We are not here to 'have fun,' half-blood! Act like a real Karui!",
+      "tr": "Buraya 'eğlenmeye' gelmedik, melez! Gerçek bir Karui gibi davran!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerWonLast1",
+      "topic": "Utula Fight Begins Player Won Last 1",
+      "en": "You were lucky last time! Your luck is about to run out!",
+      "tr": "Geçen sefer şanslıydın! Şansın tükenmek üzere!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerLostLast1",
+      "topic": "Utula Fight Begins Player Lost Last 1",
+      "en": "You're about to lose again. No mercy!",
+      "tr": "Yine kaybetmek üzeresin. Merhamet yok!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerMoreSoldiers1",
+      "topic": "Utula Fight Begins Player More Soldiers 1",
+      "en": "Surrounding yourself with other warriors won't save you!",
+      "tr": "Kendini diğer savaşçılarla çevrelemek seni kurtarmaz!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerLessSoldiers1",
+      "topic": "Utula Fight Begins Player Less Soldiers 1",
+      "en": "Ha! We outnumber you! This will be easy!",
+      "tr": "Ha! Sayıca üstünüz! Bu kolay olacak!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerMoreItems1",
+      "topic": "Utula Fight Begins Player More Items 1",
+      "en": "So much equipment. Your chains are all the heavier!",
+      "tr": "Bu kadar ekipman. Zincirlerin daha da ağır!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerLessItems1",
+      "topic": "Utula Fight Begins Player Less Items 1",
+      "en": "You seem rather unprepared for this battle!",
+      "tr": "Bu savaşa oldukça hazırlıksız görünüyorsun!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerMoreFieldItems1",
+      "topic": "Utula Fight Begins Player More Field Items 1",
+      "en": "Look at this battlefield. So strategic. It won't change the outcome!",
+      "tr": "Şu savaş alanına bak. Ne kadar stratejik. Sonucu değiştirmeyecek!"
+    },
+    {
+      "id": "UtulaFightBeginsPlayerLessFieldItems1",
+      "topic": "Utula Fight Begins Player Less Field Items 1",
+      "en": "This will be a killing ground!",
+      "tr": "Burası bir kıyım alanı olacak!"
+    },
+    {
+      "id": "UtulaWarcry1",
+      "topic": "Utula Warcry 1",
+      "en": "For Kitava!",
+      "tr": "Kitava için!"
+    },
+    {
+      "id": "UtulaWarcry2",
+      "topic": "Utula Warcry 2",
+      "en": "For Kitava!",
+      "tr": "Kitava için!"
+    },
+    {
+      "id": "UtulaWarcry3",
+      "topic": "Utula Warcry 3",
+      "en": "Kill them all!",
+      "tr": "Hepsini öldürün!"
+    },
+    {
+      "id": "UtulaWarcry4",
+      "topic": "Utula Warcry 4",
+      "en": "Kill them all!",
+      "tr": "Hepsini öldürün!"
+    },
+    {
+      "id": "UtulaWarcry5",
+      "topic": "Utula Warcry 5",
+      "en": "Warriors, ravage this place!",
+      "tr": "Savaşçılar, burayı talan edin!"
+    },
+    {
+      "id": "UtulaWarcry6",
+      "topic": "Utula Warcry 6",
+      "en": "Warriors, ravage this place!",
+      "tr": "Savaşçılar, burayı talan edin!"
+    },
+    {
+      "id": "UtulaTeamTotemDestroyed1",
+      "topic": "Utula Team Totem Destroyed 1",
+      "en": "How dare you!",
+      "tr": "Nasıl cüret edersin!"
+    },
+    {
+      "id": "UtulaTeamTotemDestroyed2",
+      "topic": "Utula Team Totem Destroyed 2",
+      "en": "How dare you!",
+      "tr": "Nasıl cüret edersin!"
+    },
+    {
+      "id": "UtulaTeamTotemDestroyed3",
+      "topic": "Utula Team Totem Destroyed 3",
+      "en": "No matter!",
+      "tr": "Önemli değil!"
+    },
+    {
+      "id": "UtulaTeamTotemDestroyed4",
+      "topic": "Utula Team Totem Destroyed 4",
+      "en": "No matter!",
+      "tr": "Önemli değil!"
+    },
+    {
+      "id": "UtulaTeamTotemDestroyed5",
+      "topic": "Utula Team Totem Destroyed 5",
+      "en": "Press on!",
+      "tr": "İlerleyin!"
+    },
+    {
+      "id": "UtulaTeamTotemDestroyed6",
+      "topic": "Utula Team Totem Destroyed 6",
+      "en": "Press on!",
+      "tr": "İlerleyin!"
+    },
+    {
+      "id": "UtulaTotemDestroyed1",
+      "topic": "Utula Totem Destroyed 1",
+      "en": "How?!",
+      "tr": "Nasıl?!"
+    },
+    {
+      "id": "UtulaTotemDestroyed2",
+      "topic": "Utula Totem Destroyed 2",
+      "en": "How?!",
+      "tr": "Nasıl?!"
+    },
+    {
+      "id": "UtulaTotemDestroyed3",
+      "topic": "Utula Totem Destroyed 3",
+      "en": "Warriors of Kitava, press the attack!",
+      "tr": "Kitava'nın savaşçıları, saldırıya devam!"
+    },
+    {
+      "id": "UtulaTotemDestroyed4",
+      "topic": "Utula Totem Destroyed 4",
+      "en": "Warriors of Kitava, press the attack!",
+      "tr": "Kitava'nın savaşçıları, saldırıya devam!"
+    },
+    {
+      "id": "UtulaTotemDestroyed5",
+      "topic": "Utula Totem Destroyed 5",
+      "en": "This means nothing!",
+      "tr": "Bunun bir anlamı yok!"
+    },
+    {
+      "id": "UtulaTotemDestroyed6",
+      "topic": "Utula Totem Destroyed 6",
+      "en": "This means nothing!",
+      "tr": "Bunun bir anlamı yok!"
+    },
+    {
+      "id": "UtulaYourTeamTotemDestroyed1",
+      "topic": "Utula Your Team Totem Destroyed 1",
+      "en": "Your empire is burning, fool!",
+      "tr": "İmparatorluğun yanıyor, budala!"
+    },
+    {
+      "id": "UtulaYourTeamTotemDestroyed2",
+      "topic": "Utula Your Team Totem Destroyed 2",
+      "en": "Your empire is burning, fool!",
+      "tr": "İmparatorluğun yanıyor, budala!"
+    },
+    {
+      "id": "UtulaYourTeamTotemDestroyed3",
+      "topic": "Utula Your Team Totem Destroyed 3",
+      "en": "Your time is almost up!",
+      "tr": "Zamanın neredeyse doldu!"
+    },
+    {
+      "id": "UtulaYourTeamTotemDestroyed4",
+      "topic": "Utula Your Team Totem Destroyed 4",
+      "en": "Your time is almost up!",
+      "tr": "Zamanın neredeyse doldu!"
+    },
+    {
+      "id": "UtulaYourTeamTotemDestroyed5",
+      "topic": "Utula Your Team Totem Destroyed 5",
+      "en": "We are unstoppable!",
+      "tr": "Biz durdurulamayız!"
+    },
+    {
+      "id": "UtulaYourTeamTotemDestroyed6",
+      "topic": "Utula Your Team Totem Destroyed 6",
+      "en": "We are unstoppable!",
+      "tr": "Biz durdurulamayız!"
+    },
+    {
+      "id": "UtulaYourTotemDestroyed1",
+      "topic": "Utula Your Totem Destroyed 1",
+      "en": "The king has fallen!",
+      "tr": "Kral düştü!"
+    },
+    {
+      "id": "UtulaYourTotemDestroyed2",
+      "topic": "Utula Your Totem Destroyed 2",
+      "en": "The king has fallen!",
+      "tr": "Kral düştü!"
+    },
+    {
+      "id": "UtulaYourTotemDestroyed3",
+      "topic": "Utula Your Totem Destroyed 3",
+      "en": "Let us see if your warriors can fight without you.",
+      "tr": "Bakalım savaşçıların sensiz dövüşebilecek mi."
+    },
+    {
+      "id": "UtulaYourTotemDestroyed4",
+      "topic": "Utula Your Totem Destroyed 4",
+      "en": "Let us see if your warriors can fight without you.",
+      "tr": "Bakalım savaşçıların sensiz dövüşebilecek mi."
+    },
+    {
+      "id": "UtulaYourTotemDestroyed5",
+      "topic": "Utula Your Totem Destroyed 5",
+      "en": "I've beaten you!",
+      "tr": "Seni yendim!"
+    },
+    {
+      "id": "UtulaYourTotemDestroyed6",
+      "topic": "Utula Your Totem Destroyed 6",
+      "en": "I've beaten you!",
+      "tr": "Seni yendim!"
+    },
+    {
+      "id": "UtulaCommentDefeatedYou1",
+      "topic": "Utula Comment Defeated You 1",
+      "en": "I must confess, that was rather exhilarating!",
+      "tr": "İtiraf etmeliyim, bu oldukça coşku vericiydi!"
+    },
+    {
+      "id": "UtulaCommentWhenDefeated1",
+      "topic": "Utula Comment When Defeated 1",
+      "en": "Gah! I'll get you next time!",
+      "tr": "Gah! Bir dahaki sefere seni yakalarım!"
+    },
+    {
+      "id": "UtulaCommentWhenDefeated2",
+      "topic": "Utula Comment When Defeated 2",
+      "en": "Gah! I'll get you next time!",
+      "tr": "Gah! Bir dahaki sefere seni yakalarım!"
+    },
+    {
+      "id": "UtulaCommentsFromStandsOnMatch1",
+      "topic": "Utula Comments From Stands On Match 1",
+      "en": "Yes! Win it all! Show them the error of their ways!",
+      "tr": "Evet! Hepsini kazan! Onlara hatalarını göster!"
+    },
+    {
+      "id": "UtulaCommentPurchaseItem1",
+      "topic": "Utula Comment Purchase Item 1",
+      "en": "Use that to punish everyone else here.",
+      "tr": "Onu burada herkesi cezalandırmak için kullan."
+    },
+    {
+      "id": "UtulaCommentPurchaseItem2",
+      "topic": "Utula Comment Purchase Item 2",
+      "en": "Use that to punish everyone else here.",
+      "tr": "Onu burada herkesi cezalandırmak için kullan."
+    },
+    {
+      "id": "UtulaCommentPurchaseItem3",
+      "topic": "Utula Comment Purchase Item 3",
+      "en": "Consider it a torch on the pyre.",
+      "tr": "Cenaze ateşindeki bir meşale say."
+    },
+    {
+      "id": "UtulaCommentPurchaseItem4",
+      "topic": "Utula Comment Purchase Item 4",
+      "en": "Consider it a torch on the pyre.",
+      "tr": "Cenaze ateşindeki bir meşale say."
+    },
+    {
+      "id": "UtulaCommentPurchaseFieldItem1",
+      "topic": "Utula Comment Purchase Field Item 1",
+      "en": "Meh.",
+      "tr": "Meh."
+    },
+    {
+      "id": "UtulaCommentPurchaseFieldItem2",
+      "topic": "Utula Comment Purchase Field Item 2",
+      "en": "Meh.",
+      "tr": "Meh."
+    },
+    {
+      "id": "UtulaCommentPurchaseFieldItem3",
+      "topic": "Utula Comment Purchase Field Item 3",
+      "en": "Do what you want with that.",
+      "tr": "Onunla istediğini yap."
+    },
+    {
+      "id": "UtulaCommentPurchaseFieldItem4",
+      "topic": "Utula Comment Purchase Field Item 4",
+      "en": "Do what you want with that.",
+      "tr": "Onunla istediğini yap."
+    },
+    {
+      "id": "UtulaCommentInspectRecruits1",
+      "topic": "Utula Comment Inspect Recruits 1",
+      "en": "Choose, if you must.",
+      "tr": "Seç, mecbursan."
+    },
+    {
+      "id": "UtulaCommentInspectRecruits2",
+      "topic": "Utula Comment Inspect Recruits 2",
+      "en": "Choose, if you must.",
+      "tr": "Seç, mecbursan."
+    },
+    {
+      "id": "UtulaCommentInspectRecruits3",
+      "topic": "Utula Comment Inspect Recruits 3",
+      "en": "My warriors will fight for you, if they must.",
+      "tr": "Savaşçılarım, mecbursa senin için dövüşür."
+    },
+    {
+      "id": "UtulaCommentRecruitRecruit1",
+      "topic": "Utula Comment Recruit Recruit 1",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "UtulaCommentRecruitRecruit2",
+      "topic": "Utula Comment Recruit Recruit 2",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "UtulaCommentRecruitRecruit3",
+      "topic": "Utula Comment Recruit Recruit 3",
+      "en": "Go ahead then.",
+      "tr": "Hadi o zaman."
+    },
+    {
+      "id": "UtulaCommentRecruitRecruit4",
+      "topic": "Utula Comment Recruit Recruit 4",
+      "en": "Go ahead then.",
+      "tr": "Hadi o zaman."
+    },
+    {
+      "id": "UtulaPlayerWonVsAhuana",
+      "topic": "Utula Player Won Vs Ahuana",
+      "en": "Maybe defeating the half-blood will dim her relentless positivity, but somehow I doubt we're that lucky.",
+      "tr": "Belki melezi yenmek onun amansız olumluluğunu söndürür ama bu kadar şanslı olduğumuzdan şüpheliyim."
+    },
+    {
+      "id": "UtulaPlayerLostVsAhuana",
+      "topic": "Utula Player Lost Vs Ahuana",
+      "en": "I'm sure the smiling half-blood will be kind about defeating you. How ridiculous.",
+      "tr": "Gülümseyen melezin seni yendiği için nazik davranacağından eminim. Ne saçma."
+    },
+    {
+      "id": "UtulaPlayerWonVsAkoya",
+      "topic": "Utula Player Won Vs Akoya",
+      "en": "Yes! Akoya must be feeling the sting of defeat right about now. Delicious.",
+      "tr": "Evet! Akoya şu an yenilginin sızısını hissediyor olmalı. Leziz."
+    },
+    {
+      "id": "UtulaPlayerLostVsAkoya",
+      "topic": "Utula Player Lost Vs Akoya",
+      "en": "Don't let Akoya win again. She's already the worst one here.",
+      "tr": "Akoya'nın yine kazanmasına izin verme. Zaten buradaki en kötüsü o."
+    },
+    {
+      "id": "UtulaPlayerWonVsKahuturoa",
+      "topic": "Utula Player Won Vs Kahuturoa",
+      "en": "Kahuturoa is a good example of why we must change this place. He hardly cares that he lost to you. I doubt the dumbarse even knows what's going on.",
+      "tr": "Kahuturoa, burayı neden değiştirmemiz gerektiğinin iyi bir örneği. Sana kaybetmesini pek umursamıyor. O aptalın neler olup bittiğini bile bildiğinden şüpheliyim."
+    },
+    {
+      "id": "UtulaPlayerLostVsKahuturoa",
+      "topic": "Utula Player Lost Vs Kahuturoa",
+      "en": "I was not aware that ancient Karui like Kahuturoa could fight like that. Why have we not advanced more in all this time?",
+      "tr": "Kahuturoa gibi kadim Karui'lerin böyle dövüşebildiğini bilmiyordum. Bunca zamandır neden daha fazla ilerlemedik?"
+    },
+    {
+      "id": "UtulaPlayerWonVsKiloava",
+      "topic": "Utula Player Won Vs Kiloava",
+      "en": "The famed Kiloava, the first Herald of War, defeated by one such as yourself. These people are so disappointing.",
+      "tr": "Ünlü Kiloava, ilk Savaş Elçisi, senin gibi biri tarafından yenildi. Bu insanlar çok hayal kırıklığı yaratıyor."
+    },
+    {
+      "id": "UtulaPlayerLostVsKiloava",
+      "topic": "Utula Player Lost Vs Kiloava",
+      "en": "Kiloava is a name I heard in stories as a child. Our <i>{hatungo} spoke of him as the first Herald of War. It's no surprise he beat you.",
+      "tr": "Kiloava çocukken hikâyelerde duyduğum bir isimdi. <i>{Hatungo}'muz ondan ilk Savaş Elçisi diye söz ederdi. Seni yenmesi şaşırtıcı değil."
+    },
+    {
+      "id": "UtulaPlayerWonVsMaata",
+      "topic": "Utula Player Won Vs Maata",
+      "en": "What fools they are, bringing a peacemaker here. Of course you kicked his arse.",
+      "tr": "Buraya bir barışçı getirmek ne kadar budalaca. Tabii ki onu tekmeledin."
+    },
+    {
+      "id": "UtulaPlayerLostVsMaata",
+      "topic": "Utula Player Lost Vs Maata",
+      "en": "You lost to an old man, a <i>{diplomat}. I knew his kind in the slave pens. He'd have turned on his own to become an overseer. I'd cut his throat if he weren't already dead.",
+      "tr": "Yaşlı bir adama, bir <i>{diplomat'a} kaybettin. Onun türünü köle ağıllarında tanıdım. Gözetmen olmak için kendi halkına bile ihanet ederdi. Zaten ölü olmasa boğazını keserdim."
+    },
+    {
+      "id": "UtulaPlayerWonVsRakiata",
+      "topic": "Utula Player Won Vs Rakiata",
+      "en": "Rakiata fights strangely. Your victory over her made waves among the others. Keep doing that. Keep winning.",
+      "tr": "Rakiata tuhaf dövüşüyor. Onu yenmen diğerleri arasında dalga yarattı. Bunu yapmaya devam et. Kazanmaya devam et."
+    },
+    {
+      "id": "UtulaPlayerLostVsRakiata",
+      "topic": "Utula Player Lost Vs Rakiata",
+      "en": "Hmm... fight Rakiata again, even though you lost. I'm suspicious of something... I must see her fight more.",
+      "tr": "Hmm... kaybettiğin hâlde Rakiata'yla yine dövüş. Bir şeyden şüpheleniyorum... onun daha çok dövüştüğünü görmem lazım."
+    },
+    {
+      "id": "UtulaPlayerWonVsTawhanuku",
+      "topic": "Utula Player Won Vs Tawhanuku",
+      "en": "It was good that you got one over on Tawhanuku. I have yet to determine whether the Hinekora tribe are our jailors, or fellow slaves. We shall see.",
+      "tr": "Tawhanuku'yu bir kere yenmen iyi oldu. Hinekora kabilesinin gardiyanlarımız mı yoksa yoldaş köleler mi olduğuna henüz karar veremedim. Göreceğiz."
+    },
+    {
+      "id": "UtulaPlayerLostVsTawhanuku",
+      "topic": "Utula Player Lost Vs Tawhanuku",
+      "en": "If you cannot defeat the Hinekora Tribe in battle, then we will never get out of here. Try harder.",
+      "tr": "Hinekora Kabilesi'ni savaşta yenemezsen buradan asla çıkamayız. Daha çok dene."
+    },
+    {
+      "id": "UtulaPlayerWonVsIkiaho",
+      "topic": "Utula Player Won Vs Ikiaho",
+      "en": "Ikiaho knows something. Something hides behind her grimness. Keep defeating her. We must demoralise her. Then, maybe she will talk to me...",
+      "tr": "Ikiaho bir şey biliyor. Asık suratının ardında bir şey saklı. Onu yenmeye devam et. Moralini bozmalıyız. Belki o zaman benimle konuşur..."
+    },
+    {
+      "id": "UtulaPlayerLostVsIkiaho",
+      "topic": "Utula Player Lost Vs Ikiaho",
+      "en": "Strange, how well Arohongui's brood fights. I'll keep an eye on them.",
+      "tr": "Garip, Arohongui'nin soyu ne kadar iyi dövüşüyor. Onlara göz kulak olacağım."
+    },
+    {
+      "id": "UtulaPlayerWonVsKaom",
+      "topic": "Utula Player Won Vs Kaom",
+      "en": "You defeated the legendary Kaom in battle. I've never seen anything quite like it.",
+      "tr": "Efsanevi Kaom'u savaşta yendin. Buna benzer bir şey hiç görmedim."
+    },
+    {
+      "id": "UtulaPlayerLostVsKaom",
+      "topic": "Utula Player Lost Vs Kaom",
+      "en": "Kaom united an empire of squabbling Karui tribes, and unleashed a sequence of events that eventually destroyed the Eternal Empire. Of course you lost to him. Get over it.",
+      "tr": "Kaom, kavgacı Karui kabilelerini tek bir imparatorlukta birleştirdi ve sonunda Eternal İmparatorluğu'nu yok eden bir olaylar zincirini başlattı. Tabii ki ona kaybettin. Üstüne gitme."
+    },
+    {
+      "id": "UtulaPlayerWonAgainstThem",
+      "topic": "Utula Player Won Against Them",
+      "en": "You take this nonsense far too seriously.",
+      "tr": "Bu saçmalığı fazla ciddiye alıyorsun."
+    },
+    {
+      "id": "UtulaPlayerLostAgainstThem",
+      "topic": "Utula Player Lost Against Them",
+      "en": "You will not defeat me so easily. I suppose we have a very long time for you to try again, since I can never leave this place.",
+      "tr": "Beni bu kadar kolay yenemeyeceksin. Bu yerden asla ayrılamayacağım için yeniden denemen için çok uzun bir zamanımız var sanırım."
+    },
+    {
+      "id": "UtulaPlayerWonNeutral",
+      "topic": "Utula Player Won Neutral",
+      "en": "Perhaps you are the ally I am looking for in this prison...",
+      "tr": "Belki de bu hapishanede aradığım müttefik sensin..."
+    },
+    {
+      "id": "UtulaPlayerLostNeutral",
+      "topic": "Utula Player Lost Neutral",
+      "en": "If we are going to stage a prison break here, I am going to need you to be far stronger than that.",
+      "tr": "Burada bir hapishane kaçışı düzenleyeceksek senin bundan çok daha güçlü olman gerekecek."
+    },
+    {
+      "id": "UtulaCommentOnPurchaseItemKaom",
+      "topic": "Utula Comment On Purchase Item Kaom",
+      "en": "Yes, Kaom, give your aid...",
+      "tr": "Evet, Kaom, yardımını ver..."
+    },
+    {
+      "id": "UtulaCommentOnPurchaseEliteKaom",
+      "topic": "Utula Comment On Purchase Elite Kaom",
+      "en": "Not bad.",
+      "tr": "Fena değil."
+    },
+    {
+      "id": "UtulaRandomShout1",
+      "topic": "Utula Random Shout 1",
+      "en": "Kitava will one day return to consume all the souls in this domain!",
+      "tr": "Kitava bir gün bu diyardaki bütün ruhları yutmak için dönecek!"
+    },
+    {
+      "id": "UtulaRandomShout2",
+      "topic": "Utula Random Shout 2",
+      "en": "Forget the rules! Let us revel in blood and madness!",
+      "tr": "Kurallara boş verin! Kana ve çılgınlığa dalalım!"
+    },
+    {
+      "id": "UtulaRandomShout3",
+      "topic": "Utula Random Shout 3",
+      "en": "How do I get to the Chambers of the Dishonoured! I should be there, not here!",
+      "tr": "Onursuzlar Odaları'na nasıl gidebilirim! Burada değil, orada olmalıyım!"
+    },
+    {
+      "id": "UtulaRandomShout4",
+      "topic": "Utula Random Shout 4",
+      "en": "How do I get to the Chambers of the Dishonoured! I should be there, not here!",
+      "tr": "Onursuzlar Odaları'na nasıl gidebilirim! Burada değil, orada olmalıyım!"
+    },
+    {
+      "id": "UtulaRandomShout5",
+      "topic": "Utula Random Shout 5",
+      "en": "Why must we remain in this place?",
+      "tr": "Neden bu yerde kalmak zorundayız?"
+    },
+    {
+      "id": "UtulaRandomShout6",
+      "topic": "Utula Random Shout 6",
+      "en": "I miss the sun!",
+      "tr": "Güneşi özlüyorum!"
+    },
+    {
+      "id": "UtulaGossipOnYou",
+      "topic": "Utula Gossip On You",
+      "en": "So, it's you. Come to kill me again? Tough luck, since I'm already dead. Did you get yourself killed too? No, I can sense some tether to life about you. Whatever. I don't care.",
+      "tr": "Demek sensin. Yine mi öldürmeye geldin? Şansın yok, ben zaten ölüyüm. Sen de mi öldün? Hayır, üzerinde yaşama bir bağ hissediyorum. Her neyse. Umurumda değil."
+    },
+    {
+      "id": "UtulaGossipOnKitavasDefeat",
+      "topic": "Utula Gossip On Kitavas Defeat",
+      "en": "The Father of Hunger may be dead, but his essence lives on in his people. I challenge my fellow Karui. How dare we accept this fate? How dare we accept these Halls of the Dead? We should be free, to roam the world, or enter oblivion if we wish! Kitava once promised to devour all the souls in this domain, and it seems I must fulfil that promise!",
+      "tr": "Açlık Babası ölmüş olabilir ama özü halkında yaşıyor. Karui kardeşlerime meydan okuyorum. Bu kadere nasıl boyun eğeriz? Bu Halls of the Dead'e nasıl katlanırız? Özgür olmalıyız; dünyayı dolaşmak ya da istersek yok oluşa girmek için! Kitava bir zamanlar bu diyardaki bütün ruhları yutacağına söz verdi, anlaşılan o sözü yerine getirmek bana düşüyor!"
+    },
+    {
+      "id": "UtulaGossipOnTheHallsOfTheDead",
+      "topic": "Utula Gossip On The Halls Of The Dead",
+      "en": "Imagine my surprise when you killed me and I found myself in this dank and dour dungeon. I didn't even know about this place. I grew up in the slave pens, and my knowledge of my own culture was fragmented at best. When the blood spilled out of me and my heart stilled, I thought I was finally free. No. I still exist, because Hinekora scooped up my soul, and they even 'honoured' me with a position here. You know what I'll be doing? Fighting. Bleeding. Dying. <i>{Forever.} I died! I'm dead! But I'm still imprisoned! This is a load of horse dung the size of Wraeclast! This place will burn! ",
+      "tr": "Beni öldürüp bu rutubetli ve kasvetli zindanda kendimi bulduğumda şaşkınlığımı bir hayal et. Bu yeri bilmiyordum bile. Köle ağıllarında büyüdüm ve kendi kültürüm hakkındaki bilgim en iyi ihtimalle kırıntılardı. Kanım dökülüp kalbim durduğunda sonunda özgür olduğumu sandım. Hayır. Hâlâ varım, çünkü Hinekora ruhumu topladı ve bana burada bir konum vererek 'onurlandırdılar' bile. Ne yapacağımı biliyor musun? Dövüşmek. Kanamak. Ölmek. <i>{Sonsuza dek.} Öldüm! Ölüyüm! Ama hâlâ hapistayım! Bu Wraeclast büyüklüğünde bir at boku! Bu yer yanacak!"
+    },
+    {
+      "id": "UtulaGossipOnHinekora",
+      "topic": "Utula Gossip On Hinekora",
+      "en": "Hinekora is our jailer. I imagine she had good intentions when she made this place. Preserve the souls of the Karui so that they may guide their descendants, sure. Sounds lovely. Then, she went to sleep for thousands of years. All the souls of my people have been collecting here unattended ever since. That seems like a massive blunder. I don't care that she's awake now. She's hardly present. There's no way she's the same as she was, not after a sleep like that. We're stuck in a prison without a warden, and there is <i>{no way out.}",
+      "tr": "Hinekora bizim gardiyanımız. Bu yeri yaparken iyi niyetli olduğunu hayal ediyorum. Karui'lerin ruhlarını koru ki torunlarına yol gösterebilsinler, tabii. Güzel görünüyor. Sonra binlerce yıl uyudu. Halkımın bütün ruhları o zamandan beri burada başıboş birikiyor. Bu kocaman bir hata gibi görünüyor. Şimdi uyanık olması umurumda değil. Pek ortada yok. Öyle bir uykudan sonra eskisi gibi olması imkânsız. Gardiyansız bir hapishanede sıkışıp kaldık ve <i>{çıkış yok.}"
+    },
+    {
+      "id": "UtulaGossipOnRakiata",
+      "topic": "Utula Gossip On Rakiata",
+      "en": "You know what's strange? I always thought Rakiata was a man. I suppose I don't know much about my own people, beyond the remnants of knowledge the slaves passed on in Oriath's pens. Coming here, I'm furious at how much of my own history was denied me. I'm basically locked in a permanent family reunion with relatives I've never met.",
+      "tr": "Garip olan ne biliyor musun? Rakiata'nın erkek olduğunu sanıyordum. Oriath'ın ağıllarında köleler tarafından aktarılan bilgi kırıntıları dışında kendi halkım hakkında pek bir şey bilmiyorum sanırım. Buraya gelince kendi tarihimin ne kadarının benden esirgendiğine çok öfkeleniyorum. Bir bakıma hiç tanışmadığım akrabalarla kalıcı bir aile buluşmasına kilitlenmiş durumdayım."
+    },
+    {
+      "id": "UtulaGossipOnTheEndOfTime",
+      "topic": "Utula Gossip On The End Of Time",
+      "en": "They tell me I am here until the end of Time itself. When I ask how long that is, they all give me a different answer. I don't think any of them actually know. They console themselves with tales of endings and rebirths, but I think they're terrified of the most likely possibility. What if Time never ends at all? What if we are here <i>{forever?} That Rongokurai chieftain has been here thousands of years already, and he's gone a bit off. What happens when we've all been here for ten thousand years? A <i>{million} years? We'll be stark raving mad, and we'll <i>{never get out}, unless we unite and assault the walls of this prison directly!",
+      "tr": "Bana Zaman'ın sonuna dek burada olduğumu söylüyorlar. Ne kadar süreceğini sorduğumda hepsi farklı bir cevap veriyor. Hiçbirinin gerçekte bilmediğini sanıyorum. Sonlar ve yeniden doğuşlarla ilgili masallarla kendilerini avutuyorlar ama bence en olası ihtimalden dehşet duyuyorlar. Ya Zaman hiç bitmezse? Ya biz <i>{sonsuza dek} buradaysak? O Rongokurai şefi binlerce yıldır burada ve biraz kafayı yedi. Hepimiz on bin yıldır burada olduğumuzda ne olacak? Bir <i>{milyon} yıl? Çıldıracağız ve <i>{asla çıkamayacağız}, tabii birleşip bu hapishanenin duvarlarına doğrudan saldırmazsak!"
+    },
+    {
+      "id": "UtulaGossipOnTheKaruiWay",
+      "topic": "Utula Gossip On The Karui Way",
+      "en": "The Way means nothing to me. Where were my fellow Karui tribes when we prisoners were rotting in slave pens since the time of Lioneye? I guess nobody was very interested in rescuing us. What does all that strength matter if it only benefits the strong? I was born into slavery. I never had a choice. I refuse to continue being a prisoner in my own afterlife!",
+      "tr": "Yol benim için hiçbir şey ifade etmiyor. Biz mahkûmlar Lioneye'ın zamanından beri köle ağıllarında çürürken Karui kardeş kabilelerim neredeydi? Sanırım kimse bizi kurtarmakla pek ilgilenmedi. Bu kadar güç, yalnızca güçlülere yarıyorsa neye yarar? Köle doğdum. Hiç seçeneğim olmadı. Kendi ölümden sonraki hayatımda da mahkûm olmaya devam etmeyi reddediyorum!"
+    },
+    {
+      "id": "UtulaConversationsWithKaomOne",
+      "topic": "Utula Conversations With Kaom One",
+      "en": "By the hand of the same exile that recently showed you a thing or two.",
+      "tr": "Az önce sana bir iki şey gösteren sürgünün elinden."
+    }
+  ]
+}

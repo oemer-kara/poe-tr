@@ -1,0 +1,750 @@
+{
+  "npc": "Kiloava",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralKiloavaCrashingWaveRandom",
+      "topic": "Ancestral Kiloava Crashing Wave Random",
+      "en": "Crashing wave!",
+      "tr": "Çarpan dalga!"
+    },
+    {
+      "id": "AncestralKiloavaCrashingWave2",
+      "topic": "Ancestral Kiloava Crashing Wave 2",
+      "en": "Crashing wave!",
+      "tr": "Çarpan dalga!"
+    },
+    {
+      "id": "AncestralKiloavaValakosIreRandom",
+      "topic": "Ancestral Kiloava Valakos Ire Random",
+      "en": "Valako's ire!",
+      "tr": "Valako'nun öfkesi!"
+    },
+    {
+      "id": "AncestralKiloavaValakosIre2",
+      "topic": "Ancestral Kiloava Valakos Ire 2",
+      "en": "Valako's ire!",
+      "tr": "Valako'nun öfkesi!"
+    },
+    {
+      "id": "AncestralKiloavaGaleWindRandom",
+      "topic": "Ancestral Kiloava Gale Wind Random",
+      "en": "Gale wind!",
+      "tr": "Fırtına rüzgârı!"
+    },
+    {
+      "id": "AncestralKiloavaGaleWind2",
+      "topic": "Ancestral Kiloava Gale Wind 2",
+      "en": "Gale wind!",
+      "tr": "Fırtına rüzgârı!"
+    },
+    {
+      "id": "KiloavaLikesPlayerIsChampion",
+      "topic": "Kiloava Likes Player Is Champion",
+      "en": "Makanga!",
+      "tr": "Makanga!"
+    },
+    {
+      "id": "KiloavaNeutralPlayerIsChampion",
+      "topic": "Kiloava Neutral Player Is Champion",
+      "en": "Fight! Fight! Fight!",
+      "tr": "Dövüş! Dövüş! Dövüş!"
+    },
+    {
+      "id": "KiloavaDislikesPlayerIsChampion",
+      "topic": "Kiloava Dislikes Player Is Champion",
+      "en": "Karui! Karui!",
+      "tr": "Karui! Karui!"
+    },
+    {
+      "id": "KiloavaLikesPlayerLostLast",
+      "topic": "Kiloava Likes Player Lost Last",
+      "en": "Rise up, outsider!",
+      "tr": "Kalk, yabancı!"
+    },
+    {
+      "id": "KiloavaNeutralPlayerLostLast",
+      "topic": "Kiloava Neutral Player Lost Last",
+      "en": "Let's see some blood!",
+      "tr": "Biraz kan görelim!"
+    },
+    {
+      "id": "KiloavaDislikesPlayerLostLast",
+      "topic": "Kiloava Dislikes Player Lost Last",
+      "en": "This is going to be a bloodbath!",
+      "tr": "Bu bir kan banyosu olacak!"
+    },
+    {
+      "id": "KiloavaLikesPlayerNoRecord",
+      "topic": "Kiloava Likes Player No Record",
+      "en": "Outsider! Kill them all!",
+      "tr": "Yabancı! Hepsini öldür!"
+    },
+    {
+      "id": "KiloavaNeutralPlayerNoRecord",
+      "topic": "Kiloava Neutral Player No Record",
+      "en": "Someone get me some mead!",
+      "tr": "Biri bana bal şarabı getirsin!"
+    },
+    {
+      "id": "KiloavaDislikesPlayerNoRecord",
+      "topic": "Kiloava Dislikes Player No Record",
+      "en": "What's this disgraceful setup?",
+      "tr": "Bu rezil düzen de ne?"
+    },
+    {
+      "id": "KiloavaCommentsOnAkoya",
+      "topic": "Kiloava Comments On Akoya",
+      "en": "Akoya! Akoya! Akoya!",
+      "tr": "Akoya! Akoya! Akoya!"
+    },
+    {
+      "id": "KiloavaCommentsOnIkiaho",
+      "topic": "Kiloava Comments On Ikiaho",
+      "en": "Boo, Ikiaho! Chill someone else's battlefield!",
+      "tr": "Yuh, Ikiaho! Başkasının savaş alanını soğut!"
+    },
+    {
+      "id": "KiloavaCommentsOnKahuturoa",
+      "topic": "Kiloava Comments On Kahuturoa",
+      "en": "Can the turtle be taken down?!",
+      "tr": "Kaplumbağa indirilebilir mi?!"
+    },
+    {
+      "id": "KiloavaCommentsOnKaom",
+      "topic": "Kiloava Comments On Kaom",
+      "en": "Kick Kaom right in his massive ego!",
+      "tr": "Kaom'u koca egosundan tekmele!"
+    },
+    {
+      "id": "KiloavaCommentsOnMaata",
+      "topic": "Kiloava Comments On Maata",
+      "en": "Let's get some real warmongers out there!",
+      "tr": "Biraz gerçek savaş çığırtkanları çıksın meydana!"
+    },
+    {
+      "id": "KiloavaCommentsOnRakiata",
+      "topic": "Kiloava Comments On Rakiata",
+      "en": "Move like the ocean, sting like the storm!",
+      "tr": "Okyanus gibi hareket et, fırtına gibi sok!"
+    },
+    {
+      "id": "KiloavaCommentsOnTawhanuku",
+      "topic": "Kiloava Comments On Tawhanuku",
+      "en": "No one ever knows what you're talking about, woman!",
+      "tr": "Kimse ne dediğini anlamıyor, kadın!"
+    },
+    {
+      "id": "KiloavaCommentsOnUtula",
+      "topic": "Kiloava Comments On Utula",
+      "en": "Let's see if Utula really can burn it all down!",
+      "tr": "Utula gerçekten her şeyi yakabilecek mi görelim!"
+    },
+    {
+      "id": "KiloavaCommentsOnAhuana",
+      "topic": "Kiloava Comments On Ahuana",
+      "en": "Go wanna-wanna!",
+      "tr": "Hadi wanna-wanna!"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerWonLast1",
+      "topic": "Kiloava Fight Begins Player Won Last 1",
+      "en": "I'm going to crush you... like a hurricane!",
+      "tr": "Seni ezeceğim... kasırga gibi!"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerLostLast1",
+      "topic": "Kiloava Fight Begins Player Lost Last 1",
+      "en": "This should be easy!",
+      "tr": "Bu kolay olmalı!"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerMoreSoldiers1",
+      "topic": "Kiloava Fight Begins Player More Soldiers 1",
+      "en": "Your army means nothing to me!",
+      "tr": "Ordun benim için hiçbir şey ifade etmiyor!"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerLessSoldiers1",
+      "topic": "Kiloava Fight Begins Player Less Soldiers 1",
+      "en": "You should have brought more warriors!",
+      "tr": "Daha çok savaşçı getirmeliydin!"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerMoreItems1",
+      "topic": "Kiloava Fight Begins Player More Items 1",
+      "en": "Look at all that gear. I'm still going to win!",
+      "tr": "Şu ekipmana bak. Yine de kazanacağım!"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerLessItems1",
+      "topic": "Kiloava Fight Begins Player Less Items 1",
+      "en": "Did you forget to equip your warriors?",
+      "tr": "Savaşçılarını donatmayı mı unuttun?"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerMoreFieldItems1",
+      "topic": "Kiloava Fight Begins Player More Field Items 1",
+      "en": "This battlefield is so cluttered!",
+      "tr": "Bu savaş alanı çok dağınık!"
+    },
+    {
+      "id": "KiloavaFightBeginsPlayerLessFieldItems1",
+      "topic": "Kiloava Fight Begins Player Less Field Items 1",
+      "en": "A nice clean battlefield!",
+      "tr": "Güzel, temiz bir savaş alanı!"
+    },
+    {
+      "id": "KiloavaWarcry1",
+      "topic": "Kiloava Warcry 1",
+      "en": "For Valako!",
+      "tr": "Valako için!"
+    },
+    {
+      "id": "KiloavaWarcry2",
+      "topic": "Kiloava Warcry 2",
+      "en": "For Valako!",
+      "tr": "Valako için!"
+    },
+    {
+      "id": "KiloavaWarcry3",
+      "topic": "Kiloava Warcry 3",
+      "en": "Become the storm!",
+      "tr": "Fırtına ol!"
+    },
+    {
+      "id": "KiloavaWarcry4",
+      "topic": "Kiloava Warcry 4",
+      "en": "Become the storm!",
+      "tr": "Fırtına ol!"
+    },
+    {
+      "id": "KiloavaWarcry5",
+      "topic": "Kiloava Warcry 5",
+      "en": "Strike!",
+      "tr": "Vur!"
+    },
+    {
+      "id": "KiloavaWarcry6",
+      "topic": "Kiloava Warcry 6",
+      "en": "Strike!",
+      "tr": "Vur!"
+    },
+    {
+      "id": "KiloavaTeamTotemDestroyed1",
+      "topic": "Kiloava Team Totem Destroyed 1",
+      "en": "How did that happen?!",
+      "tr": "Bu nasıl oldu?!"
+    },
+    {
+      "id": "KiloavaTeamTotemDestroyed2",
+      "topic": "Kiloava Team Totem Destroyed 2",
+      "en": "How did that happen?!",
+      "tr": "Bu nasıl oldu?!"
+    },
+    {
+      "id": "KiloavaTeamTotemDestroyed3",
+      "topic": "Kiloava Team Totem Destroyed 3",
+      "en": "Oh, come on!",
+      "tr": "Hadi ama!"
+    },
+    {
+      "id": "KiloavaTeamTotemDestroyed4",
+      "topic": "Kiloava Team Totem Destroyed 4",
+      "en": "Oh, come on!",
+      "tr": "Hadi ama!"
+    },
+    {
+      "id": "KiloavaTeamTotemDestroyed5",
+      "topic": "Kiloava Team Totem Destroyed 5",
+      "en": "What is going on?!",
+      "tr": "Neler oluyor?!"
+    },
+    {
+      "id": "KiloavaTeamTotemDestroyed6",
+      "topic": "Kiloava Team Totem Destroyed 6",
+      "en": "What is going on?!",
+      "tr": "Neler oluyor?!"
+    },
+    {
+      "id": "KiloavaTotemDestroyed1",
+      "topic": "Kiloava Totem Destroyed 1",
+      "en": "This is rhoa dung!",
+      "tr": "Bu rhoa pisliği!"
+    },
+    {
+      "id": "KiloavaTotemDestroyed2",
+      "topic": "Kiloava Totem Destroyed 2",
+      "en": "This is rhoa dung!",
+      "tr": "Bu rhoa pisliği!"
+    },
+    {
+      "id": "KiloavaTotemDestroyed3",
+      "topic": "Kiloava Totem Destroyed 3",
+      "en": "Cheater! They're cheating!",
+      "tr": "Hileci! Hile yapıyorlar!"
+    },
+    {
+      "id": "KiloavaTotemDestroyed4",
+      "topic": "Kiloava Totem Destroyed 4",
+      "en": "Cheater! They're cheating!",
+      "tr": "Hileci! Hile yapıyorlar!"
+    },
+    {
+      "id": "KiloavaTotemDestroyed5",
+      "topic": "Kiloava Totem Destroyed 5",
+      "en": "Valako ravage you all!",
+      "tr": "Valako hepinizi kasıp kavursun!"
+    },
+    {
+      "id": "KiloavaTotemDestroyed6",
+      "topic": "Kiloava Totem Destroyed 6",
+      "en": "Valako ravage you all!",
+      "tr": "Valako hepinizi kasıp kavursun!"
+    },
+    {
+      "id": "KiloavaYourTeamTotemDestroyed1",
+      "topic": "Kiloava Your Team Totem Destroyed 1",
+      "en": "You're about to lose!",
+      "tr": "Kaybetmek üzeresin!"
+    },
+    {
+      "id": "KiloavaYourTeamTotemDestroyed2",
+      "topic": "Kiloava Your Team Totem Destroyed 2",
+      "en": "You're about to lose!",
+      "tr": "Kaybetmek üzeresin!"
+    },
+    {
+      "id": "KiloavaYourTeamTotemDestroyed3",
+      "topic": "Kiloava Your Team Totem Destroyed 3",
+      "en": "We just keep winning!",
+      "tr": "Sürekli kazanıyoruz!"
+    },
+    {
+      "id": "KiloavaYourTeamTotemDestroyed4",
+      "topic": "Kiloava Your Team Totem Destroyed 4",
+      "en": "We just keep winning!",
+      "tr": "Sürekli kazanıyoruz!"
+    },
+    {
+      "id": "KiloavaYourTeamTotemDestroyed5",
+      "topic": "Kiloava Your Team Totem Destroyed 5",
+      "en": "So easy!",
+      "tr": "Çok kolay!"
+    },
+    {
+      "id": "KiloavaYourTeamTotemDestroyed6",
+      "topic": "Kiloava Your Team Totem Destroyed 6",
+      "en": "So easy!",
+      "tr": "Çok kolay!"
+    },
+    {
+      "id": "KiloavaYourTotemDestroyed1",
+      "topic": "Kiloava Your Totem Destroyed 1",
+      "en": "I didn't even break a sweat!",
+      "tr": "Terlemedim bile!"
+    },
+    {
+      "id": "KiloavaYourTotemDestroyed2",
+      "topic": "Kiloava Your Totem Destroyed 2",
+      "en": "I didn't even break a sweat!",
+      "tr": "Terlemedim bile!"
+    },
+    {
+      "id": "KiloavaYourTotemDestroyed3",
+      "topic": "Kiloava Your Totem Destroyed 3",
+      "en": "This was hardly a battle!",
+      "tr": "Bu pek savaş sayılmaz!"
+    },
+    {
+      "id": "KiloavaYourTotemDestroyed4",
+      "topic": "Kiloava Your Totem Destroyed 4",
+      "en": "This was hardly a battle!",
+      "tr": "Bu pek savaş sayılmaz!"
+    },
+    {
+      "id": "KiloavaYourTotemDestroyed5",
+      "topic": "Kiloava Your Totem Destroyed 5",
+      "en": "Woooo!",
+      "tr": "Vooo!"
+    },
+    {
+      "id": "KiloavaCommentDefeatedYou1",
+      "topic": "Kiloava Comment Defeated You 1",
+      "en": "I am the greatest of all time!",
+      "tr": "Gelmiş geçmiş en büyüğüm!"
+    },
+    {
+      "id": "KiloavaCommentDefeatedYou2",
+      "topic": "Kiloava Comment Defeated You 2",
+      "en": "I am the greatest of all time!",
+      "tr": "Gelmiş geçmiş en büyüğüm!"
+    },
+    {
+      "id": "KiloavaCommentDefeatedYou3",
+      "topic": "Kiloava Comment Defeated You 3",
+      "en": "Another victory for me... and Valako!",
+      "tr": "Bir zafer daha benim... ve Valako'nun!"
+    },
+    {
+      "id": "KiloavaCommentDefeatedYou4",
+      "topic": "Kiloava Comment Defeated You 4",
+      "en": "Another victory for me... and Valako!",
+      "tr": "Bir zafer daha benim... ve Valako'nun!"
+    },
+    {
+      "id": "KiloavaCommentDefeatedYou5",
+      "topic": "Kiloava Comment Defeated You 5",
+      "en": "Ha ha!",
+      "tr": "Ha ha!"
+    },
+    {
+      "id": "KiloavaCommentWhenDefeated1",
+      "topic": "Kiloava Comment When Defeated 1",
+      "en": "Lucky! You got lucky!",
+      "tr": "Şanslı! Şansın yaver gitti!"
+    },
+    {
+      "id": "KiloavaCommentWhenDefeated2",
+      "topic": "Kiloava Comment When Defeated 2",
+      "en": "Lucky! You got lucky!",
+      "tr": "Şanslı! Şansın yaver gitti!"
+    },
+    {
+      "id": "KiloavaCommentWhenDefeated3",
+      "topic": "Kiloava Comment When Defeated 3",
+      "en": "My warriors screwed up! It's their fault!",
+      "tr": "Savaşçılarım batırdı! Onların suçu!"
+    },
+    {
+      "id": "KiloavaCommentWhenDefeated4",
+      "topic": "Kiloava Comment When Defeated 4",
+      "en": "My warriors screwed up! It's their fault!",
+      "tr": "Savaşçılarım batırdı! Onların suçu!"
+    },
+    {
+      "id": "KiloavaCommentsFromStandsOnMatch1",
+      "topic": "Kiloava Comments From Stands On Match 1",
+      "en": "I should show these amateurs a thing or two!",
+      "tr": "Şu amatörlere bir iki şey göstermeliyim!"
+    },
+    {
+      "id": "KiloavaCommentPurchaseItem1",
+      "topic": "Kiloava Comment Purchase Item 1",
+      "en": "You hardly deserve Valako's gifts!",
+      "tr": "Valako'nun armağanlarına pek layık değilsin!"
+    },
+    {
+      "id": "KiloavaCommentPurchaseItem2",
+      "topic": "Kiloava Comment Purchase Item 2",
+      "en": "You hardly deserve Valako's gifts!",
+      "tr": "Valako'nun armağanlarına pek layık değilsin!"
+    },
+    {
+      "id": "KiloavaCommentPurchaseItem3",
+      "topic": "Kiloava Comment Purchase Item 3",
+      "en": "Better not use that against me!",
+      "tr": "Bunu bana karşı kullanmasan iyi olur!"
+    },
+    {
+      "id": "KiloavaCommentPurchaseItem4",
+      "topic": "Kiloava Comment Purchase Item 4",
+      "en": "Better not use that against me!",
+      "tr": "Bunu bana karşı kullanmasan iyi olur!"
+    },
+    {
+      "id": "KiloavaCommentPurchaseFieldItem1",
+      "topic": "Kiloava Comment Purchase Field Item 1",
+      "en": "Pfft.",
+      "tr": "Pff."
+    },
+    {
+      "id": "KiloavaCommentPurchaseFieldItem2",
+      "topic": "Kiloava Comment Purchase Field Item 2",
+      "en": "Pfft.",
+      "tr": "Pff."
+    },
+    {
+      "id": "KiloavaCommentPurchaseFieldItem3",
+      "topic": "Kiloava Comment Purchase Field Item 3",
+      "en": "I still can't believe these things are permitted.",
+      "tr": "Bunlara izin verilmesine hâlâ inanamıyorum."
+    },
+    {
+      "id": "KiloavaCommentPurchaseFieldItem4",
+      "topic": "Kiloava Comment Purchase Field Item 4",
+      "en": "I still can't believe these things are permitted.",
+      "tr": "Bunlara izin verilmesine hâlâ inanamıyorum."
+    },
+    {
+      "id": "KiloavaCommentInspectRecruits1",
+      "topic": "Kiloava Comment Inspect Recruits 1",
+      "en": "Valako's finest!",
+      "tr": "Valako'nun en iyileri!"
+    },
+    {
+      "id": "KiloavaCommentInspectRecruits2",
+      "topic": "Kiloava Comment Inspect Recruits 2",
+      "en": "Valako's finest!",
+      "tr": "Valako'nun en iyileri!"
+    },
+    {
+      "id": "KiloavaCommentInspectRecruits3",
+      "topic": "Kiloava Comment Inspect Recruits 3",
+      "en": "The best in all of history!",
+      "tr": "Tarihin en iyisi!"
+    },
+    {
+      "id": "KiloavaCommentInspectRecruits4",
+      "topic": "Kiloava Comment Inspect Recruits 4",
+      "en": "The best in all of history!",
+      "tr": "Tarihin en iyisi!"
+    },
+    {
+      "id": "KiloavaCommentRecruitRecruit1",
+      "topic": "Kiloava Comment Recruit Recruit 1",
+      "en": "You won't be disappointed.",
+      "tr": "Hayal kırıklığına uğramayacaksın."
+    },
+    {
+      "id": "KiloavaCommentRecruitRecruit2",
+      "topic": "Kiloava Comment Recruit Recruit 2",
+      "en": "You won't be disappointed.",
+      "tr": "Hayal kırıklığına uğramayacaksın."
+    },
+    {
+      "id": "KiloavaCommentRecruitRecruit3",
+      "topic": "Kiloava Comment Recruit Recruit 3",
+      "en": "Now you have a chance.",
+      "tr": "Artık bir şansın var."
+    },
+    {
+      "id": "KiloavaCommentRecruitRecruit4",
+      "topic": "Kiloava Comment Recruit Recruit 4",
+      "en": "Now you have a chance.",
+      "tr": "Artık bir şansın var."
+    },
+    {
+      "id": "KiloavaPlayerWonVsIkiaho",
+      "topic": "Kiloava Player Won Vs Ikiaho",
+      "en": "You humbled Ikiaho! While she's feeling down, perhaps I'll once again ask her to go through the traditions with me. What's the worst she could say?",
+      "tr": "Ikiaho'yu küçülttün! Morali bozukken belki yine ona gelenekleri birlikte yaşamayı teklif ederim. En kötü ne diyebilir ki?"
+    },
+    {
+      "id": "KiloavaPlayerLostVsIkiaho",
+      "topic": "Kiloava Player Lost Vs Ikiaho",
+      "en": "Nobody thaws the frozen heart, as they say.",
+      "tr": "Dedikleri gibi, donmuş kalbi kimse çözemez."
+    },
+    {
+      "id": "KiloavaPlayerWonVsKaom",
+      "topic": "Kiloava Player Won Vs Kaom",
+      "en": "Ha ha! Kaom of legend, humiliated! What a match!",
+      "tr": "Ha ha! Efsanevi Kaom rezil oldu! Ne maç!"
+    },
+    {
+      "id": "KiloavaPlayerLostVsKaom",
+      "topic": "Kiloava Player Lost Vs Kaom",
+      "en": "Of course you lost to Kaom. He's <i>{Kaom}. Why did you even fight him?",
+      "tr": "Kaom'a kaybetmen çok doğal. O <i>{Kaom}. Neden onunla dövüştün ki?"
+    },
+    {
+      "id": "KiloavaPlayerWonVsMaata",
+      "topic": "Kiloava Player Won Vs Maata",
+      "en": "Congratulations on beating up an old man.",
+      "tr": "Yaşlı bir adamı dövdüğün için tebrikler."
+    },
+    {
+      "id": "KiloavaPlayerLostVsMaata",
+      "topic": "Kiloava Player Lost Vs Maata",
+      "en": "Ha ha! You got thrashed by an old man! I never thought I'd live to see the day.",
+      "tr": "Ha ha! Yaşlı bir adam seni haşlamış! Bunu görmek için yaşayacağımı hiç düşünmezdim."
+    },
+    {
+      "id": "KiloavaPlayerWonVsAhuana",
+      "topic": "Kiloava Player Won Vs Ahuana",
+      "en": "You haven't humbled Ahuana. She was a great leader of the united Karui tribes. You can't even begin to bother her.",
+      "tr": "Ahuana'yı küçültmedin. O birleşik Karui kabilelerinin büyük bir liderydi. Onu rahatsız bile edemezsin."
+    },
+    {
+      "id": "KiloavaPlayerLostVsAhuana",
+      "topic": "Kiloava Player Lost Vs Ahuana",
+      "en": "Ahuana can't be matched! Arrow in the eye! Yeah!",
+      "tr": "Ahuana'yla yarışılmaz! Göze ok! Evet!"
+    },
+    {
+      "id": "KiloavaPlayerWonVsAkoya",
+      "topic": "Kiloava Player Won Vs Akoya",
+      "en": "You only defeated Akoya because she plays fair. Remember that.",
+      "tr": "Akoya'yı yalnızca adil oynadığı için yendin. Bunu unutma."
+    },
+    {
+      "id": "KiloavaPlayerLostVsAkoya",
+      "topic": "Kiloava Player Lost Vs Akoya",
+      "en": "Akoya! Now there's a Karui woman! What strength!",
+      "tr": "Akoya! İşte bir Karui kadını! Ne güç!"
+    },
+    {
+      "id": "KiloavaPlayerWonAgainstThem",
+      "topic": "Kiloava Player Won Against Them",
+      "en": "You and I both know you cheated against me. Don't speak to me like you're a real competitor.",
+      "tr": "Sen de ben de biliyoruz ki bana karşı hile yaptın. Bana gerçek bir rakipmişsin gibi konuşma."
+    },
+    {
+      "id": "KiloavaPlayerLostAgainstThem",
+      "topic": "Kiloava Player Lost Against Them",
+      "en": "Ha ha, outsider, I <i>{destroyed} you!",
+      "tr": "Ha ha, yabancı, seni <i>{ezdim!}"
+    },
+    {
+      "id": "KiloavaPlayerWonNeutral",
+      "topic": "Kiloava Player Won Neutral",
+      "en": "That was a decent match to watch. You're something of a warrior. Just something. Don't get an ego.",
+      "tr": "İzlemesi fena olmayan bir maçtı. Biraz savaşçısın. Sadece biraz. Egoya kapılma."
+    },
+    {
+      "id": "KiloavaPlayerLostNeutral",
+      "topic": "Kiloava Player Lost Neutral",
+      "en": "That defeat must sting! You got crushed!",
+      "tr": "O yenilgi acıtmış olmalı! Ezildin!"
+    },
+    {
+      "id": "KiloavaCommentOnPurchaseItemAkoya",
+      "topic": "Kiloava Comment On Purchase Item Akoya",
+      "en": "Akoya! Akoya! Yeah!",
+      "tr": "Akoya! Akoya! Evet!"
+    },
+    {
+      "id": "KiloavaCommentOnPurchaseItemAhuana",
+      "topic": "Kiloava Comment On Purchase Item Ahuana",
+      "en": "The Ramako Tribe knows how to make the good things!",
+      "tr": "Ramako Kabilesi güzel şeyleri nasıl yapacağını bilir!"
+    },
+    {
+      "id": "KiloavaCommentOnPurchaseEliteAkoya",
+      "topic": "Kiloava Comment On Purchase Elite Akoya",
+      "en": "Don't fight me with that.",
+      "tr": "Benimle bununla dövüşme."
+    },
+    {
+      "id": "KiloavaCommentOnPurchaseEliteAhuana",
+      "topic": "Kiloava Comment On Purchase Elite Ahuana",
+      "en": "Nobody can stand against Ahuana's warriors!",
+      "tr": "Ahuana'nın savaşçılarına kimse karşı duramaz!"
+    },
+    {
+      "id": "KiloavaConversationWithAkoyaOne",
+      "topic": "Kiloava Conversation With Akoya One",
+      "en": "I am furious! This is an insult to all of us!",
+      "tr": "Çok öfkeliyim! Bu hepimize hakaret!"
+    },
+    {
+      "id": "KiloavaConversationWithAhuanaOne",
+      "topic": "Kiloava Conversation With Ahuana One",
+      "en": "Do you think you will ever reach perfection with a bow, Ahuana?",
+      "tr": "Bir gün yayla mükemmelliğe ulaşacağını sanıyor musun, Ahuana?"
+    },
+    {
+      "id": "KiloavaConversationWithAhuanaTwo",
+      "topic": "Kiloava Conversation With Ahuana Two",
+      "en": "I don't know about that. I'm perfect with my weapon.",
+      "tr": "Bilmem. Silahımla zaten mükemmelim."
+    },
+    {
+      "id": "KiloavaConversationWithAhuanaThree",
+      "topic": "Kiloava Conversation With Ahuana Three",
+      "en": "Sometimes, you're so positive, I think you're actually mocking—you know what? I'll just accept the compliment.",
+      "tr": "Bazen o kadar olumlusun ki sanki alay ediyorsun diye düşünüyorum, bilir misin? Neyse, iltifat olarak kabul edeceğim."
+    },
+    {
+      "id": "KiloavaRandomShout1",
+      "topic": "Kiloava Random Shout 1",
+      "en": "I am the greatest warrior of all time!",
+      "tr": "Gelmiş geçmiş en büyük savaşçı benim!"
+    },
+    {
+      "id": "KiloavaRandomShout2",
+      "topic": "Kiloava Random Shout 2",
+      "en": "Yeaaaaaaaah!",
+      "tr": "Eveeeeeet!"
+    },
+    {
+      "id": "KiloavaRandomShout3",
+      "topic": "Kiloava Random Shout 3",
+      "en": "Who can stand against the storm?",
+      "tr": "Fırtınaya kim karşı durabilir?"
+    },
+    {
+      "id": "KiloavaRandomShout4",
+      "topic": "Kiloava Random Shout 4",
+      "en": "What time is it? It's Kiloava time!",
+      "tr": "Saat kaç? Kiloava vakti!"
+    },
+    {
+      "id": "KiloavaGossipOnKaom",
+      "topic": "Kiloava Gossip On Kaom",
+      "en": "Kaom can eat a <i>{rumakino} berry for all I care. I don't want to talk about him.",
+      "tr": "Kaom <i>{rumakino} meyvesi yesin umurumda değil. Onun hakkında konuşmak istemiyorum."
+    },
+    {
+      "id": "KiloavaGossipOnValako",
+      "topic": "Kiloava Gossip On Valako",
+      "en": "I have a complex relationship with Valako. I speak to him, and he remains silent. It's just like my last wife! I joke, but... we're alone. The Karui must forge their own path in this world. Valako is more like our tribe mascot than an actual figure of leadership or aid.",
+      "tr": "Valako'yla karmaşık bir ilişkim var. Ona konuşuyorum, o sessiz kalıyor. Tıpkı son karım gibi! Şaka yapıyorum ama... yalnızız. Karui bu dünyada kendi yolunu çizmeli. Valako bizim için yardım eden ya da önderlik eden biri olmaktan çok kabile maskotu gibi."
+    },
+    {
+      "id": "KiloavaGossipOnSouls",
+      "topic": "Kiloava Gossip On Souls",
+      "en": "Many think I was 'defeated' by Kaom in some grand battle, but I was seventy-four when he took my head. He essentially bullied an old man. Can you picture my delight when I awoke here in my prime? I know that I give you lots of, what do they say? Shite? Yes, but I'm just overcome with joy at being young and strong again. No harm meant. Oh, and I'm one of the lucky ones. Here, our souls appear as we truly see ourselves. Some of us had some pretty big surprises when they woke up in the Halls of the Dead! Ha ha!",
+      "tr": "Çoğu kişi Kaom'un beni büyük bir savaşta 'yendiğini' sanıyor ama o başımı aldığında yetmiş dört yaşındaydım. Aslında yaşlı bir adama zorbalık etti. Burada gençlik çağımda uyandığımda sevincimi hayal edebiliyor musun? Size çok... ne diyorsunuz? Cıvık mı? Evet ama tekrar genç ve güçlü olmaktan o kadar mutluyum ki. Kötü niyetim yok. Ah, ben şanslı olanlardanım. Burada ruhlarımız kendimizi gerçekte nasıl gördüğümüzle görünür. Bazılarımız Halls of the Dead'de uyandığında oldukça büyük sürprizler yaşadı! Ha ha!"
+    },
+    {
+      "id": "KiloavaGossipOnHeraldOfWar",
+      "topic": "Kiloava Gossip On Herald Of War",
+      "en": "They call me the first Herald of War, and indeed I was, but they don't understand. Valako gave a Sign to my people thousands of years ago, a ring with his graven pattern. It passed down from chieftain to chieftain in my tribe. When I put it on, it did something it never had before: it surged with the power of the storm. Valako didn't know me. How could he? The gods were asleep. So, I appointed <i>{myself} the Herald of War, and I used the power of Valako's Sign to win many great battles. I laid the foundations for Karui unification before Kaom was even an urge in some bastard's loins.",
+      "tr": "Bana ilk Savaş Elçisi diyorlar ve gerçekten öyleydim ama anlamıyorlar. Valako binlerce yıl önce halkıma bir İşaret verdi, oyma desenli bir yüzük. Kabilemde şeften şefe geçti. Taktığımda daha önce hiç yapmadığı bir şey yaptı: fırtınanın gücüyle dalgalandı. Valako beni tanımıyordu. Nasıl tanısın? Tanrılar uyuyordu. Ben de <i>{kendimi} Savaş Elçisi ilan ettim ve Valako'nun İşareti'nin gücüyle birçok büyük savaş kazandım. Kaom bir piçin kasıklarında bir dürtü bile değilken Karui birliğinin temelini attım."
+    },
+    {
+      "id": "KiloavaGossipOnTribes",
+      "topic": "Kiloava Gossip On Tribes",
+      "en": "We all seem neatly divided into our tribes here, but it isn't so. Warriors switch tribes all the time due to marriage, chieftain successions, or simple wanderlust. We Karui are a nomadic people, in the physical and spiritual sense. When I call my tribe the Valako tribe, yes, we are, but at one time we followed Tukohama, and at another Tasalio, and then Valako again before that. Essentially, each god must prove themselves to us the same way we prove ourselves to each other. If a tribe falls on hard times, clearly, their god has failed them, and it may be time for another. We can also call upon any god we wish at any time, so long as we are in good standing as a warrior. Basically, it's like children running amok around the campfire.",
+      "tr": "Burada hepimiz kabilelerimize düzgünce ayrılmış gibiyiz ama öyle değil. Savaşçılar evlilik, şef değişimleri ya da basit gezgin ruhlar yüzünden sürekli kabile değiştirir. Biz Karui göçebe bir halkız, hem fiziksel hem manevi anlamda. Kabileme Valako kabilesi dediğimde evet öyleyiz ama bir zamanlar Tukohama'yı, bir başka zaman Tasalio'yu takip ettik, daha öncesinde de yine Valako'yu. Aslında her tanrı kendini, bizim birbirimize kendimizi kanıtladığımız gibi kanıtlamalı. Bir kabile zor günler yaşarsa tanrıları onları yarı yolda bırakmıştır, başka bir tanrıya geçme zamanıdır. İyi bir savaşçı olarak durduğumuz sürece istediğimiz tanrıyı istediğimiz zaman çağırabiliriz de. Kısacası, kamp ateşinin çevresinde başıboş koşan çocuklar gibi."
+    },
+    {
+      "id": "KiloavaGossipOnTawhanuku",
+      "topic": "Kiloava Gossip On Tawhanuku",
+      "en": "It's funny, outsider. We think we get to choose who we fight. Tawhanuku already knows ahead of time what we will do, mostly. If you fight her, it's because she's chosen to fight <i>{you}. That doesn't mean she'll win, though. Even Hinekora's vision isn't infallible.",
+      "tr": "Komik, yabancı. Kimle dövüşeceğimizi seçtiğimizi sanıyoruz. Tawhanuku ne yapacağımızı çoğunlukla önceden zaten biliyor. Onunla dövüşüyorsan <i>{seni} seçtiği için dövüşüyorsundur. Yine de kazanacağı anlamına gelmez. Hinekora'nın görümü bile kusursuz değil."
+    },
+    {
+      "id": "KiloavaGossipOnUtula",
+      "topic": "Kiloava Gossip On Utula",
+      "en": "He's an odd tuatara, that one. Seems to think this incredible place is some sort of prison. I for one relish being in my prime again. Maybe he's just angry he's got those crazy bug eyes.",
+      "tr": "Tuhaf bir tuatara bu. Bu inanılmaz yerin bir tür hapishane olduğunu sanıyor. Ben ise yine gençlik çağımda olmaktan zevk alıyorum. Belki de o çılgın böcek gözlerine sahip olduğu için kızgındır."
+    },
+    {
+      "id": "KiloavaGossipOnMaata",
+      "topic": "Kiloava Gossip On Maata",
+      "en": "Ha ha, poor Maata! Because of his true self, he's cursed to be an old man for eternity! Hilarity!",
+      "tr": "Ha ha, zavallı Maata! Gerçek benliği yüzünden sonsuza dek yaşlı bir adam olarak lanetlenmiş! Çok komik!"
+    },
+    {
+      "id": "KiloavaGossipOnBloodline",
+      "topic": "Kiloava Gossip On Bloodline",
+      "en": "Certain arrogant warlords claim my bloodline was ended, but they don't know just how many children I really had... I was something of a madman in my prime! Half the warriors serving under them might be descended from me at this point! Ha ha! Ah... they come to the Halls of the Dead for advice. I tell them to drink, fight, and enjoy life while they have it!",
+      "tr": "Bazı kibirli savaş beyleri kan soyumun bittiğini söylüyor ama gerçekten kaç çocuğum olduğunu bilmiyorlar... Gençlik çağımda biraz delinin tekiydim! Şimdiye dek, altlarında hizmet eden savaşçıların yarısı benden gelmiş olabilir! Ha ha! Ah... Halls of the Dead'e öğüt almaya geliyorlar. Onlara içmelerini, dövüşmelerini, hayatı varken tadını çıkarmalarını söylüyorum!"
+    },
+    {
+      "id": "KiloavaGossipOnTheEndOfTime",
+      "topic": "Kiloava Gossip On The End Of Time",
+      "en": "Have you ever had the feeling, during a rising storm, that the winds and rain might just keep getting stronger and never ebb? That's how the world will end. A great storm will cover the land, and it will just keep raging harder and harder until everything is swept away. Then, as always happens after a big storm, life will burgeon anew. We see it all the time around us. Why would it be any other way?",
+      "tr": "Yükselen bir fırtınada rüzgârların ve yağmurun hiç dinmeden güçlenmeye devam edebileceğini hiç hissettin mi? Dünya böyle bitecek. Büyük bir fırtına toprakları kaplayacak ve her şey süpürülene dek giderek daha sert esecek. Sonra, büyük bir fırtınadan sonra hep olduğu gibi, yaşam yeniden filizlenecek. Bunu çevremizde hep görüyoruz. Neden başka türlü olsun ki?"
+    },
+    {
+      "id": "KiloavaGossipOnIkiaho",
+      "topic": "Kiloava Gossip On Ikiaho",
+      "en": "Yes, yes, she has a frozen heart. That's all anyone ever talks about. She's turned <i>{me} down a few times, and I've gone through the traditions with everyone else here, even Rakiata! No disrespect, if it moves, I'll chase it! We're all young again—except for poor Maata, ha ha!—so why shouldn't we enjoy ourselves?",
+      "tr": "Evet, evet, donmuş bir kalbi var. Herkesin konuştuğu tek şey bu. <i>{Beni} birkaç kez reddetti, ben de buradaki herkesle gelenekleri yaşadım, Rakiata'yla bile! Saygısızlık olmasın, kıpırdayan her şeyin peşinden giderim! Hepimiz yine gencim, zavallı Maata hariç, ha ha! Neden keyfimize bakmayalım?"
+    }
+  ]
+}

@@ -1,0 +1,918 @@
+{
+  "npc": "Kahuturoa",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralKahuturoaCrusherRandom",
+      "topic": "Ancestral Kahuturoa Crusher Random",
+      "en": "Crusher!",
+      "tr": "Ezici!"
+    },
+    {
+      "id": "AncestralKahuturoaCrusher2",
+      "topic": "Ancestral Kahuturoa Crusher 2",
+      "en": "Crusher!",
+      "tr": "Ezici!"
+    },
+    {
+      "id": "AncestralKahuturoaCrusher3",
+      "topic": "Ancestral Kahuturoa Crusher 3",
+      "en": "Crusher!",
+      "tr": "Ezici!"
+    },
+    {
+      "id": "AncestralKahuturoaCrusher4",
+      "topic": "Ancestral Kahuturoa Crusher 4",
+      "en": "Crusher!",
+      "tr": "Ezici!"
+    },
+    {
+      "id": "AncestralKahuturoaNightfallRandom",
+      "topic": "Ancestral Kahuturoa Nightfall Random",
+      "en": "Nightfall!",
+      "tr": "Gece bastırınca!"
+    },
+    {
+      "id": "AncestralKahuturoaNightfall2",
+      "topic": "Ancestral Kahuturoa Nightfall 2",
+      "en": "Nightfall!",
+      "tr": "Gece bastırınca!"
+    },
+    {
+      "id": "AncestralKahuturoaNightfall3",
+      "topic": "Ancestral Kahuturoa Nightfall 3",
+      "en": "Nightfall!",
+      "tr": "Gece bastırınca!"
+    },
+    {
+      "id": "AncestralKahuturoaNightfall4",
+      "topic": "Ancestral Kahuturoa Nightfall 4",
+      "en": "Nightfall!",
+      "tr": "Gece bastırınca!"
+    },
+    {
+      "id": "AncestralKahuturoaNightfall5",
+      "topic": "Ancestral Kahuturoa Nightfall 5",
+      "en": "Nightfall!",
+      "tr": "Gece bastırınca!"
+    },
+    {
+      "id": "AncestralKahuturoaDieDieRandom",
+      "topic": "Ancestral Kahuturoa Die Die Random",
+      "en": "Die, die!",
+      "tr": "Geber, geber!"
+    },
+    {
+      "id": "AncestralKahuturoaDieDie2",
+      "topic": "Ancestral Kahuturoa Die Die 2",
+      "en": "Die, die!",
+      "tr": "Geber, geber!"
+    },
+    {
+      "id": "AncestralKahuturoaDieDie3",
+      "topic": "Ancestral Kahuturoa Die Die 3",
+      "en": "Die, die!",
+      "tr": "Geber, geber!"
+    },
+    {
+      "id": "KahuturoaLikesPlayerIsChampion",
+      "topic": "Kahuturoa Likes Player Is Champion",
+      "en": "Another win would please me, makanga!",
+      "tr": "Bir zafer daha beni memnun ederdi, makanga!"
+    },
+    {
+      "id": "KahuturoaNeutralPlayerIsChampion",
+      "topic": "Kahuturoa Neutral Player Is Champion",
+      "en": "Makanga! I don't care what happens in this fight. That is all!",
+      "tr": "Makanga! Bu dövüşte ne olduğu umurumda değil. Hepsi bu!"
+    },
+    {
+      "id": "KahuturoaDislikesPlayerIsChampion",
+      "topic": "Kahuturoa Dislikes Player Is Champion",
+      "en": "I hope you lose, makanga!",
+      "tr": "Umarım kaybedersin, makanga!"
+    },
+    {
+      "id": "KahuturoaLikesPlayerLostLast",
+      "topic": "Kahuturoa Likes Player Lost Last",
+      "en": "You must not fail like last time, outsider!",
+      "tr": "Geçen seferki gibi başarısız olma, yabancı!"
+    },
+    {
+      "id": "KahuturoaNeutralPlayerLostLast",
+      "topic": "Kahuturoa Neutral Player Lost Last",
+      "en": "I expect nothing from this battle!",
+      "tr": "Bu savaştan hiçbir şey beklemiyorum!"
+    },
+    {
+      "id": "KahuturoaDislikesPlayerLostLast",
+      "topic": "Kahuturoa Dislikes Player Lost Last",
+      "en": "Do not bore me again!",
+      "tr": "Beni yine sıkma!"
+    },
+    {
+      "id": "KahuturoaLikesPlayerNoRecord",
+      "topic": "Kahuturoa Likes Player No Record",
+      "en": "I would like to see what the outsider is capable of!",
+      "tr": "Yabancının neler yapabildiğini görmek isterim!"
+    },
+    {
+      "id": "KahuturoaNeutralPlayerNoRecord",
+      "topic": "Kahuturoa Neutral Player No Record",
+      "en": "What is this? Who is fighting? I wasn't listening!",
+      "tr": "Bu da ne? Kim dövüşüyor? Dinlemiyordum!"
+    },
+    {
+      "id": "KahuturoaDislikesPlayerNoRecord",
+      "topic": "Kahuturoa Dislikes Player No Record",
+      "en": "Why are we letting an outsider fight? Who is this again?",
+      "tr": "Neden bir yabancının dövüşmesine izin veriyoruz? Bu kimdi yine?"
+    },
+    {
+      "id": "KahuturoaCommentsOnKaom",
+      "topic": "Kahuturoa Comments On Kaom",
+      "en": "Swing that axe as hard as you can, Kaom! I'll catch any wayward heads! Ha ha!",
+      "tr": "O baltayı var gücünle salla, Kaom! Başıboş kafaları ben yakalarım! Ha ha!"
+    },
+    {
+      "id": "KahuturoaCommentsOnRakiata",
+      "topic": "Kahuturoa Comments On Rakiata",
+      "en": "Careful, outsider! When Rakiata loses, she becomes as salty as the sea!",
+      "tr": "Dikkat et, yabancı! Rakiata kaybedince deniz kadar tuzlu olur!"
+    },
+    {
+      "id": "KahuturoaCommentsOnIkiaho",
+      "topic": "Kahuturoa Comments On Ikiaho",
+      "en": "The night belongs to us, Ikiaho, not to the meddling Moon!",
+      "tr": "Gece bizim, Ikiaho, o işgüzar Ay'ın değil!"
+    },
+    {
+      "id": "KahuturoaCommentsOnKiloava",
+      "topic": "Kahuturoa Comments On Kiloava",
+      "en": "Who blusters like a hurricane, but fights like a light spring rain?",
+      "tr": "Kasırga gibi gürleyip hafif bir bahar yağmuru gibi dövüşen kim?"
+    },
+    {
+      "id": "KahuturoaCommentsOnTawhanuku",
+      "topic": "Kahuturoa Comments On Tawhanuku",
+      "en": "I miss when Navali used to fight for Hinekora!",
+      "tr": "Navali'nin Hinekora için dövüştüğü zamanları özlüyorum!"
+    },
+    {
+      "id": "KahuturoaCommentsOnMaata",
+      "topic": "Kahuturoa Comments On Maata",
+      "en": "Go on, tree man! Show us the blinding speed of an unmoving oak! Ha ha!",
+      "tr": "Haydi ağaç adam! Kıpırdamayan meşenin göz kamaştıran hızını göster bize! Ha ha!"
+    },
+    {
+      "id": "KahuturoaCommentsOnUtula",
+      "topic": "Kahuturoa Comments On Utula",
+      "en": "That Utula is going to rip someone apart!",
+      "tr": "O Utula birini parçalayacak!"
+    },
+    {
+      "id": "KahuturoaCommentsOnAhuana",
+      "topic": "Kahuturoa Comments On Ahuana",
+      "en": "Give them an arrow in the eye, Ahuana!",
+      "tr": "Gözlerine bir ok sok, Ahuana!"
+    },
+    {
+      "id": "KahuturoaCommentsOnAkoya",
+      "topic": "Kahuturoa Comments On Akoya",
+      "en": "Is that Akoya? Everything's jade, I can't see!",
+      "tr": "Akoya mı o? Her şey yeşim, göremiyorum!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerWonLast1",
+      "topic": "Kahuturoa Fight Begins Player Won Last 1",
+      "en": "I must retake my honour!",
+      "tr": "Onurumu geri almalıyım!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerWonLast2",
+      "topic": "Kahuturoa Fight Begins Player Won Last 2",
+      "en": "I must retake my honour!",
+      "tr": "Onurumu geri almalıyım!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLostLast1",
+      "topic": "Kahuturoa Fight Begins Player Lost Last 1",
+      "en": "I will probably defeat you again!",
+      "tr": "Muhtemelen seni yine yeneceğim!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLostLast2",
+      "topic": "Kahuturoa Fight Begins Player Lost Last 2",
+      "en": "I will probably defeat you again!",
+      "tr": "Muhtemelen seni yine yeneceğim!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerMoreSoldiers1",
+      "topic": "Kahuturoa Fight Begins Player More Soldiers 1",
+      "en": "More soldiers does not mean a greater chance for victory!",
+      "tr": "Daha fazla asker daha büyük zafer şansı demek değildir!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerMoreSoldiers2",
+      "topic": "Kahuturoa Fight Begins Player More Soldiers 2",
+      "en": "More soldiers does not mean a greater chance for victory!",
+      "tr": "Daha fazla asker daha büyük zafer şansı demek değildir!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLessSoldiers1",
+      "topic": "Kahuturoa Fight Begins Player Less Soldiers 1",
+      "en": "Fighting us outnumbered seems unwise!",
+      "tr": "Sayıca azken bizimle dövüşmek akıllıca değil!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLessSoldiers2",
+      "topic": "Kahuturoa Fight Begins Player Less Soldiers 2",
+      "en": "Fighting us outnumbered seems unwise!",
+      "tr": "Sayıca azken bizimle dövüşmek akıllıca değil!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerMoreItems1",
+      "topic": "Kahuturoa Fight Begins Player More Items 1",
+      "en": "That's a lot of equipment! Compensating much?",
+      "tr": "Ne kadar ekipman! Bir şeyi mi telafi ediyorsun?"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerMoreItems2",
+      "topic": "Kahuturoa Fight Begins Player More Items 2",
+      "en": "That's a lot of equipment! Compensating much?",
+      "tr": "Ne kadar ekipman! Bir şeyi mi telafi ediyorsun?"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLessItems1",
+      "topic": "Kahuturoa Fight Begins Player Less Items 1",
+      "en": "You seem under-prepared for this one!",
+      "tr": "Buna hazırlıksız görünüyorsun!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLessItems2",
+      "topic": "Kahuturoa Fight Begins Player Less Items 2",
+      "en": "You seem under-prepared for this one!",
+      "tr": "Buna hazırlıksız görünüyorsun!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerMoreFieldItems1",
+      "topic": "Kahuturoa Fight Begins Player More Field Items 1",
+      "en": "This battlefield is tilted against us, but it won't matter!",
+      "tr": "Bu savaş alanı bize karşı eğik ama önemi yok!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerMoreFieldItems2",
+      "topic": "Kahuturoa Fight Begins Player More Field Items 2",
+      "en": "This battlefield is tilted against us, but it won't matter!",
+      "tr": "Bu savaş alanı bize karşı eğik ama önemi yok!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLessFieldItems1",
+      "topic": "Kahuturoa Fight Begins Player Less Field Items 1",
+      "en": "We have the battlefield advantage!",
+      "tr": "Savaş alanı avantajı bizde!"
+    },
+    {
+      "id": "KahuturoaFightBeginsPlayerLessFieldItems2",
+      "topic": "Kahuturoa Fight Begins Player Less Field Items 2",
+      "en": "We have the battlefield advantage!",
+      "tr": "Savaş alanı avantajı bizde!"
+    },
+    {
+      "id": "KahuturoaWarcry1",
+      "topic": "Kahuturoa Warcry 1",
+      "en": "For Rongokurai!",
+      "tr": "Rongokurai için!"
+    },
+    {
+      "id": "KahuturoaWarcry2",
+      "topic": "Kahuturoa Warcry 2",
+      "en": "For Rongokurai!",
+      "tr": "Rongokurai için!"
+    },
+    {
+      "id": "KahuturoaWarcry3",
+      "topic": "Kahuturoa Warcry 3",
+      "en": "By night, we strike!",
+      "tr": "Geceleyin vururuz!"
+    },
+    {
+      "id": "KahuturoaWarcry4",
+      "topic": "Kahuturoa Warcry 4",
+      "en": "By night, we strike!",
+      "tr": "Geceleyin vururuz!"
+    },
+    {
+      "id": "KahuturoaWarcry5",
+      "topic": "Kahuturoa Warcry 5",
+      "en": "Crush our enemies!",
+      "tr": "Düşmanlarımızı ezin!"
+    },
+    {
+      "id": "KahuturoaWarcry6",
+      "topic": "Kahuturoa Warcry 6",
+      "en": "Crush our enemies!",
+      "tr": "Düşmanlarımızı ezin!"
+    },
+    {
+      "id": "KahuturoaChallengesPlayer1",
+      "topic": "Kahuturoa Challenges Player 1",
+      "en": "Defend yourself, outsider!",
+      "tr": "Kendini savun, yabancı!"
+    },
+    {
+      "id": "KahuturoaChallengesPlayer2",
+      "topic": "Kahuturoa Challenges Player 2",
+      "en": "Defend yourself, outsider!",
+      "tr": "Kendini savun, yabancı!"
+    },
+    {
+      "id": "KahuturoaTeamTotemDestroyed1",
+      "topic": "Kahuturoa Team Totem Destroyed 1",
+      "en": "We've lost a totem!",
+      "tr": "Bir totem kaybettik!"
+    },
+    {
+      "id": "KahuturoaTeamTotemDestroyed2",
+      "topic": "Kahuturoa Team Totem Destroyed 2",
+      "en": "We've lost a totem!",
+      "tr": "Bir totem kaybettik!"
+    },
+    {
+      "id": "KahuturoaTeamTotemDestroyed3",
+      "topic": "Kahuturoa Team Totem Destroyed 3",
+      "en": "Not good!",
+      "tr": "İyi değil!"
+    },
+    {
+      "id": "KahuturoaTeamTotemDestroyed4",
+      "topic": "Kahuturoa Team Totem Destroyed 4",
+      "en": "Not good!",
+      "tr": "İyi değil!"
+    },
+    {
+      "id": "KahuturoaTeamTotemDestroyed5",
+      "topic": "Kahuturoa Team Totem Destroyed 5",
+      "en": "How did that happen?! ",
+      "tr": "Bu nasıl oldu?!"
+    },
+    {
+      "id": "KahuturoaTeamTotemDestroyed6",
+      "topic": "Kahuturoa Team Totem Destroyed 6",
+      "en": "How did that happen?! ",
+      "tr": "Bu nasıl oldu?!"
+    },
+    {
+      "id": "KahuturoaTotemDestroyed1",
+      "topic": "Kahuturoa Totem Destroyed 1",
+      "en": "You got me!",
+      "tr": "Beni yakaladın!"
+    },
+    {
+      "id": "KahuturoaTotemDestroyed2",
+      "topic": "Kahuturoa Totem Destroyed 2",
+      "en": "You got me!",
+      "tr": "Beni yakaladın!"
+    },
+    {
+      "id": "KahuturoaTotemDestroyed3",
+      "topic": "Kahuturoa Totem Destroyed 3",
+      "en": "Good move!",
+      "tr": "İyi hamle!"
+    },
+    {
+      "id": "KahuturoaTotemDestroyed4",
+      "topic": "Kahuturoa Totem Destroyed 4",
+      "en": "Good move!",
+      "tr": "İyi hamle!"
+    },
+    {
+      "id": "KahuturoaTotemDestroyed5",
+      "topic": "Kahuturoa Totem Destroyed 5",
+      "en": "I almost had you!",
+      "tr": "Neredeyse yakalıyordum!"
+    },
+    {
+      "id": "KahuturoaTotemDestroyed6",
+      "topic": "Kahuturoa Totem Destroyed 6",
+      "en": "I almost had you!",
+      "tr": "Neredeyse yakalıyordum!"
+    },
+    {
+      "id": "KahuturoaYourTeamTotemDestroyed1",
+      "topic": "Kahuturoa Your Team Totem Destroyed 1",
+      "en": "The tide turns in our favour!",
+      "tr": "Gelgit lehimize dönüyor!"
+    },
+    {
+      "id": "KahuturoaYourTeamTotemDestroyed2",
+      "topic": "Kahuturoa Your Team Totem Destroyed 2",
+      "en": "The tide turns in our favour!",
+      "tr": "Gelgit lehimize dönüyor!"
+    },
+    {
+      "id": "KahuturoaYourTeamTotemDestroyed3",
+      "topic": "Kahuturoa Your Team Totem Destroyed 3",
+      "en": "One more for us!",
+      "tr": "Bir tane daha bizden!"
+    },
+    {
+      "id": "KahuturoaYourTeamTotemDestroyed4",
+      "topic": "Kahuturoa Your Team Totem Destroyed 4",
+      "en": "One more for us!",
+      "tr": "Bir tane daha bizden!"
+    },
+    {
+      "id": "KahuturoaYourTeamTotemDestroyed5",
+      "topic": "Kahuturoa Your Team Totem Destroyed 5",
+      "en": "One less for you!",
+      "tr": "Senden bir eksik!"
+    },
+    {
+      "id": "KahuturoaYourTeamTotemDestroyed6",
+      "topic": "Kahuturoa Your Team Totem Destroyed 6",
+      "en": "One less for you!",
+      "tr": "Senden bir eksik!"
+    },
+    {
+      "id": "KahuturoaYourTotemDestroyed1",
+      "topic": "Kahuturoa Your Totem Destroyed 1",
+      "en": "Sit this one out!",
+      "tr": "Bu turu pas geç!"
+    },
+    {
+      "id": "KahuturoaYourTotemDestroyed2",
+      "topic": "Kahuturoa Your Totem Destroyed 2",
+      "en": "Sit this one out!",
+      "tr": "Bu turu pas geç!"
+    },
+    {
+      "id": "KahuturoaYourTotemDestroyed3",
+      "topic": "Kahuturoa Your Totem Destroyed 3",
+      "en": "Got your totem!",
+      "tr": "Totemini aldım!"
+    },
+    {
+      "id": "KahuturoaYourTotemDestroyed4",
+      "topic": "Kahuturoa Your Totem Destroyed 4",
+      "en": "Got your totem!",
+      "tr": "Totemini aldım!"
+    },
+    {
+      "id": "KahuturoaYourTotemDestroyed5",
+      "topic": "Kahuturoa Your Totem Destroyed 5",
+      "en": "Sorry, outsider!",
+      "tr": "Kusura bakma, yabancı!"
+    },
+    {
+      "id": "KahuturoaYourTotemDestroyed6",
+      "topic": "Kahuturoa Your Totem Destroyed 6",
+      "en": "Sorry, outsider!",
+      "tr": "Kusura bakma, yabancı!"
+    },
+    {
+      "id": "KahuturoaCommentWhenDefeated1",
+      "topic": "Kahuturoa Comment When Defeated 1",
+      "en": "I enjoyed battling you, outsider.",
+      "tr": "Seninle dövüşmekten hoşlandım, yabancı."
+    },
+    {
+      "id": "KahuturoaCommentWhenDefeated2",
+      "topic": "Kahuturoa Comment When Defeated 2",
+      "en": "I enjoyed battling you, outsider.",
+      "tr": "Seninle dövüşmekten hoşlandım, yabancı."
+    },
+    {
+      "id": "KahuturoaCommentDefeatedYou1",
+      "topic": "Kahuturoa Comment Defeated You 1",
+      "en": "You have lost. Time to stop fighting... for now.",
+      "tr": "Kaybettin. Dövüşmeyi bırakma zamanı... şimdilik."
+    },
+    {
+      "id": "KahuturoaCommentDefeatedYou2",
+      "topic": "Kahuturoa Comment Defeated You 2",
+      "en": "You have lost. Time to stop fighting... for now.",
+      "tr": "Kaybettin. Dövüşmeyi bırakma zamanı... şimdilik."
+    },
+    {
+      "id": "KahuturoaCommentsFromStandsOnMatch1",
+      "topic": "Kahuturoa Comments From Stands On Match 1",
+      "en": "That was a good match!",
+      "tr": "İyi maçtı!"
+    },
+    {
+      "id": "KahuturoaCommentsFromStandsOnMatch2",
+      "topic": "Kahuturoa Comments From Stands On Match 2",
+      "en": "That was a good match!",
+      "tr": "İyi maçtı!"
+    },
+    {
+      "id": "KahuturoaCommentPurchaseItem1",
+      "topic": "Kahuturoa Comment Purchase Item 1",
+      "en": "Good quality. Good choice.",
+      "tr": "İyi kalite. İyi seçim."
+    },
+    {
+      "id": "KahuturoaCommentPurchaseItem2",
+      "topic": "Kahuturoa Comment Purchase Item 2",
+      "en": "Good quality. Good choice.",
+      "tr": "İyi kalite. İyi seçim."
+    },
+    {
+      "id": "KahuturoaCommentPurchaseItem3",
+      "topic": "Kahuturoa Comment Purchase Item 3",
+      "en": "It's all a game...",
+      "tr": "Hepsi bir oyun..."
+    },
+    {
+      "id": "KahuturoaCommentPurchaseItem4",
+      "topic": "Kahuturoa Comment Purchase Item 4",
+      "en": "It's all a game...",
+      "tr": "Hepsi bir oyun..."
+    },
+    {
+      "id": "KahuturoaCommentPurchaseFieldItem1",
+      "topic": "Kahuturoa Comment Purchase Field Item 1",
+      "en": "What will you do with this, I wonder?",
+      "tr": "Bununla ne yapacaksın acaba?"
+    },
+    {
+      "id": "KahuturoaCommentPurchaseFieldItem2",
+      "topic": "Kahuturoa Comment Purchase Field Item 2",
+      "en": "What will you do with this, I wonder?",
+      "tr": "Bununla ne yapacaksın acaba?"
+    },
+    {
+      "id": "KahuturoaCommentPurchaseFieldItem3",
+      "topic": "Kahuturoa Comment Purchase Field Item 3",
+      "en": "Place it wisely.",
+      "tr": "Akıllıca yerleştir."
+    },
+    {
+      "id": "KahuturoaCommentPurchaseFieldItem4",
+      "topic": "Kahuturoa Comment Purchase Field Item 4",
+      "en": "Place it wisely.",
+      "tr": "Akıllıca yerleştir."
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits1",
+      "topic": "Kahuturoa Comment Inspect Recruits 1",
+      "en": "We fight by night. Death is often dark.",
+      "tr": "Geceleyin dövüşürüz. Ölüm çoğu zaman karanlıktır."
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits2",
+      "topic": "Kahuturoa Comment Inspect Recruits 2",
+      "en": "We fight by night. Death is often dark.",
+      "tr": "Geceleyin dövüşürüz. Ölüm çoğu zaman karanlıktır."
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits3",
+      "topic": "Kahuturoa Comment Inspect Recruits 3",
+      "en": "I offer only the best.",
+      "tr": "Yalnızca en iyisini sunarım."
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits4",
+      "topic": "Kahuturoa Comment Inspect Recruits 4",
+      "en": "I offer only the best.",
+      "tr": "Yalnızca en iyisini sunarım."
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits5",
+      "topic": "Kahuturoa Comment Inspect Recruits 5",
+      "en": "My elite never fail!",
+      "tr": "Seçkinlerim asla yenilmez!"
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits6",
+      "topic": "Kahuturoa Comment Inspect Recruits 6",
+      "en": "My elite never fail!",
+      "tr": "Seçkinlerim asla yenilmez!"
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits7",
+      "topic": "Kahuturoa Comment Inspect Recruits 7",
+      "en": "Ehh... that one's a bit lazy.",
+      "tr": "Ehh... bu biraz tembel."
+    },
+    {
+      "id": "KahuturoaCommentInspectRecruits8",
+      "topic": "Kahuturoa Comment Inspect Recruits 8",
+      "en": "Ehh... that one's a bit lazy.",
+      "tr": "Ehh... bu biraz tembel."
+    },
+    {
+      "id": "KahuturoaCommentRecruitRecruit1",
+      "topic": "Kahuturoa Comment Recruit Recruit 1",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "KahuturoaCommentRecruitRecruit2",
+      "topic": "Kahuturoa Comment Recruit Recruit 2",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "KahuturoaCommentRecruitRecruit3",
+      "topic": "Kahuturoa Comment Recruit Recruit 3",
+      "en": "That will suffice.",
+      "tr": "Bu yeter."
+    },
+    {
+      "id": "KahuturoaCommentRecruitRecruit4",
+      "topic": "Kahuturoa Comment Recruit Recruit 4",
+      "en": "That will suffice.",
+      "tr": "Bu yeter."
+    },
+    {
+      "id": "KahuturoaCommentRecruitRecruit5",
+      "topic": "Kahuturoa Comment Recruit Recruit 5",
+      "en": "One more warrior under your command.",
+      "tr": "Komutandaki bir savaşçı daha."
+    },
+    {
+      "id": "KahuturoaCommentRecruitRecruit6",
+      "topic": "Kahuturoa Comment Recruit Recruit 6",
+      "en": "One more warrior under your command.",
+      "tr": "Komutandaki bir savaşçı daha."
+    },
+    {
+      "id": "KahuturoaPlayerWonVsIkiaho",
+      "topic": "Kahuturoa Player Won Vs Ikiaho",
+      "en": "The Moon hangs a bit lower in the sky tonight, outsider. Good work.",
+      "tr": "Ay bu gece gökte biraz daha alçak, yabancı. İyi iş."
+    },
+    {
+      "id": "KahuturoaPlayerLostVsIkiaho",
+      "topic": "Kahuturoa Player Lost Vs Ikiaho",
+      "en": "Ikiaho knows how to leave a mark. Believe me, I know.",
+      "tr": "Ikiaho iz bırakmayı bilir. İnan bana, biliyorum."
+    },
+    {
+      "id": "KahuturoaPlayerWonVsKiloava",
+      "topic": "Kahuturoa Player Won Vs Kiloava",
+      "en": "You defeated Kiloava. That makes me happy.",
+      "tr": "Kiloava'yı yendin. Bu beni mutlu etti."
+    },
+    {
+      "id": "KahuturoaPlayerLostVsKiloava",
+      "topic": "Kahuturoa Player Lost Vs Kiloava",
+      "en": "Please stop losing to Kiloava.",
+      "tr": "Lütfen Kiloava'ya kaybetmeyi bırak."
+    },
+    {
+      "id": "KahuturoaPlayerWonVsMaata",
+      "topic": "Kahuturoa Player Won Vs Maata",
+      "en": "I don't understand Maata, but I do like it when he gets a beating.",
+      "tr": "Maata'yı anlamıyorum ama dayak yediğini görmeyi seviyorum."
+    },
+    {
+      "id": "KahuturoaPlayerLostVsMaata",
+      "topic": "Kahuturoa Player Lost Vs Maata",
+      "en": "You lost... to Maata. You need to practice before you fight again.",
+      "tr": "Kaybettin... Maata'ya. Tekrar dövüşmeden önce çalışman gerek."
+    },
+    {
+      "id": "KahuturoaPlayerWonVsRakiata",
+      "topic": "Kahuturoa Player Won Vs Rakiata",
+      "en": "Rakiata is highly capable. I am surprised you defeated her. It may just be luck.",
+      "tr": "Rakiata çok yetenekli. Onu yenmene şaşırdım. Belki sadece şanstır."
+    },
+    {
+      "id": "KahuturoaPlayerLostVsRakiata",
+      "topic": "Kahuturoa Player Lost Vs Rakiata",
+      "en": "I bet on you, and lost. Defeat Rakiata next time.",
+      "tr": "Sana bahis oynadım ve kaybettim. Bir dahaki sefere Rakiata'yı yen."
+    },
+    {
+      "id": "KahuturoaPlayerWonVsAhuana",
+      "topic": "Kahuturoa Player Won Vs Ahuana",
+      "en": "I'm certain Ahuana is proud that you defeated her. She is not a woman of ego.",
+      "tr": "Ahuana'nın onu yendiğin için gurur duyduğundan eminim. O egolu bir kadın değil."
+    },
+    {
+      "id": "KahuturoaPlayerLostVsAhuana",
+      "topic": "Kahuturoa Player Lost Vs Ahuana",
+      "en": "Ahuana is trying to teach you through battle. You should listen.",
+      "tr": "Ahuana sana savaşla bir şey öğretmeye çalışıyor. Dinlemelisin."
+    },
+    {
+      "id": "KahuturoaPlayerWonVsKaom",
+      "topic": "Kahuturoa Player Won Vs Kaom",
+      "en": "Kaom will not take his loss well. Don't take it to heart. He's got some things to work through.",
+      "tr": "Kaom yenilgisini iyi kaldırmayacak. Yüreğine alma. Üstesinden gelmesi gereken şeyler var."
+    },
+    {
+      "id": "KahuturoaPlayerLostVsKaom",
+      "topic": "Kahuturoa Player Lost Vs Kaom",
+      "en": "Kaom will never let you hear the end of your loss, ha ha!",
+      "tr": "Kaom kaybettiğini sana ömür boyu duyuracak, ha ha!"
+    },
+    {
+      "id": "KahuturoaPlayerWonVsUtula",
+      "topic": "Kahuturoa Player Won Vs Utula",
+      "en": "Perhaps you are the most savage warrior of them all! Have no doubt, Utula will remember his defeat.",
+      "tr": "Belki de hepsinin en vahşi savaşçısı sensin! Hiç şüphen olmasın, Utula yenilgisini hatırlayacak."
+    },
+    {
+      "id": "KahuturoaPlayerLostVsUtula",
+      "topic": "Kahuturoa Player Lost Vs Utula",
+      "en": "Utula is a savage warrior. You'll need more to take him down.",
+      "tr": "Utula vahşi bir savaşçı. Onu indirmek için daha fazlasına ihtiyacın olacak."
+    },
+    {
+      "id": "KahuturoaPlayerWonAgainstThem",
+      "topic": "Kahuturoa Player Won Against Them",
+      "en": "Not bad. I enjoy a challenge. You did well.",
+      "tr": "Fena değil. Meydan okumayı severim. İyi iş çıkardın."
+    },
+    {
+      "id": "KahuturoaPlayerLostAgainstThem1",
+      "topic": "Kahuturoa Player Lost Against Them 1",
+      "en": "Keep training and improving. You'll get there.",
+      "tr": "Eğitime devam et, gelişmeye bak. Oraya varırsın."
+    },
+    {
+      "id": "KahuturoaPlayerLostAgainstThem2",
+      "topic": "Kahuturoa Player Lost Against Them 2",
+      "en": "You'll get me next time. Keep training.",
+      "tr": "Bir dahaki sefere beni alırsın. Eğitime devam et."
+    },
+    {
+      "id": "KahuturoaPlayerWonNeutral",
+      "topic": "Kahuturoa Player Won Neutral",
+      "en": "Did you win your battle? I wasn't paying much attention.",
+      "tr": "Savaşını kazandın mı? Pek dikkat etmiyordum."
+    },
+    {
+      "id": "KahuturoaPlayerLostNeutral",
+      "topic": "Kahuturoa Player Lost Neutral",
+      "en": "Did you just lose a battle? I don't know any of the rankings at the moment.",
+      "tr": "Az önce bir savaş mı kaybettin? Şu an sıralamaları hiç bilmiyorum."
+    },
+    {
+      "id": "KahuturoaCommentOnPurchaseItemIkiaho",
+      "topic": "Kahuturoa Comment On Purchase Item Ikiaho",
+      "en": "Careful! That one's got a heart of ice!",
+      "tr": "Dikkat! O kalbi buz gibi biri!"
+    },
+    {
+      "id": "KahuturoaCommentOnPurchaseEliteMaata",
+      "topic": "Kahuturoa Comment On Purchase Elite Maata",
+      "en": "Yes, buy a skilled warrior from a peacemaker! Ha ha!",
+      "tr": "Evet, barışçıdan becerikli bir savaşçı satın al! Ha ha!"
+    },
+    {
+      "id": "KahuturoaCommentOnPurchaseEliteUtula",
+      "topic": "Kahuturoa Comment On Purchase Elite Utula",
+      "en": "Utula's warriors are the finest alive! Or... dead.",
+      "tr": "Utula'nın savaşçıları yaşayanların en iyisi! Ya da... ölülerin."
+    },
+    {
+      "id": "KahuturoaCommentOnPurchaseEliteKaom",
+      "topic": "Kahuturoa Comment On Purchase Elite Kaom",
+      "en": "Kaom's warriors once took on all of Wraeclast!",
+      "tr": "Kaom'un savaşçıları bir zamanlar bütün Wraeclast'e kafa tutmuştu!"
+    },
+    {
+      "id": "KahuturoaRandomShout1",
+      "topic": "Kahuturoa Random Shout 1",
+      "en": "When's the next match? I didn't know being dead involved so much waiting!",
+      "tr": "Sonraki maç ne zaman? Ölü olmanın bu kadar beklemek demek olduğunu bilmiyordum!"
+    },
+    {
+      "id": "KahuturoaRandomShout2",
+      "topic": "Kahuturoa Random Shout 2",
+      "en": "Is it day or night right now? Does anyone know?",
+      "tr": "Şimdi gündüz mü gece mi? Bilen var mı?"
+    },
+    {
+      "id": "KahuGossipOnRongokurai",
+      "topic": "Kahu Gossip On Rongokurai",
+      "en": "Rongokurai is the Father of Night. Many associate that with evil. Not so. The night shrouds the innocent, hiding them from those who would do harm. The night gives cover to warriors on their raids. More importantly, the night is cool, bringing relief from a hot day. My armour is heavy, and gets quite hot, so I look forward to the sunset. It's the little things.",
+      "tr": "Rongokurai Gecenin Babası'dır. Çoğu bunu kötülükle ilişkilendirir. Öyle değil. Gece masumları örter, onlara zarar verecek olanlardan saklar. Gece, akınlarındaki savaşçılara siper olur. Daha da önemlisi, gece serindir; sıcak bir günden sonra ferahlık getirir. Zırhım ağır ve epey ısınıyor, bu yüzden gün batımını iple çekerim. Küçük şeyler."
+    },
+    {
+      "id": "KahuGossipOnRamako",
+      "topic": "Kahu Gossip On Ramako",
+      "en": "Oh, oh, let me tell you this tale of this ancient drama. Sione is the harsh and ambitious Mother of the Sun, yes? Ramako is her, what is your word? Husband. Ramako can't stand her, and secretly longs for Lani Hua, the Mother of the Moon, who is kind and caring to all, and very beautiful as well. Ramako goes to our Father of Night, Rongokurai, and asks for the cover of darkness to secretly visit Lani Hua without his wife knowing. Poor Rongo, being a good brother, obliges. Ramako visits Lani Hua many times, until... as happens with such things... Arohongui is born. Sione becomes <i>{furious}, as you can imagine. The Sun becomes so bright, fire scorches the world... \r\n\r\nMy tribe survives that fire easily because we tend to live in caves, but Lani Hua, being a natural healer, steps in to preserve the rest of the Karui. Sione goes to war against her, and she and Lani Hua have been fighting <i>{ever since}. Now, Ramako lives alone in his golden palace, and Arohongui tends wounded souls in the silver palace of the Moon, taking care of it in her mother's absence. The most absurd part? Ramako claims it wasn't him! He calls his brother a liar, and now Ramako and Rongo don't speak. The Day and the Night are forever avoiding each other because the Father of the Sun couldn't keep his belt tied on... fortunately, we Karui are much more mature and responsible in modern times.",
+      "tr": "Ah, ah, bu kadim dramın hikâyesini anlatayım. Sione sert ve hırslı Güneş Anası, değil mi? Ramako onun, sizin deyişinizle, kocası. Ramako ondan hiç hoşlanmıyor, herkese şefkatli ve ilgili, çok da güzel olan Ay Anası Lani Hua'yı gizlice özlüyor. Ramako Gecenin Babamız Rongokurai'ye gidip karısı bilmeden Lani Hua'yı gizlice ziyaret edebilmek için karanlığın örtüsünü istiyor. Zavallı Rongo, iyi bir kardeş olarak kabul ediyor. Ramako Lani Hua'yı birçok kez ziyaret ediyor, ta ki... böyle şeylerde olduğu gibi... Arohongui doğuyor. Sione tahmin edebileceğin gibi <i>{çılgına} dönüyor. Güneş o kadar parlıyor ki dünyayı ateş kavuruyor...\r\n\r\nKabilem mağaralarda yaşadığı için o ateşten kolayca kurtuluyor ama doğal bir şifacı olan Lani Hua, Karui'lerin geri kalanını korumak için araya giriyor. Sione ona savaş açıyor ve o ve Lani Hua <i>{o zamandan beri} savaşıyor. Şimdi Ramako altın sarayında yalnız yaşıyor, Arohongui da annesinin yokluğunda Ay'ın gümüş sarayında yaralı ruhlarla ilgileniyor. En saçma kısım mı? Ramako bunu yapanın kendisi olmadığını iddia ediyor! Kardeşine yalancı diyor ve şimdi Ramako ile Rongo konuşmuyor. Gündüz ile Gece, Güneşin Babası kemerini bağlı tutamadığı için sonsuza dek birbirinden kaçıyor... neyse ki biz Karui'ler modern zamanlarda çok daha olgun ve sorumluyuz."
+    },
+    {
+      "id": "KahuGossipOnTheHallsOfTheDead",
+      "topic": "Kahu Gossip On The Halls Of The Dead",
+      "en": "I don't enjoy fighting all that much. I just happen to be very good at it. I was given this position because I kept winning. The others get very excited for every battle, but there are parts of the Halls of the Dead I wish I could see. Supposedly, there is a place for the souls of warriors that weren't very skilled, and there they laze around in 'dishonour' eating, drinking, and doing whatever they want. Where would you rather be, outsider?",
+      "tr": "Dövüşmekten pek hoşlanmam. Sadece çok iyi olmam. Bu görev bana sürekli kazandığım için verildi. Diğerleri her savaşa çok heyecanlanıyor ama Halls of the Dead'de görmek istediğim yerler var. Güya pek becerikli olmayan savaşçıların ruhları için bir yer var ve orada 'onursuz' bir şekilde yiyip içip canları ne isterse yapıp tembellik ediyorlarmış. Sen nerede olmak isterdin, yabancı?"
+    },
+    {
+      "id": "KahuGossipOnIkiaho",
+      "topic": "Kahu Gossip On Ikiaho",
+      "en": "The afterlife is long, outsider. Think of the longest time you can remember. A winter that went on for many extra months, or back to your childhood. That long. Then it's even longer than <i>{that}. We might be dead here, but we're all still alive. Everyone here has gone through the traditions with everyone else. Some were even married for centuries. Eventually, though, time has a way of wearing everything away. You think you've found your partner for eternity, then a hundred years later, you find the same thing with someone else... but not Ikiaho. Never Ikiaho. She turns down everyone, even <i>{me}, and quite publicly. She has been alone all this time...",
+      "tr": "Ölümden sonrası uzun, yabancı. Hatırlayabildiğin en uzun zamanı düşün. Fazladan aylarca süren bir kış ya da çocukluğun. O kadar uzun. Sonra <i>{ondan} da uzun. Burada ölü olabiliriz ama hepimiz hâlâ yaşıyoruz. Buradaki herkes herkesle gelenekleri yaşadı. Kimileri yüzyıllarca evli bile kaldı. Ama zamanın her şeyi aşındırmanın bir yolu var. Sonsuzluk için eşini bulduğunu sanıyorsun, yüz yıl sonra aynısını başka biriyle buluyorsun... ama Ikiaho'yla değil. Asla Ikiaho'yla. Herkesi reddediyor, <i>{beni} bile, hem de herkesin önünde. Bunca zamandır yalnız..."
+    },
+    {
+      "id": "KahuGossipOnKaom",
+      "topic": "Kahu Gossip On Kaom",
+      "en": "He is a legendary warrior, but still new to the Halls of the Dead. One of the first things he did when he got here was show interest in Ikiaho, because he had heard she refuses all suitors. Surely, the great Kaom could thaw this frozen heart! No. She turned him down in front of everyone during meal time. Ha ha! That Kaom, what an ego!",
+      "tr": "Efsanevi bir savaşçı ama Halls of the Dead'de hâlâ yeni. Buraya gelir gelmez yaptığı ilk şeylerden biri Ikiaho'ya ilgi göstermekti, çünkü onun bütün talipleri reddettiğini duymuştu. Büyük Kaom bu donmuş kalbi elbette çözerdi! Hayır. Yemek vaktinde herkesin önünde onu reddetti. Ha ha! O Kaom, ne ego!"
+    },
+    {
+      "id": "KahuGossipOnUtula",
+      "topic": "Kahu Gossip On Utula",
+      "en": "Utula has the right idea. Why should we Karui listen to anyone who tells us what to do and how to live? We have such strength, yet we remain subservient. If I want to leave the Halls of the Dead and go to the Chambers of the Dishonoured, where they drink and carouse for eternity, why shouldn't I? Down with tyranny!",
+      "tr": "Utula'nın fikri doğru. Neden biz Karui'ler bize ne yapacağımızı, nasıl yaşayacağımızı söyleyen birini dinleyelim? Bu kadar gücümüz var ama hâlâ boyun eğiyoruz. Halls of the Dead'den çıkıp sonsuza dek içip eğlenilen Onursuzlar Odaları'na gitmek istersem neden gitmeyeyim? Kahrolsun zorbalık!"
+    },
+    {
+      "id": "KahuGossipOnTheEndOfTime",
+      "topic": "Kahu Gossip On The End Of Time",
+      "en": "Oh, you've been talking to the Hinekora Tribe, have you? They're very dramatic with the end of time fable. The Rongokurai Tribe has a much more dignified end in mind. When the world gets tired, it will be a quiet and calm slip into twilight, a night that goes on so long it blends into death itself. No more sunlight, no more plants, no more animals... no more people. Then, just as it always has, the sun will rise again on a new world. With sunlight comes plants, then animals... then people. It's obvious!",
+      "tr": "Ah, Hinekora Kabilesi'yle konuştun demek? Zamanın sonu masalında çok dramatikler. Rongokurai Kabilesi'nin aklındaki son çok daha vakur. Dünya yorulduğunda sessiz ve sakin bir alacakaranlığa kayacak; ölümün kendisine karışacak kadar uzun süren bir gece. Artık güneş ışığı yok, bitkiler yok, hayvanlar yok... insanlar yok. Sonra, her zaman olduğu gibi, güneş yeni bir dünyaya yine doğacak. Güneş ışığıyla bitkiler gelir, sonra hayvanlar... sonra insanlar. Apaçık!"
+    },
+    {
+      "id": "KahuGossipOnKitavasDefeat",
+      "topic": "Kahu Gossip On Kitavas Defeat",
+      "en": "You defeated Kitava, did you? Which one is that again? The Hungry God? No, the God of Hunger, right? There are so many Karui tribes, and so many gods. We don't all share the same ones, either. There are tribes in Western Ngamakanui, beyond Ezomyr, with gods most of us are barely aware of. Those tribes are strange, and we don't go there.",
+      "tr": "Kitava'yı yendin yani? Hangisiydi o? Aç Tanrı mı? Hayır, Açlık Tanrısı, değil mi? O kadar çok Karui kabilesi, o kadar çok tanrı var ki. Hepimiz aynılarını paylaşmıyoruz da. Ezomyr'ın ötesinde, Batı Ngamakanui'de, çoğumuzun pek haberi olmayan tanrıları olan kabileler var. O kabileler tuhaf, oraya gitmeyiz."
+    },
+    {
+      "id": "KahuGossipOnNgamakanui",
+      "topic": "Kahu Gossip On Ngamakanui",
+      "en": "Ngamakanui isn't a place, not really. <i>{Makanui} is our Way, and <i>{Nga} means 'from' or 'of.' So anywhere that our people go—mostly islands, we like to roam—that is Ngamakanui, because we have brought our Way to it. Outsiders that don't understand us often mark Ngamakanui in a particular place on a map, but that is a mistake we don't care to correct. It is better that the Vaal don't know where we are. Speaking of the Vaal, I haven't heard anything about them in a long time. I wonder how they're doing these days...",
+      "tr": "Ngamakanui gerçekten bir yer değil. <i>{Makanui} bizim Yolumuz, <i>{Nga} ise 'den' ya da 'ın' demek. Yani halkımızın gittiği her yer, çoğunlukla adalar, dolaşmayı severiz, Ngamakanui'dir, çünkü Yolumuzu oraya getirdik. Bizi anlamayan yabancılar Ngamakanui'yi çoğu zaman haritada belirli bir yere koyar; düzeltmeye değmeyen bir hata bu. Vaal'ın nerede olduğumuzu bilmemesi daha iyi. Vaal demişken, uzun zamandır onlardan haber almadım. Bu günlerde nasıllar acaba..."
+    },
+    {
+      "id": "KahuGossipOnTheVaal",
+      "topic": "Kahu Gossip On The Vaal",
+      "en": "Oh... the Vaal are <i>{dead?} All of them? They were such a massive empire in my time... that's... unsettling... well, at least our friends, the Azmeri, can move on down from the mountains now and set up an empire of their own.",
+      "tr": "Ah... Vaal <i>{ölmüş mü?} Hepsi mi? Benim zamanımda ne kadar koca bir imparatorluktular... bu... tedirgin edici... neyse, en azından dostlarımız Azmeri dağlardan inip kendi imparatorluklarını kurabilir artık."
+    },
+    {
+      "id": "KahuGossipOnTheEternalEmpire",
+      "topic": "Kahu Gossip On The Eternal Empire",
+      "en": "Oh... the Azmeri <i>{did} set up an empire, and <i>{they died too?} What's going on up there?! I suppose that golden cult they banished to Oriath is going to take over the world now!",
+      "tr": "Ah... Azmeri bir imparatorluk <i>{kurdu} ve <i>{onlar da mı öldü?} Orada neler oluyor?! Sanırım Oriath'a sürdükleri o altın tarikat şimdi dünyayı ele geçirecek!"
+    },
+    {
+      "id": "KahuGossipOnOriathsDestruction",
+      "topic": "Kahu Gossip On Oriaths Destruction",
+      "en": "Oriath <i>{did} become a dominant power, and then <i>{it got destroyed too?!} Wraeclast is a disaster! Who's even left? The Maraketh? At the very least, the lush rivers and forests of that verdant region will still carry on some form of beauty in Wraeclast!",
+      "tr": "Oriath <i>{gerçekten} baskın güç oldu, sonra <i>{o da mı yıkıldı?!} Wraeclast tam bir felaket! Kim kaldı ki? Maraketh mi? En azından o yeşil bölgenin gür nehirleri ve ormanları Wraeclast'te bir güzellik biçimini sürdürecektir!"
+    },
+    {
+      "id": "KahuGossipOnTheVastiriDesert",
+      "topic": "Kahu Gossip On The Vastiri Desert",
+      "en": "Vastiri <i>{Desert?} The rivers and the forests are gone? Everything I knew has been erased by time! Everyone I mention, turns out they're dead! I should just stop asking, but I have to know! The Ezomytes...?",
+      "tr": "Vastiri <i>{Çölü mü?} Nehirler ve ormanlar gitmiş mi? Bildiğim her şey zamanla silinmiş! Andığım herkes ölmüş çıkıyor! Sormayı bıraksam iyi olur ama bilmem gerek! Ezomyte'ler...?"
+    },
+    {
+      "id": "KahuGossipOnTheEzomytes",
+      "topic": "Kahu Gossip On The Ezomytes",
+      "en": "Ah. A plague wiped out Ezomyr? Of course. I've been down here thousands of years! Everything and everyone I've ever heard of... all dead! What about the Caaltu? They had the absolute best wines, feasts that went on for days, and the women... by Rongo, the women! Please tell me the Caaltu are still thriving!",
+      "tr": "Ah. Veba Ezomyr'ı silmiş mi? Tabii. Binlerce yıldır buradayım! Duyduğum her şey ve herkes... ölmüş! Peki ya Caaltu? Onların kesinlikle en iyi şarapları, günlerce süren şölenleri vardı, bir de kadınları... Rongo adına, kadınları! Lütfen Caaltu'nun hâlâ gelişmekte olduğunu söyle!"
+    },
+    {
+      "id": "KahuGossipOnTheCaaltu",
+      "topic": "Kahu Gossip On The Caaltu",
+      "en": "You've never even <i>{heard} of the Caaltu? I give up! Nothing makes sense anymore, and Wraeclast is, apparently, a cursed wasteland that only leads to oblivion!",
+      "tr": "Caaltu'yu hiç <i>{duymadın} bile mi? Vazgeçtim! Artık hiçbir şeyin anlamı yok ve Wraeclast, anlaşılan, yalnızca yok oluşa çıkan lanetli bir çorak diyar!"
+    },
+    {
+      "id": "KahuGossipOnDeath",
+      "topic": "Kahu Gossip On Death",
+      "en": "Don't you know it's rude to ask a man about his death?",
+      "tr": "Bir adama ölümünü sormanın kabalık olduğunu bilmiyor musun?"
+    },
+    {
+      "id": "KahuConversationWithRakiataOne",
+      "topic": "Kahu Conversation With Rakiata One",
+      "en": "Rakiata, shall we give it another go?",
+      "tr": "Rakiata, bir daha deneyelim mi?"
+    },
+    {
+      "id": "KahuConversationWithTawhanukuOne",
+      "topic": "Kahu Conversation With Tawhanuku One",
+      "en": "Cryptic woman, are you calling me fat?",
+      "tr": "Esrarengiz kadın, bana şişman mı diyorsun?"
+    },
+    {
+      "id": "KahuConversationWithIkiahoOne",
+      "topic": "Kahu Conversation With Ikiaho One",
+      "en": "How goes it, Ikiaho?",
+      "tr": "Nasıl gidiyor, Ikiaho?"
+    },
+    {
+      "id": "KahuConversationWithIkiahoTwo",
+      "topic": "Kahu Conversation With Ikiaho Two",
+      "en": "I was just being friendly!",
+      "tr": "Sadece dostça davranıyordum!"
+    },
+    {
+      "id": "KahuConversationWithMaataOne",
+      "topic": "Kahu Conversation With Maata One",
+      "en": "What? I can't hear you from over there! Speak up, old man!",
+      "tr": "Ne? Oradan duyamıyorum! Yüksek sesle konuş, ihtiyar!"
+    }
+  ]
+}

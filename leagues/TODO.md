@@ -12,7 +12,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `cosmetic` | 13 / 1990 | 17 | [ ] |
 | `atlas` | 2 / 1794 | 30 | [ ] |
 | `settlers-of-kalguur` | 17 / 1478 | 12 | [ ] |
-| `trial-of-the-ancestors` | 0 / 1445 | 12 | [ ] |
+| `trial-of-the-ancestors` | 1442 / 1445 | 12 | [ ] |
 | `breach` | 626 / 627 | 14 | [ ] |
 | `synthesis` | 415 / 415 | 4 | [x] |
 | `bestiary` | 46 / 46 | 1 | [x] |

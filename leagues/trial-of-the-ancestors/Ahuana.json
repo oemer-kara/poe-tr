@@ -1,0 +1,870 @@
+{
+  "npc": "Ahuana",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralAhuanaHaRandom",
+      "topic": "Ancestral Ahuana Ha Random",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "AncestralAhuanaHa2",
+      "topic": "Ancestral Ahuana Ha 2",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "AncestralAhuanaHa3",
+      "topic": "Ancestral Ahuana Ha 3",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "AncestralAhuanaHa4",
+      "topic": "Ancestral Ahuana Ha 4",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "AncestralAhuanaHa5",
+      "topic": "Ancestral Ahuana Ha 5",
+      "en": "Ha!",
+      "tr": "Ha!"
+    },
+    {
+      "id": "AncestralAhuanaLioneyesBaneRandom",
+      "topic": "Ancestral Ahuana Lioneyes Bane Random",
+      "en": "Lioneye's bane!",
+      "tr": "Lioneye'ın belası!"
+    },
+    {
+      "id": "AncestralAhuanaLioneyesBane2",
+      "topic": "Ancestral Ahuana Lioneyes Bane 2",
+      "en": "Lioneye's bane!",
+      "tr": "Lioneye'ın belası!"
+    },
+    {
+      "id": "AncestralAhuanaLioneyesBane3",
+      "topic": "Ancestral Ahuana Lioneyes Bane 3",
+      "en": "Lioneye's bane!",
+      "tr": "Lioneye'ın belası!"
+    },
+    {
+      "id": "AncestralAhuanaLioneyesBane4",
+      "topic": "Ancestral Ahuana Lioneyes Bane 4",
+      "en": "Lioneye's bane!",
+      "tr": "Lioneye'ın belası!"
+    },
+    {
+      "id": "AncestralAhuanaISeeYouRandom",
+      "topic": "Ancestral Ahuana ISee You Random",
+      "en": "I see you!",
+      "tr": "Seni görüyorum!"
+    },
+    {
+      "id": "AncestralAhuanaISeeYou2",
+      "topic": "Ancestral Ahuana ISee You 2",
+      "en": "I see you!",
+      "tr": "Seni görüyorum!"
+    },
+    {
+      "id": "AncestralAhuanaISeeYou3",
+      "topic": "Ancestral Ahuana ISee You 3",
+      "en": "I see you!",
+      "tr": "Seni görüyorum!"
+    },
+    {
+      "id": "AncestralAhuanaISeeYou4",
+      "topic": "Ancestral Ahuana ISee You 4",
+      "en": "I see you!",
+      "tr": "Seni görüyorum!"
+    },
+    {
+      "id": "AhuanaLikesPlayerIsChampion",
+      "topic": "Ahuana Likes Player Is Champion",
+      "en": "Maintain your focus, makanga, and you shall win again!",
+      "tr": "Odağını koru, makanga, yine kazanırsın!"
+    },
+    {
+      "id": "AhuanaNeutralPlayerIsChampion",
+      "topic": "Ahuana Neutral Player Is Champion",
+      "en": "Keep it fair and friendly!",
+      "tr": "Adil ve dostça olsun!"
+    },
+    {
+      "id": "AhuanaDislikesPlayerIsChampion",
+      "topic": "Ahuana Dislikes Player Is Champion",
+      "en": "They're not going to hold back against you, makanga. Be warned!",
+      "tr": "Sana karşı kendilerini tutmayacaklar, makanga. Uyarıyorum!"
+    },
+    {
+      "id": "AhuanaLikesPlayerLostLast",
+      "topic": "Ahuana Likes Player Lost Last",
+      "en": "You can do it, newcomer! Give it your all!",
+      "tr": "Yaparsın, yeni gelen! Elinden geleni göster!"
+    },
+    {
+      "id": "AhuanaNeutralPlayerLostLast",
+      "topic": "Ahuana Neutral Player Lost Last",
+      "en": "Remember, you already have your honour! Fight for your own pride!",
+      "tr": "Unutma, onurun zaten sende! Kendi gururun için dövüş!"
+    },
+    {
+      "id": "AhuanaDislikesPlayerLostLast",
+      "topic": "Ahuana Dislikes Player Lost Last",
+      "en": "Both of you, fight as hard as you can!",
+      "tr": "İkiniz de var gücünüzle dövüşün!"
+    },
+    {
+      "id": "AhuanaLikesPlayerNoRecord",
+      "topic": "Ahuana Likes Player No Record",
+      "en": "You can do it! Fight like the warriors of old!",
+      "tr": "Yaparsınız! Eski çağların savaşçıları gibi dövüşün!"
+    },
+    {
+      "id": "AhuanaNeutralPlayerNoRecord",
+      "topic": "Ahuana Neutral Player No Record",
+      "en": "Newcomer, show us your warrior spirit!",
+      "tr": "Yeni gelen, savaşçı ruhunu göster bize!"
+    },
+    {
+      "id": "AhuanaDislikesPlayerNoRecord",
+      "topic": "Ahuana Dislikes Player No Record",
+      "en": "No holding back, either of you!",
+      "tr": "İkiniz de kendinizi tutmayın!"
+    },
+    {
+      "id": "AhuanaCommentsOnAkoya",
+      "topic": "Ahuana Comments On Akoya",
+      "en": "Earn victory for Tukohama, Koko!",
+      "tr": "Tukohama için zafer kazan, Koko!"
+    },
+    {
+      "id": "AhuanaCommentsOnIkiaho",
+      "topic": "Ahuana Comments On Ikiaho",
+      "en": "Rise victorious over this battlefield, Iky!",
+      "tr": "Şu savaş alanında galip gel, Iky!"
+    },
+    {
+      "id": "AhuanaCommentsOnKahuturoa",
+      "topic": "Ahuana Comments On Kahuturoa",
+      "en": "Go, Kahu! You can win if you set your mind to it!",
+      "tr": "Hadi Kahu! Aklına koyarsan kazanırsın!"
+    },
+    {
+      "id": "AhuanaCommentsOnKaom",
+      "topic": "Ahuana Comments On Kaom",
+      "en": "Kaom of legend, prove that your stories are true!",
+      "tr": "Efsanevi Kaom, hikâyelerinin doğru olduğunu kanıtla!"
+    },
+    {
+      "id": "AhuanaCommentsOnKiloava",
+      "topic": "Ahuana Comments On Kiloava",
+      "en": "Keep calm and focused, Keely, and you will win!",
+      "tr": "Sakin ve odaklı kal, Keely, kazanırsın!"
+    },
+    {
+      "id": "AhuanaCommentsOnMaata",
+      "topic": "Ahuana Comments On Maata",
+      "en": "Show us the wisdom of our elders, old man!",
+      "tr": "Büyüklerimizin bilgeliğini göster bize, ihtiyar!"
+    },
+    {
+      "id": "AhuanaCommentsOnRakiata",
+      "topic": "Ahuana Comments On Rakiata",
+      "en": "Go Rocky! Yes!",
+      "tr": "Hadi Rocky! Evet!"
+    },
+    {
+      "id": "AhuanaCommentsOnTawhanuku",
+      "topic": "Ahuana Comments On Tawhanuku",
+      "en": "You've got this one, Toffee!",
+      "tr": "Bu işi halledersin, Toffee!"
+    },
+    {
+      "id": "AhuanaCommentsOnUtula",
+      "topic": "Ahuana Comments On Utula",
+      "en": "Newcomer, don't hold back against Utula!",
+      "tr": "Yeni gelen, Utula'ya karşı kendini tutma!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerWonLast1",
+      "topic": "Ahuana Fight Begins Player Won Last 1",
+      "en": "Another friendly match! Try to win again!",
+      "tr": "Yine dostça bir maç! Yine kazanmaya çalış!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerWonLast2",
+      "topic": "Ahuana Fight Begins Player Won Last 2",
+      "en": "Another friendly match! Try to win again!",
+      "tr": "Yine dostça bir maç! Yine kazanmaya çalış!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLostLast1",
+      "topic": "Ahuana Fight Begins Player Lost Last 1",
+      "en": "I'll go easier on you this time! Let's have fun!",
+      "tr": "Bu sefer sana daha yumuşak davranacağım! Eğlenelim!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLostLast2",
+      "topic": "Ahuana Fight Begins Player Lost Last 2",
+      "en": "I'll go easier on you this time! Let's have fun!",
+      "tr": "Bu sefer sana daha yumuşak davranacağım! Eğlenelim!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerMoreSoldiers1",
+      "topic": "Ahuana Fight Begins Player More Soldiers 1",
+      "en": "That's quite the fighting force you've assembled! ",
+      "tr": "Ne güçlü bir savaş gücü toplamışsın!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerMoreSoldiers2",
+      "topic": "Ahuana Fight Begins Player More Soldiers 2",
+      "en": "That's quite the fighting force you've assembled! ",
+      "tr": "Ne güçlü bir savaş gücü toplamışsın!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLessSoldiers1",
+      "topic": "Ahuana Fight Begins Player Less Soldiers 1",
+      "en": "You're courageous, bringing a smaller force to the field!",
+      "tr": "Meydana daha küçük bir güçle çıkmak cesaret ister!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLessSoldiers2",
+      "topic": "Ahuana Fight Begins Player Less Soldiers 2",
+      "en": "You're courageous, bringing a smaller force to the field!",
+      "tr": "Meydana daha küçük bir güçle çıkmak cesaret ister!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerMoreItems1",
+      "topic": "Ahuana Fight Begins Player More Items 1",
+      "en": "You picked out great equipment!",
+      "tr": "Harika ekipman seçmişsin!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerMoreItems2",
+      "topic": "Ahuana Fight Begins Player More Items 2",
+      "en": "You picked out great equipment!",
+      "tr": "Harika ekipman seçmişsin!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLessItems1",
+      "topic": "Ahuana Fight Begins Player Less Items 1",
+      "en": "I would have equipped myself better, but to each their own!",
+      "tr": "Ben kendimi daha iyi donatırdım ama herkesin zevki kendine!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLessItems2",
+      "topic": "Ahuana Fight Begins Player Less Items 2",
+      "en": "I would have equipped myself better, but to each their own!",
+      "tr": "Ben kendimi daha iyi donatırdım ama herkesin zevki kendine!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerMoreFieldItems1",
+      "topic": "Ahuana Fight Begins Player More Field Items 1",
+      "en": "You've laid out the battlefield well!",
+      "tr": "Savaş alanını güzel düzenlemişsin!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerMoreFieldItems2",
+      "topic": "Ahuana Fight Begins Player More Field Items 2",
+      "en": "You've laid out the battlefield well!",
+      "tr": "Savaş alanını güzel düzenlemişsin!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLessFieldItems1",
+      "topic": "Ahuana Fight Begins Player Less Field Items 1",
+      "en": "Interesting strategy you've chosen. Let's see how it plays out!",
+      "tr": "İlginç bir strateji seçmişsin. Bakalım nasıl sonuçlanacak!"
+    },
+    {
+      "id": "AhuanaFightBeginsPlayerLessFieldItems2",
+      "topic": "Ahuana Fight Begins Player Less Field Items 2",
+      "en": "Interesting strategy you've chosen. Let's see how it plays out!",
+      "tr": "İlginç bir strateji seçmişsin. Bakalım nasıl sonuçlanacak!"
+    },
+    {
+      "id": "AhuanaWarcry1",
+      "topic": "Ahuana Warcry 1",
+      "en": "Light of Ramako!",
+      "tr": "Ramako'nun ışığı!"
+    },
+    {
+      "id": "AhuanaWarcry2",
+      "topic": "Ahuana Warcry 2",
+      "en": "Light of Ramako!",
+      "tr": "Ramako'nun ışığı!"
+    },
+    {
+      "id": "AhuanaWarcry3",
+      "topic": "Ahuana Warcry 3",
+      "en": "Attack!",
+      "tr": "Saldırın!"
+    },
+    {
+      "id": "AhuanaWarcry4",
+      "topic": "Ahuana Warcry 4",
+      "en": "Attack!",
+      "tr": "Saldırın!"
+    },
+    {
+      "id": "AhuanaWarcry5",
+      "topic": "Ahuana Warcry 5",
+      "en": "For all Karui!",
+      "tr": "Bütün Karui için!"
+    },
+    {
+      "id": "AhuanaWarcry6",
+      "topic": "Ahuana Warcry 6",
+      "en": "For all Karui!",
+      "tr": "Bütün Karui için!"
+    },
+    {
+      "id": "AhuanaTeamTotemDestroyed1",
+      "topic": "Ahuana Team Totem Destroyed 1",
+      "en": "Come on, team!",
+      "tr": "Hadi ekip!"
+    },
+    {
+      "id": "AhuanaTeamTotemDestroyed2",
+      "topic": "Ahuana Team Totem Destroyed 2",
+      "en": "Come on, team!",
+      "tr": "Hadi ekip!"
+    },
+    {
+      "id": "AhuanaTeamTotemDestroyed3",
+      "topic": "Ahuana Team Totem Destroyed 3",
+      "en": "They got us!",
+      "tr": "Bizi yakaladılar!"
+    },
+    {
+      "id": "AhuanaTeamTotemDestroyed4",
+      "topic": "Ahuana Team Totem Destroyed 4",
+      "en": "They got us!",
+      "tr": "Bizi yakaladılar!"
+    },
+    {
+      "id": "AhuanaTeamTotemDestroyed5",
+      "topic": "Ahuana Team Totem Destroyed 5",
+      "en": "Let's rally!",
+      "tr": "Toparlanalım!"
+    },
+    {
+      "id": "AhuanaTeamTotemDestroyed6",
+      "topic": "Ahuana Team Totem Destroyed 6",
+      "en": "Let's rally!",
+      "tr": "Toparlanalım!"
+    },
+    {
+      "id": "AhuanaTotemDestroyed1",
+      "topic": "Ahuana Totem Destroyed 1",
+      "en": "Good move!",
+      "tr": "İyi hamle!"
+    },
+    {
+      "id": "AhuanaTotemDestroyed2",
+      "topic": "Ahuana Totem Destroyed 2",
+      "en": "Good move!",
+      "tr": "İyi hamle!"
+    },
+    {
+      "id": "AhuanaTotemDestroyed3",
+      "topic": "Ahuana Totem Destroyed 3",
+      "en": "Hah, got me!",
+      "tr": "Hah, beni yakaladın!"
+    },
+    {
+      "id": "AhuanaTotemDestroyed4",
+      "topic": "Ahuana Totem Destroyed 4",
+      "en": "Hah, got me!",
+      "tr": "Hah, beni yakaladın!"
+    },
+    {
+      "id": "AhuanaTotemDestroyed5",
+      "topic": "Ahuana Totem Destroyed 5",
+      "en": "Oops!",
+      "tr": "Hoppala!"
+    },
+    {
+      "id": "AhuanaTotemDestroyed6",
+      "topic": "Ahuana Totem Destroyed 6",
+      "en": "Oops!",
+      "tr": "Hoppala!"
+    },
+    {
+      "id": "AhuanaYourTeamTotemDestroyed1",
+      "topic": "Ahuana Your Team Totem Destroyed 1",
+      "en": "Got one!",
+      "tr": "Birini aldım!"
+    },
+    {
+      "id": "AhuanaYourTeamTotemDestroyed2",
+      "topic": "Ahuana Your Team Totem Destroyed 2",
+      "en": "Got one!",
+      "tr": "Birini aldım!"
+    },
+    {
+      "id": "AhuanaYourTeamTotemDestroyed3",
+      "topic": "Ahuana Your Team Totem Destroyed 3",
+      "en": "Good job, team!",
+      "tr": "İyi iş, ekip!"
+    },
+    {
+      "id": "AhuanaYourTeamTotemDestroyed4",
+      "topic": "Ahuana Your Team Totem Destroyed 4",
+      "en": "Good job, team!",
+      "tr": "İyi iş, ekip!"
+    },
+    {
+      "id": "AhuanaYourTeamTotemDestroyed5",
+      "topic": "Ahuana Your Team Totem Destroyed 5",
+      "en": "Keep it up!",
+      "tr": "Böyle devam!"
+    },
+    {
+      "id": "AhuanaYourTeamTotemDestroyed6",
+      "topic": "Ahuana Your Team Totem Destroyed 6",
+      "en": "Keep it up!",
+      "tr": "Böyle devam!"
+    },
+    {
+      "id": "AhuanaYourTotemDestroyed1",
+      "topic": "Ahuana Your Totem Destroyed 1",
+      "en": "Sorry, friend!",
+      "tr": "Kusura bakma dostum!"
+    },
+    {
+      "id": "AhuanaYourTotemDestroyed2",
+      "topic": "Ahuana Your Totem Destroyed 2",
+      "en": "Sorry, friend!",
+      "tr": "Kusura bakma dostum!"
+    },
+    {
+      "id": "AhuanaYourTotemDestroyed3",
+      "topic": "Ahuana Your Totem Destroyed 3",
+      "en": "It's not over yet!",
+      "tr": "Henüz bitmedi!"
+    },
+    {
+      "id": "AhuanaYourTotemDestroyed4",
+      "topic": "Ahuana Your Totem Destroyed 4",
+      "en": "It's not over yet!",
+      "tr": "Henüz bitmedi!"
+    },
+    {
+      "id": "AhuanaYourTotemDestroyed5",
+      "topic": "Ahuana Your Totem Destroyed 5",
+      "en": "Let's get the rest!",
+      "tr": "Gerisini de alalım!"
+    },
+    {
+      "id": "AhuanaYourTotemDestroyed6",
+      "topic": "Ahuana Your Totem Destroyed 6",
+      "en": "Let's get the rest!",
+      "tr": "Gerisini de alalım!"
+    },
+    {
+      "id": "AhuanaCommentWinOrLose1",
+      "topic": "Ahuana Comment Win Or Lose 1",
+      "en": "Good match! You fought well!",
+      "tr": "İyi maçtı! İyi dövüştün!"
+    },
+    {
+      "id": "AhuanaCommentWinOrLose2",
+      "topic": "Ahuana Comment Win Or Lose 2",
+      "en": "Good match! You fought well!",
+      "tr": "İyi maçtı! İyi dövüştün!"
+    },
+    {
+      "id": "AhuanaCommentsFromStandsOnMatch1",
+      "topic": "Ahuana Comments From Stands On Match 1",
+      "en": "Yes! You did it!",
+      "tr": "Evet! Başardın!"
+    },
+    {
+      "id": "AhuanaCommentsFromStandsOnMatch2",
+      "topic": "Ahuana Comments From Stands On Match 2",
+      "en": "Yes! You did it!",
+      "tr": "Evet! Başardın!"
+    },
+    {
+      "id": "AhuanaCommentPurchaseItem1",
+      "topic": "Ahuana Comment Purchase Item 1",
+      "en": "Ramako's light will shine on you.",
+      "tr": "Ramako'nun ışığı sana da parlayacak."
+    },
+    {
+      "id": "AhuanaCommentPurchaseItem2",
+      "topic": "Ahuana Comment Purchase Item 2",
+      "en": "Ramako's light will shine on you.",
+      "tr": "Ramako'nun ışığı sana da parlayacak."
+    },
+    {
+      "id": "AhuanaCommentPurchaseItem3",
+      "topic": "Ahuana Comment Purchase Item 3",
+      "en": "Great!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "AhuanaCommentPurchaseItem4",
+      "topic": "Ahuana Comment Purchase Item 4",
+      "en": "Great!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "AhuanaCommentPurchaseFieldItem1",
+      "topic": "Ahuana Comment Purchase Field Item 1",
+      "en": "Use it well!",
+      "tr": "İyi kullan!"
+    },
+    {
+      "id": "AhuanaCommentPurchaseFieldItem2",
+      "topic": "Ahuana Comment Purchase Field Item 2",
+      "en": "Use it well!",
+      "tr": "İyi kullan!"
+    },
+    {
+      "id": "AhuanaCommentPurchaseFieldItem3",
+      "topic": "Ahuana Comment Purchase Field Item 3",
+      "en": "Battle control is key.",
+      "tr": "Savaşta kontrol her şeydir."
+    },
+    {
+      "id": "AhuanaCommentPurchaseFieldItem4",
+      "topic": "Ahuana Comment Purchase Field Item 4",
+      "en": "Battle control is key.",
+      "tr": "Savaşta kontrol her şeydir."
+    },
+    {
+      "id": "AhuanaCommentInspectRecruits1",
+      "topic": "Ahuana Comment Inspect Recruits 1",
+      "en": "The Ramako Tribe is unmatched in skill!",
+      "tr": "Ramako Kabilesi'nin becerisi eşsizdir!"
+    },
+    {
+      "id": "AhuanaCommentInspectRecruits2",
+      "topic": "Ahuana Comment Inspect Recruits 2",
+      "en": "The Ramako Tribe is unmatched in skill!",
+      "tr": "Ramako Kabilesi'nin becerisi eşsizdir!"
+    },
+    {
+      "id": "AhuanaCommentInspectRecruits3",
+      "topic": "Ahuana Comment Inspect Recruits 3",
+      "en": "You won't find any of my warriors lacking.",
+      "tr": "Savaşçılarımdan hiçbirinde eksik bulamazsın."
+    },
+    {
+      "id": "AhuanaCommentInspectRecruits4",
+      "topic": "Ahuana Comment Inspect Recruits 4",
+      "en": "You won't find any of my warriors lacking.",
+      "tr": "Savaşçılarımdan hiçbirinde eksik bulamazsın."
+    },
+    {
+      "id": "AhuanaCommentInspectRecruits5",
+      "topic": "Ahuana Comment Inspect Recruits 5",
+      "en": "What do you think?",
+      "tr": "Ne düşünüyorsun?"
+    },
+    {
+      "id": "AhuanaCommentInspectRecruits6",
+      "topic": "Ahuana Comment Inspect Recruits 6",
+      "en": "What do you think?",
+      "tr": "Ne düşünüyorsun?"
+    },
+    {
+      "id": "AhuanaCommentRecruitRecruit1",
+      "topic": "Ahuana Comment Recruit Recruit 1",
+      "en": "Nice!",
+      "tr": "Güzel!"
+    },
+    {
+      "id": "AhuanaCommentRecruitRecruit2",
+      "topic": "Ahuana Comment Recruit Recruit 2",
+      "en": "Nice!",
+      "tr": "Güzel!"
+    },
+    {
+      "id": "AhuanaCommentRecruitRecruit3",
+      "topic": "Ahuana Comment Recruit Recruit 3",
+      "en": "Good choice, my friend!",
+      "tr": "İyi seçim, dostum!"
+    },
+    {
+      "id": "AhuanaCommentRecruitRecruit4",
+      "topic": "Ahuana Comment Recruit Recruit 4",
+      "en": "Good choice, my friend!",
+      "tr": "İyi seçim, dostum!"
+    },
+    {
+      "id": "AhuanaCommentRecruitRecruit5",
+      "topic": "Ahuana Comment Recruit Recruit 5",
+      "en": "Victory just became that much closer!",
+      "tr": "Zafer bir adım daha yaklaştı!"
+    },
+    {
+      "id": "AhuanaCommentRecruitRecruit6",
+      "topic": "Ahuana Comment Recruit Recruit 6",
+      "en": "Victory just became that much closer!",
+      "tr": "Zafer bir adım daha yaklaştı!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsUtula",
+      "topic": "Ahuana Player Won Vs Utula",
+      "en": "I'm glad you defeated Utula. He is... well, he just doesn't fit in, you know? He needs to understand that this is a positive place, not meant for anger and savagery.",
+      "tr": "Utula'yı yenmene sevindim. O... yani, bir türlü uyum sağlayamıyor. Burasının öfke ve vahşet için değil, olumlu bir yer olduğunu anlaması lazım."
+    },
+    {
+      "id": "AhuanaPlayerLostVsUtula",
+      "topic": "Ahuana Player Lost Vs Utula",
+      "en": "Sorry about your loss, my friend. Utula takes everything a bit too seriously. Don't let him bully you.",
+      "tr": "Kaybettiğine üzüldüm dostum. Utula her şeyi biraz fazla ciddiye alıyor. Seni ezmesine izin verme."
+    },
+    {
+      "id": "AhuanaPlayerWonVsAkoya",
+      "topic": "Ahuana Player Won Vs Akoya",
+      "en": "Great job against Koko! She's no easy opponent!",
+      "tr": "Koko'ya karşı harikaydın! Kolay rakip değildir!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsAkoya",
+      "topic": "Ahuana Player Lost Vs Akoya",
+      "en": "Koko is a fantastic fighter. You'll have to hone your skills to take her down!",
+      "tr": "Koko harika bir savaşçı. Onu yenmek için becerilerini keskinleştirmen gerekecek!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsIkiaho",
+      "topic": "Ahuana Player Won Vs Ikiaho",
+      "en": "Defeating Iky was no mean feat. Keep up the good work!",
+      "tr": "Iky'yi yenmek kolay iş değil. Böyle devam!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsIkiaho",
+      "topic": "Ahuana Player Lost Vs Ikiaho",
+      "en": "Iky's ice abilities are hard to counter. Maybe you'll defeat her next time!",
+      "tr": "Iky'nin buz yeteneklerine karşı koymak zor. Belki bir dahaki sefere onu yenersin!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsKahuturoa",
+      "topic": "Ahuana Player Won Vs Kahuturoa",
+      "en": "I greatly enjoyed your battle against Kahu. You two will have a laugh about it later, I'm sure!",
+      "tr": "Kahu'ya karşı savaşını çok sevdim. İkiniz sonra buna gülersiniz, eminim!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsKahuturoa",
+      "topic": "Ahuana Player Lost Vs Kahuturoa",
+      "en": "Sorry about your loss. Kahu is an incredible fighter. He's the oldest soul here, so he certainly knows his stuff!",
+      "tr": "Kaybettiğine üzüldüm. Kahu inanılmaz bir savaşçı. Buradaki en yaşlı ruh o, işini bilir elbette!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsKaom",
+      "topic": "Ahuana Player Won Vs Kaom",
+      "en": "Kaom of legend, defeated by the newcomer. Now that's a tale!",
+      "tr": "Efsanevi Kaom, yeni gelene yenildi. İşte bu bir hikâye!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsKaom",
+      "topic": "Ahuana Player Lost Vs Kaom",
+      "en": "Take heart, my friend. Kaom is a legendary warrior. You'll have another chance at him!",
+      "tr": "Yüreğini bozma dostum. Kaom efsanevi bir savaşçı. Ona karşı bir şansın daha olacak!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsKiloava",
+      "topic": "Ahuana Player Won Vs Kiloava",
+      "en": "Keely might act angry about his loss, but he's secretly a softy. Don't be intimidated!",
+      "tr": "Keely kaybına kızmış gibi davranabilir ama aslında yumuşak kalpli biridir. Gözünü korkutmasınlar!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsKiloava",
+      "topic": "Ahuana Player Lost Vs Kiloava",
+      "en": "You almost had Keely, I just know it. Try to take him on again when you're ready!",
+      "tr": "Keely'yi neredeyse yenmiştin, eminim. Hazır olunca tekrar dene!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsMaata",
+      "topic": "Ahuana Player Won Vs Maata",
+      "en": "Old man Maata, taken down by the newcomer. That was a fight for the ages!",
+      "tr": "Yaşlı Maata, yeni gelene yenildi. Çağlara geçecek bir dövüştü!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsMaata",
+      "topic": "Ahuana Player Lost Vs Maata",
+      "en": "The old man's wisdom counts for more in battle than most might think. You'll have to outsmart him to truly defeat him!",
+      "tr": "Yaşlının bilgeliği savaşta çoğu kişinin sandığından daha çok işe yarar. Onu gerçekten yenmek için onu kurnazlıkta geçmen gerek!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsRakiata",
+      "topic": "Ahuana Player Won Vs Rakiata",
+      "en": "Rocky's one of the best around. I'm amazed you beat her! Good on you!",
+      "tr": "Rocky buradaki en iyilerden biri. Onu yendiğine şaşırdım! Aferin!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsRakiata",
+      "topic": "Ahuana Player Lost Vs Rakiata",
+      "en": "The key to defeating Rocky is not so simple... you'll have to study her unconventional fighting style. I'm sure you'll figure it out!",
+      "tr": "Rocky'yi yenmenin anahtarı o kadar basit değil... alışılmadık dövüş tarzını incelemen gerekecek. Eminim çözersin!"
+    },
+    {
+      "id": "AhuanaPlayerWonVsTawhanuku",
+      "topic": "Ahuana Player Won Vs Tawhanuku",
+      "en": "I'm surprised Toffee took that fight. She had to know she would lose. Maybe it's for a reason we have yet to understand!",
+      "tr": "Toffee'nin o dövüşü kabul etmesine şaşırdım. Kaybedeceğini biliyor olmalıydı. Belki henüz anlayamadığımız bir sebebi vardır!"
+    },
+    {
+      "id": "AhuanaPlayerLostVsTawhanuku",
+      "topic": "Ahuana Player Lost Vs Tawhanuku",
+      "en": "Losing to Toffee is nothing to feel bad about. When she takes fights, it's mostly because she's already foreseen that she's going to win! Takes quite the effort to subvert fate!",
+      "tr": "Toffee'ye kaybetmek üzülecek bir şey değil. Bir dövüşü kabul ettiğinde çoğunlukla kazanacağını önceden gördüğü içindir! Kaderi bozmak epey çaba ister!"
+    },
+    {
+      "id": "AhuanaPlayerWonAgainstThem",
+      "topic": "Ahuana Player Won Against Them",
+      "en": "I am impressed, my friend! You're becoming a fantastic fighter!",
+      "tr": "Etkilendim dostum! Harika bir savaşçı oluyorsun!"
+    },
+    {
+      "id": "AhuanaPlayerLostAgainstThem",
+      "topic": "Ahuana Player Lost Against Them",
+      "en": "Try again next time, friend! I'm always here!",
+      "tr": "Bir dahaki sefere tekrar dene dostum! Ben hep buradayım!"
+    },
+    {
+      "id": "AhuanaPlayerWonNeutral",
+      "topic": "Ahuana Player Won Neutral",
+      "en": "Great work! That was a fun match to watch!",
+      "tr": "Harika iş! İzlemesi çok eğlenceli bir maçtı!"
+    },
+    {
+      "id": "AhuanaPlayerLostNeutral",
+      "topic": "Ahuana Player Lost Neutral",
+      "en": "You fought well! That's the most any of us can hope for!",
+      "tr": "İyi dövüştün! Hepimizin umabileceği en fazla bu!"
+    },
+    {
+      "id": "AhuanaCommentOnPurchaseItemAkoya",
+      "topic": "Ahuana Comment On Purchase Item Akoya",
+      "en": "If you want something made for war, go to the Tukohama Tribe, that's what I always say!",
+      "tr": "Savaş için bir şey istiyorsan Tukohama Kabilesi'ne git, ben hep öyle derim!"
+    },
+    {
+      "id": "AhuanaCommentOnPurchaseItemKiloava",
+      "topic": "Ahuana Comment On Purchase Item Kiloava",
+      "en": "Valako Tribe equipment is always high quality!",
+      "tr": "Valako Kabilesi'nin ekipmanı hep kalitelidir!"
+    },
+    {
+      "id": "AhuanaCommentOnPurchaseEliteKiloava",
+      "topic": "Ahuana Comment On Purchase Elite Kiloava",
+      "en": "Keely's warriors are top tier!",
+      "tr": "Keely'nin savaşçıları en üst seviyedir!"
+    },
+    {
+      "id": "AhuanaCommentOnPurchaseEliteAkoya",
+      "topic": "Ahuana Comment On Purchase Elite Akoya",
+      "en": "Now that's a warrior!",
+      "tr": "İşte savaşçı dediğin böyle olur!"
+    },
+    {
+      "id": "AhuanaRandomShout1",
+      "topic": "Ahuana Random Shout 1",
+      "en": "I hope you're having a good time, my friend!",
+      "tr": "Umarım iyi vakit geçiriyorsundur dostum!"
+    },
+    {
+      "id": "AhuanaRandomShout2",
+      "topic": "Ahuana Random Shout 2",
+      "en": "I hope you're having a good time, my friend!",
+      "tr": "Umarım iyi vakit geçiriyorsundur dostum!"
+    },
+    {
+      "id": "AhuanaGossipTavukai",
+      "topic": "Ahuana Gossip Tavukai",
+      "en": "The ancient <i>{tavukai} against the use of projectile weapons is not a rule that applies to us. It was a matter of pride for those tribes that lauded brutish men with large axes. The Ramako Tribe prefers to fell warriors like that with well-placed arrows, long before their axes ever come close.",
+      "tr": "Mancınık gibi atış silahlarına karşı eski <i>{tavukai}, bizim için geçerli bir kural değil. Büyük baltalı kaba adamları öven kabileler için bu bir gurur meselesiydi. Ramako Kabilesi öyle savaşçıları, baltaları yaklaşmadan çok önce iyi yerleştirilmiş oklarla devirmeyi tercih eder."
+    },
+    {
+      "id": "AhuanaGossipHyrri",
+      "topic": "Ahuana Gossip Hyrri",
+      "en": "My mother was a great woman, and continues to be my role model, despite her inexplicable absence here. The other chieftains often talk about her wartime acts when she fought alongside Kaom, but by the time I was old enough to know her, she had long been Queen of the still-united tribes. I grew up in a time of turmoil and nightmare in the wake of the Cataclysm that destroyed the Eternals. Because she once helped put the men in power who likely caused it, my mother taught me that war is not the glorious endeavour our Way makes it out to be. All she wanted, by the end, was peace. She was begrudgingly taking an army raised from multiple tribes to deal with a strange threat on the edge of Ngamakanui... when she and her legion vanished without a trace. I did my best in the chaos that followed, but it wasn't enough...",
+      "tr": "Annem büyük bir kadındı ve burada olmaması bir türlü açıklanamasa da hâlâ rol modelim. Diğer şefler sık sık onun Kaom'la omuz omuza savaştığı savaş zamanı işlerinden söz eder; ama ben onu tanıyacak yaşa geldiğimde, o çoktan hâlâ birleşik kabilelerin Kraliçesi'ydi. Eternals'ı yok eden Cataclysm'in ardından gelen kargaşa ve kâbus çağında büyüdüm. Bir zamanlar, muhtemelen bunu yaşatan adamları iktidara getirmeye yardım ettiği için annem bana savaşın, Yolumuz'un gösterdiği gibi görkemli bir uğraş olmadığını öğretti. Sonunda tek istediği barıştı. İsteksizce, birden çok kabileden toplanmış bir orduyu Ngamakanui kıyısındaki garip bir tehdidi savuşturmak için götürüyordu... derken o ve lejyonu iz bırakmadan yok oldu. Ardından gelen kaosta elimden geleni yaptım ama yetmedi..."
+    },
+    {
+      "id": "AhuanaGossipCataclysm",
+      "topic": "Ahuana Gossip Cataclysm",
+      "en": "I was quite young when the world ruptured. The moon turned crimson, fire rained from the sky, warriors went mad with blood fever, and the seas boiled. None of us knew what caused it, but the destruction came from the direction of Sarn, and the mountains near it. The madmen must have gone too far... I had nightmares about that time for over a decade, until I finally travelled to the Isle of the Shrikes and passed my test of adulthood. After that, I felt like I could handle anything.",
+      "tr": "Dünya yarıldığında oldukça gençtim. Ay kıpkırmızı oldu, gökten ateş yağdı, savaşçılar kan hummasıyla çıldırdı, denizler kaynadı. Hiçbirimiz buna neyin yol açtığını bilmiyorduk ama yıkım Sarn yönünden ve ona yakın dağlardan geldi. O delilerin haddi aşmış olması lazım... O dönemden on yıldan fazla kâbuslar gördüm, ta ki sonunda Shrike Adası'na gidip yetişkinlik sınavımı geçene dek. Ondan sonra her şeyin üstesinden gelebileceğimi hissettim."
+    },
+    {
+      "id": "AhuanaGossipBeingQueen",
+      "topic": "Ahuana Gossip Being Queen",
+      "en": "After my mother's disappearance, the tribes began to fracture. I tried to take on the role of Queen, but inheriting such a title felt a bit too much like monarchy and empire, and the other tribes weren't receptive. Not after their experiences battling the Eternals. So, I used what meager power I had to suggest a new form of united government, a council of chieftains. From the trickle of news we get through living Karui that come to us for guidance, I hear that some form of that is still going on. I'm rather proud of that.",
+      "tr": "Annem kaybolunca kabileler dağılmaya başladı. Kraliçe rolünü üstlenmeye çalıştım ama böyle bir unvanı miras almak biraz fazla krallığa ve imparatorluğa benziyordu, diğer kabileler de sıcak bakmadı. Eternals'a karşı savaştıkları yaşantıdan sonra olmazdı. Ben de elimdeki cılız gücü, yeni bir birleşik yönetim biçimi, bir şefler konseyi önermek için kullandım. Yol gösterimi için bize gelen yaşayan Karui'lerden sızan haberlere göre bunun bir biçimi hâlâ sürüyor. Bununla oldukça gurur duyuyorum."
+    },
+    {
+      "id": "AhuanaGossipVictario",
+      "topic": "Ahuana Gossip Victario",
+      "en": "Oh, you've heard of my father? I've never met him. My mother only rolled her eyes whenever I asked about him. She told me of him once, the night before she left on her final campaign. She said he spoke with a poet's grace and made myriad boastful promises, but his heart truly belonged to a dead woman. He remained in Sarn when she took our people home, so he must have died in the Cataclysm. I would very much like to know more about him.",
+      "tr": "Ah, babamı mı duydun? Onunla hiç tanışmadım. Ona dair soru sorduğumda annem sadece gözlerini devirirdi. Son seferine çıkmadan önceki gece bir kez bahsetti. Bir şairin zarafetiyle konuştuğunu, sayısız övünç dolu söz verdiğini ama kalbinin gerçekte ölü bir kadına ait olduğunu söyledi. Annem halkımızı eve götürdüğünde o Sarn'da kalmıştı, demek ki Cataclysm'de ölmüştür. Onu daha çok tanımayı çok isterdim."
+    },
+    {
+      "id": "AhuanaGossipHyrriSoul",
+      "topic": "Ahuana Gossip Hyrri Soul",
+      "en": "You found my mother's soul? I knew she was still out there somewhere! Though I do not believe she needs our aid. If you knew my mother like I did, you would know that nothing could keep her trapped against her will, especially not with an army at her back. If she is still fighting there, then she must believe that the battle is necessary. We have no idea what the stakes are, so we should leave her to it. If she required our aid, she would have requested it long ago.",
+      "tr": "Annemin ruhunu mu buldun? Hâlâ bir yerlerde olduğunu biliyordum! Yine de yardımımıza ihtiyacı olduğunu sanmıyorum. Annemi benim kadar tanısan, hiçbir şeyin onu iradesi dışında tutamayacağını bilirdin, hele arkasında bir ordu varken. Eğer orada hâlâ savaşıyorsa, bunun gerekli olduğuna inandığı içindir. Neyin tehlikede olduğunu bilmiyoruz, onu kendi haline bırakmalıyız. Yardımımıza ihtiyacı olsaydı çoktan istemişti."
+    },
+    {
+      "id": "AhuanaGossipDeath",
+      "topic": "Ahuana Gossip Death",
+      "en": "I died in childbirth, which is considered a warrior's death. I died knowing my daughter would live on. Then, because I was here, I was able to see her grow and thrive. She visited me for advice often, and I treasure those memories. Now, she fights as one of my own in these Halls. Among others, <i>{her} daughter, and her daughter's daughter, also joined us. We now have dozens of descendants coming to us for wisdom. Life and death are strange partners. I have been here for far longer than I was alive, and my extended family only knows me as an ancestral spirit.",
+      "tr": "Doğum sırasında öldüm; bu da savaşçı ölümü sayılır. Kızımın yaşayacağını bilerek öldüm. Sonra burada olduğum için onun büyüdüğünü, geliştiğini görebildim. Sık sık öğüt almaya gelirdi, o anıları değerli tutuyorum. Şimdi bu Halls'ta benim soyumdan biri olarak dövüşüyor. Diğerleri arasında <i>{onun} kızı ve kızının kızı da aramıza katıldı. Artık bilgelik almaya gelen düzinelerce torunumuz var. Yaşam ve ölüm tuhaf ortaklar. Burada yaşadığımdan çok daha uzun süredir bulunuyorum ve geniş ailem beni yalnızca bir ata ruhu olarak tanıyor."
+    },
+    {
+      "id": "AhuanaGossipTheEndOfTime",
+      "topic": "Ahuana Gossip The End Of Time",
+      "en": "The other tribes tell all sorts of stories about the end of time. Those are just fables. You see, the Sun sets somewhere inside the world each night, but it also changes course from season to season. Eventually, it will stray too near, and Wraeclast will be burned away by its heat. However, the Sun brings life as well, so once it returns to the sky, as it always does, there will be a burst of verdancy unlike we have never ever seen. If you think about it, it's the only end that makes sense.",
+      "tr": "Diğer kabileler zamanın sonuyla ilgili her türlü hikâye anlatır. Hepsi masaldır. Bak, Güneş her gece dünyanın içinde bir yerde batar ama mevsimden mevsime rotası da değişir. Eninde sonunda fazla yaklaşacak ve Wraeclast onun sıcağıyla yanıp gidecek. Ancak Güneş yaşam da getirir; her zamanki gibi gökyüzüne döndüğünde daha önce hiç görmediğimiz bir yeşillik patlaması olacak. Düşünürsen mantıklı gelen tek son bu."
+    },
+    {
+      "id": "AhuanaGossipRamako",
+      "topic": "Ahuana Gossip Ramako",
+      "en": "Ramako is both the Father of Light, and Father of the Sun. These are not the same duty. In the early days, he was just the Father of Light, and he brought beauty and warmth everywhere he went. The Mother of the Sun, Sione, lived alone in a jade palace in the sky. At that time, the Sun was no brighter than any other star, and it was verdant green. Sione, however, was the most ambitious of the gods. She traded away all of her tribe's possessions to foreign cultures in exchange for gold, and she plated her entire palace with that useless but shiny material. Her tribe was on the verge of starvation, but she asked them to trust her. They put on a festival with what little they had left, and to this, Ramako was invited.\r\n\r\nIn awe of the supposed wealth of Sione, Ramako accepted her invitation to go through the traditions together. Once he entered her golden palace, his light reflected countless times, blazing warmth and life all over the world. Sione's palace cyclically rose above the world, then back into it, and while it was in the sky, that time became known as Day. To her credit, this shining beacon drew food, wealth, and respect to her tribe. Her gambit paid off. Ramako became the Father of the Sun ever after.",
+      "tr": "Ramako hem Işığın Babası hem Güneşin Babası'dır. Bunlar aynı görev değil. İlk günlerde yalnızca Işığın Babası'ydı ve gittiği her yere güzellik ve sıcaklık getirirdi. Güneşin Anası Sione, gökyüzünde yeşim bir sarayda yalnız yaşardı. O zamanlar Güneş diğer yıldızlardan parlak değildi ve zümrüt yeşiliydi. Ama Sione tanrıların en hırslısıydı. Kabilesinin bütün varlığını yabancı kültürlere altın karşılığı sattı ve sarayının tamamını bu işe yaramaz ama parlak madenle kapladı. Kabilesi açlığın eşiğindeydi ama ona güvenmelerini istedi. Ellerinde kalan azla bir şenlik düzenlediler ve Ramako buna davet edildi.\r\n\r\nSione'nin sözde zenginliğine hayran kalan Ramako, davetini kabul edip gelenekleri birlikte yaşamaya gitti. Altın sarayına girdiğinde ışığı sayısız kez yansıdı ve dünyanın her yerine sıcaklık ve yaşam saçtı. Sione'nin sarayı dünyanın üzerinde yükseldi, sonra yine içine indi; gökte olduğu zamana Gün denir oldu. Bu parlayan fener kabilesine yiyecek, servet ve saygı getirdi, bunu kabul etmek lazım. Kumarı tuttu. Ramako ondan sonra Güneşin Babası oldu."
+    },
+    {
+      "id": "AhuanaGossipRongokurai",
+      "topic": "Ahuana Gossip Rongokurai",
+      "en": "Ah, Ramako's brother! During the traditions, when Ramako first joined with Sione, Rongokurai came to the feasts at her palace. This confused the people and the animals, as the sky became dark at strange times when Rongokurai's darkness dimmed the reflecting light of her golden walls. This greatly irritated Sione, but there was nothing she could do. He was family! Her own sister often caused such disruptions already when that silver palace neared hers, and now Ramako's brother would interfere as well. She resolved to hold family gatherings as little as possible. That is why eclipses only happen every few years. The two sisters put aside their eternal war for a brief time to satisfy their traditional familial obligations. Even the gods must follow the Way.",
+      "tr": "Ah, Ramako'nun kardeşi! Geleneklerin yaşandığı sırada, Ramako ilk kez Sione'ye katıldığında, Rongokurai da onun sarayındaki şölenlere geldi. Bu, insanları ve hayvanları şaşırttı, çünkü Rongokurai'nin karanlığı altın duvarlarının yansıyan ışığını kısınca gökyüzü garip zamanlarda kararıyordu. Bu Sione'yi çok kızdırdı ama yapabileceği bir şey yoktu. Kardeşiydi sonuçta! Kendi kız kardeşi, gümüş sarayı onunkine yaklaştığında zaten böyle aksamalara yol açıyordu, şimdi Ramako'nun kardeşi de karışacaktı. Aile toplantılarını olabildiğince az yapmaya karar verdi. Tutulmaların birkaç yılda bir olmasının sebebi budur. İki kız kardeş, geleneksel aile yükümlülüklerini yerine getirmek için ebedi savaşlarına kısa bir ara verir. Tanrılar bile Yol'u izlemek zorunda."
+    },
+    {
+      "id": "AhuanaGossipLaniHua",
+      "topic": "Ahuana Gossip Lani Hua",
+      "en": "Ah... yes... Ramako was  impersonated by someone who visited Lani Hua, the Mother of the Moon, in his guise. My ancestors suspected the truth of this immediately. Arohongui had a very strange inheritance, with abilities prone to darkness and illusions, quite unlike Ramako's golden strength and honesty. There is a tale, very rarely told, of a deceiver being caught and locked away for this crime. Supposedly, it was the ancient elders of my tribe that enacted this justice. We consider the matter settled, but Sione and Lani Hua continue to battle for eternity in distant realms... they do not listen to us. They do not listen to anyone. All they care about is vengeance. It might be controversial in Western Ngamakanui, but I say that the gods who forget their people are not owed our loyalty.",
+      "tr": "Ah... evet... Ramako'nun kılığına girip Ay Anası Lani Hua'yı ziyaret eden biri onu taklit etmişti. Atalarım bunun gerçeğini hemen sezdi. Arohongui'nin çok tuhaf bir mirası vardı; karanlığa ve yanılsamalara yatkın yetenekleri, Ramako'nun altın gücüne ve dürüstlüğüne hiç benzemiyordu. Bu suçtan dolayı bir sahtekârın yakalanıp hapsedildiğine dair, çok nadir anlatılan bir hikâye var. Güya bu adaleti kabilemin kadim büyükleri uygulamış. Biz konuyu kapanmış sayıyoruz ama Sione ile Lani Hua uzak diyarlarda sonsuza dek savaşmaya devam ediyor... bizi dinlemiyorlar. Kimseyi dinlemiyorlar. Tek umursadıkları intikam. Batı Ngamakanui'de tartışmalı olabilir ama ben diyorum ki, halkını unutan tanrılara sadakat borcumuz yok."
+    },
+    {
+      "id": "AhuanaConversationWithAkoyaOne",
+      "topic": "Ahuana Conversation With Akoya One",
+      "en": "How are you doing today, Koko?",
+      "tr": "Bugün nasılsın, Koko?"
+    },
+    {
+      "id": "AhuanaConversationWithAkoyaTwo",
+      "topic": "Ahuana Conversation With Akoya Two",
+      "en": "So, good then?",
+      "tr": "Yani iyi, değil mi?"
+    },
+    {
+      "id": "AhuanaConversationWithKiloavaOne",
+      "topic": "Ahuana Conversation With Kiloava One",
+      "en": "Perfection is a goal, not a destination!",
+      "tr": "Mükemmellik bir hedeftir, varış noktası değil!"
+    },
+    {
+      "id": "AhuanaConversationWithKiloavaTwo",
+      "topic": "Ahuana Conversation With Kiloava Two",
+      "en": "Of course you are, Keely!",
+      "tr": "Elbette öylesin, Keely!"
+    }
+  ]
+}

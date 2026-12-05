@@ -1,0 +1,738 @@
+{
+  "npc": "Tawhanuku",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "TawhanukuDeathFromOnHighRandom",
+      "topic": "Tawhanuku Death From On High Random",
+      "en": "Death from on high!",
+      "tr": "Yukarıdan ölüm!"
+    },
+    {
+      "id": "TawhanukuDeathFromOnHigh2",
+      "topic": "Tawhanuku Death From On High 2",
+      "en": "Death from on high!",
+      "tr": "Yukarıdan ölüm!"
+    },
+    {
+      "id": "TawhanukuDeathFromOnHigh3",
+      "topic": "Tawhanuku Death From On High 3",
+      "en": "Death from on high!",
+      "tr": "Yukarıdan ölüm!"
+    },
+    {
+      "id": "TawhanukuChoirOfSoulsRandom",
+      "topic": "Tawhanuku Choir Of Souls Random",
+      "en": "Choir of souls!",
+      "tr": "Ruhlar korosu!"
+    },
+    {
+      "id": "TawhanukuChoirOfSouls2",
+      "topic": "Tawhanuku Choir Of Souls 2",
+      "en": "Choir of souls!",
+      "tr": "Ruhlar korosu!"
+    },
+    {
+      "id": "TawhanukuChoirOfSouls3",
+      "topic": "Tawhanuku Choir Of Souls 3",
+      "en": "Choir of souls!",
+      "tr": "Ruhlar korosu!"
+    },
+    {
+      "id": "TawhanukuChoirOfSouls4",
+      "topic": "Tawhanuku Choir Of Souls 4",
+      "en": "Choir of souls!",
+      "tr": "Ruhlar korosu!"
+    },
+    {
+      "id": "TawhanukuLikesPlayerIsChampion",
+      "topic": "Tawhanuku Likes Player Is Champion",
+      "en": "A strong chieftain must answer a challenge with blood.",
+      "tr": "Güçlü bir şef meydan okumaya kanla karşılık vermeli."
+    },
+    {
+      "id": "TawhanukuNeutralPlayerIsChampion",
+      "topic": "Tawhanuku Neutral Player Is Champion",
+      "en": "A wave may rise or fall, but there is always another.",
+      "tr": "Bir dalga yükselebilir ya da alçalabilir ama hep bir tane daha vardır."
+    },
+    {
+      "id": "TawhanukuDislikesPlayerIsChampion",
+      "topic": "Tawhanuku Dislikes Player Is Champion",
+      "en": "The Sun never dawns twice!",
+      "tr": "Güneş iki kez doğmaz!"
+    },
+    {
+      "id": "TawhanukuLikesPlayerLostLast",
+      "topic": "Tawhanuku Likes Player Lost Last",
+      "en": "A mountain is only imposing until it is climbed.",
+      "tr": "Dağ tırmanılana dek heybetlidir."
+    },
+    {
+      "id": "TawhanukuNeutralPlayerLostLast",
+      "topic": "Tawhanuku Neutral Player Lost Last",
+      "en": "Pain is simply the knowledge that you are alive.",
+      "tr": "Acı, yaşadığını bilmektir yalnızca."
+    },
+    {
+      "id": "TawhanukuDislikesPlayerLostLast",
+      "topic": "Tawhanuku Dislikes Player Lost Last",
+      "en": "The weak envy the strong.",
+      "tr": "Zayıflar güçlüleri kıskanır."
+    },
+    {
+      "id": "TawhanukuLikesPlayerNoRecord",
+      "topic": "Tawhanuku Likes Player No Record",
+      "en": "Mysteries intrigue the mind...",
+      "tr": "Gizemler zihni meraklandırır..."
+    },
+    {
+      "id": "TawhanukuNeutralPlayerNoRecord",
+      "topic": "Tawhanuku Neutral Player No Record",
+      "en": "Fate has no favourites.",
+      "tr": "Kaderin gözdesi yoktur."
+    },
+    {
+      "id": "TawhanukuDislikesPlayerNoRecord",
+      "topic": "Tawhanuku Dislikes Player No Record",
+      "en": "The eyes of the watcher close when they see nothing of interest.",
+      "tr": "Gözcünün gözleri ilginç bir şey görmeyince kapanır."
+    },
+    {
+      "id": "TawhanukuCommentsOnAkoya",
+      "topic": "Tawhanuku Comments On Akoya",
+      "en": "Jade idols may dot the battlefield, but only one moves with fierce intent.",
+      "tr": "Savaş alanını yeşim putlar noktalayabilir ama yalnızca biri şiddetli bir niyetle hareket eder."
+    },
+    {
+      "id": "TawhanukuCommentsOnIkiaho",
+      "topic": "Tawhanuku Comments On Ikiaho",
+      "en": "The Moon may be cold, but it is not lonely.",
+      "tr": "Ay soğuk olabilir ama yalnız değildir."
+    },
+    {
+      "id": "TawhanukuCommentsOnKahuturoa",
+      "topic": "Tawhanuku Comments On Kahuturoa",
+      "en": "The boulder moves only when it must.",
+      "tr": "Kaya ancak gerekince kımıldar."
+    },
+    {
+      "id": "TawhanukuCommentsOnKaom",
+      "topic": "Tawhanuku Comments On Kaom",
+      "en": "The volcano's rage is mighty indeed!",
+      "tr": "Yanardağın öfkesi gerçekten güçlü!"
+    },
+    {
+      "id": "TawhanukuCommentsOnKiloava",
+      "topic": "Tawhanuku Comments On Kiloava",
+      "en": "A storm roils on the horizon.",
+      "tr": "Ufukta bir fırtına çalkalanıyor."
+    },
+    {
+      "id": "TawhanukuCommentsOnMaata",
+      "topic": "Tawhanuku Comments On Maata",
+      "en": "The strength of a tree can be measured by an axe!",
+      "tr": "Bir ağacın gücü baltayla ölçülür!"
+    },
+    {
+      "id": "TawhanukuCommentsOnRakiata",
+      "topic": "Tawhanuku Comments On Rakiata",
+      "en": "A warrior is as a warrior does.",
+      "tr": "Savaşçı, savaşçının yaptığını yapar."
+    },
+    {
+      "id": "TawhanukuCommentsOnUtula",
+      "topic": "Tawhanuku Comments On Utula",
+      "en": "Those that hunger for victory will find only a famine.",
+      "tr": "Zafere aç olanlar yalnızca kıtlık bulur."
+    },
+    {
+      "id": "TawhanukuCommentsOnAhuana",
+      "topic": "Tawhanuku Comments On Ahuana",
+      "en": "The Sun brings winter for love of the Moon.",
+      "tr": "Güneş, Ay'a duyduğu aşk için kışı getirir."
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerWonLast",
+      "topic": "Tawhanuku Fight Begins Player Won Last",
+      "en": "Vengeance is the fire of the soul!",
+      "tr": "İntikam ruhun ateşidir!"
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerLostLast",
+      "topic": "Tawhanuku Fight Begins Player Lost Last",
+      "en": "Misfortune always comes in threes.",
+      "tr": "Talihsizlik hep üçlü gelir."
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerMoreSoldiers",
+      "topic": "Tawhanuku Fight Begins Player More Soldiers",
+      "en": "The shore holds countless grains of sand.",
+      "tr": "Kıyıda sayısız kum tanesi vardır."
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerLessSoldiers",
+      "topic": "Tawhanuku Fight Begins Player Less Soldiers",
+      "en": "The desert cactus must be hardy to survive.",
+      "tr": "Çöl kaktüsü yaşamak için dayanıklı olmalıdır."
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerMoreItems",
+      "topic": "Tawhanuku Fight Begins Player More Items",
+      "en": "The turtle's shell is strong, but heavy.",
+      "tr": "Kaplumbağanın kabuğu güçlü ama ağırdır."
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerLessItems",
+      "topic": "Tawhanuku Fight Begins Player Less Items",
+      "en": "A turtle without its shell is not long for the sea.",
+      "tr": "Kabuğu olmayan kaplumbağa denizde uzun yaşamaz."
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerMoreFieldItems",
+      "topic": "Tawhanuku Fight Begins Player More Field Items",
+      "en": "The wise plant a forest. The bold fight among the trunks.",
+      "tr": "Bilge orman diker. Cesur gövdelerin arasında dövüşür."
+    },
+    {
+      "id": "TawhanukuFightBeginsPlayerLessFieldItems",
+      "topic": "Tawhanuku Fight Begins Player Less Field Items",
+      "en": "A field without walls soon becomes a desert.",
+      "tr": "Duvarsız bir tarla yakında çöle döner."
+    },
+    {
+      "id": "TawhanukuWarcry1",
+      "topic": "Tawhanuku Warcry 1",
+      "en": "Under Hinekora's eye, we fight!",
+      "tr": "Hinekora'nın gözü önünde dövüşüyoruz!"
+    },
+    {
+      "id": "TawhanukuWarcry2",
+      "topic": "Tawhanuku Warcry 2",
+      "en": "Under Hinekora's eye, we fight!",
+      "tr": "Hinekora'nın gözü önünde dövüşüyoruz!"
+    },
+    {
+      "id": "TawhanukuWarcry3",
+      "topic": "Tawhanuku Warcry 3",
+      "en": "Forward unto fate!",
+      "tr": "Kadere doğru ileri!"
+    },
+    {
+      "id": "TawhanukuWarcry4",
+      "topic": "Tawhanuku Warcry 4",
+      "en": "Forward unto fate!",
+      "tr": "Kadere doğru ileri!"
+    },
+    {
+      "id": "TawhanukuWarcry5",
+      "topic": "Tawhanuku Warcry 5",
+      "en": "Warriors, bring death!",
+      "tr": "Savaşçılar, ölüm getirin!"
+    },
+    {
+      "id": "TawhanukuWarcry6",
+      "topic": "Tawhanuku Warcry 6",
+      "en": "Warriors, bring death!",
+      "tr": "Savaşçılar, ölüm getirin!"
+    },
+    {
+      "id": "TawhanukuTeamTotemDestroyed1",
+      "topic": "Tawhanuku Team Totem Destroyed 1",
+      "en": "Some must die so that the tribe lives on.",
+      "tr": "Kabile yaşasın diye bazıları ölmeli."
+    },
+    {
+      "id": "TawhanukuTeamTotemDestroyed2",
+      "topic": "Tawhanuku Team Totem Destroyed 2",
+      "en": "Some must die so that the tribe lives on.",
+      "tr": "Kabile yaşasın diye bazıları ölmeli."
+    },
+    {
+      "id": "TawhanukuTeamTotemDestroyed3",
+      "topic": "Tawhanuku Team Totem Destroyed 3",
+      "en": "A tree may fall, but the forest remains!",
+      "tr": "Bir ağaç düşebilir ama orman kalır!"
+    },
+    {
+      "id": "TawhanukuTeamTotemDestroyed4",
+      "topic": "Tawhanuku Team Totem Destroyed 4",
+      "en": "A tree may fall, but the forest remains!",
+      "tr": "Bir ağaç düşebilir ama orman kalır!"
+    },
+    {
+      "id": "TawhanukuTeamTotemDestroyed5",
+      "topic": "Tawhanuku Team Totem Destroyed 5",
+      "en": "All must stand if any are to survive!",
+      "tr": "Herhangi biri hayatta kalacaksa hepsi ayakta durmalı!"
+    },
+    {
+      "id": "TawhanukuTeamTotemDestroyed6",
+      "topic": "Tawhanuku Team Totem Destroyed 6",
+      "en": "All must stand if any are to survive!",
+      "tr": "Herhangi biri hayatta kalacaksa hepsi ayakta durmalı!"
+    },
+    {
+      "id": "TawhanukuTotemDestroyed1",
+      "topic": "Tawhanuku Totem Destroyed 1",
+      "en": "A tribe lives on beyond the loss of its chieftain.",
+      "tr": "Bir kabile, şefini kaybettikten sonra da yaşar."
+    },
+    {
+      "id": "TawhanukuTotemDestroyed2",
+      "topic": "Tawhanuku Totem Destroyed 2",
+      "en": "A tribe lives on beyond the loss of its chieftain.",
+      "tr": "Bir kabile, şefini kaybettikten sonra da yaşar."
+    },
+    {
+      "id": "TawhanukuTotemDestroyed3",
+      "topic": "Tawhanuku Totem Destroyed 3",
+      "en": "The heartbeat stills, but the body remains.",
+      "tr": "Kalp atışı durur ama beden kalır."
+    },
+    {
+      "id": "TawhanukuTotemDestroyed4",
+      "topic": "Tawhanuku Totem Destroyed 4",
+      "en": "The heartbeat stills, but the body remains.",
+      "tr": "Kalp atışı durur ama beden kalır."
+    },
+    {
+      "id": "TawhanukuTotemDestroyed5",
+      "topic": "Tawhanuku Totem Destroyed 5",
+      "en": "It is possible to make no mistakes, but still lose.",
+      "tr": "Hiç hata yapmayıp yine de kaybetmek mümkündür."
+    },
+    {
+      "id": "TawhanukuTotemDestroyed6",
+      "topic": "Tawhanuku Totem Destroyed 6",
+      "en": "It is possible to make no mistakes, but still lose.",
+      "tr": "Hiç hata yapmayıp yine de kaybetmek mümkündür."
+    },
+    {
+      "id": "TawhanukuYourTeamTotemDestroyed1",
+      "topic": "Tawhanuku Your Team Totem Destroyed 1",
+      "en": "Time marches ever closer to the end.",
+      "tr": "Zaman sona doğru durmaksızın yürüyor."
+    },
+    {
+      "id": "TawhanukuYourTeamTotemDestroyed2",
+      "topic": "Tawhanuku Your Team Totem Destroyed 2",
+      "en": "Time marches ever closer to the end.",
+      "tr": "Zaman sona doğru durmaksızın yürüyor."
+    },
+    {
+      "id": "TawhanukuYourTeamTotemDestroyed3",
+      "topic": "Tawhanuku Your Team Totem Destroyed 3",
+      "en": "Grains of sand fall through the hourglass.",
+      "tr": "Kum taneleri kum saatinden akıyor."
+    },
+    {
+      "id": "TawhanukuYourTeamTotemDestroyed4",
+      "topic": "Tawhanuku Your Team Totem Destroyed 4",
+      "en": "Grains of sand fall through the hourglass.",
+      "tr": "Kum taneleri kum saatinden akıyor."
+    },
+    {
+      "id": "TawhanukuYourTeamTotemDestroyed5",
+      "topic": "Tawhanuku Your Team Totem Destroyed 5",
+      "en": "The mountain cannot hold back the dawn forever!",
+      "tr": "Dağ şafağı sonsuza dek tutamaz!"
+    },
+    {
+      "id": "TawhanukuYourTeamTotemDestroyed6",
+      "topic": "Tawhanuku Your Team Totem Destroyed 6",
+      "en": "The mountain cannot hold back the dawn forever!",
+      "tr": "Dağ şafağı sonsuza dek tutamaz!"
+    },
+    {
+      "id": "TawhanukuYourTotemDestroyed1",
+      "topic": "Tawhanuku Your Totem Destroyed 1",
+      "en": "The vultures circle, eager for a meal.",
+      "tr": "Akbabalar dönüp duruyor, yemek için sabırsız."
+    },
+    {
+      "id": "TawhanukuYourTotemDestroyed2",
+      "topic": "Tawhanuku Your Totem Destroyed 2",
+      "en": "The vultures circle, eager for a meal.",
+      "tr": "Akbabalar dönüp duruyor, yemek için sabırsız."
+    },
+    {
+      "id": "TawhanukuYourTotemDestroyed3",
+      "topic": "Tawhanuku Your Totem Destroyed 3",
+      "en": "A chieftain is only as capable as his warriors.",
+      "tr": "Bir şef, savaşçıları kadar yeteneklidir."
+    },
+    {
+      "id": "TawhanukuYourTotemDestroyed4",
+      "topic": "Tawhanuku Your Totem Destroyed 4",
+      "en": "A chieftain is only as capable as his warriors.",
+      "tr": "Bir şef, savaşçıları kadar yeteneklidir."
+    },
+    {
+      "id": "TawhanukuYourTotemDestroyed5",
+      "topic": "Tawhanuku Your Totem Destroyed 5",
+      "en": "Death begins in the heart.",
+      "tr": "Ölüm kalpte başlar."
+    },
+    {
+      "id": "TawhanukuYourTotemDestroyed6",
+      "topic": "Tawhanuku Your Totem Destroyed 6",
+      "en": "Death begins in the heart.",
+      "tr": "Ölüm kalpte başlar."
+    },
+    {
+      "id": "TawhanukuCommentDefeatedYou1",
+      "topic": "Tawhanuku Comment Defeated You 1",
+      "en": "Fate speaks. We have no choice but to listen.",
+      "tr": "Kader konuşuyor. Dinlemekten başka çaremiz yok."
+    },
+    {
+      "id": "TawhanukuCommentDefeatedYou2",
+      "topic": "Tawhanuku Comment Defeated You 2",
+      "en": "Fate speaks. We have no choice but to listen.",
+      "tr": "Kader konuşuyor. Dinlemekten başka çaremiz yok."
+    },
+    {
+      "id": "TawhanukuCommentDefeatedYou3",
+      "topic": "Tawhanuku Comment Defeated You 3",
+      "en": "Mortality goes hand in hand with Death.",
+      "tr": "Ölümlülük, Ölüm'le el ele gider."
+    },
+    {
+      "id": "TawhanukuCommentDefeatedYou4",
+      "topic": "Tawhanuku Comment Defeated You 4",
+      "en": "Mortality goes hand in hand with Death.",
+      "tr": "Ölümlülük, Ölüm'le el ele gider."
+    },
+    {
+      "id": "TawhanukuCommentWhenDefeated",
+      "topic": "Tawhanuku Comment When Defeated",
+      "en": "It is not possible to surprise those who keep their eyes truly open.",
+      "tr": "Gözlerini gerçekten açık tutanları şaşırtmak mümkün değildir."
+    },
+    {
+      "id": "TawhanukuCommentsFromStandsOnMatch1",
+      "topic": "Tawhanuku Comments From Stands On Match 1",
+      "en": "A wise chieftain hopes for the future, but plans for the past.",
+      "tr": "Bilge bir şef gelecek için umut eder ama geçmiş için plan yapar."
+    },
+    {
+      "id": "TawhanukuCommentsFromStandsOnMatch2",
+      "topic": "Tawhanuku Comments From Stands On Match 2",
+      "en": "A wise chieftain hopes for the future, but plans for the past.",
+      "tr": "Bilge bir şef gelecek için umut eder ama geçmiş için plan yapar."
+    },
+    {
+      "id": "TawhanukuCommentsFromStandsOnMatch3",
+      "topic": "Tawhanuku Comments From Stands On Match 3",
+      "en": "Fate follows the course of an unseen river.",
+      "tr": "Kader, görünmeyen bir nehrin akışını izler."
+    },
+    {
+      "id": "TawhanukuCommentsFromStandsOnMatch4",
+      "topic": "Tawhanuku Comments From Stands On Match 4",
+      "en": "Fate follows the course of an unseen river.",
+      "tr": "Kader, görünmeyen bir nehrin akışını izler."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseItem1",
+      "topic": "Tawhanuku Comment Purchase Item 1",
+      "en": "A sword is only as sharp as the warrior behind it.",
+      "tr": "Bir kılıç, arkasındaki savaşçı kadar keskindir."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseItem2",
+      "topic": "Tawhanuku Comment Purchase Item 2",
+      "en": "A sword is only as sharp as the warrior behind it.",
+      "tr": "Bir kılıç, arkasındaki savaşçı kadar keskindir."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseItem3",
+      "topic": "Tawhanuku Comment Purchase Item 3",
+      "en": "To plow a field, you need a tool...",
+      "tr": "Bir tarlayı sürmek için bir alet gerek..."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseItem4",
+      "topic": "Tawhanuku Comment Purchase Item 4",
+      "en": "To plow a field, you need a tool...",
+      "tr": "Bir tarlayı sürmek için bir alet gerek..."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseFieldItem1",
+      "topic": "Tawhanuku Comment Purchase Field Item 1",
+      "en": "The fruits of victory stem from carefully cultivated grounds.",
+      "tr": "Zaferin meyveleri özenle işlenmiş topraktan çıkar."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseFieldItem2",
+      "topic": "Tawhanuku Comment Purchase Field Item 2",
+      "en": "The fruits of victory stem from carefully cultivated grounds.",
+      "tr": "Zaferin meyveleri özenle işlenmiş topraktan çıkar."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseFieldItem3",
+      "topic": "Tawhanuku Comment Purchase Field Item 3",
+      "en": "The future changes with each choice.",
+      "tr": "Gelecek her seçimle değişir."
+    },
+    {
+      "id": "TawhanukuCommentPurchaseFieldItem4",
+      "topic": "Tawhanuku Comment Purchase Field Item 4",
+      "en": "The future changes with each choice.",
+      "tr": "Gelecek her seçimle değişir."
+    },
+    {
+      "id": "TawhanukuCommentInspectRecruits1",
+      "topic": "Tawhanuku Comment Inspect Recruits 1",
+      "en": "Strength and courage earn glorious fates.",
+      "tr": "Güç ve cesaret görkemli kaderler kazandırır."
+    },
+    {
+      "id": "TawhanukuCommentInspectRecruits2",
+      "topic": "Tawhanuku Comment Inspect Recruits 2",
+      "en": "Strength and courage earn glorious fates.",
+      "tr": "Güç ve cesaret görkemli kaderler kazandırır."
+    },
+    {
+      "id": "TawhanukuCommentInspectRecruits3",
+      "topic": "Tawhanuku Comment Inspect Recruits 3",
+      "en": "The best weapon is a fellow warrior.",
+      "tr": "En iyi silah bir savaşçı yoldaştır."
+    },
+    {
+      "id": "TawhanukuCommentInspectRecruits4",
+      "topic": "Tawhanuku Comment Inspect Recruits 4",
+      "en": "The best weapon is a fellow warrior.",
+      "tr": "En iyi silah bir savaşçı yoldaştır."
+    },
+    {
+      "id": "TawhanukuCommentRecruitRecruit1",
+      "topic": "Tawhanuku Comment Recruit Recruit 1",
+      "en": "Wisdom begins with a choice.",
+      "tr": "Bilgelik bir seçimle başlar."
+    },
+    {
+      "id": "TawhanukuCommentRecruitRecruit2",
+      "topic": "Tawhanuku Comment Recruit Recruit 2",
+      "en": "Wisdom begins with a choice.",
+      "tr": "Bilgelik bir seçimle başlar."
+    },
+    {
+      "id": "TawhanukuCommentRecruitRecruit3",
+      "topic": "Tawhanuku Comment Recruit Recruit 3",
+      "en": "Death walks hand in hand with Life.",
+      "tr": "Ölüm, Yaşam'la el ele yürür."
+    },
+    {
+      "id": "TawhanukuCommentRecruitRecruit4",
+      "topic": "Tawhanuku Comment Recruit Recruit 4",
+      "en": "Death walks hand in hand with Life.",
+      "tr": "Ölüm, Yaşam'la el ele yürür."
+    },
+    {
+      "id": "TawhanukuPlayerWonVsIkiaho",
+      "topic": "Tawhanuku Player Won Vs Ikiaho",
+      "en": "The lonely Moon sets on a dark horizon.",
+      "tr": "Yalnız Ay karanlık bir ufukta batıyor."
+    },
+    {
+      "id": "TawhanukuPlayerLostVsIkiaho",
+      "topic": "Tawhanuku Player Lost Vs Ikiaho",
+      "en": "Try as they might, mortals may never touch the Moon.",
+      "tr": "Fanilerin ne denli çabalasa da Ay'a dokunması mümkün değil."
+    },
+    {
+      "id": "TawhanukuPlayerWonVsKaom",
+      "topic": "Tawhanuku Player Won Vs Kaom",
+      "en": "There are types of fire other than anger.",
+      "tr": "Öfke dışında da ateş türleri vardır."
+    },
+    {
+      "id": "TawhanukuPlayerLostVsKaom",
+      "topic": "Tawhanuku Player Lost Vs Kaom",
+      "en": "There is no crown big enough to adorn the head of a would-be king.",
+      "tr": "Kral olmak isteyenin başını süsleyecek kadar büyük taç yoktur."
+    },
+    {
+      "id": "TawhanukuPlayerWonVsKiloava",
+      "topic": "Tawhanuku Player Won Vs Kiloava",
+      "en": "The more the storm rages, the quicker it passes.",
+      "tr": "Fırtına ne kadar şiddetli eserse o kadar çabuk geçer."
+    },
+    {
+      "id": "TawhanukuPlayerLostVsKiloava",
+      "topic": "Tawhanuku Player Lost Vs Kiloava",
+      "en": "A tempest can only be mastered by a veteran sailor.",
+      "tr": "Bir kasırgaya ancak kıdemli bir denizci hâkim olabilir."
+    },
+    {
+      "id": "TawhanukuPlayerWonVsUtula",
+      "topic": "Tawhanuku Player Won Vs Utula",
+      "en": "A spark in the underbrush must be stomped out, lest flame find purchase.",
+      "tr": "Çalılıktaki kıvılcım ezilmeli, yoksa alev tutunur."
+    },
+    {
+      "id": "TawhanukuPlayerLostVsUtula",
+      "topic": "Tawhanuku Player Lost Vs Utula",
+      "en": "A fire grows when fed.",
+      "tr": "Ateş beslendikçe büyür."
+    },
+    {
+      "id": "TawhanukuPlayerWonVsAhuana",
+      "topic": "Tawhanuku Player Won Vs Ahuana",
+      "en": "Clouds may obscure the Sun, but they do not dim it.",
+      "tr": "Bulutlar Güneş'i örtebilir ama söndüremez."
+    },
+    {
+      "id": "TawhanukuPlayerLostVsAhuana",
+      "topic": "Tawhanuku Player Lost Vs Ahuana",
+      "en": "Weak or strong, the Sun shines upon all with equal warmth.",
+      "tr": "Zayıf ya da güçlü, Güneş herkese eşit sıcaklıkla parlar."
+    },
+    {
+      "id": "TawhanukuPlayerWonAgainstThem",
+      "topic": "Tawhanuku Player Won Against Them",
+      "en": "All things happen exactly as they are meant to.",
+      "tr": "Her şey tam olması gerektiği gibi olur."
+    },
+    {
+      "id": "TawhanukuPlayerLostAgainstThem",
+      "topic": "Tawhanuku Player Lost Against Them",
+      "en": "A young tree must learn to bend with the wind if it is to survive the raging storm.",
+      "tr": "Genç bir ağaç, azgın fırtınadan sağ çıkacaksa rüzgârla eğilmeyi öğrenmeli."
+    },
+    {
+      "id": "TawhanukuPlayerWonNeutral",
+      "topic": "Tawhanuku Player Won Neutral",
+      "en": "The desert rose is not meant to grow among the islands, but sometimes, it still blooms.",
+      "tr": "Çöl gülü adalar arasında büyümek için değildir ama bazen yine de çiçek açar."
+    },
+    {
+      "id": "TawhanukuPlayerLostNeutral",
+      "topic": "Tawhanuku Player Lost Neutral",
+      "en": "Hope dims under the shadow of pain, but there is always another dawn.",
+      "tr": "Umut acının gölgesinde sönükleşir ama hep bir şafak daha vardır."
+    },
+    {
+      "id": "TawhanukuCommentOnPurchaseItemMaata",
+      "topic": "Tawhanuku Comment On Purchase Item Maata",
+      "en": "A planted seed will one day yield a mighty tree.",
+      "tr": "Dikilen bir tohum bir gün güçlü bir ağaç verir."
+    },
+    {
+      "id": "TawhanukuCommentOnPurchaseItemKaom",
+      "topic": "Tawhanuku Comment On Purchase Item Kaom",
+      "en": "Fire was a gift to mortals.",
+      "tr": "Ateş fanilere bir armağandı."
+    },
+    {
+      "id": "TawhanukuCommentOnPurchaseEliteMaata",
+      "topic": "Tawhanuku Comment On Purchase Elite Maata",
+      "en": "Peace and war are fought exactly the same way.",
+      "tr": "Barış da savaş da tam olarak aynı şekilde yürütülür."
+    },
+    {
+      "id": "TawhanukuConversationWithKahuOne",
+      "topic": "Tawhanuku Conversation With Kahu One",
+      "en": "The Night is vast, but not without end.",
+      "tr": "Gece uçsuz bucaksızdır ama sonsuz değil."
+    },
+    {
+      "id": "TawhanukuRandomShout1",
+      "topic": "Tawhanuku Random Shout 1",
+      "en": "Stone and steel may still be cleaved in twain by a harder metal.",
+      "tr": "Taş ve çelik, daha sert bir madenle yine ikiye bölünebilir."
+    },
+    {
+      "id": "TawhanukuRandomShout2",
+      "topic": "Tawhanuku Random Shout 2",
+      "en": "The chipmunk chitters ceaselessly when it has an acorn.",
+      "tr": "Elinde palamut olduğunda sincap durmadan cıvıldar."
+    },
+    {
+      "id": "TawhanukuRandomShout3",
+      "topic": "Tawhanuku Random Shout 3",
+      "en": "Volcanoes often lie dormant until the appointed hour.",
+      "tr": "Yanardağlar çoğu zaman belirlenen saate dek uykuda yatar."
+    },
+    {
+      "id": "TawhanukuRandomShout4",
+      "topic": "Tawhanuku Random Shout 4",
+      "en": "Death can be delayed, but never defeated.",
+      "tr": "Ölüm ertelenebilir ama asla yenilemez."
+    },
+    {
+      "id": "TawhanukuGossipOnDeath",
+      "topic": "Tawhanuku Gossip On Death",
+      "en": "A traveller was walking through a sparse grove. He encountered Tawhoa, who was sitting and meditating. The traveller quietly joined him for a time, watching a seed fall from above and grow into a mighty oak over the course of a century. That oak dropped its own seed, and another titan grew. Eventually, a vast forest emerged around them. Tawhoa opened his eyes and asked if the traveller understood. He replied that he did, save for one thing: some seeds fell, but never grew at all. At this, Tawhoa looked past him. Hinekora was walking the same path. She picked up each seed that never became more, and carried them, with love, in a bowl formed from her dress. The traveller shed a single tear, for he finally understood.",
+      "tr": "Bir gezgin seyrek bir koruluktan geçiyordu. Oturmuş meditasyon yapan Tawhoa'ya rastladı. Gezgin bir süre sessizce ona katıldı; yukarıdan düşen bir tohumun bir yüzyıl içinde güçlü bir meşeye dönüşmesini izledi. O meşe kendi tohumunu düşürdü ve başka bir dev büyüdü. Sonunda çevrelerinde kocaman bir orman belirdi. Tawhoa gözlerini açıp gezgine anlayıp anlamadığını sordu. Gezgin, bir şey dışında anladığını söyledi: bazı tohumlar düştü ama hiç büyümedi. Bunun üzerine Tawhoa onun ardına baktı. Hinekora aynı yolda yürüyordu. Hiç bir şeye dönüşmemiş her tohumu topladı ve elbisesinden oluşan bir kâsede sevgiyle taşıdı. Gezgin tek bir damla gözyaşı döktü, çünkü sonunda anlamıştı."
+    },
+    {
+      "id": "TawhanukuGossipOnTheEndOfTime",
+      "topic": "Tawhanuku Gossip On The End Of Time",
+      "en": "No matter how long it truly ends up being, existence always feels too short a season. Lucky are those who get to do it all over again, once Time begins anew. Fresh-faced, a weapon in hand, facing a savage and untamed land with limitless potential... youth, or something like it, granted to the bold. That is what it means to be alive. The dead will always be here, forever unchanging, locked in a dance we cannot change.",
+      "tr": "Gerçekte ne kadar sürerse sürsün, varoluş her zaman fazla kısa bir mevsim gibidir. Zaman yeniden başladığında hepsini baştan yaşayacak olanlar ne şanslı. Taptaze bir yüz, elde bir silah, sınırsız potansiyelli vahşi ve evcilleşmemiş bir diyarla yüzleşmek... gençlik, ya da ona benzer bir şey, cesurlara bahşedilmiş. Yaşamak demek bu. Ölüler hep burada olacak, sonsuza dek değişmeden, değiştiremeyeceğimiz bir dansa kilitlenmiş."
+    },
+    {
+      "id": "TawhanukuGossipOnAhuana",
+      "topic": "Tawhanuku Gossip On Ahuana",
+      "en": "A great darkness fell upon an island one ill-fated season. A young woman held a torch aloft in the unnatural night, and others crawled their way to her. Along the way, they gathered sticks and branches, hoping to feed her flame. Rather than build a bonfire to be encircled by worried eyes, she had them craft torches of their own, and she shared her light. They went out into the darkness unafraid, but now, they could see each other in the distance.",
+      "tr": "Uğursuz bir mevsimde bir adanın üzerine büyük bir karanlık çöktü. Genç bir kadın doğal olmayan gecede bir meşaleyi yukarıda tuttu ve başkaları ona doğru sürünerek geldi. Yol boyunca alevini beslemek umuduyla dal ve çubuk topladılar. Endişeli gözlerin çevreleyeceği bir şenlik ateşi kurmak yerine, kendi meşalelerini yapmalarını sağladı ve ışığını paylaştı. Karanlığa korkusuzca çıktılar ama artık uzakta birbirlerini görebiliyorlardı."
+    },
+    {
+      "id": "TawhanukuGossipOnAkoya",
+      "topic": "Tawhanuku Gossip On Akoya",
+      "en": "A blacksmith was frustrated that she could never forge the same weapon more than once. There was always a different balance, or a slightly different shape. So, she set about making one perfect blade. It took most of her lifetime, but when she was done, she placed it in a clay. The clay became a mold, and from that mold, many perfect blades were forged.",
+      "tr": "Bir demirci kadın, aynı silahı bir kereden fazla dövemediği için hayal kırıklığına uğradı. Hep farklı bir denge ya da biraz farklı bir biçim oluyordu. Bunun üzerine tek bir mükemmel bıçak yapmaya koyuldu. Ömrünün çoğunu aldı ama bitirdiğinde onu kile yerleştirdi. Kil bir kalıp oldu ve o kalıptan birçok mükemmel bıçak dövüldü."
+    },
+    {
+      "id": "TawhanukuGossipOnIkiaho",
+      "topic": "Tawhanuku Gossip On Ikiaho",
+      "en": "There exists a vast mirror in the ground. To gaze into those perfectly polished waters is to see a mortal soul, with all its flaws and pains laid bare. There is wisdom and counsel to be had, but some do not survive the truth.",
+      "tr": "Yerin altında uçsuz bucaksız bir ayna var. O kusursuz cilalı sulara bakmak, bütün kusurları ve acılarıyla çıplak bir fani ruhu görmektir. Alınacak bilgelik ve öğüt var ama bazıları gerçeğe dayanamaz."
+    },
+    {
+      "id": "TawhanukuGossipOnKahuturoa",
+      "topic": "Tawhanuku Gossip On Kahuturoa",
+      "en": "A child was throwing rocks into the sea when a great fish washed up. The fish called for aid, and the child carried it back into the water. The fish thanked him, and offered to show him the world beneath the waves. The boy accepted, and held on to its fin. They swam through vast coral palaces and thick swarms of iridescent life. The boy looked on with wonder, laughing all the way, until he began to understand how vast the ocean truly was. He could not let go until the journey was complete, but the journey seemed to be without end. The boy no longer smiled, and was forlorn ever after.",
+      "tr": "Bir çocuk denize taş atarken büyük bir balık kıyıya vurdu. Balık yardım istedi ve çocuk onu suya geri taşıdı. Balık ona teşekkür etti ve ona dalgaların altındaki dünyayı göstermeyi önerdi. Oğlan kabul etti ve yüzgecine tutundu. Uçsuz bucaksız mercan saraylarından ve parıltılı canlı sürülerinden geçtiler. Oğlan, okyanusun gerçekte ne kadar geniş olduğunu anlamaya başlayana dek hayretle ve gülerek baktı. Yolculuk tamamlanmadan bırakamazdı ama yolculuk sonsuz gibiydi. Oğlan artık gülümsemedi ve sonrasında hep hüzünlü kaldı."
+    },
+    {
+      "id": "TawhanukuGossipOnKaom",
+      "topic": "Tawhanuku Gossip On Kaom",
+      "en": "A king was given word by his spies that an attempt was to be made to usurp his throne. He did not know who was behind the plot, so he trusted only his own thoughts. He ruminated on it while he held court, and began seeing dark intent in every comment, every dance, and every laugh. Whenever a shadow moved, he jumped. Whenever a friend gripped his arm, he braced for an attack. Eventually, unable to stand the tension any longer, he ordered his guards to slaughter the entire court. The king was left in a bloody throne room, alone and aghast. Without subjects, he was no longer a king. He was merely a madman.",
+      "tr": "Bir kral, casuslarından tahtını gasp etme girişimi olacağını duydu. Komplonun arkasında kimin olduğunu bilmiyordu, bu yüzden yalnızca kendi düşüncelerine güvendi. Divan kurarken bunu düşündü ve her sözde, her dansta, her kahkahada karanlık bir niyet görmeye başladı. Bir gölge her kıpırdadığında sıçradı. Bir dost kolundan her tuttuğunda saldırıya hazırlandı. Sonunda gerginliğe daha fazla dayanamayarak muhafızlarına bütün divanı katletmelerini emretti. Kral kanlı bir taht odasında yalnız ve dehşet içinde kaldı. Tebaası olmayınca artık kral değildi. Yalnızca bir delinin tekiydi."
+    },
+    {
+      "id": "TawhanukuGossipOnKiloava",
+      "topic": "Tawhanuku Gossip On Kiloava",
+      "en": "A gull was flying through the sky when it sighted a fish. It dove, but a larger bird snatched it out of the sea. The gull cawed loudly and angrily, and the larger bird dropped the fish. The gull ate well that day. It continued cawing at other birds along the shore, taking what was theirs. Eventually, it saw a great feast laid out near a fire, and it cawed aggressively at the creature beside it. That creature was a Karui woman, far stronger than any bird, and she happily added the gull to her feast.",
+      "tr": "Bir martı gökte uçarken bir balık gördü. Daldı ama daha büyük bir kuş onu denizden kaptı. Martı yüksek sesle ve öfkeyle öttü ve büyük kuş balığı düşürdü. Martı o gün doyasıya yedi. Kıyıdaki diğer kuşlara ötmeye ve onların olanı almaya devam etti. Sonunda bir ateşin yanında kurulmuş büyük bir şölen gördü ve yanındaki yaratığa saldırganca öttü. O yaratık, herhangi bir kuştan çok daha güçlü bir Karui kadınıydı ve martıyı memnuniyetle şölenine ekledi."
+    },
+    {
+      "id": "TawhanukuGossipOnMaata",
+      "topic": "Tawhanuku Gossip On Maata",
+      "en": "A king and a chieftain met on the battlefield, with great armies arrayed on either side. The king grinned and demanded surrender. The chieftain crossed his arms and gave no response. The king suggested that the two sides part ways in peace. The chieftain glowered and said nothing. Finally, the king begged for the chieftain to depart, and offered great wealth in exchange for mercy. The chieftain touched the axe at his side, considering... but then accepted the offer. No warriors died that day, and no songs would be sung of that conflict, but a great victory was still achieved.",
+      "tr": "Bir kral ve bir şef, iki yanda dizilmiş büyük ordularla savaş alanında karşılaştı. Kral sırıtıp teslim olmayı talep etti. Şef kollarını kavuşturdu ve yanıt vermedi. Kral iki tarafın barış içinde ayrılmasını önerdi. Şef surat asıp hiçbir şey söylemedi. Sonunda kral şefe çekip gitmesi için yalvardı ve merhamet karşılığında büyük servet önerdi. Şef yanındaki baltaya dokundu, düşündü... sonra teklifi kabul etti. O gün hiçbir savaşçı ölmedi ve o çatışma hakkında hiçbir şarkı söylenmedi ama yine de büyük bir zafer kazanıldı."
+    },
+    {
+      "id": "TawhanukuGossipOnRakiata",
+      "topic": "Tawhanuku Gossip On Rakiata",
+      "en": "A lost sailor was adrift in stormy seas at the edge of the world, too far for Tasalio to come to his aid. He had left his home, his family, and his village, but not willingly. He held onto driftwood for a time without end, overcome with sadness. When he finally washed ashore, he staggered to the nearest village. To his surprise, they recognised him, and greeted him with warmth. Looking in the river, he saw that he had a new face. Here, too, he had a home, and a family. Indeed, he had never left at all. It was he who had never known himself.",
+      "tr": "Kayıp bir denizci, dünyanın kıyısında fırtınalı denizlerde sürükleniyordu; Tasalio'nun yardımına gelemeyeceği kadar uzak. Evini, ailesini ve köyünü bırakmıştı ama isteyerek değil. Sonsuz görünen bir süre sürüklenen bir kütüğe tutundu, hüzünle bunalmış. Sonunda kıyıya vurduğunda sendeleyerek en yakın köye gitti. Şaşırarak, onu tanıdıklarını ve sıcak karşıladıklarını gördü. Nehre baktığında yeni bir yüzü olduğunu gördü. Burada da bir evi, bir ailesi vardı. Aslında hiç ayrılmamıştı. Kendini hiç tanımayan oydu."
+    },
+    {
+      "id": "TawhanukuGossipOnTawhanuku",
+      "topic": "Tawhanuku Gossip On Tawhanuku",
+      "en": "The jester seeks to trip the chieftain. Not so. A chieftain <i>{always} knows where she stands. ",
+      "tr": "Soytarı şefi tökezletmek istiyor. Öyle değil. Bir şef <i>{her zaman} nerede durduğunu bilir."
+    },
+    {
+      "id": "TawhanukuGossipOnUtula",
+      "topic": "Tawhanuku Gossip On Utula",
+      "en": "A greedy farmer once piled hay during a bountiful summer. Ramako's light and Valako's rains were given in equal measure. The farmer believed it would always be so, thus he harvested all that grew within his sight, and gathered it near his home. When the rains withdrew and the land became dry, a stray spark from his hearth burned it all down.",
+      "tr": "Açgözlü bir çiftçi, bereketli bir yazda saman yığdı. Ramako'nun ışığı ve Valako'nun yağmurları eşit ölçüde verilmişti. Çiftçi bunun hep böyle olacağına inandı ve gözünün önünde büyüyen her şeyi hasat edip evinin yakınına topladı. Yağmurlar çekilip toprak kuruyunca ocağından fırlayan başıboş bir kıvılcım hepsini yaktı."
+    }
+  ]
+}

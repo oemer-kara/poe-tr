@@ -1,0 +1,756 @@
+{
+  "npc": "Maata",
+  "league": "trial-of-the-ancestors",
+  "dialogues": [
+    {
+      "id": "AncestralMaataLivingGripRandom",
+      "topic": "Ancestral Maata Living Grip Random",
+      "en": "Living grip!",
+      "tr": "Canlı kavrayış!"
+    },
+    {
+      "id": "AncestralMaataLivingGrip2",
+      "topic": "Ancestral Maata Living Grip 2",
+      "en": "Living grip!",
+      "tr": "Canlı kavrayış!"
+    },
+    {
+      "id": "AncestralMaataLivingGrip3",
+      "topic": "Ancestral Maata Living Grip 3",
+      "en": "Living grip!",
+      "tr": "Canlı kavrayış!"
+    },
+    {
+      "id": "AncestralMaataCrushingEarthRandom",
+      "topic": "Ancestral Maata Crushing Earth Random",
+      "en": "Crushing earth!",
+      "tr": "Ezen toprak!"
+    },
+    {
+      "id": "AncestralMaataCrushingEarth2",
+      "topic": "Ancestral Maata Crushing Earth 2",
+      "en": "Crushing earth!",
+      "tr": "Ezen toprak!"
+    },
+    {
+      "id": "AncestralMaataCrushingEarth3",
+      "topic": "Ancestral Maata Crushing Earth 3",
+      "en": "Crushing earth!",
+      "tr": "Ezen toprak!"
+    },
+    {
+      "id": "MaataLikesPlayerIsChampion",
+      "topic": "Maata Likes Player Is Champion",
+      "en": "You already know how to win, makanga. Do not falter!",
+      "tr": "Nasıl kazanılacağını zaten biliyorsun, makanga. Sendeleme!"
+    },
+    {
+      "id": "MaataNeutralPlayerIsChampion",
+      "topic": "Maata Neutral Player Is Champion",
+      "en": "Let's see if this upstart can remain makanga!",
+      "tr": "Bakalım bu sonradan görme makanga kalabilecek mi!"
+    },
+    {
+      "id": "MaataDislikesPlayerIsChampion",
+      "topic": "Maata Dislikes Player Is Champion",
+      "en": "The title must be retaken by a proper Karui tribe!",
+      "tr": "Unvan gerçek bir Karui kabilesi tarafından geri alınmalı!"
+    },
+    {
+      "id": "MaataLikesPlayerLostLast",
+      "topic": "Maata Likes Player Lost Last",
+      "en": "Your previous defeat was a learning experience! Move forward!",
+      "tr": "Önceki yenilgin bir ders oldu! İlerle!"
+    },
+    {
+      "id": "MaataNeutralPlayerLostLast",
+      "topic": "Maata Neutral Player Lost Last",
+      "en": "Perhaps this upstart now has something to prove!",
+      "tr": "Belki bu sonradan görmenin artık kanıtlayacak bir şeyi var!"
+    },
+    {
+      "id": "MaataDislikesPlayerLostLast",
+      "topic": "Maata Dislikes Player Lost Last",
+      "en": "This will be a savage one!",
+      "tr": "Bu vahşi bir dövüş olacak!"
+    },
+    {
+      "id": "MaataLikesPlayerNoRecord",
+      "topic": "Maata Likes Player No Record",
+      "en": "Show us your foreign skills!",
+      "tr": "Yabancı becerilerini göster bize!"
+    },
+    {
+      "id": "MaataNeutralPlayerNoRecord",
+      "topic": "Maata Neutral Player No Record",
+      "en": "I am curious to see what the newcomer can do.",
+      "tr": "Yeni gelenin neler yapabildiğini merak ediyorum."
+    },
+    {
+      "id": "MaataDislikesPlayerNoRecord",
+      "topic": "Maata Dislikes Player No Record",
+      "en": "I do not expect much from this one.",
+      "tr": "Bundan pek bir şey beklemiyorum."
+    },
+    {
+      "id": "MaataCommentsOnRakiata",
+      "topic": "Maata Comments On Rakiata",
+      "en": "This battle could go either way.",
+      "tr": "Bu savaş iki yöne de gidebilir."
+    },
+    {
+      "id": "MaataCommentsOnIkiaho",
+      "topic": "Maata Comments On Ikiaho",
+      "en": "I am curious to see how effective Ikiaho will be in this fight.",
+      "tr": "Ikiaho'nun bu dövüşte ne kadar etkili olacağını merak ediyorum."
+    },
+    {
+      "id": "MaataCommentsOnKiloava",
+      "topic": "Maata Comments On Kiloava",
+      "en": "The first Herald of War will put on a good show.",
+      "tr": "İlk Savaş Elçisi iyi bir gösteri yapacak."
+    },
+    {
+      "id": "MaataCommentsOnTawhanuku",
+      "topic": "Maata Comments On Tawhanuku",
+      "en": "Is it fair that the judge belongs to this tribe?",
+      "tr": "Hakemin bu kabileden olması adil mi?"
+    },
+    {
+      "id": "MaataCommentsOnKaom",
+      "topic": "Maata Comments On Kaom",
+      "en": "I hope Kaom's abilities haven't dulled after so long away from us.",
+      "tr": "Umarım Kaom'un yetenekleri bizden bunca zaman uzak kaldıktan sonra körelmemiştir."
+    },
+    {
+      "id": "MaataCommentsOnUtula",
+      "topic": "Maata Comments On Utula",
+      "en": "Warmonger and savage! Feel the sting of an enemy's blade!",
+      "tr": "Savaş çığırtkanı ve vahşi! Düşman bıçağının sızısını hisset!"
+    },
+    {
+      "id": "MaataCommentsOnAhuana",
+      "topic": "Maata Comments On Ahuana",
+      "en": "Seems unfair that Ahuana can use ranged weaponry.",
+      "tr": "Ahuana'nın menzilli silah kullanması adil görünmüyor."
+    },
+    {
+      "id": "MaataCommentsOnAkoya",
+      "topic": "Maata Comments On Akoya",
+      "en": "Achieve victory for the Karui, Akoya!",
+      "tr": "Karui için zaferi kazan, Akoya!"
+    },
+    {
+      "id": "MaataCommentsOnKahuturoa",
+      "topic": "Maata Comments On Kahuturoa",
+      "en": "I'm not convinced Kahuturoa wants to be here.",
+      "tr": "Kahuturoa'nın burada olmak istediğine ikna olmadım."
+    },
+    {
+      "id": "MaataFightBeginsPlayerWonLast1",
+      "topic": "Maata Fight Begins Player Won Last 1",
+      "en": "You might have defeated me before, but there is balance in all things.",
+      "tr": "Beni daha önce yenmiş olabilirsin ama her şeyde denge vardır."
+    },
+    {
+      "id": "MaataFightBeginsPlayerWonLast2",
+      "topic": "Maata Fight Begins Player Won Last 2",
+      "en": "You might have defeated me before, but there is balance in all things.",
+      "tr": "Beni daha önce yenmiş olabilirsin ama her şeyde denge vardır."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLostLast1",
+      "topic": "Maata Fight Begins Player Lost Last 1",
+      "en": "I hope you have trained hard since last we fought.",
+      "tr": "Son dövüştüğümüzden beri sıkı çalıştığını umuyorum."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLostLast2",
+      "topic": "Maata Fight Begins Player Lost Last 2",
+      "en": "I hope you have trained hard since last we fought.",
+      "tr": "Son dövüştüğümüzden beri sıkı çalıştığını umuyorum."
+    },
+    {
+      "id": "MaataFightBeginsPlayerMoreSoldiers1",
+      "topic": "Maata Fight Begins Player More Soldiers 1",
+      "en": "Greater numbers do not always mean a better chance at victory.",
+      "tr": "Daha çok sayı her zaman daha iyi zafer şansı demek değildir."
+    },
+    {
+      "id": "MaataFightBeginsPlayerMoreSoldiers2",
+      "topic": "Maata Fight Begins Player More Soldiers 2",
+      "en": "Greater numbers do not always mean a better chance at victory.",
+      "tr": "Daha çok sayı her zaman daha iyi zafer şansı demek değildir."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLessSoldiers1",
+      "topic": "Maata Fight Begins Player Less Soldiers 1",
+      "en": "Fighting outnumbered is not a wise strategy.",
+      "tr": "Sayıca az dövüşmek akıllıca bir strateji değil."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLessSoldiers2",
+      "topic": "Maata Fight Begins Player Less Soldiers 2",
+      "en": "Fighting outnumbered is not a wise strategy.",
+      "tr": "Sayıca az dövüşmek akıllıca bir strateji değil."
+    },
+    {
+      "id": "MaataFightBeginsPlayerMoreItems1",
+      "topic": "Maata Fight Begins Player More Items 1",
+      "en": "You came prepared! That is wise.",
+      "tr": "Hazırlıklı geldin! Bu akıllıca."
+    },
+    {
+      "id": "MaataFightBeginsPlayerMoreItems2",
+      "topic": "Maata Fight Begins Player More Items 2",
+      "en": "You came prepared! That is wise.",
+      "tr": "Hazırlıklı geldin! Bu akıllıca."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLessItems1",
+      "topic": "Maata Fight Begins Player Less Items 1",
+      "en": "You seem underprepared. It may cost you.",
+      "tr": "Hazırlıksız görünüyorsun. Sana pahalıya mal olabilir."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLessItems2",
+      "topic": "Maata Fight Begins Player Less Items 2",
+      "en": "You seem underprepared. It may cost you.",
+      "tr": "Hazırlıksız görünüyorsun. Sana pahalıya mal olabilir."
+    },
+    {
+      "id": "MaataFightBeginsPlayerMoreFieldItems1",
+      "topic": "Maata Fight Begins Player More Field Items 1",
+      "en": "I see you're attempting to control the battlefield. It might work.",
+      "tr": "Savaş alanını kontrol etmeye çalıştığını görüyorum. İşe yarayabilir."
+    },
+    {
+      "id": "MaataFightBeginsPlayerMoreFieldItems2",
+      "topic": "Maata Fight Begins Player More Field Items 2",
+      "en": "I see you're attempting to control the battlefield. It might work.",
+      "tr": "Savaş alanını kontrol etmeye çalıştığını görüyorum. İşe yarayabilir."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLessFieldItems1",
+      "topic": "Maata Fight Begins Player Less Field Items 1",
+      "en": "You can't ignore the battlefield and hope to win.",
+      "tr": "Savaş alanını göz ardı edip kazanmayı umamazsın."
+    },
+    {
+      "id": "MaataFightBeginsPlayerLessFieldItems2",
+      "topic": "Maata Fight Begins Player Less Field Items 2",
+      "en": "You can't ignore the battlefield and hope to win.",
+      "tr": "Savaş alanını göz ardı edip kazanmayı umamazsın."
+    },
+    {
+      "id": "MaataWarcry1",
+      "topic": "Maata Warcry 1",
+      "en": "For Tawhoa!",
+      "tr": "Tawhoa için!"
+    },
+    {
+      "id": "MaataWarcry2",
+      "topic": "Maata Warcry 2",
+      "en": "For Tawhoa!",
+      "tr": "Tawhoa için!"
+    },
+    {
+      "id": "MaataWarcry3",
+      "topic": "Maata Warcry 3",
+      "en": "Father of the Forest, lend us your might!",
+      "tr": "Ormanın Babası, gücünü bize ver!"
+    },
+    {
+      "id": "MaataWarcry4",
+      "topic": "Maata Warcry 4",
+      "en": "Father of the Forest, lend us your might!",
+      "tr": "Ormanın Babası, gücünü bize ver!"
+    },
+    {
+      "id": "MaataWarcry5",
+      "topic": "Maata Warcry 5",
+      "en": "Let's rap some skulls!",
+      "tr": "Kafatasları çatırdatalım!"
+    },
+    {
+      "id": "MaataWarcry6",
+      "topic": "Maata Warcry 6",
+      "en": "Let's rap some skulls!",
+      "tr": "Kafatasları çatırdatalım!"
+    },
+    {
+      "id": "MaataChallengesPlayer1",
+      "topic": "Maata Challenges Player 1",
+      "en": "Let us see if strength can triumph over wisdom!",
+      "tr": "Bakalım güç bilgeliğe galip gelebilecek mi!"
+    },
+    {
+      "id": "MaataChallengesPlayer2",
+      "topic": "Maata Challenges Player 2",
+      "en": "Let us see if strength can triumph over wisdom!",
+      "tr": "Bakalım güç bilgeliğe galip gelebilecek mi!"
+    },
+    {
+      "id": "MaataTeamTotemDestroyed1",
+      "topic": "Maata Team Totem Destroyed 1",
+      "en": "How dare you defile sacred wood!",
+      "tr": "Kutsal ağacı kirletmeye nasıl cüret edersin!"
+    },
+    {
+      "id": "MaataTeamTotemDestroyed2",
+      "topic": "Maata Team Totem Destroyed 2",
+      "en": "How dare you defile sacred wood!",
+      "tr": "Kutsal ağacı kirletmeye nasıl cüret edersin!"
+    },
+    {
+      "id": "MaataTeamTotemDestroyed3",
+      "topic": "Maata Team Totem Destroyed 3",
+      "en": "A single trunk is lost, but the forest remains!",
+      "tr": "Tek bir gövde kayboldu ama orman duruyor!"
+    },
+    {
+      "id": "MaataTeamTotemDestroyed4",
+      "topic": "Maata Team Totem Destroyed 4",
+      "en": "A single trunk is lost, but the forest remains!",
+      "tr": "Tek bir gövde kayboldu ama orman duruyor!"
+    },
+    {
+      "id": "MaataTeamTotemDestroyed5",
+      "topic": "Maata Team Totem Destroyed 5",
+      "en": "We will persevere!",
+      "tr": "Sebat edeceğiz!"
+    },
+    {
+      "id": "MaataTeamTotemDestroyed6",
+      "topic": "Maata Team Totem Destroyed 6",
+      "en": "We will persevere!",
+      "tr": "Sebat edeceğiz!"
+    },
+    {
+      "id": "MaataTotemDestroyed1",
+      "topic": "Maata Totem Destroyed 1",
+      "en": "I believe in my warriors!",
+      "tr": "Savaşçılarıma inanıyorum!"
+    },
+    {
+      "id": "MaataTotemDestroyed2",
+      "topic": "Maata Totem Destroyed 2",
+      "en": "I believe in my warriors!",
+      "tr": "Savaşçılarıma inanıyorum!"
+    },
+    {
+      "id": "MaataTotemDestroyed3",
+      "topic": "Maata Totem Destroyed 3",
+      "en": "My warriors can still win this!",
+      "tr": "Savaşçılarım bunu hâlâ kazanabilir!"
+    },
+    {
+      "id": "MaataTotemDestroyed4",
+      "topic": "Maata Totem Destroyed 4",
+      "en": "My warriors can still win this!",
+      "tr": "Savaşçılarım bunu hâlâ kazanabilir!"
+    },
+    {
+      "id": "MaataTotemDestroyed5",
+      "topic": "Maata Totem Destroyed 5",
+      "en": "The mightiest tree is not the only tree, merely the tallest...",
+      "tr": "En güçlü ağaç tek ağaç değildir, yalnızca en uzun olanıdır..."
+    },
+    {
+      "id": "MaataTotemDestroyed6",
+      "topic": "Maata Totem Destroyed 6",
+      "en": "The mightiest tree is not the only tree, merely the tallest...",
+      "tr": "En güçlü ağaç tek ağaç değildir, yalnızca en uzun olanıdır..."
+    },
+    {
+      "id": "MaataYourTeamTotemDestroyed1",
+      "topic": "Maata Your Team Totem Destroyed 1",
+      "en": "Your chances diminish!",
+      "tr": "Şansların azalıyor!"
+    },
+    {
+      "id": "MaataYourTeamTotemDestroyed2",
+      "topic": "Maata Your Team Totem Destroyed 2",
+      "en": "Your chances diminish!",
+      "tr": "Şansların azalıyor!"
+    },
+    {
+      "id": "MaataYourTeamTotemDestroyed3",
+      "topic": "Maata Your Team Totem Destroyed 3",
+      "en": "We are taking the advantage!",
+      "tr": "Avantajı alıyoruz!"
+    },
+    {
+      "id": "MaataYourTeamTotemDestroyed4",
+      "topic": "Maata Your Team Totem Destroyed 4",
+      "en": "We are taking the advantage!",
+      "tr": "Avantajı alıyoruz!"
+    },
+    {
+      "id": "MaataYourTeamTotemDestroyed5",
+      "topic": "Maata Your Team Totem Destroyed 5",
+      "en": "Warriors of Tawhoa, press on!",
+      "tr": "Tawhoa'nın savaşçıları, ilerleyin!"
+    },
+    {
+      "id": "MaataYourTeamTotemDestroyed6",
+      "topic": "Maata Your Team Totem Destroyed 6",
+      "en": "Warriors of Tawhoa, press on!",
+      "tr": "Tawhoa'nın savaşçıları, ilerleyin!"
+    },
+    {
+      "id": "MaataYourTotemDestroyed1",
+      "topic": "Maata Your Totem Destroyed 1",
+      "en": "You fought well, child, but your fight is over now.",
+      "tr": "İyi dövüştün evlat ama dövüşün artık bitti."
+    },
+    {
+      "id": "MaataYourTotemDestroyed2",
+      "topic": "Maata Your Totem Destroyed 2",
+      "en": "You fought well, child, but your fight is over now.",
+      "tr": "İyi dövüştün evlat ama dövüşün artık bitti."
+    },
+    {
+      "id": "MaataYourTotemDestroyed3",
+      "topic": "Maata Your Totem Destroyed 3",
+      "en": "If you assembled a strong team, you may still win.",
+      "tr": "Güçlü bir ekip kurduysan hâlâ kazanabilirsin."
+    },
+    {
+      "id": "MaataYourTotemDestroyed4",
+      "topic": "Maata Your Totem Destroyed 4",
+      "en": "If you assembled a strong team, you may still win.",
+      "tr": "Güçlü bir ekip kurduysan hâlâ kazanabilirsin."
+    },
+    {
+      "id": "MaataYourTotemDestroyed5",
+      "topic": "Maata Your Totem Destroyed 5",
+      "en": "The young are reckless, and leave themselves vulnerable!",
+      "tr": "Gençler pervasızdır ve kendilerini savunmasız bırakır!"
+    },
+    {
+      "id": "MaataYourTotemDestroyed6",
+      "topic": "Maata Your Totem Destroyed 6",
+      "en": "The young are reckless, and leave themselves vulnerable!",
+      "tr": "Gençler pervasızdır ve kendilerini savunmasız bırakır!"
+    },
+    {
+      "id": "MaataCommentDefeatedYou1",
+      "topic": "Maata Comment Defeated You 1",
+      "en": "You have much to learn, child.",
+      "tr": "Öğreneceğin çok şey var, evlat."
+    },
+    {
+      "id": "MaataCommentDefeatedYou2",
+      "topic": "Maata Comment Defeated You 2",
+      "en": "You have much to learn, child.",
+      "tr": "Öğreneceğin çok şey var, evlat."
+    },
+    {
+      "id": "MaataCommentDefeatedYou3",
+      "topic": "Maata Comment Defeated You 3",
+      "en": "I hope you think on this, and learn from your mistakes.",
+      "tr": "Umarım bunu düşünür ve hatalarından öğrenirsin."
+    },
+    {
+      "id": "MaataCommentDefeatedYou4",
+      "topic": "Maata Comment Defeated You 4",
+      "en": "I hope you think on this, and learn from your mistakes.",
+      "tr": "Umarım bunu düşünür ve hatalarından öğrenirsin."
+    },
+    {
+      "id": "MaataCommentsWhenDefeated1",
+      "topic": "Maata Comments When Defeated 1",
+      "en": "A fair fight. Honourable!",
+      "tr": "Adil bir dövüş. Onurlu!"
+    },
+    {
+      "id": "MaataCommentPurchaseItem1",
+      "topic": "Maata Comment Purchase Item 1",
+      "en": "That carries Tawhoa's blessing.",
+      "tr": "Bu Tawhoa'nın nimetini taşır."
+    },
+    {
+      "id": "MaataCommentPurchaseItem2",
+      "topic": "Maata Comment Purchase Item 2",
+      "en": "That carries Tawhoa's blessing.",
+      "tr": "Bu Tawhoa'nın nimetini taşır."
+    },
+    {
+      "id": "MaataCommentPurchaseItem3",
+      "topic": "Maata Comment Purchase Item 3",
+      "en": "Trade is the essence of understanding.",
+      "tr": "Takas, anlayışın özüdür."
+    },
+    {
+      "id": "MaataCommentPurchaseItem4",
+      "topic": "Maata Comment Purchase Item 4",
+      "en": "Trade is the essence of understanding.",
+      "tr": "Takas, anlayışın özüdür."
+    },
+    {
+      "id": "MaataCommentPurchaseFieldItem1",
+      "topic": "Maata Comment Purchase Field Item 1",
+      "en": "Make your own forest, then fight among the trunks.",
+      "tr": "Kendi ormanını yarat, sonra gövdelerin arasında dövüş."
+    },
+    {
+      "id": "MaataCommentPurchaseFieldItem2",
+      "topic": "Maata Comment Purchase Field Item 2",
+      "en": "Make your own forest, then fight among the trunks.",
+      "tr": "Kendi ormanını yarat, sonra gövdelerin arasında dövüş."
+    },
+    {
+      "id": "MaataCommentPurchaseFieldItem3",
+      "topic": "Maata Comment Purchase Field Item 3",
+      "en": "Battles are won before they are ever fought.",
+      "tr": "Savaşlar daha dövüşülmeden kazanılır."
+    },
+    {
+      "id": "MaataCommentPurchaseFieldItem4",
+      "topic": "Maata Comment Purchase Field Item 4",
+      "en": "Battles are won before they are ever fought.",
+      "tr": "Savaşlar daha dövüşülmeden kazanılır."
+    },
+    {
+      "id": "MaataCommentInspectRecruits1",
+      "topic": "Maata Comment Inspect Recruits 1",
+      "en": "Warriors of Tawhoa stand tall.",
+      "tr": "Tawhoa'nın savaşçıları dimdik durur."
+    },
+    {
+      "id": "MaataCommentInspectRecruits2",
+      "topic": "Maata Comment Inspect Recruits 2",
+      "en": "Warriors of Tawhoa stand tall.",
+      "tr": "Tawhoa'nın savaşçıları dimdik durur."
+    },
+    {
+      "id": "MaataCommentInspectRecruits3",
+      "topic": "Maata Comment Inspect Recruits 3",
+      "en": "Any of my warriors will serve you diligently.",
+      "tr": "Savaşçılarımdan herhangi biri sana özenle hizmet eder."
+    },
+    {
+      "id": "MaataCommentInspectRecruits4",
+      "topic": "Maata Comment Inspect Recruits 4",
+      "en": "Any of my warriors will serve you diligently.",
+      "tr": "Savaşçılarımdan herhangi biri sana özenle hizmet eder."
+    },
+    {
+      "id": "MaataCommentInspectRecruits5",
+      "topic": "Maata Comment Inspect Recruits 5",
+      "en": "Think long on your choices.",
+      "tr": "Seçimlerini uzun uzun düşün."
+    },
+    {
+      "id": "MaataCommentInspectRecruits6",
+      "topic": "Maata Comment Inspect Recruits 6",
+      "en": "Think long on your choices.",
+      "tr": "Seçimlerini uzun uzun düşün."
+    },
+    {
+      "id": "MaataCommentRecruitRecruit1",
+      "topic": "Maata Comment Recruit Recruit 1",
+      "en": "A fine warrior.",
+      "tr": "İyi bir savaşçı."
+    },
+    {
+      "id": "MaataCommentRecruitRecruit2",
+      "topic": "Maata Comment Recruit Recruit 2",
+      "en": "A fine warrior.",
+      "tr": "İyi bir savaşçı."
+    },
+    {
+      "id": "MaataCommentRecruitRecruit3",
+      "topic": "Maata Comment Recruit Recruit 3",
+      "en": "You are assembling a good team.",
+      "tr": "İyi bir ekip kuruyorsun."
+    },
+    {
+      "id": "MaataCommentRecruitRecruit4",
+      "topic": "Maata Comment Recruit Recruit 4",
+      "en": "You are assembling a good team.",
+      "tr": "İyi bir ekip kuruyorsun."
+    },
+    {
+      "id": "MaataCommentRecruitRecruit5",
+      "topic": "Maata Comment Recruit Recruit 5",
+      "en": "I'm impressed. Good choice.",
+      "tr": "Etkilendim. İyi seçim."
+    },
+    {
+      "id": "MaataCommentRecruitRecruit6",
+      "topic": "Maata Comment Recruit Recruit 6",
+      "en": "I'm impressed. Good choice.",
+      "tr": "Etkilendim. İyi seçim."
+    },
+    {
+      "id": "MaataPlayerWonVsUtula",
+      "topic": "Maata Player Won Vs Utula",
+      "en": "I am glad you taught Utula some humility. Whether he will take your lesson to heart remains to be seen.",
+      "tr": "Utula'ya biraz alçakgönüllülük öğrettiğin için memnunum. Dersini yüreğine alıp almayacağı henüz belli değil."
+    },
+    {
+      "id": "MaataPlayerLostVsUtula",
+      "topic": "Maata Player Lost Vs Utula",
+      "en": "Utula will be insufferable after defeating you. He needs to learn that not all problems can be solved with violence.",
+      "tr": "Utula seni yendikten sonra çekilmez olacak. Bütün sorunların şiddetle çözülemeyeceğini öğrenmesi gerek."
+    },
+    {
+      "id": "MaataPlayerWonVsAkoya",
+      "topic": "Maata Player Won Vs Akoya",
+      "en": "You fought well, and honourably, against Akoya. I can tell she enjoyed herself.",
+      "tr": "Akoya'ya karşı iyi ve onurlu dövüştün. Keyif aldığını söyleyebilirim."
+    },
+    {
+      "id": "MaataPlayerLostVsAkoya",
+      "topic": "Maata Player Lost Vs Akoya",
+      "en": "Did you learn anything from your loss to Akoya? Apply those lessons to your training.",
+      "tr": "Akoya'ya kaybından bir şey öğrendin mi? Bu dersleri eğitimine uygula."
+    },
+    {
+      "id": "MaataPlayerWonAgainstThem",
+      "topic": "Maata Player Won Against Them",
+      "en": "Our match was quite enjoyable! I hope to fight you again.",
+      "tr": "Maçımız oldukça keyifliydi! Seninle yine dövüşmeyi umuyorum."
+    },
+    {
+      "id": "MaataPlayerLostAgainstThem",
+      "topic": "Maata Player Lost Against Them",
+      "en": "I did not defeat you to humiliate you, but to teach you. Think on our contest, and you will find room for improvement.",
+      "tr": "Seni aşağılamak için değil, öğretmek için yendim. Mücadelemizi düşün, geliştirebileceğin yerler bulacaksın."
+    },
+    {
+      "id": "MaataPlayerWonNeutral",
+      "topic": "Maata Player Won Neutral",
+      "en": "You're advancing quite well! I look forward to seeing you grow.",
+      "tr": "Gayet iyi ilerliyorsun! Büyüdüğünü görmeyi bekliyorum."
+    },
+    {
+      "id": "MaataPlayerLostNeutral",
+      "topic": "Maata Player Lost Neutral",
+      "en": "Take heart. Yes, you lost, but you held yourself well. You may one day earn a place here.",
+      "tr": "Yüreğini bozma. Evet, kaybettin ama kendini iyi taşıdın. Bir gün burada yerin olabilir."
+    },
+    {
+      "id": "MaataCommentOnPurchaseItemUtula",
+      "topic": "Maata Comment On Purchase Item Utula",
+      "en": "I wouldn't trust anything from that warmonger!",
+      "tr": "O savaş çığırtkanından hiçbir şeye güvenmem!"
+    },
+    {
+      "id": "MaataCommentOnPurchaseEliteAkoya",
+      "topic": "Maata Comment On Purchase Elite Akoya",
+      "en": "You can rely on Akoya's warriors!",
+      "tr": "Akoya'nın savaşçılarına güvenebilirsin!"
+    },
+    {
+      "id": "MaataCommentOnPurchaseEliteUtula",
+      "topic": "Maata Comment On Purchase Elite Utula",
+      "en": "Careful his warriors don't betray you on the field!",
+      "tr": "Savaşçılarının seni sahada satmamasına dikkat et!"
+    },
+    {
+      "id": "MaataRandomShout1",
+      "topic": "Maata Random Shout 1",
+      "en": "The Halls of the Dead echo with battle, but in our hearts, there is peace!",
+      "tr": "Halls of the Dead savaşla yankılanır ama kalplerimizde huzur vardır!"
+    },
+    {
+      "id": "MaataRandomShout2",
+      "topic": "Maata Random Shout 2",
+      "en": "Each day, we grow. Never forget that tomorrow is another day!",
+      "tr": "Her gün büyüyoruz. Yarının başka bir gün olduğunu asla unutma!"
+    },
+    {
+      "id": "MaataGossipTawhoa",
+      "topic": "Maata Gossip Tawhoa",
+      "en": "Tawhoa is the Son of the Forest, and its Father. His alone is the perspective of the ages, of centuries of life, growth, death, and decay. We exist within a grand cycle, one that extends far beyond the outcomes of petty battles or even great wars. Tawhoa stands apart from all this, aiming not for any grand goal, but simply to teach. That is why he gifted us with the ability to dream, so that we may see beyond ourselves. Inner peace can only be attained by accepting that life and death are inevitable. You, young one. Do you wish to waste away your time fighting here in the Halls of the Dead? Or do you want to live what time you have left to the fullest? Only you know the answer.",
+      "tr": "Tawhoa, Ormanın Oğlu ve Babası'dır. Çağların, yüzyıllarca süren yaşam, büyüme, ölüm ve çürümenin bakış açısı yalnızca onundur. Önemsiz savaşların, hatta büyük savaşların sonuçlarının çok ötesine uzanan büyük bir döngünün içinde varız. Tawhoa bütün bunların dışında durur; büyük bir hedefi yoktur, yalnızca öğretmek ister. Bu yüzden bize rüya görme yeteneğini armağan etti, kendimizin ötesini görebilelim diye. İç huzur ancak yaşamın ve ölümün kaçınılmaz olduğunu kabul etmekle elde edilir. Sen, genç olan. Halls of the Dead'de dövüşerek zamanını tüketmek mi istiyorsun? Yoksa kalan zamanını doyasıya yaşamak mı? Cevabı yalnızca sen biliyorsun."
+    },
+    {
+      "id": "MaataGossipHisRole",
+      "topic": "Maata Gossip His Role",
+      "en": "You must be wondering how an old man comes to find himself among these honoured warriors. I practiced a very different type of combat, one that operated in ways that we Karui normally disdain. I was a diplomat, a peacemaker, and an ambassador. In contrast to the warriors around me, I brought unmatched prosperity to my tribe not by raiding or conquest, but through cooperation. I was brought here because it is important that the young and headstrong do not forget the importance of these values. That, and I can crack a skull or two with my cane. So listen when I speak, child! Or you'll get a tap!",
+      "tr": "Yaşlı bir adamın bu onurlu savaşçıların arasında nasıl bulunduğunu merak ediyor olmalısın. Ben çok farklı bir dövüş türü uyguladım, biz Karui'lerin normalde hor gördüğü bir türdü. Ben bir diplomat, bir barışçı ve bir elçiydim. Çevremdeki savaşçıların aksine, kabileme yağma ya da fetihle değil, iş birliğiyle eşsiz bir refah getirdim. Buraya getirildim çünkü gençlerin ve inatçıların bu değerlerin önemini unutmaması önemli. Bir de baston ile bir iki kafatası çatlatabilirim. Konuştuğumda dinle, evlat! Yoksa bir şaplak yersin!"
+    },
+    {
+      "id": "MaataGossipTheVaal",
+      "topic": "Maata Gossip The Vaal",
+      "en": "My fellow Karui never wanted to face the hard truth: if the Vaal wanted to wipe us out, they could have. They wouldn't even have needed to invade us, and our lauded might would have been useless. Their Empire rose to power on the back of Corruption, and those gems the Azmeri called the Tears of Maji. Corruption has a tendency to make Karui sick with a kind of... blood fever. That is the true reason our Way forbids the use of Tears of Maji.\r\n\r\nDuring my life, a handful of Karui tried to implant them in their flesh. They became filled with rage and unnatural strength, and we had to put them down... then burn their bodies. Their mere proximity made others sick, too, so for every warrior that transgressed, five others gave their lives to protect the rest of us. To wipe us out, the Vaal could have simply spread the blood fever. My peacemaking, concessions, and treaties were born of that vulnerability, and I am glad I forged such a path. The Vaal Empire eventually succumbed to its own disease, and we remained.\r\n",
+      "tr": "Karui kardeşlerim zor gerçekle yüzleşmek istemedi: Vaal bizi yok etmek isteseydi edebilirdi. Bizi işgal etmeleri bile gerekmezdi, övünülen gücümüz de işe yaramazdı. İmparatorlukları, Corruption'ın ve Azmeri'nin Maji'nin Gözyaşları dediği taşların sırtında yükseldi. Corruption, Karui'leri bir tür kan hummasıyla hasta etme eğilimindedir. Yolumuzun Maji'nin Gözyaşları kullanmayı yasaklamasının gerçek sebebi bu.\r\n\r\nHayatım boyunca bir avuç Karui onları etlerine yerleştirmeye çalıştı. Öfkeyle ve doğaüstü bir güçle doldular, onları öldürmek zorunda kaldık... sonra bedenlerini yakmak. Yaklaşmaları bile başkalarını hasta etti, bu yüzden kural dışına çıkan her savaşçı için diğerlerimizi korumak için beş kişi canını verdi. Bizi yok etmek için Vaal kan hummasını yaymakla yetinebilirdi. Barışçılığım, tavizlerim ve anlaşmalarım bu savunmasızlıktan doğdu ve böyle bir yol açtığıma memnunum. Vaal İmparatorluğu sonunda kendi hastalığına yenik düştü, biz kaldık."
+    },
+    {
+      "id": "MaataGossipInnerPeace",
+      "topic": "Maata Gossip Inner Peace",
+      "en": "Stand still for a moment. You're always running all over the place! Ask yourself: how are you feeling? Are you alright? What is it that you truly need? Why aren't you pursuing it? The answers will not bring you peace, but it's a good first step.",
+      "tr": "Bir an dur. Hep bir yerlere koşuyorsun! Kendine sor: nasıl hissediyorsun? İyi misin? Gerçekten neye ihtiyacın var? Neden peşinden gitmiyorsun? Cevaplar sana huzur getirmeyecek ama iyi bir ilk adım."
+    },
+    {
+      "id": "MaataGossipUtula",
+      "topic": "Maata Gossip Utula",
+      "en": "Utula believes in everything I have fought against my entire life... and my entire death. His is an ethos of violence, depravity, and anarchy. I believe the Karui deserve order, harmony, and peace. You can't live in a beautiful forest if you burn it down. I understand why Utula was given a place here, but I still think it is a step in the wrong direction.",
+      "tr": "Utula bütün hayatım boyunca, ve bütün ölümüm boyunca, karşı savaştığım her şeye inanıyor. Onun ahlakı şiddet, sefahat ve anarşi. Ben Karui'nin düzeni, uyumu ve huzuru hak ettiğine inanıyorum. Güzel bir ormanı yakarsan içinde yaşayamazsın. Utula'nın neden burada yer verildiğini anlıyorum ama yine de bunun yanlış yönde atılmış bir adım olduğunu düşünüyorum."
+    },
+    {
+      "id": "MaataGossipKaom",
+      "topic": "Maata Gossip Kaom",
+      "en": "Kaom mocks my peacemaking ways, but what did his warmongering earn him? Centuries of torture in a corrupted nightmare. I see no reason to quarrel with him. He already knows the truth.",
+      "tr": "Kaom barışçı yollarımla alay ediyor ama savaş çığırtkanlığı ona ne kazandırdı? Yozlaşmış bir kâbusta yüzyıllarca işkence. Onunla çekişmek için bir sebep görmüyorum. Gerçeği zaten biliyor."
+    },
+    {
+      "id": "MaataGossipLessons",
+      "topic": "Maata Gossip Lessons",
+      "en": "In this world, there are several routes to power. There is personal power, which was best exemplified by Kaom personally besting the leaders of each tribe and uniting the Karui with his own strength. There is communal power, which I try to exemplify. Cooperation and unity produce great works that last for thousands of years. Then, there is faith, which we have yet to fully understand. Somehow, in a bygone era, it turned exceptional men and women into divine beings... I wonder, after all you have done, how many people believe in <i>{you?}",
+      "tr": "Bu dünyada güce giden birkaç yol var. Kişisel güç var; en iyi örneği Kaom'un her kabilenin liderini bizzat yenip Karui'leri kendi gücüyle birleştirmesi. Toplumsal güç var, ben bunu örneklemeye çalışırım. İş birliği ve birlik, binlerce yıl süren büyük eserler doğurur. Sonra inanç var, onu henüz tam anlamadık. Geçmiş bir çağda bir şekilde olağanüstü kadınları ve erkekleri ilahi varlıklara dönüştürdü... merak ediyorum, yaptığın her şeyden sonra, kaç kişi <i>{sana} inanıyor?"
+    },
+    {
+      "id": "MaataGossipTheEndOfTime",
+      "topic": "Maata Gossip The End Of Time",
+      "en": "The other tribes have it all wrong. We exist in a grand cycle, yes, but there will be no singular moment or event that marks some sort of disastrous end. You were a seedling. You grew into an infant, then a child, then an adult, and one day you will be old... And then, you will die. But in every stage of your life, there were others just beginning theirs. When you die, there will be others just starting their lives. A tree falls, but that only clears the way for new seedlings. Trees die every season, but the forest remains. So it is with the Karui, and, indeed, all peoples. So it is with the world itself. Nothing ever ends, the perspective of existence just... shifts.",
+      "tr": "Diğer kabileler her şeyi yanlış anlıyor. Büyük bir döngünün içinde yaşıyoruz evet, ama bir tür felaketle biten tek bir an ya da olay olmayacak. Bir fidandın. Bebek oldun, sonra çocuk, sonra yetişkin ve bir gün yaşlanacaksın... Sonra öleceksin. Ama hayatının her evresinde başkaları da kendi hayatlarına yeni başlıyordu. Öldüğünde yaşamlarına yeni başlayan başkaları olacak. Bir ağaç düşer ama bu yalnızca yeni fidanlara yol açar. Her mevsim ağaçlar ölür ama orman kalır. Karui için de, aslında bütün halklar için de böyle. Dünyanın kendisi için de böyle. Hiçbir şey asla bitmez, varoluşun bakış açısı sadece... değişir."
+    },
+    {
+      "id": "MattaGossipInterconnectedness",
+      "topic": "Matta Gossip Interconnectedness",
+      "en": "The Tawhoa tribe found its unique perspective in the ancient days. The forest depends upon the light given by Ramako. It also depends upon the rains brought by Valako, and the coolness brought by Rongokurai. At night, we hunted by the light given by Lani Hua, and then Arohongui, her daughter. As you can see, right from the start, we realised that our existence is inextricably linked with all life... and theirs is linked with ours. Some tribes are too blind or arrogant to see this connection, and we try to pull them back from their excesses, so that we may all thrive.",
+      "tr": "Tawhoa kabilesi eski çağlarda kendine özgü bakış açısını buldu. Orman, Ramako'nun verdiği ışığa bağımlı. Valako'nun getirdiği yağmurlara ve Rongokurai'nin getirdiği serinliğe de bağımlı. Geceleri Lani Hua'nın ve sonra kızı Arohongui'nin verdiği ışıkta avlanırdık. Gördüğün gibi, en baştan varoluşumuzun tüm yaşamla ayrılmaz biçimde bağlı olduğunu... ve onlarınkinin de bizimkiyle bağlı olduğunu fark ettik. Bazı kabileler bu bağı görmeyecek kadar kör ya da kibirli, biz de hepimiz gelişelim diye onları aşırılıklarından geri çekmeye çalışıyoruz."
+    },
+    {
+      "id": "MaataGossipTheHallsOfTheDead",
+      "topic": "Maata Gossip The Halls Of The Dead",
+      "en": "While I greatly enjoy advising generations of Karui that come to us for wisdom, I do wonder if the Halls of the Dead are a good idea in and of themselves. Hinekora brings our souls here after we die, but where do the souls of other peoples go? Where would we have gone? We assume the alternative is oblivion, but nobody knows for certain. These unanswerable questions plague me at night, when I am trying to sleep.",
+      "tr": "Bilgelik için bize gelen nesiller boyu Karui'ye öğüt vermekten çok hoşlansam da Halls of the Dead'in kendi başına iyi bir fikir olup olmadığını merak ediyorum. Hinekora öldükten sonra ruhlarımızı buraya getiriyor ama diğer halkların ruhları nereye gidiyor? Biz nereye giderdik? Alternatifin yok oluş olduğunu varsayıyoruz ama kimse kesin bilmiyor. Bu cevapsız sorular uyumaya çalışırken geceleri beni rahatsız ediyor."
+    },
+    {
+      "id": "MaataOnTheCaaltu",
+      "topic": "Maata On The Caaltu",
+      "en": "The Caaltu? I vaguely recall hearing about them once as a child, but they were long before my time.",
+      "tr": "Caaltu mu? Çocukken bir kez onlardan söz edildiğini belli belirsiz hatırlıyorum ama benim zamanımdan çok önceydiler."
+    },
+    {
+      "id": "MaataOnKahuturoa",
+      "topic": "Maata On Kahuturoa",
+      "en": "Kahuturoa has been here the longest of any of us, since the Halls of the Dead were first forged by Hinekora. It feels strange saying this, because I look so much older, but I worry about the effect the years are having on him...",
+      "tr": "Kahuturoa, Halls of the Dead ilk kez Hinekora tarafından dövüldüğünden beri aramızda en uzun süredir burada. Bunu söylemek tuhaf geliyor, çünkü çok daha yaşlı görünüyorum ama yılların ona etkisinden endişeleniyorum..."
+    },
+    {
+      "id": "MaataOnDeath",
+      "topic": "Maata On Death",
+      "en": "Alone among the warriors here, I lived my full life, and died of old age. I consider it a mark not of cowardice, but of a master strategist who was never defeated.",
+      "tr": "Buradaki savaşçılar arasında yalnızca ben bütün hayatımı yaşadım ve yaşlılıktan öldüm. Bunu korkaklığın değil, hiç yenilmemiş usta bir stratejistin işareti sayıyorum."
+    },
+    {
+      "id": "MaataConversationWithKahuOne",
+      "topic": "Maata Conversation With Kahu One",
+      "en": "Kahuturoa, how goes it?",
+      "tr": "Kahuturoa, nasıl gidiyor?"
+    },
+    {
+      "id": "MaataConversationWithKahuTwo",
+      "topic": "Maata Conversation With Kahu Two",
+      "en": "And I thought I was hard of hearing!",
+      "tr": "Kulaklarımın ağır işittiğini sanıyordum!"
+    }
+  ]
+}
