@@ -7,10 +7,8 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 |---|---|---|---|
 | `betrayal` | 11 / 2404 | 2 | [ ] |
 | `maven` | 0 / 2170 | 3 | [ ] |
-| `cosmetic` | 13 / 1990 | 17 | [ ] |
+| `cosmetic` | 13 / 1951 | 16 | [ ] |
 | `atlas` | 2 / 1794 | 30 | [ ] |
-| `trial-of-the-ancestors` | 1442 / 1445 | 12 | [ ] |
-| `breach` | 626 / 627 | 14 | [ ] |
 | `synthesis` | 415 / 415 | 4 | [x] |
 | `bestiary` | 46 / 46 | 1 | [x] |
 | `incursion` | 62 / 62 | 2 | [x] |
@@ -23,10 +21,12 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `unsorted-boss-shouts` | 237 / 237 | 16 | [x] |
 | `ultimatum` | 1015 / 1015 | 3 | [x] |
 | `expedition` | 807 / 807 | 8 | [x] |
+| `trial-of-the-ancestors` | 1442 / 1442 | 12 | [x] |
 | `affliction` | 323 / 323 | 6 | [x] |
 | `necropolis` | 166 / 166 | 1 | [x] |
 | `settlers-of-kalguur` | 1478 / 1478 | 12 | [x] |
 | `mercenaries` | 3015 / 3015 | 16 | [x] |
+| `breach` | 626 / 626 | 14 | [x] |
 | `mirage` | 414 / 414 | 10 | [x] |
 | `deepwater` | 827 / 827 | 11 | [x] |
 | `abyss` | 3 / 3 | 1 | [x] |

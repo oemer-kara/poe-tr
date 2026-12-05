@@ -74,7 +74,7 @@ function main() {
   const done = translatedIds();
   const byLeague = new Map(); // league -> speaker -> rows
   for (const r of rows) {
-    if (!r.Text?.trim()) continue;
+    if (!r.Text?.trim() || r.Text.startsWith('[DNT]')) continue; // placeholder rows are never translated
     const c = classify(r.Mono_AudioFile);
     if (!c) continue;
     const speakers = byLeague.get(c.league) ?? new Map();

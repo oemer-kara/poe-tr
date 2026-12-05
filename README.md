@@ -167,10 +167,8 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 |-----|---------|-------|
 | `betrayal` | 11 / 2404 | 🚧 Devam ediyor |
 | `maven` | 0 / 2170 | ⏳ Bekliyor |
-| `cosmetic` | 13 / 1990 | 🚧 Devam ediyor |
+| `cosmetic` | 13 / 1951 | 🚧 Devam ediyor |
 | `atlas` | 2 / 1794 | 🚧 Devam ediyor |
-| `trial-of-the-ancestors` | 1442 / 1445 | 🚧 Devam ediyor |
-| `breach` | 626 / 627 | 🚧 Devam ediyor |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
 | `bestiary` | 46 / 46 | ✅ Tamamlandı |
 | `incursion` | 62 / 62 | ✅ Tamamlandı |
@@ -183,10 +181,12 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `unsorted-boss-shouts` | 237 / 237 | ✅ Tamamlandı |
 | `ultimatum` | 1015 / 1015 | ✅ Tamamlandı |
 | `expedition` | 807 / 807 | ✅ Tamamlandı |
+| `trial-of-the-ancestors` | 1442 / 1442 | ✅ Tamamlandı |
 | `affliction` | 323 / 323 | ✅ Tamamlandı |
 | `necropolis` | 166 / 166 | ✅ Tamamlandı |
 | `settlers-of-kalguur` | 1478 / 1478 | ✅ Tamamlandı |
 | `mercenaries` | 3015 / 3015 | ✅ Tamamlandı |
+| `breach` | 626 / 626 | ✅ Tamamlandı |
 | `mirage` | 414 / 414 | ✅ Tamamlandı |
 | `deepwater` | 827 / 827 | ✅ Tamamlandı |
 | `abyss` | 3 / 3 | ✅ Tamamlandı |
