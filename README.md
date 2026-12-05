@@ -165,7 +165,6 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
 |-----|---------|-------|
-| `cosmetic` | 13 / 1951 | 🚧 Devam ediyor |
 | `atlas` | 1794 / 1794 | ✅ Tamamlandı |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
 | `betrayal` | 2404 / 2404 | ✅ Tamamlandı |
@@ -181,6 +180,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `maven` | 2170 / 2170 | ✅ Tamamlandı |
 | `ultimatum` | 1015 / 1015 | ✅ Tamamlandı |
 | `expedition` | 807 / 807 | ✅ Tamamlandı |
+| `cosmetic` | 1951 / 1951 | ✅ Tamamlandı |
 | `trial-of-the-ancestors` | 1442 / 1442 | ✅ Tamamlandı |
 | `affliction` | 323 / 323 | ✅ Tamamlandı |
 | `necropolis` | 166 / 166 | ✅ Tamamlandı |

@@ -1,0 +1,594 @@
+{
+  "npc": "TemplarZealotSpirit_WeaponEffect",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "TemplarZealotSpiritAttackRandom",
+      "topic": "Templar Zealot Spirit Attack Random",
+      "en": "Divine fury!",
+      "tr": "İlahi öfke!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack2",
+      "topic": "Templar Zealot Spirit Attack 2",
+      "en": "Divine fury!",
+      "tr": "İlahi öfke!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack3",
+      "topic": "Templar Zealot Spirit Attack 3",
+      "en": "Divine fury!",
+      "tr": "İlahi öfke!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack4",
+      "topic": "Templar Zealot Spirit Attack 4",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack5",
+      "topic": "Templar Zealot Spirit Attack 5",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack6",
+      "topic": "Templar Zealot Spirit Attack 6",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack7",
+      "topic": "Templar Zealot Spirit Attack 7",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack8",
+      "topic": "Templar Zealot Spirit Attack 8",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack9",
+      "topic": "Templar Zealot Spirit Attack 9",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack10",
+      "topic": "Templar Zealot Spirit Attack 10",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack11",
+      "topic": "Templar Zealot Spirit Attack 11",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack12",
+      "topic": "Templar Zealot Spirit Attack 12",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack13",
+      "topic": "Templar Zealot Spirit Attack 13",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack14",
+      "topic": "Templar Zealot Spirit Attack 14",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack15",
+      "topic": "Templar Zealot Spirit Attack 15",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack16",
+      "topic": "Templar Zealot Spirit Attack 16",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack17",
+      "topic": "Templar Zealot Spirit Attack 17",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack18",
+      "topic": "Templar Zealot Spirit Attack 18",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack19",
+      "topic": "Templar Zealot Spirit Attack 19",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack20",
+      "topic": "Templar Zealot Spirit Attack 20",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "TemplarZealotSpiritAttack21",
+      "topic": "Templar Zealot Spirit Attack 21",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "TemplarZealotSpiritKillRandom",
+      "topic": "Templar Zealot Spirit Kill Random",
+      "en": "For righteousness!",
+      "tr": "Doğruluk için!"
+    },
+    {
+      "id": "TemplarZealotSpiritKill2",
+      "topic": "Templar Zealot Spirit Kill 2",
+      "en": "For righteousness!",
+      "tr": "Doğruluk için!"
+    },
+    {
+      "id": "TemplarZealotSpiritKill3",
+      "topic": "Templar Zealot Spirit Kill 3",
+      "en": "For righteousness!",
+      "tr": "Doğruluk için!"
+    },
+    {
+      "id": "TemplarZealotSpiritKill4",
+      "topic": "Templar Zealot Spirit Kill 4",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "TemplarZealotSpiritKill5",
+      "topic": "Templar Zealot Spirit Kill 5",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "TemplarZealotSpiritKill6",
+      "topic": "Templar Zealot Spirit Kill 6",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "TemplarZealotSpiritKill7",
+      "topic": "Templar Zealot Spirit Kill 7",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "TemplarZealotSpiritKill8",
+      "topic": "Templar Zealot Spirit Kill 8",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "TemplarZealotSpiritKill9",
+      "topic": "Templar Zealot Spirit Kill 9",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "TemplarZealotSpiritKill10",
+      "topic": "Templar Zealot Spirit Kill 10",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "TemplarZealotSpiritKill11",
+      "topic": "Templar Zealot Spirit Kill 11",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "TemplarZealotSpiritKill12",
+      "topic": "Templar Zealot Spirit Kill 12",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "TemplarZealotSpiritKill13",
+      "topic": "Templar Zealot Spirit Kill 13",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "TemplarZealotSpiritKill14",
+      "topic": "Templar Zealot Spirit Kill 14",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "TemplarZealotSpiritKill15",
+      "topic": "Templar Zealot Spirit Kill 15",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "TemplarZealotSpiritKill16",
+      "topic": "Templar Zealot Spirit Kill 16",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "TemplarZealotSpiritKillBossRandom",
+      "topic": "Templar Zealot Spirit Kill Boss Random",
+      "en": "Claimed by the divine light!",
+      "tr": "İlahi ışık onu aldı!"
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss2",
+      "topic": "Templar Zealot Spirit Kill Boss 2",
+      "en": "Claimed by the divine light!",
+      "tr": "İlahi ışık onu aldı!"
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss3",
+      "topic": "Templar Zealot Spirit Kill Boss 3",
+      "en": "Claimed by the divine light!",
+      "tr": "İlahi ışık onu aldı!"
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss4",
+      "topic": "Templar Zealot Spirit Kill Boss 4",
+      "en": "Claimed by the divine light!",
+      "tr": "İlahi ışık onu aldı!"
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss5",
+      "topic": "Templar Zealot Spirit Kill Boss 5",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss6",
+      "topic": "Templar Zealot Spirit Kill Boss 6",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss7",
+      "topic": "Templar Zealot Spirit Kill Boss 7",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss8",
+      "topic": "Templar Zealot Spirit Kill Boss 8",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss9",
+      "topic": "Templar Zealot Spirit Kill Boss 9",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "TemplarZealotSpiritKillBoss10",
+      "topic": "Templar Zealot Spirit Kill Boss 10",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "TemplarZealotSpiritKillManyRandom",
+      "topic": "Templar Zealot Spirit Kill Many Random",
+      "en": "Purified by flame.",
+      "tr": "Alevle arındı."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany2",
+      "topic": "Templar Zealot Spirit Kill Many 2",
+      "en": "Purified by flame.",
+      "tr": "Alevle arındı."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany3",
+      "topic": "Templar Zealot Spirit Kill Many 3",
+      "en": "Purified by flame.",
+      "tr": "Alevle arındı."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany4",
+      "topic": "Templar Zealot Spirit Kill Many 4",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany5",
+      "topic": "Templar Zealot Spirit Kill Many 5",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany6",
+      "topic": "Templar Zealot Spirit Kill Many 6",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany7",
+      "topic": "Templar Zealot Spirit Kill Many 7",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany8",
+      "topic": "Templar Zealot Spirit Kill Many 8",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany9",
+      "topic": "Templar Zealot Spirit Kill Many 9",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany10",
+      "topic": "Templar Zealot Spirit Kill Many 10",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany11",
+      "topic": "Templar Zealot Spirit Kill Many 11",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany12",
+      "topic": "Templar Zealot Spirit Kill Many 12",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillMany13",
+      "topic": "Templar Zealot Spirit Kill Many 13",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUniqueRandom",
+      "topic": "Templar Zealot Spirit Kill Unique Random",
+      "en": "Another heretic slain.",
+      "tr": "Bir kâfir daha öldü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique2",
+      "topic": "Templar Zealot Spirit Kill Unique 2",
+      "en": "Another heretic slain.",
+      "tr": "Bir kâfir daha öldü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique3",
+      "topic": "Templar Zealot Spirit Kill Unique 3",
+      "en": "Another heretic slain.",
+      "tr": "Bir kâfir daha öldü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique4",
+      "topic": "Templar Zealot Spirit Kill Unique 4",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique5",
+      "topic": "Templar Zealot Spirit Kill Unique 5",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique6",
+      "topic": "Templar Zealot Spirit Kill Unique 6",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique7",
+      "topic": "Templar Zealot Spirit Kill Unique 7",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique8",
+      "topic": "Templar Zealot Spirit Kill Unique 8",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "TemplarZealotSpiritKillUnique9",
+      "topic": "Templar Zealot Spirit Kill Unique 9",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "TemplarZealotSpiritNewAreaRandom",
+      "topic": "Templar Zealot Spirit New Area Random",
+      "en": "Reap what you sow.",
+      "tr": "Ne ekersen onu biçersin."
+    },
+    {
+      "id": "TemplarZealotSpiritNewArea2",
+      "topic": "Templar Zealot Spirit New Area 2",
+      "en": "Reap what you sow.",
+      "tr": "Ne ekersen onu biçersin."
+    },
+    {
+      "id": "TemplarZealotSpiritNewArea3",
+      "topic": "Templar Zealot Spirit New Area 3",
+      "en": "Reap what you sow.",
+      "tr": "Ne ekersen onu biçersin."
+    },
+    {
+      "id": "TemplarZealotSpiritNewArea4",
+      "topic": "Templar Zealot Spirit New Area 4",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "TemplarZealotSpiritNewArea5",
+      "topic": "Templar Zealot Spirit New Area 5",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "TemplarZealotSpiritNewArea6",
+      "topic": "Templar Zealot Spirit New Area 6",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "TemplarZealotSpiritNewArea7",
+      "topic": "Templar Zealot Spirit New Area 7",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "TemplarZealotSpiritNewArea8",
+      "topic": "Templar Zealot Spirit New Area 8",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "TemplarZealotSpiritNoKillsRandom",
+      "topic": "Templar Zealot Spirit No Kills Random",
+      "en": "The wicked must not be allowed to rest!",
+      "tr": "Günahkârlara dinlenmek yok!"
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills2",
+      "topic": "Templar Zealot Spirit No Kills 2",
+      "en": "The wicked must not be allowed to rest!",
+      "tr": "Günahkârlara dinlenmek yok!"
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills3",
+      "topic": "Templar Zealot Spirit No Kills 3",
+      "en": "The wicked must not be allowed to rest!",
+      "tr": "Günahkârlara dinlenmek yok!"
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills4",
+      "topic": "Templar Zealot Spirit No Kills 4",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills5",
+      "topic": "Templar Zealot Spirit No Kills 5",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills6",
+      "topic": "Templar Zealot Spirit No Kills 6",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills7",
+      "topic": "Templar Zealot Spirit No Kills 7",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills8",
+      "topic": "Templar Zealot Spirit No Kills 8",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "TemplarZealotSpiritNoKills9",
+      "topic": "Templar Zealot Spirit No Kills 9",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "TemplarZealotSpiritRandom",
+      "topic": "Templar Zealot Spirit Random",
+      "en": "Innocence presides over us all.",
+      "tr": "Innocence hepimizin üstünde hüküm sürer."
+    },
+    {
+      "id": "TemplarZealotSpirit2",
+      "topic": "Templar Zealot Spirit 2",
+      "en": "Innocence presides over us all.",
+      "tr": "Innocence hepimizin üstünde hüküm sürer."
+    },
+    {
+      "id": "TemplarZealotSpirit3",
+      "topic": "Templar Zealot Spirit 3",
+      "en": "Innocence presides over us all.",
+      "tr": "Innocence hepimizin üstünde hüküm sürer."
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdleRandom",
+      "topic": "Templar Zealot Spirit Town Idle Random",
+      "en": "Idling will not serve us.",
+      "tr": "Boş durmak işimize yaramaz."
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle2",
+      "topic": "Templar Zealot Spirit Town Idle 2",
+      "en": "Idling will not serve us.",
+      "tr": "Boş durmak işimize yaramaz."
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle3",
+      "topic": "Templar Zealot Spirit Town Idle 3",
+      "en": "Idling will not serve us.",
+      "tr": "Boş durmak işimize yaramaz."
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle4",
+      "topic": "Templar Zealot Spirit Town Idle 4",
+      "en": "Idling will not serve us.",
+      "tr": "Boş durmak işimize yaramaz."
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle5",
+      "topic": "Templar Zealot Spirit Town Idle 5",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle6",
+      "topic": "Templar Zealot Spirit Town Idle 6",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle7",
+      "topic": "Templar Zealot Spirit Town Idle 7",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle8",
+      "topic": "Templar Zealot Spirit Town Idle 8",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    },
+    {
+      "id": "TemplarZealotSpiritTownIdle9",
+      "topic": "Templar Zealot Spirit Town Idle 9",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    }
+  ]
+}

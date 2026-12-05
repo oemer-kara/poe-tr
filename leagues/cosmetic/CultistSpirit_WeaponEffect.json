@@ -1,0 +1,594 @@
+{
+  "npc": "CultistSpirit_WeaponEffect",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "CultistSpiritAttackRandom",
+      "topic": "Cultist Spirit Attack Random",
+      "en": "Sacrifice them!",
+      "tr": "Kurban edin onları!"
+    },
+    {
+      "id": "CultistSpiritAttack2",
+      "topic": "Cultist Spirit Attack 2",
+      "en": "Sacrifice them!",
+      "tr": "Kurban edin onları!"
+    },
+    {
+      "id": "CultistSpiritAttack3",
+      "topic": "Cultist Spirit Attack 3",
+      "en": "Sacrifice them!",
+      "tr": "Kurban edin onları!"
+    },
+    {
+      "id": "CultistSpiritAttack4",
+      "topic": "Cultist Spirit Attack 4",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "CultistSpiritAttack5",
+      "topic": "Cultist Spirit Attack 5",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "CultistSpiritAttack6",
+      "topic": "Cultist Spirit Attack 6",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "CultistSpiritAttack7",
+      "topic": "Cultist Spirit Attack 7",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "CultistSpiritAttack8",
+      "topic": "Cultist Spirit Attack 8",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "CultistSpiritAttack9",
+      "topic": "Cultist Spirit Attack 9",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "CultistSpiritAttack10",
+      "topic": "Cultist Spirit Attack 10",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "CultistSpiritAttack11",
+      "topic": "Cultist Spirit Attack 11",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "CultistSpiritAttack12",
+      "topic": "Cultist Spirit Attack 12",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "CultistSpiritAttack13",
+      "topic": "Cultist Spirit Attack 13",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "CultistSpiritAttack14",
+      "topic": "Cultist Spirit Attack 14",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "CultistSpiritAttack15",
+      "topic": "Cultist Spirit Attack 15",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "CultistSpiritAttack16",
+      "topic": "Cultist Spirit Attack 16",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "CultistSpiritAttack17",
+      "topic": "Cultist Spirit Attack 17",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "CultistSpiritAttack18",
+      "topic": "Cultist Spirit Attack 18",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "CultistSpiritAttack19",
+      "topic": "Cultist Spirit Attack 19",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "CultistSpiritAttack20",
+      "topic": "Cultist Spirit Attack 20",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "CultistSpiritAttack21",
+      "topic": "Cultist Spirit Attack 21",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "CultistSpiritKillRandom",
+      "topic": "Cultist Spirit Kill Random",
+      "en": "More for the slaughter.",
+      "tr": "Kesim için daha fazlası."
+    },
+    {
+      "id": "CultistSpiritKill2",
+      "topic": "Cultist Spirit Kill 2",
+      "en": "More for the slaughter.",
+      "tr": "Kesim için daha fazlası."
+    },
+    {
+      "id": "CultistSpiritKill3",
+      "topic": "Cultist Spirit Kill 3",
+      "en": "More for the slaughter.",
+      "tr": "Kesim için daha fazlası."
+    },
+    {
+      "id": "CultistSpiritKill4",
+      "topic": "Cultist Spirit Kill 4",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "CultistSpiritKill5",
+      "topic": "Cultist Spirit Kill 5",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "CultistSpiritKill6",
+      "topic": "Cultist Spirit Kill 6",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "CultistSpiritKill7",
+      "topic": "Cultist Spirit Kill 7",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "CultistSpiritKill8",
+      "topic": "Cultist Spirit Kill 8",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "CultistSpiritKill9",
+      "topic": "Cultist Spirit Kill 9",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "CultistSpiritKill10",
+      "topic": "Cultist Spirit Kill 10",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "CultistSpiritKill11",
+      "topic": "Cultist Spirit Kill 11",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "CultistSpiritKill12",
+      "topic": "Cultist Spirit Kill 12",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "CultistSpiritKill13",
+      "topic": "Cultist Spirit Kill 13",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "CultistSpiritKill14",
+      "topic": "Cultist Spirit Kill 14",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "CultistSpiritKill15",
+      "topic": "Cultist Spirit Kill 15",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "CultistSpiritKill16",
+      "topic": "Cultist Spirit Kill 16",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "CultistSpiritKillBossRandom",
+      "topic": "Cultist Spirit Kill Boss Random",
+      "en": "And now, to harvest its organs...",
+      "tr": "Şimdi de organlarını toplayalım..."
+    },
+    {
+      "id": "CultistSpiritKillBoss2",
+      "topic": "Cultist Spirit Kill Boss 2",
+      "en": "And now, to harvest its organs...",
+      "tr": "Şimdi de organlarını toplayalım..."
+    },
+    {
+      "id": "CultistSpiritKillBoss3",
+      "topic": "Cultist Spirit Kill Boss 3",
+      "en": "And now, to harvest its organs...",
+      "tr": "Şimdi de organlarını toplayalım..."
+    },
+    {
+      "id": "CultistSpiritKillBoss4",
+      "topic": "Cultist Spirit Kill Boss 4",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "CultistSpiritKillBoss5",
+      "topic": "Cultist Spirit Kill Boss 5",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "CultistSpiritKillBoss6",
+      "topic": "Cultist Spirit Kill Boss 6",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "CultistSpiritKillBoss7",
+      "topic": "Cultist Spirit Kill Boss 7",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "CultistSpiritKillBoss8",
+      "topic": "Cultist Spirit Kill Boss 8",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "CultistSpiritKillBoss9",
+      "topic": "Cultist Spirit Kill Boss 9",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "CultistSpiritKillManyRandom",
+      "topic": "Cultist Spirit Kill Many Random",
+      "en": "Annihilation.",
+      "tr": "Yok oluş."
+    },
+    {
+      "id": "CultistSpiritKillMany2",
+      "topic": "Cultist Spirit Kill Many 2",
+      "en": "Annihilation.",
+      "tr": "Yok oluş."
+    },
+    {
+      "id": "CultistSpiritKillMany3",
+      "topic": "Cultist Spirit Kill Many 3",
+      "en": "Annihilation.",
+      "tr": "Yok oluş."
+    },
+    {
+      "id": "CultistSpiritKillMany4",
+      "topic": "Cultist Spirit Kill Many 4",
+      "en": "Annihilation.",
+      "tr": "Yok oluş."
+    },
+    {
+      "id": "CultistSpiritKillMany5",
+      "topic": "Cultist Spirit Kill Many 5",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "CultistSpiritKillMany6",
+      "topic": "Cultist Spirit Kill Many 6",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "CultistSpiritKillMany7",
+      "topic": "Cultist Spirit Kill Many 7",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "CultistSpiritKillMany8",
+      "topic": "Cultist Spirit Kill Many 8",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "CultistSpiritKillMany9",
+      "topic": "Cultist Spirit Kill Many 9",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "CultistSpiritKillMany10",
+      "topic": "Cultist Spirit Kill Many 10",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "CultistSpiritKillMany11",
+      "topic": "Cultist Spirit Kill Many 11",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "CultistSpiritKillMany12",
+      "topic": "Cultist Spirit Kill Many 12",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "CultistSpiritKillMany13",
+      "topic": "Cultist Spirit Kill Many 13",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "CultistSpiritKillMany14",
+      "topic": "Cultist Spirit Kill Many 14",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "CultistSpiritKillUniqueRandom",
+      "topic": "Cultist Spirit Kill Unique Random",
+      "en": "Drain their blood...",
+      "tr": "Kanlarını çek..."
+    },
+    {
+      "id": "CultistSpiritKillUnique2",
+      "topic": "Cultist Spirit Kill Unique 2",
+      "en": "Drain their blood...",
+      "tr": "Kanlarını çek..."
+    },
+    {
+      "id": "CultistSpiritKillUnique3",
+      "topic": "Cultist Spirit Kill Unique 3",
+      "en": "Drain their blood...",
+      "tr": "Kanlarını çek..."
+    },
+    {
+      "id": "CultistSpiritKillUnique4",
+      "topic": "Cultist Spirit Kill Unique 4",
+      "en": "Drain their blood...",
+      "tr": "Kanlarını çek..."
+    },
+    {
+      "id": "CultistSpiritKillUnique5",
+      "topic": "Cultist Spirit Kill Unique 5",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "CultistSpiritKillUnique6",
+      "topic": "Cultist Spirit Kill Unique 6",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "CultistSpiritKillUnique7",
+      "topic": "Cultist Spirit Kill Unique 7",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "CultistSpiritKillUnique8",
+      "topic": "Cultist Spirit Kill Unique 8",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "CultistSpiritKillUnique9",
+      "topic": "Cultist Spirit Kill Unique 9",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "CultistSpiritKillUnique10",
+      "topic": "Cultist Spirit Kill Unique 10",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "CultistSpiritNewAreaRandom",
+      "topic": "Cultist Spirit New Area Random",
+      "en": "Conquer these lands.",
+      "tr": "Şu toprakları fethet."
+    },
+    {
+      "id": "CultistSpiritNewArea2",
+      "topic": "Cultist Spirit New Area 2",
+      "en": "Conquer these lands.",
+      "tr": "Şu toprakları fethet."
+    },
+    {
+      "id": "CultistSpiritNewArea3",
+      "topic": "Cultist Spirit New Area 3",
+      "en": "Conquer these lands.",
+      "tr": "Şu toprakları fethet."
+    },
+    {
+      "id": "CultistSpiritNewArea4",
+      "topic": "Cultist Spirit New Area 4",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "CultistSpiritNewArea5",
+      "topic": "Cultist Spirit New Area 5",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "CultistSpiritNewArea6",
+      "topic": "Cultist Spirit New Area 6",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "CultistSpiritNewArea7",
+      "topic": "Cultist Spirit New Area 7",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "CultistSpiritNewArea8",
+      "topic": "Cultist Spirit New Area 8",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "CultistSpiritNoKillRandom",
+      "topic": "Cultist Spirit No Kill Random",
+      "en": "I thirst for blood...",
+      "tr": "Kana susadım..."
+    },
+    {
+      "id": "CultistSpiritNoKill2",
+      "topic": "Cultist Spirit No Kill 2",
+      "en": "I thirst for blood...",
+      "tr": "Kana susadım..."
+    },
+    {
+      "id": "CultistSpiritNoKill3",
+      "topic": "Cultist Spirit No Kill 3",
+      "en": "I thirst for blood...",
+      "tr": "Kana susadım..."
+    },
+    {
+      "id": "CultistSpiritNoKill4",
+      "topic": "Cultist Spirit No Kill 4",
+      "en": "I thirst for blood...",
+      "tr": "Kana susadım..."
+    },
+    {
+      "id": "CultistSpiritNoKill5",
+      "topic": "Cultist Spirit No Kill 5",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "CultistSpiritNoKill6",
+      "topic": "Cultist Spirit No Kill 6",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "CultistSpiritNoKill7",
+      "topic": "Cultist Spirit No Kill 7",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "CultistSpiritNoKill8",
+      "topic": "Cultist Spirit No Kill 8",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "CultistSpiritNoKill9",
+      "topic": "Cultist Spirit No Kill 9",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "CultistSpiritNoKill10",
+      "topic": "Cultist Spirit No Kill 10",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "CultistSpiritRandom",
+      "topic": "Cultist Spirit Random",
+      "en": "Don't we make a fine pair?",
+      "tr": "Çok yakışıyoruz, değil mi?"
+    },
+    {
+      "id": "CultistSpirit2",
+      "topic": "Cultist Spirit 2",
+      "en": "Don't we make a fine pair?",
+      "tr": "Çok yakışıyoruz, değil mi?"
+    },
+    {
+      "id": "CultistSpiritTownIdleRandom",
+      "topic": "Cultist Spirit Town Idle Random",
+      "en": "Wreak some havoc!",
+      "tr": "Biraz belâ çıkaralım!"
+    },
+    {
+      "id": "CultistSpiritTownIdle2",
+      "topic": "Cultist Spirit Town Idle 2",
+      "en": "Wreak some havoc!",
+      "tr": "Biraz belâ çıkaralım!"
+    },
+    {
+      "id": "CultistSpiritTownIdle3",
+      "topic": "Cultist Spirit Town Idle 3",
+      "en": "Wreak some havoc!",
+      "tr": "Biraz belâ çıkaralım!"
+    },
+    {
+      "id": "CultistSpiritTownIdle4",
+      "topic": "Cultist Spirit Town Idle 4",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "CultistSpiritTownIdle5",
+      "topic": "Cultist Spirit Town Idle 5",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "CultistSpiritTownIdle6",
+      "topic": "Cultist Spirit Town Idle 6",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "CultistSpiritTownIdle7",
+      "topic": "Cultist Spirit Town Idle 7",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    },
+    {
+      "id": "CultistSpiritTownIdle8",
+      "topic": "Cultist Spirit Town Idle 8",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    }
+  ]
+}

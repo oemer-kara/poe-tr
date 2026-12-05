@@ -1,0 +1,684 @@
+{
+  "npc": "MercenarySpirit_WeaponEffect",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "MercenarySpiritAttackRandom",
+      "topic": "Mercenary Spirit Attack Random",
+      "en": "[otherworldly screech]",
+      "tr": "[başka dünyadan bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack2",
+      "topic": "Mercenary Spirit Attack 2",
+      "en": "[otherworldly screech]",
+      "tr": "[başka dünyadan bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack3",
+      "topic": "Mercenary Spirit Attack 3",
+      "en": "[otherworldly screech]",
+      "tr": "[başka dünyadan bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack4",
+      "topic": "Mercenary Spirit Attack 4",
+      "en": "[otherworldly screech]",
+      "tr": "[başka dünyadan bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack5",
+      "topic": "Mercenary Spirit Attack 5",
+      "en": "[otherworldly screech]",
+      "tr": "[başka dünyadan bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack6",
+      "topic": "Mercenary Spirit Attack 6",
+      "en": "[otherworldly screech]",
+      "tr": "[başka dünyadan bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack7",
+      "topic": "Mercenary Spirit Attack 7",
+      "en": "[otherworldly screech]",
+      "tr": "[başka dünyadan bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack8",
+      "topic": "Mercenary Spirit Attack 8",
+      "en": "Make your mark upon this world!",
+      "tr": "Bu dünyada izini bırak!"
+    },
+    {
+      "id": "MercenarySpiritAttack9",
+      "topic": "Mercenary Spirit Attack 9",
+      "en": "Make your mark upon this world!",
+      "tr": "Bu dünyada izini bırak!"
+    },
+    {
+      "id": "MercenarySpiritAttack10",
+      "topic": "Mercenary Spirit Attack 10",
+      "en": "Make your mark upon this world!",
+      "tr": "Bu dünyada izini bırak!"
+    },
+    {
+      "id": "MercenarySpiritAttack11",
+      "topic": "Mercenary Spirit Attack 11",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "MercenarySpiritAttack12",
+      "topic": "Mercenary Spirit Attack 12",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "MercenarySpiritAttack13",
+      "topic": "Mercenary Spirit Attack 13",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "MercenarySpiritAttack14",
+      "topic": "Mercenary Spirit Attack 14",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "MercenarySpiritAttack15",
+      "topic": "Mercenary Spirit Attack 15",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "MercenarySpiritAttack16",
+      "topic": "Mercenary Spirit Attack 16",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "MercenarySpiritAttack17",
+      "topic": "Mercenary Spirit Attack 17",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "MercenarySpiritAttack18",
+      "topic": "Mercenary Spirit Attack 18",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "MercenarySpiritAttack19",
+      "topic": "Mercenary Spirit Attack 19",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "MercenarySpiritAttack20",
+      "topic": "Mercenary Spirit Attack 20",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "MercenarySpiritAttack21",
+      "topic": "Mercenary Spirit Attack 21",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "MercenarySpiritAttack22",
+      "topic": "Mercenary Spirit Attack 22",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "MercenarySpiritAttack23",
+      "topic": "Mercenary Spirit Attack 23",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack24",
+      "topic": "Mercenary Spirit Attack 24",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack25",
+      "topic": "Mercenary Spirit Attack 25",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack26",
+      "topic": "Mercenary Spirit Attack 26",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack27",
+      "topic": "Mercenary Spirit Attack 27",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritAttack28",
+      "topic": "Mercenary Spirit Attack 28",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "MercenarySpiritKillRandom",
+      "topic": "Mercenary Spirit Kill Random",
+      "en": "Not bad... for a mortal.",
+      "tr": "Fena değil... bir fani için."
+    },
+    {
+      "id": "MercenarySpiritKill2",
+      "topic": "Mercenary Spirit Kill 2",
+      "en": "Not bad... for a mortal.",
+      "tr": "Fena değil... bir fani için."
+    },
+    {
+      "id": "MercenarySpiritKill3",
+      "topic": "Mercenary Spirit Kill 3",
+      "en": "Not bad... for a mortal.",
+      "tr": "Fena değil... bir fani için."
+    },
+    {
+      "id": "MercenarySpiritKill4",
+      "topic": "Mercenary Spirit Kill 4",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "MercenarySpiritKill5",
+      "topic": "Mercenary Spirit Kill 5",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "MercenarySpiritKill6",
+      "topic": "Mercenary Spirit Kill 6",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "MercenarySpiritKill7",
+      "topic": "Mercenary Spirit Kill 7",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "MercenarySpiritKill8",
+      "topic": "Mercenary Spirit Kill 8",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "MercenarySpiritKill9",
+      "topic": "Mercenary Spirit Kill 9",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "MercenarySpiritKill10",
+      "topic": "Mercenary Spirit Kill 10",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "MercenarySpiritKill11",
+      "topic": "Mercenary Spirit Kill 11",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "MercenarySpiritKill12",
+      "topic": "Mercenary Spirit Kill 12",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "MercenarySpiritKill13",
+      "topic": "Mercenary Spirit Kill 13",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "MercenarySpiritKill14",
+      "topic": "Mercenary Spirit Kill 14",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "MercenarySpiritKill15",
+      "topic": "Mercenary Spirit Kill 15",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "MercenarySpiritKill16",
+      "topic": "Mercenary Spirit Kill 16",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "MercenarySpiritKillBossRandom",
+      "topic": "Mercenary Spirit Kill Boss Random",
+      "en": "A majestic feat.",
+      "tr": "Görkemli bir başarı."
+    },
+    {
+      "id": "MercenarySpiritKillBoss2",
+      "topic": "Mercenary Spirit Kill Boss 2",
+      "en": "A majestic feat.",
+      "tr": "Görkemli bir başarı."
+    },
+    {
+      "id": "MercenarySpiritKillBoss3",
+      "topic": "Mercenary Spirit Kill Boss 3",
+      "en": "A majestic feat.",
+      "tr": "Görkemli bir başarı."
+    },
+    {
+      "id": "MercenarySpiritKillBoss4",
+      "topic": "Mercenary Spirit Kill Boss 4",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "MercenarySpiritKillBoss5",
+      "topic": "Mercenary Spirit Kill Boss 5",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "MercenarySpiritKillBoss6",
+      "topic": "Mercenary Spirit Kill Boss 6",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "MercenarySpiritKillBoss7",
+      "topic": "Mercenary Spirit Kill Boss 7",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "MercenarySpiritKillBoss8",
+      "topic": "Mercenary Spirit Kill Boss 8",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "MercenarySpiritKillBoss9",
+      "topic": "Mercenary Spirit Kill Boss 9",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "MercenarySpiritKillManyRandom",
+      "topic": "Mercenary Spirit Kill Many Random",
+      "en": "A magnificent display of prowess.",
+      "tr": "Yiğitliğin muhteşem bir gösterisi."
+    },
+    {
+      "id": "MercenarySpiritKillMany2",
+      "topic": "Mercenary Spirit Kill Many 2",
+      "en": "A magnificent display of prowess.",
+      "tr": "Yiğitliğin muhteşem bir gösterisi."
+    },
+    {
+      "id": "MercenarySpiritKillMany3",
+      "topic": "Mercenary Spirit Kill Many 3",
+      "en": "A magnificent display of prowess.",
+      "tr": "Yiğitliğin muhteşem bir gösterisi."
+    },
+    {
+      "id": "MercenarySpiritKillMany4",
+      "topic": "Mercenary Spirit Kill Many 4",
+      "en": "A magnificent display of prowess.",
+      "tr": "Yiğitliğin muhteşem bir gösterisi."
+    },
+    {
+      "id": "MercenarySpiritKillMany5",
+      "topic": "Mercenary Spirit Kill Many 5",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "MercenarySpiritKillMany6",
+      "topic": "Mercenary Spirit Kill Many 6",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "MercenarySpiritKillMany7",
+      "topic": "Mercenary Spirit Kill Many 7",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "MercenarySpiritKillMany8",
+      "topic": "Mercenary Spirit Kill Many 8",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "MercenarySpiritKillMany9",
+      "topic": "Mercenary Spirit Kill Many 9",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "MercenarySpiritKillMany10",
+      "topic": "Mercenary Spirit Kill Many 10",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "MercenarySpiritKillMany11",
+      "topic": "Mercenary Spirit Kill Many 11",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "MercenarySpiritKillMany12",
+      "topic": "Mercenary Spirit Kill Many 12",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "MercenarySpiritKillMany13",
+      "topic": "Mercenary Spirit Kill Many 13",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "MercenarySpiritKillMany14",
+      "topic": "Mercenary Spirit Kill Many 14",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "MercenarySpiritKillUniqueRandom",
+      "topic": "Mercenary Spirit Kill Unique Random",
+      "en": "My thirst for such souls shall never be sated.",
+      "tr": "Böyle ruhlara susuzluğum hiç dinmeyecek."
+    },
+    {
+      "id": "MercenarySpiritKillUnique2",
+      "topic": "Mercenary Spirit Kill Unique 2",
+      "en": "My thirst for such souls shall never be sated.",
+      "tr": "Böyle ruhlara susuzluğum hiç dinmeyecek."
+    },
+    {
+      "id": "MercenarySpiritKillUnique3",
+      "topic": "Mercenary Spirit Kill Unique 3",
+      "en": "My thirst for such souls shall never be sated.",
+      "tr": "Böyle ruhlara susuzluğum hiç dinmeyecek."
+    },
+    {
+      "id": "MercenarySpiritKillUnique4",
+      "topic": "Mercenary Spirit Kill Unique 4",
+      "en": "My thirst for such souls shall never be sated.",
+      "tr": "Böyle ruhlara susuzluğum hiç dinmeyecek."
+    },
+    {
+      "id": "MercenarySpiritKillUnique5",
+      "topic": "Mercenary Spirit Kill Unique 5",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "MercenarySpiritKillUnique6",
+      "topic": "Mercenary Spirit Kill Unique 6",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "MercenarySpiritKillUnique7",
+      "topic": "Mercenary Spirit Kill Unique 7",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "MercenarySpiritKillUnique8",
+      "topic": "Mercenary Spirit Kill Unique 8",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "MercenarySpiritKillUnique9",
+      "topic": "Mercenary Spirit Kill Unique 9",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "MercenarySpiritKillUnique10",
+      "topic": "Mercenary Spirit Kill Unique 10",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "MercenarySpiritNewAreaRandom",
+      "topic": "Mercenary Spirit New Area Random",
+      "en": "Feast your eyes upon this hallowed world.",
+      "tr": "Gözlerini bu kutsal dünyaya doyur."
+    },
+    {
+      "id": "MercenarySpiritNewArea2",
+      "topic": "Mercenary Spirit New Area 2",
+      "en": "Feast your eyes upon this hallowed world.",
+      "tr": "Gözlerini bu kutsal dünyaya doyur."
+    },
+    {
+      "id": "MercenarySpiritNewArea3",
+      "topic": "Mercenary Spirit New Area 3",
+      "en": "Feast your eyes upon this hallowed world.",
+      "tr": "Gözlerini bu kutsal dünyaya doyur."
+    },
+    {
+      "id": "MercenarySpiritNewArea4",
+      "topic": "Mercenary Spirit New Area 4",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "MercenarySpiritNewArea5",
+      "topic": "Mercenary Spirit New Area 5",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "MercenarySpiritNewArea6",
+      "topic": "Mercenary Spirit New Area 6",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "MercenarySpiritNewArea7",
+      "topic": "Mercenary Spirit New Area 7",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "MercenarySpiritNewArea8",
+      "topic": "Mercenary Spirit New Area 8",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "MercenarySpiritNoKillsRandom",
+      "topic": "Mercenary Spirit No Kills Random",
+      "en": "There are souls yet to be claimed...",
+      "tr": "Alınacak ruhlar var daha..."
+    },
+    {
+      "id": "MercenarySpiritNoKills2",
+      "topic": "Mercenary Spirit No Kills 2",
+      "en": "There are souls yet to be claimed...",
+      "tr": "Alınacak ruhlar var daha..."
+    },
+    {
+      "id": "MercenarySpiritNoKills3",
+      "topic": "Mercenary Spirit No Kills 3",
+      "en": "There are souls yet to be claimed...",
+      "tr": "Alınacak ruhlar var daha..."
+    },
+    {
+      "id": "MercenarySpiritNoKills4",
+      "topic": "Mercenary Spirit No Kills 4",
+      "en": "There are souls yet to be claimed...",
+      "tr": "Alınacak ruhlar var daha..."
+    },
+    {
+      "id": "MercenarySpiritNoKills5",
+      "topic": "Mercenary Spirit No Kills 5",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "MercenarySpiritNoKills6",
+      "topic": "Mercenary Spirit No Kills 6",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "MercenarySpiritNoKills7",
+      "topic": "Mercenary Spirit No Kills 7",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "MercenarySpiritNoKills8",
+      "topic": "Mercenary Spirit No Kills 8",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "MercenarySpiritNoKills9",
+      "topic": "Mercenary Spirit No Kills 9",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "MercenarySpiritNoKills10",
+      "topic": "Mercenary Spirit No Kills 10",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "MercenarySpiritRandom",
+      "topic": "Mercenary Spirit Random",
+      "en": "Do not ignore the unmistakable call of the void...",
+      "tr": "Boşluğun yadsınamaz çağrısını duymazdan gelme..."
+    },
+    {
+      "id": "MercenarySpirit2",
+      "topic": "Mercenary Spirit 2",
+      "en": "Do not ignore the unmistakable call of the void...",
+      "tr": "Boşluğun yadsınamaz çağrısını duymazdan gelme..."
+    },
+    {
+      "id": "MercenarySpirit3",
+      "topic": "Mercenary Spirit 3",
+      "en": "Do not ignore the unmistakable call of the void...",
+      "tr": "Boşluğun yadsınamaz çağrısını duymazdan gelme..."
+    },
+    {
+      "id": "MercenarySpirit4",
+      "topic": "Mercenary Spirit 4",
+      "en": "Do not ignore the unmistakable call of the void...",
+      "tr": "Boşluğun yadsınamaz çağrısını duymazdan gelme..."
+    },
+    {
+      "id": "MercenarySpirit5",
+      "topic": "Mercenary Spirit 5",
+      "en": "The void calls...",
+      "tr": "Boşluk çağırıyor..."
+    },
+    {
+      "id": "MercenarySpirit6",
+      "topic": "Mercenary Spirit 6",
+      "en": "The void calls...",
+      "tr": "Boşluk çağırıyor..."
+    },
+    {
+      "id": "MercenarySpirit7",
+      "topic": "Mercenary Spirit 7",
+      "en": "The void calls...",
+      "tr": "Boşluk çağırıyor..."
+    },
+    {
+      "id": "MercenarySpirit8",
+      "topic": "Mercenary Spirit 8",
+      "en": "The void calls...",
+      "tr": "Boşluk çağırıyor..."
+    },
+    {
+      "id": "MercenarySpirit9",
+      "topic": "Mercenary Spirit 9",
+      "en": "The void calls...",
+      "tr": "Boşluk çağırıyor..."
+    },
+    {
+      "id": "MercenarySpiritTownIdleRandom",
+      "topic": "Mercenary Spirit Town Idle Random",
+      "en": "The cosmos itself yearns for bloodshed...",
+      "tr": "Kozmosun kendisi kan dökülmesini istiyor..."
+    },
+    {
+      "id": "MercenarySpiritTownIdle2",
+      "topic": "Mercenary Spirit Town Idle 2",
+      "en": "The cosmos itself yearns for bloodshed...",
+      "tr": "Kozmosun kendisi kan dökülmesini istiyor..."
+    },
+    {
+      "id": "MercenarySpiritTownIdle3",
+      "topic": "Mercenary Spirit Town Idle 3",
+      "en": "The cosmos itself yearns for bloodshed...",
+      "tr": "Kozmosun kendisi kan dökülmesini istiyor..."
+    },
+    {
+      "id": "MercenarySpiritTownIdle4",
+      "topic": "Mercenary Spirit Town Idle 4",
+      "en": "The cosmos itself yearns for bloodshed...",
+      "tr": "Kozmosun kendisi kan dökülmesini istiyor..."
+    },
+    {
+      "id": "MercenarySpiritTownIdle5",
+      "topic": "Mercenary Spirit Town Idle 5",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "MercenarySpiritTownIdle6",
+      "topic": "Mercenary Spirit Town Idle 6",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "MercenarySpiritTownIdle7",
+      "topic": "Mercenary Spirit Town Idle 7",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "MercenarySpiritTownIdle8",
+      "topic": "Mercenary Spirit Town Idle 8",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    },
+    {
+      "id": "MercenarySpiritTownIdle9",
+      "topic": "Mercenary Spirit Town Idle 9",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    }
+  ]
+}

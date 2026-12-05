@@ -1,0 +1,408 @@
+{
+  "npc": "Chieftain_Portal",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "ChieftainPortalDefetedBossRandom",
+      "topic": "Chieftain Portal Defeted Boss Random",
+      "en": "Hail the Makoru!",
+      "tr": "Makoru'ya selam olsun!"
+    },
+    {
+      "id": "ChieftainPortalDefetedBoss2",
+      "topic": "Chieftain Portal Defeted Boss 2",
+      "en": "Hail the Makoru!",
+      "tr": "Makoru'ya selam olsun!"
+    },
+    {
+      "id": "ChieftainPortalDefetedBoss3",
+      "topic": "Chieftain Portal Defeted Boss 3",
+      "en": "Hail the Makoru!",
+      "tr": "Makoru'ya selam olsun!"
+    },
+    {
+      "id": "ChieftainPortalDefetedBoss4",
+      "topic": "Chieftain Portal Defeted Boss 4",
+      "en": "A warrior grows stronger after each new conquest.",
+      "tr": "Savaşçı her yeni fetihten sonra güçlenir."
+    },
+    {
+      "id": "ChieftainPortalDefetedBoss5",
+      "topic": "Chieftain Portal Defeted Boss 5",
+      "en": "A warrior grows stronger after each new conquest.",
+      "tr": "Savaşçı her yeni fetihten sonra güçlenir."
+    },
+    {
+      "id": "ChieftainPortalDefetedBoss6",
+      "topic": "Chieftain Portal Defeted Boss 6",
+      "en": "The Ancestors approve of your valour!",
+      "tr": "Ata ruhları cesaretini onaylıyor!"
+    },
+    {
+      "id": "ChieftainPortalDefetedBoss7",
+      "topic": "Chieftain Portal Defeted Boss 7",
+      "en": "The Ancestors approve of your valour!",
+      "tr": "Ata ruhları cesaretini onaylıyor!"
+    },
+    {
+      "id": "ChieftainPortalEnteringTownRandom",
+      "topic": "Chieftain Portal Entering Town Random",
+      "en": "The warrior returns home.",
+      "tr": "Savaşçı eve dönüyor."
+    },
+    {
+      "id": "ChieftainPortalEnteringTown2",
+      "topic": "Chieftain Portal Entering Town 2",
+      "en": "The warrior returns home.",
+      "tr": "Savaşçı eve dönüyor."
+    },
+    {
+      "id": "ChieftainPortalEnteringTown3",
+      "topic": "Chieftain Portal Entering Town 3",
+      "en": "Arohongui watches over a returning warrior.",
+      "tr": "Arohongui dönen savaşçının üstünde nöbet tutar."
+    },
+    {
+      "id": "ChieftainPortalEnteringTown4",
+      "topic": "Chieftain Portal Entering Town 4",
+      "en": "Arohongui watches over a returning warrior.",
+      "tr": "Arohongui dönen savaşçının üstünde nöbet tutar."
+    },
+    {
+      "id": "ChieftainPortalEnteringTown5",
+      "topic": "Chieftain Portal Entering Town 5",
+      "en": "Do not tarry long in safety, lest it make you weak.",
+      "tr": "Güvende fazla oyalanma, seni zayıflatır."
+    },
+    {
+      "id": "ChieftainPortalEnteringTown6",
+      "topic": "Chieftain Portal Entering Town 6",
+      "en": "Do not tarry long in safety, lest it make you weak.",
+      "tr": "Güvende fazla oyalanma, seni zayıflatır."
+    },
+    {
+      "id": "ChieftainPortalFleeFromBossRandom",
+      "topic": "Chieftain Portal Flee From Boss Random",
+      "en": "The Ancestors are disappointed in your cowardice.",
+      "tr": "Ata ruhları korkaklığından hayal kırıklığına uğradı."
+    },
+    {
+      "id": "ChieftainPortalFleeFromBoss2",
+      "topic": "Chieftain Portal Flee From Boss 2",
+      "en": "The Ancestors are disappointed in your cowardice.",
+      "tr": "Ata ruhları korkaklığından hayal kırıklığına uğradı."
+    },
+    {
+      "id": "ChieftainPortalFleeFromBoss3",
+      "topic": "Chieftain Portal Flee From Boss 3",
+      "en": "Are you too weak to finish the battle?",
+      "tr": "Savaşı bitirmek için fazla mı zayıfsın?"
+    },
+    {
+      "id": "ChieftainPortalFleeFromBoss4",
+      "topic": "Chieftain Portal Flee From Boss 4",
+      "en": "Are you too weak to finish the battle?",
+      "tr": "Savaşı bitirmek için fazla mı zayıfsın?"
+    },
+    {
+      "id": "ChieftainPortalFleeFromBoss5",
+      "topic": "Chieftain Portal Flee From Boss 5",
+      "en": "A true warrior never retreats.",
+      "tr": "Gerçek savaşçı asla geri çekilmez."
+    },
+    {
+      "id": "ChieftainPortalFleeFromBoss6",
+      "topic": "Chieftain Portal Flee From Boss 6",
+      "en": "A true warrior never retreats.",
+      "tr": "Gerçek savaşçı asla geri çekilmez."
+    },
+    {
+      "id": "ChieftainPortalFleeFromBoss7",
+      "topic": "Chieftain Portal Flee From Boss 7",
+      "en": "A true warrior never retreats.",
+      "tr": "Gerçek savaşçı asla geri çekilmez."
+    },
+    {
+      "id": "ChieftainPortalGeneralCheersRandom",
+      "topic": "Chieftain Portal General Cheers Random",
+      "en": "For the ancestors!",
+      "tr": "Atalar için!"
+    },
+    {
+      "id": "ChieftainPortalGeneralCheers2",
+      "topic": "Chieftain Portal General Cheers 2",
+      "en": "For the ancestors!",
+      "tr": "Atalar için!"
+    },
+    {
+      "id": "ChieftainPortalGeneralCheers3",
+      "topic": "Chieftain Portal General Cheers 3",
+      "en": "For the ancestors!",
+      "tr": "Atalar için!"
+    },
+    {
+      "id": "ChieftainPortalGeneralCheers4",
+      "topic": "Chieftain Portal General Cheers 4",
+      "en": "For Tukohama!",
+      "tr": "Tukohama için!"
+    },
+    {
+      "id": "ChieftainPortalGeneralCheers5",
+      "topic": "Chieftain Portal General Cheers 5",
+      "en": "For Tukohama!",
+      "tr": "Tukohama için!"
+    },
+    {
+      "id": "ChieftainPortalGeneralCheers6",
+      "topic": "Chieftain Portal General Cheers 6",
+      "en": "Let slip the dogs of war!",
+      "tr": "Savaş köpeklerini salın!"
+    },
+    {
+      "id": "ChieftainPortalGeneralCheers7",
+      "topic": "Chieftain Portal General Cheers 7",
+      "en": "Let slip the dogs of war!",
+      "tr": "Savaş köpeklerini salın!"
+    },
+    {
+      "id": "ChieftainPortalLeavingTownRandom",
+      "topic": "Chieftain Portal Leaving Town Random",
+      "en": "Once more into the fray.",
+      "tr": "Bir kez daha çatışmaya."
+    },
+    {
+      "id": "ChieftainPortalLeavingTown2",
+      "topic": "Chieftain Portal Leaving Town 2",
+      "en": "Once more into the fray.",
+      "tr": "Bir kez daha çatışmaya."
+    },
+    {
+      "id": "ChieftainPortalLeavingTown3",
+      "topic": "Chieftain Portal Leaving Town 3",
+      "en": "The Ancestors are watching.",
+      "tr": "Ata ruhları seni izliyor."
+    },
+    {
+      "id": "ChieftainPortalLeavingTown4",
+      "topic": "Chieftain Portal Leaving Town 4",
+      "en": "The Ancestors are watching.",
+      "tr": "Ata ruhları seni izliyor."
+    },
+    {
+      "id": "ChieftainPortalLeavingTown5",
+      "topic": "Chieftain Portal Leaving Town 5",
+      "en": "Go forth and conquer!",
+      "tr": "İleri, fethet!"
+    },
+    {
+      "id": "ChieftainPortalLeavingTown6",
+      "topic": "Chieftain Portal Leaving Town 6",
+      "en": "Go forth and conquer!",
+      "tr": "İleri, fethet!"
+    },
+    {
+      "id": "ChieftainPortalPlayerDiedRandom",
+      "topic": "Chieftain Portal Player Died Random",
+      "en": "Ah, you have not yet earned your place in death.",
+      "tr": "Ah, ölümde yerini henüz hak etmedin."
+    },
+    {
+      "id": "ChieftainPortalPlayerDied2",
+      "topic": "Chieftain Portal Player Died 2",
+      "en": "Ah, you have not yet earned your place in death.",
+      "tr": "Ah, ölümde yerini henüz hak etmedin."
+    },
+    {
+      "id": "ChieftainPortalPlayerDied3",
+      "topic": "Chieftain Portal Player Died 3",
+      "en": "Hinekora has sent you back, for your task is not yet done.",
+      "tr": "Hinekora seni geri gönderdi, çünkü işin bitmedi."
+    },
+    {
+      "id": "ChieftainPortalPlayerDied4",
+      "topic": "Chieftain Portal Player Died 4",
+      "en": "Hinekora has sent you back, for your task is not yet done.",
+      "tr": "Hinekora seni geri gönderdi, çünkü işin bitmedi."
+    },
+    {
+      "id": "ChieftainPortalPlayerDied5",
+      "topic": "Chieftain Portal Player Died 5",
+      "en": "Hinekora has sent you back, for your task is not yet done.",
+      "tr": "Hinekora seni geri gönderdi, çünkü işin bitmedi."
+    },
+    {
+      "id": "ChieftainPortalPlayerDied6",
+      "topic": "Chieftain Portal Player Died 6",
+      "en": "We shall leave that little mishap out of the tales of your deeds.",
+      "tr": "O küçük talihsizliği destanından çıkarırız."
+    },
+    {
+      "id": "ChieftainPortalPlayerDied7",
+      "topic": "Chieftain Portal Player Died 7",
+      "en": "We shall leave that little mishap out of the tales of your deeds.",
+      "tr": "O küçük talihsizliği destanından çıkarırız."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedInRandom",
+      "topic": "Chieftain Portal Player Logged In Random",
+      "en": "Tala moana, warrior.",
+      "tr": "Tala moana, savaşçı."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn2",
+      "topic": "Chieftain Portal Player Logged In 2",
+      "en": "Tala moana, warrior.",
+      "tr": "Tala moana, savaşçı."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn3",
+      "topic": "Chieftain Portal Player Logged In 3",
+      "en": "Tala moana, warrior.",
+      "tr": "Tala moana, savaşçı."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn4",
+      "topic": "Chieftain Portal Player Logged In 4",
+      "en": "The blood-red dawn heralds war.",
+      "tr": "Kıpkırmızı şafak savaşı müjdeler."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn5",
+      "topic": "Chieftain Portal Player Logged In 5",
+      "en": "The blood-red dawn heralds war.",
+      "tr": "Kıpkırmızı şafak savaşı müjdeler."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn6",
+      "topic": "Chieftain Portal Player Logged In 6",
+      "en": "The blood-red dawn heralds war.",
+      "tr": "Kıpkırmızı şafak savaşı müjdeler."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn7",
+      "topic": "Chieftain Portal Player Logged In 7",
+      "en": "A new battle begins.",
+      "tr": "Yeni bir savaş başlıyor."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn8",
+      "topic": "Chieftain Portal Player Logged In 8",
+      "en": "A new battle begins.",
+      "tr": "Yeni bir savaş başlıyor."
+    },
+    {
+      "id": "ChieftainPortalPlayerLoggedIn9",
+      "topic": "Chieftain Portal Player Logged In 9",
+      "en": "A new battle begins.",
+      "tr": "Yeni bir savaş başlıyor."
+    },
+    {
+      "id": "ChieftainPortalStashInHideoutRandom",
+      "topic": "Chieftain Portal Stash In Hideout Random",
+      "en": "Gird yourself for battle!",
+      "tr": "Kuşan silahını, savaş geliyor!"
+    },
+    {
+      "id": "ChieftainPortalStashInHideout2",
+      "topic": "Chieftain Portal Stash In Hideout 2",
+      "en": "Gird yourself for battle!",
+      "tr": "Kuşan silahını, savaş geliyor!"
+    },
+    {
+      "id": "ChieftainPortalStashInHideout3",
+      "topic": "Chieftain Portal Stash In Hideout 3",
+      "en": "A good weapon is a warrior's only friend.",
+      "tr": "İyi bir silah savaşçının tek dostudur."
+    },
+    {
+      "id": "ChieftainPortalStashInHideout4",
+      "topic": "Chieftain Portal Stash In Hideout 4",
+      "en": "A good weapon is a warrior's only friend.",
+      "tr": "İyi bir silah savaşçının tek dostudur."
+    },
+    {
+      "id": "ChieftainPortalStashInHideout5",
+      "topic": "Chieftain Portal Stash In Hideout 5",
+      "en": "The battlefield awaits.",
+      "tr": "Savaş alanı bekliyor."
+    },
+    {
+      "id": "ChieftainPortalStashInHideout6",
+      "topic": "Chieftain Portal Stash In Hideout 6",
+      "en": "The battlefield awaits.",
+      "tr": "Savaş alanı bekliyor."
+    },
+    {
+      "id": "ChieftainPortalTradeInHideoutRandom",
+      "topic": "Chieftain Portal Trade In Hideout Random",
+      "en": "Why trade when you can conquer?",
+      "tr": "Fethedebilecekken neden takas edesin?"
+    },
+    {
+      "id": "ChieftainPortalTradeInHideout2",
+      "topic": "Chieftain Portal Trade In Hideout 2",
+      "en": "Why trade when you can conquer?",
+      "tr": "Fethedebilecekken neden takas edesin?"
+    },
+    {
+      "id": "ChieftainPortalTradeInHideout3",
+      "topic": "Chieftain Portal Trade In Hideout 3",
+      "en": "Warriors are remembered. Merchants are not.",
+      "tr": "Savaşçılar hatırlanır. Tüccarlar hatırlanmaz."
+    },
+    {
+      "id": "ChieftainPortalTradeInHideout4",
+      "topic": "Chieftain Portal Trade In Hideout 4",
+      "en": "Warriors are remembered. Merchants are not.",
+      "tr": "Savaşçılar hatırlanır. Tüccarlar hatırlanmaz."
+    },
+    {
+      "id": "ChieftainPortalTradeInHideout5",
+      "topic": "Chieftain Portal Trade In Hideout 5",
+      "en": "The glory of battle dims in the darkness of safety.",
+      "tr": "Savaşın ihtişamı güvenliğin karanlığında solar."
+    },
+    {
+      "id": "ChieftainPortalTradeInHideout6",
+      "topic": "Chieftain Portal Trade In Hideout 6",
+      "en": "The glory of battle dims in the darkness of safety.",
+      "tr": "Savaşın ihtişamı güvenliğin karanlığında solar."
+    },
+    {
+      "id": "ChieftainPortalVendorInHideoutRandom",
+      "topic": "Chieftain Portal Vendor In Hideout Random",
+      "en": "Wealth is the weapon of the weak.",
+      "tr": "Servet zayıfların silahıdır."
+    },
+    {
+      "id": "ChieftainPortalVendorInHideout2",
+      "topic": "Chieftain Portal Vendor In Hideout 2",
+      "en": "Wealth is the weapon of the weak.",
+      "tr": "Servet zayıfların silahıdır."
+    },
+    {
+      "id": "ChieftainPortalVendorInHideout3",
+      "topic": "Chieftain Portal Vendor In Hideout 3",
+      "en": "The war is waiting.",
+      "tr": "Savaş bekliyor."
+    },
+    {
+      "id": "ChieftainPortalVendorInHideout4",
+      "topic": "Chieftain Portal Vendor In Hideout 4",
+      "en": "The war is waiting.",
+      "tr": "Savaş bekliyor."
+    },
+    {
+      "id": "ChieftainPortalVendorInHideout5",
+      "topic": "Chieftain Portal Vendor In Hideout 5",
+      "en": "The Ancestors grow impatient.",
+      "tr": "Ata ruhları sabırsızlanıyor."
+    },
+    {
+      "id": "ChieftainPortalVendorInHideout6",
+      "topic": "Chieftain Portal Vendor In Hideout 6",
+      "en": "The Ancestors grow impatient.",
+      "tr": "Ata ruhları sabırsızlanıyor."
+    }
+  ]
+}

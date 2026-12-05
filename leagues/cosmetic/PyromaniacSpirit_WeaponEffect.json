@@ -1,0 +1,582 @@
+{
+  "npc": "PyromaniacSpirit_WeaponEffect",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "PyromaniacSpiritAttackRandom",
+      "topic": "Pyromaniac Spirit Attack Random",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack2",
+      "topic": "Pyromaniac Spirit Attack 2",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack3",
+      "topic": "Pyromaniac Spirit Attack 3",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack4",
+      "topic": "Pyromaniac Spirit Attack 4",
+      "en": "Let the fires guide your blade!",
+      "tr": "Ateş bıçağına yol göstersin!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack5",
+      "topic": "Pyromaniac Spirit Attack 5",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack6",
+      "topic": "Pyromaniac Spirit Attack 6",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack7",
+      "topic": "Pyromaniac Spirit Attack 7",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack8",
+      "topic": "Pyromaniac Spirit Attack 8",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack9",
+      "topic": "Pyromaniac Spirit Attack 9",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack10",
+      "topic": "Pyromaniac Spirit Attack 10",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack11",
+      "topic": "Pyromaniac Spirit Attack 11",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack12",
+      "topic": "Pyromaniac Spirit Attack 12",
+      "en": "Burn them all!",
+      "tr": "Hepsini yakın!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack13",
+      "topic": "Pyromaniac Spirit Attack 13",
+      "en": "Scorch them!",
+      "tr": "Kavur onları!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack14",
+      "topic": "Pyromaniac Spirit Attack 14",
+      "en": "Scorch them!",
+      "tr": "Kavur onları!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack15",
+      "topic": "Pyromaniac Spirit Attack 15",
+      "en": "Scorch them!",
+      "tr": "Kavur onları!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack16",
+      "topic": "Pyromaniac Spirit Attack 16",
+      "en": "Scorch them!",
+      "tr": "Kavur onları!"
+    },
+    {
+      "id": "PyromaniacSpiritAttack17",
+      "topic": "Pyromaniac Spirit Attack 17",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "PyromaniacSpiritAttack18",
+      "topic": "Pyromaniac Spirit Attack 18",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "PyromaniacSpiritAttack19",
+      "topic": "Pyromaniac Spirit Attack 19",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "PyromaniacSpiritAttack20",
+      "topic": "Pyromaniac Spirit Attack 20",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "PyromaniacSpiritAttack21",
+      "topic": "Pyromaniac Spirit Attack 21",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "PyromaniacSpiritAttack22",
+      "topic": "Pyromaniac Spirit Attack 22",
+      "en": "[deranged screech]",
+      "tr": "[çılgın bir çığlık]"
+    },
+    {
+      "id": "PyromaniacSpiritKillRandom",
+      "topic": "Pyromaniac Spirit Kill Random",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "PyromaniacSpiritKill2",
+      "topic": "Pyromaniac Spirit Kill 2",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "PyromaniacSpiritKill3",
+      "topic": "Pyromaniac Spirit Kill 3",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "PyromaniacSpiritKill4",
+      "topic": "Pyromaniac Spirit Kill 4",
+      "en": "Consumed by flame!",
+      "tr": "Alevler yuttu!"
+    },
+    {
+      "id": "PyromaniacSpiritKill5",
+      "topic": "Pyromaniac Spirit Kill 5",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "PyromaniacSpiritKill6",
+      "topic": "Pyromaniac Spirit Kill 6",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "PyromaniacSpiritKill7",
+      "topic": "Pyromaniac Spirit Kill 7",
+      "en": "Cremated.",
+      "tr": "Küle döndü."
+    },
+    {
+      "id": "PyromaniacSpiritKill8",
+      "topic": "Pyromaniac Spirit Kill 8",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "PyromaniacSpiritKill9",
+      "topic": "Pyromaniac Spirit Kill 9",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "PyromaniacSpiritKill10",
+      "topic": "Pyromaniac Spirit Kill 10",
+      "en": "Unto ash.",
+      "tr": "Küle."
+    },
+    {
+      "id": "PyromaniacSpiritKill11",
+      "topic": "Pyromaniac Spirit Kill 11",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "PyromaniacSpiritKill12",
+      "topic": "Pyromaniac Spirit Kill 12",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "PyromaniacSpiritKill13",
+      "topic": "Pyromaniac Spirit Kill 13",
+      "en": "A fiery demise.",
+      "tr": "Ateşli bir son."
+    },
+    {
+      "id": "PyromaniacSpiritKill14",
+      "topic": "Pyromaniac Spirit Kill 14",
+      "en": "Burnt to a crisp.",
+      "tr": "Kömür gibi kavruldu."
+    },
+    {
+      "id": "PyromaniacSpiritKill15",
+      "topic": "Pyromaniac Spirit Kill 15",
+      "en": "Burnt to a crisp.",
+      "tr": "Kömür gibi kavruldu."
+    },
+    {
+      "id": "PyromaniacSpiritKill16",
+      "topic": "Pyromaniac Spirit Kill 16",
+      "en": "Burnt to a crisp.",
+      "tr": "Kömür gibi kavruldu."
+    },
+    {
+      "id": "PyromaniacSpiritKillBossRandom",
+      "topic": "Pyromaniac Spirit Kill Boss Random",
+      "en": "Incinerated.",
+      "tr": "Yakılıp yok edildi."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss2",
+      "topic": "Pyromaniac Spirit Kill Boss 2",
+      "en": "Incinerated.",
+      "tr": "Yakılıp yok edildi."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss3",
+      "topic": "Pyromaniac Spirit Kill Boss 3",
+      "en": "Incinerated.",
+      "tr": "Yakılıp yok edildi."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss4",
+      "topic": "Pyromaniac Spirit Kill Boss 4",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss5",
+      "topic": "Pyromaniac Spirit Kill Boss 5",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss6",
+      "topic": "Pyromaniac Spirit Kill Boss 6",
+      "en": "A momentous feat.",
+      "tr": "Büyük bir başarı."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss7",
+      "topic": "Pyromaniac Spirit Kill Boss 7",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss8",
+      "topic": "Pyromaniac Spirit Kill Boss 8",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "PyromaniacSpiritKillBoss9",
+      "topic": "Pyromaniac Spirit Kill Boss 9",
+      "en": "Reduced to ashes.",
+      "tr": "Küle çevrildi."
+    },
+    {
+      "id": "PyromaniacSpiritKillManyRandom",
+      "topic": "Pyromaniac Spirit Kill Many Random",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany2",
+      "topic": "Pyromaniac Spirit Kill Many 2",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany3",
+      "topic": "Pyromaniac Spirit Kill Many 3",
+      "en": "Infernal devastation.",
+      "tr": "Cehennemi yıkım."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany4",
+      "topic": "Pyromaniac Spirit Kill Many 4",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany5",
+      "topic": "Pyromaniac Spirit Kill Many 5",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany6",
+      "topic": "Pyromaniac Spirit Kill Many 6",
+      "en": "Total destruction.",
+      "tr": "Topyekûn harabiyet."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany7",
+      "topic": "Pyromaniac Spirit Kill Many 7",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany8",
+      "topic": "Pyromaniac Spirit Kill Many 8",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany9",
+      "topic": "Pyromaniac Spirit Kill Many 9",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany10",
+      "topic": "Pyromaniac Spirit Kill Many 10",
+      "en": "A delightful bloodbath.",
+      "tr": "Hoş bir kan gölü."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany11",
+      "topic": "Pyromaniac Spirit Kill Many 11",
+      "en": "Unstoppable carnage.",
+      "tr": "Durdurulamaz katliam."
+    },
+    {
+      "id": "PyromaniacSpiritKillMany12",
+      "topic": "Pyromaniac Spirit Kill Many 12",
+      "en": "Unstoppable carnage.",
+      "tr": "Durdurulamaz katliam."
+    },
+    {
+      "id": "PyromaniacSpiritKillUniqueRandom",
+      "topic": "Pyromaniac Spirit Kill Unique Random",
+      "en": "Especially flammable.",
+      "tr": "Özellikle yanıcı."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique2",
+      "topic": "Pyromaniac Spirit Kill Unique 2",
+      "en": "Especially flammable.",
+      "tr": "Özellikle yanıcı."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique3",
+      "topic": "Pyromaniac Spirit Kill Unique 3",
+      "en": "Especially flammable.",
+      "tr": "Özellikle yanıcı."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique4",
+      "topic": "Pyromaniac Spirit Kill Unique 4",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique5",
+      "topic": "Pyromaniac Spirit Kill Unique 5",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique6",
+      "topic": "Pyromaniac Spirit Kill Unique 6",
+      "en": "Extinguished, like a candle in the wind.",
+      "tr": "Rüzgardaki mum gibi söndü."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique7",
+      "topic": "Pyromaniac Spirit Kill Unique 7",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique8",
+      "topic": "Pyromaniac Spirit Kill Unique 8",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "PyromaniacSpiritKillUnique9",
+      "topic": "Pyromaniac Spirit Kill Unique 9",
+      "en": "An unusual encounter.",
+      "tr": "Olağandışı bir karşılaşma."
+    },
+    {
+      "id": "PyromaniacSpiritNewAreaRandom",
+      "topic": "Pyromaniac Spirit New Area Random",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "PyromaniacSpiritNewArea2",
+      "topic": "Pyromaniac Spirit New Area 2",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "PyromaniacSpiritNewArea3",
+      "topic": "Pyromaniac Spirit New Area 3",
+      "en": "These lands will smoulder...",
+      "tr": "Bu topraklar için için yanacak..."
+    },
+    {
+      "id": "PyromaniacSpiritNewArea4",
+      "topic": "Pyromaniac Spirit New Area 4",
+      "en": "Set this place ablaze...! <cackle>",
+      "tr": "Şurayı ateşe ver...! <kahkaha>"
+    },
+    {
+      "id": "PyromaniacSpiritNewArea5",
+      "topic": "Pyromaniac Spirit New Area 5",
+      "en": "Set this place ablaze...! <cackle>",
+      "tr": "Şurayı ateşe ver...! <kahkaha>"
+    },
+    {
+      "id": "PyromaniacSpiritNewArea6",
+      "topic": "Pyromaniac Spirit New Area 6",
+      "en": "Set this place ablaze...! <cackle>",
+      "tr": "Şurayı ateşe ver...! <kahkaha>"
+    },
+    {
+      "id": "PyromaniacSpiritNewArea7",
+      "topic": "Pyromaniac Spirit New Area 7",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "PyromaniacSpiritNewArea8",
+      "topic": "Pyromaniac Spirit New Area 8",
+      "en": "Uncharted territory.",
+      "tr": "Keşfedilmemiş bölge."
+    },
+    {
+      "id": "PyromaniacSpiritNoKillsRandom",
+      "topic": "Pyromaniac Spirit No Kills Random",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "PyromaniacSpiritNoKills2",
+      "topic": "Pyromaniac Spirit No Kills 2",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "PyromaniacSpiritNoKills3",
+      "topic": "Pyromaniac Spirit No Kills 3",
+      "en": "Stoke the embers...",
+      "tr": "Közleri körükle..."
+    },
+    {
+      "id": "PyromaniacSpiritNoKills4",
+      "topic": "Pyromaniac Spirit No Kills 4",
+      "en": "Char some more bodies, won't you?",
+      "tr": "Biraz daha ceset kavursana?"
+    },
+    {
+      "id": "PyromaniacSpiritNoKills5",
+      "topic": "Pyromaniac Spirit No Kills 5",
+      "en": "Char some more bodies, won't you?",
+      "tr": "Biraz daha ceset kavursana?"
+    },
+    {
+      "id": "PyromaniacSpiritNoKills6",
+      "topic": "Pyromaniac Spirit No Kills 6",
+      "en": "Char some more bodies, won't you?",
+      "tr": "Biraz daha ceset kavursana?"
+    },
+    {
+      "id": "PyromaniacSpiritNoKills7",
+      "topic": "Pyromaniac Spirit No Kills 7",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "PyromaniacSpiritNoKills8",
+      "topic": "Pyromaniac Spirit No Kills 8",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "PyromaniacSpiritNoKills9",
+      "topic": "Pyromaniac Spirit No Kills 9",
+      "en": "Burn your foes...",
+      "tr": "Düşmanlarını yak..."
+    },
+    {
+      "id": "PyromaniacSpiritRandom",
+      "topic": "Pyromaniac Spirit Random",
+      "en": "Wreathed in flame. <maniacal cackle>",
+      "tr": "Alevlere sarılı. <çılgın kahkaha>"
+    },
+    {
+      "id": "PyromaniacSpirit2",
+      "topic": "Pyromaniac Spirit 2",
+      "en": "Wreathed in flame. <maniacal cackle>",
+      "tr": "Alevlere sarılı. <çılgın kahkaha>"
+    },
+    {
+      "id": "PyromaniacSpirit3",
+      "topic": "Pyromaniac Spirit 3",
+      "en": "Wreathed in flame. <maniacal cackle>",
+      "tr": "Alevlere sarılı. <çılgın kahkaha>"
+    },
+    {
+      "id": "PyromaniacSpiritTownIdleRandom",
+      "topic": "Pyromaniac Spirit Town Idle Random",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "PyromaniacSpiritTownIdle2",
+      "topic": "Pyromaniac Spirit Town Idle 2",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "PyromaniacSpiritTownIdle3",
+      "topic": "Pyromaniac Spirit Town Idle 3",
+      "en": "Surely you grow weary of standing about?",
+      "tr": "Ortalıkta dikilmekten bıkmadın mı?"
+    },
+    {
+      "id": "PyromaniacSpiritTownIdle4",
+      "topic": "Pyromaniac Spirit Town Idle 4",
+      "en": "The fires won't ignite themselves...",
+      "tr": "Ateşler kendi kendine tutuşmaz..."
+    },
+    {
+      "id": "PyromaniacSpiritTownIdle5",
+      "topic": "Pyromaniac Spirit Town Idle 5",
+      "en": "The fires won't ignite themselves...",
+      "tr": "Ateşler kendi kendine tutuşmaz..."
+    },
+    {
+      "id": "PyromaniacSpiritTownIdle6",
+      "topic": "Pyromaniac Spirit Town Idle 6",
+      "en": "The fires won't ignite themselves...",
+      "tr": "Ateşler kendi kendine tutuşmaz..."
+    },
+    {
+      "id": "PyromaniacSpiritTownIdle7",
+      "topic": "Pyromaniac Spirit Town Idle 7",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    },
+    {
+      "id": "PyromaniacSpiritTownIdle8",
+      "topic": "Pyromaniac Spirit Town Idle 8",
+      "en": "This is a little too quiet for comfort...",
+      "tr": "Bu sessizlik biraz fazla tekinsiz..."
+    }
+  ]
+}

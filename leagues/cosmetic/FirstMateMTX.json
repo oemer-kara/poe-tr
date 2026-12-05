@@ -1,0 +1,642 @@
+{
+  "npc": "FirstMateMTX",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "FirstMateMTX_Chatter_Random",
+      "topic": "First Mate MTX_Chatter_Random",
+      "en": "What a life, eh? Out at sea... ahh. Beautiful.",
+      "tr": "Bu ne hayat be! Denizin ortasında... ahh. Muhteşem."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_2",
+      "topic": "First Mate MTX_Chatter_2",
+      "en": "What a life, eh? Out at sea... ahh. Beautiful.",
+      "tr": "Bu ne hayat be! Denizin ortasında... ahh. Muhteşem."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_3",
+      "topic": "First Mate MTX_Chatter_3",
+      "en": "What a life, eh? Out at sea... ahh. Beautiful.",
+      "tr": "Bu ne hayat be! Denizin ortasında... ahh. Muhteşem."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_4",
+      "topic": "First Mate MTX_Chatter_4",
+      "en": "Remember: no bananas onboard!",
+      "tr": "Unutma: gemide muz yok!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_5",
+      "topic": "First Mate MTX_Chatter_5",
+      "en": "It's the sailors life for me!",
+      "tr": "Benim yolum denizcilik yolu!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_6",
+      "topic": "First Mate MTX_Chatter_6",
+      "en": "Ahh, it's the sailors life for me!",
+      "tr": "Ahh, benim yolum denizcilik yolu!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_7",
+      "topic": "First Mate MTX_Chatter_7",
+      "en": "It's the sailors life for me!",
+      "tr": "Benim yolum denizcilik yolu!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_8",
+      "topic": "First Mate MTX_Chatter_8",
+      "en": "Ahh... I love the smell of salt on the air.",
+      "tr": "Ahh... havadaki tuz kokusuna bayılıyorum."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_9",
+      "topic": "First Mate MTX_Chatter_9",
+      "en": "Ahh... I love the smell of salt on the air.",
+      "tr": "Ahh... havadaki tuz kokusuna bayılıyorum."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_10",
+      "topic": "First Mate MTX_Chatter_10",
+      "en": "There are worse places to be exiled to, I reckon!",
+      "tr": "Sürgün edilecek daha kötü yerler de var, bana sorarsan!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_11",
+      "topic": "First Mate MTX_Chatter_11",
+      "en": "There are worse places to be exiled to, I reckon!",
+      "tr": "Sürgün edilecek daha kötü yerler de var, bana sorarsan!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_12",
+      "topic": "First Mate MTX_Chatter_12",
+      "en": "There are worse places to be exiled to, I reckon!",
+      "tr": "Sürgün edilecek daha kötü yerler de var, bana sorarsan!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_13",
+      "topic": "First Mate MTX_Chatter_13",
+      "en": "You don't get seasick, do ya?",
+      "tr": "Deniz tutmuyor seni, değil mi?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_14",
+      "topic": "First Mate MTX_Chatter_14",
+      "en": "You don't get seasick, do ya?",
+      "tr": "Deniz tutmuyor seni, değil mi?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_15",
+      "topic": "First Mate MTX_Chatter_15",
+      "en": "Just gimme a nudge if I get suckered in by the ol' siren song.",
+      "tr": "Eski sirenin şarkısına kapılırsam bir dürt beni, yeter."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_16",
+      "topic": "First Mate MTX_Chatter_16",
+      "en": "Just gimme a nudge if I get suckered in by the ol' siren song.",
+      "tr": "Eski sirenin şarkısına kapılırsam bir dürt beni, yeter."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_17",
+      "topic": "First Mate MTX_Chatter_17",
+      "en": "You hungry? The smell of the sea makes me peckish. And I'm always at sea.",
+      "tr": "Acıktın mı? Deniz kokusu iştah açıyor bende. Ben de hep denizdeyim."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_18",
+      "topic": "First Mate MTX_Chatter_18",
+      "en": "You hungry? The smell of the sea makes me peckish. ",
+      "tr": "Acıktın mı? Deniz kokusu iştah açıyor bende."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_19",
+      "topic": "First Mate MTX_Chatter_19",
+      "en": "Hear that? Me neither! Won't get silence like that on land.",
+      "tr": "Duydun mu? Ben de duymadım! Karada böyle sessizlik bulamazsın."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_20",
+      "topic": "First Mate MTX_Chatter_20",
+      "en": "Hear that? Me neither! Won't get silence like that on land.",
+      "tr": "Duydun mu? Ben de duymadım! Karada böyle sessizlik bulamazsın."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_21",
+      "topic": "First Mate MTX_Chatter_21",
+      "en": "Me old lady don't like the ocean! Breaks me heart, to tell you the truth.",
+      "tr": "Karım denizi sevmez! Doğrusu içim parçalanıyor."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_22",
+      "topic": "First Mate MTX_Chatter_22",
+      "en": "Me old lady don't like the ocean! Breaks me heart, to tell you the truth.",
+      "tr": "Karım denizi sevmez! Doğrusu içim parçalanıyor."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_23",
+      "topic": "First Mate MTX_Chatter_23",
+      "en": "You smell that? No? Eh, good.",
+      "tr": "Şu kokuyu aldın mı? Almadın mı? Hah, iyi."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_24",
+      "topic": "First Mate MTX_Chatter_24",
+      "en": "You're not much of a talking type, are ya.",
+      "tr": "Pek konuşkan değilsin, ha."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_25",
+      "topic": "First Mate MTX_Chatter_25",
+      "en": "You're not much of a talking type, are ya.",
+      "tr": "Pek konuşkan değilsin, ha."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_26",
+      "topic": "First Mate MTX_Chatter_26",
+      "en": "You're not much of a talking type, are ya.",
+      "tr": "Pek konuşkan değilsin, ha."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_27",
+      "topic": "First Mate MTX_Chatter_27",
+      "en": "Hope you can swim! No reason. Just in case.",
+      "tr": "Umarım yüzme bilirsin! Sebepsiz, hani ne olur ne olmaz."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_28",
+      "topic": "First Mate MTX_Chatter_28",
+      "en": "Egh! Sorry 'bout that. Dozed off for a second there.",
+      "tr": "Egh! Pardon! Bir an gözüm kapanmış."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_29",
+      "topic": "First Mate MTX_Chatter_29",
+      "en": "Egh! Sorry 'bout that. Dozed off for a second there.",
+      "tr": "Egh! Pardon! Bir an gözüm kapanmış."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_30",
+      "topic": "First Mate MTX_Chatter_30",
+      "en": "I ever tell you about the time I saw a Golden Rhoa?",
+      "tr": "Sana Altın Rhoa'yı gördüğüm günü anlatmış mıydım?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_31",
+      "topic": "First Mate MTX_Chatter_31",
+      "en": "I ever tell you about the time I saw a Golden Rhoa?",
+      "tr": "Sana Altın Rhoa'yı gördüğüm günü anlatmış mıydım?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_32",
+      "topic": "First Mate MTX_Chatter_32",
+      "en": "I ever tell you about the time I saw a Golden Rhoa?",
+      "tr": "Sana Altın Rhoa'yı gördüğüm günü anlatmış mıydım?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_33",
+      "topic": "First Mate MTX_Chatter_33",
+      "en": "Bit chilly out here!",
+      "tr": "Biraz serin burası!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_34",
+      "topic": "First Mate MTX_Chatter_34",
+      "en": "Ooh... bit chilly out here.",
+      "tr": "Ooh... biraz serin burası."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_35",
+      "topic": "First Mate MTX_Chatter_35",
+      "en": "So, ahh... come here often?",
+      "tr": "Eee, ahh... buraya sık gelir misin?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_36",
+      "topic": "First Mate MTX_Chatter_36",
+      "en": "So, ahh... come here often?",
+      "tr": "Eee, ahh... buraya sık gelir misin?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_37",
+      "topic": "First Mate MTX_Chatter_37",
+      "en": "Do do doo, do do do... Just sittin' in a boat, with someone else...",
+      "tr": "La la laa, la la la... Teknede oturuyorum, yanımda başka biri..."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_38",
+      "topic": "First Mate MTX_Chatter_38",
+      "en": "Bit awkward you just starin' at me like that.",
+      "tr": "Öyle dik dik bakınca biraz tuhaf oluyor."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_39",
+      "topic": "First Mate MTX_Chatter_39",
+      "en": "Bit awkward you just starin' at me like that.",
+      "tr": "Öyle dik dik bakınca biraz tuhaf oluyor."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_Random",
+      "topic": "First Mate MTX_Chatter_Low Chance_Random",
+      "en": "Some communities really love boats.",
+      "tr": "Bazı topluluklar tekneye bayılıyor."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_2",
+      "topic": "First Mate MTX_Chatter_Low Chance_2",
+      "en": "Some communities really love boats.",
+      "tr": "Bazı topluluklar tekneye bayılıyor."
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_3",
+      "topic": "First Mate MTX_Chatter_Low Chance_3",
+      "en": "How about a spot of fishin'?",
+      "tr": "Bir balık tutsak mı ne dersin?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_4",
+      "topic": "First Mate MTX_Chatter_Low Chance_4",
+      "en": "How about a spot of fishin'?",
+      "tr": "Bir balık tutsak mı ne dersin?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_5",
+      "topic": "First Mate MTX_Chatter_Low Chance_5",
+      "en": "How about a spot of fishin'?",
+      "tr": "Bir balık tutsak mı ne dersin?"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_6",
+      "topic": "First Mate MTX_Chatter_Low Chance_6",
+      "en": "Wish I brought me rod!",
+      "tr": "Oltamı getirseydim keşke!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_7",
+      "topic": "First Mate MTX_Chatter_Low Chance_7",
+      "en": "Wish I brought me rod!",
+      "tr": "Oltamı getirseydim keşke!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_8",
+      "topic": "First Mate MTX_Chatter_Low Chance_8",
+      "en": "Wish I brought me rod!",
+      "tr": "Oltamı getirseydim keşke!"
+    },
+    {
+      "id": "FirstMateMTX_Chatter_LowChance_9",
+      "topic": "First Mate MTX_Chatter_Low Chance_9",
+      "en": "Well, ho ho ho and rattle my toe, a Rhoa bit me on my nose. So here and there, everywhere that I go, I seem to be the butt of the joke! People laugh and people point, 'cause me nostril looks well out of joint! So to hell with the land, to hell with the beasts, I'd rather be sleepin' out at sea!",
+      "tr": "Hey hey hey, ayağımı tıngırdatsam, bir Rhoa burnumu ısırdı be. Her gittiğim yerde, her yanda, fıkranın kurbanı hep ben! Halk gülüyor, parmak gösteriyor, burun deliğim sırıtıyor! Cehenneme kara, cehenneme canavar, ben denizde uyurum daha iyi!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_Random",
+      "topic": "First Mate MTX_Goodbye_Random",
+      "en": "See ya!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_2",
+      "topic": "First Mate MTX_Goodbye_2",
+      "en": "See ya!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_3",
+      "topic": "First Mate MTX_Goodbye_3",
+      "en": "See ya!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_4",
+      "topic": "First Mate MTX_Goodbye_4",
+      "en": "See ya!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_5",
+      "topic": "First Mate MTX_Goodbye_5",
+      "en": "Til next time!",
+      "tr": "Bir dahaki sefere!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_6",
+      "topic": "First Mate MTX_Goodbye_6",
+      "en": "Til next time!",
+      "tr": "Bir dahaki sefere!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_7",
+      "topic": "First Mate MTX_Goodbye_7",
+      "en": "Til next time!",
+      "tr": "Bir dahaki sefere!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_8",
+      "topic": "First Mate MTX_Goodbye_8",
+      "en": "Til next time!",
+      "tr": "Bir dahaki sefere!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_9",
+      "topic": "First Mate MTX_Goodbye_9",
+      "en": "What? No tip?",
+      "tr": "Ne? Bahşiş yok mu?"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_10",
+      "topic": "First Mate MTX_Goodbye_10",
+      "en": "What? No tip?",
+      "tr": "Ne? Bahşiş yok mu?"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_11",
+      "topic": "First Mate MTX_Goodbye_11",
+      "en": "Thank ye for your patronage.",
+      "tr": "Bizi seçtiğin için sağ ol."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_12",
+      "topic": "First Mate MTX_Goodbye_12",
+      "en": "Thank ye for your patronage.",
+      "tr": "Bizi seçtiğin için sağ ol."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_13",
+      "topic": "First Mate MTX_Goodbye_13",
+      "en": "Thank ye for your patronage.",
+      "tr": "Bizi seçtiğin için sağ ol."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_14",
+      "topic": "First Mate MTX_Goodbye_14",
+      "en": "I'll be here.",
+      "tr": "Buradayım."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_15",
+      "topic": "First Mate MTX_Goodbye_15",
+      "en": "I'll be here.",
+      "tr": "Buradayım."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_16",
+      "topic": "First Mate MTX_Goodbye_16",
+      "en": "I'll be here.",
+      "tr": "Buradayım."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_17",
+      "topic": "First Mate MTX_Goodbye_17",
+      "en": "Come back soon!",
+      "tr": "Çabuk dön!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_18",
+      "topic": "First Mate MTX_Goodbye_18",
+      "en": "Come back soon!",
+      "tr": "Çabuk dön!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_19",
+      "topic": "First Mate MTX_Goodbye_19",
+      "en": "Come back soon!",
+      "tr": "Çabuk dön!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_20",
+      "topic": "First Mate MTX_Goodbye_20",
+      "en": "A pleasure.",
+      "tr": "Zevkti."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_21",
+      "topic": "First Mate MTX_Goodbye_21",
+      "en": "A pleasure.",
+      "tr": "Zevkti."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_22",
+      "topic": "First Mate MTX_Goodbye_22",
+      "en": "A pleasure.",
+      "tr": "Zevkti."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_23",
+      "topic": "First Mate MTX_Goodbye_23",
+      "en": "Bring me back something nice!",
+      "tr": "Bana güzel bir şey getir!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_24",
+      "topic": "First Mate MTX_Goodbye_24",
+      "en": "Bring me back something nice!",
+      "tr": "Bana güzel bir şey getir!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_25",
+      "topic": "First Mate MTX_Goodbye_25",
+      "en": "Bring me back something nice!",
+      "tr": "Bana güzel bir şey getir!"
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_26",
+      "topic": "First Mate MTX_Goodbye_26",
+      "en": "And don't come back! Heh, just kiddin'. You're welcome any time.",
+      "tr": "Sakın dönme! Hehe, şaka şaka. Her zaman beklerim."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_27",
+      "topic": "First Mate MTX_Goodbye_27",
+      "en": "And don't come back! Just kiddin'. You're welcome any time.",
+      "tr": "Sakın dönme! Şaka şaka. Her zaman beklerim."
+    },
+    {
+      "id": "FirstMateMTX_Goodbye_28",
+      "topic": "First Mate MTX_Goodbye_28",
+      "en": "And don't come back! Just kiddin'. Please come back.",
+      "tr": "Sakın dönme! Şaka şaka. Lütfen dön."
+    },
+    {
+      "id": "FirstMateMTX_Greeting_Random",
+      "topic": "First Mate MTX_Greeting_Random",
+      "en": "Keep your arms, legs, hooks and pegs inside the vessel at all times!",
+      "tr": "Kollarını, bacaklarını, kancalarını, ahşap uzuvlarını teknenin içinde tut!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_2",
+      "topic": "First Mate MTX_Greeting_2",
+      "en": "Keep your arms, legs, hooks and pegs inside the vessel at all times!",
+      "tr": "Kollarını, bacaklarını, kancalarını, ahşap uzuvlarını teknenin içinde tut!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_3",
+      "topic": "First Mate MTX_Greeting_3",
+      "en": "Got your sea legs? Then off we go!",
+      "tr": "Deniz ayakların geldi mi? O zaman yola!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_4",
+      "topic": "First Mate MTX_Greeting_4",
+      "en": "Got your sea legs? Then off we go!",
+      "tr": "Deniz ayakların geldi mi? O zaman yola!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_5",
+      "topic": "First Mate MTX_Greeting_5",
+      "en": "Got your sea legs? Then off we go!",
+      "tr": "Deniz ayakların geldi mi? O zaman yola!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_6",
+      "topic": "First Mate MTX_Greeting_6",
+      "en": "Anchors aweigh! ... We don't actually have an anchor, but I still like to say it. Force of habit, see?",
+      "tr": "Demir al! ... Aslında demirimiz yok ama söylemeyi seviyorum. Alışkanlık işte."
+    },
+    {
+      "id": "FirstMateMTX_Greeting_7",
+      "topic": "First Mate MTX_Greeting_7",
+      "en": "Anchors aweigh! ... We don't actually have an anchor, but I still like to say it. Force of habit, see?",
+      "tr": "Demir al! ... Aslında demirimiz yok ama söylemeyi seviyorum. Alışkanlık işte."
+    },
+    {
+      "id": "FirstMateMTX_Greeting_8",
+      "topic": "First Mate MTX_Greeting_8",
+      "en": "Welcome aboard!",
+      "tr": "Gemiye hoş geldin!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_9",
+      "topic": "First Mate MTX_Greeting_9",
+      "en": "Welcome aboard!",
+      "tr": "Gemiye hoş geldin!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_10",
+      "topic": "First Mate MTX_Greeting_10",
+      "en": "Hop on in, and hold on tight!",
+      "tr": "Atla, sıkı tutun!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_11",
+      "topic": "First Mate MTX_Greeting_11",
+      "en": "Hop on in, and hold on tight!",
+      "tr": "Atla, sıkı tutun!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_12",
+      "topic": "First Mate MTX_Greeting_12",
+      "en": "Fancy seein' you here!",
+      "tr": "Bak sen, seni burada görmek!"
+    },
+    {
+      "id": "FirstMateMTX_Greeting_13",
+      "topic": "First Mate MTX_Greeting_13",
+      "en": "Fancy seein' you here!",
+      "tr": "Bak sen, seni burada görmek!"
+    },
+    {
+      "id": "FirstMateMTX_Impact_Random",
+      "topic": "First Mate MTX_Impact_Random",
+      "en": "Ooh! Bloody hell!",
+      "tr": "Ooh! Lanet olsun!"
+    },
+    {
+      "id": "FirstMateMTX_Impact_2",
+      "topic": "First Mate MTX_Impact_2",
+      "en": "Ooph! Bloody hell!",
+      "tr": "Ooph! Lanet olsun!"
+    },
+    {
+      "id": "FirstMateMTX_Impact_3",
+      "topic": "First Mate MTX_Impact_3",
+      "en": "Sorry 'bout that.",
+      "tr": "Pardon."
+    },
+    {
+      "id": "FirstMateMTX_Impact_4",
+      "topic": "First Mate MTX_Impact_4",
+      "en": "Oh! Sorry 'bout that.",
+      "tr": "Oh! Pardon."
+    },
+    {
+      "id": "FirstMateMTX_Impact_5",
+      "topic": "First Mate MTX_Impact_5",
+      "en": "Oh! Sorry 'bout that.",
+      "tr": "Oh! Pardon."
+    },
+    {
+      "id": "FirstMateMTX_Impact_6",
+      "topic": "First Mate MTX_Impact_6",
+      "en": "Agh! Now, where'd that rock come from?",
+      "tr": "Agh! Bu kaya nereden çıktı şimdi?"
+    },
+    {
+      "id": "FirstMateMTX_Impact_7",
+      "topic": "First Mate MTX_Impact_7",
+      "en": "Ugh! Now where'd that rock come from?",
+      "tr": "Ugh! Bu kaya nereden çıktı şimdi?"
+    },
+    {
+      "id": "FirstMateMTX_Impact_8",
+      "topic": "First Mate MTX_Impact_8",
+      "en": "Ag, the sea's a fickle mistress, she is.",
+      "tr": "Ag, deniz kaprisli bir hanımdır."
+    },
+    {
+      "id": "FirstMateMTX_Impact_9",
+      "topic": "First Mate MTX_Impact_9",
+      "en": "Ugh, and I haven't even been drinkin'! Well, not much anyhow.",
+      "tr": "Ugh, bir de içmedim ki! Yani pek içmedim."
+    },
+    {
+      "id": "FirstMateMTX_Impact_10",
+      "topic": "First Mate MTX_Impact_10",
+      "en": "Ugh, and I haven't even been drinkin'! Not much anyhow.",
+      "tr": "Ugh, bir de içmedim ki! Pek içmedim yani."
+    },
+    {
+      "id": "FirstMateMTX_Impact_11",
+      "topic": "First Mate MTX_Impact_11",
+      "en": "Ugh, who put that there?",
+      "tr": "Ugh, bunu kim koydu buraya?"
+    },
+    {
+      "id": "FirstMateMTX_Impact_12",
+      "topic": "First Mate MTX_Impact_12",
+      "en": "Ugh, who put that there, then?",
+      "tr": "Ugh, bunu kim koymuş şimdi buraya?"
+    },
+    {
+      "id": "FirstMateMTX_Impact_13",
+      "topic": "First Mate MTX_Impact_13",
+      "en": "Who put that there?",
+      "tr": "Kim koydu bunu buraya?"
+    },
+    {
+      "id": "FirstMateMTX_Impact_14",
+      "topic": "First Mate MTX_Impact_14",
+      "en": "What's a trip without a bit of danger, eh?",
+      "tr": "Biraz tehlikesiz yolculuk olur mu, ha?"
+    },
+    {
+      "id": "FirstMateMTX_Impact_15",
+      "topic": "First Mate MTX_Impact_15",
+      "en": "What's a trip without a bit of danger, eh?",
+      "tr": "Biraz tehlikesiz yolculuk olur mu, ha?"
+    },
+    {
+      "id": "FirstMateMTX_Impact_16",
+      "topic": "First Mate MTX_Impact_16",
+      "en": "Oops! You might wanna hold on a bit tighter.",
+      "tr": "Hoppala! Biraz daha sıkı tutunsan iyi olur."
+    },
+    {
+      "id": "FirstMateMTX_Impact_17",
+      "topic": "First Mate MTX_Impact_17",
+      "en": "Oops! You might wanna hold on a bit tighter.",
+      "tr": "Hoppala! Biraz daha sıkı tutunsan iyi olur."
+    }
+  ]
+}

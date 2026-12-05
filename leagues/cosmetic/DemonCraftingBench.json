@@ -1,0 +1,588 @@
+{
+  "npc": "DemonCraftingBench",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "DemonCraftingBench_FirstInteraction",
+      "topic": "Demon Crafting Bench_First Interaction",
+      "en": "You are not of the Ramako Tribe. How have you chained me?!",
+      "tr": "Sen Ramako Kabilesi'nden değilsin. Beni nasıl zincirledin?!"
+    },
+    {
+      "id": "DemonCraftingBench_OnWakingUpRandom",
+      "topic": "Demon Crafting Bench_On Waking Up Random",
+      "en": "What now?",
+      "tr": "Şimdi ne var?"
+    },
+    {
+      "id": "DemonCraftingBench_OnWakingUp2",
+      "topic": "Demon Crafting Bench_On Waking Up 2",
+      "en": "What now?",
+      "tr": "Şimdi ne var?"
+    },
+    {
+      "id": "DemonCraftingBench_OnWakingUp3",
+      "topic": "Demon Crafting Bench_On Waking Up 3",
+      "en": "What now?",
+      "tr": "Şimdi ne var?"
+    },
+    {
+      "id": "DemonCraftingBench_OnWakingUp4",
+      "topic": "Demon Crafting Bench_On Waking Up 4",
+      "en": "Release me!",
+      "tr": "Bırak beni!"
+    },
+    {
+      "id": "DemonCraftingBench_OnWakingUp5",
+      "topic": "Demon Crafting Bench_On Waking Up 5",
+      "en": "Release me!",
+      "tr": "Bırak beni!"
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraftRandom",
+      "topic": "Demon Crafting Bench_Low Tier Craft Random",
+      "en": "You chained me for such paltry use?",
+      "tr": "Beni böyle sıradan bir iş için mi zincirledin?"
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraft2",
+      "topic": "Demon Crafting Bench_Low Tier Craft 2",
+      "en": "You chained me for such paltry use?",
+      "tr": "Beni böyle sıradan bir iş için mi zincirledin?"
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraft3",
+      "topic": "Demon Crafting Bench_Low Tier Craft 3",
+      "en": "How ignoble.",
+      "tr": "Ne kadar adi."
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraft4",
+      "topic": "Demon Crafting Bench_Low Tier Craft 4",
+      "en": "How ignoble.",
+      "tr": "Ne kadar adi."
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraft5",
+      "topic": "Demon Crafting Bench_Low Tier Craft 5",
+      "en": "How ignoble.",
+      "tr": "Ne kadar adi."
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraft6",
+      "topic": "Demon Crafting Bench_Low Tier Craft 6",
+      "en": "Disappointing.",
+      "tr": "Hayal kırıklığı."
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraft7",
+      "topic": "Demon Crafting Bench_Low Tier Craft 7",
+      "en": "Disappointing.",
+      "tr": "Hayal kırıklığı."
+    },
+    {
+      "id": "DemonCraftingBench_LowTierCraft8",
+      "topic": "Demon Crafting Bench_Low Tier Craft 8",
+      "en": "Disappointing.",
+      "tr": "Hayal kırıklığı."
+    },
+    {
+      "id": "DemonCraftingBench_MidTierCraftRandom",
+      "topic": "Demon Crafting Bench_Mid Tier Craft Random",
+      "en": "Can you truly trust what you see?",
+      "tr": "Gördüğüne gerçekten güvenebilir misin?"
+    },
+    {
+      "id": "DemonCraftingBench_MidTierCraft2",
+      "topic": "Demon Crafting Bench_Mid Tier Craft 2",
+      "en": "Can you truly trust what you see?",
+      "tr": "Gördüğüne gerçekten güvenebilir misin?"
+    },
+    {
+      "id": "DemonCraftingBench_MidTierCraft3",
+      "topic": "Demon Crafting Bench_Mid Tier Craft 3",
+      "en": "True power comes at a much higher price.",
+      "tr": "Gerçek güç çok daha yüksek bir bedelle gelir."
+    },
+    {
+      "id": "DemonCraftingBench_MidTierCraft4",
+      "topic": "Demon Crafting Bench_Mid Tier Craft 4",
+      "en": "True power comes at a much higher price.",
+      "tr": "Gerçek güç çok daha yüksek bir bedelle gelir."
+    },
+    {
+      "id": "DemonCraftingBench_MidTierCraft5",
+      "topic": "Demon Crafting Bench_Mid Tier Craft 5",
+      "en": "Is that all?",
+      "tr": "Hepsi bu mu?"
+    },
+    {
+      "id": "DemonCraftingBench_MidTierCraft6",
+      "topic": "Demon Crafting Bench_Mid Tier Craft 6",
+      "en": "Is that all?",
+      "tr": "Hepsi bu mu?"
+    },
+    {
+      "id": "DemonCraftingBench_MidTierCraft7",
+      "topic": "Demon Crafting Bench_Mid Tier Craft 7",
+      "en": "Is that all?",
+      "tr": "Hepsi bu mu?"
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraftRandom",
+      "topic": "Demon Crafting Bench_High Tier Craft Random",
+      "en": "Power is an illusion.",
+      "tr": "Güç bir yanılsama."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft2",
+      "topic": "Demon Crafting Bench_High Tier Craft 2",
+      "en": "Power is an illusion.",
+      "tr": "Güç bir yanılsama."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft3",
+      "topic": "Demon Crafting Bench_High Tier Craft 3",
+      "en": "Power is an illusion.",
+      "tr": "Güç bir yanılsama."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft4",
+      "topic": "Demon Crafting Bench_High Tier Craft 4",
+      "en": "It will never be enough...",
+      "tr": "Asla yetmeyecek..."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft5",
+      "topic": "Demon Crafting Bench_High Tier Craft 5",
+      "en": "It will never be enough...",
+      "tr": "Asla yetmeyecek..."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft6",
+      "topic": "Demon Crafting Bench_High Tier Craft 6",
+      "en": "You will never be satisfied.",
+      "tr": "Asla doymayacaksın."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft7",
+      "topic": "Demon Crafting Bench_High Tier Craft 7",
+      "en": "You will never be satisfied.",
+      "tr": "Asla doymayacaksın."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft8",
+      "topic": "Demon Crafting Bench_High Tier Craft 8",
+      "en": "You will never be satisfied.",
+      "tr": "Asla doymayacaksın."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft9",
+      "topic": "Demon Crafting Bench_High Tier Craft 9",
+      "en": "Strange that you never run out of enemies, isn't it?",
+      "tr": "Düşmanların hiç tükenmiyor, tuhaf değil mi?"
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft10",
+      "topic": "Demon Crafting Bench_High Tier Craft 10",
+      "en": "Strange that you never run out of enemies, isn't it?",
+      "tr": "Düşmanların hiç tükenmiyor, tuhaf değil mi?"
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft11",
+      "topic": "Demon Crafting Bench_High Tier Craft 11",
+      "en": "Strange that you never run out of enemies, isn't it?",
+      "tr": "Düşmanların hiç tükenmiyor, tuhaf değil mi?"
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft12",
+      "topic": "Demon Crafting Bench_High Tier Craft 12",
+      "en": "When murder is the only tool you have...",
+      "tr": "Elindeki tek alet cinayetse..."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft13",
+      "topic": "Demon Crafting Bench_High Tier Craft 13",
+      "en": "When murder is the only tool you have...",
+      "tr": "Elindeki tek alet cinayetse..."
+    },
+    {
+      "id": "DemonCraftingBench_HighTierCraft14",
+      "topic": "Demon Crafting Bench_High Tier Craft 14",
+      "en": "When murder is the only tool you have...",
+      "tr": "Elindeki tek alet cinayetse..."
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraftRandom",
+      "topic": "Demon Crafting Bench_Betrayal Craft Random",
+      "en": "My master planted the idea for the Syndicate in the Lifegiver's mind...",
+      "tr": "Efendim Syndicate fikrini Lifegiver'ın zihnine o ekti..."
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft2",
+      "topic": "Demon Crafting Bench_Betrayal Craft 2",
+      "en": "My master planted the idea for the Syndicate in the Lifegiver's mind...",
+      "tr": "Efendim Syndicate fikrini Lifegiver'ın zihnine o ekti..."
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft3",
+      "topic": "Demon Crafting Bench_Betrayal Craft 3",
+      "en": "Those meddling orphans perpetuated Order. For that, they had to die.",
+      "tr": "O sinsi yetimler Düzen'i yaşattı. Bunun için ölmeleri gerekti."
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft4",
+      "topic": "Demon Crafting Bench_Betrayal Craft 4",
+      "en": "Those meddling orphans perpetuated Order. For that, they had to die.",
+      "tr": "O sinsi yetimler Düzen'i yaşattı. Bunun için ölmeleri gerekti."
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft5",
+      "topic": "Demon Crafting Bench_Betrayal Craft 5",
+      "en": "You have what you want, but at what cost?",
+      "tr": "İstediğine kavuştun ama hangi bedelle?"
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft6",
+      "topic": "Demon Crafting Bench_Betrayal Craft 6",
+      "en": "You have what you want, but at what cost?",
+      "tr": "İstediğine kavuştun ama hangi bedelle?"
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft7",
+      "topic": "Demon Crafting Bench_Betrayal Craft 7",
+      "en": "Jun is lying to you... ",
+      "tr": "Jun sana yalan söylüyor... "
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft8",
+      "topic": "Demon Crafting Bench_Betrayal Craft 8",
+      "en": "Jun is lying to you... ",
+      "tr": "Jun sana yalan söylüyor... "
+    },
+    {
+      "id": "DemonCraftingBench_BetrayalCraft9",
+      "topic": "Demon Crafting Bench_Betrayal Craft 9",
+      "en": "Jun is lying to you... ",
+      "tr": "Jun sana yalan söylüyor... "
+    },
+    {
+      "id": "DemonCraftingBench_ItThatFledCraftRandom",
+      "topic": "Demon Crafting Bench_It That Fled Craft Random",
+      "en": "My master greatly enjoys tormenting those who travel through the dark place...",
+      "tr": "Efendim karanlık yerden geçenlere işkence etmekten çok hoşlanır..."
+    },
+    {
+      "id": "DemonCraftingBench_ItThatFledCraft2",
+      "topic": "Demon Crafting Bench_It That Fled Craft 2",
+      "en": "My master greatly enjoys tormenting those who travel through the dark place...",
+      "tr": "Efendim karanlık yerden geçenlere işkence etmekten çok hoşlanır..."
+    },
+    {
+      "id": "DemonCraftingBench_ItThatFledCraft3",
+      "topic": "Demon Crafting Bench_It That Fled Craft 3",
+      "en": "My master greatly enjoys tormenting those who travel through the dark place...",
+      "tr": "Efendim karanlık yerden geçenlere işkence etmekten çok hoşlanır..."
+    },
+    {
+      "id": "DemonCraftingBench_ThaneJorginCraftRandom",
+      "topic": "Demon Crafting Bench_Thane Jorgin Craft Random",
+      "en": "You should tell poor Jorgin he killed his brother in a fit of madness brought on by black whispers... I don't know if he did, I'm just saying you should tell him that.",
+      "tr": "Zavallı Jorgin'e kardeşini kara fısıltıların açtığı bir çılgınlık anında öldürdüğünü söylemelisin... Öldürdü mü bilmiyorum, sadece ona bunu söylemelisin diyorum."
+    },
+    {
+      "id": "DemonCraftingBench_ThaneJorginCraft2",
+      "topic": "Demon Crafting Bench_Thane Jorgin Craft 2",
+      "en": "You should tell poor Jorgin he killed his brother in a fit of madness brought on by black whispers... I don't know if he did, I'm just saying you should tell him that.",
+      "tr": "Zavallı Jorgin'e kardeşini kara fısıltıların açtığı bir çılgınlık anında öldürdüğünü söylemelisin... Öldürdü mü bilmiyorum, sadece ona bunu söylemelisin diyorum."
+    },
+    {
+      "id": "DemonCraftingBench_ThaneJorginCraft3",
+      "topic": "Demon Crafting Bench_Thane Jorgin Craft 3",
+      "en": "You should tell poor Jorgin he killed his brother in a fit of madness brought on by black whispers... I don't know if he did, I'm just saying you should tell him that.",
+      "tr": "Zavallı Jorgin'e kardeşini kara fısıltıların açtığı bir çılgınlık anında öldürdüğünü söylemelisin... Öldürdü mü bilmiyorum, sadece ona bunu söylemelisin diyorum."
+    },
+    {
+      "id": "DemonCraftingBench_RikeyMaloneyCraftRandom",
+      "topic": "Demon Crafting Bench_Rikey Maloney Craft Random",
+      "en": "Poor, poor Riker. Try as he might, Wraeclast will never give his family back.",
+      "tr": "Zavallı, zavallı Riker. Ne yaparsa yapsın Wraeclast ailesini ona geri vermeyecek."
+    },
+    {
+      "id": "DemonCraftingBench_RikeyMaloneyCraft2",
+      "topic": "Demon Crafting Bench_Rikey Maloney Craft 2",
+      "en": "Poor, poor Riker. Try as he might, Wraeclast will never give his family back.",
+      "tr": "Zavallı, zavallı Riker. Ne yaparsa yapsın Wraeclast ailesini ona geri vermeyecek."
+    },
+    {
+      "id": "DemonCraftingBench_CameriaCraftRandom",
+      "topic": "Demon Crafting Bench_Cameria Craft Random",
+      "en": "Cameria is an avid listener. My master so enjoys whispering in his ear...",
+      "tr": "Cameria hevesli bir dinleyici. Efendim kulağına fısıldamaya bayılıyor..."
+    },
+    {
+      "id": "DemonCraftingBench_CameriaCraft2",
+      "topic": "Demon Crafting Bench_Cameria Craft 2",
+      "en": "Cameria is an avid listener. My master so enjoys whispering in his ear...",
+      "tr": "Cameria hevesli bir dinleyici. Efendim kulağına fısıldamaya bayılıyor..."
+    },
+    {
+      "id": "DemonCraftingBench_FlaskCraftRandom",
+      "topic": "Demon Crafting Bench_Flask Craft Random",
+      "en": "Take a sip. What's the worst that could happen?",
+      "tr": "Bir yudum al. En kötü ne olabilir ki?"
+    },
+    {
+      "id": "DemonCraftingBench_FlaskCraft2",
+      "topic": "Demon Crafting Bench_Flask Craft 2",
+      "en": "Take a sip. What's the worst that could happen?",
+      "tr": "Bir yudum al. En kötü ne olabilir ki?"
+    },
+    {
+      "id": "DemonCraftingBench_FlaskCraft3",
+      "topic": "Demon Crafting Bench_Flask Craft 3",
+      "en": "Yes, use my power on a flask... a wise idea.",
+      "tr": "Evet, gücümü bir şişede kullan... akıllıca bir fikir."
+    },
+    {
+      "id": "DemonCraftingBench_FlaskCraft4",
+      "topic": "Demon Crafting Bench_Flask Craft 4",
+      "en": "Yes, use my power on a flask... a wise idea.",
+      "tr": "Evet, gücümü bir şişede kullan... akıllıca bir fikir."
+    },
+    {
+      "id": "DemonCraftingBench_FlaskCraft5",
+      "topic": "Demon Crafting Bench_Flask Craft 5",
+      "en": "Drink of my power and be tainted.",
+      "tr": "Gücümden iç ve lekelen."
+    },
+    {
+      "id": "DemonCraftingBench_FlaskCraft6",
+      "topic": "Demon Crafting Bench_Flask Craft 6",
+      "en": "Drink of my power and be tainted.",
+      "tr": "Gücümden iç ve lekelen."
+    },
+    {
+      "id": "DemonCraftingBench_RemoveEnchantmentsRandom",
+      "topic": "Demon Crafting Bench_Remove Enchantments Random",
+      "en": "It was never even there in the first place.",
+      "tr": "Zaten en başta orada değildi."
+    },
+    {
+      "id": "DemonCraftingBench_RemoveEnchantments2",
+      "topic": "Demon Crafting Bench_Remove Enchantments 2",
+      "en": "It was never even there in the first place.",
+      "tr": "Zaten en başta orada değildi."
+    },
+    {
+      "id": "DemonCraftingBench_RemoveEnchantments3",
+      "topic": "Demon Crafting Bench_Remove Enchantments 3",
+      "en": "I hope you double-checked before you did that...",
+      "tr": "Bunu yapmadan önce iki kez kontrol ettin umarım..."
+    },
+    {
+      "id": "DemonCraftingBench_RemoveEnchantments4",
+      "topic": "Demon Crafting Bench_Remove Enchantments 4",
+      "en": "I hope you double-checked before you did that...",
+      "tr": "Bunu yapmadan önce iki kez kontrol ettin umarım..."
+    },
+    {
+      "id": "DemonCraftingBench_RemoveEnchantments5",
+      "topic": "Demon Crafting Bench_Remove Enchantments 5",
+      "en": "My master is watching...",
+      "tr": "Efendim izliyor..."
+    },
+    {
+      "id": "DemonCraftingBench_RemoveEnchantments6",
+      "topic": "Demon Crafting Bench_Remove Enchantments 6",
+      "en": "My master is watching...",
+      "tr": "Efendim izliyor..."
+    },
+    {
+      "id": "DemonCraftingBench_RemoveEnchantments7",
+      "topic": "Demon Crafting Bench_Remove Enchantments 7",
+      "en": "My master is watching...",
+      "tr": "Efendim izliyor..."
+    },
+    {
+      "id": "DemonCraftingBench_MetaModRandom",
+      "topic": "Demon Crafting Bench_Meta Mod Random",
+      "en": "You do know what you're doing, don't you?",
+      "tr": "Ne yaptığını biliyorsun, değil mi?"
+    },
+    {
+      "id": "DemonCraftingBench_MetaMod2",
+      "topic": "Demon Crafting Bench_Meta Mod 2",
+      "en": "You do know what you're doing, don't you?",
+      "tr": "Ne yaptığını biliyorsun, değil mi?"
+    },
+    {
+      "id": "DemonCraftingBench_MetaMod3",
+      "topic": "Demon Crafting Bench_Meta Mod 3",
+      "en": "You do know what you're doing, don't you?",
+      "tr": "Ne yaptığını biliyorsun, değil mi?"
+    },
+    {
+      "id": "DemonCraftingBench_MetaMod4",
+      "topic": "Demon Crafting Bench_Meta Mod 4",
+      "en": "A hefty price to pay for power.",
+      "tr": "Güç için ağır bir bedel."
+    },
+    {
+      "id": "DemonCraftingBench_MetaMod5",
+      "topic": "Demon Crafting Bench_Meta Mod 5",
+      "en": "A hefty price to pay for power.",
+      "tr": "Güç için ağır bir bedel."
+    },
+    {
+      "id": "DemonCraftingBench_MetaMod6",
+      "topic": "Demon Crafting Bench_Meta Mod 6",
+      "en": "Don't make a mistake now!",
+      "tr": "Şimdi hata yapma!"
+    },
+    {
+      "id": "DemonCraftingBench_MetaMod7",
+      "topic": "Demon Crafting Bench_Meta Mod 7",
+      "en": "Don't make a mistake now!",
+      "tr": "Şimdi hata yapma!"
+    },
+    {
+      "id": "DemonCraftingBench_MetaMod8",
+      "topic": "Demon Crafting Bench_Meta Mod 8",
+      "en": "Don't make a mistake now!",
+      "tr": "Şimdi hata yapma!"
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeavingRandom",
+      "topic": "Demon Crafting Bench_Player Leaving Random",
+      "en": "You can walk away, but you can never leave.",
+      "tr": "Yürüyüp gidebilirsin ama asla ayrılamazsın."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving2",
+      "topic": "Demon Crafting Bench_Player Leaving 2",
+      "en": "You can walk away, but you can never leave.",
+      "tr": "Yürüyüp gidebilirsin ama asla ayrılamazsın."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving3",
+      "topic": "Demon Crafting Bench_Player Leaving 3",
+      "en": "You can walk away, but you can never leave.",
+      "tr": "Yürüyüp gidebilirsin ama asla ayrılamazsın."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving4",
+      "topic": "Demon Crafting Bench_Player Leaving 4",
+      "en": "You'll be back.",
+      "tr": "Döneceksin."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving5",
+      "topic": "Demon Crafting Bench_Player Leaving 5",
+      "en": "You'll be back.",
+      "tr": "Döneceksin."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving6",
+      "topic": "Demon Crafting Bench_Player Leaving 6",
+      "en": "You'll be back.",
+      "tr": "Döneceksin."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving7",
+      "topic": "Demon Crafting Bench_Player Leaving 7",
+      "en": "It's only a matter of time...",
+      "tr": "Sadece zaman meselesi..."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving8",
+      "topic": "Demon Crafting Bench_Player Leaving 8",
+      "en": "It's only a matter of time...",
+      "tr": "Sadece zaman meselesi..."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving9",
+      "topic": "Demon Crafting Bench_Player Leaving 9",
+      "en": "It's only a matter of time...",
+      "tr": "Sadece zaman meselesi..."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving10",
+      "topic": "Demon Crafting Bench_Player Leaving 10",
+      "en": "The worm in your mind is already wriggling.",
+      "tr": "Aklındaki kurt şimdiden kıpırdanıyor."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving11",
+      "topic": "Demon Crafting Bench_Player Leaving 11",
+      "en": "The worm in your mind is already wriggling.",
+      "tr": "Aklındaki kurt şimdiden kıpırdanıyor."
+    },
+    {
+      "id": "DemonCraftingBench_PlayerLeaving12",
+      "topic": "Demon Crafting Bench_Player Leaving 12",
+      "en": "The worm in your mind is already wriggling.",
+      "tr": "Aklındaki kurt şimdiden kıpırdanıyor."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActiveRandom",
+      "topic": "Demon Crafting Bench_Idle Active Random",
+      "en": "This bores me.",
+      "tr": "Sıkıldım."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive2",
+      "topic": "Demon Crafting Bench_Idle Active 2",
+      "en": "This bores me.",
+      "tr": "Sıkıldım."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive3",
+      "topic": "Demon Crafting Bench_Idle Active 3",
+      "en": "This bores me.",
+      "tr": "Sıkıldım."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive4",
+      "topic": "Demon Crafting Bench_Idle Active 4",
+      "en": "I grow restless.",
+      "tr": "Huzursuzlanıyorum."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive5",
+      "topic": "Demon Crafting Bench_Idle Active 5",
+      "en": "I grow restless.",
+      "tr": "Huzursuzlanıyorum."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive6",
+      "topic": "Demon Crafting Bench_Idle Active 6",
+      "en": "I grow restless.",
+      "tr": "Huzursuzlanıyorum."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive7",
+      "topic": "Demon Crafting Bench_Idle Active 7",
+      "en": "Do what you must and leave me in peace.",
+      "tr": "Yapacağını yap, beni rahat bırak."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive8",
+      "topic": "Demon Crafting Bench_Idle Active 8",
+      "en": "Do what you must and leave me in peace.",
+      "tr": "Yapacağını yap, beni rahat bırak."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive9",
+      "topic": "Demon Crafting Bench_Idle Active 9",
+      "en": "Do what you must and leave me in peace.",
+      "tr": "Yapacağını yap, beni rahat bırak."
+    },
+    {
+      "id": "DemonCraftingBench_IdleActive10",
+      "topic": "Demon Crafting Bench_Idle Active 10",
+      "en": "Do what you must and leave me in peace.",
+      "tr": "Yapacağını yap, beni rahat bırak."
+    }
+  ]
+}

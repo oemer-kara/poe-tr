@@ -1,0 +1,1824 @@
+{
+  "npc": "LoyalCompanion_Happy",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "LoyalCompanion_Happy_Login_Random",
+      "topic": "Loyal Companion_Happy_Login_Random",
+      "en": "Lookin' great today M'lord!",
+      "tr": "Bugün harika görünüyorsun lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_2",
+      "topic": "Loyal Companion_Happy_Login_2",
+      "en": "Lookin' great today M'lord!",
+      "tr": "Bugün harika görünüyorsun lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_3",
+      "topic": "Loyal Companion_Happy_Login_3",
+      "en": "Just the person I wanted to see!",
+      "tr": "Tam görmek istediğim kişi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_4",
+      "topic": "Loyal Companion_Happy_Login_4",
+      "en": "Ey, just the person I wanted to see!",
+      "tr": "Ey, tam görmek istediğim kişi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_5",
+      "topic": "Loyal Companion_Happy_Login_5",
+      "en": "There ye are!",
+      "tr": "İşte buradasın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_6",
+      "topic": "Loyal Companion_Happy_Login_6",
+      "en": "There ye are!",
+      "tr": "İşte buradasın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_7",
+      "topic": "Loyal Companion_Happy_Login_7",
+      "en": "Oh ho ho, been a while mate!",
+      "tr": "Oh ho ho, epeydir yoktun dostum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_8",
+      "topic": "Loyal Companion_Happy_Login_8",
+      "en": "Oh ho ho, been a while mate!",
+      "tr": "Oh ho ho, epeydir yoktun dostum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_9",
+      "topic": "Loyal Companion_Happy_Login_9",
+      "en": "Now where'd you get off to?",
+      "tr": "Nereye kayboldun şimdi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_10",
+      "topic": "Loyal Companion_Happy_Login_10",
+      "en": "Now where'd you get off to?",
+      "tr": "Nereye kayboldun şimdi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_11",
+      "topic": "Loyal Companion_Happy_Login_11",
+      "en": "There's me favourite slayer o' foul beasties!",
+      "tr": "İşte en sevdiğim kötü yaratık avcısı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Login_12",
+      "topic": "Loyal Companion_Happy_Login_12",
+      "en": "There's me favourite slayer o' foul beasties!",
+      "tr": "İşte en sevdiğim kötü yaratık avcısı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_Random",
+      "topic": "Loyal Companion_Happy_Pinnacle_Random",
+      "en": "Ooh, Bit dark in 'ere innit?",
+      "tr": "Ooh, burası biraz karanlık, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_2",
+      "topic": "Loyal Companion_Happy_Pinnacle_2",
+      "en": "Ooh, Bit dark in 'ere innit?",
+      "tr": "Ooh, burası biraz karanlık, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_3",
+      "topic": "Loyal Companion_Happy_Pinnacle_3",
+      "en": "You got this boss!",
+      "tr": "Yaparsın patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_4",
+      "topic": "Loyal Companion_Happy_Pinnacle_4",
+      "en": "You got this boss!",
+      "tr": "Yaparsın patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_5",
+      "topic": "Loyal Companion_Happy_Pinnacle_5",
+      "en": "I'll be rootin for ya, sire!",
+      "tr": "Seni destekliyorum efendim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_6",
+      "topic": "Loyal Companion_Happy_Pinnacle_6",
+      "en": "I'll be rootin for ya, sire!",
+      "tr": "Seni destekliyorum efendim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_7",
+      "topic": "Loyal Companion_Happy_Pinnacle_7",
+      "en": "Ooh, that's a spooky lookin' fella.",
+      "tr": "Ooh, ürkütücü biri bu."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_8",
+      "topic": "Loyal Companion_Happy_Pinnacle_8",
+      "en": "Oh, that's a spooky lookin' fella.",
+      "tr": "Oh, ürkütücü biri bu."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_9",
+      "topic": "Loyal Companion_Happy_Pinnacle_9",
+      "en": "Uhh, I'll just stick with you, eh?",
+      "tr": "Uhh, ben senin yanında kalayım, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Pinnacle_10",
+      "topic": "Loyal Companion_Happy_Pinnacle_10",
+      "en": "Uhh, I'll just stick with you, eh?",
+      "tr": "Uhh, ben senin yanında kalayım, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMapNew_Random",
+      "topic": "Loyal Companion_Happy_Enter Map New_Random",
+      "en": "Hey, this looks new!",
+      "tr": "Hey, burası yeni görünüyor!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMapNew_2",
+      "topic": "Loyal Companion_Happy_Enter Map New_2",
+      "en": "Oh hey, this looks new!",
+      "tr": "Oh hey, burası yeni görünüyor!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_Random",
+      "topic": "Loyal Companion_Happy_Enter Map_Random",
+      "en": "The Boss, off to conquer new worlds!",
+      "tr": "Patron yeni dünyaları fethe çıkıyor!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_2",
+      "topic": "Loyal Companion_Happy_Enter Map_2",
+      "en": "All these worlds, just for you m'lord!",
+      "tr": "Bu dünyaların hepsi sırf senin için lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_3",
+      "topic": "Loyal Companion_Happy_Enter Map_3",
+      "en": "All these worlds, just for you m'lord!",
+      "tr": "Bu dünyaların hepsi sırf senin için lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_4",
+      "topic": "Loyal Companion_Happy_Enter Map_4",
+      "en": "Think my Aunty lived 'round 'ere.",
+      "tr": "Teyzem şu civarda oturuyordu sanki."
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_5",
+      "topic": "Loyal Companion_Happy_Enter Map_5",
+      "en": "Think my Aunty lived 'round 'ere.",
+      "tr": "Teyzem şu civarda oturuyordu sanki."
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_6",
+      "topic": "Loyal Companion_Happy_Enter Map_6",
+      "en": "Air tastes a bit funny, don't ya think?",
+      "tr": "Hava biraz tuhaf kokuyor, sence de öyle değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_7",
+      "topic": "Loyal Companion_Happy_Enter Map_7",
+      "en": "The air tastes a bit funny, don't ya think?",
+      "tr": "Hava biraz tuhaf kokuyor, sence de öyle değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_8",
+      "topic": "Loyal Companion_Happy_Enter Map_8",
+      "en": "Air tastes a bit funny, don't ya think?",
+      "tr": "Hava biraz tuhaf kokuyor, sence de öyle değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_9",
+      "topic": "Loyal Companion_Happy_Enter Map_9",
+      "en": "Ha! they got no idea what's-a-comin'!",
+      "tr": "Ha! Neyin geldiğinden haberleri yok!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_10",
+      "topic": "Loyal Companion_Happy_Enter Map_10",
+      "en": "Ha! they got no idea what's-a-comin'!",
+      "tr": "Ha! Neyin geldiğinden haberleri yok!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_11",
+      "topic": "Loyal Companion_Happy_Enter Map_11",
+      "en": "In n' out eh, back in time for supper!",
+      "tr": "Girip çıkarız, akşam yemeğine yetişiriz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterMap_12",
+      "topic": "Loyal Companion_Happy_Enter Map_12",
+      "en": "In n' out eh, back in time for supper!",
+      "tr": "Girip çıkarız, akşam yemeğine yetişiriz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideoutLogin_Random",
+      "topic": "Loyal Companion_Happy_Enter Hideout Login_Random",
+      "en": "What'cha doin' today, Boss?",
+      "tr": "Bugün ne yapıyoruz Patron?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideoutLogin_2",
+      "topic": "Loyal Companion_Happy_Enter Hideout Login_2",
+      "en": "What'cha doin' today, Boss?",
+      "tr": "Bugün ne yapıyoruz Patron?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_Random",
+      "topic": "Loyal Companion_Happy_Enter Hideout_Random",
+      "en": "Hideout, sweet hideout!",
+      "tr": "Sığınak, tatlı sığınak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_2",
+      "topic": "Loyal Companion_Happy_Enter Hideout_2",
+      "en": "Hideout, sweet hideout!",
+      "tr": "Sığınak, tatlı sığınak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_3",
+      "topic": "Loyal Companion_Happy_Enter Hideout_3",
+      "en": "Everything lookin' great Boss!",
+      "tr": "Her şey harika görünüyor Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_4",
+      "topic": "Loyal Companion_Happy_Enter Hideout_4",
+      "en": "Everything lookin' great Boss!",
+      "tr": "Her şey harika görünüyor Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_5",
+      "topic": "Loyal Companion_Happy_Enter Hideout_5",
+      "en": "A place fit for a lord!",
+      "tr": "Bir lorda yakışır bir yer!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_6",
+      "topic": "Loyal Companion_Happy_Enter Hideout_6",
+      "en": "A place fit for a lord!",
+      "tr": "Bir lorda yakışır bir yer!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_7",
+      "topic": "Loyal Companion_Happy_Enter Hideout_7",
+      "en": "Not bad at all!",
+      "tr": "Hiç fena değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_8",
+      "topic": "Loyal Companion_Happy_Enter Hideout_8",
+      "en": "Ooh, not bad at all!!",
+      "tr": "Ooh, hiç fena değil!!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_9",
+      "topic": "Loyal Companion_Happy_Enter Hideout_9",
+      "en": "Ooh, not bad at all!",
+      "tr": "Ooh, hiç fena değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_10",
+      "topic": "Loyal Companion_Happy_Enter Hideout_10",
+      "en": "You 'ave many parties 'ere?",
+      "tr": "Burada çok parti veriyor musun?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_11",
+      "topic": "Loyal Companion_Happy_Enter Hideout_11",
+      "en": "You 'ave many parties 'ere?",
+      "tr": "Burada çok parti veriyor musun?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_12",
+      "topic": "Loyal Companion_Happy_Enter Hideout_12",
+      "en": "Whoa, look at the size o' this place!",
+      "tr": "Whoa, şu yerin büyüklüğüne bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_13",
+      "topic": "Loyal Companion_Happy_Enter Hideout_13",
+      "en": "Ho ho, look at the size o' this place!",
+      "tr": "Ho ho, şu yerin büyüklüğüne bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_14",
+      "topic": "Loyal Companion_Happy_Enter Hideout_14",
+      "en": "Look at that view!",
+      "tr": "Şu manzaraya bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_15",
+      "topic": "Loyal Companion_Happy_Enter Hideout_15",
+      "en": "Aw, look at that view!",
+      "tr": "Aw, şu manzaraya bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_16",
+      "topic": "Loyal Companion_Happy_Enter Hideout_16",
+      "en": "A fine estate m'liege!",
+      "tr": "Güzel bir malikâne efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterHideout_17",
+      "topic": "Loyal Companion_Happy_Enter Hideout_17",
+      "en": "A fine estate m'liege!",
+      "tr": "Güzel bir malikâne efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_Random",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_Random",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_2",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_2",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_3",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_3",
+      "en": "No sweat for you, Boss!",
+      "tr": "Senin için devede kulak Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_4",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_4",
+      "en": "No sweat for you, Boss!",
+      "tr": "Senin için devede kulak Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_5",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_5",
+      "en": "Piece o' cake!",
+      "tr": "Çocuk oyuncağı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_6",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_6",
+      "en": "Piece of cake!",
+      "tr": "Çocuk oyuncağı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_7",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_7",
+      "en": "Piece o' cake!",
+      "tr": "Çocuk oyuncağı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_8",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_8",
+      "en": "No sweat!",
+      "tr": "Hiç zor değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_9",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_9",
+      "en": "No sweat!",
+      "tr": "Hiç zor değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_10",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_10",
+      "en": "Ooh that's gotta hurt!",
+      "tr": "Ooh bu canını yakmıştır!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_11",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_11",
+      "en": "Ooh that's gotta hurt!",
+      "tr": "Ooh bu canını yakmıştır!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_12",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_12",
+      "en": "He's gonna wake up with a sore 'ead!",
+      "tr": "Başı ağrıyarak uyanacak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_13",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_13",
+      "en": "He's gonna wake up with a sore 'ead!",
+      "tr": "Başı ağrıyarak uyanacak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_14",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_14",
+      "en": "Killed 'em dead you did!",
+      "tr": "Öldürdün onları, öldürdün!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_15",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_15",
+      "en": "Killed 'em dead you did!",
+      "tr": "Öldürdün onları, öldürdün!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_16",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_16",
+      "en": "A fine job m'leige, a fine job!",
+      "tr": "Harika iş efendimiz, harika iş!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_17",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_17",
+      "en": "A fine job m'leige, a fine job!",
+      "tr": "Harika iş efendimiz, harika iş!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_18",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_18",
+      "en": "They never stood a chance!",
+      "tr": "Hiç şansları yoktu!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_19",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_19",
+      "en": "They never stood a chance!",
+      "tr": "Hiç şansları yoktu!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_20",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_20",
+      "en": "Hah! Gettem!",
+      "tr": "Hah! Vur onlara!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_21",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_21",
+      "en": "Hahah! Gettem!",
+      "tr": "Hahah! Vur onlara!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_22",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_22",
+      "en": "Kill 'em dead!",
+      "tr": "Geber onlar!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillMapRare_23",
+      "topic": "Loyal Companion_Happy_Kill Map Rare_23",
+      "en": "Kill 'em dead!",
+      "tr": "Geber onlar!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_Random",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_Random",
+      "en": "I knew you could do it, m'liege!",
+      "tr": "Yapabileceğini biliyordum efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_2",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_2",
+      "en": "I knew you could do it, m'liege!",
+      "tr": "Yapabileceğini biliyordum efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_3",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_3",
+      "en": "You're the strongest, Boss!",
+      "tr": "En güçlüsü sensin Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_4",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_4",
+      "en": "You're the strongest, Boss!",
+      "tr": "En güçlüsü sensin Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_5",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_5",
+      "en": "Walk in the park for you, Boss!",
+      "tr": "Senin için park yürüyüşü gibi Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_6",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_6",
+      "en": "Walk in the park for you, Boss!",
+      "tr": "Senin için park yürüyüşü gibi Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_7",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_7",
+      "en": "How do ya do it?",
+      "tr": "Nasıl yapıyorsun bunu?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_8",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_8",
+      "en": "How do ya do it?",
+      "tr": "Nasıl yapıyorsun bunu?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_9",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_9",
+      "en": "Look at ye go!",
+      "tr": "Şuna bak sen!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_10",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_10",
+      "en": "Whoa, Look at ye go!",
+      "tr": "Whoa, şuna bak sen!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_11",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_11",
+      "en": "Chopped them right down!",
+      "tr": "Hepsini doğradın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_12",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_12",
+      "en": "Chopped 'em right down!",
+      "tr": "Hepsini doğradın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_13",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_13",
+      "en": "Mad as a meat axe!",
+      "tr": "Kasap baltası gibi çıldırdı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_14",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_14",
+      "en": "Oh, bet they're feelin' sorry now!",
+      "tr": "Oh, bahse girerim şimdi pişmandırlar!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_15",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_15",
+      "en": "Bet they're feelin' sorry now!",
+      "tr": "Bahse girerim şimdi pişmandırlar!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_16",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_16",
+      "en": "Like a wolf with a wee lamb!",
+      "tr": "Kuzuyu bulmuş kurt gibi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_KillPinnacle_17",
+      "topic": "Loyal Companion_Happy_Kill Pinnacle_17",
+      "en": "Like a wolf with a wee lamb!",
+      "tr": "Kuzuyu bulmuş kurt gibi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_Random",
+      "topic": "Loyal Companion_Happy_Lucky Craft_Random",
+      "en": "Whoa, you must be Blessed, Boss!",
+      "tr": "Whoa, sen Kutsanmış olmalısın Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_2",
+      "topic": "Loyal Companion_Happy_Lucky Craft_2",
+      "en": "Whoa, you must be Blessed, Boss!",
+      "tr": "Whoa, sen Kutsanmış olmalısın Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_3",
+      "topic": "Loyal Companion_Happy_Lucky Craft_3",
+      "en": "Ya patience paid off, chief!",
+      "tr": "Sabrın karşılığını aldı şefim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_4",
+      "topic": "Loyal Companion_Happy_Lucky Craft_4",
+      "en": "Ya patience paid off, chief!",
+      "tr": "Sabrın karşılığını aldı şefim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_5",
+      "topic": "Loyal Companion_Happy_Lucky Craft_5",
+      "en": "Ye blessed my liege!",
+      "tr": "Beni kutsadın efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_6",
+      "topic": "Loyal Companion_Happy_Lucky Craft_6",
+      "en": "Awh! Ye blessed my liege!",
+      "tr": "Awh! Beni kutsadın efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_7",
+      "topic": "Loyal Companion_Happy_Lucky Craft_7",
+      "en": "Gaw! look at that!",
+      "tr": "Gaw! Şuna bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_8",
+      "topic": "Loyal Companion_Happy_Lucky Craft_8",
+      "en": "Gaw! look at that!",
+      "tr": "Gaw! Şuna bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_9",
+      "topic": "Loyal Companion_Happy_Lucky Craft_9",
+      "en": "Ha! Only you could pull that off eh?",
+      "tr": "Ha! Bunu ancak sen başarırdın, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_10",
+      "topic": "Loyal Companion_Happy_Lucky Craft_10",
+      "en": "Ha! Only you could pull that off eh?",
+      "tr": "Ha! Bunu ancak sen başarırdın, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_11",
+      "topic": "Loyal Companion_Happy_Lucky Craft_11",
+      "en": "Not in all my years...",
+      "tr": "Bunca yıldır hiç görmedim..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_LuckyCraft_12",
+      "topic": "Loyal Companion_Happy_Lucky Craft_12",
+      "en": "Not in all my years...",
+      "tr": "Bunca yıldır hiç görmedim..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_Random",
+      "topic": "Loyal Companion_Happy_Craft_Random",
+      "en": "Makin' a Masterpiece I see?",
+      "tr": "Şaheser mi yapıyoruz bakalım?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_2",
+      "topic": "Loyal Companion_Happy_Craft_2",
+      "en": "Makin' a Masterpiece I see?",
+      "tr": "Şaheser mi yapıyoruz bakalım?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_3",
+      "topic": "Loyal Companion_Happy_Craft_3",
+      "en": "Whoa, It's gonna turn out great, m'lord!",
+      "tr": "Whoa, harika olacak lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_4",
+      "topic": "Loyal Companion_Happy_Craft_4",
+      "en": "Finest in Wraeclast!",
+      "tr": "Wraeclast'in en iyisi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_5",
+      "topic": "Loyal Companion_Happy_Craft_5",
+      "en": "The finest in Wraeclast!",
+      "tr": "Wraeclast'in en iyisi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_6",
+      "topic": "Loyal Companion_Happy_Craft_6",
+      "en": "Whatever ya make is amazing, Boss!",
+      "tr": "Ne yaparsan harika Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_7",
+      "topic": "Loyal Companion_Happy_Craft_7",
+      "en": "Whatever ya make is amazing, Boss!",
+      "tr": "Ne yaparsan harika Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_8",
+      "topic": "Loyal Companion_Happy_Craft_8",
+      "en": "Wish I had hands like yours - mine are a bit shaky.",
+      "tr": "Keşke benim de senin gibi ellerim olsaydı, benimkiler biraz titrek."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_9",
+      "topic": "Loyal Companion_Happy_Craft_9",
+      "en": "Oh, wish I had hands like yours - mine are a bit shaky.",
+      "tr": "Oh, keşke benim de senin gibi ellerim olsaydı, benimkiler biraz titrek."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_10",
+      "topic": "Loyal Companion_Happy_Craft_10",
+      "en": "Look at ya go!",
+      "tr": "Şuna bak sen!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_11",
+      "topic": "Loyal Companion_Happy_Craft_11",
+      "en": "Look at ya go!",
+      "tr": "Şuna bak sen!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_12",
+      "topic": "Loyal Companion_Happy_Craft_12",
+      "en": "Oh, what <i>{can't} you do?",
+      "tr": "Oh, neyi <i>{yapamazsın} ki?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Craft_13",
+      "topic": "Loyal Companion_Happy_Craft_13",
+      "en": "Oh, what can't you do?",
+      "tr": "Oh, neyi yapamazsın ki?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_Random",
+      "topic": "Loyal Companion_Happy_Unique Drop_Random",
+      "en": "A fine addition to your collection!",
+      "tr": "Koleksiyonuna güzel bir ekleme!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_2",
+      "topic": "Loyal Companion_Happy_Unique Drop_2",
+      "en": "Wow, a fine addition to your collection!",
+      "tr": "Vay, koleksiyonuna güzel bir ekleme!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_3",
+      "topic": "Loyal Companion_Happy_Unique Drop_3",
+      "en": "Oh now that's a nice find!",
+      "tr": "Oh, işte güzel bir buluntu!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_4",
+      "topic": "Loyal Companion_Happy_Unique Drop_4",
+      "en": "Now that's a nice find!",
+      "tr": "İşte güzel bir buluntu!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_5",
+      "topic": "Loyal Companion_Happy_Unique Drop_5",
+      "en": "HO! Lookie that!",
+      "tr": "HO! Şuna bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_6",
+      "topic": "Loyal Companion_Happy_Unique Drop_6",
+      "en": "HO! Lookie that!",
+      "tr": "HO! Şuna bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_7",
+      "topic": "Loyal Companion_Happy_Unique Drop_7",
+      "en": "Ya gonna keep that?",
+      "tr": "Bunu saklayacak mısın?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_8",
+      "topic": "Loyal Companion_Happy_Unique Drop_8",
+      "en": "Ya gonna keep that?",
+      "tr": "Bunu saklayacak mısın?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_9",
+      "topic": "Loyal Companion_Happy_Unique Drop_9",
+      "en": "Ya gon' keep that?",
+      "tr": "Bunu saklayacak mısın?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_10",
+      "topic": "Loyal Companion_Happy_Unique Drop_10",
+      "en": "That's a few pints o' drink right there!",
+      "tr": "Bu birkaç bira eder!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_11",
+      "topic": "Loyal Companion_Happy_Unique Drop_11",
+      "en": "That's a few pints o' drink right there!",
+      "tr": "Bu birkaç bira eder!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_12",
+      "topic": "Loyal Companion_Happy_Unique Drop_12",
+      "en": "Ain't you a lucky sod?",
+      "tr": "Şanslı herifin tekisin, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_13",
+      "topic": "Loyal Companion_Happy_Unique Drop_13",
+      "en": "Ain't you a lucky sod?",
+      "tr": "Şanslı herifin tekisin, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_14",
+      "topic": "Loyal Companion_Happy_Unique Drop_14",
+      "en": "Bless the Gods, we're rich!",
+      "tr": "Tanrılara şükür, zengin olduk!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_UniqueDrop_15",
+      "topic": "Loyal Companion_Happy_Unique Drop_15",
+      "en": "Bless the Gods, we're rich!",
+      "tr": "Tanrılara şükür, zengin olduk!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_Random",
+      "topic": "Loyal Companion_Happy_Large Currency_Random",
+      "en": "Great find Boss!",
+      "tr": "Harika buluntu Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_2",
+      "topic": "Loyal Companion_Happy_Large Currency_2",
+      "en": "Great find Boss!",
+      "tr": "Harika buluntu Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_3",
+      "topic": "Loyal Companion_Happy_Large Currency_3",
+      "en": "Great find Boss!",
+      "tr": "Harika buluntu Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_4",
+      "topic": "Loyal Companion_Happy_Large Currency_4",
+      "en": "Nice one m'liege!",
+      "tr": "Güzel iş efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_5",
+      "topic": "Loyal Companion_Happy_Large Currency_5",
+      "en": "Nice one m'liege!",
+      "tr": "Güzel iş efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_6",
+      "topic": "Loyal Companion_Happy_Large Currency_6",
+      "en": "Lucky you!",
+      "tr": "Şanslı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_7",
+      "topic": "Loyal Companion_Happy_Large Currency_7",
+      "en": "Whoa, lucky you!",
+      "tr": "Whoa, şanslısın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_8",
+      "topic": "Loyal Companion_Happy_Large Currency_8",
+      "en": "All that glitters, eh?",
+      "tr": "Parlayan her şey altın değildir, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_9",
+      "topic": "Loyal Companion_Happy_Large Currency_9",
+      "en": "All that glitters, eh?",
+      "tr": "Parlayan her şey altın değildir, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_10",
+      "topic": "Loyal Companion_Happy_Large Currency_10",
+      "en": "Better pick that one up quick!",
+      "tr": "Şunu çabuk al bence!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LargeCurrency_11",
+      "topic": "Loyal Companion_Happy_Large Currency_11",
+      "en": "Better pick that one up quick!",
+      "tr": "Şunu çabuk al bence!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_Random",
+      "topic": "Loyal Companion_Happy_Player Death_Random",
+      "en": "Wh... what 'appened?",
+      "tr": "Ne... ne oldu?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_2",
+      "topic": "Loyal Companion_Happy_Player Death_2",
+      "en": "What 'appened?",
+      "tr": "Ne oldu?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_3",
+      "topic": "Loyal Companion_Happy_Player Death_3",
+      "en": "What happened?",
+      "tr": "Ne oldu?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_4",
+      "topic": "Loyal Companion_Happy_Player Death_4",
+      "en": "Don't worry Boss, you'll get 'em next time!",
+      "tr": "Boş ver Patron, bir dahaki sefere hallederiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_5",
+      "topic": "Loyal Companion_Happy_Player Death_5",
+      "en": "Don't worry Boss, you'll get 'em next time!",
+      "tr": "Boş ver Patron, bir dahaki sefere hallederiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_6",
+      "topic": "Loyal Companion_Happy_Player Death_6",
+      "en": "Boss!!",
+      "tr": "Patron!!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_7",
+      "topic": "Loyal Companion_Happy_Player Death_7",
+      "en": "No way, you can't be dead...!",
+      "tr": "Olamaz, ölemezsin...!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_8",
+      "topic": "Loyal Companion_Happy_Player Death_8",
+      "en": "No way, you can't be dead...!",
+      "tr": "Olamaz, ölemezsin...!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_9",
+      "topic": "Loyal Companion_Happy_Player Death_9",
+      "en": "Ye can't sleep there mate!",
+      "tr": "Orada uyuyamazsın dostum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_10",
+      "topic": "Loyal Companion_Happy_Player Death_10",
+      "en": "Tis a tragic day...",
+      "tr": "Ne trajik bir gün..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_11",
+      "topic": "Loyal Companion_Happy_Player Death_11",
+      "en": "Tis a tragic day...",
+      "tr": "Ne trajik bir gün..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_12",
+      "topic": "Loyal Companion_Happy_Player Death_12",
+      "en": "Worst day o' my life!",
+      "tr": "Hayatımın en kötü günü!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_13",
+      "topic": "Loyal Companion_Happy_Player Death_13",
+      "en": "Worst day o' my life!",
+      "tr": "Hayatımın en kötü günü!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_14",
+      "topic": "Loyal Companion_Happy_Player Death_14",
+      "en": "I'll won't forget ya - not now, not never!",
+      "tr": "Seni unutmayacağım, ne şimdi ne de hiç!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeath_15",
+      "topic": "Loyal Companion_Happy_Player Death_15",
+      "en": "I'll won't forget ya - not now, not never!",
+      "tr": "Seni unutmayacağım, ne şimdi ne de hiç!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerDeathEasterEgg",
+      "topic": "Loyal Companion_Happy_Player Death Easter Egg",
+      "en": "Boss? Boss?! Booooosss!!!",
+      "tr": "Patron? Patron?! Patroooon!!!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_Random",
+      "topic": "Loyal Companion_Happy_Player Revive_Random",
+      "en": "M'lord, yer back!",
+      "tr": "Lordum, döndün!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_2",
+      "topic": "Loyal Companion_Happy_Player Revive_2",
+      "en": "M'lord, yer back!",
+      "tr": "Lordum, döndün!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_3",
+      "topic": "Loyal Companion_Happy_Player Revive_3",
+      "en": "Whew, was worried for a sec there!",
+      "tr": "Phew, bir an endişelendim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_4",
+      "topic": "Loyal Companion_Happy_Player Revive_4",
+      "en": "Whew, was worried for a sec there!",
+      "tr": "Phew, bir an endişelendim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_5",
+      "topic": "Loyal Companion_Happy_Player Revive_5",
+      "en": "I knew not even death would stop ya, Boss!",
+      "tr": "Ölümün bile seni durduramayacağını biliyordum Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_6",
+      "topic": "Loyal Companion_Happy_Player Revive_6",
+      "en": "I knew not even death would stop ya, Boss!",
+      "tr": "Ölümün bile seni durduramayacağını biliyordum Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_7",
+      "topic": "Loyal Companion_Happy_Player Revive_7",
+      "en": "Glad to have ya back Boss!",
+      "tr": "Döndüğüne sevindim Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_8",
+      "topic": "Loyal Companion_Happy_Player Revive_8",
+      "en": "Glad to have ya back Boss!",
+      "tr": "Döndüğüne sevindim Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_9",
+      "topic": "Loyal Companion_Happy_Player Revive_9",
+      "en": "Haha, knew you'd be back!",
+      "tr": "Haha, döneceğini biliyordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_10",
+      "topic": "Loyal Companion_Happy_Player Revive_10",
+      "en": "Haha, I knew you'd be back!",
+      "tr": "Haha, döneceğini biliyordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_11",
+      "topic": "Loyal Companion_Happy_Player Revive_11",
+      "en": "Oh thank the 'eavens!",
+      "tr": "Oh, şükürler olsun!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_12",
+      "topic": "Loyal Companion_Happy_Player Revive_12",
+      "en": "Oh thank the 'eavens!",
+      "tr": "Oh, şükürler olsun!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_13",
+      "topic": "Loyal Companion_Happy_Player Revive_13",
+      "en": "Had me worried for a moment!",
+      "tr": "Bir an ödüm koptu!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_14",
+      "topic": "Loyal Companion_Happy_Player Revive_14",
+      "en": "Had me worried for a moment!",
+      "tr": "Bir an ödüm koptu!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_15",
+      "topic": "Loyal Companion_Happy_Player Revive_15",
+      "en": "Can't keep ya down can they sire!",
+      "tr": "Seni bastıramazlar efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_16",
+      "topic": "Loyal Companion_Happy_Player Revive_16",
+      "en": "Can't keep you down can they sire!",
+      "tr": "Seni bastıramazlar efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_17",
+      "topic": "Loyal Companion_Happy_Player Revive_17",
+      "en": "Knock ya down and ya come flying back with a fury!",
+      "tr": "Yıkarlar seni, sen öfkeyle geri uçarsın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_18",
+      "topic": "Loyal Companion_Happy_Player Revive_18",
+      "en": "Knock ya down and ya come flying back with a fury!",
+      "tr": "Yıkarlar seni, sen öfkeyle geri uçarsın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_19",
+      "topic": "Loyal Companion_Happy_Player Revive_19",
+      "en": "Ooh they shouldn't 'ave done that.",
+      "tr": "Ooh, bunu yapmamalıydılar."
+    },
+    {
+      "id": "LoyalCompanion_Happy_PlayerRevive_20",
+      "topic": "Loyal Companion_Happy_Player Revive_20",
+      "en": "Ooh they shouldn't 'ave done that.",
+      "tr": "Ooh, bunu yapmamalıydılar."
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_Random",
+      "topic": "Loyal Companion_Happy_Friend Death_Random",
+      "en": "Glad you're still alive guv!",
+      "tr": "Hâlâ hayatta olmana sevindim şefim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_2",
+      "topic": "Loyal Companion_Happy_Friend Death_2",
+      "en": "Glad you're still alive guv!",
+      "tr": "Hâlâ hayatta olmana sevindim şefim!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_3",
+      "topic": "Loyal Companion_Happy_Friend Death_3",
+      "en": "Whew, 'least you're still fine, Boss!",
+      "tr": "Phew, en azından sen iyisin Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_4",
+      "topic": "Loyal Companion_Happy_Friend Death_4",
+      "en": "Whew, 'least you're still fine, Boss!",
+      "tr": "Phew, en azından sen iyisin Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_5",
+      "topic": "Loyal Companion_Happy_Friend Death_5",
+      "en": "Were you... close?",
+      "tr": "Yakın mıydınız...?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_6",
+      "topic": "Loyal Companion_Happy_Friend Death_6",
+      "en": "Terrible business this.",
+      "tr": "Berbat iş bu."
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_7",
+      "topic": "Loyal Companion_Happy_Friend Death_7",
+      "en": "Oh, terrible business this.",
+      "tr": "Oh, berbat iş bu."
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_8",
+      "topic": "Loyal Companion_Happy_Friend Death_8",
+      "en": "Poor bastard...",
+      "tr": "Zavallı herif..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_9",
+      "topic": "Loyal Companion_Happy_Friend Death_9",
+      "en": "Ooh, poor bastard...",
+      "tr": "Ooh, zavallı herif..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_10",
+      "topic": "Loyal Companion_Happy_Friend Death_10",
+      "en": "Fought well, they did.",
+      "tr": "İyi dövüştü ama."
+    },
+    {
+      "id": "LoyalCompanion_Happy_FriendDeath_11",
+      "topic": "Loyal Companion_Happy_Friend Death_11",
+      "en": "Fought well, they did.",
+      "tr": "İyi dövüştü ama."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_Random",
+      "topic": "Loyal Companion_Happy_Trade_Random",
+      "en": "Great deal m'lord!",
+      "tr": "Harika anlaşma lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_2",
+      "topic": "Loyal Companion_Happy_Trade_2",
+      "en": "Great deal m'lord!",
+      "tr": "Harika anlaşma lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_3",
+      "topic": "Loyal Companion_Happy_Trade_3",
+      "en": "You're rich!",
+      "tr": "Zenginsin!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_4",
+      "topic": "Loyal Companion_Happy_Trade_4",
+      "en": "You're rich!",
+      "tr": "Zenginsin!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_5",
+      "topic": "Loyal Companion_Happy_Trade_5",
+      "en": "Rollin' in it!",
+      "tr": "Paranın içinde yüzüyorsun!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_6",
+      "topic": "Loyal Companion_Happy_Trade_6",
+      "en": "Rollin' in it!",
+      "tr": "Paranın içinde yüzüyorsun!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_7",
+      "topic": "Loyal Companion_Happy_Trade_7",
+      "en": "Willin' to, ah... split that?",
+      "tr": "Şey... bölüşmeye razı mısın?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_8",
+      "topic": "Loyal Companion_Happy_Trade_8",
+      "en": "Ya willin' to, ah... split that?",
+      "tr": "Şey... bölüşmeye razı mısın?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_9",
+      "topic": "Loyal Companion_Happy_Trade_9",
+      "en": "Pleasure doin' business!",
+      "tr": "Seninle iş yapmak bir zevkti!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Trade_10",
+      "topic": "Loyal Companion_Happy_Trade_10",
+      "en": "Pleasure doin' business!",
+      "tr": "Seninle iş yapmak bir zevkti!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visitor_Random",
+      "topic": "Loyal Companion_Happy_Visitor_Random",
+      "en": "Hey, they allowed 'ere Boss?",
+      "tr": "Hey, buraya girebilirler mi Patron?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visitor_2",
+      "topic": "Loyal Companion_Happy_Visitor_2",
+      "en": "Hey, they allowed 'ere Boss?",
+      "tr": "Hey, buraya girebilirler mi Patron?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visitor_3",
+      "topic": "Loyal Companion_Happy_Visitor_3",
+      "en": "Ahh... friend of yours, Boss?",
+      "tr": "Ahh... arkadaşın mı Patron?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visitor_4",
+      "topic": "Loyal Companion_Happy_Visitor_4",
+      "en": "Friend of yours, Boss?",
+      "tr": "Arkadaşın mı Patron?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visitor_5",
+      "topic": "Loyal Companion_Happy_Visitor_5",
+      "en": "Ahh... a friend of yours, Boss?",
+      "tr": "Ahh... arkadaşın mı Patron?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visiting_Random",
+      "topic": "Loyal Companion_Happy_Visiting_Random",
+      "en": "Nice, but not as nice as yours, Boss!",
+      "tr": "Güzel ama seninkinin yanında bir şey değil Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visiting_2",
+      "topic": "Loyal Companion_Happy_Visiting_2",
+      "en": "Nice, but not as nice as yours, Boss!",
+      "tr": "Güzel ama seninkinin yanında bir şey değil Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visiting_3",
+      "topic": "Loyal Companion_Happy_Visiting_3",
+      "en": "Heh, I've seen better...",
+      "tr": "Heh, daha iyilerini gördüm..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Visiting_4",
+      "topic": "Loyal Companion_Happy_Visiting_4",
+      "en": "Heh, I've seen better...",
+      "tr": "Heh, daha iyilerini gördüm..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_Random",
+      "topic": "Loyal Companion_Happy_Idle_Random",
+      "en": "I'd uh, give ya a hand but I, ah... lost me blade so, uh...",
+      "tr": "Sana el verirdim ama şey... kılıcımı kaybettim yani..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_2",
+      "topic": "Loyal Companion_Happy_Idle_2",
+      "en": "I'd um, give ya a hand but I, ah... lost me blade...",
+      "tr": "Sana el verirdim ama şey... kılıcımı kaybettim..."
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_3",
+      "topic": "Loyal Companion_Happy_Idle_3",
+      "en": "Ah me back's killin' me!",
+      "tr": "Ah belim kopuyor!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_4",
+      "topic": "Loyal Companion_Happy_Idle_4",
+      "en": "Ah me back's killin' me!",
+      "tr": "Ah belim kopuyor!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_5",
+      "topic": "Loyal Companion_Happy_Idle_5",
+      "en": "The sights ye seen eh?",
+      "tr": "Neler gördün neler, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_6",
+      "topic": "Loyal Companion_Happy_Idle_6",
+      "en": "Ahh... the sights ye seen eh?",
+      "tr": "Ahh... neler gördün neler, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_7",
+      "topic": "Loyal Companion_Happy_Idle_7",
+      "en": "So - where we headed today?",
+      "tr": "Eee, bugün nereye gidiyoruz?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_8",
+      "topic": "Loyal Companion_Happy_Idle_8",
+      "en": "So uh... where we 'eaded today?",
+      "tr": "Eee şey... bugün nereye gidiyoruz?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_9",
+      "topic": "Loyal Companion_Happy_Idle_9",
+      "en": "What'sup?",
+      "tr": "N'aber?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_10",
+      "topic": "Loyal Companion_Happy_Idle_10",
+      "en": "What'sup?",
+      "tr": "N'aber?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_11",
+      "topic": "Loyal Companion_Happy_Idle_11",
+      "en": "Howsit?",
+      "tr": "Nasıl gidiyor?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Idle_12",
+      "topic": "Loyal Companion_Happy_Idle_12",
+      "en": "Howsit?",
+      "tr": "Nasıl gidiyor?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_GenericActBoss_Random",
+      "topic": "Loyal Companion_Happy_Generic Act Boss_Random",
+      "en": "Wow! I knew you had it in ya!",
+      "tr": "Vay! Bunu yapabileceğini biliyordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_GenericActBoss_2",
+      "topic": "Loyal Companion_Happy_Generic Act Boss_2",
+      "en": "Wow! Knew you had it in ya!",
+      "tr": "Vay! Yapabileceğini biliyordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_GenericActBoss_3",
+      "topic": "Loyal Companion_Happy_Generic Act Boss_3",
+      "en": "You sure showed them who's Boss, m'lord!",
+      "tr": "Patronun kim olduğunu iyi gösterdin lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_GenericActBoss_4",
+      "topic": "Loyal Companion_Happy_Generic Act Boss_4",
+      "en": "You sure showed them who's Boss, m'lord!",
+      "tr": "Patronun kim olduğunu iyi gösterdin lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_GenericActBoss_5",
+      "topic": "Loyal Companion_Happy_Generic Act Boss_5",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_GenericActBoss_6",
+      "topic": "Loyal Companion_Happy_Generic Act Boss_6",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_GenericActBoss_7",
+      "topic": "Loyal Companion_Happy_Generic Act Boss_7",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act5BossOnwards_Random",
+      "topic": "Loyal Companion_Happy_Act 5Boss Onwards_Random",
+      "en": "Not even a god is any match for the Boss!",
+      "tr": "Bir tanrı bile Patron'a denk değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act5BossOnwards_2",
+      "topic": "Loyal Companion_Happy_Act 5Boss Onwards_2",
+      "en": "Not even a god is any match for the Boss!",
+      "tr": "Bir tanrı bile Patron'a denk değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act6BossOnwards_Random",
+      "topic": "Loyal Companion_Happy_Act 6Boss Onwards_Random",
+      "en": "You're a real godslayer m'lord!",
+      "tr": "Gerçek bir tanrı katilisin lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act6BossOnwards_2",
+      "topic": "Loyal Companion_Happy_Act 6Boss Onwards_2",
+      "en": "You're a real godslayer m'lord!",
+      "tr": "Gerçek bir tanrı katilisin lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act6BossOnwards_3",
+      "topic": "Loyal Companion_Happy_Act 6Boss Onwards_3",
+      "en": "Oh the ways you've come!",
+      "tr": "Oh, ne yollar aştın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act6BossOnwards_4",
+      "topic": "Loyal Companion_Happy_Act 6Boss Onwards_4",
+      "en": "Oh the ways you've come!",
+      "tr": "Oh, ne yollar aştın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_Random",
+      "topic": "Loyal Companion_Happy_Quest Reward_Random",
+      "en": "A reward fittin' for the Boss!",
+      "tr": "Patrona yakışır bir ödül!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_2",
+      "topic": "Loyal Companion_Happy_Quest Reward_2",
+      "en": "A reward fittin' for the Boss!",
+      "tr": "Patrona yakışır bir ödül!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_3",
+      "topic": "Loyal Companion_Happy_Quest Reward_3",
+      "en": "A reward fittin' for the Boss!",
+      "tr": "Patrona yakışır bir ödül!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_4",
+      "topic": "Loyal Companion_Happy_Quest Reward_4",
+      "en": "You deserve all of them, m'liege!",
+      "tr": "Hepsini hak ediyorsun efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_5",
+      "topic": "Loyal Companion_Happy_Quest Reward_5",
+      "en": "You deserve all of them, m'liege!",
+      "tr": "Hepsini hak ediyorsun efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_6",
+      "topic": "Loyal Companion_Happy_Quest Reward_6",
+      "en": "Only the finest of trinkets for my lord!",
+      "tr": "Lordum için yalnızca en güzel biblolar!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_7",
+      "topic": "Loyal Companion_Happy_Quest Reward_7",
+      "en": "Only the finest of trinkets for my lord!",
+      "tr": "Lordum için yalnızca en güzel biblolar!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_8",
+      "topic": "Loyal Companion_Happy_Quest Reward_8",
+      "en": "Only the finest of trinkets for my lord!",
+      "tr": "Lordum için yalnızca en güzel biblolar!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_9",
+      "topic": "Loyal Companion_Happy_Quest Reward_9",
+      "en": "How generous of 'em!",
+      "tr": "Ne cömertler!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_10",
+      "topic": "Loyal Companion_Happy_Quest Reward_10",
+      "en": "How generous of 'em!",
+      "tr": "Ne cömertler!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_QuestReward_11",
+      "topic": "Loyal Companion_Happy_Quest Reward_11",
+      "en": "How generous of 'em!",
+      "tr": "Ne cömertler!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act2Start_Random",
+      "topic": "Loyal Companion_Happy_Act 2Start_Random",
+      "en": "You weren't fooled by that Siren for a second, Boss!",
+      "tr": "O Siren seni bir an bile kandıramadı Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act2Start_2",
+      "topic": "Loyal Companion_Happy_Act 2Start_2",
+      "en": "You weren't fooled by that Siren for a second, Boss!",
+      "tr": "O Siren seni bir an bile kandıramadı Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act3Start_Random",
+      "topic": "Loyal Companion_Happy_Act 3Start_Random",
+      "en": "So this is Sarn eh?",
+      "tr": "Demek burası Sarn, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act3Start_2",
+      "topic": "Loyal Companion_Happy_Act 3Start_2",
+      "en": "So this is Sarn eh?",
+      "tr": "Demek burası Sarn, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act3Start_3",
+      "topic": "Loyal Companion_Happy_Act 3Start_3",
+      "en": "Oh, so this is Sarn eh?",
+      "tr": "Oh, demek burası Sarn, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act4Start_Random",
+      "topic": "Loyal Companion_Happy_Act 4Start_Random",
+      "en": "They say that mountain is alive? Amazin'!",
+      "tr": "Şu dağ canlıymış diyorlar? İnanılmaz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act4Start_2",
+      "topic": "Loyal Companion_Happy_Act 4Start_2",
+      "en": "They say that mountain is alive? Amazin'!",
+      "tr": "Şu dağ canlıymış diyorlar? İnanılmaz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act5Start_Random",
+      "topic": "Loyal Companion_Happy_Act 5Start_Random",
+      "en": "Nothin' can keep you locked up!",
+      "tr": "Seni hiçbir şey kilitli tutamaz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act5Start_2",
+      "topic": "Loyal Companion_Happy_Act 5Start_2",
+      "en": "Nothin' can keep you locked up!",
+      "tr": "Seni hiçbir şey kilitli tutamaz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act6Start_Random",
+      "topic": "Loyal Companion_Happy_Act 6Start_Random",
+      "en": "You sure showed that big'un who's boss!",
+      "tr": "Şu iriyarıya patronun kim olduğunu gösterdin!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act6Start_2",
+      "topic": "Loyal Companion_Happy_Act 6Start_2",
+      "en": "Whoa, you sure showed that big'un who's boss!",
+      "tr": "Whoa, şu iriyarıya patronun kim olduğunu gösterdin!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act6Start_3",
+      "topic": "Loyal Companion_Happy_Act 6Start_3",
+      "en": "You sure showed that big'un who's boss!",
+      "tr": "Şu iriyarıya patronun kim olduğunu gösterdin!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act7Start_Random",
+      "topic": "Loyal Companion_Happy_Act 7Start_Random",
+      "en": "You showed that fish-head who's boss, m'lord!",
+      "tr": "Şu balık kafaya patronun kim olduğunu gösterdin lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act7Start_2",
+      "topic": "Loyal Companion_Happy_Act 7Start_2",
+      "en": "Yeah! You showed that fish-head who's boss, m'lord!",
+      "tr": "Evet! Şu balık kafaya patronun kim olduğunu gösterdin lordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act8Start_Random",
+      "topic": "Loyal Companion_Happy_Act 8Start_Random",
+      "en": "I ever tell ya I'm not a fan of spiders?",
+      "tr": "Örümceklerden hoşlanmadığımı söylemiş miydim?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act8Start_2",
+      "topic": "Loyal Companion_Happy_Act 8Start_2",
+      "en": "I ever tell ya I'm not a fan of spiders?",
+      "tr": "Örümceklerden hoşlanmadığımı söylemiş miydim?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act8Start_3",
+      "topic": "Loyal Companion_Happy_Act 8Start_3",
+      "en": "I ever tell ya that I'm not a fan of spiders?",
+      "tr": "Örümceklerden hoşlanmadığımı söylemiş miydim sana?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_Random",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_Random",
+      "en": "Got 'em good ya did!",
+      "tr": "İyi indirdin onları!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_2",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_2",
+      "en": "Got 'em good you did!",
+      "tr": "İyi indirdin onları!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_3",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_3",
+      "en": "Were they really a god?",
+      "tr": "Gerçekten tanrı mıydılar?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_4",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_4",
+      "en": "Gah, were they really a god?",
+      "tr": "Gah, gerçekten tanrı mıydılar?"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_5",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_5",
+      "en": "Another one down!",
+      "tr": "Bir tane daha devrildi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_6",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_6",
+      "en": "Barely broke a sweat!",
+      "tr": "Teri bile dökülmedi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_7",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_7",
+      "en": "Barely broke a sweat!",
+      "tr": "Teri bile dökülmedi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_8",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_8",
+      "en": "Even gods are nothin' to you, Boss!",
+      "tr": "Tanrılar bile sana vız gelir Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_DefeatGodBoss_9",
+      "topic": "Loyal Companion_Happy_Defeat God Boss_9",
+      "en": "Even gods are nothin' to you, Boss!",
+      "tr": "Tanrılar bile sana vız gelir Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_Random",
+      "topic": "Loyal Companion_Happy_Level Up_Random",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_2",
+      "topic": "Loyal Companion_Happy_Level Up_2",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_3",
+      "topic": "Loyal Companion_Happy_Level Up_3",
+      "en": "No sweat for you, Boss!",
+      "tr": "Senin için devede kulak Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_4",
+      "topic": "Loyal Companion_Happy_Level Up_4",
+      "en": "No sweat for you, Boss!",
+      "tr": "Senin için devede kulak Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_5",
+      "topic": "Loyal Companion_Happy_Level Up_5",
+      "en": "Piece o' cake!",
+      "tr": "Çocuk oyuncağı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_6",
+      "topic": "Loyal Companion_Happy_Level Up_6",
+      "en": "Piece of cake!",
+      "tr": "Çocuk oyuncağı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_7",
+      "topic": "Loyal Companion_Happy_Level Up_7",
+      "en": "Piece o' cake!",
+      "tr": "Çocuk oyuncağı!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_8",
+      "topic": "Loyal Companion_Happy_Level Up_8",
+      "en": "No sweat!",
+      "tr": "Hiç zor değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_9",
+      "topic": "Loyal Companion_Happy_Level Up_9",
+      "en": "No sweat!",
+      "tr": "Hiç zor değil!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_10",
+      "topic": "Loyal Companion_Happy_Level Up_10",
+      "en": "A fine job m'leige, a fine job!",
+      "tr": "Harika iş efendimiz, harika iş!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_11",
+      "topic": "Loyal Companion_Happy_Level Up_11",
+      "en": "A fine job m'leige, a fine job!",
+      "tr": "Harika iş efendimiz, harika iş!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_12",
+      "topic": "Loyal Companion_Happy_Level Up_12",
+      "en": "Nice one m'liege!",
+      "tr": "Güzel iş efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_13",
+      "topic": "Loyal Companion_Happy_Level Up_13",
+      "en": "Nice one m'liege!",
+      "tr": "Güzel iş efendimiz!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_14",
+      "topic": "Loyal Companion_Happy_Level Up_14",
+      "en": "Wow! I knew you had it in ya!",
+      "tr": "Vay! Bunu yapabileceğini biliyordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_15",
+      "topic": "Loyal Companion_Happy_Level Up_15",
+      "en": "Wow! Knew you had it in ya!",
+      "tr": "Vay! Yapabileceğini biliyordum!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_16",
+      "topic": "Loyal Companion_Happy_Level Up_16",
+      "en": "Barely broke a sweat!",
+      "tr": "Teri bile dökülmedi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_17",
+      "topic": "Loyal Companion_Happy_Level Up_17",
+      "en": "Barely broke a sweat!",
+      "tr": "Teri bile dökülmedi!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_18",
+      "topic": "Loyal Companion_Happy_Level Up_18",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_19",
+      "topic": "Loyal Companion_Happy_Level Up_19",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_20",
+      "topic": "Loyal Companion_Happy_Level Up_20",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_21",
+      "topic": "Loyal Companion_Happy_Level Up_21",
+      "en": "Oh the ways you've come!",
+      "tr": "Oh, ne yollar aştın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_LevelUp_22",
+      "topic": "Loyal Companion_Happy_Level Up_22",
+      "en": "Oh the ways you've come!",
+      "tr": "Oh, ne yollar aştın!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterCoast_Random",
+      "topic": "Loyal Companion_Happy_Enter Coast_Random",
+      "en": "Ha! they got no idea what's-a-comin'!",
+      "tr": "Ha! Neyin geldiğinden haberleri yok!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterCoast_2",
+      "topic": "Loyal Companion_Happy_Enter Coast_2",
+      "en": "Ha! they got no idea what's-a-comin'!",
+      "tr": "Ha! Neyin geldiğinden haberleri yok!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterCoast_3",
+      "topic": "Loyal Companion_Happy_Enter Coast_3",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterCoast_4",
+      "topic": "Loyal Companion_Happy_Enter Coast_4",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_EnterCoast_5",
+      "topic": "Loyal Companion_Happy_Enter Coast_5",
+      "en": "No one ta stand in your way, Boss!",
+      "tr": "Kimse çıkamaz karşına Patron!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act1Start_Random",
+      "topic": "Loyal Companion_Happy_Act 1Start_Random",
+      "en": "Whoa, look at the size o' this place!",
+      "tr": "Whoa, şu yerin büyüklüğüne bak!"
+    },
+    {
+      "id": "LoyalCompanion_Happy_Act1Start_2",
+      "topic": "Loyal Companion_Happy_Act 1Start_2",
+      "en": "Ho ho, look at the size o' this place!",
+      "tr": "Ho ho, şu yerin büyüklüğüne bak!"
+    }
+  ]
+}

@@ -1,0 +1,1422 @@
+{
+  "npc": "LoyalCompanion_Angry",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "LoyalCompanion_Angry_Login_Random",
+      "topic": "Loyal Companion_Angry_Login_Random",
+      "en": "Oh, ya look like shite - did ye sleep poorly?",
+      "tr": "Oh, bok gibi görünüyorsun, kötü mü uyudun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_2",
+      "topic": "Loyal Companion_Angry_Login_2",
+      "en": "Ya look like shite. Did ye sleep poorly?",
+      "tr": "Bok gibi görünüyorsun. Kötü mü uyudun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_3",
+      "topic": "Loyal Companion_Angry_Login_3",
+      "en": "Ya look like shite. Did ye sleep poorly?",
+      "tr": "Bok gibi görünüyorsun. Kötü mü uyudun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_4",
+      "topic": "Loyal Companion_Angry_Login_4",
+      "en": "What're you lookin' at eh?",
+      "tr": "Ne bakıyon ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_5",
+      "topic": "Loyal Companion_Angry_Login_5",
+      "en": "What're you lookin' at eh?",
+      "tr": "Ne bakıyon ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_6",
+      "topic": "Loyal Companion_Angry_Login_6",
+      "en": "What're you lookin' at eh?",
+      "tr": "Ne bakıyon ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_7",
+      "topic": "Loyal Companion_Angry_Login_7",
+      "en": "Gah, took ya long enough!",
+      "tr": "Gah, ne kadar da sürdü!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_8",
+      "topic": "Loyal Companion_Angry_Login_8",
+      "en": "Ah, took ya long enough!",
+      "tr": "Ah, ne kadar da sürdü!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_9",
+      "topic": "Loyal Companion_Angry_Login_9",
+      "en": "Ugh, been waitin' 'ere for ages!",
+      "tr": "Ugh, yıllardır burada bekliyorum!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_10",
+      "topic": "Loyal Companion_Angry_Login_10",
+      "en": "Been waitin' 'ere for ages!",
+      "tr": "Yıllardır burada bekliyorum!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Login_11",
+      "topic": "Loyal Companion_Angry_Login_11",
+      "en": "I've been waitin' 'ere for ages!",
+      "tr": "Ben yıllardır burada bekliyorum!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_Random",
+      "topic": "Loyal Companion_Angry_Pinnacle_Random",
+      "en": "Uhh, this the right way?",
+      "tr": "Uhh, yol bu mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_2",
+      "topic": "Loyal Companion_Angry_Pinnacle_2",
+      "en": "Uhh, is this the right way?",
+      "tr": "Uhh, doğru yol bu mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_3",
+      "topic": "Loyal Companion_Angry_Pinnacle_3",
+      "en": "Y'get lost or somethin?",
+      "tr": "Kayboldun mu ne?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_4",
+      "topic": "Loyal Companion_Angry_Pinnacle_4",
+      "en": "Agh, y'get lost or somethin?",
+      "tr": "Agh, kayboldun mu ne?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_5",
+      "topic": "Loyal Companion_Angry_Pinnacle_5",
+      "en": "Y'get lost or somethin?",
+      "tr": "Kayboldun mu ne?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_6",
+      "topic": "Loyal Companion_Angry_Pinnacle_6",
+      "en": "You sure you're up fer it?",
+      "tr": "Buna hazır olduğuna emin misin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_7",
+      "topic": "Loyal Companion_Angry_Pinnacle_7",
+      "en": "Mmm, you sure you're up fer it?",
+      "tr": "Mmm, buna hazır olduğuna emin misin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Pinnacle_8",
+      "topic": "Loyal Companion_Angry_Pinnacle_8",
+      "en": "Oh, don't go dyin on me!",
+      "tr": "Oh, sakın bana ölme!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_Random",
+      "topic": "Loyal Companion_Angry_Enter Map_Random",
+      "en": "Don't go dyin on me!",
+      "tr": "Sakın bana ölme!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_2",
+      "topic": "Loyal Companion_Angry_Enter Map_2",
+      "en": "Ere we go again...",
+      "tr": "Yine başlıyoruz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_3",
+      "topic": "Loyal Companion_Angry_Enter Map_3",
+      "en": "Ere we go again...",
+      "tr": "Yine başlıyoruz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_4",
+      "topic": "Loyal Companion_Angry_Enter Map_4",
+      "en": "Ugh... 'Ere we go again...",
+      "tr": "Ugh... Yine başlıyoruz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_5",
+      "topic": "Loyal Companion_Angry_Enter Map_5",
+      "en": "I ever tell ya the definition of insanity?",
+      "tr": "Delilik tanımını sana hiç anlattım mı?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_6",
+      "topic": "Loyal Companion_Angry_Enter Map_6",
+      "en": "I ever tell ya the definition of insanity?",
+      "tr": "Delilik tanımını sana hiç anlattım mı?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_7",
+      "topic": "Loyal Companion_Angry_Enter Map_7",
+      "en": "I ever tell ya the definition of insanity?",
+      "tr": "Delilik tanımını sana hiç anlattım mı?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_8",
+      "topic": "Loyal Companion_Angry_Enter Map_8",
+      "en": "You sure you can handle this?",
+      "tr": "Bununla başa çıkabileceğine emin misin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_9",
+      "topic": "Loyal Companion_Angry_Enter Map_9",
+      "en": "You sure you can handle this?",
+      "tr": "Bununla başa çıkabileceğine emin misin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_10",
+      "topic": "Loyal Companion_Angry_Enter Map_10",
+      "en": "Wonder how long you'll last...",
+      "tr": "Ne kadar dayanacaksın merak ediyorum..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_11",
+      "topic": "Loyal Companion_Angry_Enter Map_11",
+      "en": "Ah... Wonder how long you'll last...",
+      "tr": "Ah... Ne kadar dayanacaksın merak ediyorum..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterMap_12",
+      "topic": "Loyal Companion_Angry_Enter Map_12",
+      "en": "Wonder how long you'll last...",
+      "tr": "Ne kadar dayanacaksın merak ediyorum..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_Random",
+      "topic": "Loyal Companion_Angry_Enter Hideout_Random",
+      "en": "When you gon' fix up this place eh?",
+      "tr": "Ne zaman toparlayacaksın burayı, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_2",
+      "topic": "Loyal Companion_Angry_Enter Hideout_2",
+      "en": "When you gon' fix up this place eh?",
+      "tr": "Ne zaman toparlayacaksın burayı, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_3",
+      "topic": "Loyal Companion_Angry_Enter Hideout_3",
+      "en": "When you gon' fix up this place eh?",
+      "tr": "Ne zaman toparlayacaksın burayı, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_4",
+      "topic": "Loyal Companion_Angry_Enter Hideout_4",
+      "en": "This place again? Ugh...",
+      "tr": "Yine mi burası? Ugh..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_5",
+      "topic": "Loyal Companion_Angry_Enter Hideout_5",
+      "en": "Gah! This place again?",
+      "tr": "Gah! Yine mi burası?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_6",
+      "topic": "Loyal Companion_Angry_Enter Hideout_6",
+      "en": "Ugh! This place again? Ugh...",
+      "tr": "Ugh! Yine mi burası? Ugh..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_7",
+      "topic": "Loyal Companion_Angry_Enter Hideout_7",
+      "en": "What a right pigsty...",
+      "tr": "Tam bir ağıl..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_8",
+      "topic": "Loyal Companion_Angry_Enter Hideout_8",
+      "en": "Ugh, what a right pigsty...",
+      "tr": "Ugh, tam bir ağıl..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_9",
+      "topic": "Loyal Companion_Angry_Enter Hideout_9",
+      "en": "Gah! What a right pigsty...",
+      "tr": "Gah! Tam bir ağıl..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_10",
+      "topic": "Loyal Companion_Angry_Enter Hideout_10",
+      "en": "Could use a lil' spruce-up don'tcha think?",
+      "tr": "Biraz toparlansa fena olmaz, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterHideout_11",
+      "topic": "Loyal Companion_Angry_Enter Hideout_11",
+      "en": "Could use a lil'  ahh... Spruce-up, don'tcha think?",
+      "tr": "Biraz... ahh... toparlansa fena olmaz, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_Random",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_Random",
+      "en": "You look like ya really enjoyed that...",
+      "tr": "Çok hoşuna gitmiş gibi duruyorsun..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_2",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_2",
+      "en": "You look like ya really enjoyed that...",
+      "tr": "Çok hoşuna gitmiş gibi duruyorsun..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_3",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_3",
+      "en": "How ya feelin', eh?",
+      "tr": "Nasıl hissediyorsun, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_4",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_4",
+      "en": "How ya feelin' then, eh?",
+      "tr": "Ee nasıl hissediyorsun, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_5",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_5",
+      "en": "How ya feelin', eh?",
+      "tr": "Nasıl hissediyorsun, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_6",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_6",
+      "en": "Gah, yer bloody mental!",
+      "tr": "Gah, sen resmen kafayı yemişsin!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_7",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_7",
+      "en": "Ugh, yer bloody mental!",
+      "tr": "Ugh, sen resmen kafayı yemişsin!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_8",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_8",
+      "en": "Why've you gone and done that?",
+      "tr": "Neden yaptın şimdi bunu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_9",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_9",
+      "en": "Why've you gone and done that?",
+      "tr": "Neden yaptın şimdi bunu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_10",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_10",
+      "en": "Why've you gone and done that?",
+      "tr": "Neden yaptın şimdi bunu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_11",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_11",
+      "en": "Took long enough...",
+      "tr": "Epey sürdü..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_12",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_12",
+      "en": "Ugh, took long enough...",
+      "tr": "Ugh, epey sürdü..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillMapRare_13",
+      "topic": "Loyal Companion_Angry_Kill Map Rare_13",
+      "en": "Ugh, took long enough...",
+      "tr": "Ugh, epey sürdü..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_Random",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_Random",
+      "en": "Yeah yeah, don't let it go to your head...",
+      "tr": "Evet evet, havaya girme..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_2",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_2",
+      "en": "Yeah yeah, don't let it go to your head...",
+      "tr": "Evet evet, havaya girme..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_3",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_3",
+      "en": "Happy now?",
+      "tr": "Mutlu musun şimdi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_4",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_4",
+      "en": "Happy now?",
+      "tr": "Mutlu musun şimdi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_5",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_5",
+      "en": "Happy now?",
+      "tr": "Mutlu musun şimdi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_6",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_6",
+      "en": "You just had to keep going; gods not enough for ya?",
+      "tr": "Devam etmen şarttı; tanrılar yetmedi mi sana?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_7",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_7",
+      "en": "You just had to keep going; gods not enough for ya?",
+      "tr": "Devam etmen şarttı; tanrılar yetmedi mi sana?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_8",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_8",
+      "en": "You better not've doomed us all...",
+      "tr": "Hepimizi mahvetmediysen iyi..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_9",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_9",
+      "en": "You better not've doomed us all...",
+      "tr": "Hepimizi mahvetmediysen iyi..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_KillPinnacle_10",
+      "topic": "Loyal Companion_Angry_Kill Pinnacle_10",
+      "en": "You better not've doomed us all...",
+      "tr": "Hepimizi mahvetmediysen iyi..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_Random",
+      "topic": "Loyal Companion_Angry_Lucky Craft_Random",
+      "en": "Ah yeah, bet it'll be worthless in a couple days...",
+      "tr": "Ah evet, bahse girerim birkaç güne hiçbir değeri kalmaz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_2",
+      "topic": "Loyal Companion_Angry_Lucky Craft_2",
+      "en": "Yeah, I bet it'll be worthless in a couple days...",
+      "tr": "Evet, bahse girerim birkaç güne hiçbir değeri kalmaz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_3",
+      "topic": "Loyal Companion_Angry_Lucky Craft_3",
+      "en": "I bet it'll be worthless in a couple days...",
+      "tr": "Bahse girerim birkaç güne hiçbir değeri kalmaz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_4",
+      "topic": "Loyal Companion_Angry_Lucky Craft_4",
+      "en": "How much you spend on that again?",
+      "tr": "Buna ne kadar harcadın demiştin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_5",
+      "topic": "Loyal Companion_Angry_Lucky Craft_5",
+      "en": "How much you spend on that again?",
+      "tr": "Buna ne kadar harcadın demiştin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_6",
+      "topic": "Loyal Companion_Angry_Lucky Craft_6",
+      "en": "How much you spend on that again?",
+      "tr": "Buna ne kadar harcadın demiştin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_7",
+      "topic": "Loyal Companion_Angry_Lucky Craft_7",
+      "en": "Was it worth it in the end?",
+      "tr": "Sonunda değdi mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_8",
+      "topic": "Loyal Companion_Angry_Lucky Craft_8",
+      "en": "Was it worth it in the end?",
+      "tr": "Sonunda değdi mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_9",
+      "topic": "Loyal Companion_Angry_Lucky Craft_9",
+      "en": "Oh, there must've been a cheaper way right?",
+      "tr": "Oh, daha ucuz bir yolu vardır elbet, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LuckyCraft_10",
+      "topic": "Loyal Companion_Angry_Lucky Craft_10",
+      "en": "There must've been a cheaper way right?",
+      "tr": "Daha ucuz bir yolu vardır elbet, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_Random",
+      "topic": "Loyal Companion_Angry_Craft_Random",
+      "en": "Pretty sure there's better uses for those things...",
+      "tr": "O şeylerin daha iyi kullanım yerleri olduğuna eminim..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_2",
+      "topic": "Loyal Companion_Angry_Craft_2",
+      "en": "Ehh, pretty sure there's better uses for those things...",
+      "tr": "Ehh, o şeylerin daha iyi kullanım yerleri olduğuna eminim..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_3",
+      "topic": "Loyal Companion_Angry_Craft_3",
+      "en": "Great method of throwing away orbs you got there...",
+      "tr": "Küreleri çöpe atmak için harika bir yöntem bulmuşsun..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_4",
+      "topic": "Loyal Companion_Angry_Craft_4",
+      "en": "Great method of throwing away orbs you got there...",
+      "tr": "Küreleri çöpe atmak için harika bir yöntem bulmuşsun..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_5",
+      "topic": "Loyal Companion_Angry_Craft_5",
+      "en": "I could craft somethin' better with me eyes closed!",
+      "tr": "Ben bunlardan daha iyisini gözüm kapalı yaparım!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_6",
+      "topic": "Loyal Companion_Angry_Craft_6",
+      "en": "I could craft somethin' better with me eyes closed!",
+      "tr": "Ben bunlardan daha iyisini gözüm kapalı yaparım!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_7",
+      "topic": "Loyal Companion_Angry_Craft_7",
+      "en": "I could craft somethin' better with me eyes closed!",
+      "tr": "Ben bunlardan daha iyisini gözüm kapalı yaparım!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_8",
+      "topic": "Loyal Companion_Angry_Craft_8",
+      "en": "Are ya finished yet?",
+      "tr": "Bitirdin mi daha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_9",
+      "topic": "Loyal Companion_Angry_Craft_9",
+      "en": "Are ya finished yet?",
+      "tr": "Bitirdin mi daha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_10",
+      "topic": "Loyal Companion_Angry_Craft_10",
+      "en": "Are ya finished yet?",
+      "tr": "Bitirdin mi daha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_11",
+      "topic": "Loyal Companion_Angry_Craft_11",
+      "en": "Do ya even have enough for it?",
+      "tr": "Buna yetecek kadarın var mı hiç?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_12",
+      "topic": "Loyal Companion_Angry_Craft_12",
+      "en": "Do ya even have enough for it?",
+      "tr": "Buna yetecek kadarın var mı hiç?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Craft_13",
+      "topic": "Loyal Companion_Angry_Craft_13",
+      "en": "Do ya even have enough for it?",
+      "tr": "Buna yetecek kadarın var mı hiç?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_Random",
+      "topic": "Loyal Companion_Angry_Unique Drop_Random",
+      "en": "Bah, bet it's nothin' special...",
+      "tr": "Bah, bahse girerim özel bir şey değildir..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_2",
+      "topic": "Loyal Companion_Angry_Unique Drop_2",
+      "en": "Bah, bet it's nothin' special...",
+      "tr": "Bah, bahse girerim özel bir şey değildir..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_3",
+      "topic": "Loyal Companion_Angry_Unique Drop_3",
+      "en": "You don't need that, do ya?",
+      "tr": "Buna ihtiyacın yok, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_4",
+      "topic": "Loyal Companion_Angry_Unique Drop_4",
+      "en": "You don't need that, do ya?",
+      "tr": "Buna ihtiyacın yok, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_5",
+      "topic": "Loyal Companion_Angry_Unique Drop_5",
+      "en": "You don't need that, do ya?",
+      "tr": "Buna ihtiyacın yok, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_6",
+      "topic": "Loyal Companion_Angry_Unique Drop_6",
+      "en": "I'll take it if ya don' want it.",
+      "tr": "İstemiyorsan ben alırım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_7",
+      "topic": "Loyal Companion_Angry_Unique Drop_7",
+      "en": "I'll take it if ya don' want it.",
+      "tr": "İstemiyorsan ben alırım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_8",
+      "topic": "Loyal Companion_Angry_Unique Drop_8",
+      "en": "I'll take it if you don' want it.",
+      "tr": "İstemiyorsan ben alırım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_9",
+      "topic": "Loyal Companion_Angry_Unique Drop_9",
+      "en": "That even worth pickin' up?",
+      "tr": "Alınmaya değer mi bu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_10",
+      "topic": "Loyal Companion_Angry_Unique Drop_10",
+      "en": "That even worth pickin' up?",
+      "tr": "Alınmaya değer mi bu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_UniqueDrop_11",
+      "topic": "Loyal Companion_Angry_Unique Drop_11",
+      "en": "That even worth pickin' up?",
+      "tr": "Alınmaya değer mi bu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_ExaltDrop_Random",
+      "topic": "Loyal Companion_Angry_Exalt Drop_Random",
+      "en": "Those still worth somethin'?",
+      "tr": "Bunlar hâlâ bir şey eder mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_ExaltDrop_2",
+      "topic": "Loyal Companion_Angry_Exalt Drop_2",
+      "en": "Are those still worth somethin'?",
+      "tr": "Bunlar hâlâ bir şey eder mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_Random",
+      "topic": "Loyal Companion_Angry_Large Currency_Random",
+      "en": "Best pick that up quick.",
+      "tr": "Çabuk kap şunu."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_2",
+      "topic": "Loyal Companion_Angry_Large Currency_2",
+      "en": "Best pick that up quick.",
+      "tr": "Çabuk kap şunu."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_3",
+      "topic": "Loyal Companion_Angry_Large Currency_3",
+      "en": "I'll take it if you don' want it...",
+      "tr": "İstemiyorsan ben alırım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_4",
+      "topic": "Loyal Companion_Angry_Large Currency_4",
+      "en": "I'll take it if you don' want it...",
+      "tr": "İstemiyorsan ben alırım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_5",
+      "topic": "Loyal Companion_Angry_Large Currency_5",
+      "en": "I'll take it if you don' want it...",
+      "tr": "İstemiyorsan ben alırım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_6",
+      "topic": "Loyal Companion_Angry_Large Currency_6",
+      "en": "You need that?",
+      "tr": "İhtiyacın var mı bunlara?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_7",
+      "topic": "Loyal Companion_Angry_Large Currency_7",
+      "en": "You need that?",
+      "tr": "İhtiyacın var mı bunlara?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_8",
+      "topic": "Loyal Companion_Angry_Large Currency_8",
+      "en": "Eh, probably worthless...",
+      "tr": "Eh, muhtemelen değersiz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_9",
+      "topic": "Loyal Companion_Angry_Large Currency_9",
+      "en": "Eh, probably worthless...",
+      "tr": "Eh, muhtemelen değersiz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LargeCurrency_10",
+      "topic": "Loyal Companion_Angry_Large Currency_10",
+      "en": "Huh. Probably worthless...",
+      "tr": "Huh. Muhtemelen değersiz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_Random",
+      "topic": "Loyal Companion_Angry_Player Death_Random",
+      "en": "Well, what doesn't kill you makes you - oh...",
+      "tr": "Eh, seni öldürmeyen güçlendirir - oh..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_2",
+      "topic": "Loyal Companion_Angry_Player Death_2",
+      "en": "What doesn't kill ya makes ya - oh...",
+      "tr": "Seni öldürmeyen güçlendirir - oh..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_3",
+      "topic": "Loyal Companion_Angry_Player Death_3",
+      "en": "Well, what doesn't kill you makes you - oh...",
+      "tr": "Eh, seni öldürmeyen güçlendirir - oh..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_4",
+      "topic": "Loyal Companion_Angry_Player Death_4",
+      "en": "Surprised it didn't happen earlier.",
+      "tr": "Daha önce olmamasına şaşırdım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_5",
+      "topic": "Loyal Companion_Angry_Player Death_5",
+      "en": "Huh. Surprised it didn't happen earlier.",
+      "tr": "Huh. Daha önce olmamasına şaşırdım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_6",
+      "topic": "Loyal Companion_Angry_Player Death_6",
+      "en": "Eh, to no-one's surprise...",
+      "tr": "Eh, kimse şaşırmadı..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_7",
+      "topic": "Loyal Companion_Angry_Player Death_7",
+      "en": "To no-one's surprise...",
+      "tr": "Kimse şaşırmadı..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_8",
+      "topic": "Loyal Companion_Angry_Player Death_8",
+      "en": "Oh, to no-one's surprise...",
+      "tr": "Oh, kimse şaşırmadı..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_9",
+      "topic": "Loyal Companion_Angry_Player Death_9",
+      "en": "This happen a lot to ya?",
+      "tr": "Bu başına sık geliyor mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_10",
+      "topic": "Loyal Companion_Angry_Player Death_10",
+      "en": "This happen a lot to ya?",
+      "tr": "Bu başına sık geliyor mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_11",
+      "topic": "Loyal Companion_Angry_Player Death_11",
+      "en": "This happen a lot to ya?",
+      "tr": "Bu başına sık geliyor mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_12",
+      "topic": "Loyal Companion_Angry_Player Death_12",
+      "en": "Bout time you kicked the bucket.",
+      "tr": "Zamanıydı artık, nalları dikmenin."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerDeath_13",
+      "topic": "Loyal Companion_Angry_Player Death_13",
+      "en": "Bout time you kicked the bucket.",
+      "tr": "Zamanıydı artık, nalları dikmenin."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_Random",
+      "topic": "Loyal Companion_Angry_Player Revive_Random",
+      "en": "Honestly - thought you wouldn't be coming back...",
+      "tr": "Dürüst olayım, dönmezsin sanmıştım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_2",
+      "topic": "Loyal Companion_Angry_Player Revive_2",
+      "en": "Honestly thought you wouldn't be coming back...",
+      "tr": "Dürüst olayım dönmezsin sanmıştım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_3",
+      "topic": "Loyal Companion_Angry_Player Revive_3",
+      "en": "Honestly - thought you wouldn't be coming back...",
+      "tr": "Dürüst olayım, dönmezsin sanmıştım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_4",
+      "topic": "Loyal Companion_Angry_Player Revive_4",
+      "en": "Ah, you're back.",
+      "tr": "Ah, döndün."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_5",
+      "topic": "Loyal Companion_Angry_Player Revive_5",
+      "en": "Ah, you're back.",
+      "tr": "Ah, döndün."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_6",
+      "topic": "Loyal Companion_Angry_Player Revive_6",
+      "en": "Ah, you're back.",
+      "tr": "Ah, döndün."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_7",
+      "topic": "Loyal Companion_Angry_Player Revive_7",
+      "en": "You must love dying or somethin'.",
+      "tr": "Ölmeyi seviyorsun galiba."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_8",
+      "topic": "Loyal Companion_Angry_Player Revive_8",
+      "en": "You must love dying or somethin'.",
+      "tr": "Ölmeyi seviyorsun galiba."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_9",
+      "topic": "Loyal Companion_Angry_Player Revive_9",
+      "en": "You must love dying or somethin'.",
+      "tr": "Ölmeyi seviyorsun galiba."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_10",
+      "topic": "Loyal Companion_Angry_Player Revive_10",
+      "en": "Oh, that must've 'urt...",
+      "tr": "Oh, canını yakmıştır..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_11",
+      "topic": "Loyal Companion_Angry_Player Revive_11",
+      "en": "That must've 'urt...",
+      "tr": "Canını yakmıştır..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_12",
+      "topic": "Loyal Companion_Angry_Player Revive_12",
+      "en": "Ooh, that must've 'urt...",
+      "tr": "Ooh, canını yakmıştır..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_13",
+      "topic": "Loyal Companion_Angry_Player Revive_13",
+      "en": "You really gotta stop doin' that...",
+      "tr": "Artık bunu yapmayı bırakman lazım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_14",
+      "topic": "Loyal Companion_Angry_Player Revive_14",
+      "en": "You really gotta stop doin' that...",
+      "tr": "Artık bunu yapmayı bırakman lazım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_PlayerRevive_15",
+      "topic": "Loyal Companion_Angry_Player Revive_15",
+      "en": "You really gotta stop doin' that...",
+      "tr": "Artık bunu yapmayı bırakman lazım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_Random",
+      "topic": "Loyal Companion_Angry_Friend Death_Random",
+      "en": "Gah, poor sod.",
+      "tr": "Gah, zavallı herif."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_2",
+      "topic": "Loyal Companion_Angry_Friend Death_2",
+      "en": "Awh, poor sod.",
+      "tr": "Awh, zavallı herif."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_3",
+      "topic": "Loyal Companion_Angry_Friend Death_3",
+      "en": "Eh. Barely knew 'em...",
+      "tr": "Eh. Pek tanımıyordum..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_4",
+      "topic": "Loyal Companion_Angry_Friend Death_4",
+      "en": "Eh. Barely knew 'em...",
+      "tr": "Eh. Pek tanımıyordum..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_5",
+      "topic": "Loyal Companion_Angry_Friend Death_5",
+      "en": "Psch. Barely knew 'em...",
+      "tr": "Psch. Pek tanımıyordum..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_6",
+      "topic": "Loyal Companion_Angry_Friend Death_6",
+      "en": "There another one goes...",
+      "tr": "İşte bir tane daha gitti..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_7",
+      "topic": "Loyal Companion_Angry_Friend Death_7",
+      "en": "There another one goes...",
+      "tr": "İşte bir tane daha gitti..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_8",
+      "topic": "Loyal Companion_Angry_Friend Death_8",
+      "en": "There another one goes...",
+      "tr": "İşte bir tane daha gitti..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_9",
+      "topic": "Loyal Companion_Angry_Friend Death_9",
+      "en": "Ain't you meant to be a party?",
+      "tr": "Ekibin parçası olman gerekmiyor muydu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_FriendDeath_10",
+      "topic": "Loyal Companion_Angry_Friend Death_10",
+      "en": "Ain't you meant to be a party?",
+      "tr": "Ekibin parçası olman gerekmiyor muydu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeBuy_Random",
+      "topic": "Loyal Companion_Angry_Trade Buy_Random",
+      "en": "I bet you could've gotten that cheaper...",
+      "tr": "Bahse girerim bunu daha ucuza alabilirdin..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeBuy_2",
+      "topic": "Loyal Companion_Angry_Trade Buy_2",
+      "en": "I bet you could've gotten that cheaper...",
+      "tr": "Bahse girerim bunu daha ucuza alabilirdin..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeBuy_3",
+      "topic": "Loyal Companion_Angry_Trade Buy_3",
+      "en": "You think you should be buyin' that?",
+      "tr": "Bunu alman gerektiğini mi düşünüyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeBuy_4",
+      "topic": "Loyal Companion_Angry_Trade Buy_4",
+      "en": "You think you should be buyin' that?",
+      "tr": "Bunu alman gerektiğini mi düşünüyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeBuy_5",
+      "topic": "Loyal Companion_Angry_Trade Buy_5",
+      "en": "You think you should be buyin' that?",
+      "tr": "Bunu alman gerektiğini mi düşünüyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeBuy_6",
+      "topic": "Loyal Companion_Angry_Trade Buy_6",
+      "en": "That, for how much?!",
+      "tr": "Bu kadar mı?!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeBuy_7",
+      "topic": "Loyal Companion_Angry_Trade Buy_7",
+      "en": "That, for how much?!",
+      "tr": "Bu kadar mı?!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeSell_Random",
+      "topic": "Loyal Companion_Angry_Trade Sell_Random",
+      "en": "Bet you could've sold that for more...",
+      "tr": "Bahse girerim bunu daha pahalıya satabilirdin..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_TradeSell_2",
+      "topic": "Loyal Companion_Angry_Trade Sell_2",
+      "en": "I bet you could've sold that for more...",
+      "tr": "Bahse girerim bunu daha pahalıya satabilirdin..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Trade_Random",
+      "topic": "Loyal Companion_Angry_Trade_Random",
+      "en": "I hope you know what yer doin'...",
+      "tr": "Umarım ne yaptığını biliyorsundur..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Trade_2",
+      "topic": "Loyal Companion_Angry_Trade_2",
+      "en": "I hope you know what yer doin'...",
+      "tr": "Umarım ne yaptığını biliyorsundur..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Trade_3",
+      "topic": "Loyal Companion_Angry_Trade_3",
+      "en": "Well... Hope you know what yer doin'...",
+      "tr": "Eh... Umarım ne yaptığını biliyorsundur..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Trade_4",
+      "topic": "Loyal Companion_Angry_Trade_4",
+      "en": "Looks like you need some money lessons...",
+      "tr": "Para konusunda ders almaya ihtiyacın var gibi..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Trade_5",
+      "topic": "Loyal Companion_Angry_Trade_5",
+      "en": "Hmm... Looks like you need some money lessons...",
+      "tr": "Hmm... Para konusunda ders almaya ihtiyacın var gibi..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_Random",
+      "topic": "Loyal Companion_Angry_Visitor_Random",
+      "en": "Hmm... Hope they ain't here to shiv ya...",
+      "tr": "Hmm... Umarım seni bıçaklamaya gelmemişlerdir..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_2",
+      "topic": "Loyal Companion_Angry_Visitor_2",
+      "en": "I hope they ain't here to shiv ya...",
+      "tr": "Umarım seni bıçaklamaya gelmemişlerdir..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_3",
+      "topic": "Loyal Companion_Angry_Visitor_3",
+      "en": "Better not be here to rip ya off.",
+      "tr": "Seni kazıklamaya gelmemişlerdir umarım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_4",
+      "topic": "Loyal Companion_Angry_Visitor_4",
+      "en": "Better not be here to rip ya off.",
+      "tr": "Seni kazıklamaya gelmemişlerdir umarım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_5",
+      "topic": "Loyal Companion_Angry_Visitor_5",
+      "en": "Better not be here to rip ya off.",
+      "tr": "Seni kazıklamaya gelmemişlerdir umarım."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_6",
+      "topic": "Loyal Companion_Angry_Visitor_6",
+      "en": "You welcome just anyone in here?",
+      "tr": "Buraya gelen herkesi içeri mi alıyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_7",
+      "topic": "Loyal Companion_Angry_Visitor_7",
+      "en": "You welcome just anyone in here?",
+      "tr": "Buraya gelen herkesi içeri mi alıyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visitor_8",
+      "topic": "Loyal Companion_Angry_Visitor_8",
+      "en": "You welcome just anyone in here?",
+      "tr": "Buraya gelen herkesi içeri mi alıyorsun?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_Random",
+      "topic": "Loyal Companion_Angry_Visiting_Random",
+      "en": "Maybe you should be taking notes...",
+      "tr": "Belki not almalısın..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_2",
+      "topic": "Loyal Companion_Angry_Visiting_2",
+      "en": "Ooh! Well maybe you should be taking notes...",
+      "tr": "Ooh! Belki de not almalısın..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_3",
+      "topic": "Loyal Companion_Angry_Visiting_3",
+      "en": "Ooh! Maybe you should be taking notes...",
+      "tr": "Ooh! Belki not almalısın..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_4",
+      "topic": "Loyal Companion_Angry_Visiting_4",
+      "en": "Now THIS is a hideout...",
+      "tr": "İşte BU bir sığınak..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_5",
+      "topic": "Loyal Companion_Angry_Visiting_5",
+      "en": "Now THIS is a hideout...",
+      "tr": "İşte BU bir sığınak..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_6",
+      "topic": "Loyal Companion_Angry_Visiting_6",
+      "en": "Ohh, so this is what tidy is?",
+      "tr": "Ohh, demek toparlanmak buymuş?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_7",
+      "topic": "Loyal Companion_Angry_Visiting_7",
+      "en": "Ahh, so this is what tidy is?",
+      "tr": "Ahh, demek toparlanmak buymuş?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Visiting_8",
+      "topic": "Loyal Companion_Angry_Visiting_8",
+      "en": "So this is what tidy is! Huh...",
+      "tr": "Demek toparlanmak buymuş! Huh..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_GenericActBoss_Random",
+      "topic": "Loyal Companion_Angry_Generic Act Boss_Random",
+      "en": "Yeah, you got lucky!",
+      "tr": "Evet, şansın yaver gitti!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_GenericActBoss_2",
+      "topic": "Loyal Companion_Angry_Generic Act Boss_2",
+      "en": "Yeah, you got lucky!",
+      "tr": "Evet, şansın yaver gitti!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_GenericActBoss_3",
+      "topic": "Loyal Companion_Angry_Generic Act Boss_3",
+      "en": "Pfft, you got lucky!",
+      "tr": "Pfft, şansın yaver gitti!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_GenericActBoss_4",
+      "topic": "Loyal Companion_Angry_Generic Act Boss_4",
+      "en": "Don't let it go to your head!",
+      "tr": "Havaya girme!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_GenericActBoss_5",
+      "topic": "Loyal Companion_Angry_Generic Act Boss_5",
+      "en": "Don't let it go to your head!",
+      "tr": "Havaya girme!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_GenericActBoss_8",
+      "topic": "Loyal Companion_Angry_Generic Act Boss_8",
+      "en": "Some bloodlust you've got eh?",
+      "tr": "Kan dökmeye bayılıyorsun ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_GenericActBoss_9",
+      "topic": "Loyal Companion_Angry_Generic Act Boss_9",
+      "en": "Some bloodlust you've got eh?",
+      "tr": "Kan dökmeye bayılıyorsun ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act6BossOnwards_Random",
+      "topic": "Loyal Companion_Angry_Act 6Boss Onwards_Random",
+      "en": "You know what consequences there are to killin' a God?!",
+      "tr": "Bir Tanrı'yı öldürmenin sonuçlarını biliyor musun?!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act6BossOnwards_2",
+      "topic": "Loyal Companion_Angry_Act 6Boss Onwards_2",
+      "en": "You know what consequences there are to killin' a God?!",
+      "tr": "Bir Tanrı'yı öldürmenin sonuçlarını biliyor musun?!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_Random",
+      "topic": "Loyal Companion_Angry_Quest Reward_Random",
+      "en": "Looks like a piece of junk.",
+      "tr": "Çöp gibi görünüyor."
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_2",
+      "topic": "Loyal Companion_Angry_Quest Reward_2",
+      "en": "Looks like a piece of junk.",
+      "tr": "Çöp gibi görünüyor."
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_3",
+      "topic": "Loyal Companion_Angry_Quest Reward_3",
+      "en": "Looks like a piece of junk.",
+      "tr": "Çöp gibi görünüyor."
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_4",
+      "topic": "Loyal Companion_Angry_Quest Reward_4",
+      "en": "Whoa, they rippin' you off or somethin'?",
+      "tr": "Whoa, seni kazıklıyorlar mı ne?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_5",
+      "topic": "Loyal Companion_Angry_Quest Reward_5",
+      "en": "They rippin' you off or somethin'?",
+      "tr": "Seni kazıklıyorlar mı ne?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_6",
+      "topic": "Loyal Companion_Angry_Quest Reward_6",
+      "en": "They rippin' you off or somethin'?",
+      "tr": "Seni kazıklıyorlar mı ne?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_7",
+      "topic": "Loyal Companion_Angry_Quest Reward_7",
+      "en": "That all?",
+      "tr": "Hepsi bu mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_8",
+      "topic": "Loyal Companion_Angry_Quest Reward_8",
+      "en": "That all?",
+      "tr": "Hepsi bu mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_9",
+      "topic": "Loyal Companion_Angry_Quest Reward_9",
+      "en": "That all?",
+      "tr": "Hepsi bu mu?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_10",
+      "topic": "Loyal Companion_Angry_Quest Reward_10",
+      "en": "Peanuts is what that is...",
+      "tr": "Bu, bir fıstık parası..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_11",
+      "topic": "Loyal Companion_Angry_Quest Reward_11",
+      "en": "Peanuts is what that is...",
+      "tr": "Bu, bir fıstık parası..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_12",
+      "topic": "Loyal Companion_Angry_Quest Reward_12",
+      "en": "Do ya even need that?",
+      "tr": "Buna gerçekten ihtiyacın var mı?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_QuestReward_13",
+      "topic": "Loyal Companion_Angry_Quest Reward_13",
+      "en": "Do ya even need that?",
+      "tr": "Buna gerçekten ihtiyacın var mı?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act1Start_Random",
+      "topic": "Loyal Companion_Angry_Act 1Start_Random",
+      "en": "This place almost looks as sad as your face...",
+      "tr": "Burası neredeyse suratın kadar acınası görünüyor..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act1Start_2",
+      "topic": "Loyal Companion_Angry_Act 1Start_2",
+      "en": "This place almost looks as sad as your face...",
+      "tr": "Burası neredeyse suratın kadar acınası görünüyor..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act2Start_Random",
+      "topic": "Loyal Companion_Angry_Act 2Start_Random",
+      "en": "Was startin' to get tired of her songs anyway...",
+      "tr": "Zaten şarkılarından bıkmaya başlamıştım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act2Start_2",
+      "topic": "Loyal Companion_Angry_Act 2Start_2",
+      "en": "Yeah, was startin' to get tired of her songs anyway...",
+      "tr": "Evet, zaten şarkılarından bıkmaya başlamıştım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act2Start_3",
+      "topic": "Loyal Companion_Angry_Act 2Start_3",
+      "en": "Hmm... Yeah, was startin' to get tired of her songs anyway...",
+      "tr": "Hmm... Evet, zaten şarkılarından bıkmaya başlamıştım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act3Start_Random",
+      "topic": "Loyal Companion_Angry_Act 3Start_Random",
+      "en": "This place looks absolutely terrible...",
+      "tr": "Burası kesinlikle berbat görünüyor..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act3Start_2",
+      "topic": "Loyal Companion_Angry_Act 3Start_2",
+      "en": "This place looks absolutely terrible...",
+      "tr": "Burası kesinlikle berbat görünüyor..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act3Start_3",
+      "topic": "Loyal Companion_Angry_Act 3Start_3",
+      "en": "This place looks absolutely terrible...",
+      "tr": "Burası kesinlikle berbat görünüyor..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act4Start_Random",
+      "topic": "Loyal Companion_Angry_Act 4Start_Random",
+      "en": "You better not be thinkin' of going in that mountain...",
+      "tr": "O dağa girmeyi düşünmüyorsun umarım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act4Start_2",
+      "topic": "Loyal Companion_Angry_Act 4Start_2",
+      "en": "You better not be thinkin' of going in that mountain...",
+      "tr": "O dağa girmeyi düşünmüyorsun umarım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act4Start_3",
+      "topic": "Loyal Companion_Angry_Act 4Start_3",
+      "en": "You better not be thinkin' of going in that mountain...",
+      "tr": "O dağa girmeyi düşünmüyorsun umarım..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act5Start_Random",
+      "topic": "Loyal Companion_Angry_Act 5Start_Random",
+      "en": "Oh, a dark and miserable place; yeh sounds about right...",
+      "tr": "Oh, karanlık ve sefil bir yer; evet, tam sana göre..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act5Start_2",
+      "topic": "Loyal Companion_Angry_Act 5Start_2",
+      "en": "Ah, a dark and miserable place; yeh sounds about right...",
+      "tr": "Ah, karanlık ve sefil bir yer; evet, tam sana göre..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act6Start_Random",
+      "topic": "Loyal Companion_Angry_Act 6Start_Random",
+      "en": "Well that was a right bollocking wasn't it?",
+      "tr": "Güzel pataklandık, değil mi?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act7Start_Random",
+      "topic": "Loyal Companion_Angry_Act 7Start_Random",
+      "en": "You were pretty close to sleepin with the fishes eh?",
+      "tr": "Balıklarla yatmaya ramak kalmıştı ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act7Start_2",
+      "topic": "Loyal Companion_Angry_Act 7Start_2",
+      "en": "You were pretty close to sleepin with the fishes eh?",
+      "tr": "Balıklarla yatmaya ramak kalmıştı ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act7Start_3",
+      "topic": "Loyal Companion_Angry_Act 7Start_3",
+      "en": "Yeah, you were pretty close to sleepin with the fishes eh?",
+      "tr": "Evet, balıklarla yatmaya ramak kalmıştı ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act8Start_Random",
+      "topic": "Loyal Companion_Angry_Act 8Start_Random",
+      "en": "Not a fan of being some oversized spider's bloodbag...",
+      "tr": "Koca bir örümceğin kan torbası olmaya hiç meraklı değilim..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_Act8Start_2",
+      "topic": "Loyal Companion_Angry_Act 8Start_2",
+      "en": "Not a fan of being some oversized spider's bloodbag...",
+      "tr": "Koca bir örümceğin kan torbası olmaya hiç meraklı değilim..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_Random",
+      "topic": "Loyal Companion_Angry_Level Up_Random",
+      "en": "Gah, took ya long enough!",
+      "tr": "Gah, ne kadar da sürdü!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_2",
+      "topic": "Loyal Companion_Angry_Level Up_2",
+      "en": "Ah, took ya long enough!",
+      "tr": "Ah, ne kadar da sürdü!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_3",
+      "topic": "Loyal Companion_Angry_Level Up_3",
+      "en": "Ere we go again...",
+      "tr": "Yine başlıyoruz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_4",
+      "topic": "Loyal Companion_Angry_Level Up_4",
+      "en": "Ere we go again...",
+      "tr": "Yine başlıyoruz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_5",
+      "topic": "Loyal Companion_Angry_Level Up_5",
+      "en": "Ugh... 'Ere we go again...",
+      "tr": "Ugh... Yine başlıyoruz..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_6",
+      "topic": "Loyal Companion_Angry_Level Up_6",
+      "en": "How ya feelin' eh?",
+      "tr": "Nasıl hissediyorsun, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_7",
+      "topic": "Loyal Companion_Angry_Level Up_7",
+      "en": "How ya feelin' then, eh?",
+      "tr": "Ee nasıl hissediyorsun, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_8",
+      "topic": "Loyal Companion_Angry_Level Up_8",
+      "en": "How ya feelin' eh?",
+      "tr": "Nasıl hissediyorsun, ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_9",
+      "topic": "Loyal Companion_Angry_Level Up_9",
+      "en": "Yeah yeah, don't let it go to your head...",
+      "tr": "Evet evet, havaya girme..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_10",
+      "topic": "Loyal Companion_Angry_Level Up_10",
+      "en": "Yeah yeah, don't let it go to your head...",
+      "tr": "Evet evet, havaya girme..."
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_11",
+      "topic": "Loyal Companion_Angry_Level Up_11",
+      "en": "Don't let it go to your head!",
+      "tr": "Havaya girme!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_12",
+      "topic": "Loyal Companion_Angry_Level Up_12",
+      "en": "Don't let it go to your head!",
+      "tr": "Havaya girme!"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_13",
+      "topic": "Loyal Companion_Angry_Level Up_13",
+      "en": "Some bloodlust you've got eh?",
+      "tr": "Kan dökmeye bayılıyorsun ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_LevelUp_14",
+      "topic": "Loyal Companion_Angry_Level Up_14",
+      "en": "Some bloodlust you've got eh?",
+      "tr": "Kan dökmeye bayılıyorsun ha?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterCoast_Random",
+      "topic": "Loyal Companion_Angry_Enter Coast_Random",
+      "en": "You sure you can handle this?",
+      "tr": "Bununla başa çıkabileceğine emin misin?"
+    },
+    {
+      "id": "LoyalCompanion_Angry_EnterCoast_2",
+      "topic": "Loyal Companion_Angry_Enter Coast_2",
+      "en": "You sure you can handle this?",
+      "tr": "Bununla başa çıkabileceğine emin misin?"
+    }
+  ]
+}

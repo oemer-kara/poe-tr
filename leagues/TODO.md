@@ -5,7 +5,6 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 
 | Lig | Çevrilen / Toplam | Konuşmacı dosyası | Durum |
 |---|---|---|---|
-| `cosmetic` | 13 / 1951 | 16 | [ ] |
 | `atlas` | 1794 / 1794 | 30 | [x] |
 | `synthesis` | 415 / 415 | 4 | [x] |
 | `betrayal` | 2404 / 2404 | 2 | [x] |
@@ -21,6 +20,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `maven` | 2170 / 2170 | 3 | [x] |
 | `ultimatum` | 1015 / 1015 | 3 | [x] |
 | `expedition` | 807 / 807 | 8 | [x] |
+| `cosmetic` | 1951 / 1951 | 16 | [x] |
 | `trial-of-the-ancestors` | 1442 / 1442 | 12 | [x] |
 | `affliction` | 323 / 323 | 6 | [x] |
 | `necropolis` | 166 / 166 | 1 | [x] |

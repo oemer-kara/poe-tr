@@ -1,0 +1,690 @@
+{
+  "npc": "MaataMTX",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "MaataCraftingBench_CraftChaosRandom",
+      "topic": "Maata Crafting Bench_Craft Chaos Random",
+      "en": "All forces exist in harmony, even disorder itself.",
+      "tr": "Tüm güçler uyum içinde var olur, düzensizliğin kendisi bile."
+    },
+    {
+      "id": "MaataCraftingBench_CraftChaos2",
+      "topic": "Maata Crafting Bench_Craft Chaos 2",
+      "en": "All forces exist in harmony, even disorder itself.",
+      "tr": "Tüm güçler uyum içinde var olur, düzensizliğin kendisi bile."
+    },
+    {
+      "id": "MaataCraftingBench_CraftColdRandom",
+      "topic": "Maata Crafting Bench_Craft Cold Random",
+      "en": "Winter possesses a most savage bite.",
+      "tr": "Kışın ısırığı çok vahşidir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftCold2",
+      "topic": "Maata Crafting Bench_Craft Cold 2",
+      "en": "Winter possesses a most savage bite.",
+      "tr": "Kışın ısırığı çok vahşidir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFireRandom",
+      "topic": "Maata Crafting Bench_Craft Fire Random",
+      "en": "The use of fire in war requires careful mastery.",
+      "tr": "Savaşta ateş kullanmak dikkatli bir ustalık ister."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFire2",
+      "topic": "Maata Crafting Bench_Craft Fire 2",
+      "en": "The use of fire in war requires careful mastery.",
+      "tr": "Savaşta ateş kullanmak dikkatli bir ustalık ister."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFire3",
+      "topic": "Maata Crafting Bench_Craft Fire 3",
+      "en": "The use of fire in war requires careful mastery.",
+      "tr": "Savaşta ateş kullanmak dikkatli bir ustalık ister."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlaskRandom",
+      "topic": "Maata Crafting Bench_Craft Flask Random",
+      "en": "Travellers must be well prepared.",
+      "tr": "Yolcular iyi hazırlanmalı."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask2",
+      "topic": "Maata Crafting Bench_Craft Flask 2",
+      "en": "Travellers must be well prepared.",
+      "tr": "Yolcular iyi hazırlanmalı."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask3",
+      "topic": "Maata Crafting Bench_Craft Flask 3",
+      "en": "Travellers must be well prepared.",
+      "tr": "Yolcular iyi hazırlanmalı."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask4",
+      "topic": "Maata Crafting Bench_Craft Flask 4",
+      "en": "The rains come when we need them most.",
+      "tr": "Yağmurlar en çok ihtiyaç duyduğumuzda gelir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask5",
+      "topic": "Maata Crafting Bench_Craft Flask 5",
+      "en": "The rains come when we need them most.",
+      "tr": "Yağmurlar en çok ihtiyaç duyduğumuzda gelir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask6",
+      "topic": "Maata Crafting Bench_Craft Flask 6",
+      "en": "The rains come when we need them most.",
+      "tr": "Yağmurlar en çok ihtiyaç duyduğumuzda gelir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask7",
+      "topic": "Maata Crafting Bench_Craft Flask 7",
+      "en": "Provisions for the journey.",
+      "tr": "Yolculuk için erzak."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask8",
+      "topic": "Maata Crafting Bench_Craft Flask 8",
+      "en": "Provisions for the journey.",
+      "tr": "Yolculuk için erzak."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask9",
+      "topic": "Maata Crafting Bench_Craft Flask 9",
+      "en": "Provisions for the journey.",
+      "tr": "Yolculuk için erzak."
+    },
+    {
+      "id": "MaataCraftingBench_CraftFlask10",
+      "topic": "Maata Crafting Bench_Craft Flask 10",
+      "en": "Provisions for the journey.",
+      "tr": "Yolculuk için erzak."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraftRandom",
+      "topic": "Maata Crafting Bench_High Tier Craft Random",
+      "en": "Tawhoa graces you this day.",
+      "tr": "Tawhoa bugün seni kutsuyor."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft2",
+      "topic": "Maata Crafting Bench_High Tier Craft 2",
+      "en": "Tawhoa graces you this day.",
+      "tr": "Tawhoa bugün seni kutsuyor."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft3",
+      "topic": "Maata Crafting Bench_High Tier Craft 3",
+      "en": "Tawhoa graces you this day.",
+      "tr": "Tawhoa bugün seni kutsuyor."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft4",
+      "topic": "Maata Crafting Bench_High Tier Craft 4",
+      "en": "Tawhoa graces you this day.",
+      "tr": "Tawhoa bugün seni kutsuyor."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft5",
+      "topic": "Maata Crafting Bench_High Tier Craft 5",
+      "en": "Impressive craftsmanship.",
+      "tr": "Etkileyici işçilik."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft6",
+      "topic": "Maata Crafting Bench_High Tier Craft 6",
+      "en": "Impressive craftsmanship.",
+      "tr": "Etkileyici işçilik."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft7",
+      "topic": "Maata Crafting Bench_High Tier Craft 7",
+      "en": "Impressive craftsmanship.",
+      "tr": "Etkileyici işçilik."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft8",
+      "topic": "Maata Crafting Bench_High Tier Craft 8",
+      "en": "Use that wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft9",
+      "topic": "Maata Crafting Bench_High Tier Craft 9",
+      "en": "Use that wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft10",
+      "topic": "Maata Crafting Bench_High Tier Craft 10",
+      "en": "Use that wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "MaataCraftingBench_HighTierCraft11",
+      "topic": "Maata Crafting Bench_High Tier Craft 11",
+      "en": "Use that wisely.",
+      "tr": "Akıllıca kullan."
+    },
+    {
+      "id": "MaataCraftingBench_CraftLightningRandom",
+      "topic": "Maata Crafting Bench_Craft Lightning Random",
+      "en": "Ah, Valako's blessing!",
+      "tr": "Ah, Valako'nun lütfu!"
+    },
+    {
+      "id": "MaataCraftingBench_CraftLightning2",
+      "topic": "Maata Crafting Bench_Craft Lightning 2",
+      "en": "Ah, Valako's blessing!",
+      "tr": "Ah, Valako'nun lütfu!"
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraftRandom",
+      "topic": "Maata Crafting Bench_Low Tier Craft Random",
+      "en": "Wisdom takes time to grow.",
+      "tr": "Bilgelik büyümek için zaman ister."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft2",
+      "topic": "Maata Crafting Bench_Low Tier Craft 2",
+      "en": "Wisdom takes time to grow.",
+      "tr": "Bilgelik büyümek için zaman ister."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft3",
+      "topic": "Maata Crafting Bench_Low Tier Craft 3",
+      "en": "Wisdom takes time to grow.",
+      "tr": "Bilgelik büyümek için zaman ister."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft4",
+      "topic": "Maata Crafting Bench_Low Tier Craft 4",
+      "en": "We must all start somewhere.",
+      "tr": "Hepimiz bir yerden başlarız."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft5",
+      "topic": "Maata Crafting Bench_Low Tier Craft 5",
+      "en": "We must all start somewhere.",
+      "tr": "Hepimiz bir yerden başlarız."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft6",
+      "topic": "Maata Crafting Bench_Low Tier Craft 6",
+      "en": "We must all start somewhere.",
+      "tr": "Hepimiz bir yerden başlarız."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft7",
+      "topic": "Maata Crafting Bench_Low Tier Craft 7",
+      "en": "A seed that will one day become a mighty tree.",
+      "tr": "Bir gün koca bir ağaç olacak tohum."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft8",
+      "topic": "Maata Crafting Bench_Low Tier Craft 8",
+      "en": "A seed that will one day become a mighty tree.",
+      "tr": "Bir gün koca bir ağaç olacak tohum."
+    },
+    {
+      "id": "MaataCraftingBench_LowTierCraft9",
+      "topic": "Maata Crafting Bench_Low Tier Craft 9",
+      "en": "A seed that will one day become a mighty tree.",
+      "tr": "Bir gün koca bir ağaç olacak tohum."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraftRandom",
+      "topic": "Maata Crafting Bench_Mid Tier Craft Random",
+      "en": "Intriguing...",
+      "tr": "İlginç..."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft2",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 2",
+      "en": "Intriguing...",
+      "tr": "İlginç..."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft3",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 3",
+      "en": "Intriguing...",
+      "tr": "İlginç..."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft4",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 4",
+      "en": "An interesting strategy.",
+      "tr": "İlginç bir strateji."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft5",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 5",
+      "en": "An interesting strategy.",
+      "tr": "İlginç bir strateji."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft6",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 6",
+      "en": "An interesting strategy.",
+      "tr": "İlginç bir strateji."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft7",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 7",
+      "en": "A wise choice.",
+      "tr": "Akıllıca bir seçim."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft8",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 8",
+      "en": "A wise choice.",
+      "tr": "Akıllıca bir seçim."
+    },
+    {
+      "id": "MaataCraftingBench_MidTierCraft9",
+      "topic": "Maata Crafting Bench_Mid Tier Craft 9",
+      "en": "A wise choice.",
+      "tr": "Akıllıca bir seçim."
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeavingRandom",
+      "topic": "Maata Crafting Bench_Player Leaving Random",
+      "en": "Tala kura.",
+      "tr": "Tala kura."
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving2",
+      "topic": "Maata Crafting Bench_Player Leaving 2",
+      "en": "Tala kura.",
+      "tr": "Tala kura."
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving3",
+      "topic": "Maata Crafting Bench_Player Leaving 3",
+      "en": "Tala kura.",
+      "tr": "Tala kura."
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving4",
+      "topic": "Maata Crafting Bench_Player Leaving 4",
+      "en": "Go well!",
+      "tr": "Yolun açık olsun!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving5",
+      "topic": "Maata Crafting Bench_Player Leaving 5",
+      "en": "Go well!",
+      "tr": "Yolun açık olsun!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving6",
+      "topic": "Maata Crafting Bench_Player Leaving 6",
+      "en": "Go well!",
+      "tr": "Yolun açık olsun!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving7",
+      "topic": "Maata Crafting Bench_Player Leaving 7",
+      "en": "Goodbye!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving8",
+      "topic": "Maata Crafting Bench_Player Leaving 8",
+      "en": "Goodbye!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving9",
+      "topic": "Maata Crafting Bench_Player Leaving 9",
+      "en": "Goodbye!",
+      "tr": "Hoşça kal!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving10",
+      "topic": "Maata Crafting Bench_Player Leaving 10",
+      "en": "Go forth and grow!",
+      "tr": "İleri, büyü!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving11",
+      "topic": "Maata Crafting Bench_Player Leaving 11",
+      "en": "Go forth and grow!",
+      "tr": "İleri, büyü!"
+    },
+    {
+      "id": "MaataCraftingBench_PlayerLeaving12",
+      "topic": "Maata Crafting Bench_Player Leaving 12",
+      "en": "Go forth and grow!",
+      "tr": "İleri, büyü!"
+    },
+    {
+      "id": "MaataCraftingBench_FirstInteraction",
+      "topic": "Maata Crafting Bench_First Interaction",
+      "en": "Tala moana, stranger.",
+      "tr": "Tala moana, yabancı."
+    },
+    {
+      "id": "MaataCraftingBench_GreetingRandom",
+      "topic": "Maata Crafting Bench_Greeting Random",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "MaataCraftingBench_Greeting2",
+      "topic": "Maata Crafting Bench_Greeting 2",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "MaataCraftingBench_Greeting3",
+      "topic": "Maata Crafting Bench_Greeting 3",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "MaataCraftingBench_Greeting4",
+      "topic": "Maata Crafting Bench_Greeting 4",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    },
+    {
+      "id": "MaataCraftingBench_Greeting5",
+      "topic": "Maata Crafting Bench_Greeting 5",
+      "en": "Welcome!",
+      "tr": "Hoş geldin!"
+    },
+    {
+      "id": "MaataCraftingBench_Greeting6",
+      "topic": "Maata Crafting Bench_Greeting 6",
+      "en": "Well met.",
+      "tr": "Tanıştığıma memnun oldum."
+    },
+    {
+      "id": "MaataCraftingBench_Greeting7",
+      "topic": "Maata Crafting Bench_Greeting 7",
+      "en": "Well met.",
+      "tr": "Tanıştığıma memnun oldum."
+    },
+    {
+      "id": "MaataCraftingBench_Greeting8",
+      "topic": "Maata Crafting Bench_Greeting 8",
+      "en": "Well met.",
+      "tr": "Tanıştığıma memnun oldum."
+    },
+    {
+      "id": "MaataCraftingBench_Greeting9",
+      "topic": "Maata Crafting Bench_Greeting 9",
+      "en": "Tala moana, friend.",
+      "tr": "Tala moana, dost."
+    },
+    {
+      "id": "MaataCraftingBench_Greeting10",
+      "topic": "Maata Crafting Bench_Greeting 10",
+      "en": "Tala moana, friend.",
+      "tr": "Tala moana, dost."
+    },
+    {
+      "id": "MaataCraftingBench_IdleRandom",
+      "topic": "Maata Crafting Bench_Idle Random",
+      "en": "Hinekora was most gracious in allowing me passage here.",
+      "tr": "Hinekora buraya gelmeme izin vererek büyük lütufta bulundu."
+    },
+    {
+      "id": "MaataCraftingBench_Idle2",
+      "topic": "Maata Crafting Bench_Idle 2",
+      "en": "Hinekora was most gracious in allowing me passage here.",
+      "tr": "Hinekora buraya gelmeme izin vererek büyük lütufta bulundu."
+    },
+    {
+      "id": "MaataCraftingBench_Idle3",
+      "topic": "Maata Crafting Bench_Idle 3",
+      "en": "Hinekora was most gracious in allowing me passage here.",
+      "tr": "Hinekora buraya gelmeme izin vererek büyük lütufta bulundu."
+    },
+    {
+      "id": "MaataCraftingBench_Idle4",
+      "topic": "Maata Crafting Bench_Idle 4",
+      "en": "Hinekora was most gracious in allowing me passage here.",
+      "tr": "Hinekora buraya gelmeme izin vererek büyük lütufta bulundu."
+    },
+    {
+      "id": "MaataCraftingBench_Idle5",
+      "topic": "Maata Crafting Bench_Idle 5",
+      "en": "Tawhoa, I give you thanks this day.",
+      "tr": "Tawhoa, bugün sana şükrediyorum."
+    },
+    {
+      "id": "MaataCraftingBench_Idle6",
+      "topic": "Maata Crafting Bench_Idle 6",
+      "en": "Tawhoa, I give you thanks this day.",
+      "tr": "Tawhoa, bugün sana şükrediyorum."
+    },
+    {
+      "id": "MaataCraftingBench_Idle7",
+      "topic": "Maata Crafting Bench_Idle 7",
+      "en": "Tawhoa, I give you thanks this day.",
+      "tr": "Tawhoa, bugün sana şükrediyorum."
+    },
+    {
+      "id": "MaataCraftingBench_Idle8",
+      "topic": "Maata Crafting Bench_Idle 8",
+      "en": "Tawhoa, I give you thanks this day.",
+      "tr": "Tawhoa, bugün sana şükrediyorum."
+    },
+    {
+      "id": "MaataCraftingBench_Idle9",
+      "topic": "Maata Crafting Bench_Idle 9",
+      "en": "What a strange sensation, from the distant east...",
+      "tr": "Uzak doğudan gelen ne tuhaf bir his..."
+    },
+    {
+      "id": "MaataCraftingBench_Idle10",
+      "topic": "Maata Crafting Bench_Idle 10",
+      "en": "What a strange sensation, from the distant east...",
+      "tr": "Uzak doğudan gelen ne tuhaf bir his..."
+    },
+    {
+      "id": "MaataCraftingBench_Idle11",
+      "topic": "Maata Crafting Bench_Idle 11",
+      "en": "What a strange sensation, from the distant east...",
+      "tr": "Uzak doğudan gelen ne tuhaf bir his..."
+    },
+    {
+      "id": "MaataCraftingBench_Idle12",
+      "topic": "Maata Crafting Bench_Idle 12",
+      "en": "Each day, we grow. Never forget that tomorrow is another day! ",
+      "tr": "Her gün büyüyoruz. Yarının yeni bir gün olduğunu unutma!"
+    },
+    {
+      "id": "MaataCraftingBench_Idle13",
+      "topic": "Maata Crafting Bench_Idle 13",
+      "en": "Each day, we grow. Never forget that tomorrow is another day! ",
+      "tr": "Her gün büyüyoruz. Yarının yeni bir gün olduğunu unutma!"
+    },
+    {
+      "id": "MaataCraftingBench_Idle14",
+      "topic": "Maata Crafting Bench_Idle 14",
+      "en": "Each day, we grow. Never forget that tomorrow is another day! ",
+      "tr": "Her gün büyüyoruz. Yarının yeni bir gün olduğunu unutma!"
+    },
+    {
+      "id": "MaataCraftingBench_Idle15",
+      "topic": "Maata Crafting Bench_Idle 15",
+      "en": "Stand still for a moment. You're always running all over the place! ",
+      "tr": "Bir an dur. Hep koşturup duruyorsun!"
+    },
+    {
+      "id": "MaataCraftingBench_Idle16",
+      "topic": "Maata Crafting Bench_Idle 16",
+      "en": "Stand still for a moment. You're always running all over the place! ",
+      "tr": "Bir an dur. Hep koşturup duruyorsun!"
+    },
+    {
+      "id": "MaataCraftingBench_Idle17",
+      "topic": "Maata Crafting Bench_Idle 17",
+      "en": "Stand still for a moment. You're always running all over the place! ",
+      "tr": "Bir an dur. Hep koşturup duruyorsun!"
+    },
+    {
+      "id": "MaataCraftingBench_Idle18",
+      "topic": "Maata Crafting Bench_Idle 18",
+      "en": "Stand still for a moment. You're always running all over the place! ",
+      "tr": "Bir an dur. Hep koşturup duruyorsun!"
+    },
+    {
+      "id": "MaataCraftingBench_CraftKaruiRandom",
+      "topic": "Maata Crafting Bench_Craft Karui Random",
+      "en": "Ramako will aid you when the time comes.",
+      "tr": "Zamanı gelince Ramako sana yardım edecek."
+    },
+    {
+      "id": "MaataCraftingBench_CraftKarui2",
+      "topic": "Maata Crafting Bench_Craft Karui 2",
+      "en": "Ramako will aid you when the time comes.",
+      "tr": "Zamanı gelince Ramako sana yardım edecek."
+    },
+    {
+      "id": "MaataCraftingBench_CraftKarui3",
+      "topic": "Maata Crafting Bench_Craft Karui 3",
+      "en": "You will send many souls to Hinekora with that.",
+      "tr": "Bununla Hinekora'ya çok ruh göndereceksin."
+    },
+    {
+      "id": "MaataCraftingBench_CraftKarui4",
+      "topic": "Maata Crafting Bench_Craft Karui 4",
+      "en": "You will send many souls to Hinekora with that.",
+      "tr": "Bununla Hinekora'ya çok ruh göndereceksin."
+    },
+    {
+      "id": "MaataCraftingBench_CraftKarui5",
+      "topic": "Maata Crafting Bench_Craft Karui 5",
+      "en": "You will send many souls to Hinekora with that.",
+      "tr": "Bununla Hinekora'ya çok ruh göndereceksin."
+    },
+    {
+      "id": "MaataCraftingBench_CraftKarui6",
+      "topic": "Maata Crafting Bench_Craft Karui 6",
+      "en": "You will send many souls to Hinekora with that.",
+      "tr": "Bununla Hinekora'ya çok ruh göndereceksin."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaModRandom",
+      "topic": "Maata Crafting Bench_Craft Meta Mod Random",
+      "en": "The path ahead is one of your choosing.",
+      "tr": "Önündeki yolu sen seçersin."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod2",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 2",
+      "en": "The path ahead is one of your choosing.",
+      "tr": "Önündeki yolu sen seçersin."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod3",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 3",
+      "en": "The path ahead is one of your choosing.",
+      "tr": "Önündeki yolu sen seçersin."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod4",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 4",
+      "en": "That is a powerful choice.",
+      "tr": "Bu güçlü bir seçim."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod5",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 5",
+      "en": "That is a powerful choice.",
+      "tr": "Bu güçlü bir seçim."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod6",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 6",
+      "en": "That is a powerful choice.",
+      "tr": "Bu güçlü bir seçim."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod7",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 7",
+      "en": "Bend it to your will.",
+      "tr": "Onu iradene boyun eğdir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod8",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 8",
+      "en": "Bend it to your will.",
+      "tr": "Onu iradene boyun eğdir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod9",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 9",
+      "en": "Bend it to your will.",
+      "tr": "Onu iradene boyun eğdir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftMetaMod10",
+      "topic": "Maata Crafting Bench_Craft Meta Mod 10",
+      "en": "Bend it to your will.",
+      "tr": "Onu iradene boyun eğdir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveModRandom",
+      "topic": "Maata Crafting Bench_Craft Remove Mod Random",
+      "en": "Best start with a clean slate.",
+      "tr": "En iyisi temiz bir sayfayla başlamak."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod2",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 2",
+      "en": "Best start with a clean slate.",
+      "tr": "En iyisi temiz bir sayfayla başlamak."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod3",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 3",
+      "en": "Best start with a clean slate.",
+      "tr": "En iyisi temiz bir sayfayla başlamak."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod4",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 4",
+      "en": "Sometimes, we must begin again.",
+      "tr": "Bazen yeniden başlamak gerekir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod5",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 5",
+      "en": "Sometimes, we must begin again.",
+      "tr": "Bazen yeniden başlamak gerekir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod6",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 6",
+      "en": "Sometimes, we must begin again.",
+      "tr": "Bazen yeniden başlamak gerekir."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod7",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 7",
+      "en": "Such is life.",
+      "tr": "Hayat böyle."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod8",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 8",
+      "en": "Such is life.",
+      "tr": "Hayat böyle."
+    },
+    {
+      "id": "MaataCraftingBench_CraftRemoveMod9",
+      "topic": "Maata Crafting Bench_Craft Remove Mod 9",
+      "en": "Such is life.",
+      "tr": "Hayat böyle."
+    }
+  ]
+}
