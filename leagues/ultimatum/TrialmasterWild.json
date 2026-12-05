@@ -1,0 +1,222 @@
+{
+  "npc": "TrialmasterWild",
+  "league": "ultimatum",
+  "dialogues": [
+    {
+      "id": "TrialmasterTutorialGreeting",
+      "topic": "Trialmaster Tutorial Greeting",
+      "en": "Approach, Challenger.",
+      "tr": "Yaklaş, Challenger."
+    },
+    {
+      "id": "TrialmasterFinalEncounterGoesCasterStanceRandom",
+      "topic": "Trialmaster Final Encounter Goes Caster Stance Random",
+      "en": "Chaos aid me!",
+      "tr": "Chaos yardımcım olsun!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterGoesCasterStance2",
+      "topic": "Trialmaster Final Encounter Goes Caster Stance 2",
+      "en": "Chaos aid me!",
+      "tr": "Chaos yardımcım olsun!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterGoesCasterStance3",
+      "topic": "Trialmaster Final Encounter Goes Caster Stance 3",
+      "en": "Chaos aid me!",
+      "tr": "Chaos yardımcım olsun!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterCleaveAttackRandom",
+      "topic": "Trialmaster Final Encounter Cleave Attack Random",
+      "en": "Face me!",
+      "tr": "Çık karşıma!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterCleaveAttack2",
+      "topic": "Trialmaster Final Encounter Cleave Attack 2",
+      "en": "Face me!",
+      "tr": "Çık karşıma!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterCleaveAttack3",
+      "topic": "Trialmaster Final Encounter Cleave Attack 3",
+      "en": "Face me!",
+      "tr": "Çık karşıma!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSlamAttackRandom",
+      "topic": "Trialmaster Final Encounter Slam Attack Random",
+      "en": "For Chaos!",
+      "tr": "Chaos için!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSlamAttack2",
+      "topic": "Trialmaster Final Encounter Slam Attack 2",
+      "en": "For Chaos!",
+      "tr": "Chaos için!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSlamAttack3",
+      "topic": "Trialmaster Final Encounter Slam Attack 3",
+      "en": "For Chaos!",
+      "tr": "Chaos için!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterShockwaveSlamRandom",
+      "topic": "Trialmaster Final Encounter Shockwave Slam Random",
+      "en": "Feel his power!",
+      "tr": "Onun gücünü hisset!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterShockwaveSlam2",
+      "topic": "Trialmaster Final Encounter Shockwave Slam 2",
+      "en": "Feel his power!",
+      "tr": "Onun gücünü hisset!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterShockwaveSlam3",
+      "topic": "Trialmaster Final Encounter Shockwave Slam 3",
+      "en": "Feel his power!",
+      "tr": "Onun gücünü hisset!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterTectonicSlamRandom",
+      "topic": "Trialmaster Final Encounter Tectonic Slam Random",
+      "en": "Fall before me!",
+      "tr": "Önümde düş!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterTectonicSlam2",
+      "topic": "Trialmaster Final Encounter Tectonic Slam 2",
+      "en": "Fall before me!",
+      "tr": "Önümde düş!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterTectonicSlam3",
+      "topic": "Trialmaster Final Encounter Tectonic Slam 3",
+      "en": "Fall before me!",
+      "tr": "Önümde düş!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterChaosShrineInMeleeRandom",
+      "topic": "Trialmaster Final Encounter Chaos Shrine In Melee Random",
+      "en": "Temptation for the fool.",
+      "tr": "Budalaya bir ayartı."
+    },
+    {
+      "id": "TrialmasterFinalEncounterChaosShrineInMelee2",
+      "topic": "Trialmaster Final Encounter Chaos Shrine In Melee 2",
+      "en": "Temptation for the fool.",
+      "tr": "Budalaya bir ayartı."
+    },
+    {
+      "id": "TrialmasterFinalEncounterChaosShrineInMelee3",
+      "topic": "Trialmaster Final Encounter Chaos Shrine In Melee 3",
+      "en": "Temptation for the fool.",
+      "tr": "Budalaya bir ayartı."
+    },
+    {
+      "id": "TrialmasterFinalEncounterThrowWeaponAttackRandom",
+      "topic": "Trialmaster Final Encounter Throw Weapon Attack Random",
+      "en": "I shall crush you!",
+      "tr": "Seni ezeceğim!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterThrowWeaponAttack2",
+      "topic": "Trialmaster Final Encounter Throw Weapon Attack 2",
+      "en": "I shall crush you!",
+      "tr": "Seni ezeceğim!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterThrowWeaponAttack3",
+      "topic": "Trialmaster Final Encounter Throw Weapon Attack 3",
+      "en": "I shall crush you!",
+      "tr": "Seni ezeceğim!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterOmegaProjectileCastRandom",
+      "topic": "Trialmaster Final Encounter Omega Projectile Cast Random",
+      "en": "No escaping fate.",
+      "tr": "Kaderden kaçış yok."
+    },
+    {
+      "id": "TrialmasterFinalEncounterOmegaProjectileCast2",
+      "topic": "Trialmaster Final Encounter Omega Projectile Cast 2",
+      "en": "No escaping fate.",
+      "tr": "Kaderden kaçış yok."
+    },
+    {
+      "id": "TrialmasterFinalEncounterOmegaProjectileCast3",
+      "topic": "Trialmaster Final Encounter Omega Projectile Cast 3",
+      "en": "No escaping fate.",
+      "tr": "Kaderden kaçış yok."
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonTetherSpikeCastRandom",
+      "topic": "Trialmaster Final Encounter Summon Tether Spike Cast Random",
+      "en": "Be still!",
+      "tr": "Dur!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonTetherSpikeCast2",
+      "topic": "Trialmaster Final Encounter Summon Tether Spike Cast 2",
+      "en": "Be still!",
+      "tr": "Dur!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonTetherSpikeCast3",
+      "topic": "Trialmaster Final Encounter Summon Tether Spike Cast 3",
+      "en": "Be still!",
+      "tr": "Dur!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonChaosShrineInCasterRandom",
+      "topic": "Trialmaster Final Encounter Summon Chaos Shrine In Caster Random",
+      "en": "Take it. Go ahead.",
+      "tr": "Al onu. Hadi."
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonChaosShrineInCaster2",
+      "topic": "Trialmaster Final Encounter Summon Chaos Shrine In Caster 2",
+      "en": "Take it. Go ahead.",
+      "tr": "Al onu. Hadi."
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonChaosShrineInCaster3",
+      "topic": "Trialmaster Final Encounter Summon Chaos Shrine In Caster 3",
+      "en": "Take it. Go ahead.",
+      "tr": "Al onu. Hadi."
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonWeaponRandom",
+      "topic": "Trialmaster Final Encounter Summon Weapon Random",
+      "en": "Might of Chaos!",
+      "tr": "Chaos'un gücü!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonWeapon2",
+      "topic": "Trialmaster Final Encounter Summon Weapon 2",
+      "en": "Might of Chaos!",
+      "tr": "Chaos'un gücü!"
+    },
+    {
+      "id": "TrialmasterFinalEncounterSummonWeapon3",
+      "topic": "Trialmaster Final Encounter Summon Weapon 3",
+      "en": "Might of Chaos!",
+      "tr": "Chaos'un gücü!"
+    },
+    {
+      "id": "TrialmasterCombatUltimatumMoveRandom",
+      "topic": "Trialmaster Combat Ultimatum Move Random",
+      "en": "Ultimatum!",
+      "tr": "Ultimatum!"
+    },
+    {
+      "id": "TrialmasterCombatUltimatumMove2",
+      "topic": "Trialmaster Combat Ultimatum Move 2",
+      "en": "Ultimatum!",
+      "tr": "Ultimatum!"
+    }
+  ]
+}

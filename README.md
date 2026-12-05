@@ -173,7 +173,6 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `atlas` | 2 / 1794 | 🚧 Devam ediyor |
 | `settlers-of-kalguur` | 17 / 1478 | 🚧 Devam ediyor |
 | `trial-of-the-ancestors` | 0 / 1445 | ⏳ Bekliyor |
-| `ultimatum` | 1 / 1015 | 🚧 Devam ediyor |
 | `breach` | 626 / 627 | 🚧 Devam ediyor |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
 | `bestiary` | 46 / 46 | ✅ Tamamlandı |
@@ -184,6 +183,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `delirium` | 168 / 168 | ✅ Tamamlandı |
 | `harvest` | 104 / 104 | ✅ Tamamlandı |
 | `unsorted-boss-shouts` | 237 / 237 | ✅ Tamamlandı |
+| `ultimatum` | 1015 / 1015 | ✅ Tamamlandı |
 | `expedition` | 807 / 807 | ✅ Tamamlandı |
 | `affliction` | 323 / 323 | ✅ Tamamlandı |
 | `necropolis` | 166 / 166 | ✅ Tamamlandı |

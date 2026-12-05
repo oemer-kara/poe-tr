@@ -13,7 +13,6 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `atlas` | 2 / 1794 | 30 | [ ] |
 | `settlers-of-kalguur` | 17 / 1478 | 12 | [ ] |
 | `trial-of-the-ancestors` | 0 / 1445 | 12 | [ ] |
-| `ultimatum` | 1 / 1015 | 3 | [ ] |
 | `breach` | 626 / 627 | 14 | [ ] |
 | `synthesis` | 415 / 415 | 4 | [x] |
 | `bestiary` | 46 / 46 | 1 | [x] |
@@ -24,6 +23,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `delirium` | 168 / 168 | 1 | [x] |
 | `harvest` | 104 / 104 | 2 | [x] |
 | `unsorted-boss-shouts` | 237 / 237 | 16 | [x] |
+| `ultimatum` | 1015 / 1015 | 3 | [x] |
 | `expedition` | 807 / 807 | 8 | [x] |
 | `affliction` | 323 / 323 | 6 | [x] |
 | `necropolis` | 166 / 166 | 1 | [x] |

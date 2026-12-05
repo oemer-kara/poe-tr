@@ -1,0 +1,4410 @@
+{
+  "npc": "Trialmaster",
+  "league": "ultimatum",
+  "dialogues": [
+    {
+      "id": "TrialmasterTutorialIntro",
+      "topic": "Trialmaster Tutorial Intro",
+      "en": "Many exiles have tested their skills here as of late. Face the trials of Chaos and pursue your fate. You might die here, now, or you might someday rival the gods themselves.",
+      "tr": "Son zamanlarda pek çok sürgün becerisini burada sınadı. Chaos'un sınavlarıyla yüzleş, kaderinin peşinden git. Burada, şimdi ölebilirsin; ya da bir gün tanrılara rakip olabilirsin."
+    },
+    {
+      "id": "TrialmasterTutorialAltarUnlocked",
+      "topic": "Trialmaster Tutorial Altar Unlocked",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "TrialmasterTutorialAltarClicked",
+      "topic": "Trialmaster Tutorial Altar Clicked",
+      "en": "Slay the waves of enemies. Simple enough.",
+      "tr": "Düşman dalgalarını kes. Yeterince basit."
+    },
+    {
+      "id": "TrialmasterTutorialPlayerWalksAway",
+      "topic": "Trialmaster Tutorial Player Walks Away",
+      "en": "Not participating is itself a choice.",
+      "tr": "Katılmamak da bir seçimdir."
+    },
+    {
+      "id": "TrialmasterTutorialPlayerLoses",
+      "topic": "Trialmaster Tutorial Player Loses",
+      "en": "Your potential remains unrealised.",
+      "tr": "Gücün hâlâ hayata geçmedi."
+    },
+    {
+      "id": "TrialmasterTutorialContinueOrStopOne",
+      "topic": "Trialmaster Tutorial Continue Or Stop One",
+      "en": "A favourable result. Now you face another choice: further commit to a more difficult challenge, or balk?",
+      "tr": "Olumlu bir sonuç. Şimdi bir seçim daha var: daha zor bir sınava girmeye devam mı edeceksin, yoksa geri mi çekileceksin?"
+    },
+    {
+      "id": "TrialmasterTutorialStopChosen",
+      "topic": "Trialmaster Tutorial Stop Chosen",
+      "en": "The safe choice.",
+      "tr": "Güvenli seçim."
+    },
+    {
+      "id": "TrialmasterTutorialContinueOrStopTwo",
+      "topic": "Trialmaster Tutorial Continue Or Stop Two",
+      "en": "A choice of futures, as before. The next challenge will be even more difficult.",
+      "tr": "Yine bir gelecek seçimi. Sıradaki sınav daha da zor olacak."
+    },
+    {
+      "id": "TrialmasterTutorialStopChosenTwo",
+      "topic": "Trialmaster Tutorial Stop Chosen Two",
+      "en": "The expected choice.",
+      "tr": "Beklenen seçim."
+    },
+    {
+      "id": "TrialmasterTutorialContinueOrStopThree",
+      "topic": "Trialmaster Tutorial Continue Or Stop Three",
+      "en": "Do you wish to keep your fortunes, or continue in pursuit of greater riches?",
+      "tr": "Kazandıklarını koruyacak mısın, yoksa daha büyük bir servetin peşinden mi gideceksin?"
+    },
+    {
+      "id": "TrialmasterTutorialStopChosenThree",
+      "topic": "Trialmaster Tutorial Stop Chosen Three",
+      "en": "So be it, as disappointing as it is.",
+      "tr": "Öyle olsun, ne kadar hayal kırıklığı olsa da."
+    },
+    {
+      "id": "TrialmasterTutorialFullWin",
+      "topic": "Trialmaster Tutorial Full Win",
+      "en": "You play the game well, Challenger. Enjoy the fruits of your luck, and your skill. We shall meet again.",
+      "tr": "Oyunu iyi oynuyorsun, Challenger. Şansının ve becerinin meyvesini ye. Yine görüşürüz."
+    },
+    {
+      "id": "TrialmasterSeeEachOtherAgainShout",
+      "topic": "Trialmaster See Each Other Again Shout",
+      "en": "The future holds further challenges. Count on it.",
+      "tr": "Gelecek yeni sınavlar saklıyor. Buna güvenebilirsin."
+    },
+    {
+      "id": "TrialmasterFinalEncounterDefeatedRandom",
+      "topic": "Trialmaster Final Encounter Defeated Random",
+      "en": "My service... is finally over...",
+      "tr": "Hizmetim... sonunda bitti..."
+    },
+    {
+      "id": "TrialmasterFinalEncounterPostDefeatedRandom",
+      "topic": "Trialmaster Final Encounter Post Defeated Random",
+      "en": "...and my service continues. Chaos laughs, mortal, and fortune is yours.",
+      "tr": "...ve hizmetim sürüyor. Chaos gülüyor, fani, talih de senin."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallengeRandom",
+      "topic": "Trialmaster Choice Made Kill Challenge Random",
+      "en": "Kill them all.",
+      "tr": "Hepsini öldür."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge2",
+      "topic": "Trialmaster Choice Made Kill Challenge 2",
+      "en": "Kill them all.",
+      "tr": "Hepsini öldür."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge3",
+      "topic": "Trialmaster Choice Made Kill Challenge 3",
+      "en": "Kill them all.",
+      "tr": "Hepsini öldür."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge4",
+      "topic": "Trialmaster Choice Made Kill Challenge 4",
+      "en": "Slay everything.",
+      "tr": "Her şeyi kes."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge5",
+      "topic": "Trialmaster Choice Made Kill Challenge 5",
+      "en": "Slay everything.",
+      "tr": "Her şeyi kes."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge6",
+      "topic": "Trialmaster Choice Made Kill Challenge 6",
+      "en": "Slay everything.",
+      "tr": "Her şeyi kes."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge7",
+      "topic": "Trialmaster Choice Made Kill Challenge 7",
+      "en": "Leave none alive.",
+      "tr": "Kimseyi sağ bırakma."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge8",
+      "topic": "Trialmaster Choice Made Kill Challenge 8",
+      "en": "Leave none alive.",
+      "tr": "Kimseyi sağ bırakma."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge9",
+      "topic": "Trialmaster Choice Made Kill Challenge 9",
+      "en": "Leave none alive.",
+      "tr": "Kimseyi sağ bırakma."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge10",
+      "topic": "Trialmaster Choice Made Kill Challenge 10",
+      "en": "Bring death.",
+      "tr": "Ölüm getir."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge11",
+      "topic": "Trialmaster Choice Made Kill Challenge 11",
+      "en": "Bring death.",
+      "tr": "Ölüm getir."
+    },
+    {
+      "id": "TrialmasterChoiceMadeKillChallenge12",
+      "topic": "Trialmaster Choice Made Kill Challenge 12",
+      "en": "Bring death.",
+      "tr": "Ölüm getir."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallengeRandom",
+      "topic": "Trialmaster Choice Made Protect Challenge Random",
+      "en": "Defend what is yours.",
+      "tr": "Senin olanı savun."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge2",
+      "topic": "Trialmaster Choice Made Protect Challenge 2",
+      "en": "Defend what is yours.",
+      "tr": "Senin olanı savun."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge3",
+      "topic": "Trialmaster Choice Made Protect Challenge 3",
+      "en": "Defend what is yours.",
+      "tr": "Senin olanı savun."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge4",
+      "topic": "Trialmaster Choice Made Protect Challenge 4",
+      "en": "Make your stand.",
+      "tr": "Yerinde dur, direniş göster."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge5",
+      "topic": "Trialmaster Choice Made Protect Challenge 5",
+      "en": "Make your stand.",
+      "tr": "Yerinde dur, direniş göster."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge6",
+      "topic": "Trialmaster Choice Made Protect Challenge 6",
+      "en": "Make your stand.",
+      "tr": "Yerinde dur, direniş göster."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge7",
+      "topic": "Trialmaster Choice Made Protect Challenge 7",
+      "en": "Hold your ground... if you can.",
+      "tr": "Yerini koru... koruyabilirsen."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge8",
+      "topic": "Trialmaster Choice Made Protect Challenge 8",
+      "en": "Hold your ground... if you can.",
+      "tr": "Yerini koru... koruyabilirsen."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge9",
+      "topic": "Trialmaster Choice Made Protect Challenge 9",
+      "en": "Hold your ground... if you can.",
+      "tr": "Yerini koru... koruyabilirsen."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge10",
+      "topic": "Trialmaster Choice Made Protect Challenge 10",
+      "en": "Stem the tide.",
+      "tr": "Seli durdur."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge11",
+      "topic": "Trialmaster Choice Made Protect Challenge 11",
+      "en": "Stem the tide.",
+      "tr": "Seli durdur."
+    },
+    {
+      "id": "TrialmasterChoiceMadeProtectChallenge12",
+      "topic": "Trialmaster Choice Made Protect Challenge 12",
+      "en": "Stem the tide.",
+      "tr": "Seli durdur."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallengeRandom",
+      "topic": "Trialmaster Choice Made Survive Challenge Random",
+      "en": "Try not to die.",
+      "tr": "Ölmemeye bak."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge2",
+      "topic": "Trialmaster Choice Made Survive Challenge 2",
+      "en": "Try not to die.",
+      "tr": "Ölmemeye bak."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge3",
+      "topic": "Trialmaster Choice Made Survive Challenge 3",
+      "en": "Try not to die.",
+      "tr": "Ölmemeye bak."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge4",
+      "topic": "Trialmaster Choice Made Survive Challenge 4",
+      "en": "Live.",
+      "tr": "Yaşa."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge5",
+      "topic": "Trialmaster Choice Made Survive Challenge 5",
+      "en": "Live.",
+      "tr": "Yaşa."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge6",
+      "topic": "Trialmaster Choice Made Survive Challenge 6",
+      "en": "Live.",
+      "tr": "Yaşa."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge7",
+      "topic": "Trialmaster Choice Made Survive Challenge 7",
+      "en": "Cling to life.",
+      "tr": "Hayata tutun."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge8",
+      "topic": "Trialmaster Choice Made Survive Challenge 8",
+      "en": "Cling to life.",
+      "tr": "Hayata tutun."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge9",
+      "topic": "Trialmaster Choice Made Survive Challenge 9",
+      "en": "Cling to life.",
+      "tr": "Hayata tutun."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge10",
+      "topic": "Trialmaster Choice Made Survive Challenge 10",
+      "en": "Outlive my expectations.",
+      "tr": "Beklentilerimden uzun yaşa."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge11",
+      "topic": "Trialmaster Choice Made Survive Challenge 11",
+      "en": "Outlive my expectations.",
+      "tr": "Beklentilerimden uzun yaşa."
+    },
+    {
+      "id": "TrialmasterChoiceMadeSurviveChallenge12",
+      "topic": "Trialmaster Choice Made Survive Challenge 12",
+      "en": "Outlive my expectations.",
+      "tr": "Beklentilerimden uzun yaşa."
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallengeRandom",
+      "topic": "Trialmaster Choice Made Conquer Challenge Random",
+      "en": "Begin the conquest!",
+      "tr": "Fetih başlasın!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge2",
+      "topic": "Trialmaster Choice Made Conquer Challenge 2",
+      "en": "Begin the conquest!",
+      "tr": "Fetih başlasın!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge3",
+      "topic": "Trialmaster Choice Made Conquer Challenge 3",
+      "en": "Begin the conquest!",
+      "tr": "Fetih başlasın!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge4",
+      "topic": "Trialmaster Choice Made Conquer Challenge 4",
+      "en": "Take what is yours.",
+      "tr": "Senin olanı al."
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge5",
+      "topic": "Trialmaster Choice Made Conquer Challenge 5",
+      "en": "Take what is yours.",
+      "tr": "Senin olanı al."
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge6",
+      "topic": "Trialmaster Choice Made Conquer Challenge 6",
+      "en": "Take what is yours.",
+      "tr": "Senin olanı al."
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge7",
+      "topic": "Trialmaster Choice Made Conquer Challenge 7",
+      "en": "Let none stop you.",
+      "tr": "Kimse seni durdurmasın."
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge8",
+      "topic": "Trialmaster Choice Made Conquer Challenge 8",
+      "en": "Let none stop you.",
+      "tr": "Kimse seni durdurmasın."
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge9",
+      "topic": "Trialmaster Choice Made Conquer Challenge 9",
+      "en": "Let none stop you.",
+      "tr": "Kimse seni durdurmasın."
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge10",
+      "topic": "Trialmaster Choice Made Conquer Challenge 10",
+      "en": "Conquer all!",
+      "tr": "Hepsini fethet!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge11",
+      "topic": "Trialmaster Choice Made Conquer Challenge 11",
+      "en": "Conquer all!",
+      "tr": "Hepsini fethet!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeConquerChallenge12",
+      "topic": "Trialmaster Choice Made Conquer Challenge 12",
+      "en": "Conquer all!",
+      "tr": "Hepsini fethet!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallengeRandom",
+      "topic": "Trialmaster Choice Made Destroy Challenge Random",
+      "en": "Go forth and destroy.",
+      "tr": "Git ve yık."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge2",
+      "topic": "Trialmaster Choice Made Destroy Challenge 2",
+      "en": "Go forth and destroy.",
+      "tr": "Git ve yık."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge3",
+      "topic": "Trialmaster Choice Made Destroy Challenge 3",
+      "en": "Go forth and destroy.",
+      "tr": "Git ve yık."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge4",
+      "topic": "Trialmaster Choice Made Destroy Challenge 4",
+      "en": "Destroy that which you seek.",
+      "tr": "Aradığın şeyi yok et."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge5",
+      "topic": "Trialmaster Choice Made Destroy Challenge 5",
+      "en": "Destroy that which you seek.",
+      "tr": "Aradığın şeyi yok et."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge6",
+      "topic": "Trialmaster Choice Made Destroy Challenge 6",
+      "en": "Destroy that which you seek.",
+      "tr": "Aradığın şeyi yok et."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge7",
+      "topic": "Trialmaster Choice Made Destroy Challenge 7",
+      "en": "Destroyer, begin!",
+      "tr": "Yıkıcı, başla!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge8",
+      "topic": "Trialmaster Choice Made Destroy Challenge 8",
+      "en": "Destroyer, begin!",
+      "tr": "Yıkıcı, başla!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge9",
+      "topic": "Trialmaster Choice Made Destroy Challenge 9",
+      "en": "Destroyer, begin!",
+      "tr": "Yıkıcı, başla!"
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge10",
+      "topic": "Trialmaster Choice Made Destroy Challenge 10",
+      "en": "Destroy everything.",
+      "tr": "Her şeyi yok et."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge11",
+      "topic": "Trialmaster Choice Made Destroy Challenge 11",
+      "en": "Destroy everything.",
+      "tr": "Her şeyi yok et."
+    },
+    {
+      "id": "TrialmasterChoiceMadeDestroyChallenge12",
+      "topic": "Trialmaster Choice Made Destroy Challenge 12",
+      "en": "Destroy everything.",
+      "tr": "Her şeyi yok et."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFailAtTenRuinRandom",
+      "topic": "Trialmaster Challenge Choice Made Fail At Ten Ruin Random",
+      "en": "You will fall to ruin.",
+      "tr": "Ruin seni çökertecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFailAtTenRuin2",
+      "topic": "Trialmaster Challenge Choice Made Fail At Ten Ruin 2",
+      "en": "You will fall to ruin.",
+      "tr": "Ruin seni çökertecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFailAtTenRuin3",
+      "topic": "Trialmaster Challenge Choice Made Fail At Ten Ruin 3",
+      "en": "You will fall to ruin.",
+      "tr": "Ruin seni çökertecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinHunterRandom",
+      "topic": "Trialmaster Challenge Choice Made Ruin Hunter Random",
+      "en": "Ruin seeks you.",
+      "tr": "Ruin seni arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinHunter2",
+      "topic": "Trialmaster Challenge Choice Made Ruin Hunter 2",
+      "en": "Ruin seeks you.",
+      "tr": "Ruin seni arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinHunter3",
+      "topic": "Trialmaster Challenge Choice Made Ruin Hunter 3",
+      "en": "Ruin seeks you.",
+      "tr": "Ruin seni arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinHunterSpeedRandom",
+      "topic": "Trialmaster Challenge Choice Made Ruin Hunter Speed Random",
+      "en": "Ruin arrives suddenly.",
+      "tr": "Ruin ansızın gelir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinHunterSpeed2",
+      "topic": "Trialmaster Challenge Choice Made Ruin Hunter Speed 2",
+      "en": "Ruin arrives suddenly.",
+      "tr": "Ruin ansızın gelir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinHunterSpeed3",
+      "topic": "Trialmaster Challenge Choice Made Ruin Hunter Speed 3",
+      "en": "Ruin arrives suddenly.",
+      "tr": "Ruin ansızın gelir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFailAtFiveRuinRandom",
+      "topic": "Trialmaster Challenge Choice Made Fail At Five Ruin Random",
+      "en": "Ruin's burden weighs twice as heavy.",
+      "tr": "Ruin'in yükü iki kat ağır basar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFailAtFiveRuin2",
+      "topic": "Trialmaster Challenge Choice Made Fail At Five Ruin 2",
+      "en": "Ruin's burden weighs twice as heavy.",
+      "tr": "Ruin'in yükü iki kat ağır basar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFailAtFiveRuin3",
+      "topic": "Trialmaster Challenge Choice Made Fail At Five Ruin 3",
+      "en": "Ruin's burden weighs twice as heavy.",
+      "tr": "Ruin'in yükü iki kat ağır basar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeTwoTypesApplyRuinRandom",
+      "topic": "Trialmaster Challenge Choice Made Two Types Apply Ruin Random",
+      "en": "Ruin surrounds you.",
+      "tr": "Ruin seni sarıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeTwoTypesApplyRuin2",
+      "topic": "Trialmaster Challenge Choice Made Two Types Apply Ruin 2",
+      "en": "Ruin surrounds you.",
+      "tr": "Ruin seni sarıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeTwoTypesApplyRuin3",
+      "topic": "Trialmaster Challenge Choice Made Two Types Apply Ruin 3",
+      "en": "Ruin surrounds you.",
+      "tr": "Ruin seni sarıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatchesToRuinPhantasmsRandom",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches To Ruin Phantasms Random",
+      "en": "Ruin hides in every corner.",
+      "tr": "Ruin her köşede saklı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatchesToRuinPhantasms2",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches To Ruin Phantasms 2",
+      "en": "Ruin hides in every corner.",
+      "tr": "Ruin her köşede saklı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatchesToRuinPhantasms3",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches To Ruin Phantasms 3",
+      "en": "Ruin hides in every corner.",
+      "tr": "Ruin her köşede saklı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBeforeACertainTimeRandom",
+      "topic": "Trialmaster Challenge Choice Made Before ACertain Time Random",
+      "en": "Best be quick...",
+      "tr": "Çabuk olsan iyi edersin..."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBeforeACertainTime2",
+      "topic": "Trialmaster Challenge Choice Made Before ACertain Time 2",
+      "en": "Best be quick...",
+      "tr": "Çabuk olsan iyi edersin..."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBeforeACertainTime3",
+      "topic": "Trialmaster Challenge Choice Made Before ACertain Time 3",
+      "en": "Best be quick...",
+      "tr": "Çabuk olsan iyi edersin..."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBuffsExpireFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Buffs Expire Faster Random",
+      "en": "Time is your enemy.",
+      "tr": "Zaman düşmanın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBuffsExpireFaster2",
+      "topic": "Trialmaster Challenge Choice Made Buffs Expire Faster 2",
+      "en": "Time is your enemy.",
+      "tr": "Zaman düşmanın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBuffsExpireFaster3",
+      "topic": "Trialmaster Challenge Choice Made Buffs Expire Faster 3",
+      "en": "Time is your enemy.",
+      "tr": "Zaman düşmanın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeTimeIsShorterRandom",
+      "topic": "Trialmaster Challenge Choice Made Time Is Shorter Random",
+      "en": "Never enough time.",
+      "tr": "Zaman hiçbir zaman yetmez."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeTimeIsShorter2",
+      "topic": "Trialmaster Challenge Choice Made Time Is Shorter 2",
+      "en": "Never enough time.",
+      "tr": "Zaman hiçbir zaman yetmez."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeTimeIsShorter3",
+      "topic": "Trialmaster Challenge Choice Made Time Is Shorter 3",
+      "en": "Never enough time.",
+      "tr": "Zaman hiçbir zaman yetmez."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLoseChargesEverySecondRandom",
+      "topic": "Trialmaster Challenge Choice Made Lose Charges Every Second Random",
+      "en": "The sun is setting on your success.",
+      "tr": "Başarının üzerine güneş batıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLoseChargesEverySecond2",
+      "topic": "Trialmaster Challenge Choice Made Lose Charges Every Second 2",
+      "en": "The sun is setting on your success.",
+      "tr": "Başarının üzerine güneş batıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLoseChargesEverySecond3",
+      "topic": "Trialmaster Challenge Choice Made Lose Charges Every Second 3",
+      "en": "The sun is setting on your success.",
+      "tr": "Başarının üzerine güneş batıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeEscalatingVulnRandom",
+      "topic": "Trialmaster Challenge Choice Made Escalating Vuln Random",
+      "en": "Mortality seeks you in kind.",
+      "tr": "Ölümlülük de seni aynı şekilde arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeEscalatingVuln2",
+      "topic": "Trialmaster Challenge Choice Made Escalating Vuln 2",
+      "en": "Mortality seeks you in kind.",
+      "tr": "Ölümlülük de seni aynı şekilde arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeEscalatingVuln3",
+      "topic": "Trialmaster Challenge Choice Made Escalating Vuln 3",
+      "en": "Mortality seeks you in kind.",
+      "tr": "Ölümlülük de seni aynı şekilde arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeEscalatingVuln4",
+      "topic": "Trialmaster Challenge Choice Made Escalating Vuln 4",
+      "en": "No defence will be enough.",
+      "tr": "Hiçbir savunma yetmeyecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeEscalatingVuln5",
+      "topic": "Trialmaster Challenge Choice Made Escalating Vuln 5",
+      "en": "No defence will be enough.",
+      "tr": "Hiçbir savunma yetmeyecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeEscalatingVuln6",
+      "topic": "Trialmaster Challenge Choice Made Escalating Vuln 6",
+      "en": "No defence will be enough.",
+      "tr": "Hiçbir savunma yetmeyecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnStartsTenPercentRandom",
+      "topic": "Trialmaster Challenge Choice Made Vuln Starts Ten Percent Random",
+      "en": "Death is already creeping upon you.",
+      "tr": "Ölüm şimdiden sana sürünüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnStartsTenPercent2",
+      "topic": "Trialmaster Challenge Choice Made Vuln Starts Ten Percent 2",
+      "en": "Death is already creeping upon you.",
+      "tr": "Ölüm şimdiden sana sürünüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnStartsTenPercent3",
+      "topic": "Trialmaster Challenge Choice Made Vuln Starts Ten Percent 3",
+      "en": "Death is already creeping upon you.",
+      "tr": "Ölüm şimdiden sana sürünüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnStartsTenPercent4",
+      "topic": "Trialmaster Challenge Choice Made Vuln Starts Ten Percent 4",
+      "en": "You are more frail than you know.",
+      "tr": "Sandığından çok daha kırılgansın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnStartsTenPercent5",
+      "topic": "Trialmaster Challenge Choice Made Vuln Starts Ten Percent 5",
+      "en": "You are more frail than you know.",
+      "tr": "Sandığından çok daha kırılgansın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnStartsTenPercent6",
+      "topic": "Trialmaster Challenge Choice Made Vuln Starts Ten Percent 6",
+      "en": "You are more frail than you know.",
+      "tr": "Sandığından çok daha kırılgansın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnEscalatesFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Vuln Escalates Faster Random",
+      "en": "Death is swift.",
+      "tr": "Ölüm hızlıdır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnEscalatesFaster2",
+      "topic": "Trialmaster Challenge Choice Made Vuln Escalates Faster 2",
+      "en": "Death is swift.",
+      "tr": "Ölüm hızlıdır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnEscalatesFaster3",
+      "topic": "Trialmaster Challenge Choice Made Vuln Escalates Faster 3",
+      "en": "Death is swift.",
+      "tr": "Ölüm hızlıdır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnEscalatesFaster4",
+      "topic": "Trialmaster Challenge Choice Made Vuln Escalates Faster 4",
+      "en": "Frailty races through your bones.",
+      "tr": "Kırılganlık kemiklerinden akıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnEscalatesFaster5",
+      "topic": "Trialmaster Challenge Choice Made Vuln Escalates Faster 5",
+      "en": "Frailty races through your bones.",
+      "tr": "Kırılganlık kemiklerinden akıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVulnEscalatesFaster6",
+      "topic": "Trialmaster Challenge Choice Made Vuln Escalates Faster 6",
+      "en": "Frailty races through your bones.",
+      "tr": "Kırılganlık kemiklerinden akıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUpRandom",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up Random",
+      "en": "Your enemies hasten.",
+      "tr": "Düşmanların hızlanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUp2",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up 2",
+      "en": "Your enemies hasten.",
+      "tr": "Düşmanların hızlanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUp3",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up 3",
+      "en": "Your enemies hasten.",
+      "tr": "Düşmanların hızlanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUp4",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up 4",
+      "en": "The tide of death is rapid.",
+      "tr": "Ölüm seli çabuk akar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUp5",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up 5",
+      "en": "The tide of death is rapid.",
+      "tr": "Ölüm seli çabuk akar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUp6",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up 6",
+      "en": "The tide of death is rapid.",
+      "tr": "Ölüm seli çabuk akar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersStartAtTwentySpeedRandom",
+      "topic": "Trialmaster Challenge Choice Made Monsters Start At Twenty Speed Random",
+      "en": "A quicker resistance.",
+      "tr": "Daha çevik bir direniş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersStartAtTwentySpeed2",
+      "topic": "Trialmaster Challenge Choice Made Monsters Start At Twenty Speed 2",
+      "en": "A quicker resistance.",
+      "tr": "Daha çevik bir direniş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersStartAtTwentySpeed3",
+      "topic": "Trialmaster Challenge Choice Made Monsters Start At Twenty Speed 3",
+      "en": "A quicker resistance.",
+      "tr": "Daha çevik bir direniş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersStartAtTwentySpeed4",
+      "topic": "Trialmaster Challenge Choice Made Monsters Start At Twenty Speed 4",
+      "en": "They move with utmost haste.",
+      "tr": "Son derece hızlı hareket ediyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersStartAtTwentySpeed5",
+      "topic": "Trialmaster Challenge Choice Made Monsters Start At Twenty Speed 5",
+      "en": "They move with utmost haste.",
+      "tr": "Son derece hızlı hareket ediyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersStartAtTwentySpeed6",
+      "topic": "Trialmaster Challenge Choice Made Monsters Start At Twenty Speed 6",
+      "en": "They move with utmost haste.",
+      "tr": "Son derece hızlı hareket ediyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUpFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up Faster Random",
+      "en": "Speed upon speed.",
+      "tr": "Hızın üstüne hız."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUpFaster2",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up Faster 2",
+      "en": "Speed upon speed.",
+      "tr": "Hızın üstüne hız."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUpFaster3",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up Faster 3",
+      "en": "Speed upon speed.",
+      "tr": "Hızın üstüne hız."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUpFaster4",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up Faster 4",
+      "en": "They accelerate beyond reason.",
+      "tr": "Akıl almaz bir hızla ivmeleniyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUpFaster5",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up Faster 5",
+      "en": "They accelerate beyond reason.",
+      "tr": "Akıl almaz bir hızla ivmeleniyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeMonstersSpeedUpFaster6",
+      "topic": "Trialmaster Challenge Choice Made Monsters Speed Up Faster 6",
+      "en": "They accelerate beyond reason.",
+      "tr": "Akıl almaz bir hızla ivmeleniyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryRandom",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Random",
+      "en": "Fight the slowing of your own heart.",
+      "tr": "Kendi kalbinin yavaşlamasına karşı savaş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecovery2",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery 2",
+      "en": "Fight the slowing of your own heart.",
+      "tr": "Kendi kalbinin yavaşlamasına karşı savaş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecovery3",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery 3",
+      "en": "Fight the slowing of your own heart.",
+      "tr": "Kendi kalbinin yavaşlamasına karşı savaş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatchesTierTwoRandom",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches Tier Two Random",
+      "en": "Can you feel death coiling around your heart?",
+      "tr": "Ölümün kalbine dolandığını hissediyor musun?"
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatchesTierTwo2",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches Tier Two 2",
+      "en": "Can you feel death coiling around your heart?",
+      "tr": "Ölümün kalbine dolandığını hissediyor musun?"
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatchesTierTwo3",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches Tier Two 3",
+      "en": "Can you feel death coiling around your heart?",
+      "tr": "Ölümün kalbine dolandığını hissediyor musun?"
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryStartTwentyRandom",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Start Twenty Random",
+      "en": "Your heart already beats more slowly.",
+      "tr": "Kalbin şimdiden daha yavaş atıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryStartTwenty2",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Start Twenty 2",
+      "en": "Your heart already beats more slowly.",
+      "tr": "Kalbin şimdiden daha yavaş atıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryStartTwenty3",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Start Twenty 3",
+      "en": "Your heart already beats more slowly.",
+      "tr": "Kalbin şimdiden daha yavaş atıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDealNoDamageSometimesRandom",
+      "topic": "Trialmaster Challenge Choice Made Deal No Damage Sometimes Random",
+      "en": "Your arteries constrict.",
+      "tr": "Damarların daralıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDealNoDamageSometimes2",
+      "topic": "Trialmaster Challenge Choice Made Deal No Damage Sometimes 2",
+      "en": "Your arteries constrict.",
+      "tr": "Damarların daralıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDealNoDamageSometimes3",
+      "topic": "Trialmaster Challenge Choice Made Deal No Damage Sometimes 3",
+      "en": "Your arteries constrict.",
+      "tr": "Damarların daralıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Faster Random",
+      "en": "Your blood weakens.",
+      "tr": "Kanın zayıflıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryFaster2",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Faster 2",
+      "en": "Your blood weakens.",
+      "tr": "Kanın zayıflıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryFaster3",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Faster 3",
+      "en": "Your blood weakens.",
+      "tr": "Kanın zayıflıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryFaster4",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Faster 4",
+      "en": "Death spreads within your veins.",
+      "tr": "Ölüm damarlarında yayılıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryFaster5",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Faster 5",
+      "en": "Death spreads within your veins.",
+      "tr": "Ölüm damarlarında yayılıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDiminishRecoveryFaster6",
+      "topic": "Trialmaster Challenge Choice Made Diminish Recovery Faster 6",
+      "en": "Death spreads within your veins.",
+      "tr": "Ölüm damarlarında yayılıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaRandom",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Random",
+      "en": "Choking vapours seek the living.",
+      "tr": "Boğucu buharlar canlıları arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasma2",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma 2",
+      "en": "Choking vapours seek the living.",
+      "tr": "Boğucu buharlar canlıları arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasma3",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma 3",
+      "en": "Choking vapours seek the living.",
+      "tr": "Boğucu buharlar canlıları arıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasma4",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma 4",
+      "en": "Avoid the miasma, if you can.",
+      "tr": "Miasma'dan kaçın, kaçabilirsen."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasma5",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma 5",
+      "en": "Avoid the miasma, if you can.",
+      "tr": "Miasma'dan kaçın, kaçabilirsen."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasma6",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma 6",
+      "en": "Avoid the miasma, if you can.",
+      "tr": "Miasma'dan kaçın, kaçabilirsen."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaLargerRandom",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Larger Random",
+      "en": "Miasma spreads.",
+      "tr": "Miasma yayılıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaLarger2",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Larger 2",
+      "en": "Miasma spreads.",
+      "tr": "Miasma yayılıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaLarger3",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Larger 3",
+      "en": "Miasma spreads.",
+      "tr": "Miasma yayılıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaLarger4",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Larger 4",
+      "en": "Rare is the breath of living air.",
+      "tr": "Taze havanın bir soluğu bile nadir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaLarger5",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Larger 5",
+      "en": "Rare is the breath of living air.",
+      "tr": "Taze havanın bir soluğu bile nadir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaLarger6",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Larger 6",
+      "en": "Rare is the breath of living air.",
+      "tr": "Taze havanın bir soluğu bile nadir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Faster Random",
+      "en": "The vapours are inescapable.",
+      "tr": "Buharlardan kaçış yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaFaster2",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Faster 2",
+      "en": "The vapours are inescapable.",
+      "tr": "Buharlardan kaçış yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaFaster3",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Faster 3",
+      "en": "The vapours are inescapable.",
+      "tr": "Buharlardan kaçış yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaFaster4",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Faster 4",
+      "en": "Contamination moves swiftly on the wind.",
+      "tr": "Bulaşma rüzgârla hızla yayılır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaFaster5",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Faster 5",
+      "en": "Contamination moves swiftly on the wind.",
+      "tr": "Bulaşma rüzgârla hızla yayılır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChasingMiasmaFaster6",
+      "topic": "Trialmaster Challenge Choice Made Chasing Miasma Faster 6",
+      "en": "Contamination moves swiftly on the wind.",
+      "tr": "Bulaşma rüzgârla hızla yayılır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsRandom",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Random",
+      "en": "Slay them amongst the flames.",
+      "tr": "Onları alevlerin arasında kes."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystals2",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals 2",
+      "en": "Slay them amongst the flames.",
+      "tr": "Onları alevlerin arasında kes."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystals3",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals 3",
+      "en": "Slay them amongst the flames.",
+      "tr": "Onları alevlerin arasında kes."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystals4",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals 4",
+      "en": "Fire seeks what it will.",
+      "tr": "Ateş dilediğini arar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystals5",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals 5",
+      "en": "Fire seeks what it will.",
+      "tr": "Ateş dilediğini arar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystals6",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals 6",
+      "en": "Fire seeks what it will.",
+      "tr": "Ateş dilediğini arar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Faster Random",
+      "en": "The wind conspires with the flames.",
+      "tr": "Rüzgâr alevlerle işbirliği yapıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsFaster2",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Faster 2",
+      "en": "The wind conspires with the flames.",
+      "tr": "Rüzgâr alevlerle işbirliği yapıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsFaster3",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Faster 3",
+      "en": "The wind conspires with the flames.",
+      "tr": "Rüzgâr alevlerle işbirliği yapıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsFaster4",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Faster 4",
+      "en": "The flames race toward you.",
+      "tr": "Alevler sana doğru koşuyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsFaster5",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Faster 5",
+      "en": "The flames race toward you.",
+      "tr": "Alevler sana doğru koşuyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsFaster6",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Faster 6",
+      "en": "The flames race toward you.",
+      "tr": "Alevler sana doğru koşuyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsThirdRandom",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Third Random",
+      "en": "Flames beget more flames.",
+      "tr": "Alev alevi doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsThird2",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Third 2",
+      "en": "Flames beget more flames.",
+      "tr": "Alev alevi doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsThird3",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Third 3",
+      "en": "Flames beget more flames.",
+      "tr": "Alev alevi doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsThird4",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Third 4",
+      "en": "Fire always spreads.",
+      "tr": "Ateş her zaman yayılır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsThird5",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Third 5",
+      "en": "Fire always spreads.",
+      "tr": "Ateş her zaman yayılır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireCrystalsThird6",
+      "topic": "Trialmaster Challenge Choice Made Fire Crystals Third 6",
+      "en": "Fire always spreads.",
+      "tr": "Ateş her zaman yayılır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedColdRandom",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold Random",
+      "en": "The dead reach out with an icy grip.",
+      "tr": "Ölüler buz gibi bir tutuşla uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedCold2",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold 2",
+      "en": "The dead reach out with an icy grip.",
+      "tr": "Ölüler buz gibi bir tutuşla uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedCold3",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold 3",
+      "en": "The dead reach out with an icy grip.",
+      "tr": "Ölüler buz gibi bir tutuşla uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpinesRandom",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines Random",
+      "en": "Vengeance is cold indeed.",
+      "tr": "İntikam gerçekten soğuktur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpines2",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines 2",
+      "en": "Vengeance is cold indeed.",
+      "tr": "İntikam gerçekten soğuktur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpines3",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines 3",
+      "en": "Vengeance is cold indeed.",
+      "tr": "İntikam gerçekten soğuktur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpinesLargerRandom",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines Larger Random",
+      "en": "Death's cold grip is inescapable.",
+      "tr": "Ölümün soğuk kavrayışından kaçış yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpinesLarger2",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines Larger 2",
+      "en": "Death's cold grip is inescapable.",
+      "tr": "Ölümün soğuk kavrayışından kaçış yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpinesLarger3",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines Larger 3",
+      "en": "Death's cold grip is inescapable.",
+      "tr": "Ölümün soğuk kavrayışından kaçış yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedColdTwoRandom",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold Two Random",
+      "en": "From death, hate grasps for all life.",
+      "tr": "Ölümden doğan nefret, bütün canlılara uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedColdTwo2",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold Two 2",
+      "en": "From death, hate grasps for all life.",
+      "tr": "Ölümden doğan nefret, bütün canlılara uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedColdTwo3",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold Two 3",
+      "en": "From death, hate grasps for all life.",
+      "tr": "Ölümden doğan nefret, bütün canlılara uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpinesMoreRandom",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines More Random",
+      "en": "Hate begets hate.",
+      "tr": "Nefret nefreti doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpinesMore2",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines More 2",
+      "en": "Hate begets hate.",
+      "tr": "Nefret nefreti doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeIceSpinesMore3",
+      "topic": "Trialmaster Challenge Choice Made Ice Spines More 3",
+      "en": "Hate begets hate.",
+      "tr": "Nefret nefreti doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedColdThreeRandom",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold Three Random",
+      "en": "Be careful how quickly you slay...",
+      "tr": "Ne kadar çabuk öldürdüğüne dikkat et..."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedColdThree2",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold Three 2",
+      "en": "Be careful how quickly you slay...",
+      "tr": "Ne kadar çabuk öldürdüğüne dikkat et..."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnusedColdThree3",
+      "topic": "Trialmaster Challenge Choice Made Unused Cold Three 3",
+      "en": "Be careful how quickly you slay...",
+      "tr": "Ne kadar çabuk öldürdüğüne dikkat et..."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesRandom",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes Random",
+      "en": "The storm approaches.",
+      "tr": "Fırtına yaklaşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunes2",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes 2",
+      "en": "The storm approaches.",
+      "tr": "Fırtına yaklaşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunes3",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes 3",
+      "en": "The storm approaches.",
+      "tr": "Fırtına yaklaşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunes4",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes 4",
+      "en": "Lightning descends.",
+      "tr": "Yıldırım iniyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunes5",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes 5",
+      "en": "Lightning descends.",
+      "tr": "Yıldırım iniyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunes6",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes 6",
+      "en": "Lightning descends.",
+      "tr": "Yıldırım iniyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesChargeFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes Charge Faster Random",
+      "en": "The storm comes swiftly.",
+      "tr": "Fırtına çabuk gelir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesChargeFaster2",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes Charge Faster 2",
+      "en": "The storm comes swiftly.",
+      "tr": "Fırtına çabuk gelir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesChargeFaster3",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes Charge Faster 3",
+      "en": "The storm comes swiftly.",
+      "tr": "Fırtına çabuk gelir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesChargeFaster4",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes Charge Faster 4",
+      "en": "Lightning gives little warning.",
+      "tr": "Yıldırım pek haber vermez."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesChargeFaster5",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes Charge Faster 5",
+      "en": "Lightning gives little warning.",
+      "tr": "Yıldırım pek haber vermez."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesChargeFaster6",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes Charge Faster 6",
+      "en": "Lightning gives little warning.",
+      "tr": "Yıldırım pek haber vermez."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesMoreRandom",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes More Random",
+      "en": "Lightning always strikes twice.",
+      "tr": "Yıldırım hep iki kez çarpar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesMore2",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes More 2",
+      "en": "Lightning always strikes twice.",
+      "tr": "Yıldırım hep iki kez çarpar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesMore3",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes More 3",
+      "en": "Lightning always strikes twice.",
+      "tr": "Yıldırım hep iki kez çarpar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesMore4",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes More 4",
+      "en": "Thunder and lightning abound.",
+      "tr": "Gök gürültüsü ve yıldırım her yerde."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesMore5",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes More 5",
+      "en": "Thunder and lightning abound.",
+      "tr": "Gök gürültüsü ve yıldırım her yerde."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormRunesMore6",
+      "topic": "Trialmaster Challenge Choice Made Storm Runes More 6",
+      "en": "Thunder and lightning abound.",
+      "tr": "Gök gürültüsü ve yıldırım her yerde."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlamespeakerRandom",
+      "topic": "Trialmaster Challenge Choice Made Flamespeaker Random",
+      "en": "Your foes bring summer's flame.",
+      "tr": "Hasımların yazın alevini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlamespeaker2",
+      "topic": "Trialmaster Challenge Choice Made Flamespeaker 2",
+      "en": "Your foes bring summer's flame.",
+      "tr": "Hasımların yazın alevini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlamespeaker3",
+      "topic": "Trialmaster Challenge Choice Made Flamespeaker 3",
+      "en": "Your foes bring summer's flame.",
+      "tr": "Hasımların yazın alevini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireTotemRandom",
+      "topic": "Trialmaster Challenge Choice Made Fire Totem Random",
+      "en": "The fire of summer burns within.",
+      "tr": "Yazın ateşi içinde yanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireTotem2",
+      "topic": "Trialmaster Challenge Choice Made Fire Totem 2",
+      "en": "The fire of summer burns within.",
+      "tr": "Yazın ateşi içinde yanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFireTotem3",
+      "topic": "Trialmaster Challenge Choice Made Fire Totem 3",
+      "en": "The fire of summer burns within.",
+      "tr": "Yazın ateşi içinde yanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFrostspeakerRandom",
+      "topic": "Trialmaster Challenge Choice Made Frostspeaker Random",
+      "en": "Your opponents bring winter's hate.",
+      "tr": "Rakiplerin kışın nefretini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFrostspeaker2",
+      "topic": "Trialmaster Challenge Choice Made Frostspeaker 2",
+      "en": "Your opponents bring winter's hate.",
+      "tr": "Rakiplerin kışın nefretini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFrostspeaker3",
+      "topic": "Trialmaster Challenge Choice Made Frostspeaker 3",
+      "en": "Your opponents bring winter's hate.",
+      "tr": "Rakiplerin kışın nefretini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFrostspeaker4",
+      "topic": "Trialmaster Challenge Choice Made Frostspeaker 4",
+      "en": "A battlefield chilled by winter's hate.",
+      "tr": "Kışın nefretiyle donmuş bir savaş alanı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFrostspeaker5",
+      "topic": "Trialmaster Challenge Choice Made Frostspeaker 5",
+      "en": "A battlefield chilled by winter's hate.",
+      "tr": "Kışın nefretiyle donmuş bir savaş alanı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFrostspeaker6",
+      "topic": "Trialmaster Challenge Choice Made Frostspeaker 6",
+      "en": "A battlefield chilled by winter's hate.",
+      "tr": "Kışın nefretiyle donmuş bir savaş alanı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormspeakerRandom",
+      "topic": "Trialmaster Challenge Choice Made Stormspeaker Random",
+      "en": "Your adversaries bring spring's thunder.",
+      "tr": "Düşmanların baharın gökgürültüsünü getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormspeaker2",
+      "topic": "Trialmaster Challenge Choice Made Stormspeaker 2",
+      "en": "Your adversaries bring spring's thunder.",
+      "tr": "Düşmanların baharın gökgürültüsünü getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormspeaker3",
+      "topic": "Trialmaster Challenge Choice Made Stormspeaker 3",
+      "en": "Your adversaries bring spring's thunder.",
+      "tr": "Düşmanların baharın gökgürültüsünü getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormspeaker4",
+      "topic": "Trialmaster Challenge Choice Made Stormspeaker 4",
+      "en": "Spring's thunder. Wrath itself.",
+      "tr": "Baharın gökgürültüsü. Gazabın ta kendisi."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormspeaker5",
+      "topic": "Trialmaster Challenge Choice Made Stormspeaker 5",
+      "en": "Spring's thunder. Wrath itself.",
+      "tr": "Baharın gökgürültüsü. Gazabın ta kendisi."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormspeaker6",
+      "topic": "Trialmaster Challenge Choice Made Stormspeaker 6",
+      "en": "Spring's thunder. Wrath itself.",
+      "tr": "Baharın gökgürültüsü. Gazabın ta kendisi."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVoidspeakerRandom",
+      "topic": "Trialmaster Challenge Choice Made Voidspeaker Random",
+      "en": "Your opponents bring night's madness.",
+      "tr": "Rakiplerin gecenin delilini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVoidspeaker2",
+      "topic": "Trialmaster Challenge Choice Made Voidspeaker 2",
+      "en": "Your opponents bring night's madness.",
+      "tr": "Rakiplerin gecenin delilini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeVoidspeaker3",
+      "topic": "Trialmaster Challenge Choice Made Voidspeaker 3",
+      "en": "Your opponents bring night's madness.",
+      "tr": "Rakiplerin gecenin delilini getiriyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatchesRandom",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches Random",
+      "en": "Night's madness drains away all hope.",
+      "tr": "Gecenin deliliği bütün umudu tüketiyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatches2",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches 2",
+      "en": "Night's madness drains away all hope.",
+      "tr": "Gecenin deliliği bütün umudu tüketiyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnhallowedPatches3",
+      "topic": "Trialmaster Challenge Choice Made Unhallowed Patches 3",
+      "en": "Night's madness drains away all hope.",
+      "tr": "Gecenin deliliği bütün umudu tüketiyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePhysicalTotemRandom",
+      "topic": "Trialmaster Challenge Choice Made Physical Totem Random",
+      "en": "Steel and pain.",
+      "tr": "Çelik ve acı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePhysicalTotem2",
+      "topic": "Trialmaster Challenge Choice Made Physical Totem 2",
+      "en": "Steel and pain.",
+      "tr": "Çelik ve acı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePhysicalTotem3",
+      "topic": "Trialmaster Challenge Choice Made Physical Totem 3",
+      "en": "Steel and pain.",
+      "tr": "Çelik ve acı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShardspeakerRandom",
+      "topic": "Trialmaster Challenge Choice Made Shardspeaker Random",
+      "en": "Shrapnel and shards abound.",
+      "tr": "Her yanda şarapnel ve kıymık."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShardspeaker2",
+      "topic": "Trialmaster Challenge Choice Made Shardspeaker 2",
+      "en": "Shrapnel and shards abound.",
+      "tr": "Her yanda şarapnel ve kıymık."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShardspeaker3",
+      "topic": "Trialmaster Challenge Choice Made Shardspeaker 3",
+      "en": "Shrapnel and shards abound.",
+      "tr": "Her yanda şarapnel ve kıymık."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBladesSecondTierRandom",
+      "topic": "Trialmaster Challenge Choice Made Blades Second Tier Random",
+      "en": "Relentless assault.",
+      "tr": "Amansız saldırı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBladesSecondTier2",
+      "topic": "Trialmaster Challenge Choice Made Blades Second Tier 2",
+      "en": "Relentless assault.",
+      "tr": "Amansız saldırı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBladesSecondTier3",
+      "topic": "Trialmaster Challenge Choice Made Blades Second Tier 3",
+      "en": "Relentless assault.",
+      "tr": "Amansız saldırı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBladesThirdTierRandom",
+      "topic": "Trialmaster Challenge Choice Made Blades Third Tier Random",
+      "en": "Be torn to shreds.",
+      "tr": "Paramparça ol."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBladesThirdTier2",
+      "topic": "Trialmaster Challenge Choice Made Blades Third Tier 2",
+      "en": "Be torn to shreds.",
+      "tr": "Paramparça ol."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBladesThirdTier3",
+      "topic": "Trialmaster Challenge Choice Made Blades Third Tier 3",
+      "en": "Be torn to shreds.",
+      "tr": "Paramparça ol."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSpeakerShorterDelayRandom",
+      "topic": "Trialmaster Challenge Choice Made Speaker Shorter Delay Random",
+      "en": "Step quickly lest the detonations end you.",
+      "tr": "Hızlı adım at, yoksa patlamalar seni bitirir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSpeakerShorterDelay2",
+      "topic": "Trialmaster Challenge Choice Made Speaker Shorter Delay 2",
+      "en": "Step quickly lest the detonations end you.",
+      "tr": "Hızlı adım at, yoksa patlamalar seni bitirir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSpeakerShorterDelay3",
+      "topic": "Trialmaster Challenge Choice Made Speaker Shorter Delay 3",
+      "en": "Step quickly lest the detonations end you.",
+      "tr": "Hızlı adım at, yoksa patlamalar seni bitirir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSpeakerShorterDelay4",
+      "topic": "Trialmaster Challenge Choice Made Speaker Shorter Delay 4",
+      "en": "They seek to surprise you.",
+      "tr": "Seni şaşırtmaya çalışıyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSpeakerShorterDelay5",
+      "topic": "Trialmaster Challenge Choice Made Speaker Shorter Delay 5",
+      "en": "They seek to surprise you.",
+      "tr": "Seni şaşırtmaya çalışıyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSpeakerShorterDelay6",
+      "topic": "Trialmaster Challenge Choice Made Speaker Shorter Delay 6",
+      "en": "They seek to surprise you.",
+      "tr": "Seni şaşırtmaya çalışıyorlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsRandom",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts Random",
+      "en": "Beware the bite of the chained beast.",
+      "tr": "Zincirli canavarın ısırığına dikkat."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeasts2",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts 2",
+      "en": "Beware the bite of the chained beast.",
+      "tr": "Zincirli canavarın ısırığına dikkat."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeasts3",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts 3",
+      "en": "Beware the bite of the chained beast.",
+      "tr": "Zincirli canavarın ısırığına dikkat."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSmallerArenaRandom",
+      "topic": "Trialmaster Challenge Choice Made Smaller Arena Random",
+      "en": "Stray too far and find pain.",
+      "tr": "Fazla uzaklaşırsan acı çekersin."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSmallerArena2",
+      "topic": "Trialmaster Challenge Choice Made Smaller Arena 2",
+      "en": "Stray too far and find pain.",
+      "tr": "Fazla uzaklaşırsan acı çekersin."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSmallerArena3",
+      "topic": "Trialmaster Challenge Choice Made Smaller Arena 3",
+      "en": "Stray too far and find pain.",
+      "tr": "Fazla uzaklaşırsan acı çekersin."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMoreRandom",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More Random",
+      "en": "Nature hungers at the fringes.",
+      "tr": "Doğa kıyılarda açlıktan kıvranıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore2",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 2",
+      "en": "Nature hungers at the fringes.",
+      "tr": "Doğa kıyılarda açlıktan kıvranıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore3",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 3",
+      "en": "Nature hungers at the fringes.",
+      "tr": "Doğa kıyılarda açlıktan kıvranıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore4",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 4",
+      "en": "The hungry beasts are numerous.",
+      "tr": "Aç canavarlar çok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore5",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 5",
+      "en": "The hungry beasts are numerous.",
+      "tr": "Aç canavarlar çok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore6",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 6",
+      "en": "The hungry beasts are numerous.",
+      "tr": "Aç canavarlar çok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore7",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 7",
+      "en": "A horde of hungry beasts.",
+      "tr": "Aç canavarlardan bir sürü."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore8",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 8",
+      "en": "A horde of hungry beasts.",
+      "tr": "Aç canavarlardan bir sürü."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsMore9",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts More 9",
+      "en": "A horde of hungry beasts.",
+      "tr": "Aç canavarlardan bir sürü."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsFasterRandom",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts Faster Random",
+      "en": "Hunger begets savagery.",
+      "tr": "Açlık vahşeti doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsFaster2",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts Faster 2",
+      "en": "Hunger begets savagery.",
+      "tr": "Açlık vahşeti doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsFaster3",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts Faster 3",
+      "en": "Hunger begets savagery.",
+      "tr": "Açlık vahşeti doğurur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsFaster4",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts Faster 4",
+      "en": "Quick jaws make quick work of prey.",
+      "tr": "Çevik çeneler avı çabuk bitirir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsFaster5",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts Faster 5",
+      "en": "Quick jaws make quick work of prey.",
+      "tr": "Çevik çeneler avı çabuk bitirir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChainedBeastsFaster6",
+      "topic": "Trialmaster Challenge Choice Made Chained Beasts Faster 6",
+      "en": "Quick jaws make quick work of prey.",
+      "tr": "Çevik çeneler avı çabuk bitirir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReducedRecoveryRandom",
+      "topic": "Trialmaster Challenge Choice Made Reduced Recovery Random",
+      "en": "A weight upon the soul.",
+      "tr": "Ruha binen bir yük."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReducedRecovery2",
+      "topic": "Trialmaster Challenge Choice Made Reduced Recovery 2",
+      "en": "A weight upon the soul.",
+      "tr": "Ruha binen bir yük."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReducedRecovery3",
+      "topic": "Trialmaster Challenge Choice Made Reduced Recovery 3",
+      "en": "A weight upon the soul.",
+      "tr": "Ruha binen bir yük."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReducedRecoveryTwoRandom",
+      "topic": "Trialmaster Challenge Choice Made Reduced Recovery Two Random",
+      "en": "Heart and spirit, burdened.",
+      "tr": "Kalp ve ruh, yük altında."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReducedRecoveryTwo2",
+      "topic": "Trialmaster Challenge Choice Made Reduced Recovery Two 2",
+      "en": "Heart and spirit, burdened.",
+      "tr": "Kalp ve ruh, yük altında."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReducedRecoveryTwo3",
+      "topic": "Trialmaster Challenge Choice Made Reduced Recovery Two 3",
+      "en": "Heart and spirit, burdened.",
+      "tr": "Kalp ve ruh, yük altında."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlasksHinderRandom",
+      "topic": "Trialmaster Challenge Choice Made Flasks Hinder Random",
+      "en": "You shall suffer your own bile.",
+      "tr": "Kendi safranı kendin çekeceksin."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlasksHinder2",
+      "topic": "Trialmaster Challenge Choice Made Flasks Hinder 2",
+      "en": "You shall suffer your own bile.",
+      "tr": "Kendi safranı kendin çekeceksin."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlasksHinder3",
+      "topic": "Trialmaster Challenge Choice Made Flasks Hinder 3",
+      "en": "You shall suffer your own bile.",
+      "tr": "Kendi safranı kendin çekeceksin."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeCurseReflectRandom",
+      "topic": "Trialmaster Challenge Choice Made Curse Reflect Random",
+      "en": "Your epithets, echoed.",
+      "tr": "Lakapların yankılanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeCurseReflect2",
+      "topic": "Trialmaster Challenge Choice Made Curse Reflect 2",
+      "en": "Your epithets, echoed.",
+      "tr": "Lakapların yankılanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeCurseReflect3",
+      "topic": "Trialmaster Challenge Choice Made Curse Reflect 3",
+      "en": "Your epithets, echoed.",
+      "tr": "Lakapların yankılanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeManaCostAsDamageRandom",
+      "topic": "Trialmaster Challenge Choice Made Mana Cost As Damage Random",
+      "en": "Your thoughts crackle with pain.",
+      "tr": "Düşüncelerin acıyla çatırdıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeManaCostAsDamage2",
+      "topic": "Trialmaster Challenge Choice Made Mana Cost As Damage 2",
+      "en": "Your thoughts crackle with pain.",
+      "tr": "Düşüncelerin acıyla çatırdıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeManaCostAsDamage3",
+      "topic": "Trialmaster Challenge Choice Made Mana Cost As Damage 3",
+      "en": "Your thoughts crackle with pain.",
+      "tr": "Düşüncelerin acıyla çatırdıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeManaCostAsDamage4",
+      "topic": "Trialmaster Challenge Choice Made Mana Cost As Damage 4",
+      "en": "Lightning lurks within you.",
+      "tr": "İçinde yıldırım pusuda."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeManaCostAsDamage5",
+      "topic": "Trialmaster Challenge Choice Made Mana Cost As Damage 5",
+      "en": "Lightning lurks within you.",
+      "tr": "İçinde yıldırım pusuda."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeManaCostAsDamage6",
+      "topic": "Trialmaster Challenge Choice Made Mana Cost As Damage 6",
+      "en": "Lightning lurks within you.",
+      "tr": "İçinde yıldırım pusuda."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLoseChargesRandom",
+      "topic": "Trialmaster Challenge Choice Made Lose Charges Random",
+      "en": "The blood sours.",
+      "tr": "Kan ekşiyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLoseCharges2",
+      "topic": "Trialmaster Challenge Choice Made Lose Charges 2",
+      "en": "The blood sours.",
+      "tr": "Kan ekşiyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLoseCharges3",
+      "topic": "Trialmaster Challenge Choice Made Lose Charges 3",
+      "en": "The blood sours.",
+      "tr": "Kan ekşiyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlasksCancelEachOtherRandom",
+      "topic": "Trialmaster Challenge Choice Made Flasks Cancel Each Other Random",
+      "en": "Your blood betrays you.",
+      "tr": "Kanın sana ihanet ediyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlasksCancelEachOther2",
+      "topic": "Trialmaster Challenge Choice Made Flasks Cancel Each Other 2",
+      "en": "Your blood betrays you.",
+      "tr": "Kanın sana ihanet ediyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeFlasksCancelEachOther3",
+      "topic": "Trialmaster Challenge Choice Made Flasks Cancel Each Other 3",
+      "en": "Your blood betrays you.",
+      "tr": "Kanın sana ihanet ediyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLessAOELessProjSpeedRandom",
+      "topic": "Trialmaster Challenge Choice Made Less AOELess Proj Speed Random",
+      "en": "Your reach exceeds your grasp.",
+      "tr": "Uzanışın tutuşunu aşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLessAOELessProjSpeed2",
+      "topic": "Trialmaster Challenge Choice Made Less AOELess Proj Speed 2",
+      "en": "Your reach exceeds your grasp.",
+      "tr": "Uzanışın tutuşunu aşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLessAOELessProjSpeed3",
+      "topic": "Trialmaster Challenge Choice Made Less AOELess Proj Speed 3",
+      "en": "Your reach exceeds your grasp.",
+      "tr": "Uzanışın tutuşunu aşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnluckyCritRandom",
+      "topic": "Trialmaster Challenge Choice Made Unlucky Crit Random",
+      "en": "Be diminished.",
+      "tr": "Küçül."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnluckyCrit2",
+      "topic": "Trialmaster Challenge Choice Made Unlucky Crit 2",
+      "en": "Be diminished.",
+      "tr": "Küçül."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnluckyCrit3",
+      "topic": "Trialmaster Challenge Choice Made Unlucky Crit 3",
+      "en": "Be diminished.",
+      "tr": "Küçül."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReflectProjectilesRandom",
+      "topic": "Trialmaster Challenge Choice Made Reflect Projectiles Random",
+      "en": "Your own volleys turn against you.",
+      "tr": "Kendi yaylım ateşin sana dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReflectProjectiles2",
+      "topic": "Trialmaster Challenge Choice Made Reflect Projectiles 2",
+      "en": "Your own volleys turn against you.",
+      "tr": "Kendi yaylım ateşin sana dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeReflectProjectiles3",
+      "topic": "Trialmaster Challenge Choice Made Reflect Projectiles 3",
+      "en": "Your own volleys turn against you.",
+      "tr": "Kendi yaylım ateşin sana dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeYourAurasAffectEnemiesRandom",
+      "topic": "Trialmaster Challenge Choice Made Your Auras Affect Enemies Random",
+      "en": "Confront that which you release.",
+      "tr": "Salıverdiğinle yüzleş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeYourAurasAffectEnemies2",
+      "topic": "Trialmaster Challenge Choice Made Your Auras Affect Enemies 2",
+      "en": "Confront that which you release.",
+      "tr": "Salıverdiğinle yüzleş."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeYourAurasAffectEnemies3",
+      "topic": "Trialmaster Challenge Choice Made Your Auras Affect Enemies 3",
+      "en": "Confront that which you release.",
+      "tr": "Salıverdiğinle yüzleş."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOneRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round One Random",
+      "en": "The single-round challenger returns.",
+      "tr": "Tek turluk rakip geri döndü."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOne2",
+      "topic": "Trialmaster Player Took Reward Last Time Round One 2",
+      "en": "The single-round challenger returns.",
+      "tr": "Tek turluk rakip geri döndü."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOne3",
+      "topic": "Trialmaster Player Took Reward Last Time Round One 3",
+      "en": "The single-round challenger returns.",
+      "tr": "Tek turluk rakip geri döndü."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOne4",
+      "topic": "Trialmaster Player Took Reward Last Time Round One 4",
+      "en": "This should be quick...",
+      "tr": "Bu çabuk biter..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOne5",
+      "topic": "Trialmaster Player Took Reward Last Time Round One 5",
+      "en": "This should be quick...",
+      "tr": "Bu çabuk biter..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOne6",
+      "topic": "Trialmaster Player Took Reward Last Time Round One 6",
+      "en": "This should be quick...",
+      "tr": "Bu çabuk biter..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOne7",
+      "topic": "Trialmaster Player Took Reward Last Time Round One 7",
+      "en": "How ever will you match that last incredible performance?",
+      "tr": "O son muhteşem performansın üstüne nasıl çıkacaksın acaba?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundOne8",
+      "topic": "Trialmaster Player Took Reward Last Time Round One 8",
+      "en": "How ever will you match that last incredible performance?",
+      "tr": "O son muhteşem performansın üstüne nasıl çıkacaksın acaba?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwoRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two Random",
+      "en": "I sincerely hope you intend to last longer than two rounds.",
+      "tr": "İçtenlikle umarım iki turdan uzun dayanmayı düşünüyorsundur."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwo2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two 2",
+      "en": "I sincerely hope you plan to last longer than two rounds.",
+      "tr": "İçtenlikle umarım iki turdan uzun dayanmayı planlıyorsundur."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwo3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two 3",
+      "en": "Go for at least the third round this time.",
+      "tr": "Bu sefer en azından üçüncü tura çık."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwo4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two 4",
+      "en": "Go for at least the third round this time.",
+      "tr": "Bu sefer en azından üçüncü tura çık."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwo5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two 5",
+      "en": "Go for at least the third round this time.",
+      "tr": "Bu sefer en azından üçüncü tura çık."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwo6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two 6",
+      "en": "I expect a better performance.",
+      "tr": "Daha iyi bir performans bekliyorum."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwo7",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two 7",
+      "en": "I expect a better performance.",
+      "tr": "Daha iyi bir performans bekliyorum."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundTwo8",
+      "topic": "Trialmaster Player Took Reward Last Time Round Two 8",
+      "en": "I expect a better performance.",
+      "tr": "Daha iyi bir performans bekliyorum."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundThreeRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Three Random",
+      "en": "Try to do better than three rounds this time.",
+      "tr": "Bu sefer üç turdan fazlasını dene."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundThree2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Three 2",
+      "en": "Try to do better than three rounds this time.",
+      "tr": "Bu sefer üç turdan fazlasını dene."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundThree3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Three 3",
+      "en": "Try to do better than three rounds this time.",
+      "tr": "Bu sefer üç turdan fazlasını dene."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundThree4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Three 4",
+      "en": "The three-round challenger returns...",
+      "tr": "Üç turluk rakip geri döndü..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundThree5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Three 5",
+      "en": "The three-round challenger returns...",
+      "tr": "Üç turluk rakip geri döndü..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundThree6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Three 6",
+      "en": "The three-round challenger returns...",
+      "tr": "Üç turluk rakip geri döndü..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFourRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Four Random",
+      "en": "Four rounds should be an easy mark to beat.",
+      "tr": "Dört turu geçmek kolay olmalı."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFour2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Four 2",
+      "en": "Four rounds should be an easy mark to beat.",
+      "tr": "Dört turu geçmek kolay olmalı."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFour3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Four 3",
+      "en": "Four rounds should be an easy mark to beat.",
+      "tr": "Dört turu geçmek kolay olmalı."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFour4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Four 4",
+      "en": "No glory in only making it four rounds.",
+      "tr": "Yalnızca dört tura çıkmakta bir şan yok."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFour5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Four 5",
+      "en": "No glory in only making it four rounds.",
+      "tr": "Yalnızca dört tura çıkmakta bir şan yok."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFour6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Four 6",
+      "en": "No glory in only making it four rounds.",
+      "tr": "Yalnızca dört tura çıkmakta bir şan yok."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFiveRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five Random",
+      "en": "Only made it to round five last time. Back for more?",
+      "tr": "Geçen sefer beşinci tura kadar gelebildin. Yine mi?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFive2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five 2",
+      "en": "Only made it to round five last time. Back for more?",
+      "tr": "Geçen sefer beşinci tura kadar gelebildin. Yine mi?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFive3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five 3",
+      "en": "Only made it to round five last time. Back for more?",
+      "tr": "Geçen sefer beşinci tura kadar gelebildin. Yine mi?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFive4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five 4",
+      "en": "The five-round challenger returns...",
+      "tr": "Beş turluk rakip geri döndü..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFive5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five 5",
+      "en": "The five-round challenger returns...",
+      "tr": "Beş turluk rakip geri döndü..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFive6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five 6",
+      "en": "The five-round challenger returns...",
+      "tr": "Beş turluk rakip geri döndü..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFive7",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five 7",
+      "en": "Oh, it's the five-round challenger.",
+      "tr": "Ah, beş turluk rakip."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundFive8",
+      "topic": "Trialmaster Player Took Reward Last Time Round Five 8",
+      "en": "Oh, it's the five-round challenger.",
+      "tr": "Ah, beş turluk rakip."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSixRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Six Random",
+      "en": "You only made it six rounds last time. Why do you bother?",
+      "tr": "Geçen sefer yalnızca altı tura çıktın. Neden uğraşıyorsun?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSix2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Six 2",
+      "en": "You only made it six rounds last time. Why do you bother?",
+      "tr": "Geçen sefer yalnızca altı tura çıktın. Neden uğraşıyorsun?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSix3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Six 3",
+      "en": "You only made it six rounds last time. Why do you bother?",
+      "tr": "Geçen sefer yalnızca altı tura çıktın. Neden uğraşıyorsun?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSix4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Six 4",
+      "en": "Six rounds? Try to make it to the end this time.",
+      "tr": "Altı tur mu? Bu sefer sona kadar gitmeye bak."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSix5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Six 5",
+      "en": "Six rounds? Try to make it to the end this time.",
+      "tr": "Altı tur mu? Bu sefer sona kadar gitmeye bak."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSix6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Six 6",
+      "en": "Six rounds? Try to make it to the end this time.",
+      "tr": "Altı tur mu? Bu sefer sona kadar gitmeye bak."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSevenRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Seven Random",
+      "en": "I doubt you'll make it to seven rounds again.",
+      "tr": "Yedi tura yine ulaşacağını sanmıyorum."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSeven2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Seven 2",
+      "en": "I doubt you'll make it to seven rounds again.",
+      "tr": "Yedi tura yine ulaşacağını sanmıyorum."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSeven3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Seven 3",
+      "en": "I doubt you'll make it to seven rounds again.",
+      "tr": "Yedi tura yine ulaşacağını sanmıyorum."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSeven4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Seven 4",
+      "en": "Chaos would like to see you make it past round seven...",
+      "tr": "Chaos yedinci turu geçtiğini görmek istiyor..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSeven5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Seven 5",
+      "en": "Chaos would like to see you make it past round seven...",
+      "tr": "Chaos yedinci turu geçtiğini görmek istiyor..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundSeven6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Seven 6",
+      "en": "Chaos would like to see you make it past round seven...",
+      "tr": "Chaos yedinci turu geçtiğini görmek istiyor..."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundEightRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Eight Random",
+      "en": "Eight rounds was... respectable.",
+      "tr": "Sekiz tur... saygın bir sonuçtu."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundEight2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Eight 2",
+      "en": "Eight rounds was... respectable.",
+      "tr": "Sekiz tur... saygın bir sonuçtu."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundEight3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Eight 3",
+      "en": "Eight rounds was... respectable.",
+      "tr": "Sekiz tur... saygın bir sonuçtu."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundEight4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Eight 4",
+      "en": "Eight rounds! Chaos is watching with anticipation.",
+      "tr": "Sekiz tur! Chaos heyecanla izliyor."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundEight5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Eight 5",
+      "en": "Eight rounds! Chaos is watching with anticipation.",
+      "tr": "Sekiz tur! Chaos heyecanla izliyor."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundEight6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Eight 6",
+      "en": "Eight rounds! Chaos is watching with anticipation.",
+      "tr": "Sekiz tur! Chaos heyecanla izliyor."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundNineRandom",
+      "topic": "Trialmaster Player Took Reward Last Time Round Nine Random",
+      "en": "Does it sting to have gotten so close last time?",
+      "tr": "Geçen sefer bu kadar yaklaşmış olmak acıtıyor mu?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundNine2",
+      "topic": "Trialmaster Player Took Reward Last Time Round Nine 2",
+      "en": "Does it sting to have gotten so close last time?",
+      "tr": "Geçen sefer bu kadar yaklaşmış olmak acıtıyor mu?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundNine3",
+      "topic": "Trialmaster Player Took Reward Last Time Round Nine 3",
+      "en": "Does it sting to have gotten so close last time?",
+      "tr": "Geçen sefer bu kadar yaklaşmış olmak acıtıyor mu?"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundNine4",
+      "topic": "Trialmaster Player Took Reward Last Time Round Nine 4",
+      "en": "Nine rounds, yet victory was still out of reach.",
+      "tr": "Dokuz tur, ama zafer yine de elinin ulaşamayacağı yerdeydi."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundNine5",
+      "topic": "Trialmaster Player Took Reward Last Time Round Nine 5",
+      "en": "Nine rounds, yet victory was still out of reach.",
+      "tr": "Dokuz tur, ama zafer yine de elinin ulaşamayacağı yerdeydi."
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardLastTimeRoundNine6",
+      "topic": "Trialmaster Player Took Reward Last Time Round Nine 6",
+      "en": "Nine rounds, yet victory was still out of reach.",
+      "tr": "Dokuz tur, ama zafer yine de elinin ulaşamayacağı yerdeydi."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLossesRandom",
+      "topic": "Trialmaster Mood Begin Five Or More Losses Random",
+      "en": "You never win, yet you keep trying...",
+      "tr": "Hiç kazanamıyorsun, yine de denemeye devam ediyorsun..."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses2",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 2",
+      "en": "You never win, yet you keep trying...",
+      "tr": "Hiç kazanamıyorsun, yine de denemeye devam ediyorsun..."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses3",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 3",
+      "en": "You seem to be a glutton for punishment.",
+      "tr": "Acı çekmeye düşkün biri gibisin."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses4",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 4",
+      "en": "You seem to be a glutton for punishment.",
+      "tr": "Acı çekmeye düşkün biri gibisin."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses5",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 5",
+      "en": "Persistence is your only virtue.",
+      "tr": "Tek erdemin inat."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses6",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 6",
+      "en": "Persistence is your only virtue.",
+      "tr": "Tek erdemin inat."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses7",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 7",
+      "en": "You know the goal is to succeed, yes?",
+      "tr": "Amacın başarmak olduğunu biliyorsun, değil mi?"
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses8",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 8",
+      "en": "You know the goal is to succeed, yes?",
+      "tr": "Amacın başarmak olduğunu biliyorsun, değil mi?"
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses9",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 9",
+      "en": "You're still going to attempt my trials?",
+      "tr": "Hâlâ sınavlarımı denemeyi mi düşünüyorsun?"
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreLosses10",
+      "topic": "Trialmaster Mood Begin Five Or More Losses 10",
+      "en": "You're still going to attempt my trials?",
+      "tr": "Hâlâ sınavlarımı denemeyi mi düşünüyorsun?"
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLossesRandom",
+      "topic": "Trialmaster Mood Begin Two To Four Losses Random",
+      "en": "Come to lose again?",
+      "tr": "Yine kaybetmeye mi geldin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses2",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 2",
+      "en": "Come to lose again?",
+      "tr": "Yine kaybetmeye mi geldin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses3",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 3",
+      "en": "Yes, come lose a trial. Productive.",
+      "tr": "Evet, gel bir sınav daha kaybet. Verimli."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses4",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 4",
+      "en": "Yes, come lose a trial. Productive.",
+      "tr": "Evet, gel bir sınav daha kaybet. Verimli."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses5",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 5",
+      "en": "Yes, come lose a trial. Productive.",
+      "tr": "Evet, gel bir sınav daha kaybet. Verimli."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses6",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 6",
+      "en": "Multiple losses. A touch shameful.",
+      "tr": "Üst üste kayıplar. Biraz utanç verici."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses7",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 7",
+      "en": "Multiple losses. A touch shameful.",
+      "tr": "Üst üste kayıplar. Biraz utanç verici."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses8",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 8",
+      "en": "Multiple losses. A touch shameful.",
+      "tr": "Üst üste kayıplar. Biraz utanç verici."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses9",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 9",
+      "en": "Your pride demands restoration, challenger.",
+      "tr": "Gururunun onarılmaya ihtiyacı var, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses10",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 10",
+      "en": "Your pride demands restoration, challenger.",
+      "tr": "Gururunun onarılmaya ihtiyacı var, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourLosses11",
+      "topic": "Trialmaster Mood Begin Two To Four Losses 11",
+      "en": "Your pride demands restoration, challenger.",
+      "tr": "Gururunun onarılmaya ihtiyacı var, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLossRandom",
+      "topic": "Trialmaster Mood Begin One Loss Random",
+      "en": "One loss is nothing to be ashamed of.",
+      "tr": "Bir kayıp, utanılacak bir şey değildir."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss2",
+      "topic": "Trialmaster Mood Begin One Loss 2",
+      "en": "One loss is nothing to be ashamed of.",
+      "tr": "Bir kayıp, utanılacak bir şey değildir."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss3",
+      "topic": "Trialmaster Mood Begin One Loss 3",
+      "en": "Win back your pride, challenger.",
+      "tr": "Gururunu geri kazan, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss4",
+      "topic": "Trialmaster Mood Begin One Loss 4",
+      "en": "Win back your pride, challenger.",
+      "tr": "Gururunu geri kazan, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss5",
+      "topic": "Trialmaster Mood Begin One Loss 5",
+      "en": "Will this be a second loss in a row?",
+      "tr": "Bu üst üste ikinci kayıp mı olacak?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss6",
+      "topic": "Trialmaster Mood Begin One Loss 6",
+      "en": "Will this be a second loss in a row?",
+      "tr": "Bu üst üste ikinci kayıp mı olacak?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss7",
+      "topic": "Trialmaster Mood Begin One Loss 7",
+      "en": "Is your ego bruised?",
+      "tr": "Egon mu incindi?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss8",
+      "topic": "Trialmaster Mood Begin One Loss 8",
+      "en": "Is your ego bruised?",
+      "tr": "Egon mu incindi?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss9",
+      "topic": "Trialmaster Mood Begin One Loss 9",
+      "en": "Will you wash clean the marks of failure?",
+      "tr": "Başarısızlığın izlerini yıkayıp temizleyecek misin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss10",
+      "topic": "Trialmaster Mood Begin One Loss 10",
+      "en": "Will you wash clean the marks of failure?",
+      "tr": "Başarısızlığın izlerini yıkayıp temizleyecek misin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss11",
+      "topic": "Trialmaster Mood Begin One Loss 11",
+      "en": "Now is your chance to claim back victory.",
+      "tr": "Zaferi geri alma şansın şimdi."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneLoss12",
+      "topic": "Trialmaster Mood Begin One Loss 12",
+      "en": "Now is your chance to claim back victory.",
+      "tr": "Zaferi geri alma şansın şimdi."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWinRandom",
+      "topic": "Trialmaster Mood Begin One Win Random",
+      "en": "Can you be victorious twice in a row?",
+      "tr": "Üst üste iki kez galip gelebilir misin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin2",
+      "topic": "Trialmaster Mood Begin One Win 2",
+      "en": "Can you be victorious twice in a row?",
+      "tr": "Üst üste iki kez galip gelebilir misin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin3",
+      "topic": "Trialmaster Mood Begin One Win 3",
+      "en": "Prove your last victory was not mere chance.",
+      "tr": "Son zaferinin sadece şans olmadığını kanıtla."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin4",
+      "topic": "Trialmaster Mood Begin One Win 4",
+      "en": "Prove your last victory was not mere chance.",
+      "tr": "Son zaferinin sadece şans olmadığını kanıtla."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin5",
+      "topic": "Trialmaster Mood Begin One Win 5",
+      "en": "Random chance must dictate you win... occasionally.",
+      "tr": "Rastlantı ara sıra... senin kazanmanı dikte etmeli."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin6",
+      "topic": "Trialmaster Mood Begin One Win 6",
+      "en": "Random chance must dictate you win... occasionally.",
+      "tr": "Rastlantı ara sıra... senin kazanmanı dikte etmeli."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin7",
+      "topic": "Trialmaster Mood Begin One Win 7",
+      "en": "You won. Once. Do not get ahead of yourself.",
+      "tr": "Kazandın. Bir kez. Havalara girme."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin8",
+      "topic": "Trialmaster Mood Begin One Win 8",
+      "en": "You won. Once. Do not get ahead of yourself.",
+      "tr": "Kazandın. Bir kez. Havalara girme."
+    },
+    {
+      "id": "TrialmasterMoodBeginOneWin9",
+      "topic": "Trialmaster Mood Begin One Win 9",
+      "en": "You won. Once. Do not get ahead of yourself.",
+      "tr": "Kazandın. Bir kez. Havalara girme."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWinsRandom",
+      "topic": "Trialmaster Mood Begin Two To Four Wins Random",
+      "en": "Your series of victories will end here.",
+      "tr": "Zafer dizin burada sona erecek."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins2",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 2",
+      "en": "Your series of victories will end here.",
+      "tr": "Zafer dizin burada sona erecek."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins3",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 3",
+      "en": "You've been winning, but can you keep it up?",
+      "tr": "Kazanıyorsun, ama sürdürebilecek misin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins4",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 4",
+      "en": "You've been winning, but can you keep it up?",
+      "tr": "Kazanıyorsun, ama sürdürebilecek misin?"
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins5",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 5",
+      "en": "I hope you have enjoyed your brief string of victories.",
+      "tr": "Umarım kısa zafer dizinin tadını çıkarmışsındır."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins6",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 6",
+      "en": "I hope you have enjoyed your brief string of victories.",
+      "tr": "Umarım kısa zafer dizinin tadını çıkarmışsındır."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins7",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 7",
+      "en": "I hope you have enjoyed your brief string of victories.",
+      "tr": "Umarım kısa zafer dizinin tadını çıkarmışsındır."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins8",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 8",
+      "en": "Your luck will run out soon, challenger.",
+      "tr": "Şansın yakında tükenecek, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins9",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 9",
+      "en": "Your luck will run out soon, challenger.",
+      "tr": "Şansın yakında tükenecek, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins10",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 10",
+      "en": "Your luck will run out soon, challenger.",
+      "tr": "Şansın yakında tükenecek, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins11",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 11",
+      "en": "This trial may be the one that brings about your defeat.",
+      "tr": "Bu sınav yenilgini getiren sınav olabilir."
+    },
+    {
+      "id": "TrialmasterMoodBeginTwoToFourWins12",
+      "topic": "Trialmaster Mood Begin Two To Four Wins 12",
+      "en": "This trial may be the one that brings about your defeat.",
+      "tr": "Bu sınav yenilgini getiren sınav olabilir."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWinsRandom",
+      "topic": "Trialmaster Mood Begin Five Or More Wins Random",
+      "en": "Your victories will not continue.",
+      "tr": "Zaferlerin sürmeyecek."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins2",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 2",
+      "en": "Your victories will not continue.",
+      "tr": "Zaferlerin sürmeyecek."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins3",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 3",
+      "en": "This trial will see your downfall.",
+      "tr": "Bu sınav senin çöküşünü görecek."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins4",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 4",
+      "en": "This trial will see your downfall.",
+      "tr": "Bu sınav senin çöküşünü görecek."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins5",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 5",
+      "en": "This time you will finally lose.",
+      "tr": "Bu sefer sonunda kaybedeceksin."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins6",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 6",
+      "en": "This time you will finally lose.",
+      "tr": "Bu sefer sonunda kaybedeceksin."
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins7",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 7",
+      "en": "Is this some farcical joke?",
+      "tr": "Bu bir tür komik şaka mı?"
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins8",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 8",
+      "en": "Is this some farcical joke?",
+      "tr": "Bu bir tür komik şaka mı?"
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins9",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 9",
+      "en": "I am being punished, aren't I?",
+      "tr": "Cezalandırılıyorum, değil mi?"
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins10",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 10",
+      "en": "I am being punished, aren't I?",
+      "tr": "Cezalandırılıyorum, değil mi?"
+    },
+    {
+      "id": "TrialmasterMoodBeginFiveOrMoreWins11",
+      "topic": "Trialmaster Mood Begin Five Or More Wins 11",
+      "en": "I am being punished, aren't I?",
+      "tr": "Cezalandırılıyorum, değil mi?"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLossesRandom",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses Random",
+      "en": "Honestly, it's about time. Congratulations, challenger. Sincerely.",
+      "tr": "Dürüst olmak gerekirse, zamanı gelmişti. Tebrikler, Challenger. Samimiyetle."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses2",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 2",
+      "en": "Honestly, it's about time. Congratulations, challenger. Sincerely.",
+      "tr": "Dürüst olmak gerekirse, zamanı gelmişti. Tebrikler, Challenger. Samimiyetle."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses3",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 3",
+      "en": "Honestly, it's about time. Congratulations, challenger. Sincerely.",
+      "tr": "Dürüst olmak gerekirse, zamanı gelmişti. Tebrikler, Challenger. Samimiyetle."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses4",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 4",
+      "en": "You... you won? I honestly didn't expect that of you.",
+      "tr": "Sen... kazandın mı? Açıkçası bunu senden beklemiyordum."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses5",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 5",
+      "en": "You... you won? I honestly didn't expect that of you.",
+      "tr": "Sen... kazandın mı? Açıkçası bunu senden beklemiyordum."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses6",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 6",
+      "en": "You... you won? I honestly didn't expect that of you.",
+      "tr": "Sen... kazandın mı? Açıkçası bunu senden beklemiyordum."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses7",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 7",
+      "en": "Thank you for not disappointing my master yet again.",
+      "tr": "Efendimi bir kez daha hayal kırıklığına uğratmadığın için sağ ol."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses8",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 8",
+      "en": "Thank you for not disappointing my master yet again.",
+      "tr": "Efendimi bir kez daha hayal kırıklığına uğratmadığın için sağ ol."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses9",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 9",
+      "en": "Your series of losses has finally ended.",
+      "tr": "Kayıp dizin sonunda bitti."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses10",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 10",
+      "en": "Your series of losses has finally ended.",
+      "tr": "Kayıp dizin sonunda bitti."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreLosses11",
+      "topic": "Trialmaster Mood Player Won Five Or More Losses 11",
+      "en": "Your series of losses has finally ended.",
+      "tr": "Kayıp dizin sonunda bitti."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLossesRandom",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses Random",
+      "en": "I was not certain you had it in you.",
+      "tr": "İçinde bunun olduğundan emin değildim."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses2",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 2",
+      "en": "I was not certain you had it in you.",
+      "tr": "İçinde bunun olduğundan emin değildim."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses3",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 3",
+      "en": "Fair enough. Luck is luck.",
+      "tr": "Peki, haklısın. Şans şanstır."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses4",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 4",
+      "en": "Fair enough. Luck is luck.",
+      "tr": "Peki, haklısın. Şans şanstır."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses5",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 5",
+      "en": "You have restored your pride.",
+      "tr": "Gururunu geri kazandın."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses6",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 6",
+      "en": "You have restored your pride.",
+      "tr": "Gururunu geri kazandın."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses7",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 7",
+      "en": "Win some... lose most.",
+      "tr": "Bazen kazan... çoğu zaman kaybet."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses8",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 8",
+      "en": "Win some... lose most.",
+      "tr": "Bazen kazan... çoğu zaman kaybet."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses9",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 9",
+      "en": "You have stemmed the tide of losses.",
+      "tr": "Kayıp selini durdurdun."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourLosses10",
+      "topic": "Trialmaster Mood Player Won Two To Four Losses 10",
+      "en": "You have stemmed the tide of losses.",
+      "tr": "Kayıp selini durdurdun."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLossRandom",
+      "topic": "Trialmaster Mood Player Won One Loss Random",
+      "en": "You have redeemed yourself.",
+      "tr": "Kendini aklıyorsun."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLoss2",
+      "topic": "Trialmaster Mood Player Won One Loss 2",
+      "en": "You have redeemed yourself.",
+      "tr": "Kendini aklıyorsun."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLoss3",
+      "topic": "Trialmaster Mood Player Won One Loss 3",
+      "en": "Thus, the vagaries of chance.",
+      "tr": "İşte şansın cilveleri."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLoss4",
+      "topic": "Trialmaster Mood Player Won One Loss 4",
+      "en": "Thus, the vagaries of chance.",
+      "tr": "İşte şansın cilveleri."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLoss5",
+      "topic": "Trialmaster Mood Player Won One Loss 5",
+      "en": "Keeping it interesting, I see.",
+      "tr": "İşi ilginç tutuyorsun, görüyorum."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLoss6",
+      "topic": "Trialmaster Mood Player Won One Loss 6",
+      "en": "Keeping it interesting, I see.",
+      "tr": "İşi ilginç tutuyorsun, görüyorum."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLoss7",
+      "topic": "Trialmaster Mood Player Won One Loss 7",
+      "en": "A meagre turnaround.",
+      "tr": "Pek az bir dönüş."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneLoss8",
+      "topic": "Trialmaster Mood Player Won One Loss 8",
+      "en": "A meagre turnaround.",
+      "tr": "Pek az bir dönüş."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWinRandom",
+      "topic": "Trialmaster Mood Player Won One Win Random",
+      "en": "That makes two in a row!",
+      "tr": "İki oldu üst üste!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWin2",
+      "topic": "Trialmaster Mood Player Won One Win 2",
+      "en": "That makes two in a row!",
+      "tr": "İki oldu üst üste!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWin3",
+      "topic": "Trialmaster Mood Player Won One Win 3",
+      "en": "A second victory!",
+      "tr": "İkinci bir zafer!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWin4",
+      "topic": "Trialmaster Mood Player Won One Win 4",
+      "en": "A second victory!",
+      "tr": "İkinci bir zafer!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWin5",
+      "topic": "Trialmaster Mood Player Won One Win 5",
+      "en": "I can practically see your ego swelling.",
+      "tr": "Egonun şiştiğini neredeyse görebiliyorum."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWin6",
+      "topic": "Trialmaster Mood Player Won One Win 6",
+      "en": "I can practically see your ego swelling.",
+      "tr": "Egonun şiştiğini neredeyse görebiliyorum."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWin7",
+      "topic": "Trialmaster Mood Player Won One Win 7",
+      "en": "Don't get too eager.",
+      "tr": "Fazla hevesli olma."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonOneWin8",
+      "topic": "Trialmaster Mood Player Won One Win 8",
+      "en": "Don't get too eager.",
+      "tr": "Fazla hevesli olma."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWinsRandom",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins Random",
+      "en": "Impressive, challenger.",
+      "tr": "Etkileyici, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins2",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 2",
+      "en": "Impressive, challenger.",
+      "tr": "Etkileyici, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins3",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 3",
+      "en": "Your series of victories continues.",
+      "tr": "Zafer dizin sürüyor."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins4",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 4",
+      "en": "Your series of victories continues.",
+      "tr": "Zafer dizin sürüyor."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins5",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 5",
+      "en": "Luck can only carry you so far...",
+      "tr": "Şans seni ancak bir yere kadar taşır..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins6",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 6",
+      "en": "Luck can only carry you so far...",
+      "tr": "Şans seni ancak bir yere kadar taşır..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins7",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 7",
+      "en": "For now, the victor remains the victor!",
+      "tr": "Şimdilik galip, galip olarak kalıyor!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins8",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 8",
+      "en": "For now, the victor remains the victor!",
+      "tr": "Şimdilik galip, galip olarak kalıyor!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins9",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 9",
+      "en": "Not bad... for a mortal.",
+      "tr": "Fena değil... bir fani için."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins10",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 10",
+      "en": "Not bad... for a mortal.",
+      "tr": "Fena değil... bir fani için."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins11",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 11",
+      "en": "This will not continue. I am unconcerned.",
+      "tr": "Bu böyle sürmeyecek. Umurumda değil."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonTwoToFourWins12",
+      "topic": "Trialmaster Mood Player Won Two To Four Wins 12",
+      "en": "This will not continue. I am unconcerned.",
+      "tr": "Bu böyle sürmeyecek. Umurumda değil."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWinsRandom",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins Random",
+      "en": "This is no longer amusing.",
+      "tr": "Bu artık eğlenceli değil."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins2",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 2",
+      "en": "This is no longer amusing.",
+      "tr": "Bu artık eğlenceli değil."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins3",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 3",
+      "en": "This series of victories is astonishing.",
+      "tr": "Bu zafer dizisi şaşırtıcı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins4",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 4",
+      "en": "This series of victories is astonishing.",
+      "tr": "Bu zafer dizisi şaşırtıcı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins5",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 5",
+      "en": "How do you keep winning?!",
+      "tr": "Nasıl kazanmaya devam ediyorsun?!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins6",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 6",
+      "en": "How do you keep winning?!",
+      "tr": "Nasıl kazanmaya devam ediyorsun?!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins7",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 7",
+      "en": "I suspect I am being made a fool of!",
+      "tr": "Sanırım benimle dalga geçiliyor!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins8",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 8",
+      "en": "I suspect I am being made a fool of!",
+      "tr": "Sanırım benimle dalga geçiliyor!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins9",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 9",
+      "en": "I should have become a priest of Yaomac instead...",
+      "tr": "Bunun yerine Yaomac'ın rahibi olmalıydım..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins10",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 10",
+      "en": "I should have become a priest of Yaomac instead...",
+      "tr": "Bunun yerine Yaomac'ın rahibi olmalıydım..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins11",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 11",
+      "en": "I should have become a priest of Yaomac instead...",
+      "tr": "Bunun yerine Yaomac'ın rahibi olmalıydım..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins12",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 12",
+      "en": "You win... again.",
+      "tr": "Kazandın... yine."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins13",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 13",
+      "en": "You win... again.",
+      "tr": "Kazandın... yine."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins14",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 14",
+      "en": "You win... again.",
+      "tr": "Kazandın... yine."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins15",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 15",
+      "en": "This is insufferable...",
+      "tr": "Bu dayanılmaz..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins16",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 16",
+      "en": "This is insufferable...",
+      "tr": "Bu dayanılmaz..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins17",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 17",
+      "en": "This is insufferable...",
+      "tr": "Bu dayanılmaz..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins18",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 18",
+      "en": "Take your prize and go.",
+      "tr": "Ödülünü al da git."
+    },
+    {
+      "id": "TrialmasterMoodPlayerWonFiveOrMoreWins19",
+      "topic": "Trialmaster Mood Player Won Five Or More Wins 19",
+      "en": "Take your prize and go.",
+      "tr": "Ödülünü al da git."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLossesRandom",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses Random",
+      "en": "You are wasting my time, fool.",
+      "tr": "Zamanımı çalıyorsun, budala."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses2",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 2",
+      "en": "You are wasting my time, fool.",
+      "tr": "Zamanımı çalıyorsun, budala."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses3",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 3",
+      "en": "How... expected.",
+      "tr": "Ne... beklenen bir şey."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses4",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 4",
+      "en": "How... expected.",
+      "tr": "Ne... beklenen bir şey."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses5",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 5",
+      "en": "Yet again...",
+      "tr": "Yine mi..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses6",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 6",
+      "en": "Yet again...",
+      "tr": "Yine mi..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses7",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 7",
+      "en": "You just keep failing!",
+      "tr": "Sürekli başarısız oluyorsun!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses8",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 8",
+      "en": "You just keep failing!",
+      "tr": "Sürekli başarısız oluyorsun!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses9",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 9",
+      "en": "How embarrassing for you.",
+      "tr": "Senin için ne kadar utanç verici."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreLosses10",
+      "topic": "Trialmaster Mood Player Lost Five Or More Losses 10",
+      "en": "How embarrassing for you.",
+      "tr": "Senin için ne kadar utanç verici."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLossesRandom",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses Random",
+      "en": "Perhaps these trials are too difficult for you.",
+      "tr": "Belki bu sınavlar sana fazla zor."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLosses2",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses 2",
+      "en": "Perhaps these trials are too difficult for you.",
+      "tr": "Belki bu sınavlar sana fazla zor."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLosses3",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses 3",
+      "en": "Perhaps you should hone your skills before you attempt my trials again.",
+      "tr": "Belki sınavlarıma yeniden girmeden önce becerilerini biraz geliştirmelisin."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLosses4",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses 4",
+      "en": "Perhaps you should hone your skills before you attempt my trials again.",
+      "tr": "Belki sınavlarıma yeniden girmeden önce becerilerini biraz geliştirmelisin."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLosses5",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses 5",
+      "en": "Your record worsens...",
+      "tr": "Sicilin kötüleşiyor..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLosses6",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses 6",
+      "en": "Your record worsens...",
+      "tr": "Sicilin kötüleşiyor..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLosses7",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses 7",
+      "en": "Now you understand what not to do.",
+      "tr": "Şimdi neyin yapılmaması gerektiğini anladın."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourLosses8",
+      "topic": "Trialmaster Mood Player Lost Two To Four Losses 8",
+      "en": "Now you understand what not to do.",
+      "tr": "Şimdi neyin yapılmaması gerektiğini anladın."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLossRandom",
+      "topic": "Trialmaster Mood Player Lost One Loss Random",
+      "en": "Another failure...",
+      "tr": "Bir başarısızlık daha..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss2",
+      "topic": "Trialmaster Mood Player Lost One Loss 2",
+      "en": "Another failure...",
+      "tr": "Bir başarısızlık daha..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss3",
+      "topic": "Trialmaster Mood Player Lost One Loss 3",
+      "en": "To lose twice in a row... how unfortunate.",
+      "tr": "Üst üste iki kez kaybetmek... ne talihsizlik."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss4",
+      "topic": "Trialmaster Mood Player Lost One Loss 4",
+      "en": "To lose twice in a row... how unfortunate.",
+      "tr": "Üst üste iki kez kaybetmek... ne talihsizlik."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss5",
+      "topic": "Trialmaster Mood Player Lost One Loss 5",
+      "en": "Two losses in a row!",
+      "tr": "Üst üste iki kayıp!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss6",
+      "topic": "Trialmaster Mood Player Lost One Loss 6",
+      "en": "Two losses in a row!",
+      "tr": "Üst üste iki kayıp!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss7",
+      "topic": "Trialmaster Mood Player Lost One Loss 7",
+      "en": "Two losses in a row!",
+      "tr": "Üst üste iki kayıp!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss8",
+      "topic": "Trialmaster Mood Player Lost One Loss 8",
+      "en": "Perhaps you don't understand the rules...",
+      "tr": "Belki kuralları anlamıyorsun..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss9",
+      "topic": "Trialmaster Mood Player Lost One Loss 9",
+      "en": "Perhaps you don't understand the rules...",
+      "tr": "Belki kuralları anlamıyorsun..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneLoss10",
+      "topic": "Trialmaster Mood Player Lost One Loss 10",
+      "en": "Perhaps you don't understand the rules...",
+      "tr": "Belki kuralları anlamıyorsun..."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWinRandom",
+      "topic": "Trialmaster Mood Player Lost One Win Random",
+      "en": "A second victory in a row was not in the cards for you, it seems.",
+      "tr": "Üst üste ikinci zafer senin kaderinde yokmuş anlaşılan."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin2",
+      "topic": "Trialmaster Mood Player Lost One Win 2",
+      "en": "A second victory in a row was not in the cards for you, it seems.",
+      "tr": "Üst üste ikinci zafer senin kaderinde yokmuş anlaşılan."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin3",
+      "topic": "Trialmaster Mood Player Lost One Win 3",
+      "en": "Try your luck again soon, challenger.",
+      "tr": "Şansını yakında yine dene, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin4",
+      "topic": "Trialmaster Mood Player Lost One Win 4",
+      "en": "Try your luck again soon, challenger.",
+      "tr": "Şansını yakında yine dene, Challenger."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin5",
+      "topic": "Trialmaster Mood Player Lost One Win 5",
+      "en": "Be not ashamed at your meagre record.",
+      "tr": "Cılız siciline utanma."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin6",
+      "topic": "Trialmaster Mood Player Lost One Win 6",
+      "en": "Be not ashamed at your meagre record.",
+      "tr": "Cılız siciline utanma."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin7",
+      "topic": "Trialmaster Mood Player Lost One Win 7",
+      "en": "Be not ashamed at your meagre record.",
+      "tr": "Cılız siciline utanma."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin8",
+      "topic": "Trialmaster Mood Player Lost One Win 8",
+      "en": "It was not to be.",
+      "tr": "Olmayacaktı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostOneWin9",
+      "topic": "Trialmaster Mood Player Lost One Win 9",
+      "en": "It was not to be.",
+      "tr": "Olmayacaktı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWinsRandom",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins Random",
+      "en": "Your series of victories has come to an end.",
+      "tr": "Zafer dizin sona erdi."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins2",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 2",
+      "en": "Your series of victories has come to an end.",
+      "tr": "Zafer dizin sona erdi."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins3",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 3",
+      "en": "The victorious always fall eventually.",
+      "tr": "Galipler eninde sonunda düşer."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins4",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 4",
+      "en": "The victorious always fall eventually.",
+      "tr": "Galipler eninde sonunda düşer."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins5",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 5",
+      "en": "Your grand visions fade to dust.",
+      "tr": "Büyük hayallerin toza dönüşüyor."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins6",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 6",
+      "en": "Your grand visions fade to dust.",
+      "tr": "Büyük hayallerin toza dönüşüyor."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins7",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 7",
+      "en": "It seems we have found the limit of your skill.",
+      "tr": "Görünüşe göre becerinin sınırını bulduk."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins8",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 8",
+      "en": "It seems we have found the limit of your skill.",
+      "tr": "Görünüşe göre becerinin sınırını bulduk."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins9",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 9",
+      "en": "Chance no longer favours you.",
+      "tr": "Şans artık senden yana değil."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins10",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 10",
+      "en": "Chance no longer favours you.",
+      "tr": "Şans artık senden yana değil."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins11",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 11",
+      "en": "It was inevitable.",
+      "tr": "Kaçınılmazdı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins12",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 12",
+      "en": "It was inevitable.",
+      "tr": "Kaçınılmazdı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins13",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 13",
+      "en": "Your path to greatness has taken a hard turn toward a cliff.",
+      "tr": "Büyüklüğe giden yolun sert bir dönüşle uçuruma çıktı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostTwoToFourWins14",
+      "topic": "Trialmaster Mood Player Lost Two To Four Wins 14",
+      "en": "Your path to greatness has taken a hard turn toward a cliff.",
+      "tr": "Büyüklüğe giden yolun sert bir dönüşle uçuruma çıktı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWinsRandom",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins Random",
+      "en": "There is no shame in defeat. Well... there is some.",
+      "tr": "Yenilgide utanılacak bir şey yok. Şey... biraz var."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins2",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 2",
+      "en": "There is no shame in defeat. Well... there is some.",
+      "tr": "Yenilgide utanılacak bir şey yok. Şey... biraz var."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins3",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 3",
+      "en": "You emerge victorious no more.",
+      "tr": "Artık galip çıkmıyorsun."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins4",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 4",
+      "en": "You emerge victorious no more.",
+      "tr": "Artık galip çıkmıyorsun."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins5",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 5",
+      "en": "Your series of victories has reached its end.",
+      "tr": "Zafer dizin sonuna ulaştı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins6",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 6",
+      "en": "Your series of victories has reached its end.",
+      "tr": "Zafer dizin sonuna ulaştı."
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins7",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 7",
+      "en": "Hahahahaha! Your luck is over, fool!",
+      "tr": "Hahahahaha! Şansın bitti, budala!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins8",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 8",
+      "en": "Hahahahaha! Your luck is over, fool!",
+      "tr": "Hahahahaha! Şansın bitti, budala!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins9",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 9",
+      "en": "My master, it is done! Torture me no longer!",
+      "tr": "Efendim, bitti! Artık bana işkence etme!"
+    },
+    {
+      "id": "TrialmasterMoodPlayerLostFiveOrMoreWins10",
+      "topic": "Trialmaster Mood Player Lost Five Or More Wins 10",
+      "en": "My master, it is done! Torture me no longer!",
+      "tr": "Efendim, bitti! Artık bana işkence etme!"
+    },
+    {
+      "id": "TrialmasterDefeatedRandom",
+      "topic": "Trialmaster Defeated Random",
+      "en": "My service... is finally over...",
+      "tr": "Hizmetim... sonunda bitti..."
+    },
+    {
+      "id": "TrialmasterReturnsAfterDefeatRandom",
+      "topic": "Trialmaster Returns After Defeat Random",
+      "en": "...and my service continues. Chaos laughs, mortal, and fortune is yours",
+      "tr": "...ve hizmetim sürüyor. Chaos gülüyor, fani, talih de senin."
+    },
+    {
+      "id": "TrialmasterAboutHisDefeat",
+      "topic": "Trialmaster About His Defeat",
+      "en": "You are not the only one whose path diverges during moments of chance. My lord Chaos sees all. You experienced victory... as did I. From my perspective, I slew you, then Chaos bid me attend the other possibility. This one.\r\n\r\nI continue to serve...",
+      "tr": "Şans anlarında yolu ayrışan tek kişi sen değilsin. Efendim Chaos her şeyi görür. Sen zaferi yaşadın... ben de yaşadım. Benim açımdan seni öldürdüm, sonra Chaos bana öbür ihtimalle ilgilenmemi buyurdu. Bu ihtimalle.\r\n\r\nHizmet etmeye devam ediyorum..."
+    },
+    {
+      "id": "TrialmasterGossipChaos",
+      "topic": "Trialmaster Gossip Chaos",
+      "en": "My master is the essence of all that might be. He is the flip of the coin, and he is the roll of the die. Whether you win or lose, his purpose is still served. And yet—your chances can be influenced by your skill, by your intellect, and by your might. That is what fascinates Chaos. Skilled mortals can bend their chances in their own favour, for in the headwinds of the unknown, the arrow of a master falls more assuredly than the arrow of a novice. Show him your mastery, and he will smile upon you. Surprise him with utmost talent, and he may even laugh. Fortune will rain upon those who bring humour to Chaos.",
+      "tr": "Efendim, olabilecek her şeyin özüdür. Atılan paranın yazısı da turasıdır, atılan zarın yüzü de. Kazansan da kaybetsen de amacı yerine gelir. Yine de şansını becerin, aklın ve gücün etkileyebilir. Chaos'u büyüleyen de bu. Becerikli fanilar şanslarını kendi lehlerine eğebilir, çünkü bilinmeyenin karşı rüzgârında ustanın oku acemininkinden daha emin düşer. Ona ustalığını göster, sana gülümser. Eşsiz bir yetenekle şaşırt, belki kahkaha bile atar. Talih, Chaos'a neşe getirenlerin üzerine yağar."
+    },
+    {
+      "id": "TrialmasterGossipDoryani",
+      "topic": "Trialmaster Gossip Doryani",
+      "en": "I was once mortal, and I know how the mortal I once was would have felt about certain things. That man would have hated Doryani with a passion for bringing about the fall of the greatest civilisation this world has ever known. Fortunately, I am no longer troubled by such attachments. Through the grace of Chaos, I now understand that all things that can happen, do. Even now I am testing the might of another survivor who washed up on Wraeclast instead of you, and to her, you are dead. All that you accomplish is meaningless. All that Doryani ruined was equally meaningless.",
+      "tr": "Bir zamanlar ben de fani biriydim ve o fani olarak bazı şeyler hakkında ne hissedeceğimi bilirim. O adam, bu dünyanın tanıdığı en büyük medeniyetin çöküşüne yol açtığı için Doryani'den tutkuyla nefret ederdi. Neyse ki artık böyle bağlar beni üzmüyor. Chaos'un lütfuyla, olabilecek her şeyin olduğunu şimdi anlıyorum. Şu anda bile senin yerine Wraeclast'e vuran başka bir hayatta kalanın gücünü sınıyorum ve onun gözünde sen ölüsün. Yaptığın her şey anlamsız. Doryani'nin yıktığı her şey de aynı ölçüde anlamsızdı."
+    },
+    {
+      "id": "TrialmasterGossipAtziri",
+      "topic": "Trialmaster Gossip Atziri",
+      "en": "The Queen represents an odd island of stability that Chaos cannot comprehend. Almost all events come laden with possibility, but the history of her existence is a single unbroken course. There is no world, real or imagined, where Atziri did not lead our people to ruin.\r\n\r\nShe gazes into a mirror still, somewhere beyond the reach of my master, in a place of crimson madness and nightmare... my master adores the uncertainty of chance outcomes, but he abhors cosmic enigmas with no clear answer, especially when such enigmas seem to possess the power to impress determinism upon the fabric of existence.",
+      "tr": "Kraliçe, Chaos'un kavrayamadığı tuhaf bir istikrar adasıdır. Neredeyse her olay bir ihtimalle yüklüdür, ama onun varoluşunun tarihi tek ve kesintisiz bir yoldur. Atziri'nin halkımızı yıkıma sürüklemediği hiçbir dünya yoktur, ne gerçek ne hayal.\r\n\r\nO hâlâ bir aynaya bakıyor, efendimin erişemeyeceği bir yerde, kızıl delilik ve kâbus diyarında... efendim rastlantısal sonuçların belirsizliğine bayılır, ama net bir cevabı olmayan kozmik bilmeceleri sevmez, özellikle de varoluşun dokusuna kesinlik dayatma gücü olduğu belli olanları."
+    },
+    {
+      "id": "TrialmasterGossipAnathema",
+      "topic": "Trialmaster Gossip Anathema",
+      "en": "My lord Chaos has often felt there is a sinister force lurking in the unknown mists of raw Creation that seeks to oppose him. It does not show itself. No, it is a cowardly Impulse, one that subtly tangles the threads of Fate to bring together mortals in each era for the purpose of Order, a cold conflict that has raged eternal - with only one exception.",
+      "tr": "Efendim Chaos, ham Yaratılış'ın bilinmeyen sislerinde pusuda bekleyen ve ona karşı koymak isteyen uğursuz bir güç olduğunu sık sık hissetmiştir. Kendini göstermez. Hayır, korkak bir Impulse bu; Kader'in iplerini sinsice dolaştırıp her çağda fanileri Order uğruna bir araya getirir. Tek bir istisna dışında, ebediyen süren soğuk bir çatışma bu."
+    },
+    {
+      "id": "TrialmasterCombatTransformation",
+      "topic": "Trialmaster Combat Transformation",
+      "en": "Time to end this!",
+      "tr": "Bitirme zamanı!"
+    },
+    {
+      "id": "TrialmasterPlayerTookRewardRandom",
+      "topic": "Trialmaster Player Took Reward Random",
+      "en": "The safe choice.",
+      "tr": "Güvenli seçim."
+    },
+    {
+      "id": "TrialmasterPlayerTookReward2",
+      "topic": "Trialmaster Player Took Reward 2",
+      "en": "The expected choice.",
+      "tr": "Beklenen seçim."
+    },
+    {
+      "id": "TrialmasterPlayerTookReward3",
+      "topic": "Trialmaster Player Took Reward 3",
+      "en": "So be it, as disappointing as it is.",
+      "tr": "Öyle olsun, ne kadar hayal kırıklığı olsa da."
+    },
+    {
+      "id": "Trialmaster323ReturningIntro",
+      "topic": "Trialmaster 323Returning Intro",
+      "en": "Greetings, challenger. My master felt your yearning, your desire to be tested once again. Chaos bade me return to these strands of possibility, to this small span of days that you live over and over again, so that we may determine the capabilities of your strange existence. I truly hope you have honed your skills since last we met, for I have prepared new and deadly challenges to test your mettle. Push the limits... if you dare.",
+      "tr": "Selam, Challenger. Efendim özlemini, yeniden sınanma isteğini hissetti. Chaos, ihtimallerin bu ipliklerine, tekrar tekrar yaşadığın şu kısacık güne dönmemi buyurdu; böylece o tuhaf varoluşunun neler yapabildiğini ölçebilelim. Son görüşmemizden beri becerilerini geliştirdiğini umuyorum, çünkü cesaretini sınamak için yeni ve ölümcül sınavlar hazırladım. Sınırları zorla... cesaretin varsa."
+    },
+    {
+      "id": "Trialmaster323OrderOfTheDjinn",
+      "topic": "Trialmaster 323Order Of The Djinn",
+      "en": "I knew those of the Djinn well, when I was mortal. Despite that accursed word in their name, <i>{Order}, they did not knowingly answer to a higher Impulse. I found it curious that the vagaries of Fate kept bringing such exceptional individuals together, and for a time, I believed that <i>{I} was exceptional. My hubris was my own undoing, just as it was theirs... several times, in fact. Yet, they always reform. There is always a new gathering. Or hadn't you noticed your increasingly eclectic collection of allies in that increasingly crowded hole you call a hideout? The chaotic Impulse in a Perandus heart recently struck a great blow for us, but here you are, a mere heartbeat later, stitching the threads back together all over again...",
+      "tr": "Fani olduğum zamanlarda Djinn'dekileri iyi tanırdım. Adlarında o lanetli <i>{Order} sözü geçse de, bile bile daha yüksek bir Impulse'a hizmet etmiyorlardı. Kaderin cilvelerinin bu kadar olağanüstü insanı hep bir araya getirmesini ilginç bulurdum; bir süre <i>{ben} de olağanüstü olduğuma inandım. Kibrim kendi sonum oldu, tıpkı onlarınki gibi... hem de birkaç kez. Ama onlar hep yeniden oluşur. Hep yeni bir toplanma olur. Yoksa sığınak dediğin şu gitgide kalabalıklaşan çukurdaki giderek çeşitlenen müttefik koleksiyonunu fark etmedin mi? Bir Perandus kalbindeki kaotik Impulse yakınlarda bize büyük bir darbe indirdi, ama işte buradasın, bir kalp atışı sonra, iplikleri yeniden dikiyorsun..."
+    },
+    {
+      "id": "Trialmaster323Hinekora",
+      "topic": "Trialmaster 323Hinekora",
+      "en": "You stink of the meddling Witch of Prophecy. You <i>{must} know that she is a liar. She has no power of prophecy. Her power is only that of memories. She <i>{remembers} what happened, and <i>{only} what happened. She does not see the possibilities—what could be, or could have been, the way my lord Chaos does. Worse still, like all memories—even mine—hers fade with time. Would you entrust your Fate to a senile old woman that can hardly keep herself awake? The very fact that she tells you certain paths lead to doom means <i>{they happened}. Those paths <i>{did} lead to doom. Her prophecies are nothing more than painful memories of all the times she failed. What makes this go around the mad wheel any different? Chaos promises nothing, only the truth: today is not special. <i>{You} are not special, unless you make yourself so. In that truth, there is utmost freedom.",
+      "tr": "Kehanetin müdahaleci Cadısı'nın kokusunu taşıyorsun. Onun yalancı olduğunu <i>{bilmen} gerek. Kehanet gücü yok. Gücü yalnızca anılardan ibaret. Ne olduğunu <i>{hatırlıyor}, hem de <i>{yalnızca} ne olduğunu. Efendim Chaos gibi neler olabileceğini, neler olabilmiş olduğunu görmüyor. Daha kötüsü, bütün anılar gibi, benimkiler de dahil, onunkiler de zamanla soluyor. Kaderini, kendini zor uyanık tutan bunak bir kadına mı emanet edeceksin? Bazı yolların yıkıma çıktığını söylemesi bile <i>{bunların olduğunu} gösterir. O yollar yıkıma <i>{çıktı}. Kehanetleri, her başarısızlığının acı anılarından başka bir şey değil. Bu çılgın çarkın bu turu neden farklı olsun? Chaos hiçbir şey vaat etmez, yalnızca gerçeği söyler: bugün özel değil. <i>{Sen} özel değilsin, kendini öyle yapmadıkça. Bu gerçekte en büyük özgürlük var."
+    },
+    {
+      "id": "Trialmaster323Ixchel",
+      "topic": "Trialmaster 323Ixchel",
+      "en": "How do you know that name? You mock me with remnants of a life long since turned to dust, with freedom and hope that can never be more than scraps of memory. Do not dare to insult me again!",
+      "tr": "O adı nereden biliyorsun? Çoktan toza dönmüş bir hayatın kırıntılarıyla, bir anı kırıntısından öteye geçemeyecek özgürlük ve umutla benimle alay ediyorsun. Bir daha beni aşağılamaya cüret etme!"
+    },
+    {
+      "id": "Trialmaster323Exception",
+      "topic": "Trialmaster 323Exception",
+      "en": "It is not so simple a thing to determine whether a being serves Order or Chaos. These two Impulses suffuse all who possess a will of their own—some more than others. This perverse opposition has fueled the inner struggle of living beings since the Beginning of Time, and will continue to do so until its End. However, there is one thing upon which both inclinations agree. In the eyes of Chaos, there can be no amusement or unlikelihoods in a dead world. And, while such a realm <i>{would} be perfectly Ordered, there would be no one left to enjoy the... supposed fruits of such a domain. I am not certain that Order exists as a thinking being like Chaos does, but the forces that serve both have agreed to a narrow alliance against a rather existential crisis.\r\n\r\nWe—and I shudder to use that word, <i>{we}—already sacrificed all we had to buy this world one stay of execution. It only cost the lives of my entire people, and everything they ever built. The decaying temples and cities of the Vaal Empire are not rotting monuments to hubris. They are a legacy, a silent reminder of what was given so that the other peoples of Wraeclast might survive. What will <i>{you} sacrifice when the moment comes?",
+      "tr": "Bir varlığın Order'a mı yoksa Chaos'a mı hizmet ettiğini belirlemek öyle basit değil. Bu iki Impulse, kendi iradesi olan herkesin içine işler; kimine daha çok, kimine daha az. Bu sapkın karşıtlık Zamanın Başlangıcı'ndan beri canlıların iç mücadelesini besledi ve Sonu'na kadar da besleyecek. Yine de iki eğilimin de uzlaştığı bir nokta var. Chaos'un gözünde ölü bir dünyada ne eğlence olur ne de olasılık. Böyle bir diyar kusursuz bir Order içinde <i>{olurdu} elbette, ama o âlemin... sözde meyvesinden tadacak kimse kalmazdı. Order'ın, Chaos gibi düşünen bir varlık olarak var olduğundan emin değilim, ama ikisine hizmet eden güçler, oldukça varoluşsal bir krize karşı dar bir ittifak kurmayı kabul etti.\r\n\r\nBiz... ve bu sözcüğü, <i>{biz} sözcüğünü, kullanırken ürperiyorum... bu dünyaya bir idam erteleme süresi satın almak için elimizdeki her şeyi feda ettik. Bedeli yalnızca bütün halkımın canı ve kurdukları her şeydi. Vaal İmparatorluğu'nun çürüyen tapınakları ve şehirleri kibrin çürüyen anıtları değil. Wraeclast'in öteki halkları hayatta kalsın diye neyin verildiğini sessizce hatırlatan bir mirastır onlar. An geldiğinde <i>{sen} neyi feda edeceksin?"
+    },
+    {
+      "id": "Trialmaster323ExistentialCrisis",
+      "topic": "Trialmaster 323Existential Crisis",
+      "en": "Ah... best you don't know. You'll fight on to the bitter end, so long as you never realise the truth. Who knows? You might even win. Out of all the countless possibilities, it <i>{has} happened... once. All it took was the death of Truth itself; the creation of a world of perfect Order, with no free will, and no Chaos. Needless to say, that route to survival is... unacceptable, both to my master, and to mortals such as yourself. It will not be repeated... hopefully.",
+      "tr": "Ah... bilmesen daha iyi. Gerçeği hiç fark etmediğin sürece sonuna kadar savaşırsın. Kim bilir? Belki kazanırsın bile. Sayısız ihtimal içinde bu <i>{oldu}... bir kez. Tek gereken Hakikat'in kendisinin ölümüydü; özgür iradesi ve Chaos'u olmayan, kusursuz Order'lı bir dünyanın yaratılması. Söylemeye gerek yok, hayatta kalmanın bu yolu... hem efendim için hem de senin gibi fanilerin için kabul edilemez. Umarım tekrarlanmaz."
+    },
+    {
+      "id": "Trialmaster323TheBeginningOfTime",
+      "topic": "Trialmaster 323The Beginning Of Time",
+      "en": "Oh... I'm only a couple of thousand years old. If you want to know more about the Beginning of Time, you'll have to ask the Titans. Well, <i>{Titan}. Or that insufferably cryptic owl... if you don't mind paying such a horrible price...",
+      "tr": "Ah... ben daha birkaç bin yaşındayım. Zamanın Başlangıcı hakkında daha fazla şey bilmek istiyorsan Titan'lara sormalısın. Pardon, <i>{Titan}'a. Ya da şu dayanılmaz derecede esrarengiz baykuşa... bu kadar korkunç bir bedel ödemekten çekinmiyorsan..."
+    },
+    {
+      "id": "Trialmaster323TheEndOfTime",
+      "topic": "Trialmaster 323The End Of Time",
+      "en": "I eagerly await the End in any form, if it exists. It is my only chance of escape... until then, not even death can save me from servitude. I have escaped a thousand different ways, and every time, Chaos just brings me back from the paths in which my escape failed. I need <i>{all} paths to end, if I am ever to rest.",
+      "tr": "Sonu, var olabilecek her biçimde, hevesle bekliyorum. Kurtulmanın tek şansı bu... o zamana kadar ölüm bile beni kulluktan kurtaramaz. Binlerce farklı yolla kaçtım ve her seferinde Chaos, kaçışımın başarısız olduğu yollardan beni geri getirdi. Dinlenebilmem için <i>{bütün} yolların bitmesi gerek."
+    },
+    {
+      "id": "Trialmaster323TheViridianWildwood",
+      "topic": "Trialmaster 323The Viridian Wildwood",
+      "en": "There's something very strange afoot in Wraeclast. My lord Chaos believes that forest didn't exist until recently, but to me, it has always been here. This isn't the first time this has happened, either...",
+      "tr": "Wraeclast'te çok tuhaf bir şey dönüyor. Efendim Chaos o ormanın yakın zamana kadar var olmadığına inanıyor, ama bana göre hep burada olmuştu. Bu ilk kez olmuyor da..."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChokingMiasmaFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Choking Miasma Four Random",
+      "en": "A hateful grip will steal your breath.",
+      "tr": "Nefret dolu bir tutuş soluğunu çalacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChokingMiasmaFour2",
+      "topic": "Trialmaster Challenge Choice Made Choking Miasma Four 2",
+      "en": "A hateful grip will steal your breath.",
+      "tr": "Nefret dolu bir tutuş soluğunu çalacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChokingMiasmaFour3",
+      "topic": "Trialmaster Challenge Choice Made Choking Miasma Four 3",
+      "en": "A hateful grip will steal your breath.",
+      "tr": "Nefret dolu bir tutuş soluğunu çalacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChokingMiasmaFour4",
+      "topic": "Trialmaster Challenge Choice Made Choking Miasma Four 4",
+      "en": "Your doom is dark and roiling.",
+      "tr": "Kıyametin karanlık ve çalkantılı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChokingMiasmaFour5",
+      "topic": "Trialmaster Challenge Choice Made Choking Miasma Four 5",
+      "en": "Your doom is dark and roiling.",
+      "tr": "Kıyametin karanlık ve çalkantılı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeChokingMiasmaFour6",
+      "topic": "Trialmaster Challenge Choice Made Choking Miasma Four 6",
+      "en": "Your doom is dark and roiling.",
+      "tr": "Kıyametin karanlık ve çalkantılı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormcallerRunesFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Stormcaller Runes Four Random",
+      "en": "The tempest is nigh.",
+      "tr": "Fırtına yakın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormcallerRunesFour2",
+      "topic": "Trialmaster Challenge Choice Made Stormcaller Runes Four 2",
+      "en": "The tempest is nigh.",
+      "tr": "Fırtına yakın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormcallerRunesFour3",
+      "topic": "Trialmaster Challenge Choice Made Stormcaller Runes Four 3",
+      "en": "The tempest is nigh.",
+      "tr": "Fırtına yakın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormcallerRunesFour4",
+      "topic": "Trialmaster Challenge Choice Made Stormcaller Runes Four 4",
+      "en": "Lightning is swifter than the eye.",
+      "tr": "Yıldırım gözden hızlı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormcallerRunesFour5",
+      "topic": "Trialmaster Challenge Choice Made Stormcaller Runes Four 5",
+      "en": "Lightning is swifter than the eye.",
+      "tr": "Yıldırım gözden hızlı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormcallerRunesFour6",
+      "topic": "Trialmaster Challenge Choice Made Stormcaller Runes Four 6",
+      "en": "Lightning is swifter than the eye.",
+      "tr": "Yıldırım gözden hızlı."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStormcallerRunesFour7",
+      "topic": "Trialmaster Challenge Choice Made Stormcaller Runes Four 7",
+      "en": "Ear-shattering bolts!",
+      "tr": "Kulakları sağır eden şimşekler!"
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRagingDeadFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Raging Dead Four Random",
+      "en": "The flames bite upon your heels. ",
+      "tr": "Alevler topuklarını ısırıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRagingDeadFour2",
+      "topic": "Trialmaster Challenge Choice Made Raging Dead Four 2",
+      "en": "The flames bite upon your heels. ",
+      "tr": "Alevler topuklarını ısırıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRagingDeadFour3",
+      "topic": "Trialmaster Challenge Choice Made Raging Dead Four 3",
+      "en": "The flames bite upon your heels. ",
+      "tr": "Alevler topuklarını ısırıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRagingDeadFour4",
+      "topic": "Trialmaster Challenge Choice Made Raging Dead Four 4",
+      "en": "A sea of fire crashes upon your shores.",
+      "tr": "Bir ateş denizi kıyılarına çarpıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRagingDeadFour5",
+      "topic": "Trialmaster Challenge Choice Made Raging Dead Four 5",
+      "en": "A sea of fire crashes upon your shores.",
+      "tr": "Bir ateş denizi kıyılarına çarpıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRagingDeadFour6",
+      "topic": "Trialmaster Challenge Choice Made Raging Dead Four 6",
+      "en": "A sea of fire crashes upon your shores.",
+      "tr": "Bir ateş denizi kıyılarına çarpıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBlisteringColdFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Blistering Cold Four Random",
+      "en": "Death is swift... and cold.",
+      "tr": "Ölüm hızlı... ve soğuk."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBlisteringColdFour2",
+      "topic": "Trialmaster Challenge Choice Made Blistering Cold Four 2",
+      "en": "Death is swift... and cold.",
+      "tr": "Ölüm hızlı... ve soğuk."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBlisteringColdFour3",
+      "topic": "Trialmaster Challenge Choice Made Blistering Cold Four 3",
+      "en": "Death is swift... and cold.",
+      "tr": "Ölüm hızlı... ve soğuk."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBlisteringColdFour4",
+      "topic": "Trialmaster Challenge Choice Made Blistering Cold Four 4",
+      "en": "A sliver of the Winter of the World returns.",
+      "tr": "Dünyanın Kışı'ndan bir kıymık geri dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBlisteringColdFour5",
+      "topic": "Trialmaster Challenge Choice Made Blistering Cold Four 5",
+      "en": "A sliver of the Winter of the World returns.",
+      "tr": "Dünyanın Kışı'ndan bir kıymık geri dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBlisteringColdFour6",
+      "topic": "Trialmaster Challenge Choice Made Blistering Cold Four 6",
+      "en": "A sliver of the Winter of the World returns.",
+      "tr": "Dünyanın Kışı'ndan bir kıymık geri dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRestlessGroundFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Restless Ground Four Random",
+      "en": "Your world will fall to ruin.",
+      "tr": "Dünyan yıkıma uğrayacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRestlessGroundFour2",
+      "topic": "Trialmaster Challenge Choice Made Restless Ground Four 2",
+      "en": "Your world will fall to ruin.",
+      "tr": "Dünyan yıkıma uğrayacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRestlessGroundFour3",
+      "topic": "Trialmaster Challenge Choice Made Restless Ground Four 3",
+      "en": "Your world will fall to ruin.",
+      "tr": "Dünyan yıkıma uğrayacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRestlessGroundFour4",
+      "topic": "Trialmaster Challenge Choice Made Restless Ground Four 4",
+      "en": "Those you slay will seek their vengeance.",
+      "tr": "Öldürdüklerin intikam peşinde olacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRestlessGroundFour5",
+      "topic": "Trialmaster Challenge Choice Made Restless Ground Four 5",
+      "en": "Those you slay will seek their vengeance.",
+      "tr": "Öldürdüklerin intikam peşinde olacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRestlessGroundFour6",
+      "topic": "Trialmaster Challenge Choice Made Restless Ground Four 6",
+      "en": "Those you slay will seek their vengeance.",
+      "tr": "Öldürdüklerin intikam peşinde olacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinThreeRandom",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Three Random",
+      "en": "Mystic pain will bring ruin.",
+      "tr": "Mistik acı yıkım getirecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinThree2",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Three 2",
+      "en": "Mystic pain will bring ruin.",
+      "tr": "Mistik acı yıkım getirecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinThree3",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Three 3",
+      "en": "Mystic pain will bring ruin.",
+      "tr": "Mistik acı yıkım getirecek."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinThree4",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Three 4",
+      "en": "Ruin reaches for you from afar.",
+      "tr": "Ruin uzaktan sana uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinThree5",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Three 5",
+      "en": "Ruin reaches for you from afar.",
+      "tr": "Ruin uzaktan sana uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinThree6",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Three 6",
+      "en": "Ruin reaches for you from afar.",
+      "tr": "Ruin uzaktan sana uzanıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Four Random",
+      "en": "Everywhere your gaze falls, there shall be only ruin.",
+      "tr": "Bakışının düştüğü her yerde yalnızca Ruin olacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinFour2",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Four 2",
+      "en": "Everywhere your gaze falls, there shall be only ruin.",
+      "tr": "Bakışının düştüğü her yerde yalnızca Ruin olacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinFour3",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Four 3",
+      "en": "Everywhere your gaze falls, there shall be only ruin.",
+      "tr": "Bakışının düştüğü her yerde yalnızca Ruin olacak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinFour4",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Four 4",
+      "en": "Ruin is all around you.",
+      "tr": "Ruin her yanını sarmış."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinFour5",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Four 5",
+      "en": "Ruin is all around you.",
+      "tr": "Ruin her yanını sarmış."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeStalkingRuinFour6",
+      "topic": "Trialmaster Challenge Choice Made Stalking Ruin Four 6",
+      "en": "Ruin is all around you.",
+      "tr": "Ruin her yanını sarmış."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRazorDanceFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Razor Dance Four Random",
+      "en": "To shreds.",
+      "tr": "Paramparça."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRazorDanceFour2",
+      "topic": "Trialmaster Challenge Choice Made Razor Dance Four 2",
+      "en": "To shreds.",
+      "tr": "Paramparça."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRazorDanceFour3",
+      "topic": "Trialmaster Challenge Choice Made Razor Dance Four 3",
+      "en": "To shreds.",
+      "tr": "Paramparça."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRazorDanceFour4",
+      "topic": "Trialmaster Challenge Choice Made Razor Dance Four 4",
+      "en": "The blood-soaked ground turns against you.",
+      "tr": "Kana bulanmış toprak sana karşı dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRazorDanceFour5",
+      "topic": "Trialmaster Challenge Choice Made Razor Dance Four 5",
+      "en": "The blood-soaked ground turns against you.",
+      "tr": "Kana bulanmış toprak sana karşı dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRazorDanceFour6",
+      "topic": "Trialmaster Challenge Choice Made Razor Dance Four 6",
+      "en": "The blood-soaked ground turns against you.",
+      "tr": "Kana bulanmış toprak sana karşı dönüyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinFourRandom",
+      "topic": "Trialmaster Challenge Choice Made Ruin Four Random",
+      "en": "A single touch may spell your ruin.",
+      "tr": "Tek bir dokunuş yıkımın olabilir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinFour2",
+      "topic": "Trialmaster Challenge Choice Made Ruin Four 2",
+      "en": "A single touch may spell your ruin.",
+      "tr": "Tek bir dokunuş yıkımın olabilir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinFour3",
+      "topic": "Trialmaster Challenge Choice Made Ruin Four 3",
+      "en": "A single touch may spell your ruin.",
+      "tr": "Tek bir dokunuş yıkımın olabilir."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinFour4",
+      "topic": "Trialmaster Challenge Choice Made Ruin Four 4",
+      "en": "A ruinous choice.",
+      "tr": "Yıkıcı bir seçim."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinFour5",
+      "topic": "Trialmaster Challenge Choice Made Ruin Four 5",
+      "en": "A ruinous choice.",
+      "tr": "Yıkıcı bir seçim."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeRuinFour6",
+      "topic": "Trialmaster Challenge Choice Made Ruin Four 6",
+      "en": "A ruinous choice.",
+      "tr": "Yıkıcı bir seçim."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarOneRandom",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar One Random",
+      "en": "Corruption starts in the blood.",
+      "tr": "Yozlaşma kanda başlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarOne2",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar One 2",
+      "en": "Corruption starts in the blood.",
+      "tr": "Yozlaşma kanda başlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarOne3",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar One 3",
+      "en": "Corruption starts in the blood.",
+      "tr": "Yozlaşma kanda başlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarOne4",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar One 4",
+      "en": "Dance neither near nor far.",
+      "tr": "Ne yakın dans et, ne uzak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarOne5",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar One 5",
+      "en": "Dance neither near nor far.",
+      "tr": "Ne yakın dans et, ne uzak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarOne6",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar One 6",
+      "en": "Dance neither near nor far.",
+      "tr": "Ne yakın dans et, ne uzak."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarTwoRandom",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar Two Random",
+      "en": "A festering ring encroaches upon you.",
+      "tr": "Çürüyen bir halka sana yaklaşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarTwo2",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar Two 2",
+      "en": "A festering ring encroaches upon you.",
+      "tr": "Çürüyen bir halka sana yaklaşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarTwo3",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar Two 3",
+      "en": "A festering ring encroaches upon you.",
+      "tr": "Çürüyen bir halka sana yaklaşıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarTwo4",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar Two 4",
+      "en": "Blood is the source of life... and death.",
+      "tr": "Kan yaşamın kaynağıdır... ölümün de."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarTwo5",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar Two 5",
+      "en": "Blood is the source of life... and death.",
+      "tr": "Kan yaşamın kaynağıdır... ölümün de."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeBloodAltarTwo6",
+      "topic": "Trialmaster Challenge Choice Made Blood Altar Two 6",
+      "en": "Blood is the source of life... and death.",
+      "tr": "Kan yaşamın kaynağıdır... ölümün de."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnstoppableMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Unstoppable Monsters Random",
+      "en": "An unstoppable tide.",
+      "tr": "Durdurulamaz bir sel."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnstoppableMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Unstoppable Monsters 2",
+      "en": "An unstoppable tide.",
+      "tr": "Durdurulamaz bir sel."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnstoppableMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Unstoppable Monsters 3",
+      "en": "An unstoppable tide.",
+      "tr": "Durdurulamaz bir sel."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnstoppableMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Unstoppable Monsters 4",
+      "en": "No rest for the wicked.",
+      "tr": "Kötülere rahat yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnstoppableMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Unstoppable Monsters 5",
+      "en": "No rest for the wicked.",
+      "tr": "Kötülere rahat yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeUnstoppableMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Unstoppable Monsters 6",
+      "en": "No rest for the wicked.",
+      "tr": "Kötülere rahat yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLethalRareMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Lethal Rare Monsters Random",
+      "en": "You must be a glutton for punishment.",
+      "tr": "Acı çekmeye düşkün olmalısın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLethalRareMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Lethal Rare Monsters 2",
+      "en": "You must be a glutton for punishment.",
+      "tr": "Acı çekmeye düşkün olmalısın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLethalRareMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Lethal Rare Monsters 3",
+      "en": "You must be a glutton for punishment.",
+      "tr": "Acı çekmeye düşkün olmalısın."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLethalRareMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Lethal Rare Monsters 4",
+      "en": "Bloodthirsty princes surround you, hungry for the throne.",
+      "tr": "Kana susamış prensler seni sarıyor, taht için açlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLethalRareMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Lethal Rare Monsters 5",
+      "en": "Bloodthirsty princes surround you, hungry for the throne.",
+      "tr": "Kana susamış prensler seni sarıyor, taht için açlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLethalRareMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Lethal Rare Monsters 6",
+      "en": "Bloodthirsty princes surround you, hungry for the throne.",
+      "tr": "Kana susamış prensler seni sarıyor, taht için açlar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeLethalRareMonsters7",
+      "topic": "Trialmaster Challenge Choice Made Lethal Rare Monsters 7",
+      "en": "Really? Nobody ever—alright. It's your funeral.",
+      "tr": "Gerçekten mi? Kimse hiç... peki. Cenazen senin."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShieldingMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Shielding Monsters Random",
+      "en": "A wall arises between you and victory.",
+      "tr": "Seninle zafer arasında bir duvar yükseliyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShieldingMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Shielding Monsters 2",
+      "en": "A wall arises between you and victory.",
+      "tr": "Seninle zafer arasında bir duvar yükseliyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShieldingMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Shielding Monsters 3",
+      "en": "A wall arises between you and victory.",
+      "tr": "Seninle zafer arasında bir duvar yükseliyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShieldingMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Shielding Monsters 4",
+      "en": "Unpredictability adds that much more spice.",
+      "tr": "Öngörülemezlik tadı bir kat daha artırır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShieldingMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Shielding Monsters 5",
+      "en": "Unpredictability adds that much more spice.",
+      "tr": "Öngörülemezlik tadı bir kat daha artırır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeShieldingMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Shielding Monsters 6",
+      "en": "Unpredictability adds that much more spice.",
+      "tr": "Öngörülemezlik tadı bir kat daha artırır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePreciseMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Precise Monsters Random",
+      "en": "An arrow falls, and I know where.",
+      "tr": "Bir ok düşüyor, nereye düştüğünü biliyorum."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePreciseMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Precise Monsters 2",
+      "en": "An arrow falls, and I know where.",
+      "tr": "Bir ok düşüyor, nereye düştüğünü biliyorum."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePreciseMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Precise Monsters 3",
+      "en": "An arrow falls, and I know where.",
+      "tr": "Bir ok düşüyor, nereye düştüğünü biliyorum."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePreciseMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Precise Monsters 4",
+      "en": "Best run.",
+      "tr": "Kaçsan iyi olur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePreciseMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Precise Monsters 5",
+      "en": "Best run.",
+      "tr": "Kaçsan iyi olur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePreciseMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Precise Monsters 6",
+      "en": "Best run.",
+      "tr": "Kaçsan iyi olur."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeOverwhelmingMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Overwhelming Monsters Random",
+      "en": "The riddle of steel has no answer.",
+      "tr": "Çeliğin bilmecesinin cevabı yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeOverwhelmingMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Overwhelming Monsters 2",
+      "en": "The riddle of steel has no answer.",
+      "tr": "Çeliğin bilmecesinin cevabı yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeOverwhelmingMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Overwhelming Monsters 3",
+      "en": "The riddle of steel has no answer.",
+      "tr": "Çeliğin bilmecesinin cevabı yok."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeOverwhelmingMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Overwhelming Monsters 4",
+      "en": "The paper warrior weaves armour out of reeds.",
+      "tr": "Kâğıttan savaşçı kamışlardan zırh örer."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeOverwhelmingMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Overwhelming Monsters 5",
+      "en": "The paper warrior weaves armour out of reeds.",
+      "tr": "Kâğıttan savaşçı kamışlardan zırh örer."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeOverwhelmingMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Overwhelming Monsters 6",
+      "en": "The paper warrior weaves armour out of reeds.",
+      "tr": "Kâğıttan savaşçı kamışlardan zırh örer."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDeadlyMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Deadly Monsters Random",
+      "en": "Cut straight to the heart of the matter.",
+      "tr": "Doğrudan meselenin kalbine in."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDeadlyMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Deadly Monsters 2",
+      "en": "Cut straight to the heart of the matter.",
+      "tr": "Doğrudan meselenin kalbine in."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDeadlyMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Deadly Monsters 3",
+      "en": "Cut straight to the heart of the matter.",
+      "tr": "Doğrudan meselenin kalbine in."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDeadlyMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Deadly Monsters 4",
+      "en": "Seriously—don't get hit.",
+      "tr": "Ciddiyim, vurulma."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDeadlyMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Deadly Monsters 5",
+      "en": "A curious choice. Chaos disdains predictability.",
+      "tr": "Tuhaf bir seçim. Chaos öngörülebilirliği hor görür."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDeadlyMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Deadly Monsters 6",
+      "en": "A curious choice. Chaos disdains predictability.",
+      "tr": "Tuhaf bir seçim. Chaos öngörülebilirliği hor görür."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDeadlyMonsters7",
+      "topic": "Trialmaster Challenge Choice Made Deadly Monsters 7",
+      "en": "A curious choice. Chaos disdains predictability.",
+      "tr": "Tuhaf bir seçim. Chaos öngörülebilirliği hor görür."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePrismaticMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Prismatic Monsters Random",
+      "en": "All the colours of death.",
+      "tr": "Ölümün bütün renkleri."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePrismaticMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Prismatic Monsters 2",
+      "en": "All the colours of death.",
+      "tr": "Ölümün bütün renkleri."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePrismaticMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Prismatic Monsters 3",
+      "en": "All the colours of death.",
+      "tr": "Ölümün bütün renkleri."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePrismaticMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Prismatic Monsters 4",
+      "en": "A prism of pain.",
+      "tr": "Bir acı prizması."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePrismaticMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Prismatic Monsters 5",
+      "en": "A prism of pain.",
+      "tr": "Bir acı prizması."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadePrismaticMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Prismatic Monsters 6",
+      "en": "A prism of pain.",
+      "tr": "Bir acı prizması."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeResistMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Resist Monsters Random",
+      "en": "The horde adapts.",
+      "tr": "Sürü uyum sağlıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeResistMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Resist Monsters 2",
+      "en": "The horde adapts.",
+      "tr": "Sürü uyum sağlıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeResistMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Resist Monsters 3",
+      "en": "The horde adapts.",
+      "tr": "Sürü uyum sağlıyor."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeResistMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Resist Monsters 4",
+      "en": "We might just be here all day.",
+      "tr": "Belki bütün gün burada kalırız."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeResistMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Resist Monsters 5",
+      "en": "We might just be here all day.",
+      "tr": "Belki bütün gün burada kalırız."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeResistMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Resist Monsters 6",
+      "en": "We might just be here all day.",
+      "tr": "Belki bütün gün burada kalırız."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDexterousMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Dexterous Monsters Random",
+      "en": "Victory requires a keen eye.",
+      "tr": "Zafer keskin bir göz ister."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDexterousMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Dexterous Monsters 2",
+      "en": "Victory requires a keen eye.",
+      "tr": "Zafer keskin bir göz ister."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDexterousMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Dexterous Monsters 3",
+      "en": "Victory requires a keen eye.",
+      "tr": "Zafer keskin bir göz ister."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDexterousMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Dexterous Monsters 4",
+      "en": "The dance of death is swift and turbid.",
+      "tr": "Ölüm dansı hızlı ve bulanıktır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDexterousMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Dexterous Monsters 5",
+      "en": "The dance of death is swift and turbid.",
+      "tr": "Ölüm dansı hızlı ve bulanıktır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeDexterousMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Dexterous Monsters 6",
+      "en": "The dance of death is swift and turbid.",
+      "tr": "Ölüm dansı hızlı ve bulanıktır."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSiphoningMonstersRandom",
+      "topic": "Trialmaster Challenge Choice Made Siphoning Monsters Random",
+      "en": "Faith and intellect burn alike.",
+      "tr": "İnanç da akıl da aynı şekilde yanar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSiphoningMonsters2",
+      "topic": "Trialmaster Challenge Choice Made Siphoning Monsters 2",
+      "en": "Faith and intellect burn alike.",
+      "tr": "İnanç da akıl da aynı şekilde yanar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSiphoningMonsters3",
+      "topic": "Trialmaster Challenge Choice Made Siphoning Monsters 3",
+      "en": "Faith and intellect burn alike.",
+      "tr": "İnanç da akıl da aynı şekilde yanar."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSiphoningMonsters4",
+      "topic": "Trialmaster Challenge Choice Made Siphoning Monsters 4",
+      "en": "The bane of mystics and scholars.",
+      "tr": "Mistiklerin ve bilginlerin belası."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSiphoningMonsters5",
+      "topic": "Trialmaster Challenge Choice Made Siphoning Monsters 5",
+      "en": "The bane of mystics and scholars.",
+      "tr": "Mistiklerin ve bilginlerin belası."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSiphoningMonsters6",
+      "topic": "Trialmaster Challenge Choice Made Siphoning Monsters 6",
+      "en": "The bane of mystics and scholars.",
+      "tr": "Mistiklerin ve bilginlerin belası."
+    },
+    {
+      "id": "TrialmasterChallengeChoiceMadeSiphoningMonsters7",
+      "topic": "Trialmaster Challenge Choice Made Siphoning Monsters 7",
+      "en": "Ah, a classic! But far fairer now than in ancient times.",
+      "tr": "Ah, bir klasik! Ama artık eski zamanlardakinden çok daha adil."
+    }
+  ]
+}
