@@ -8,6 +8,7 @@ test('classify routes audio paths to leagues', () => {
   assert.deepEqual(classify(p('Leagues/Abyss/Line1')), { league: 'abyss', speaker: 'misc' });
   assert.deepEqual(classify(p('NPC/TullinaWild/Line1')), { league: 'heist', speaker: 'TullinaWild' });
   assert.equal(classify(p('NPC/Bestel/Line1')), null);
-  assert.equal(classify(p('MTX/Hideout/Line1')), null);
+  assert.deepEqual(classify(p('MTX/Hideout/NPCs/Man/Man/Line1')), { league: 'cosmetic', speaker: 'Hideout_NPCs_Man' });
+  assert.deepEqual(classify(p('Atlas/SecretsOfTheAtlas/Eagon/Line1')), { league: 'atlas', speaker: 'Eagon' });
   assert.equal(classify(''), null);
 });

@@ -1,0 +1,84 @@
+{
+  "npc": "StrDexInt",
+  "league": "misc",
+  "dialogues": [
+    {
+      "id": "ScionUnlocked",
+      "topic": "Scion Unlocked",
+      "en": "Though we were worlds apart before, exile has brought us together. \r\n\r\nBack in Oriath, there were those that referred to me as the wonder child, but as you've likely discovered, titles mean little here. Wonder, exile, monster, hero... it's not the name that defines you. It's what you do that makes you what you are in Wraeclast. \r\n\r\nThank you. You have given me what matters most: the freedom to finish what I started.",
+      "tr": "Daha önce dünyalar kadar uzak olsak da sürgün bizi bir araya getirdi.\r\n\r\nOriath'ta bana harika çocuk diyenler vardı ama muhtemelen keşfettiğin gibi, unvanlar burada pek bir şey ifade etmez. Harika çocuk, sürgün, canavar, kahraman... seni tanımlayan ad değil. Wraeclast'ta seni sen yapan, yaptığın şeydir.\r\n\r\nTeşekkür ederim. Bana en önemli şeyi verdin: başladığımı bitirme özgürlüğünü."
+    },
+    {
+      "id": "FishNoFishingRod",
+      "topic": "Fish No Fishing Rod",
+      "en": "To become a Master Fisherman, one thing is for certain: you're going to need a rod, preferably one with good cast speed.\r\n\r\nSo if you happen to see a fishing rod on your travels, then bring it back to me. I'll be here as long as the fish are biting.",
+      "tr": "Usta Balıkçı olmak için kesin olan bir şey var: bir oltaya ihtiyacın olacak, tercihen iyi atış hızı olan bir tanesine.\r\n\r\nYolculuğunda bir olta görürsen bana getir. Balıklar oltaya vurdukça burada olacağım."
+    },
+    {
+      "id": "FishFishQuest",
+      "topic": "Fish Fish Quest",
+      "en": "Excellent. You have passed the gear check and appear to have a fishing rod. A rather nice one, too. Now you are ready to catch some of Wraeclast's finest fish.\r\n\r\nThe next step on your journey to becoming a Master Fisherman worthy of the Winding Pier is to actually catch some fish. Fishing is the simplest thing in the world. With your rod equipped, just approach a pool of water and cast away. It's really intuitive.\r\n\r\nSoon, you'll find yourself overburdened with fish of various types. Before you rush off to trade your haul for a better rod though, bring me back a few of the choicest specimens to demonstrate your skill.",
+      "tr": "Mükemmel. Ekipman kontrolünü geçtin ve bir oltan var gibi görünüyor. Hem de oldukça güzel bir tanesi. Şimdi Wraeclast'ın en seçkin balıklarından birkaçını yakalamaya hazırsın.\r\n\r\nWinding Pier'e layık bir Usta Balıkçı olma yolculuğunda bir sonraki adım gerçekten balık yakalamak. Balıkçılık dünyanın en basit şeyi. Oltan takılıyken bir su birikintisine yaklaş ve at gitsin. Gerçekten sezgisel.\r\n\r\nYakında çeşitli türlerde balıkla dolup taşacaksın. Ama avını daha iyi bir olta karşılığında takas etmeye koşmadan önce becerini göstermek için bana birkaç seçkin örnek getir."
+    },
+    {
+      "id": "FishIntro",
+      "topic": "Fish Intro",
+      "en": "Hi, I'm Krillson of Winding Pier fame. \r\n\r\nFor years, people have been asking me to teach them how to fish. Many question whether fishing is even possible in a harsh, unforgiving continent like Wraeclast.",
+      "tr": "Merhaba, ben Winding Pier'in ünlü Krillson'ı.\r\n\r\nYıllardır insanlar bana balık tutmayı öğretmemi istiyor. Pek çoğu Wraeclast gibi sert, acımasız bir kıtada balıkçılığın mümkün olup olmadığını sorguluyor."
+    },
+    {
+      "id": "FishComplete",
+      "topic": "Fish Complete",
+      "en": "You... managed to catch the fish I wanted? Congratulations! Let's keep this a secret between the two of us, shall we?\r\n\r\nIn the meantime, take this. It should be useful in the future.",
+      "tr": "İstediğim balığı... yakalamayı başardın mı? Tebrikler! Bunu aramızda bir sır tutalım, olur mu?\r\n\r\nBu arada, şunu al. Gelecekte işe yarayabilir."
+    },
+    {
+      "id": "FishChatFairgraves",
+      "topic": "Fish Chat Fairgraves",
+      "en": "It is relatively well known that Captain Sigmund Fairgraves was an explorer and sometimes a pirate.\r\n\r\nWhat's less known is that Fairgraves was a whaler of some significance. This is interesting, of course, because whales make up only one percent of all sea life. When you catch one, however, it pays for all the rest of the fish in your net.",
+      "tr": "Kaptan Sigmund Fairgraves'in kaşif, bazen de korsan olduğu epeyce bilinir.\r\n\r\nDaha az bilinen şey, Fairgraves'in önemli bir balina avcısı olduğu. Tabii bu ilginç, çünkü balinalar tüm deniz yaşamının yalnızca yüzde biri. Ama bir tane yakaladığında ağındaki bütün diğer balıkların masrafını karşılar."
+    },
+    {
+      "id": "FishChatVorici",
+      "topic": "Fish Chat Vorici",
+      "en": "The only difference between me and Vorici is what we decide to call a 'fish'.",
+      "tr": "Benimle Vorici arasındaki tek fark neye 'balık' diyeceğimiz."
+    },
+    {
+      "id": "FishChatTora",
+      "topic": "Fish Chat Tora",
+      "en": "Tora tells me that she wants to free the land from corrupted fish. I would like that. Red Herrings annoy me.",
+      "tr": "Tora bana toprakları bozulmuş balıklardan kurtarmak istediğini söylüyor. Bunu isterdim. Red Herring'ler beni sinirlendiriyor."
+    },
+    {
+      "id": "FishChatCatarina",
+      "topic": "Fish Chat Catarina",
+      "en": "Unlike Catarina, I prefer my fish to be fresh.",
+      "tr": "Catarina'nın aksine ben balığımın taze olmasını tercih ederim."
+    },
+    {
+      "id": "FishChatVagan",
+      "topic": "Fish Chat Vagan",
+      "en": "Vagan and I agree that it's very important that a fish puts up a good fight.",
+      "tr": "Vagan'la ben balığın iyi mücadele etmesinin çok önemli olduğu konusunda hemfikiriz."
+    },
+    {
+      "id": "FishChatElreon",
+      "topic": "Fish Chat Elreon",
+      "en": "Elreon tells me that God created the fish. Thank God for that.",
+      "tr": "Elreon bana balığı Tanrı'nın yarattığını söylüyor. Neyse ki."
+    },
+    {
+      "id": "FishChatHaku",
+      "topic": "Fish Chat Haku",
+      "en": "Haku claims that long ago, one of his ancestors fished up an entire island. Quite the catch, if true.",
+      "tr": "Haku, çok eskiden atalarından birinin koca bir adayı oltayla çıkardığını iddia ediyor. Doğruysa epey bir av."
+    },
+    {
+      "id": "FishChatZana",
+      "topic": "Fish Chat Zana",
+      "en": "Zana has offered to take me to every corner of Wraeclast. I declined. I would miss my fish too much.",
+      "tr": "Zana beni Wraeclast'ın her köşesine götürmeyi teklif etti. Reddettim. Balıklarımı çok özlerdim."
+    }
+  ]
+}

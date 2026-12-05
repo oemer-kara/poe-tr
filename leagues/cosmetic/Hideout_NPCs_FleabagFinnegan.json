@@ -1,0 +1,918 @@
+{
+  "npc": "Hideout_NPCs_FleabagFinnegan",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "FinneganTrader_Approach_First",
+      "topic": "Finnegan Trader_Approach_First",
+      "en": "Wares and deals aplenty! Finnegan at your service.",
+      "tr": "Bol mal, bol anlaşma! Finnegan hizmetinde."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_Random",
+      "topic": "Finnegan Trader_Approach_Subsequent_Random",
+      "en": "Need somethin' moved?",
+      "tr": "Bir şey mi taşıtmak istiyorsun?"
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_2",
+      "topic": "Finnegan Trader_Approach_Subsequent_2",
+      "en": "Need somethin' moved?",
+      "tr": "Bir şey mi taşıtmak istiyorsun?"
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_3",
+      "topic": "Finnegan Trader_Approach_Subsequent_3",
+      "en": "I got the time, if you got the coin.",
+      "tr": "Paran varsa vaktim var."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_4",
+      "topic": "Finnegan Trader_Approach_Subsequent_4",
+      "en": "I got the time, if you got the coin.",
+      "tr": "Paran varsa vaktim var."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_5",
+      "topic": "Finnegan Trader_Approach_Subsequent_5",
+      "en": "Life is coin... and cheese.",
+      "tr": "Hayat paradır... ve peynir."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_6",
+      "topic": "Finnegan Trader_Approach_Subsequent_6",
+      "en": "Life is coin... and cheese.",
+      "tr": "Hayat paradır... ve peynir."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_7",
+      "topic": "Finnegan Trader_Approach_Subsequent_7",
+      "en": "Dirty deeds, done quite cheap.",
+      "tr": "Kirli işler, oldukça ucuza."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_8",
+      "topic": "Finnegan Trader_Approach_Subsequent_8",
+      "en": "Dirty deeds, done quite cheap.",
+      "tr": "Kirli işler, oldukça ucuza."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_9",
+      "topic": "Finnegan Trader_Approach_Subsequent_9",
+      "en": "Dirty deeds, done quite cheap.",
+      "tr": "Kirli işler, oldukça ucuza."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_10",
+      "topic": "Finnegan Trader_Approach_Subsequent_10",
+      "en": "Finnegan watches. Finnegan waits.",
+      "tr": "Finnegan gözler. Finnegan bekler."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_11",
+      "topic": "Finnegan Trader_Approach_Subsequent_11",
+      "en": "Finnegan watches. Finnegan waits.",
+      "tr": "Finnegan gözler. Finnegan bekler."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_12",
+      "topic": "Finnegan Trader_Approach_Subsequent_12",
+      "en": "Finnegan, Finnegan, ladies man and gentleman.",
+      "tr": "Finnegan, Finnegan, hem kadın düşkünü hem beyefendi."
+    },
+    {
+      "id": "FinneganTrader_Approach_Subsequent_13",
+      "topic": "Finnegan Trader_Approach_Subsequent_13",
+      "en": "Finnegan, Finnegan, ladies man and gentleman.",
+      "tr": "Finnegan, Finnegan, hem kadın düşkünü hem beyefendi."
+    },
+    {
+      "id": "FinneganTrader_Listing_Random",
+      "topic": "Finnegan Trader_Listing_Random",
+      "en": "Oh yes... I'll get it sold.",
+      "tr": "Ah evet... Onu sattıracağım."
+    },
+    {
+      "id": "FinneganTrader_Listing_2",
+      "topic": "Finnegan Trader_Listing_2",
+      "en": "Oh yes... I'll get it sold.",
+      "tr": "Ah evet... Onu sattıracağım."
+    },
+    {
+      "id": "FinneganTrader_Listing_3",
+      "topic": "Finnegan Trader_Listing_3",
+      "en": "Finnegan is on the case, m'lord.",
+      "tr": "Finnegan işin başında, lordum."
+    },
+    {
+      "id": "FinneganTrader_Listing_4",
+      "topic": "Finnegan Trader_Listing_4",
+      "en": "Finnegan is on the case, m'lord.",
+      "tr": "Finnegan işin başında, lordum."
+    },
+    {
+      "id": "FinneganTrader_Listing_5",
+      "topic": "Finnegan Trader_Listing_5",
+      "en": "Finnegan is on the case, m'lord.",
+      "tr": "Finnegan işin başında, lordum."
+    },
+    {
+      "id": "FinneganTrader_Listing_6",
+      "topic": "Finnegan Trader_Listing_6",
+      "en": "Finnegan is on the case, m'lady.",
+      "tr": "Finnegan işin başında, leydim."
+    },
+    {
+      "id": "FinneganTrader_Listing_7",
+      "topic": "Finnegan Trader_Listing_7",
+      "en": "Finnegan is on the case, m'lady.",
+      "tr": "Finnegan işin başında, leydim."
+    },
+    {
+      "id": "FinneganTrader_Listing_8",
+      "topic": "Finnegan Trader_Listing_8",
+      "en": "Finnegan is on the case, m'lady.",
+      "tr": "Finnegan işin başında, leydim."
+    },
+    {
+      "id": "FinneganTrader_Listing_9",
+      "topic": "Finnegan Trader_Listing_9",
+      "en": "Let me scratch around, see what I can do...",
+      "tr": "Bir karıştırayım, ne yapabilirim bakalım..."
+    },
+    {
+      "id": "FinneganTrader_Listing_10",
+      "topic": "Finnegan Trader_Listing_10",
+      "en": "Let me scratch around, see what I can do...",
+      "tr": "Bir karıştırayım, ne yapabilirim bakalım..."
+    },
+    {
+      "id": "FinneganTrader_Listing_11",
+      "topic": "Finnegan Trader_Listing_11",
+      "en": "Let me scratch around, see what I can do...",
+      "tr": "Bir karıştırayım, ne yapabilirim bakalım..."
+    },
+    {
+      "id": "FinneganTrader_Listing_12",
+      "topic": "Finnegan Trader_Listing_12",
+      "en": "Excellent, yes. Good. Of course. Yes.",
+      "tr": "Mükemmel, evet. İyi. Tabii ki. Evet."
+    },
+    {
+      "id": "FinneganTrader_Listing_13",
+      "topic": "Finnegan Trader_Listing_13",
+      "en": "Excellent, yes. Good. Of course. Yes.",
+      "tr": "Mükemmel, evet. İyi. Tabii ki. Evet."
+    },
+    {
+      "id": "FinneganTrader_Listing_14",
+      "topic": "Finnegan Trader_Listing_14",
+      "en": "Excellent, yes. Oh, Good. Of course. Yes.",
+      "tr": "Mükemmel, evet. Ah, iyi. Tabii ki. Evet."
+    },
+    {
+      "id": "FinneganTrader_Listing_15",
+      "topic": "Finnegan Trader_Listing_15",
+      "en": "What's that?! Did you hear that!? Hmmph. Oh. Yes, fine.",
+      "tr": "Ne o?! Duydun mu?! Hmmph. Ah. Evet, peki."
+    },
+    {
+      "id": "FinneganTrader_Listing_16",
+      "topic": "Finnegan Trader_Listing_16",
+      "en": "What's that?! Did you hear that!? Hmmph. Oh. Yes, fine.",
+      "tr": "Ne o?! Duydun mu?! Hmmph. Ah. Evet, peki."
+    },
+    {
+      "id": "FinneganTrader_Listing_17",
+      "topic": "Finnegan Trader_Listing_17",
+      "en": "What's that?! Did you hear that!? Hmmph. Oh. Yes, fine.",
+      "tr": "Ne o?! Duydun mu?! Hmmph. Ah. Evet, peki."
+    },
+    {
+      "id": "FinneganTrader_Listing_18",
+      "topic": "Finnegan Trader_Listing_18",
+      "en": "What's that?! Did you hear that!? Hmmph. Oh. Yes, fine.",
+      "tr": "Ne o?! Duydun mu?! Hmmph. Ah. Evet, peki."
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_Random",
+      "topic": "Finnegan Trader_Adjust Lower_Random",
+      "en": "So it's a quick sale you want...",
+      "tr": "Demek hızlı satış istiyorsun..."
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_2",
+      "topic": "Finnegan Trader_Adjust Lower_2",
+      "en": "So it's a quick sale you want...",
+      "tr": "Demek hızlı satış istiyorsun..."
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_3",
+      "topic": "Finnegan Trader_Adjust Lower_3",
+      "en": "So it's a quick sale you want...",
+      "tr": "Demek hızlı satış istiyorsun..."
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_4",
+      "topic": "Finnegan Trader_Adjust Lower_4",
+      "en": "It's a damn steal at that price!",
+      "tr": "O fiyata bedava bu!"
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_5",
+      "topic": "Finnegan Trader_Adjust Lower_5",
+      "en": "It's a damn steal at that price!",
+      "tr": "O fiyata bedava bu!"
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_6",
+      "topic": "Finnegan Trader_Adjust Lower_6",
+      "en": "Haha! It's a damn steal at that price!",
+      "tr": "Haha! O fiyata bedava bu!"
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_7",
+      "topic": "Finnegan Trader_Adjust Lower_7",
+      "en": "What's that smell?! Oh... <i>{it's me.}",
+      "tr": "Bu ne koku?! Ah... <i>{benim.}"
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_8",
+      "topic": "Finnegan Trader_Adjust Lower_8",
+      "en": "What's that smell?! Oh... <i>{it's me.}",
+      "tr": "Bu ne koku?! Ah... <i>{benim.}"
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_9",
+      "topic": "Finnegan Trader_Adjust Lower_9",
+      "en": "What's that smell?! Oh... <i>{it's me.}",
+      "tr": "Bu ne koku?! Ah... <i>{benim.}"
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_10",
+      "topic": "Finnegan Trader_Adjust Lower_10",
+      "en": "That's a good price, trust me...",
+      "tr": "İyi fiyat, güven bana..."
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_11",
+      "topic": "Finnegan Trader_Adjust Lower_11",
+      "en": "That's a good price, trust me...",
+      "tr": "İyi fiyat, güven bana..."
+    },
+    {
+      "id": "FinneganTrader_AdjustLower_12",
+      "topic": "Finnegan Trader_Adjust Lower_12",
+      "en": "That's a good price, trust me...",
+      "tr": "İyi fiyat, güven bana..."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_Random",
+      "topic": "Finnegan Trader_Adjust Higher_Random",
+      "en": "Yes, make the bastards pay!",
+      "tr": "Evet, şu piçler ödesin!"
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_2",
+      "topic": "Finnegan Trader_Adjust Higher_2",
+      "en": "Yes, make the bastards pay!",
+      "tr": "Evet, şu piçler ödesin!"
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_3",
+      "topic": "Finnegan Trader_Adjust Higher_3",
+      "en": "Yes, make the bastards pay!",
+      "tr": "Evet, şu piçler ödesin!"
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_4",
+      "topic": "Finnegan Trader_Adjust Higher_4",
+      "en": "Oooh... it might've been too cheap.",
+      "tr": "Oooh... fazla ucuz olmuş olabilir."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_5",
+      "topic": "Finnegan Trader_Adjust Higher_5",
+      "en": "Ahh... it might've been too cheap.",
+      "tr": "Ahh... fazla ucuz olmuş olabilir."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_6",
+      "topic": "Finnegan Trader_Adjust Higher_6",
+      "en": "Ahh... it might've been too cheap.",
+      "tr": "Ahh... fazla ucuz olmuş olabilir."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_7",
+      "topic": "Finnegan Trader_Adjust Higher_7",
+      "en": "Blame it on... inflation.",
+      "tr": "Suçu... enflasyona at."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_8",
+      "topic": "Finnegan Trader_Adjust Higher_8",
+      "en": "Blame it on... inflation.",
+      "tr": "Suçu... enflasyona at."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_9",
+      "topic": "Finnegan Trader_Adjust Higher_9",
+      "en": "Blame it on... <i>{inflation.}",
+      "tr": "Suçu... <i>{enflasyona} at."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_10",
+      "topic": "Finnegan Trader_Adjust Higher_10",
+      "en": "Blame it on... inflation.",
+      "tr": "Suçu... enflasyona at."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_11",
+      "topic": "Finnegan Trader_Adjust Higher_11",
+      "en": "That much? Well... I'll try.",
+      "tr": "O kadar mı? Şey... deneyeceğim."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_12",
+      "topic": "Finnegan Trader_Adjust Higher_12",
+      "en": "That much? Well... I'll try.",
+      "tr": "O kadar mı? Şey... deneyeceğim."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_13",
+      "topic": "Finnegan Trader_Adjust Higher_13",
+      "en": "That much? Well... I'll try.",
+      "tr": "O kadar mı? Şey... deneyeceğim."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_14",
+      "topic": "Finnegan Trader_Adjust Higher_14",
+      "en": "Greed looks good on you.",
+      "tr": "Açgözlülük sana yakışıyor."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_15",
+      "topic": "Finnegan Trader_Adjust Higher_15",
+      "en": "Greed looks good on you.",
+      "tr": "Açgözlülük sana yakışıyor."
+    },
+    {
+      "id": "FinneganTrader_AdjustHigher_16",
+      "topic": "Finnegan Trader_Adjust Higher_16",
+      "en": "Greed looks good on you.",
+      "tr": "Açgözlülük sana yakışıyor."
+    },
+    {
+      "id": "FinneganTrader_Sold_Random",
+      "topic": "Finnegan Trader_Sold_Random",
+      "en": "Finnegan has good news!",
+      "tr": "Finnegan'ın iyi haberi var!"
+    },
+    {
+      "id": "FinneganTrader_Sold_2",
+      "topic": "Finnegan Trader_Sold_2",
+      "en": "Finnegan has good news!",
+      "tr": "Finnegan'ın iyi haberi var!"
+    },
+    {
+      "id": "FinneganTrader_Sold_3",
+      "topic": "Finnegan Trader_Sold_3",
+      "en": "Finnegan has good news!",
+      "tr": "Finnegan'ın iyi haberi var!"
+    },
+    {
+      "id": "FinneganTrader_Sold_4",
+      "topic": "Finnegan Trader_Sold_4",
+      "en": "I moved something for you.",
+      "tr": "Senin için bir şey sattım."
+    },
+    {
+      "id": "FinneganTrader_Sold_5",
+      "topic": "Finnegan Trader_Sold_5",
+      "en": "I moved something for you.",
+      "tr": "Senin için bir şey sattım."
+    },
+    {
+      "id": "FinneganTrader_Sold_6",
+      "topic": "Finnegan Trader_Sold_6",
+      "en": "I moved something for you.",
+      "tr": "Senin için bir şey sattım."
+    },
+    {
+      "id": "FinneganTrader_Sold_7",
+      "topic": "Finnegan Trader_Sold_7",
+      "en": "Don't ask any questions... but it's done.",
+      "tr": "Soru sorma... ama iş tamam."
+    },
+    {
+      "id": "FinneganTrader_Sold_8",
+      "topic": "Finnegan Trader_Sold_8",
+      "en": "Don't ask any questions... but it's done.",
+      "tr": "Soru sorma... ama iş tamam."
+    },
+    {
+      "id": "FinneganTrader_Sold_9",
+      "topic": "Finnegan Trader_Sold_9",
+      "en": "Don't ask any questions... but it's done.",
+      "tr": "Soru sorma... ama iş tamam."
+    },
+    {
+      "id": "FinneganTrader_Sold_10",
+      "topic": "Finnegan Trader_Sold_10",
+      "en": "I got it sold for you.",
+      "tr": "Onu senin için sattım."
+    },
+    {
+      "id": "FinneganTrader_Sold_11",
+      "topic": "Finnegan Trader_Sold_11",
+      "en": "I got it sold for you.",
+      "tr": "Onu senin için sattım."
+    },
+    {
+      "id": "FinneganTrader_Sold_12",
+      "topic": "Finnegan Trader_Sold_12",
+      "en": "I got it sold for you.",
+      "tr": "Onu senin için sattım."
+    },
+    {
+      "id": "FinneganTrader_Sold_13",
+      "topic": "Finnegan Trader_Sold_13",
+      "en": "Well, well... Finnegan's not just a pretty face.",
+      "tr": "Vay vay... Finnegan sadece yakışıklı bir yüz değil."
+    },
+    {
+      "id": "FinneganTrader_Sold_14",
+      "topic": "Finnegan Trader_Sold_14",
+      "en": "Well, well... Finnegan's not just a pretty face.",
+      "tr": "Vay vay... Finnegan sadece yakışıklı bir yüz değil."
+    },
+    {
+      "id": "FinneganTrader_Sold_15",
+      "topic": "Finnegan Trader_Sold_15",
+      "en": "Well, well... Finnegan's not just a pretty face.",
+      "tr": "Vay vay... Finnegan sadece yakışıklı bir yüz değil."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_Random",
+      "topic": "Finnegan Trader_Sold Away_Random",
+      "en": "While you were out... I did something.",
+      "tr": "Sen yokken... bir şey yaptım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_2",
+      "topic": "Finnegan Trader_Sold Away_2",
+      "en": "While you were out... I did something.",
+      "tr": "Sen yokken... bir şey yaptım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_3",
+      "topic": "Finnegan Trader_Sold Away_3",
+      "en": "While you were out... I did something.",
+      "tr": "Sen yokken... bir şey yaptım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_4",
+      "topic": "Finnegan Trader_Sold Away_4",
+      "en": "Oh there you are! I sold that hoodickey.",
+      "tr": "Ah buradasın! Şu zımbırtıyı sattım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_5",
+      "topic": "Finnegan Trader_Sold Away_5",
+      "en": "Oh there you are! I sold that hoodickey.",
+      "tr": "Ah buradasın! Şu zımbırtıyı sattım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_6",
+      "topic": "Finnegan Trader_Sold Away_6",
+      "en": "Where the heck have you been? I moved that piece for you.",
+      "tr": "Sen nerelerdeydin? Şu parçayı senin için sattım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_7",
+      "topic": "Finnegan Trader_Sold Away_7",
+      "en": "Where the heck have you been? I moved that piece for you.",
+      "tr": "Sen nerelerdeydin? Şu parçayı senin için sattım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_8",
+      "topic": "Finnegan Trader_Sold Away_8",
+      "en": "Where the heck have you been? I moved that piece for you.",
+      "tr": "Sen nerelerdeydin? Şu parçayı senin için sattım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_9",
+      "topic": "Finnegan Trader_Sold Away_9",
+      "en": "Crikey. You get around don't ya? Well, so do I... sold that thing.",
+      "tr": "Vay canına. Epey dolaşıyorsun, ha? Ben de öyleyim... şu şeyi sattım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_10",
+      "topic": "Finnegan Trader_Sold Away_10",
+      "en": "Crikey. You get around don't ya? Well, so do I... sold that thing.",
+      "tr": "Vay canına. Epey dolaşıyorsun, ha? Ben de öyleyim... şu şeyi sattım."
+    },
+    {
+      "id": "FinneganTrader_SoldAway_11",
+      "topic": "Finnegan Trader_Sold Away_11",
+      "en": "Crikey. You get around don't ya? Well, so do I... sold that thing.",
+      "tr": "Vay canına. Epey dolaşıyorsun, ha? Ben de öyleyim... şu şeyi sattım."
+    },
+    {
+      "id": "FinneganTrader_Bought_Random",
+      "topic": "Finnegan Trader_Bought_Random",
+      "en": "I've acquired what you asked for.",
+      "tr": "İstediğini aldım."
+    },
+    {
+      "id": "FinneganTrader_Bought_2",
+      "topic": "Finnegan Trader_Bought_2",
+      "en": "I've acquired what you asked for.",
+      "tr": "İstediğini aldım."
+    },
+    {
+      "id": "FinneganTrader_Bought_3",
+      "topic": "Finnegan Trader_Bought_3",
+      "en": "I've acquired what you asked for.",
+      "tr": "İstediğini aldım."
+    },
+    {
+      "id": "FinneganTrader_Bought_4",
+      "topic": "Finnegan Trader_Bought_4",
+      "en": "I've acquired what you asked for.",
+      "tr": "İstediğini aldım."
+    },
+    {
+      "id": "FinneganTrader_Bought_5",
+      "topic": "Finnegan Trader_Bought_5",
+      "en": "What you sought... is yours.",
+      "tr": "Aradığın... senin."
+    },
+    {
+      "id": "FinneganTrader_Bought_6",
+      "topic": "Finnegan Trader_Bought_6",
+      "en": "What you sought... is yours.",
+      "tr": "Aradığın... senin."
+    },
+    {
+      "id": "FinneganTrader_Bought_7",
+      "topic": "Finnegan Trader_Bought_7",
+      "en": "What you sought... is yours.",
+      "tr": "Aradığın... senin."
+    },
+    {
+      "id": "FinneganTrader_Bought_8",
+      "topic": "Finnegan Trader_Bought_8",
+      "en": "Finnegan strikes again.",
+      "tr": "Finnegan yine vurdu."
+    },
+    {
+      "id": "FinneganTrader_Bought_9",
+      "topic": "Finnegan Trader_Bought_9",
+      "en": "Finnegan strikes again.",
+      "tr": "Finnegan yine vurdu."
+    },
+    {
+      "id": "FinneganTrader_Bought_10",
+      "topic": "Finnegan Trader_Bought_10",
+      "en": "Finnegan strikes again.",
+      "tr": "Finnegan yine vurdu."
+    },
+    {
+      "id": "FinneganTrader_Bought_11",
+      "topic": "Finnegan Trader_Bought_11",
+      "en": "I'm back with the goods!",
+      "tr": "Malla döndüm!"
+    },
+    {
+      "id": "FinneganTrader_Bought_12",
+      "topic": "Finnegan Trader_Bought_12",
+      "en": "I'm back with the goods!",
+      "tr": "Malla döndüm!"
+    },
+    {
+      "id": "FinneganTrader_Bought_13",
+      "topic": "Finnegan Trader_Bought_13",
+      "en": "I'm back with the goods!",
+      "tr": "Malla döndüm!"
+    },
+    {
+      "id": "FinneganTrader_Bought_14",
+      "topic": "Finnegan Trader_Bought_14",
+      "en": "The deals done.",
+      "tr": "Anlaşma tamam."
+    },
+    {
+      "id": "FinneganTrader_Bought_15",
+      "topic": "Finnegan Trader_Bought_15",
+      "en": "The deals done.",
+      "tr": "Anlaşma tamam."
+    },
+    {
+      "id": "FinneganTrader_Bought_16",
+      "topic": "Finnegan Trader_Bought_16",
+      "en": "The deals done.",
+      "tr": "Anlaşma tamam."
+    },
+    {
+      "id": "FinneganTrader_Bought_17",
+      "topic": "Finnegan Trader_Bought_17",
+      "en": "Best we lay low for a little while... aye?",
+      "tr": "Bir süre ortalıkta görünmesek iyi olur... ha?"
+    },
+    {
+      "id": "FinneganTrader_Bought_18",
+      "topic": "Finnegan Trader_Bought_18",
+      "en": "Best we lay low for a little while...",
+      "tr": "Bir süre ortalıkta görünmesek iyi olur..."
+    },
+    {
+      "id": "FinneganTrader_Bought_19",
+      "topic": "Finnegan Trader_Bought_19",
+      "en": "Best we lay low for a little while...",
+      "tr": "Bir süre ortalıkta görünmesek iyi olur..."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_Random",
+      "topic": "Finnegan Trader_Buying From Others Trader_Random",
+      "en": "Who the blazes are you?! Oh. A buyer.",
+      "tr": "Sen de kimsin be?! Ah. Bir alıcı."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_2",
+      "topic": "Finnegan Trader_Buying From Others Trader_2",
+      "en": "Who the blazes are you?! Oh. A buyer.",
+      "tr": "Sen de kimsin be?! Ah. Bir alıcı."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_3",
+      "topic": "Finnegan Trader_Buying From Others Trader_3",
+      "en": "Who the blazes are you?! Oh! A buyer.",
+      "tr": "Sen de kimsin be?! Ah! Bir alıcı."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_4",
+      "topic": "Finnegan Trader_Buying From Others Trader_4",
+      "en": "You want this? Give us a cuddle first. No? Fine!",
+      "tr": "Bunu mu istiyorsun? Önce bize bir sarıl. Hayır mı? Peki!"
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_5",
+      "topic": "Finnegan Trader_Buying From Others Trader_5",
+      "en": "You want this? Give us a cuddle first. No? Fine.",
+      "tr": "Bunu mu istiyorsun? Önce bize bir sarıl. Hayır mı? Peki."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_6",
+      "topic": "Finnegan Trader_Buying From Others Trader_6",
+      "en": "You want this, aye? Give us a cuddle first. No? <i>{Fine.}",
+      "tr": "Bunu istiyorsun, ha? Önce bize bir sarıl. Hayır mı? <i>{Peki.}"
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_7",
+      "topic": "Finnegan Trader_Buying From Others Trader_7",
+      "en": "This what you want, eh? Haha! Well, you can't have it. Just kidding.",
+      "tr": "Bunu mu istiyorsun, ha? Haha! Eh, alamazsın. Şaka şaka."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_8",
+      "topic": "Finnegan Trader_Buying From Others Trader_8",
+      "en": "This what you want, eh? Haha! You can't have it. Just kidding.",
+      "tr": "Bunu mu istiyorsun, ha? Haha! Alamazsın. Şaka şaka."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_9",
+      "topic": "Finnegan Trader_Buying From Others Trader_9",
+      "en": "This what you want, eh? Haha! You can't have it. <i>{I'm just kidding.}",
+      "tr": "Bunu mu istiyorsun, ha? Haha! Alamazsın. <i>{Şaka yapıyorum.}"
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_10",
+      "topic": "Finnegan Trader_Buying From Others Trader_10",
+      "en": "You sure you want this? Smells off. 'Course it could be me, mind you.",
+      "tr": "Bunu istediğine emin misin? Kokusu bir tuhaf. Tabii bendendir de, dikkat et."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_11",
+      "topic": "Finnegan Trader_Buying From Others Trader_11",
+      "en": "You sure you want this? Smells off. Could be me, mind you.",
+      "tr": "Bunu istediğine emin misin? Kokusu bir tuhaf. Bendendir de, dikkat et."
+    },
+    {
+      "id": "FinneganTrader_BuyingFromOthersTrader_12",
+      "topic": "Finnegan Trader_Buying From Others Trader_12",
+      "en": "You sure you want this? Smells off. Could be me, mind you.",
+      "tr": "Bunu istediğine emin misin? Kokusu bir tuhaf. Bendendir de, dikkat et."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_Random",
+      "topic": "Finnegan Trader_Place Order_Random",
+      "en": "Yes, yes. I'll try me best.",
+      "tr": "Evet, evet. Elimden geleni yapacağım."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_2",
+      "topic": "Finnegan Trader_Place Order_2",
+      "en": "Yes, yes. I'll try me best.",
+      "tr": "Evet, evet. Elimden geleni yapacağım."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_3",
+      "topic": "Finnegan Trader_Place Order_3",
+      "en": "Yes, yes. I'll try me best.",
+      "tr": "Evet, evet. Elimden geleni yapacağım."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_4",
+      "topic": "Finnegan Trader_Place Order_4",
+      "en": "You are a hard task master, you know?",
+      "tr": "Çok zorlu bir patronsun, biliyor musun?"
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_5",
+      "topic": "Finnegan Trader_Place Order_5",
+      "en": "You are a hard task master, you know?",
+      "tr": "Çok zorlu bir patronsun, biliyor musun?"
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_6",
+      "topic": "Finnegan Trader_Place Order_6",
+      "en": "You are a hard task master, y' know?",
+      "tr": "Çok zorlu bir patronsun, biliyon mu?"
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_7",
+      "topic": "Finnegan Trader_Place Order_7",
+      "en": "Fine. I'll send the order.",
+      "tr": "Peki. Siparişi göndereceğim."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_8",
+      "topic": "Finnegan Trader_Place Order_8",
+      "en": "Fine. I'll send the order.",
+      "tr": "Peki. Siparişi göndereceğim."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_9",
+      "topic": "Finnegan Trader_Place Order_9",
+      "en": "Fine. I'll send the order.",
+      "tr": "Peki. Siparişi göndereceğim."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_10",
+      "topic": "Finnegan Trader_Place Order_10",
+      "en": "As you wish.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_11",
+      "topic": "Finnegan Trader_Place Order_11",
+      "en": "As you wish.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "FinneganTrader_PlaceOrder_12",
+      "topic": "Finnegan Trader_Place Order_12",
+      "en": "As you wish.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_Random",
+      "topic": "Finnegan Trader_Shipment Received_Random",
+      "en": "It's not cheese but... it's what you wanted.",
+      "tr": "Peynir değil ama... istediğin bu."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_2",
+      "topic": "Finnegan Trader_Shipment Received_2",
+      "en": "It's not cheese but... it's what you wanted.",
+      "tr": "Peynir değil ama... istediğin bu."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_3",
+      "topic": "Finnegan Trader_Shipment Received_3",
+      "en": "It's not cheese but... it's what you wanted.",
+      "tr": "Peynir değil ama... istediğin bu."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_4",
+      "topic": "Finnegan Trader_Shipment Received_4",
+      "en": "Your junk has arrived.",
+      "tr": "Hurdan geldi."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_5",
+      "topic": "Finnegan Trader_Shipment Received_5",
+      "en": "Your junk has arrived.",
+      "tr": "Hurdan geldi."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_6",
+      "topic": "Finnegan Trader_Shipment Received_6",
+      "en": "Your junk has arrived.",
+      "tr": "Hurdan geldi."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_7",
+      "topic": "Finnegan Trader_Shipment Received_7",
+      "en": "Whatever this is, it's ready.",
+      "tr": "Her ne ise, hazır."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_8",
+      "topic": "Finnegan Trader_Shipment Received_8",
+      "en": "Whatever this is, it's ready.",
+      "tr": "Her ne ise, hazır."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_9",
+      "topic": "Finnegan Trader_Shipment Received_9",
+      "en": "Whatever this is, it's ready.",
+      "tr": "Her ne ise, hazır."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_10",
+      "topic": "Finnegan Trader_Shipment Received_10",
+      "en": "Inbound shipment of... stuff.",
+      "tr": "Gelen sevkiyat: bir sürü... şey."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_11",
+      "topic": "Finnegan Trader_Shipment Received_11",
+      "en": "Inbound shipment of, uh... stuff.",
+      "tr": "Gelen sevkiyat: şey... bir sürü... şey."
+    },
+    {
+      "id": "FinneganTrader_ShipmentReceived_12",
+      "topic": "Finnegan Trader_Shipment Received_12",
+      "en": "Inbound shipment of... stuff.",
+      "tr": "Gelen sevkiyat: bir sürü... şey."
+    },
+    {
+      "id": "FinneganTrader_Idle_Random",
+      "topic": "Finnegan Trader_Idle_Random",
+      "en": "I've come up through the muck and mire to get to where I am! There's not a better trader around... I <i>{assure} you.",
+      "tr": "Çamurdan, bataktan çıkıp buraya geldim! Etrafta benden iyi tüccar yok... <i>{yemin} ederim."
+    },
+    {
+      "id": "FinneganTrader_Idle_2",
+      "topic": "Finnegan Trader_Idle_2",
+      "en": "The good thing about cheese is... the more it rots, the better it tastes.",
+      "tr": "Peynirin iyi yanı şu... ne kadar çürürse o kadar lezzetli olur."
+    },
+    {
+      "id": "FinneganTrader_Idle_3",
+      "topic": "Finnegan Trader_Idle_3",
+      "en": "You know... a bit of mold never killed anyone... I think.",
+      "tr": "Bilirsin... biraz küf kimseyi öldürmedi... sanırım."
+    },
+    {
+      "id": "FinneganTrader_Idle_4",
+      "topic": "Finnegan Trader_Idle_4",
+      "en": "My mother told me, Finnegan... don't talk politics nor religion... well I say, feck the lot of it.",
+      "tr": "Annem bana demişti ki Finnegan... siyasetten de dinden de konuşma... ben diyorum ki, hepsine lanet olsun."
+    },
+    {
+      "id": "FinneganTrader_Idle_5",
+      "topic": "Finnegan Trader_Idle_5",
+      "en": "You know... sometimes I catch meself staring at nothing... thinking nothing... and I wonder... am I dead? Happens all the damn time.",
+      "tr": "Bilirsin... bazen kendimi boş boş bakarken yakalıyorum... hiçbir şey düşünmeden... ve merak ediyorum... ölü müyüm? Her zaman oluyor be."
+    },
+    {
+      "id": "FinneganTrader_Idle_Itch_Random",
+      "topic": "Finnegan Trader_Idle_Itch_Random",
+      "en": "Is it itchy in here... or is it just me?",
+      "tr": "Burada kaşınıyor mu... yoksa sadece bende mi?"
+    },
+    {
+      "id": "FinneganTrader_Idle_Itch_2",
+      "topic": "Finnegan Trader_Idle_Itch_2",
+      "en": "Bah! Heinrick had it coming... as did Janna... oh and Edmund... they all had it coming! Ah, blast. Was I speaking aloud? Never mind me!",
+      "tr": "Bah! Heinrick haketmişti... Janna da... ah Edmund da... hepsi haketmişti! Ah, kahretsin. Yüksek sesle mi konuşuyordum? Beni boşver!"
+    },
+    {
+      "id": "FinneganTrader_Idle_Itch_3",
+      "topic": "Finnegan Trader_Idle_Itch_3",
+      "en": "Oh that's it, oh yes. Ahh. Ugh now, don't look so shocked. What's a flea or two amongst friends, huh?",
+      "tr": "Ah işte bu, evet. Ahh. Off, şaşırmış görünme. Dostlar arasında bir iki pire ne olacak ki, ha?"
+    },
+    {
+      "id": "FinneganTrader_Idle_Itch_4",
+      "topic": "Finnegan Trader_Idle_Itch_4",
+      "en": "Ach ouch! Word of advice... some itches aren't worth the scratch.",
+      "tr": "Ah ah! Bir tavsiye... bazı kaşıntılar kaşımaya değmez."
+    },
+    {
+      "id": "FinneganTrader_Gossip",
+      "topic": "Finnegan Trader_Gossip",
+      "en": "You want to hear me tale, aye? I'm... shocked. You seemed more a... strictly business type. \r\n\r\nSo imagine, there I was... prime of me life... full of confidence... full of food even... and best of all: full of dreams. The lass I'd me eye on for a long while, stood out in the cold of night, waiting for her carriage home. It struck old Finnegan. Offer the lady your coat. Warm her, as she's warmed your heart. \r\n\r\nI moved over to her. She looked at me. And... fear caught her lip. It quivered, but not from the cold. It struck me like a bolt in the chest. What was I to do? Did she thought me a monster? I only wanted to offer her my coat... \r\n\r\nSuddenly... I were tossed aside. And upon her... was a fearsome wolf of white, ripping and tearing at her. I rejoiced at the fool I was. It were not me she feared! It were the damn lunging beast behind me! Hahaha! The poor lass... within an instant, she were a jewel no longer. I mean, seriously. She were right bloody massacred. Unsightly even. \r\n\r\nBut now hear this... the moral of me story... \r\n\r\nOooo... hang on now... \r\n\r\n\r\n\r\nWait... What was I on about?",
+      "tr": "Hikâyemi mi dinlemek istiyorsun? Şaşırdım. Sen daha çok... katı iş adamı tipine benziyordun.\r\n\r\nHaydi hayal et, ben oradayım... hayatımın baharında... özgüvenle dolu... karnım bile dolu... ve en güzeli: hayallerle dolu. Uzun zamandır gözüme kestirdiğim kız, gecenin soğuğunda dışarıda duruyor, eve götürecek arabasını bekliyordu. Eski Finnegan'a bir şey geldi aklına. Hanımefendiye ceketini sun. Kalbini ısıttığı gibi onu da ısıt.\r\n\r\nYanına gittim. Bana baktı. Ve... korku dudağını yakaladı. Titredi, ama soğuktan değil. Göğsüme bir yıldırım gibi çarptı. Ne yapacaktım? Beni canavar mı sandı? Ben sadece ceketimi sunmak istemiştim...\r\n\r\nBir anda... kenara fırlatıldım. Ve üstünde... korkunç beyaz bir kurt, onu paralıyor, yırtıyordu. Ne aptalmışım diye sevindim. Korktuğu ben değildim! Arkamda atılan lanet canavardı! Hahaha! Zavallı kız... bir anda artık bir mücevher değildi. Yani cidden. Kanlı bir katliama dönmüştü. Görüntüsü bile çirkindi.\r\n\r\nAma şimdi dinle... hikâyemin ahlakı...\r\n\r\nOooo... dur bir dakika...\r\n\r\n\r\n\r\nDur... Ben ne anlatıyordum?"
+    },
+    {
+      "id": "FinneganTrader_Intro",
+      "topic": "Finnegan Trader_Intro",
+      "en": "That's right. Foes call me Fleabag. Friends call me Finnegan. Most call me both. \r\n\r\nI found myself out here, after a rather... long job. Tired, I was. All alone. But alone no longer it seems... Let's see what magic we can make on the open market, eh? \r\n\r\nI won't ask how you got yer coin... if you don't ask how I move your goods... hehehe.",
+      "tr": "Doğru. Düşmanlar bana Fleabag der. Dostlar Finnegan. Çoğu ikisini de.\r\n\r\nBuraya epey... uzun bir işten sonra geldim. Yorgundum. Bir başımaydım. Ama görünüşe göre artık yalnız değilim... Bakalım açık pazarda ne sihir yapabileceğiz, ha?\r\n\r\nSen paranı nasıl kazandığını sorma... ben de malını nasıl sattırdığımı sormam... hehehe."
+    }
+  ]
+}

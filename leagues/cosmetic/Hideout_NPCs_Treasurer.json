@@ -1,0 +1,648 @@
+{
+  "npc": "Hideout_NPCs_Treasurer",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "Treasurer_Approach_Random",
+      "topic": "Treasurer_Approach_Random",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "Treasurer_Approach_2",
+      "topic": "Treasurer_Approach_2",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "Treasurer_Approach_3",
+      "topic": "Treasurer_Approach_3",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "Treasurer_Approach_4",
+      "topic": "Treasurer_Approach_4",
+      "en": "Still alive? ... Hm.",
+      "tr": "Hâlâ hayatta mısın? ... Hm."
+    },
+    {
+      "id": "Treasurer_Approach_5",
+      "topic": "Treasurer_Approach_5",
+      "en": "Still alive? ... Hm.",
+      "tr": "Hâlâ hayatta mısın? ... Hm."
+    },
+    {
+      "id": "Treasurer_Approach_6",
+      "topic": "Treasurer_Approach_6",
+      "en": "Still alive? ... Hm.",
+      "tr": "Hâlâ hayatta mısın? ... Hm."
+    },
+    {
+      "id": "Treasurer_Approach_7",
+      "topic": "Treasurer_Approach_7",
+      "en": "I thought for sure you were dead this time.",
+      "tr": "Bu sefer kesin öldüğünü sanmıştım."
+    },
+    {
+      "id": "Treasurer_Approach_8",
+      "topic": "Treasurer_Approach_8",
+      "en": "I thought for sure you were dead this time.",
+      "tr": "Bu sefer kesin öldüğünü sanmıştım."
+    },
+    {
+      "id": "Treasurer_Approach_9",
+      "topic": "Treasurer_Approach_9",
+      "en": "I thought for sure you were dead this time.",
+      "tr": "Bu sefer kesin öldüğünü sanmıştım."
+    },
+    {
+      "id": "Treasurer_Approach_10",
+      "topic": "Treasurer_Approach_10",
+      "en": "You might consider a will... given your line of work.",
+      "tr": "Bir vasiyet düşünebilirsin... işini düşününce."
+    },
+    {
+      "id": "Treasurer_Approach_11",
+      "topic": "Treasurer_Approach_11",
+      "en": "You might consider a will... given your line of work.",
+      "tr": "Bir vasiyet düşünebilirsin... işini düşününce."
+    },
+    {
+      "id": "Treasurer_Approach_12",
+      "topic": "Treasurer_Approach_12",
+      "en": "You might consider a will... given your line of work.",
+      "tr": "Bir vasiyet düşünebilirsin... işini düşününce."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_Random",
+      "topic": "Treasurer_Approach_High Gold_Random",
+      "en": "A fortune such as this... Do try not to lose it.",
+      "tr": "Bunun gibi bir servet... Kaybetmemeye çalış."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_2",
+      "topic": "Treasurer_Approach_High Gold_2",
+      "en": "Ahh... A fortune such as this... Do try not to lose it.",
+      "tr": "Ahh... Bunun gibi bir servet... Kaybetmemeye çalış."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_3",
+      "topic": "Treasurer_Approach_High Gold_3",
+      "en": "Ahh... A fortune such as this... Do try not to lose it.",
+      "tr": "Ahh... Bunun gibi bir servet... Kaybetmemeye çalış."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_4",
+      "topic": "Treasurer_Approach_High Gold_4",
+      "en": "Your coffers are looking plump indeed.",
+      "tr": "Kasaların gerçekten tombul görünüyor."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_5",
+      "topic": "Treasurer_Approach_High Gold_5",
+      "en": "Your coffers are looking plump indeed.",
+      "tr": "Kasaların gerçekten tombul görünüyor."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_6",
+      "topic": "Treasurer_Approach_High Gold_6",
+      "en": "Oooh... your coffers are looking plump indeed.",
+      "tr": "Oooh... kasaların gerçekten tombul görünüyor."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_7",
+      "topic": "Treasurer_Approach_High Gold_7",
+      "en": "Business is booming.",
+      "tr": "İşler fırlıyor."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_8",
+      "topic": "Treasurer_Approach_High Gold_8",
+      "en": "Business is booming.",
+      "tr": "İşler fırlıyor."
+    },
+    {
+      "id": "Treasurer_Approach_HighGold_9",
+      "topic": "Treasurer_Approach_High Gold_9",
+      "en": "Business is booming.",
+      "tr": "İşler fırlıyor."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_Random",
+      "topic": "Treasurer_Approach_Low Gold_Random",
+      "en": "A few scraps. Barely worth counting.",
+      "tr": "Birkaç kırıntı. Saymaya bile değmez."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_2",
+      "topic": "Treasurer_Approach_Low Gold_2",
+      "en": "A few scraps. Barely worth counting.",
+      "tr": "Birkaç kırıntı. Saymaya bile değmez."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_3",
+      "topic": "Treasurer_Approach_Low Gold_3",
+      "en": "A few scraps. Barely worth counting.",
+      "tr": "Birkaç kırıntı. Saymaya bile değmez."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_4",
+      "topic": "Treasurer_Approach_Low Gold_4",
+      "en": "I've seen orphans with fuller purses.",
+      "tr": "Yetimlerin keseleri daha dolu gördüm."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_5",
+      "topic": "Treasurer_Approach_Low Gold_5",
+      "en": "I've seen orphans with fuller purses.",
+      "tr": "Yetimlerin keseleri daha dolu gördüm."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_6",
+      "topic": "Treasurer_Approach_Low Gold_6",
+      "en": "I've seen orphans with fuller purses.",
+      "tr": "Yetimlerin keseleri daha dolu gördüm."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_7",
+      "topic": "Treasurer_Approach_Low Gold_7",
+      "en": "Every fortune starts small, I suppose.",
+      "tr": "Her servet küçük başlar, sanırım."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_8",
+      "topic": "Treasurer_Approach_Low Gold_8",
+      "en": "Every fortune starts small, I suppose.",
+      "tr": "Her servet küçük başlar, sanırım."
+    },
+    {
+      "id": "Treasurer_Approach_LowGold_9",
+      "topic": "Treasurer_Approach_Low Gold_9",
+      "en": "Every fortune starts small, I suppose.",
+      "tr": "Her servet küçük başlar, sanırım."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_Random",
+      "topic": "Treasurer_Approach_Medium Gold_Random",
+      "en": "Hm. Enough to be respectable... barely.",
+      "tr": "Hm. Saygın olmaya yeter... zar zor."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_2",
+      "topic": "Treasurer_Approach_Medium Gold_2",
+      "en": "Hm. Enough to be respectable... barely.",
+      "tr": "Hm. Saygın olmaya yeter... zar zor."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_3",
+      "topic": "Treasurer_Approach_Medium Gold_3",
+      "en": "Hm. Enough to be respectable... barely.",
+      "tr": "Hm. Saygın olmaya yeter... zar zor."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_4",
+      "topic": "Treasurer_Approach_Medium Gold_4",
+      "en": "Comfortable. But hardly impressive.",
+      "tr": "Rahat. Ama pek etkileyici değil."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_5",
+      "topic": "Treasurer_Approach_Medium Gold_5",
+      "en": "Comfortable. But hardly impressive.",
+      "tr": "Rahat. Ama pek etkileyici değil."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_6",
+      "topic": "Treasurer_Approach_Medium Gold_6",
+      "en": "Comfortable. But hardly impressive.",
+      "tr": "Rahat. Ama pek etkileyici değil."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_7",
+      "topic": "Treasurer_Approach_Medium Gold_7",
+      "en": "Neither pauper nor prince.",
+      "tr": "Ne fakir ne prens."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_8",
+      "topic": "Treasurer_Approach_Medium Gold_8",
+      "en": "Neither pauper nor prince.",
+      "tr": "Ne fakir ne prens."
+    },
+    {
+      "id": "Treasurer_Approach_MediumGold_9",
+      "topic": "Treasurer_Approach_Medium Gold_9",
+      "en": "Neither pauper nor prince.",
+      "tr": "Ne fakir ne prens."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_Random",
+      "topic": "Treasurer_Approach_Very Low Gold_Random",
+      "en": "Ah. Pockets as empty as your prospects.",
+      "tr": "Ah. Ceplerin beklentilerin kadar boş."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_2",
+      "topic": "Treasurer_Approach_Very Low Gold_2",
+      "en": "Ah. Pockets as empty as your prospects.",
+      "tr": "Ah. Ceplerin beklentilerin kadar boş."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_3",
+      "topic": "Treasurer_Approach_Very Low Gold_3",
+      "en": "Ah. Pockets as empty as your prospects.",
+      "tr": "Ah. Ceplerin beklentilerin kadar boş."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_4",
+      "topic": "Treasurer_Approach_Very Low Gold_4",
+      "en": "Taken a vow of poverty, have you?",
+      "tr": "Yoksulluk yemini mi ettin?"
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_5",
+      "topic": "Treasurer_Approach_Very Low Gold_5",
+      "en": "Taken a vow of poverty, have you?",
+      "tr": "Yoksulluk yemini mi ettin?"
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_6",
+      "topic": "Treasurer_Approach_Very Low Gold_6",
+      "en": "Taken a vow of poverty, have you?",
+      "tr": "Yoksulluk yemini mi ettin?"
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_7",
+      "topic": "Treasurer_Approach_Very Low Gold_7",
+      "en": "Capital is a fickle mistress.",
+      "tr": "Sermaye kaprisli bir metrestir."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_8",
+      "topic": "Treasurer_Approach_Very Low Gold_8",
+      "en": "Capital is a fickle mistress.",
+      "tr": "Sermaye kaprisli bir metrestir."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_9",
+      "topic": "Treasurer_Approach_Very Low Gold_9",
+      "en": "Capital is a fickle mistress.",
+      "tr": "Sermaye kaprisli bir metrestir."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_10",
+      "topic": "Treasurer_Approach_Very Low Gold_10",
+      "en": "You give new meaning to 'humble beginnings.'",
+      "tr": "'Mütevazı başlangıç'a yeni bir anlam katıyorsun."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_11",
+      "topic": "Treasurer_Approach_Very Low Gold_11",
+      "en": "You give new meaning to 'humble beginnings.'",
+      "tr": "'Mütevazı başlangıç'a yeni bir anlam katıyorsun."
+    },
+    {
+      "id": "Treasurer_Approach_VeryLowGold_12",
+      "topic": "Treasurer_Approach_Very Low Gold_12",
+      "en": "You give new meaning to 'humble beginnings.'",
+      "tr": "'Mütevazı başlangıç'a yeni bir anlam katıyorsun."
+    },
+    {
+      "id": "Treasurer_Goodbyes_Random",
+      "topic": "Treasurer_Goodbyes_Random",
+      "en": "Yes, yes... off you go.",
+      "tr": "Evet, evet... hadi git."
+    },
+    {
+      "id": "Treasurer_Goodbyes_2",
+      "topic": "Treasurer_Goodbyes_2",
+      "en": "Yes, yes... off you go.",
+      "tr": "Evet, evet... hadi git."
+    },
+    {
+      "id": "Treasurer_Goodbyes_3",
+      "topic": "Treasurer_Goodbyes_3",
+      "en": "Yes, yes... off you go.",
+      "tr": "Evet, evet... hadi git."
+    },
+    {
+      "id": "Treasurer_Goodbyes_4",
+      "topic": "Treasurer_Goodbyes_4",
+      "en": "You may leave.",
+      "tr": "Gidebilirsin."
+    },
+    {
+      "id": "Treasurer_Goodbyes_5",
+      "topic": "Treasurer_Goodbyes_5",
+      "en": "You may leave.",
+      "tr": "Gidebilirsin."
+    },
+    {
+      "id": "Treasurer_Goodbyes_6",
+      "topic": "Treasurer_Goodbyes_6",
+      "en": "You may leave.",
+      "tr": "Gidebilirsin."
+    },
+    {
+      "id": "Treasurer_Goodbyes_7",
+      "topic": "Treasurer_Goodbyes_7",
+      "en": "Until next time... assuming there is one.",
+      "tr": "Bir sonrakine kadar... varsa tabii."
+    },
+    {
+      "id": "Treasurer_Goodbyes_8",
+      "topic": "Treasurer_Goodbyes_8",
+      "en": "Until next time... assuming there is one.",
+      "tr": "Bir sonrakine kadar... varsa tabii."
+    },
+    {
+      "id": "Treasurer_Goodbyes_9",
+      "topic": "Treasurer_Goodbyes_9",
+      "en": "Until next time... assuming there is one.",
+      "tr": "Bir sonrakine kadar... varsa tabii."
+    },
+    {
+      "id": "Treasurer_Goodbyes_10",
+      "topic": "Treasurer_Goodbyes_10",
+      "en": "Don't hurry back.",
+      "tr": "Acele etme dönmeye."
+    },
+    {
+      "id": "Treasurer_Goodbyes_11",
+      "topic": "Treasurer_Goodbyes_11",
+      "en": "Don't hurry back.",
+      "tr": "Acele etme dönmeye."
+    },
+    {
+      "id": "Treasurer_Goodbyes_12",
+      "topic": "Treasurer_Goodbyes_12",
+      "en": "Don't hurry back.",
+      "tr": "Acele etme dönmeye."
+    },
+    {
+      "id": "Treasurer_Idle_Random",
+      "topic": "Treasurer_Idle_Random",
+      "en": "You're still here, are you?",
+      "tr": "Hâlâ buradasın, ha?"
+    },
+    {
+      "id": "Treasurer_Idle_2",
+      "topic": "Treasurer_Idle_2",
+      "en": "You're still here, are you?",
+      "tr": "Hâlâ buradasın, ha?"
+    },
+    {
+      "id": "Treasurer_Idle_3",
+      "topic": "Treasurer_Idle_3",
+      "en": "<i>{Oh,} you're still here, are you?",
+      "tr": "<i>{Ah,} hâlâ buradasın, ha?"
+    },
+    {
+      "id": "Treasurer_Idle_4",
+      "topic": "Treasurer_Idle_4",
+      "en": "Don't you have somewhere to be?",
+      "tr": "Gidecek bir yerin yok mu?"
+    },
+    {
+      "id": "Treasurer_Idle_5",
+      "topic": "Treasurer_Idle_5",
+      "en": "Don't you have somewhere to be?",
+      "tr": "Gidecek bir yerin yok mu?"
+    },
+    {
+      "id": "Treasurer_Idle_6",
+      "topic": "Treasurer_Idle_6",
+      "en": "Don't you have somewhere to be?",
+      "tr": "Gidecek bir yerin yok mu?"
+    },
+    {
+      "id": "Treasurer_Idle_7",
+      "topic": "Treasurer_Idle_7",
+      "en": "Not that I don't enjoy your company, but... aren't you needed elsewhere?",
+      "tr": "Sohbetinden hoşlanmıyor değilim ama... başka yerde ihtiyaç duyulmuyor musun?"
+    },
+    {
+      "id": "Treasurer_Idle_8",
+      "topic": "Treasurer_Idle_8",
+      "en": "Not that I don't enjoy your company, but... aren't you needed elsewhere?",
+      "tr": "Sohbetinden hoşlanmıyor değilim ama... başka yerde ihtiyaç duyulmuyor musun?"
+    },
+    {
+      "id": "Treasurer_Idle_9",
+      "topic": "Treasurer_Idle_9",
+      "en": "Not that I don't enjoy your company, but... aren't you needed elsewhere?",
+      "tr": "Sohbetinden hoşlanmıyor değilim ama... başka yerde ihtiyaç duyulmuyor musun?"
+    },
+    {
+      "id": "Treasurer_Idle_10",
+      "topic": "Treasurer_Idle_10",
+      "en": "The rolling stone gathers no moss.",
+      "tr": "Yuvarlanan taş yosun tutmaz."
+    },
+    {
+      "id": "Treasurer_Idle_11",
+      "topic": "Treasurer_Idle_11",
+      "en": "The rolling stone gathers no moss.",
+      "tr": "Yuvarlanan taş yosun tutmaz."
+    },
+    {
+      "id": "Treasurer_Idle_12",
+      "topic": "Treasurer_Idle_12",
+      "en": "The rolling stone gathers no moss.",
+      "tr": "Yuvarlanan taş yosun tutmaz."
+    },
+    {
+      "id": "Treasurer_Idle_13",
+      "topic": "Treasurer_Idle_13",
+      "en": "You know what they say: the early bird catches the worm.",
+      "tr": "Bilirsin: erken kalkan yol alır."
+    },
+    {
+      "id": "Treasurer_Idle_14",
+      "topic": "Treasurer_Idle_14",
+      "en": "You know what they say: the early bird catches the worm.",
+      "tr": "Bilirsin: erken kalkan yol alır."
+    },
+    {
+      "id": "Treasurer_Idle_15",
+      "topic": "Treasurer_Idle_15",
+      "en": "You know what they say: the early bird catches the worm.",
+      "tr": "Bilirsin: erken kalkan yol alır."
+    },
+    {
+      "id": "Treasurer_Idle_16",
+      "topic": "Treasurer_Idle_16",
+      "en": "If you've nowhere to go, at least pretend to be busy.",
+      "tr": "Gidecek yerin yoksa en azından meşgul görün."
+    },
+    {
+      "id": "Treasurer_Idle_17",
+      "topic": "Treasurer_Idle_17",
+      "en": "If you've nowhere to go, at least pretend to be busy.",
+      "tr": "Gidecek yerin yoksa en azından meşgul görün."
+    },
+    {
+      "id": "Treasurer_Idle_18",
+      "topic": "Treasurer_Idle_18",
+      "en": "If you've nowhere to go, at least pretend to be busy.",
+      "tr": "Gidecek yerin yoksa en azından meşgul görün."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_Random",
+      "topic": "Treasurer_Wild_Buy_Random",
+      "en": "Spending so freely? Hm.",
+      "tr": "Bu kadar bol mu harcıyorsun? Hm."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_2",
+      "topic": "Treasurer_Wild_Buy_2",
+      "en": "Spending so freely? Hm.",
+      "tr": "Bu kadar bol mu harcıyorsun? Hm."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_3",
+      "topic": "Treasurer_Wild_Buy_3",
+      "en": "Spending so freely? Hm.",
+      "tr": "Bu kadar bol mu harcıyorsun? Hm."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_4",
+      "topic": "Treasurer_Wild_Buy_4",
+      "en": "Gold in, gold out.",
+      "tr": "Altın girer, altın çıkar."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_5",
+      "topic": "Treasurer_Wild_Buy_5",
+      "en": "Gold in, gold out.",
+      "tr": "Altın girer, altın çıkar."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_6",
+      "topic": "Treasurer_Wild_Buy_6",
+      "en": "Gold in, gold out.",
+      "tr": "Altın girer, altın çıkar."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_7",
+      "topic": "Treasurer_Wild_Buy_7",
+      "en": "Keeps me busy, at least.",
+      "tr": "En azından beni meşgul tutuyor."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_8",
+      "topic": "Treasurer_Wild_Buy_8",
+      "en": "Keeps me busy, at least.",
+      "tr": "En azından beni meşgul tutuyor."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_9",
+      "topic": "Treasurer_Wild_Buy_9",
+      "en": "Keeps me busy, at least.",
+      "tr": "En azından beni meşgul tutuyor."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_10",
+      "topic": "Treasurer_Wild_Buy_10",
+      "en": "Spending like a wastrel again, I see.",
+      "tr": "Yine savurgan gibi harcıyorsun, görüyorum."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_11",
+      "topic": "Treasurer_Wild_Buy_11",
+      "en": "Spending like a wastrel again, I see.",
+      "tr": "Yine savurgan gibi harcıyorsun, görüyorum."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_12",
+      "topic": "Treasurer_Wild_Buy_12",
+      "en": "Spending like a <i>{wastrel} again, I see.",
+      "tr": "Yine <i>{savurgan} gibi harcıyorsun, görüyorum."
+    },
+    {
+      "id": "Treasurer_Wild_Buy_13",
+      "topic": "Treasurer_Wild_Buy_13",
+      "en": "Ever the profligate, hm?",
+      "tr": "Hep müsrif, ha?"
+    },
+    {
+      "id": "Treasurer_Wild_Buy_14",
+      "topic": "Treasurer_Wild_Buy_14",
+      "en": "Ever the profligate, hm?",
+      "tr": "Hep müsrif, ha?"
+    },
+    {
+      "id": "Treasurer_Wild_Buy_15",
+      "topic": "Treasurer_Wild_Buy_15",
+      "en": "Ever the profligate, hm?",
+      "tr": "Hep müsrif, ha?"
+    },
+    {
+      "id": "Treasurer_Wild_Sell_Random",
+      "topic": "Treasurer_Wild_Sell_Random",
+      "en": "I wouldn't have given you half that.",
+      "tr": "Ben sana bunun yarısını bile vermezdim."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_2",
+      "topic": "Treasurer_Wild_Sell_2",
+      "en": "I wouldn't have given you half that.",
+      "tr": "Ben sana bunun yarısını bile vermezdim."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_3",
+      "topic": "Treasurer_Wild_Sell_3",
+      "en": "Ugh, I wouldn't have given you half that.",
+      "tr": "Off, ben sana bunun yarısını bile vermezdim."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_4",
+      "topic": "Treasurer_Wild_Sell_4",
+      "en": "<i>{Someone} paid more than that was worth.",
+      "tr": "<i>{Biri} bunun değerinden fazlasını ödedi."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_5",
+      "topic": "Treasurer_Wild_Sell_5",
+      "en": "<i>{Someone} paid more than that was worth.",
+      "tr": "<i>{Biri} bunun değerinden fazlasını ödedi."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_6",
+      "topic": "Treasurer_Wild_Sell_6",
+      "en": "<i>{Someone} paid more than that was worth.",
+      "tr": "<i>{Biri} bunun değerinden fazlasını ödedi."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_7",
+      "topic": "Treasurer_Wild_Sell_7",
+      "en": "Surprising... but profit is profit.",
+      "tr": "Şaşırtıcı... ama kâr kârdır."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_8",
+      "topic": "Treasurer_Wild_Sell_8",
+      "en": "Surprising... but profit is profit.",
+      "tr": "Şaşırtıcı... ama kâr kârdır."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_9",
+      "topic": "Treasurer_Wild_Sell_9",
+      "en": "A fool and his coin... soon parted.",
+      "tr": "Aptal ile parası çabuk ayrılır."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_10",
+      "topic": "Treasurer_Wild_Sell_10",
+      "en": "A fool and his coin... soon parted.",
+      "tr": "Aptal ile parası çabuk ayrılır."
+    },
+    {
+      "id": "Treasurer_Wild_Sell_11",
+      "topic": "Treasurer_Wild_Sell_11",
+      "en": "A fool and his coin... soon parted.",
+      "tr": "Aptal ile parası çabuk ayrılır."
+    }
+  ]
+}

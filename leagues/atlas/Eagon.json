@@ -1,0 +1,2010 @@
+{
+  "npc": "Eagon",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "EagonIntro",
+      "topic": "Eagon Intro",
+      "en": "You're one of them, aren't you? An exile? What strange odds to meet you here and now. I am Eagon, and I am undertaking an immensely important mission - and perhaps you can be of some use. \r\n\r\nSee this tear? It is a gateway of sorts... to different realities within the Atlas. You may be wondering how I know all this... of course, a commonborn such as yourself wouldn't understand! \r\n\r\nThe Originator of these realities left breadcrumbs. A trail. A thread of physical manifestations of the person's memories. They seem to be experimenting with the Atlas in a profound way. Entangling themself within the very fabric of what the Atlas is made of... and there, I believe they are trapped. \r\n \r\nWith my brain and your brawn, perhaps we can find answers to these questions. I'm sure there'll be something in it for you, to make it worth your while. What do you say?",
+      "tr": "Sen de onlardansın, değil mi? Bir sürgün? Seninle tam burada, tam şimdi karşılaşmak ne tuhaf bir tesadüf. Ben Eagon. Çok önemli bir görevin peşindeyim ve belki sen işime yarayabilirsin.\r\n\r\nŞu yırtığı görüyor musun? Atlas'taki farklı gerçekliklere açılan bir tür geçit. Bunu nereden bildiğimi merak ediyor olabilirsin... tabii ki senin gibi sıradan biri anlamaz!\r\n\r\nBu gerçekliklerin Kaynağı arkasında ekmek kırıntıları bırakmış. Bir iz. Bir kişinin anılarının fiziksel tezahürlerinden örülmüş bir ip. Atlas'la derin bir şekilde oynuyor gibi görünüyorlar. Kendilerini Atlas'ı oluşturan dokunun içine dolamışlar... ve bence orada mahsur kaldılar.\r\n\r\nBenim beynim, senin kaba gücünle birleşirse bu sorulara belki cevap bulabiliriz. Sana da bir çıkarı olacağından eminim, emeğine değer. Ne dersin?"
+    },
+    {
+      "id": "EagonMemoryQuestStart",
+      "topic": "Eagon Memory Quest Start",
+      "en": "This tear – and others like them – give us a glimpse into what this other plane of reality is composed of. Their compositions took me quite some time to deconstruct, but working backward from its final structure, I was able to reinterpret them using the superposition of the memories' resonances and offsetting that entanglement from the Atlas itself...\r\n\r\nHmm... have I lost you? It is merely the nature of reality we are discussing here! \r\n\r\nPut plainly, in finding these tears, we can access the memories within them. There, we can chase down the one creating them. The Originator. \r\n\r\nUnfortunately, the Atlas seems to have some unstable effects on the... <i>{presentation} of these memories... but I hope that we can reach the Originator and save... her – well, more on that later.",
+      "tr": "Bu yırtık ve benzerleri, gerçekliğin bu öteki katmanının neyden oluştuğuna dair bir fikir veriyor. Yapılarını çözmem epey zamanımı aldı ama nihai yapıdan geriye doğru giderek, anıların rezonanslarının süperpozisyonunu kullanıp o dolanıklığı Atlas'ın kendisinden ayırarak yeniden yorumlayabildim...\r\n\r\nHmm... seni kaybettim mi? Burada gerçekliğin doğasından söz ediyoruz sadece!\r\n\r\nKısaca, bu yırtıkları bulursak içlerindeki anılara girebiliriz. Orada onları yaratanı, yani Kaynak'ı kovalayabiliriz.\r\n\r\nNe yazık ki Atlas bu anıların <i>{görünümü} üzerinde istikrarsız etkiler yaratıyor gibi... ama umarım Kaynak'a ulaşıp onu... yani onu kurtarabiliriz. Gerisini sonra anlatırım."
+    },
+    {
+      "id": "EagonWildApproachTear",
+      "topic": "Eagon Wild Approach Tear",
+      "en": "Go on, exile - approach the tear.",
+      "tr": "Haydi sürgün, yırtığa yaklaş."
+    },
+    {
+      "id": "EagonAnnoyedApproachGossip",
+      "topic": "Eagon Annoyed Approach Gossip",
+      "en": "What are you doing? Approach the tear!",
+      "tr": "Ne yapıyorsun? Yırtığa yaklaş dedim!"
+    },
+    {
+      "id": "EagonOnFinalZanaPortalOpen",
+      "topic": "Eagon On Final Zana Portal Open",
+      "en": "We have done it! We have her location! There seems to be a safe haven within her web of threads. How remarkable!\r\n\r\nFinally... I have a chance to properly talk with Zana and get the answers I deserve. Let us make our way there at once.\r\n",
+      "tr": "Başardık! Yerini bulduk! İplerinden örülü ağın içinde güvenli bir sığınak var gibi. Ne müthiş! \r\n\r\nSonunda Zana'yla düzgünce konuşma, hak ettiğim cevapları alma şansım var. Hemen oraya gidelim."
+    },
+    {
+      "id": "EagonUnlockFirstTearWild",
+      "topic": "Eagon Unlock First Tear Wild",
+      "en": "It is done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "EagonUnlockFirstTear",
+      "topic": "Eagon Unlock First Tear",
+      "en": "I have the thread coordinates. You will need to visit each location along the thread, to gain access to the subsequent ones. \r\n\r\nYou have access to a map device, yes? Good. Let us meet there and I shall reveal the location of the first memory.",
+      "tr": "İpin koordinatları bende. Sonraki yerlere erişmek için iz boyunca her noktayı ziyaret etmen gerekecek.\r\n\r\nBir Map Device'ın var, değil mi? Güzel. Orada buluşalım, ilk anının yerini sana göstereyim."
+    },
+    {
+      "id": "EagonWildDoNotDally",
+      "topic": "Eagon Wild Do Not Dally",
+      "en": "Do not dally!",
+      "tr": "Oyalanma!"
+    },
+    {
+      "id": "EagonFirstTimeInTown",
+      "topic": "Eagon First Time In Town",
+      "en": "Quite the establishment you've got here! Kirac looks much older in person... I must say, I don't really care for his demeanour. Rather grumpy and sour. Rather... dull. \r\n\r\nIn any case, shall we utilise these coordinates?",
+      "tr": "Burası fena değil! Kirac canlı canlı çok daha yaşlı görünüyor... Duruşundan pek hoşlanmadım, itiraf ediyorum. Biraz hırçın, biraz ekşi. Biraz... sıkıcı.\r\n\r\nNeyse, şu koordinatları kullanalım mı?"
+    },
+    {
+      "id": "EagonAfterFirstPinnacle",
+      "topic": "Eagon After First Pinnacle",
+      "en": "She... knew me? But how? I am... bewildered to say the least. \r\n\r\nWe must not stop. It is not clear whether she is fully aware of what is happening. She may be confused. \r\n\r\nWe must explore more threads and find her once again.",
+      "tr": "Beni... tanıyordu? Ama nasıl? Şaşkınlıktan başka bir şey söyleyemem.\r\n\r\nDurmamalıyız. Neler olup bittiğinin tam farkında mı, belli değil. Kafası karışık olabilir.\r\n\r\nDaha fazla ipi keşfedip onu bir kez daha bulmalıyız."
+    },
+    {
+      "id": "EagonAfterSecondPinnacle",
+      "topic": "Eagon After Second Pinnacle",
+      "en": "I cannot begin to fathom what she was talking about. It is... deeply troubling. This is the closest I've ever been to my family, and yet... I feel immensely distant. \r\n\r\nWe must press on. I must have answers. We must find another tear!",
+      "tr": "Neden söz ettiğini kavrayamıyorum bile. Çok rahatsız edici. Aileme bu kadar yaklaştığım hiç olmamıştı, ama kendimi çok uzak hissediyorum.\r\n\r\nİlerlemeliyiz. Cevaplara ihtiyacım var. Başka bir yırtık bulmalıyız!"
+    },
+    {
+      "id": "EagonAfterZanaConvo",
+      "topic": "Eagon After Zana Convo",
+      "en": "She said... she is not my sister? Then... who am I? None of this makes any sense. My life continues to be an unsolved mystery. \r\n\r\nBut I must move forward. I must... aspire. We should continue our work. There must be a way to appeal to Zana to prevent her unravelling herself beyond redemption. \r\n\r\nIf we continue to disrupt these memories, perhaps we can prevent her from destroying herself. \r\n\r\nAtlas be damned! We must save Zana!",
+      "tr": "Kız kardeşi olmadığımı mı söyledi? Öyleyse... ben kimim? Hiçbirinin anlamı yok. Hayatım hâlâ çözülmemiş bir muamma.\r\n\r\nAma ileri gitmeliyim. Hırslı olmalıyım. Çalışmamıza devam etmeliyiz. Zana'yı, kendini kurtarılamayacak kadar çözmekten alıkoyacak bir yol olmalı.\r\n\r\nBu anıları bozmaya devam edersek belki kendini yok etmesini önleyebiliriz.\r\n\r\nAtlas canı cehenneme! Zana'yı kurtarmalıyız!"
+    },
+    {
+      "id": "EagonOnSister",
+      "topic": "Eagon On Sister",
+      "en": "My sweet sister... though I've not been able to communicate with her, I've read everything I could get my hands on that she has written... I feel a connection to her. \r\n\r\nI do feel some semblance of jealousy that she had time with our father, yes. I also feel guilty that I wasn't there for her when she needed me. That is something I hope to make right. \r\n\r\nAnd perhaps, if I am lucky, Zana may have answers to some of my most burning questions...",
+      "tr": "Tatlı kız kardeşim... onunla hiç konuşamadım ama eline geçen her yazısını okudum... Ona bir bağ hissediyorum.\r\n\r\nBabamızla vakit geçirmiş olması bende bir tür kıskançlık uyandırıyor, evet. Ona ihtiyacı olduğunda yanında olamadığım için de suçluluk duyuyorum. Bunu düzeltmek istiyorum.\r\n\r\nBelki, şansım yaverse, Zana en çok yandığım soruların bazılarına cevap verebilir..."
+    },
+    {
+      "id": "EagonOnFather",
+      "topic": "Eagon On Father",
+      "en": "It was not a... traditional upbringing. I wanted for nothing... except knowing who I truly was. The family I was placed with treated me less like a child and more like a patron. Disgusting, really. \r\n\r\nSometimes I'd wish to learn a lesson the hard way. Sometimes I'd wish to be told no...  or even to receive a light beating. But these are inconsequential complaints. \r\n\r\nHad I known I was the bastard son of the <i>{magnificent} Valdo Caeserius, perhaps I would have felt differently. Everyone has some sort of confusing path to navigate and this was mine. \r\n\r\nHere and now... I just wish to know why. Why did he cast me out? Why didn't he wish to know his only son? Perhaps these questions will haunt me all my mortal life.",
+      "tr": "Alışılmış bir çocukluk değildi. Hiçbir şeyin eksikliğini çekmedim... gerçekte kim olduğumu bilmek dışında. Yanında yaşadığım aile bana çocuk gibi değil, bir hamiymişim gibi davranırdı. Gerçekten iğrenç.\r\n\r\nBazen dersimi zor yoldan almak isterdim. Bazen \"hayır\" duymak isterdim... hatta hafif bir dayak bile. Ama bunlar önemsiz şikâyetler.\r\n\r\n<i>{görkemli} Valdo Caeserius'un piç oğlu olduğumu bilseydim belki farklı hissederdim. Herkesin gezinmesi gereken kafa karıştırıcı bir yolu var; benimki buydu.\r\n\r\nŞimdi, burada tek isteğim nedenini öğrenmek. Beni neden kovdu? Tek oğlunu neden tanımak istemedi? Belki bu sorular ömrüm boyunca peşimi bırakmaz."
+    },
+    {
+      "id": "EagonOnLineage",
+      "topic": "Eagon On Lineage",
+      "en": "It took me years to fully unravel that I was a Caeserius. You may look at me and think, auburn hair, gifted, eloquent and well-dressed... how obvious! \r\n\r\nBut the person you see before you and the one that grew up with a silver spoon in his mouth are quite different people. Funnily enough, it was a maid that planted the seed in my mind. She would hum a tune as she changed the bed dressings in my room. One day, I asked her what it was she was humming. Without thinking, she laughed and said it was <i>{'one of Valdo's favourites'}. There was no question in my mind who she was referring to. But why would this woman know such a man's favourite melodies? And why is she <i>{now} taking care of me? \r\n\r\nI probed further and she soon began to resemble a ripe tomato and bolted out the door. I pressed the family on this. I never saw the maid again and I was shunned from asking such questions. The relationship grew ever more sour after that. I knew this was a significant matter... but I didn't know the extent to which so many people had gone to keep me from knowing the truth.",
+      "tr": "Bir Caeserius olduğumu tamamen çözmem yıllarımı aldı. Bana bakıp kızıl saçlı, yetenekli, güzel konuşan, iyi giyimli diyebilirsin... ne kadar belli!\r\n\r\nAma karşında gördüğün adamla ağzında gümüş kaşıkla büyüyen çocuk bambaşka insanlar. Komik olan, tohumu zihnime ekenin bir hizmetçi olması. Odamın yatak takımlarını değiştirirken bir ezgi mırıldanırdı. Bir gün ne mırıldandığını sordum. Düşünmeden gülüp <i>{'Valdo'nun en sevdiği şarkılardan biri'} dedi. Kimden söz ettiği konusunda zihnimde hiç şüphe kalmadı. Ama bu kadın böyle bir adamın en sevdiği ezgileri nereden bilirdi? Üstelik <i>{şimdi} bana neden bakıyordu?\r\n\r\nÜstelik, kadın hemen olgun bir domates gibi kızardı ve kapıdan fırladı. Aileyi sıkıştırdım. Hizmetçiyi bir daha hiç görmedim, bu tür sorular sormam da yasaklandı. İlişki ondan sonra iyice ekşidi. Bunun önemli bir mesele olduğunu biliyordum... ama gerçeği benden saklamak için ne kadar çok insanın ne kadar ileri gittiğini bilmiyordum."
+    },
+    {
+      "id": "EagonOnTheTruth",
+      "topic": "Eagon On The Truth",
+      "en": "Yes, yes. It would of course mean a lot to know <i>{why}... but I have scant reason to think of it now. The trajectory of my life changed the moment I knew, albeit vaguely, who I was. \r\n\r\nThe son of a notably brilliant mind! Bastard or not, I would live up to that truth. I would exceed my potential. Blast it, I would exceed his potential too! I became obsessed with his work. Who he was as a father mattered less to me - I expected I'd never know him that way. But I was determined to make the most of the brain I'd inherited. \r\n\r\nIn some ways, in spite of him. In other ways, because of him.",
+      "tr": "Evet, evet. <i>{Neden} olduğunu bilmek elbette çok şey ifade ederdi... ama şimdi bunu düşünmeye pek sebebim yok. Kim olduğumu, belirsizce de olsa öğrendiğim an hayatımın seyri değişti.\r\n\r\nGörkemli bir dehanın oğlu! Piç de olsam bu gerçeğe layık olacaktım. Potansiyelimi aşacaktım. Hay Allah, onunkini bile aşacaktım! Çalışmalarına takıntı geliştirdim. Baba olarak kim olduğu bana daha az önemliydi; onu hiçbir zaman o gözle tanımayacağımı tahmin ediyordum. Ama miras aldığım beyinden azami verimi alma konusunda kararlıydım.\r\n\r\nBir bakıma ona rağmen. Bir bakıma onun sayesinde."
+    },
+    {
+      "id": "EagonOnPotential",
+      "topic": "Eagon On Potential",
+      "en": "Well... without the support of Templar backing and father's innumerable donors, I am actually a self-made explorer of the Atlas. I would say I've done quite well for myself, wouldn't you? What I lack in sheer strength, I make up for with Caeserius wit and arrogance. If not for that, I don't think I'd have made it this far. \r\n\r\nSometimes we all must push ourselves beyond our limits, to get what we truly want... and what we truly deserve.",
+      "tr": "Şey... Tapınakçıların desteği ve babamın sayısız bağışçısı olmadan, ben aslında Atlas'ın kendi kendini yetiştirmiş bir kaşifiyim. Kendi adıma hiç de fena yapmadım, değil mi? Saf güçten yoksun olduğum yeri Caeserius zekâsı ve kibriyle kapatıyorum. O olmasaydı bu kadar ileri gidebileceğimi sanmıyorum.\r\n\r\nBazen hepimiz gerçekten istediğimize... ve gerçekten hak ettiğimize ulaşmak için sınırlarımızı zorlamak zorundayız."
+    },
+    {
+      "id": "EagonOnTears",
+      "topic": "Eagon On Tears",
+      "en": "Once I had learned about my family's fate, I was determined to follow in their footsteps. To traverse realities. To navigate the Atlas. \r\n\r\nI suppose initially I was driven by a desire to find them. But soon I was driven by a desire to better myself. To grow my capabilities. \r\n\r\nThankfully, I am more self-aware than my father. I saw the folly in his ways. Once I discovered the tears, once I glimpsed Zana within them... my attention was refocused. Everything is now about saving her.",
+      "tr": "Ailemin kaderini öğrenince onların izinden gitmeye karar verdim. Gerçeklikleri aşmaya. Atlas'ta yol almaya.\r\n\r\nGaliba başta onları bulma isteğiyle hareket ediyordum. Ama çok geçmeden kendimi geliştirme, yeteneklerimi büyütme isteği devraldı.\r\n\r\nNeyse ki babamdan daha özbilinçliyim. Onun yöntemlerindeki aptallığı gördüm. Yırtıkları keşfedip içlerinde Zana'ya göz atınca... dikkatim yeniden odaklandı. Artık her şey onu kurtarmakla ilgili."
+    },
+    {
+      "id": "EagonOnZanasGoal",
+      "topic": "Eagon On Zanas Goal",
+      "en": "I struggle to understand her. How can she believe this is the only way? What does it even mean... to destroy the Atlas? \r\n\r\nThe Atlas is but another interpretation of the reality we see. How can one exist without the other? I feel inept. She <i>{must} know something I do not. For that reason, I am fearful. \r\n\r\nLet me be on this topic. I must consider it further...",
+      "tr": "Onu anlamakta zorlanıyorum. Bunun tek yol olduğuna nasıl inanabilir? Atlas'ı yok etmek ne demek?\r\n\r\nAtlas, gördüğümüz gerçekliğin başka bir yorumundan ibaret. Biri ötekisi olmadan nasıl var olabilir? Kendimi beceriksiz hissediyorum. Benim bilmediğim bir şeyi <i>{mutlaka} biliyor. Bu yüzden korkuyorum.\r\n\r\nBu konuyu bırakalım. Üzerine biraz daha düşünmem lazım..."
+    },
+    {
+      "id": "EagonOnEndOfAtlas",
+      "topic": "Eagon On End Of Atlas",
+      "en": "You really must push on with this, yes? I believe I asked politely to not be questioned further on it! Look, I do not know what it means. But yes... Zana is indeed affecting the Atlas in a significant way. \r\n\r\nSomehow, her memories are spilling over into the rest of the Atlas. I... I don't know how. I must think on it!",
+      "tr": "Bunu gerçekten kurcalamak zorunda mısın? Daha fazla sorgulanmak istemediğimi nazikçe söylediğimi sanıyordum! Bak, ne anlama geldiğini bilmiyorum. Ama evet... Zana Atlas'ı gerçekten önemli ölçüde etkiliyor.\r\n\r\nNasılsa anıları Atlas'ın geri kalanına taşıyor. Ben... nasıl olduğunu bilmiyorum. Düşünmem lazım!"
+    },
+    {
+      "id": "EagonOnWayForward1",
+      "topic": "Eagon On Way Forward 1",
+      "en": "How can I know the way forward if I don't know how or why these things are happening, you simpleton! Idiot!",
+      "tr": "Bunların nasıl ya da neden olduğunu bilmiyorsam ilerlemenin yolunu nereden bileceğim, seni aptal! Salak!"
+    },
+    {
+      "id": "EagonOnWayForward2",
+      "topic": "Eagon On Way Forward 2",
+      "en": "I'm... sorry. This is all quite stressful. I'm sure there is a logical explanation. Once I know what it is, you'll be the first to hear about it.",
+      "tr": "Özür dilerim. Her şey çok stresli. Mantıklı bir açıklaması olduğundan eminim. Öğrendiğim an ilk duyan sen olacaksın."
+    },
+    {
+      "id": "EagonOnTheMaven",
+      "topic": "Eagon On The Maven",
+      "en": "Ugh, eldritch entities... I'd rather not start thinking about all that for the moment, if you don't mind. I've had a hard enough time contemplating what is happening with my family, let alone all that nonsense!",
+      "tr": "Off, ezoterik varlıklar... Sakıncası yoksa şimdilik bunları düşünmek istemem. Ailemin başına gelenleri düşünmek bile yeterince zor, bir de şu saçmalıklar!"
+    },
+    {
+      "id": "EagonOnSirus",
+      "topic": "Eagon On Sirus",
+      "en": "I know little of this foolish man. All I do know is that he once served Zana, but whoever that was is not who he has become. The Atlas has claimed many friends, and family...",
+      "tr": "Bu aptal adamı pek tanımam. Tek bildiğim bir zamanlar Zana'ya hizmet ettiği, ama o kişinin artık eski hâli kalmadığı. Atlas pek çok dostu ve aileyi aldı..."
+    },
+    {
+      "id": "EagonOnTheEnvoy",
+      "topic": "Eagon On The Envoy",
+      "en": "Ah, yes... I have heard his ramblings in my travels within the Atlas. Not very scientific, to my ears. I find myself wondering if that being just enjoys hearing himself talk.",
+      "tr": "Ah, evet... Atlas'taki seyahatlerimde saçmalamalarını duydum. Kulağıma pek bilimsel gelmedi. O varlık kendi sesini dinlemekten hoşlanıyor olabilir mi diye düşünmeden edemiyorum."
+    },
+    {
+      "id": "EagonOnWhoAmI",
+      "topic": "Eagon On Who Am I",
+      "en": "It is... deeply troubling. For years, I believed her to be my sister. If she is not my sister, then Valdo is not my father. Yet... she said I mean 'much' to her. \r\n\r\nI must have answers. I must... understand.",
+      "tr": "Çok rahatsız edici. Yıllarca onu kız kardeşim sandım. Kız kardeşim değilse Valdo da babam değil. Ama... benim onun için \"çok\" şey ifade ettiğimi söyledi.\r\n\r\nCevaplara ihtiyacım var. Anlamalıyım."
+    },
+    {
+      "id": "EagonApproachFirstTime",
+      "topic": "Eagon Approach First Time",
+      "en": "You there! A moment of your time?",
+      "tr": "Sen! Bir dakikanı alabilir miyim?"
+    },
+    {
+      "id": "EagonOpenGatewayFirstTime",
+      "topic": "Eagon Open Gateway First Time",
+      "en": "Fantastic! What a magnificent device... go on, then! See what you can find in there!",
+      "tr": "Harika! Ne muhteşem bir alet... Haydi o zaman! Orada neler bulacaksın bakalım!"
+    },
+    {
+      "id": "EagonFinalMapStartOne",
+      "topic": "Eagon Final Map Start One",
+      "en": "This is it! Here, we should be able to find the memory kernel of this thread... Go well, exile!",
+      "tr": "İşte bu! Burada bu ipin anı çekirdeğini bulabilmeliyiz... Kolay gelsin, sürgün!"
+    },
+    {
+      "id": "EagonSeesChildZanaOne",
+      "topic": "Eagon Sees Child Zana One",
+      "en": "Sweet sister. Tormented by your own creation in this horrid prison of your mind... Do what you must, exile. Save her from whatever horror the Atlas makes of her memory! But know this, you must be-",
+      "tr": "Tatlı kardeşim. Zihninin bu korkunç hapishanesinde kendi yarattığınla işkence görüyorsun... Yapman gerekeni yap, sürgün. Atlas anısından ne korkular yarattıysa onu kurtar! Ama şunu bil, sen mutlaka-"
+    },
+    {
+      "id": "EagonFinalMapEndOne",
+      "topic": "Eagon Final Map End One",
+      "en": "Well done! I knew you could do it! Now... I should be able to harness the origin of this form to... ugh... no matter, step aside.",
+      "tr": "Aferin! Başarabileceğini biliyordum! Şimdi bu formun kökenini kullanabilmeliyim... ugh... boşver, çekil."
+    },
+    {
+      "id": "EagonMemoryExtractedOne",
+      "topic": "Eagon Memory Extracted One",
+      "en": "There we have it! Now we have the true origin of this particular thread. With this, we can track down the Originator! Let us meet back at the device!",
+      "tr": "İşte bu! Artık bu ipin gerçek kökenine sahibiz. Bununla Kaynak'ın izini sürebiliriz! Cihazın başında buluşalım!"
+    },
+    {
+      "id": "EagonPinnacleOpenOne",
+      "topic": "Eagon Pinnacle Open One",
+      "en": "Now... We must find her!",
+      "tr": "Şimdi... Onu bulmalıyız!"
+    },
+    {
+      "id": "EagonPinnacleZanaOne",
+      "topic": "Eagon Pinnacle Zana One",
+      "en": "This is different.",
+      "tr": "Bu farklı."
+    },
+    {
+      "id": "EagonValdoAppearsOne",
+      "topic": "Eagon Valdo Appears One",
+      "en": "My word... It is him... Father...",
+      "tr": "Hayret... Bu o... Baba..."
+    },
+    {
+      "id": "EagonAfterFirstPinnacleOne",
+      "topic": "Eagon After First Pinnacle One",
+      "en": "Zana! You don't know me. But I am your–",
+      "tr": "Zana! Beni tanımıyorsun. Ama ben senin-"
+    },
+    {
+      "id": "EagonAfterFirstPinnacleTwo",
+      "topic": "Eagon After First Pinnacle Two",
+      "en": "What... what just happened? Where did she go? Damn it!",
+      "tr": "Ne... ne oldu az önce? Nereye gitti? Kahretsin!"
+    },
+    {
+      "id": "EagonApproachTear_Random",
+      "topic": "Eagon Approach Tear_Random",
+      "en": "Here, exile! Another tear!",
+      "tr": "Burada, sürgün! Bir yırtık daha!"
+    },
+    {
+      "id": "EagonApproachTear_2",
+      "topic": "Eagon Approach Tear_2",
+      "en": "Here, exile! Another tear!",
+      "tr": "Burada, sürgün! Bir yırtık daha!"
+    },
+    {
+      "id": "EagonApproachTear_3",
+      "topic": "Eagon Approach Tear_3",
+      "en": "Here, exile! Another tear!",
+      "tr": "Burada, sürgün! Bir yırtık daha!"
+    },
+    {
+      "id": "EagonApproachTear_4",
+      "topic": "Eagon Approach Tear_4",
+      "en": "Here, exile! Another tear!",
+      "tr": "Burada, sürgün! Bir yırtık daha!"
+    },
+    {
+      "id": "EagonApproachTear_5",
+      "topic": "Eagon Approach Tear_5",
+      "en": "Over here, don't dally!",
+      "tr": "Şuraya, oyalanma!"
+    },
+    {
+      "id": "EagonApproachTear_6",
+      "topic": "Eagon Approach Tear_6",
+      "en": "Over here, don't dally!",
+      "tr": "Şuraya, oyalanma!"
+    },
+    {
+      "id": "EagonApproachTear_7",
+      "topic": "Eagon Approach Tear_7",
+      "en": "Over here, don't dally!",
+      "tr": "Şuraya, oyalanma!"
+    },
+    {
+      "id": "EagonApproachTear_8",
+      "topic": "Eagon Approach Tear_8",
+      "en": "Over here, don't dally!",
+      "tr": "Şuraya, oyalanma!"
+    },
+    {
+      "id": "EagonApproachTear_9",
+      "topic": "Eagon Approach Tear_9",
+      "en": "Exile, we have yet to unravel this one!",
+      "tr": "Sürgün, bunu henüz çözmedik!"
+    },
+    {
+      "id": "EagonApproachTear_10",
+      "topic": "Eagon Approach Tear_10",
+      "en": "Exile, we have yet to unravel this one!",
+      "tr": "Sürgün, bunu henüz çözmedik!"
+    },
+    {
+      "id": "EagonApproachTear_11",
+      "topic": "Eagon Approach Tear_11",
+      "en": "Exile, we have yet to unravel this one!",
+      "tr": "Sürgün, bunu henüz çözmedik!"
+    },
+    {
+      "id": "EagonApproachTear_12",
+      "topic": "Eagon Approach Tear_12",
+      "en": "Exile, we have yet to unravel this one!",
+      "tr": "Sürgün, bunu henüz çözmedik!"
+    },
+    {
+      "id": "EagonApproachTear_13",
+      "topic": "Eagon Approach Tear_13",
+      "en": "Look, exile - a fresh tear!",
+      "tr": "Bak sürgün, taze bir yırtık!"
+    },
+    {
+      "id": "EagonApproachTear_14",
+      "topic": "Eagon Approach Tear_14",
+      "en": "Look, exile - a fresh tear!",
+      "tr": "Bak sürgün, taze bir yırtık!"
+    },
+    {
+      "id": "EagonApproachTear_15",
+      "topic": "Eagon Approach Tear_15",
+      "en": "Look, exile - a fresh tear!",
+      "tr": "Bak sürgün, taze bir yırtık!"
+    },
+    {
+      "id": "EagonApproachTear_16",
+      "topic": "Eagon Approach Tear_16",
+      "en": "Look, exile - a fresh tear!",
+      "tr": "Bak sürgün, taze bir yırtık!"
+    },
+    {
+      "id": "EagonFinalMapStartTwo",
+      "topic": "Eagon Final Map Start Two",
+      "en": "We've made it. Search for the memory kernel here and I will come to you!",
+      "tr": "Başardık. Burada anı çekirdeğini ara, ben sana gelirim!"
+    },
+    {
+      "id": "EagonFinalMapEndTwo",
+      "topic": "Eagon Final Map End Two",
+      "en": "Please, allow me to extract the location...",
+      "tr": "İzin ver, konumu çıkarayım..."
+    },
+    {
+      "id": "EagonMemoryExtractedTwo",
+      "topic": "Eagon Memory Extracted Two",
+      "en": "I have it. Now back to the map device.",
+      "tr": "Aldım. Şimdi Map Device'a dön."
+    },
+    {
+      "id": "EagonPinnacleOpenTwo",
+      "topic": "Eagon Pinnacle Open Two",
+      "en": "Hopefully this time we will have <i>{longer} to speak with her. Time to move.",
+      "tr": "Umarım bu sefer onunla konuşmak için <i>{daha fazla} vaktimiz olur. Hadi gidelim."
+    },
+    {
+      "id": "EagonSeesChildZanaTwo",
+      "topic": "Eagon Sees Child Zana Two",
+      "en": "Another memory... An innocent moment between parent and child... distorted by the chaotic nature of the Atlas...",
+      "tr": "Bir anı daha... Ebeveyn ile çocuk arasında masum bir an... Atlas'ın kaotik doğası tarafından çarpıtılmış..."
+    },
+    {
+      "id": "EagonAfterSecondPinnacleOne",
+      "topic": "Eagon After Second Pinnacle One",
+      "en": "Zana - wait! I must speak with you. I must understand!",
+      "tr": "Zana, dur! Seninle konuşmalıyım. Anlamalıyım!"
+    },
+    {
+      "id": "EagonAfterSecondPinnacleTwo",
+      "topic": "Eagon After Second Pinnacle Two",
+      "en": "But... why?",
+      "tr": "Ama... neden?"
+    },
+    {
+      "id": "EagonAfterSecondPinnacleThree",
+      "topic": "Eagon After Second Pinnacle Three",
+      "en": "No. Come back! Just a little longer, please!",
+      "tr": "Hayır. Geri gel! Biraz daha, lütfen!"
+    },
+    {
+      "id": "EagonFinalMapStartThree",
+      "topic": "Eagon Final Map Start Three",
+      "en": "Go, exile. Locate the kernel and depose it.",
+      "tr": "Git, sürgün. Çekirdeği bul ve çıkar."
+    },
+    {
+      "id": "EagonMemoryExtractedThree",
+      "topic": "Eagon Memory Extracted Three",
+      "en": "That's it. We have what we need. Let us meet back at the device at once.",
+      "tr": "İşte bu. İhtiyacımız olan elimizde. Hemen cihazın başında buluşalım."
+    },
+    {
+      "id": "EagonPinnacleOpenThree",
+      "topic": "Eagon Pinnacle Open Three",
+      "en": "Time to finally get answers. I am ready... <i>{Are you}?",
+      "tr": "Sonunda cevap alma vakti. Hazırım... <i>{Sen hazır mısın}?"
+    },
+    {
+      "id": "EagonSeesChildZanaThree",
+      "topic": "Eagon Sees Child Zana Three",
+      "en": "Significant memories for a child... But a drop in a pool of insignificance to someone grown. Everything, a matter of perspective.",
+      "tr": "Bir çocuk için önemli anılar... Ama yetişkin biri için bir havuzdaki önemsizlik damlası. Her şey bakış açısı meselesi."
+    },
+    {
+      "id": "EagonAfterThirdPinnacleOne",
+      "topic": "Eagon After Third Pinnacle One",
+      "en": "Now, I must know... What is the meaning of this?",
+      "tr": "Şimdi bilmem lazım... Bunun anlamı ne?"
+    },
+    {
+      "id": "EagonAfterThirdPinnacleTwo",
+      "topic": "Eagon After Third Pinnacle Two",
+      "en": "The tear... It remains open! Let us speak to my sister.",
+      "tr": "Yırtık... Hâlâ açık! Kız kardeşimle konuşalım."
+    },
+    {
+      "id": "EagonAfterThirdPinnacleThree",
+      "topic": "Eagon After Third Pinnacle Three",
+      "en": "Incredible! It allows us access. Let us speak to my sister!",
+      "tr": "İnanılmaz! Bize erişim izni veriyor. Kız kardeşimle konuşalım!"
+    },
+    {
+      "id": "EagonZanaConvoOne",
+      "topic": "Eagon Zana Convo One",
+      "en": "It is true that I have pursued you, relentlessly so. But it is only to know your mind. To know your brilliance... and to save you.",
+      "tr": "Seni acımasızca takip ettiğim doğru. Ama tek amacım zihnini bilmek. Dehanı bilmek... ve seni kurtarmak."
+    },
+    {
+      "id": "EagonZanaConvoTwo",
+      "topic": "Eagon Zana Convo Two",
+      "en": "Forgive me, but this cryptic <i>{nonsense} only drives me further into despair of not knowing. Be plain with me. Tell me the truth.",
+      "tr": "Affet beni, ama bu muğlak <i>{saçmalık} bilmemenin umutsuzluğuna beni daha da sürüklüyor. Açık konuş. Bana gerçeği söyle."
+    },
+    {
+      "id": "EagonZanaConvoThree",
+      "topic": "Eagon Zana Convo Three",
+      "en": "To destroy what?",
+      "tr": "Neyi yok etmek?"
+    },
+    {
+      "id": "EagonZanaConvoFour",
+      "topic": "Eagon Zana Convo Four",
+      "en": "But... <i>{why}? Let us do this together. From the outside... Why must you suffer endlessly here to achieve this?",
+      "tr": "Ama... <i>{neden}? Bunu birlikte yapalım. Dışarıdan... Bunu başarmak için neden burada sonsuza dek acı çekmek zorundasın?"
+    },
+    {
+      "id": "EagonZanaConvoFive",
+      "topic": "Eagon Zana Convo Five",
+      "en": "Sister, please... Let me help you.",
+      "tr": "Kardeşim, lütfen... Yardım etmeme izin ver."
+    },
+    {
+      "id": "EagonZanaConvoSix",
+      "topic": "Eagon Zana Convo Six",
+      "en": "What...? What do you mean?",
+      "tr": "Ne...? Ne demek istiyorsun?"
+    },
+    {
+      "id": "EagonZanaConvoSeven",
+      "topic": "Eagon Zana Convo Seven",
+      "en": "No! Wait!",
+      "tr": "Hayır! Dur!"
+    },
+    {
+      "id": "EagonUnlockTear_Random",
+      "topic": "Eagon Unlock Tear_Random",
+      "en": "Meet me back at the device.",
+      "tr": "Cihazın başında buluşalım."
+    },
+    {
+      "id": "EagonUnlockTear_2",
+      "topic": "Eagon Unlock Tear_2",
+      "en": "Meet me back at the device.",
+      "tr": "Cihazın başında buluşalım."
+    },
+    {
+      "id": "EagonUnlockTear_3",
+      "topic": "Eagon Unlock Tear_3",
+      "en": "Meet me back at the device.",
+      "tr": "Cihazın başında buluşalım."
+    },
+    {
+      "id": "EagonUnlockTear_4",
+      "topic": "Eagon Unlock Tear_4",
+      "en": "Meet me back at the device.",
+      "tr": "Cihazın başında buluşalım."
+    },
+    {
+      "id": "EagonUnlockTear_5",
+      "topic": "Eagon Unlock Tear_5",
+      "en": "I have the coordinates.",
+      "tr": "Koordinatlar bende."
+    },
+    {
+      "id": "EagonUnlockTear_6",
+      "topic": "Eagon Unlock Tear_6",
+      "en": "I have the coordinates.",
+      "tr": "Koordinatlar bende."
+    },
+    {
+      "id": "EagonUnlockTear_7",
+      "topic": "Eagon Unlock Tear_7",
+      "en": "I have the coordinates.",
+      "tr": "Koordinatlar bende."
+    },
+    {
+      "id": "EagonUnlockTear_8",
+      "topic": "Eagon Unlock Tear_8",
+      "en": "I have the coordinates.",
+      "tr": "Koordinatlar bende."
+    },
+    {
+      "id": "EagonUnlockTear_9",
+      "topic": "Eagon Unlock Tear_9",
+      "en": "Success. Return to the device when you are ready.",
+      "tr": "Başarı. Hazır olunca cihaza dön."
+    },
+    {
+      "id": "EagonUnlockTear_10",
+      "topic": "Eagon Unlock Tear_10",
+      "en": "Success. Return to the device when you are ready.",
+      "tr": "Başarı. Hazır olunca cihaza dön."
+    },
+    {
+      "id": "EagonUnlockTear_11",
+      "topic": "Eagon Unlock Tear_11",
+      "en": "Success. Return to the device when you are ready.",
+      "tr": "Başarı. Hazır olunca cihaza dön."
+    },
+    {
+      "id": "EagonUnlockTear_12",
+      "topic": "Eagon Unlock Tear_12",
+      "en": "Success. Return to the device when you are ready.",
+      "tr": "Başarı. Hazır olunca cihaza dön."
+    },
+    {
+      "id": "EagonExtractMemory_Random",
+      "topic": "Eagon Extract Memory_Random",
+      "en": "One moment, exile!",
+      "tr": "Bir dakika, sürgün!"
+    },
+    {
+      "id": "EagonExtractMemory_2",
+      "topic": "Eagon Extract Memory_2",
+      "en": "One moment, exile!",
+      "tr": "Bir dakika, sürgün!"
+    },
+    {
+      "id": "EagonExtractMemory_3",
+      "topic": "Eagon Extract Memory_3",
+      "en": "One moment, exile!",
+      "tr": "Bir dakika, sürgün!"
+    },
+    {
+      "id": "EagonExtractMemory_4",
+      "topic": "Eagon Extract Memory_4",
+      "en": "One moment, exile!",
+      "tr": "Bir dakika, sürgün!"
+    },
+    {
+      "id": "EagonExtractMemory_5",
+      "topic": "Eagon Extract Memory_5",
+      "en": "I shall extract the location.",
+      "tr": "Konumu çıkaracağım."
+    },
+    {
+      "id": "EagonExtractMemory_6",
+      "topic": "Eagon Extract Memory_6",
+      "en": "I shall extract the location.",
+      "tr": "Konumu çıkaracağım."
+    },
+    {
+      "id": "EagonExtractMemory_7",
+      "topic": "Eagon Extract Memory_7",
+      "en": "Allow me!",
+      "tr": "İzin ver!"
+    },
+    {
+      "id": "EagonExtractMemory_8",
+      "topic": "Eagon Extract Memory_8",
+      "en": "Allow me!",
+      "tr": "İzin ver!"
+    },
+    {
+      "id": "EagonExtractMemory_9",
+      "topic": "Eagon Extract Memory_9",
+      "en": "Allow me!",
+      "tr": "İzin ver!"
+    },
+    {
+      "id": "EagonExtractMemory_10",
+      "topic": "Eagon Extract Memory_10",
+      "en": "Allow me! ",
+      "tr": "İzin ver!"
+    },
+    {
+      "id": "EagonExtractMemory_11",
+      "topic": "Eagon Extract Memory_11",
+      "en": "This shouldn't take a moment.",
+      "tr": "Bu bir dakika sürmez."
+    },
+    {
+      "id": "EagonExtractMemory_12",
+      "topic": "Eagon Extract Memory_12",
+      "en": "This shouldn't take a moment.",
+      "tr": "Bu bir dakika sürmez."
+    },
+    {
+      "id": "EagonExtractMemory_13",
+      "topic": "Eagon Extract Memory_13",
+      "en": "This shouldn't take a moment.",
+      "tr": "Bu bir dakika sürmez."
+    },
+    {
+      "id": "EagonExtractMemory_14",
+      "topic": "Eagon Extract Memory_14",
+      "en": "This shouldn't take a moment.",
+      "tr": "Bu bir dakika sürmez."
+    },
+    {
+      "id": "EagonExtractMemory_15",
+      "topic": "Eagon Extract Memory_15",
+      "en": "Right, where was I...?",
+      "tr": "Tamam, nerede kalmıştım...?"
+    },
+    {
+      "id": "EagonExtractMemory_16",
+      "topic": "Eagon Extract Memory_16",
+      "en": "Right, where was I...?",
+      "tr": "Tamam, nerede kalmıştım...?"
+    },
+    {
+      "id": "EagonExtractMemory_17",
+      "topic": "Eagon Extract Memory_17",
+      "en": "Right, where was I...?",
+      "tr": "Tamam, nerede kalmıştım...?"
+    },
+    {
+      "id": "EagonExtractMemory_18",
+      "topic": "Eagon Extract Memory_18",
+      "en": "Right, where was I...?",
+      "tr": "Tamam, nerede kalmıştım...?"
+    },
+    {
+      "id": "EagonExtractMemory_19",
+      "topic": "Eagon Extract Memory_19",
+      "en": "Right, where was I...?",
+      "tr": "Tamam, nerede kalmıştım...?"
+    },
+    {
+      "id": "EagonExtractMemory_20",
+      "topic": "Eagon Extract Memory_20",
+      "en": "Here we go, once more.",
+      "tr": "Hadi bir kez daha."
+    },
+    {
+      "id": "EagonExtractMemory_21",
+      "topic": "Eagon Extract Memory_21",
+      "en": "Here we go, once more.",
+      "tr": "Hadi bir kez daha."
+    },
+    {
+      "id": "EagonExtractMemory_22",
+      "topic": "Eagon Extract Memory_22",
+      "en": "Here we go, once more.",
+      "tr": "Hadi bir kez daha."
+    },
+    {
+      "id": "EagonExtractMemory_23",
+      "topic": "Eagon Extract Memory_23",
+      "en": "Here we go, once more.",
+      "tr": "Hadi bir kez daha."
+    },
+    {
+      "id": "EagonExtractMemory_24",
+      "topic": "Eagon Extract Memory_24",
+      "en": "Here we go, once more.",
+      "tr": "Hadi bir kez daha."
+    },
+    {
+      "id": "EagonOpenGateway_Random",
+      "topic": "Eagon Open Gateway_Random",
+      "en": "It is ready.",
+      "tr": "Hazır."
+    },
+    {
+      "id": "EagonOpenGateway_2",
+      "topic": "Eagon Open Gateway_2",
+      "en": "It is ready.",
+      "tr": "Hazır."
+    },
+    {
+      "id": "EagonOpenGateway_3",
+      "topic": "Eagon Open Gateway_3",
+      "en": "It is ready.",
+      "tr": "Hazır."
+    },
+    {
+      "id": "EagonOpenGateway_4",
+      "topic": "Eagon Open Gateway_4",
+      "en": "It is ready.",
+      "tr": "Hazır."
+    },
+    {
+      "id": "EagonOpenGateway_5",
+      "topic": "Eagon Open Gateway_5",
+      "en": "It is ready.",
+      "tr": "Hazır."
+    },
+    {
+      "id": "EagonOpenGateway_6",
+      "topic": "Eagon Open Gateway_6",
+      "en": "It worked. Let us proceed.",
+      "tr": "İşe yaradı. Devam edelim."
+    },
+    {
+      "id": "EagonOpenGateway_7",
+      "topic": "Eagon Open Gateway_7",
+      "en": "It worked. Let us proceed.",
+      "tr": "İşe yaradı. Devam edelim."
+    },
+    {
+      "id": "EagonOpenGateway_8",
+      "topic": "Eagon Open Gateway_8",
+      "en": "It worked. Let us proceed.",
+      "tr": "İşe yaradı. Devam edelim."
+    },
+    {
+      "id": "EagonOpenGateway_9",
+      "topic": "Eagon Open Gateway_9",
+      "en": "It worked. Let us proceed.",
+      "tr": "İşe yaradı. Devam edelim."
+    },
+    {
+      "id": "EagonOpenGateway_10",
+      "topic": "Eagon Open Gateway_10",
+      "en": "The thread is revealed.",
+      "tr": "İp ortaya çıktı."
+    },
+    {
+      "id": "EagonOpenGateway_11",
+      "topic": "Eagon Open Gateway_11",
+      "en": "The thread is revealed.",
+      "tr": "İp ortaya çıktı."
+    },
+    {
+      "id": "EagonOpenGateway_12",
+      "topic": "Eagon Open Gateway_12",
+      "en": "The thread is revealed.",
+      "tr": "İp ortaya çıktı."
+    },
+    {
+      "id": "EagonOpenGateway_13",
+      "topic": "Eagon Open Gateway_13",
+      "en": "The thread is revealed.",
+      "tr": "İp ortaya çıktı."
+    },
+    {
+      "id": "EagonOpenGateway_14",
+      "topic": "Eagon Open Gateway_14",
+      "en": "As expected.",
+      "tr": "Beklendiği gibi."
+    },
+    {
+      "id": "EagonOpenGateway_15",
+      "topic": "Eagon Open Gateway_15",
+      "en": "As expected.",
+      "tr": "Beklendiği gibi."
+    },
+    {
+      "id": "EagonOpenGateway_16",
+      "topic": "Eagon Open Gateway_16",
+      "en": "As expected.",
+      "tr": "Beklendiği gibi."
+    },
+    {
+      "id": "EagonOpenGateway_17",
+      "topic": "Eagon Open Gateway_17",
+      "en": "As expected.",
+      "tr": "Beklendiği gibi."
+    },
+    {
+      "id": "EagonOpenGateway_18",
+      "topic": "Eagon Open Gateway_18",
+      "en": "As expected.",
+      "tr": "Beklendiği gibi."
+    },
+    {
+      "id": "EagonOpenGateway_19",
+      "topic": "Eagon Open Gateway_19",
+      "en": "Go now.",
+      "tr": "Şimdi git."
+    },
+    {
+      "id": "EagonOpenGateway_20",
+      "topic": "Eagon Open Gateway_20",
+      "en": "Go now.",
+      "tr": "Şimdi git."
+    },
+    {
+      "id": "EagonOpenGateway_21",
+      "topic": "Eagon Open Gateway_21",
+      "en": "Go now.",
+      "tr": "Şimdi git."
+    },
+    {
+      "id": "EagonOpenGateway_22",
+      "topic": "Eagon Open Gateway_22",
+      "en": "Go now.",
+      "tr": "Şimdi git."
+    },
+    {
+      "id": "EagonOpenGateway_23",
+      "topic": "Eagon Open Gateway_23",
+      "en": "Go now.",
+      "tr": "Şimdi git."
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_Random",
+      "topic": "Eagon_Wild_Boss Callout_Random",
+      "en": "Be careful!",
+      "tr": "Dikkatli ol!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_2",
+      "topic": "Eagon_Wild_Boss Callout_2",
+      "en": "Be careful!",
+      "tr": "Dikkatli ol!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_3",
+      "topic": "Eagon_Wild_Boss Callout_3",
+      "en": "Be careful!",
+      "tr": "Dikkatli ol!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_4",
+      "topic": "Eagon_Wild_Boss Callout_4",
+      "en": "Quickly - you must save her!",
+      "tr": "Çabuk, onu kurtarmalısın!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_5",
+      "topic": "Eagon_Wild_Boss Callout_5",
+      "en": "Quickly - you must save her!",
+      "tr": "Çabuk, onu kurtarmalısın!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_6",
+      "topic": "Eagon_Wild_Boss Callout_6",
+      "en": "Quickly - you must save her!",
+      "tr": "Çabuk, onu kurtarmalısın!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_7",
+      "topic": "Eagon_Wild_Boss Callout_7",
+      "en": "She weakens. Hurry now!",
+      "tr": "Zayıflıyor. Acele et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_8",
+      "topic": "Eagon_Wild_Boss Callout_8",
+      "en": "She weakens. Hurry now!",
+      "tr": "Zayıflıyor. Acele et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_9",
+      "topic": "Eagon_Wild_Boss Callout_9",
+      "en": "She weakens. Hurry now!",
+      "tr": "Zayıflıyor. Acele et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_10",
+      "topic": "Eagon_Wild_Boss Callout_10",
+      "en": "The time is now! Destroy this memory!",
+      "tr": "Vakit şimdi! Bu anıyı yok et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_11",
+      "topic": "Eagon_Wild_Boss Callout_11",
+      "en": "The time is now! Destroy this memory!",
+      "tr": "Vakit şimdi! Bu anıyı yok et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_12",
+      "topic": "Eagon_Wild_Boss Callout_12",
+      "en": "Hurry, exile! Lay waste to her tormentor!",
+      "tr": "Acele et, sürgün! Ona işkence edeni yerle bir et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_13",
+      "topic": "Eagon_Wild_Boss Callout_13",
+      "en": "Hurry, exile! Lay waste to her tormentor!",
+      "tr": "Acele et, sürgün! Ona işkence edeni yerle bir et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_14",
+      "topic": "Eagon_Wild_Boss Callout_14",
+      "en": "Hurry, exile! Lay waste to her tormentor!",
+      "tr": "Acele et, sürgün! Ona işkence edeni yerle bir et!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_15",
+      "topic": "Eagon_Wild_Boss Callout_15",
+      "en": "Protect her at all costs, exile!",
+      "tr": "Ne pahasına olursa olsun onu koru, sürgün!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_16",
+      "topic": "Eagon_Wild_Boss Callout_16",
+      "en": "Protect her at all costs, exile!",
+      "tr": "Ne pahasına olursa olsun onu koru, sürgün!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_17",
+      "topic": "Eagon_Wild_Boss Callout_17",
+      "en": "Protect her at all costs, exile!",
+      "tr": "Ne pahasına olursa olsun onu koru, sürgün!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_18",
+      "topic": "Eagon_Wild_Boss Callout_18",
+      "en": "Wait!",
+      "tr": "Dur!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_19",
+      "topic": "Eagon_Wild_Boss Callout_19",
+      "en": "Wait!",
+      "tr": "Dur!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_20",
+      "topic": "Eagon_Wild_Boss Callout_20",
+      "en": "Wait!",
+      "tr": "Dur!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_21",
+      "topic": "Eagon_Wild_Boss Callout_21",
+      "en": "Go!",
+      "tr": "Git!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_22",
+      "topic": "Eagon_Wild_Boss Callout_22",
+      "en": "Go!",
+      "tr": "Git!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_23",
+      "topic": "Eagon_Wild_Boss Callout_23",
+      "en": "Go!",
+      "tr": "Git!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_24",
+      "topic": "Eagon_Wild_Boss Callout_24",
+      "en": "The balance tips in our favour!",
+      "tr": "Denge lehimize dönüyor!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_25",
+      "topic": "Eagon_Wild_Boss Callout_25",
+      "en": "The balance tips in our favour!",
+      "tr": "Denge lehimize dönüyor!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_26",
+      "topic": "Eagon_Wild_Boss Callout_26",
+      "en": "The balance tips in our favour!",
+      "tr": "Denge lehimize dönüyor!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_27",
+      "topic": "Eagon_Wild_Boss Callout_27",
+      "en": "That's it, exile! Don't stop now!",
+      "tr": "İşte bu, sürgün! Şimdi durma!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_28",
+      "topic": "Eagon_Wild_Boss Callout_28",
+      "en": "That's it, exile! Don't stop now!",
+      "tr": "İşte bu, sürgün! Şimdi durma!"
+    },
+    {
+      "id": "Eagon_Wild_BossCallout_29",
+      "topic": "Eagon_Wild_Boss Callout_29",
+      "en": "That's it, exile! Don't stop now!",
+      "tr": "İşte bu, sürgün! Şimdi durma!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_Random",
+      "topic": "Eagon_Wild_Boss Kill Callout_Random",
+      "en": "A sound execution!",
+      "tr": "Sağlam bir infaz!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_2",
+      "topic": "Eagon_Wild_Boss Kill Callout_2",
+      "en": "A sound execution!",
+      "tr": "Sağlam bir infaz!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_3",
+      "topic": "Eagon_Wild_Boss Kill Callout_3",
+      "en": "A sound execution!",
+      "tr": "Sağlam bir infaz!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_4",
+      "topic": "Eagon_Wild_Boss Kill Callout_4",
+      "en": "It is done!",
+      "tr": "Bitti!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_5",
+      "topic": "Eagon_Wild_Boss Kill Callout_5",
+      "en": "It is done!",
+      "tr": "Bitti!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_6",
+      "topic": "Eagon_Wild_Boss Kill Callout_6",
+      "en": "It is done!",
+      "tr": "Bitti!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_7",
+      "topic": "Eagon_Wild_Boss Kill Callout_7",
+      "en": "Well done!",
+      "tr": "Aferin!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_8",
+      "topic": "Eagon_Wild_Boss Kill Callout_8",
+      "en": "Well done!",
+      "tr": "Aferin!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_9",
+      "topic": "Eagon_Wild_Boss Kill Callout_9",
+      "en": "Well done!",
+      "tr": "Aferin!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_10",
+      "topic": "Eagon_Wild_Boss Kill Callout_10",
+      "en": "The horror recedes!",
+      "tr": "Dehşet çekiliyor!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_11",
+      "topic": "Eagon_Wild_Boss Kill Callout_11",
+      "en": "The horror recedes!",
+      "tr": "Dehşet çekiliyor!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_12",
+      "topic": "Eagon_Wild_Boss Kill Callout_12",
+      "en": "The horror recedes!",
+      "tr": "Dehşet çekiliyor!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_13",
+      "topic": "Eagon_Wild_Boss Kill Callout_13",
+      "en": "Her mind is eased!",
+      "tr": "Zihni rahatladı!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_14",
+      "topic": "Eagon_Wild_Boss Kill Callout_14",
+      "en": "Her mind is eased!",
+      "tr": "Zihni rahatladı!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_15",
+      "topic": "Eagon_Wild_Boss Kill Callout_15",
+      "en": "Her mind is eased!",
+      "tr": "Zihni rahatladı!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_16",
+      "topic": "Eagon_Wild_Boss Kill Callout_16",
+      "en": "You've done it!",
+      "tr": "Başardın!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_17",
+      "topic": "Eagon_Wild_Boss Kill Callout_17",
+      "en": "You've done it!",
+      "tr": "Başardın!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_18",
+      "topic": "Eagon_Wild_Boss Kill Callout_18",
+      "en": "You've done it!",
+      "tr": "Başardın!"
+    },
+    {
+      "id": "Eagon_Wild_BossKillCallout_19",
+      "topic": "Eagon_Wild_Boss Kill Callout_19",
+      "en": "You've done it!",
+      "tr": "Başardın!"
+    },
+    {
+      "id": "Eagon_P2_ReactionToAtlasChange",
+      "topic": "Eagon_P2_Reaction To Atlas Change",
+      "en": "I struggle to understand her. How can she believe this is the only way?\r\n\r\nShe has rearranged the very fabric of the Atlas. It's impressive, albeit... foreboding. But why? My ignorance leaves me fearful.\r\n\r\nIt is imperative that I understand the mechanisms by which she is shaping this reality. If we are fortunate, understanding <i>{how} she is shaping it might illuminate <i>{why}.\r\n\r\nZana believes she is doing the right thing... but her choices are putting us all in danger. Can she not see that?",
+      "tr": "Onu anlamakta zorlanıyorum. Bunun tek yol olduğuna nasıl inanabilir?\r\n\r\nAtlas'ın dokusunu baştan düzenlemiş. Etkileyici, ama bir o kadar da uğursuz. Peki neden? Cahilliğim beni korkutuyor.\r\n\r\nBu gerçekliği hangi mekanizmalarla şekillendirdiğini anlamam şart. Şansımız yaverse <i>{nasıl} şekillendirdiğini anlamak <i>{neden} şekillendirdiğine ışık tutabilir.\r\n\r\nZana doğru olanı yaptığına inanıyor... ama seçimleri hepimizi tehlikeye atıyor. Bunu görmüyor mu?"
+    },
+    {
+      "id": "Eagon_P2_BeginThoughtChasingQuest",
+      "topic": "Eagon_P2_Begin Thought Chasing Quest",
+      "en": "It's strange... when I returned, I found myself holding something. I've not seen anything like it, yet... I feel I know what must be done with it.\r\n\r\nI believe this object can isolate Zana's thoughts. We must find what Zana was thinking when she fractured the Atlas. If we can focus on her methods of reshaping, this might be <i>{exactly} what we need.\r\n\r\nHow such a fortuitous object ended up in my hand... Your guess is as good as mine. Take it. Venture into the Atlas once more. ",
+      "tr": "Tuhaf... döndüğümde elimde bir şey tutuyordum. Benzerini hiç görmedim, ama onunla ne yapılması gerektiğini biliyormuşum gibi hissediyorum.\r\n\r\nBu nesnenin Zana'nın düşüncelerini ayrıştırabileceğine inanıyorum. Atlas'ı parçalarken Zana'nın ne düşündüğünü bulmalıyız. Yeniden şekillendirme yöntemlerine odaklanabilirsek tam da <i>{ihtiyacımız olan} bu olabilir.\r\n\r\nBöylesine uygun bir nesnenin eline nasıl geçtiğini... senin tahminin benimki kadar iyi. Al onu. Atlas'a bir kez daha açıl."
+    },
+    {
+      "id": "Eagon_P2_FirstMissionSuccess",
+      "topic": "Eagon_P2_First Mission Success",
+      "en": "This is it. The embodiment of her residual thought. A veritable treasure trove of information... and yes, trinkets for you, I'm sure - don't you worry, my friend! \r\n\r\nIf my calculations are correct, we can travel into her thought now that you've dealt with the threats surrounding it.",
+      "tr": "İşte bu. Artık kalıntısı kalan düşüncesinin vücut bulmuş hâli. Tam bir bilgi hazinesi... ve evet, sana da biblolar var elbette, endişelenme dostum!\r\n\r\nHesaplarım doğruysa, çevresindeki tehditleri hallettiğine göre şimdi onun düşüncesinin içine yolculuk edebiliriz."
+    },
+    {
+      "id": "Eagon_P2_AfterFirstTemplarVault",
+      "topic": "Eagon_P2_After First Templar Vault",
+      "en": "Interesting... we haven't shaped Zana's exact thoughts... rather, we've extracted what Zana researched, but written from the perspective of those whose work she studied.\r\n\r\nI've never experienced anything like this. We are studying her studying. It's thrilling! And more importantly, it's progress.\r\n\r\nI did not anticipate the dangers our path created. Attempting to extract her thoughts thinned the dimensional barriers around the Atlas. Nothing you can't handle, I'm sure!\r\n\r\nWere the trinkets you retrieved to your liking, exile? Because I need to find more answers.",
+      "tr": "İlginç... Zana'nın tam düşüncelerini şekillendirmedik... daha çok Zana'nın araştırdığı şeyleri, onun incelediği kişilerin bakış açısından yazılmış hâlde çıkardık.\r\n\r\nBöyle bir şeyi hiç yaşamadım. Onun incelemesini inceliyoruz. Heyecan verici! Üstelik daha da önemlisi, ilerleme bu. \r\n\r\nYolumuzun yarattığı tehlikeleri öngörmemiştim. Düşüncelerini çıkarma girişimi Atlas çevresindeki boyutsal engelleri inceltti. Başa çıkamayacağın bir şey olmadığına eminim!\r\n\r\nGetirdiğin biblolar hoşuna gitti mi, sürgün? Çünkü daha fazla cevap bulmam gerekiyor."
+    },
+    {
+      "id": "Eagon_P2_FirstFoundCurrency",
+      "topic": "Eagon_P2_First Found Currency",
+      "en": "Excellent work. This confirms we can track down more of Zana's relevant thoughts. I propose we spread out our explorations of this new Atlas. Perhaps the fracturing has a purpose...",
+      "tr": "Mükemmel iş. Bu, Zana'nın ilgili düşüncelerinden daha fazlasının izini sürebileceğimizi doğruluyor. Bu yeni Atlas'ta keşiflerimizi dağıtmayı öneriyorum. Belki parçalanmanın bir amacı vardır..."
+    },
+    {
+      "id": "Eagon_P2_OnEagonsHistory",
+      "topic": "Eagon_P2_On Eagons History",
+      "en": "I've been thinking. If I am not Valdo's bastard, why was the family who raised me so distressed by my questioning? The maid was familiar enough with the man to <i>{hum his favourite tune.}\r\n\r\nPossibilities race through my mind. Perhaps only the maid knew Valdo? Perhaps my foster family despised the Caeseriuses? Perhaps I am not Valdo's child, but Zana's? I could go on... no theory feels quite right.\r\n\r\nThe unfortunate conclusion looming before me is: my memories might not be my own. Be they fabrications, or someone else's, I cannot proclaim with confidence that my history is even real.",
+      "tr": "Düşünüyordum. Valdo'nun piçi değilsem, beni büyüten aile soruşturmalarım karşısında neden bu kadar tedirgindi? Hizmetçi adamı <i>{en sevdiği şarkıyı mırıldanacak} kadar tanıyordu.\r\n\r\nİhtimaller aklımda yarışıyor. Belki Valdo'yu yalnızca hizmetçi tanıyordu? Belki bakıcı ailem Caeserius'lardan nefret ediyordu? Belki Valdo'nun değil, Zana'nın çocuğuyum? Devam edebilirim... hiçbir teori tam oturmuyor.\r\n\r\nÖnümde beliren talihsiz sonuç şu: anılarım bana ait olmayabilir. Uydurma olsunlar, başkasına ait olsunlar, tarihimin gerçek olduğunu bile güvenle söyleyemem."
+    },
+    {
+      "id": "Eagon_P2_AllTemplarVaultsWitnessed",
+      "topic": "Eagon_P2_All Templar Vaults Witnessed",
+      "en": "Thank you, exile. I am beginning to understand what Zana's plans are. Unfortunately, by the time we can put this understanding to action... it is probable that Zana will be lost.\r\n\r\nFrom what we've gathered, Zana has created her own map device, and used some separate arcana to amplify her shaping abilities. \r\n\r\nPinpointing her location <i>{now} will be... difficult, to put it mildly. Her reshaping of the Atlas is tactical. She has hidden the Nexus, where she likely resides.\r\n\r\nBut why shed her memories to destroy the Atlas? Who is she trying to stop? Does she not see that she is creating more danger? We don't yet have the full picture.",
+      "tr": "Sağ ol, sürgün. Zana'nın planlarını anlamaya başlıyorum. Ne yazık ki bu anlayışı eyleme dökebildiğimizde... büyük ihtimalle Zana kaybolmuş olacak.\r\n\r\nToplayabildiklerimize göre Zana kendi map device'ını yaratmış ve şekillendirme yeteneklerini güçlendirmek için ayrı bir arkana kullanmış.\r\n\r\nKonumunu <i>{şimdi} belirlemek... en hafif tabirle zor olacak. Atlas'ı yeniden şekillendirmesi taktik. Büyük ihtimalle kaldığı yer olan Nexus'u saklamış.\r\n\r\nPeki Atlas'ı yok etmek için neden anılarını döküyor? Kimi durdurmaya çalışıyor? Daha fazla tehlike yarattığını görmüyor mu? Henüz resmin tamamına sahip değiliz."
+    },
+    {
+      "id": "Eagon_P2_WhatsNext",
+      "topic": "Eagon_P2_Whats Next",
+      "en": "This may sound strange, but I feel... if I knew who I was, it would help us stop Zana. \r\n\r\nWhen we found her, she was genuinely surprised to see me. It threw her off... and at that moment, I saw her conviction falter. \r\n\r\nAm I... her weakness? She said \"<i>{I} must not understand.\" Did she keep me away for a specific reason? Next time we meet, I want to disarm her further.\r\n\r\nWe must find where Zana is located. We may not be able to stop her... but she could stop herself.",
+      "tr": "Garip gelebilir ama... kim olduğumu bilsem Zana'yı durdurmamıza yardım ederdi gibi hissediyorum.\r\n\r\nOnu bulduğumuzda beni görünce gerçekten şaşırdı. Bu onu sarstı... ve o an kararlılığının sendelediğini gördüm.\r\n\r\nBen... onun zayıflığı mıyım? \"<i>{Ben} anlamamalıyım\" dedi. Beni belirli bir sebeple mi uzak tuttu? Bir sonraki karşılaşmamızda onu daha da silahsızlandırmak istiyorum.\r\n\r\nZana'nın nerede olduğunu bulmalıyız. Onu durduramayabiliriz... ama kendini durdurabilir."
+    },
+    {
+      "id": "Eagon_P2_OnSubstance",
+      "topic": "Eagon_P2_On Substance",
+      "en": "That substance... it reminds me of a Templar device, though what we've found is only an approximation. The Thought Extractor, it was called. I've always wanted to try one... within ethical parameters, of course!\r\n\r\nA favourite of Templar interrogators, it could project someone's thoughts as visions directly into the mind of the interrogator. It was able to extract truths from even the most suppressed recesses of one's mind.\r\n\r\nMemories are not too different from thoughts. We should be able to use this substance and extract the information we need from Zana's mind.",
+      "tr": "Bu madde... bana bir Tapınakçı aletini hatırlatıyor, gerçi bulduğumuz yalnızca bir benzeri. Adı Düşünce Çıkarıcıydı. Hep denemek istemişimdir... elbette etik sınırlar içinde!\r\n\r\nTapınakçı sorgucularının gözdesiydi; birinin düşüncelerini görüntü olarak doğrudan sorgucunun zihnine yansıtabiliyordu. Zihnin en bastırılmış köşelerinden bile gerçekleri çekip çıkarabiliyordu.\r\n\r\nAnılar düşüncelerden o kadar da farklı değil. Bu maddeyi kullanıp ihtiyacımız olan bilgiyi Zana'nın zihninden çıkarabilmeliyiz."
+    },
+    {
+      "id": "Eagon_P2_OnFindingMoreSubstance",
+      "topic": "Eagon_P2_On Finding More Substance",
+      "en": "I am certain there is more of this to be found. Its appearance is a byproduct of Zana's reshaping of the Atlas.\r\n\r\nZana's meddling has seemingly created this substance from her memories, an unintended residue of her tangential thoughts while constructing corporeal manifestations of these principal moments... given a physical form restricted by the framework of her singular lived experience. Obviously!\r\n\r\nOh, right - let me simplify it for you: find more of that substance!",
+      "tr": "Bundan daha fazlasının bulunabileceğine eminim. Ortaya çıkması, Zana'nın Atlas'ı yeniden şekillendirmesinin yan ürünü.\r\n\r\nZana'nın müdahalesi bu maddeyi anılarından yaratmış gibi görünüyor; bu temel anların bedensel tezahürlerini inşa ederken ortaya çıkan, planlanmamış yan düşüncelerinin bir kalıntısı... tek bir yaşanmış deneyimin çerçevesiyle kısıtlanmış fiziksel bir biçim almış. Tabii ki!\r\n\r\nAh, doğru, senin için basitleştireyim: o maddeden daha fazla bul!"
+    },
+    {
+      "id": "Eagon_P2_OnZana",
+      "topic": "Eagon_P2_On Zana",
+      "en": "I never wondered why I did not appear in any of Zana's writings. Obviously, as her secret half-brother, she would have no idea who I was... \r\n\r\nBut now I know that isn't true, I'm left questioning everything. I have never felt less in control. Let me tell you, I hate that, exile.\r\n\r\nWho am I to her? I am now pained by the thought that she loves me, yet I have left no impression on her life worthy of putting pen to paper.\r\n\r\nShe spent decades studying the Atlas, after our... <i>{her} father lost himself in pursuit of the Elder. Zana was the only person intelligent enough to stop him <i>{and} complete his mission of banishing the Elder. \r\n\r\nHer drive inspired me. I was going to surpass Valdo, and even Zana, in their accomplishments. I knew they'd be proud... if they knew who I was.  \r\n          \r\nIn a twisted way, I <i>{am} following in her footsteps. Just as she stopped the Shaper, I must stop Zana, to save her from what she could become.",
+      "tr": "Zana'nın yazılarının hiçbirinde neden yer almadığımı hiç merak etmedim. Tabii ki onun gizli üvey kardeşi olarak kim olduğumu bilemezdi...\r\n\r\nAma artık bunun doğru olmadığını bildiğime göre her şeyi sorguluyorum. Kendimi hiç bu kadar kontrolsüz hissetmemiştim. Söyleyeyim, bundan nefret ediyorum, sürgün.\r\n\r\nBen onun için kimim? Beni sevdiğini düşünmek acı veriyor, oysa hayatında kâğıda kaleme alınmaya değer bir iz bırakmamışım.\r\n\r\nBabamız... <i>{onun} babası Elder'ın peşinde kendini kaybettikten sonra onlarca yıl Atlas'ı inceledi. Zana, onu durduracak ve Elder'ı sürgün etme görevini <i>{tamamlayacak} kadar zeki tek kişiydi.\r\n\r\nAzmi bana ilham verdi. Valdo'yu, hatta Zana'yı bile başarılarda geçecektim. Kim olduğumu bilseler... gurur duyacaklarını biliyordum.\r\n\r\nÇarpık bir şekilde, <i>{gerçekten de} onun izinden gidiyorum. Tıpkı onun Shaper'ı durdurduğu gibi ben de Zana'yı olabileceği şeyden kurtarmak için durdurmalıyım."
+    },
+    {
+      "id": "Eagon_P2_OnTemplarVaults",
+      "topic": "Eagon_P2_On Templar Vaults",
+      "en": "It's not a literal place, if that's what you're asking. We did not just invade a Templar treasury. Like many things in the Atlas, the figurative must become tangible to be traversable.\r\n\r\nUnlike her memories, these Templar vaults are conceptual representations. A physical manifestation of their secured vaults is an apt allegory for the information Zana wanted to hide.",
+      "tr": "Gerçek bir yer değil, onu soruyorsan. Öylece bir Tapınakçı hazinesini basmadık. Atlas'taki pek çok şey gibi, mecazi olanın geçilebilir olması için somut hâle gelmesi gerekiyor.\r\n\r\nAnılarının aksine bu Tapınakçı kasaları kavramsal temsiller. Güvenlikli kasalarının fiziksel bir tezahürü, Zana'nın saklamak istediği bilgi için yerinde bir alegori."
+    },
+    {
+      "id": "Eagon_P2_OnIslasVault_A",
+      "topic": "Eagon_P2_On Islas Vault_A",
+      "en": "You say you know this \"Isla\"? Is she as unstable as she sounds?\r\n\r\nShe's been in contact with Zana, and recently. It's hard to believe she was once a Templar, when she's performing such bold and, frankly, dangerous experimentation.\r\n\r\nTo combine a map device with other magics, like runes, which draw power from differing arcanas... now that I've considered it a moment, it's actually inspired. Why did I never think of that?\r\n\r\nDifferent peoples created their own map devices. The designs changed, but the functionality was relatively constant. Why not engineer it further?\r\n\r\nI surmise that Zana has altered her own map device. I'm not sure how, but they must be powerful alterations, if she could reshape the Atlas so quickly. ",
+      "tr": "Bu \"Isla\"yı tanıdığını söylüyorsun? Kulağa geldiği kadar dengesiz mi?\r\n\r\nZana'yla irtibattaymış, hem de yakın zamanda. Böyle cüretkâr ve açıkçası tehlikeli deneyler yaparken bir zamanlar Tapınakçı olduğuna inanmak zor.\r\n\r\nBir map device'ı runler gibi farklı arkanalardan güç çeken başka büyülerle birleştirmek... bir an düşününce aslında ilham verici. Bunu neden hiç düşünmedim? \r\n\r\nFarklı halklar kendi map device'larını yaptı. Tasarımlar değişti ama işlevsellik görece sabit kaldı. Neden daha ileri götürülmesin?\r\n\r\nSanırım Zana kendi map device'ını değiştirmiş. Nasıl olduğunu bilmiyorum, ama Atlas'ı bu kadar hızlı yeniden şekillendirebildiyse güçlü değişiklikler olmalı."
+    },
+    {
+      "id": "Eagon_P2_OnIslasVault_B",
+      "topic": "Eagon_P2_On Islas Vault_B",
+      "en": "This \"Isla\" character seems... dodgy.\r\n\r\nShe's been in contact with Zana, and recently. It's hard to believe she was once a Templar, when she's performing such bold and, frankly, dangerous experimentation.\r\n\r\nTo combine a map device with other magics, like runes, which draw power from differing arcanas... now that I've considered it a moment, it's actually inspired. Why did I never think of that?\r\n\r\nDifferent peoples created their own map devices. The designs changed, but the functionality was relatively constant. Why not engineer it further?\r\n\r\nI surmise that Zana has altered her own map device. I'm not sure how, but they must be powerful alterations, if she could reshape the Atlas so quickly.",
+      "tr": "Bu \"Isla\" denen kişi... şüpheli görünüyor.\r\n\r\nZana'yla irtibattaymış, hem de yakın zamanda. Böyle cüretkâr ve açıkçası tehlikeli deneyler yaparken bir zamanlar Tapınakçı olduğuna inanmak zor.\r\n\r\nBir map device'ı runler gibi farklı arkanalardan güç çeken başka büyülerle birleştirmek... bir an düşününce aslında ilham verici. Bunu neden hiç düşünmedim?\r\n\r\nFarklı halklar kendi map device'larını yaptı. Tasarımlar değişti ama işlevsellik görece sabit kaldı. Neden daha ileri götürülmesin?\r\n\r\nSanırım Zana kendi map device'ını değiştirmiş. Nasıl olduğunu bilmiyorum, ama Atlas'ı bu kadar hızlı yeniden şekillendirebildiyse güçlü değişiklikler olmalı."
+    },
+    {
+      "id": "Eagon_P2_OnVenariusVault",
+      "topic": "Eagon_P2_On Venarius Vault",
+      "en": "I'm surprised that Zana would even <i>{consider} lessons from High Templar Venarius. He was the reason her father disappeared... he's undoubtedly a villain, but doubly so to her personally.\r\n\r\nMaybe she's looking at where he went wrong? Trying to barter with the Elder was absurd, in hindsight. The Elder ended up being a bigger threat than the interdimensional demons Venarius feared. \r\n\r\nThe Atlas is a beacon for powerful beings. It allows them access to Wraeclast, among other realms. And the number of entities being drawn toward the Atlas seems to only grow.\r\n\r\nI would quite enjoy seeing the High Templar's face upon hearing the Elder's defeat attracted three more Eldritch entities in its stead...",
+      "tr": "Zana'nın Yüce Tapınakçı Venarius'un derslerini <i>{ciddiye alması} beni şaşırtıyor. Babasının kaybolmasının sebebi oydu... şüphesiz bir kötü adam, ama onun için kişisel olarak iki kat fazlasıyla.\r\n\r\nBelki onun nerede yanlış yaptığına bakıyordur? Geriye dönüp bakınca Elder'la pazarlık etmeye çalışmak saçmaydı. Elder, Venarius'un korktuğu boyutlar arası iblislerden çok daha büyük bir tehdit çıktı.\r\n\r\nAtlas, güçlü varlıklar için bir fener. Onlara Wraeclast'a ve diğer diyarlara erişim sağlıyor. Atlas'a çekilen varlıkların sayısı yalnızca artıyor gibi.\r\n\r\nElder'ın yenilgisinin yerine üç ezoterik varlığı daha çektiğini duyunca Yüce Tapınakçı'nın yüzünü görmeyi çok isterdim..."
+    },
+    {
+      "id": "Eagon_P2_OnValdoVault",
+      "topic": "Eagon_P2_On Valdo Vault",
+      "en": "I've read about this Nexus of the Atlas. Sirus escaped into Oriath by obscuring his plans with a \"storm at the heart of the Atlas.\" That's also where the Shaper built his stronghold. \r\n\r\nI knew the Nexus was the Elder's dreamlands, but I did not realize the Atlas originally consisted <i>{only} of the dreamlands. \r\n\r\nIt's strange to imagine it as anything less than infinite. It feels only natural for the Atlas to contain multitudes. Were the Atlas's realms all created by Valdo?\r\n\r\nFor Zana to have such impressive powers... I'm certain that Zana's base of operations is the Nexus. However, her alterations to the Atlas have made identifying this \"Nexus\"... complicated.",
+      "tr": "Atlas'ın bu Nexus'u hakkında okudum. Sirus, planlarını \"Atlas'ın kalbindeki bir fırtına\"yla gizleyerek Oriath'a kaçtı. Shaper de kalesini orada kurmuştu.\r\n\r\nNexus'un Elder'ın rüya diyarları olduğunu biliyordum ama Atlas'ın aslında <i>{yalnızca} rüya diyarlarından oluştuğunu bilmiyordum.\r\n\r\nOnu sonsuzdan az bir şey olarak hayal etmek tuhaf. Atlas'ın sayısız şey barındırması çok doğal geliyor. Atlas'ın bütün diyarlarını Valdo mu yarattı?\r\n\r\nZana'nın bu kadar etkileyici güçlere sahip olması için... üssünün Nexus olduğundan eminim. Ama Atlas'ta yaptığı değişiklikler bu \"Nexus\"u tespit etmeyi... karmaşık hâle getirdi."
+    },
+    {
+      "id": "Eagon_P2_OnZanaVault",
+      "topic": "Eagon_P2_On Zana Vault",
+      "en": "Zana wrote often about the enticing nature of the Atlas. Prolonged exposure caused madness - a very particular madness. The Atlas offers to fulfil one's greatest desires. \r\n\r\nHer warnings were adamant enough that I have consciously limited my time in there. She wrote as if the Atlas had its own goals, its own discernment. A burgeoning sentience, rather than inert malleable clay.\r\n\r\nI wonder how much time Zana has spent in the Atlas? How did she stay sane, when all her companions could not? \r\n\r\nPerhaps that is why Zana is shedding her own memories - she is purging herself of the hopes the Atlas might tempt her with. \r\n\r\nBut... I think it's deeper than that. Zana managed to fight the Atlas's influence with her memories intact for years. Why purge them now? If the Atlas has awareness... what does it desire?",
+      "tr": "Zana sık sık Atlas'ın cezbedici doğasından yazardı. Uzun süre maruz kalmak delilik yaratıyordu; çok özel bir delilik. Atlas, insanın en büyük arzularını gerçekleştirmeyi teklif ediyor.\r\n\r\nUyarıları öyle ısrarlıydı ki oradaki zamanımı bilinçli olarak sınırladım. Sanki Atlas'ın kendi hedefleri, kendi ayırt etme gücü varmış gibi yazmıştı. Atıl, şekil verilebilir bir kil değil, filizlenen bir bilinç.\r\n\r\nZana Atlas'ta ne kadar vakit geçirdi acaba? Bütün arkadaşları aklını yitirirken o aklını nasıl korudu?\r\n\r\nBelki de Zana bu yüzden anılarını döküyor; Atlas'ın kendisini kandırabileceği umutlardan arınıyor.\r\n\r\nAma... bence daha derin bir şey var. Zana yıllarca anıları bozulmadan Atlas'ın etkisine karşı koymayı başardı. Neden şimdi onları döküyor? Atlas'ın bilinci varsa... ne istiyor?"
+    },
+    {
+      "id": "Eagon_P2_FirstQuestCurrencyVoidstone",
+      "topic": "Eagon_P2_First Quest Currency Voidstone",
+      "en": "Well, that's not <i>{exactly} what I expected. Follow the path, but... be careful, exile.",
+      "tr": "Şey, bu <i>{tam} beklediğim şey değildi. Yolu izle ama... dikkatli ol, sürgün."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_Random",
+      "topic": "Eagon_P2_Using Currency_Generic_Random",
+      "en": "The monsters are powerful here. By my calculations, you'll be fine! Probably.",
+      "tr": "Buradaki canavarlar güçlü. Hesaplarıma göre sorun olmaz! Muhtemelen."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_2",
+      "topic": "Eagon_P2_Using Currency_Generic_2",
+      "en": "The monsters are powerful here. By my calculations, you'll be fine! Probably.",
+      "tr": "Buradaki canavarlar güçlü. Hesaplarıma göre sorun olmaz! Muhtemelen."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_3",
+      "topic": "Eagon_P2_Using Currency_Generic_3",
+      "en": "The monsters are powerful here. By my calculations, you'll be fine! Probably.",
+      "tr": "Buradaki canavarlar güçlü. Hesaplarıma göre sorun olmaz! Muhtemelen."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_4",
+      "topic": "Eagon_P2_Using Currency_Generic_4",
+      "en": "The enemies here are strong... but you are stronger, right, exile?",
+      "tr": "Buradaki düşmanlar güçlü... ama sen daha güçlüsün, değil mi, sürgün?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_5",
+      "topic": "Eagon_P2_Using Currency_Generic_5",
+      "en": "The enemies here are strong... but you are stronger, right, exile?",
+      "tr": "Buradaki düşmanlar güçlü... ama sen daha güçlüsün, değil mi, sürgün?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_6",
+      "topic": "Eagon_P2_Using Currency_Generic_6",
+      "en": "The enemies here are strong... but you are stronger, right, exile?",
+      "tr": "Buradaki düşmanlar güçlü... ama sen daha güçlüsün, değil mi, sürgün?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_7",
+      "topic": "Eagon_P2_Using Currency_Generic_7",
+      "en": "The enemies here are strong... but you are stronger, right, exile?",
+      "tr": "Buradaki düşmanlar güçlü... ama sen daha güçlüsün, değil mi, sürgün?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_8",
+      "topic": "Eagon_P2_Using Currency_Generic_8",
+      "en": "Increased danger can't dissuade us. I'm not worried at all!",
+      "tr": "Artan tehlike bizi caydıramaz. Hiç endişeli değilim!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_9",
+      "topic": "Eagon_P2_Using Currency_Generic_9",
+      "en": "Increased danger can't dissuade us. I'm not worried at all!",
+      "tr": "Artan tehlike bizi caydıramaz. Hiç endişeli değilim!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_10",
+      "topic": "Eagon_P2_Using Currency_Generic_10",
+      "en": "Increased danger can't dissuade us. I'm not worried at all!",
+      "tr": "Artan tehlike bizi caydıramaz. Hiç endişeli değilim!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_11",
+      "topic": "Eagon_P2_Using Currency_Generic_11",
+      "en": "Powerful foes on this path... Let's get going, exile.",
+      "tr": "Bu yolda güçlü düşmanlar var... Hadi gidelim, sürgün."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_12",
+      "topic": "Eagon_P2_Using Currency_Generic_12",
+      "en": "Powerful foes on this path... Let's get going, exile.",
+      "tr": "Bu yolda güçlü düşmanlar var... Hadi gidelim, sürgün."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_13",
+      "topic": "Eagon_P2_Using Currency_Generic_13",
+      "en": "Powerful foes on this path... Let's get going, exile.",
+      "tr": "Bu yolda güçlü düşmanlar var... Hadi gidelim, sürgün."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_14",
+      "topic": "Eagon_P2_Using Currency_Generic_14",
+      "en": "An empowered obstacle stands in our way. Are you ready?",
+      "tr": "Yolumuzda güçlenmiş bir engel var. Hazır mısın?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_15",
+      "topic": "Eagon_P2_Using Currency_Generic_15",
+      "en": "An empowered obstacle stands in our way. Are you ready?",
+      "tr": "Yolumuzda güçlenmiş bir engel var. Hazır mısın?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_16",
+      "topic": "Eagon_P2_Using Currency_Generic_16",
+      "en": "An empowered obstacle stands in our way. Are you ready?",
+      "tr": "Yolumuzda güçlenmiş bir engel var. Hazır mısın?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_17",
+      "topic": "Eagon_P2_Using Currency_Generic_17",
+      "en": "Our path has agitated these monsters. Be prepared, exile!",
+      "tr": "Yolumuz bu canavarları rahatsız etti. Hazırlıklı ol, sürgün!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_18",
+      "topic": "Eagon_P2_Using Currency_Generic_18",
+      "en": "Our path has agitated these monsters. Be prepared, exile!",
+      "tr": "Yolumuz bu canavarları rahatsız etti. Hazırlıklı ol, sürgün!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_19",
+      "topic": "Eagon_P2_Using Currency_Generic_19",
+      "en": "Our path has agitated these monsters. Be prepared, exile!",
+      "tr": "Yolumuz bu canavarları rahatsız etti. Hazırlıklı ol, sürgün!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_20",
+      "topic": "Eagon_P2_Using Currency_Generic_20",
+      "en": "Formidable foes stand between us and answers. Eliminate them!",
+      "tr": "Cevaplarla aramızda zorlu düşmanlar var. Hepsini temizle!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_21",
+      "topic": "Eagon_P2_Using Currency_Generic_21",
+      "en": "Formidable foes stand between us and answers. Eliminate them!",
+      "tr": "Cevaplarla aramızda zorlu düşmanlar var. Hepsini temizle!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_22",
+      "topic": "Eagon_P2_Using Currency_Generic_22",
+      "en": "Formidable foes stand between us and answers. Eliminate them!",
+      "tr": "Cevaplarla aramızda zorlu düşmanlar var. Hepsini temizle!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_23",
+      "topic": "Eagon_P2_Using Currency_Generic_23",
+      "en": "It seems we've enraged the monsters in this area. Good luck!",
+      "tr": "Görünüşe göre bu bölgedeki canavarları öfkelendirdik. İyi şanslar!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_24",
+      "topic": "Eagon_P2_Using Currency_Generic_24",
+      "en": "It seems we've enraged the monsters in this area. Good luck!",
+      "tr": "Görünüşe göre bu bölgedeki canavarları öfkelendirdik. İyi şanslar!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_25",
+      "topic": "Eagon_P2_Using Currency_Generic_25",
+      "en": "It seems we've enraged the monsters in this area. Good luck!",
+      "tr": "Görünüşe göre bu bölgedeki canavarları öfkelendirdik. İyi şanslar!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_26",
+      "topic": "Eagon_P2_Using Currency_Generic_26",
+      "en": "Answers lie just beyond the territory of these empowered enemies.",
+      "tr": "Cevaplar bu güçlenmiş düşmanların topraklarının hemen ötesinde."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_27",
+      "topic": "Eagon_P2_Using Currency_Generic_27",
+      "en": "Answers lie just beyond the territory of these empowered enemies.",
+      "tr": "Cevaplar bu güçlenmiş düşmanların topraklarının hemen ötesinde."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Generic_28",
+      "topic": "Eagon_P2_Using Currency_Generic_28",
+      "en": "Answers lie just beyond the territory of these empowered enemies.",
+      "tr": "Cevaplar bu güçlenmiş düşmanların topraklarının hemen ötesinde."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Harvest_Random",
+      "topic": "Eagon_P2_Using Currency_Harvest_Random",
+      "en": "Culling the plants the hermit woman tends should clear our path.",
+      "tr": "Münzevi kadının baktığı bitkileri biçmek yolumuzu açmalı."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Harvest_2",
+      "topic": "Eagon_P2_Using Currency_Harvest_2",
+      "en": "Culling the plants the hermit woman tends should clear our path.",
+      "tr": "Münzevi kadının baktığı bitkileri biçmek yolumuzu açmalı."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Harvest_3",
+      "topic": "Eagon_P2_Using Currency_Harvest_3",
+      "en": "Culling the plants the hermit woman tends should clear our path.",
+      "tr": "Münzevi kadının baktığı bitkileri biçmek yolumuzu açmalı."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Abyss_Random",
+      "topic": "Eagon_P2_Using Currency_Abyss_Random",
+      "en": "Skeletal hordes pour from the earth... Put them back in the ground, exile.",
+      "tr": "İskelet orduları topraktan fışkırıyor... Hepsini yerine geri gönder, sürgün."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Abyss_2",
+      "topic": "Eagon_P2_Using Currency_Abyss_2",
+      "en": "Skeletal hordes pour from the earth... Put them back in the ground, exile.",
+      "tr": "İskelet orduları topraktan fışkırıyor... Hepsini yerine geri gönder, sürgün."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Abyss_3",
+      "topic": "Eagon_P2_Using Currency_Abyss_3",
+      "en": "Skeletal hordes pour from the earth... Put them back in the ground, exile.",
+      "tr": "İskelet orduları topraktan fışkırıyor... Hepsini yerine geri gönder, sürgün."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Breach_Random",
+      "topic": "Eagon_P2_Using Currency_Breach_Random",
+      "en": "Our dimensional thinning is irresistible to these hiveborn demons. ",
+      "tr": "Boyutsal incelmemiz bu kovan doğumlu iblisler için karşı konulmaz."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Breach_2",
+      "topic": "Eagon_P2_Using Currency_Breach_2",
+      "en": "Our dimensional thinning is irresistible to these hiveborn demons. ",
+      "tr": "Boyutsal incelmemiz bu kovan doğumlu iblisler için karşı konulmaz."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Breach_3",
+      "topic": "Eagon_P2_Using Currency_Breach_3",
+      "en": "Our dimensional thinning is irresistible to these hiveborn demons. ",
+      "tr": "Boyutsal incelmemiz bu kovan doğumlu iblisler için karşı konulmaz."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Ritual_Random",
+      "topic": "Eagon_P2_Using Currency_Ritual_Random",
+      "en": "Do you know which God you are worshipping, exile?",
+      "tr": "Hangi Tanrı'ya tapındığını biliyor musun, sürgün?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Ritual_2",
+      "topic": "Eagon_P2_Using Currency_Ritual_2",
+      "en": "Do you know which God you are worshipping, exile?",
+      "tr": "Hangi Tanrı'ya tapındığını biliyor musun, sürgün?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Ritual_3",
+      "topic": "Eagon_P2_Using Currency_Ritual_3",
+      "en": "Do you know which God you are worshipping, exile?",
+      "tr": "Hangi Tanrı'ya tapındığını biliyor musun, sürgün?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Blight_Random",
+      "topic": "Eagon_P2_Using Currency_Blight_Random",
+      "en": "Even mindless menaces of the Atlas are drawn to our path.",
+      "tr": "Atlas'ın akılsız tehditleri bile yolumuza çekiliyor."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Blight_2",
+      "topic": "Eagon_P2_Using Currency_Blight_2",
+      "en": "Even mindless menaces of the Atlas are drawn to our path.",
+      "tr": "Atlas'ın akılsız tehditleri bile yolumuza çekiliyor."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Blight_3",
+      "topic": "Eagon_P2_Using Currency_Blight_3",
+      "en": "Even mindless menaces of the Atlas are drawn to our path.",
+      "tr": "Atlas'ın akılsız tehditleri bile yolumuza çekiliyor."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Ultimatum_Random",
+      "topic": "Eagon_P2_Using Currency_Ultimatum_Random",
+      "en": "A \"Vaal\" man is blocking our path, claiming \"Chaos\" must be sated.",
+      "tr": "Bir \"Vaal\" yolumuzu kesiyor ve \"Chaos\"un doyurulması gerektiğini iddia ediyor."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Ultimatum_2",
+      "topic": "Eagon_P2_Using Currency_Ultimatum_2",
+      "en": "A \"Vaal\" man is blocking our path, claiming \"Chaos\" must be sated.",
+      "tr": "Bir \"Vaal\" yolumuzu kesiyor ve \"Chaos\"un doyurulması gerektiğini iddia ediyor."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Ultimatum_3",
+      "topic": "Eagon_P2_Using Currency_Ultimatum_3",
+      "en": "A \"Vaal\" man is blocking our path, claiming \"Chaos\" must be sated.",
+      "tr": "Bir \"Vaal\" yolumuzu kesiyor ve \"Chaos\"un doyurulması gerektiğini iddia ediyor."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Delirium_Random",
+      "topic": "Eagon_P2_Using Currency_Delirium_Random",
+      "en": "This unnatural fog... I can almost hear... Did you say something?",
+      "tr": "Bu doğaüstü sis... Neredeyse duyabiliyorum... Bir şey mi söyledin?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Delirium_2",
+      "topic": "Eagon_P2_Using Currency_Delirium_2",
+      "en": "This unnatural fog... I can almost hear... Did you say something?",
+      "tr": "Bu doğaüstü sis... Neredeyse duyabiliyorum... Bir şey mi söyledin?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Delirium_3",
+      "topic": "Eagon_P2_Using Currency_Delirium_3",
+      "en": "This unnatural fog... I can almost hear... Did you say something?",
+      "tr": "Bu doğaüstü sis... Neredeyse duyabiliyorum... Bir şey mi söyledin?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Settlers_Random",
+      "topic": "Eagon_P2_Using Currency_Settlers_Random",
+      "en": "Do we have a moment to study the composition of this ore?",
+      "tr": "Bu cevherin yapısını incelemek için bir dakikamız var mı?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Settlers_2",
+      "topic": "Eagon_P2_Using Currency_Settlers_2",
+      "en": "Do we have a moment to study the composition of this ore?",
+      "tr": "Bu cevherin yapısını incelemek için bir dakikamız var mı?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Settlers_3",
+      "topic": "Eagon_P2_Using Currency_Settlers_3",
+      "en": "Do we have a moment to study the composition of this ore?",
+      "tr": "Bu cevherin yapısını incelemek için bir dakikamız var mı?"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Expedition_Random",
+      "topic": "Eagon_P2_Using Currency_Expedition_Random",
+      "en": "I believe helping your friends unearth their ancestors will clear our <i>{own} path.",
+      "tr": "Dostlarının atalarını gün yüzüne çıkarmasına yardım etmek <i>{kendi} yolumuzu da açacak, sanırım."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Expedition_2",
+      "topic": "Eagon_P2_Using Currency_Expedition_2",
+      "en": "I believe helping your friends unearth their ancestors will clear our <i>{own} path.",
+      "tr": "Dostlarının atalarını gün yüzüne çıkarmasına yardım etmek <i>{kendi} yolumuzu da açacak, sanırım."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Expedition_3",
+      "topic": "Eagon_P2_Using Currency_Expedition_3",
+      "en": "I believe helping your friends unearth their ancestors will clear our own path.",
+      "tr": "Dostlarının atalarını gün yüzüne çıkarmasına yardım etmek kendi yolumuzu da açacak, sanırım."
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Legion_Random",
+      "topic": "Eagon_P2_Using Currency_Legion_Random",
+      "en": "How exciting! These crystals are filled with historical armies!",
+      "tr": "Ne heyecan verici! Bu kristaller tarihî ordularla dolu!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Legion_2",
+      "topic": "Eagon_P2_Using Currency_Legion_2",
+      "en": "How exciting! These crystals are filled with historical armies!",
+      "tr": "Ne heyecan verici! Bu kristaller tarihî ordularla dolu!"
+    },
+    {
+      "id": "Eagon_P2_UsingCurrency_Legion_3",
+      "topic": "Eagon_P2_Using Currency_Legion_3",
+      "en": "How exciting! These crystals are filled with historical armies!",
+      "tr": "Ne heyecan verici! Bu kristaller tarihî ordularla dolu!"
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_Random",
+      "topic": "Eagon_P2_Mission Success_Generic_Random",
+      "en": "Only a couple of scratches on you! Let's proceed to the vault.",
+      "tr": "Üzerinde yalnızca birkaç çizik var! Kasaya geçelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_2",
+      "topic": "Eagon_P2_Mission Success_Generic_2",
+      "en": "Only a couple of scratches on you! Let's proceed to the vault.",
+      "tr": "Üzerinde yalnızca birkaç çizik var! Kasaya geçelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_3",
+      "topic": "Eagon_P2_Mission Success_Generic_3",
+      "en": "Only a couple of scratches on you! Let's proceed to the vault.",
+      "tr": "Üzerinde yalnızca birkaç çizik var! Kasaya geçelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_4",
+      "topic": "Eagon_P2_Mission Success_Generic_4",
+      "en": "I had no doubt you would succeed. We can now enter the vault!",
+      "tr": "Başaracağından hiç şüphem yoktu. Artık kasaya girebiliriz!"
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_5",
+      "topic": "Eagon_P2_Mission Success_Generic_5",
+      "en": "I had no doubt you would succeed. We can now enter the vault!",
+      "tr": "Başaracağından hiç şüphem yoktu. Artık kasaya girebiliriz!"
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_6",
+      "topic": "Eagon_P2_Mission Success_Generic_6",
+      "en": "I had no doubt you would succeed. We can now enter the vault!",
+      "tr": "Başaracağından hiç şüphem yoktu. Artık kasaya girebiliriz!"
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_7",
+      "topic": "Eagon_P2_Mission Success_Generic_7",
+      "en": "Our path is clear. Let's head into the vault.",
+      "tr": "Yolumuz açık. Kasaya girelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_8",
+      "topic": "Eagon_P2_Mission Success_Generic_8",
+      "en": "Our path is clear. Let's head into the vault.",
+      "tr": "Yolumuz açık. Kasaya girelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_9",
+      "topic": "Eagon_P2_Mission Success_Generic_9",
+      "en": "Our path is clear. Let's head into the vault.",
+      "tr": "Yolumuz açık. Kasaya girelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_10",
+      "topic": "Eagon_P2_Mission Success_Generic_10",
+      "en": "How did our pathing provoke these monsters? Right - another time.",
+      "tr": "Rotamız bu canavarları nasıl kışkırttı? Doğru, bir başka sefere."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_11",
+      "topic": "Eagon_P2_Mission Success_Generic_11",
+      "en": "How did our pathing provoke these monsters? Right - another time.",
+      "tr": "Rotamız bu canavarları nasıl kışkırttı? Doğru, bir başka sefere."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_12",
+      "topic": "Eagon_P2_Mission Success_Generic_12",
+      "en": "How did our pathing provoke these monsters? Right - another time.",
+      "tr": "Rotamız bu canavarları nasıl kışkırttı? Doğru, bir başka sefere."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_13",
+      "topic": "Eagon_P2_Mission Success_Generic_13",
+      "en": "You did it! The vault is now open.",
+      "tr": "Başardın! Kasa artık açık."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_14",
+      "topic": "Eagon_P2_Mission Success_Generic_14",
+      "en": "You did it! The vault is now open.",
+      "tr": "Başardın! Kasa artık açık."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_15",
+      "topic": "Eagon_P2_Mission Success_Generic_15",
+      "en": "You did it! The vault is now open.",
+      "tr": "Başardın! Kasa artık açık."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_16",
+      "topic": "Eagon_P2_Mission Success_Generic_16",
+      "en": "Excellent work. I knew you could do it! Let's go.",
+      "tr": "Mükemmel iş. Yapabileceğini biliyordum! Gidelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_17",
+      "topic": "Eagon_P2_Mission Success_Generic_17",
+      "en": "Excellent work. I knew you could do it! Let's go.",
+      "tr": "Mükemmel iş. Yapabileceğini biliyordum! Gidelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_18",
+      "topic": "Eagon_P2_Mission Success_Generic_18",
+      "en": "Excellent work. I knew you could do it! Let's go.",
+      "tr": "Mükemmel iş. Yapabileceğini biliyordum! Gidelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_19",
+      "topic": "Eagon_P2_Mission Success_Generic_19",
+      "en": "You're quite good at eradicating enemies! Glad you're on my side.",
+      "tr": "Düşmanları yok etmede oldukça iyisin! Yanımda olmana sevindim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_20",
+      "topic": "Eagon_P2_Mission Success_Generic_20",
+      "en": "You're quite good at eradicating enemies! Glad you're on my side.",
+      "tr": "Düşmanları yok etmede oldukça iyisin! Yanımda olmana sevindim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Generic_21",
+      "topic": "Eagon_P2_Mission Success_Generic_21",
+      "en": "You're quite good at eradicating enemies! Glad you're on my side.",
+      "tr": "Düşmanları yok etmede oldukça iyisin! Yanımda olmana sevindim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Harvest_Random",
+      "topic": "Eagon_P2_Mission Success_Harvest_Random",
+      "en": "Was that the last crop? I sense we are now able to access her vault.",
+      "tr": "Son ürün müydü? Sanırım artık onun kasasına erişebiliriz."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Harvest_2",
+      "topic": "Eagon_P2_Mission Success_Harvest_2",
+      "en": "Was that the last crop? I sense we are now able to access her vault.",
+      "tr": "Son ürün müydü? Sanırım artık onun kasasına erişebiliriz."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Harvest_3",
+      "topic": "Eagon_P2_Mission Success_Harvest_3",
+      "en": "Was that the last crop? I sense we are now able to access her vault.",
+      "tr": "Son ürün müydü? Sanırım artık onun kasasına erişebiliriz."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Abyss_Random",
+      "topic": "Eagon_P2_Mission Success_Abyss_Random",
+      "en": "These necrotic creatures are long gone, right? Nevermind, I don't want to know. ",
+      "tr": "Bu çürümüş yaratıkların ölmüş olması lazım, değil mi? Boşver, bilmek istemiyorum."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Abyss_2",
+      "topic": "Eagon_P2_Mission Success_Abyss_2",
+      "en": "These necrotic creatures are long gone, right? Nevermind, I don't want to know. ",
+      "tr": "Bu çürümüş yaratıkların ölmüş olması lazım, değil mi? Boşver, bilmek istemiyorum."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Abyss_3",
+      "topic": "Eagon_P2_Mission Success_Abyss_3",
+      "en": "These necrotic creatures are long gone, right? Nevermind, I don't want to know. ",
+      "tr": "Bu çürümüş yaratıkların ölmüş olması lazım, değil mi? Boşver, bilmek istemiyorum."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Breach_Random",
+      "topic": "Eagon_P2_Mission Success_Breach_Random",
+      "en": "Fearing these demons was one thing Venarius got right. Let's go.",
+      "tr": "Bu iblislerden korkmak, Venarius'un doğru yaptığı tek şeydi. Hadi gidelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Breach_2",
+      "topic": "Eagon_P2_Mission Success_Breach_2",
+      "en": "Fearing these demons was one thing Venarius got right. Let's go.",
+      "tr": "Bu iblislerden korkmak, Venarius'un doğru yaptığı tek şeydi. Hadi gidelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Breach_3",
+      "topic": "Eagon_P2_Mission Success_Breach_3",
+      "en": "Fearing these demons was one thing Venarius got right. Let's go.",
+      "tr": "Bu iblislerden korkmak, Venarius'un doğru yaptığı tek şeydi. Hadi gidelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Ritual_Random",
+      "topic": "Eagon_P2_Mission Success_Ritual_Random",
+      "en": "I'd question the wisdom of completing these rituals, if we had more time.",
+      "tr": "Daha çok vaktimiz olsaydı bu ritüelleri tamamlamanın doğruluğunu sorgulardım."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Ritual_2",
+      "topic": "Eagon_P2_Mission Success_Ritual_2",
+      "en": "I'd question the wisdom of completing these rituals, if we had more time.",
+      "tr": "Daha çok vaktimiz olsaydı bu ritüelleri tamamlamanın doğruluğunu sorgulardım."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Ritual_3",
+      "topic": "Eagon_P2_Mission Success_Ritual_3",
+      "en": "I'd question the wisdom of completing these rituals, if we had more time.",
+      "tr": "Daha çok vaktimiz olsaydı bu ritüelleri tamamlamanın doğruluğunu sorgulardım."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Blight_Random",
+      "topic": "Eagon_P2_Mission Success_Blight_Random",
+      "en": "These blights... The viscosity... I'll need a bath after this. Quickly now.",
+      "tr": "Bu kirlilikler... Bu yapışkanlık... Bundan sonra banyo yapmam lazım. Çabuk ol şimdi."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Blight_2",
+      "topic": "Eagon_P2_Mission Success_Blight_2",
+      "en": "These blights... The viscosity... I'll need a bath after this. Quickly now.",
+      "tr": "Bu kirlilikler... Bu yapışkanlık... Bundan sonra banyo yapmam lazım. Çabuk ol şimdi."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Blight_3",
+      "topic": "Eagon_P2_Mission Success_Blight_3",
+      "en": "These blights... The viscosity... I'll need a bath after this. Quickly now.",
+      "tr": "Bu kirlilikler... Bu yapışkanlık... Bundan sonra banyo yapmam lazım. Çabuk ol şimdi."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Ultimatum_Random",
+      "topic": "Eagon_P2_Mission Success_Ultimatum_Random",
+      "en": "I'm glad you survived that encounter - the monsters and the man. ",
+      "tr": "O karşılaşmadan sağ çıkmana sevindim; hem canavarlardan hem adamdan."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Ultimatum_2",
+      "topic": "Eagon_P2_Mission Success_Ultimatum_2",
+      "en": "I'm glad you survived that encounter - the monsters and the man. ",
+      "tr": "O karşılaşmadan sağ çıkmana sevindim; hem canavarlardan hem adamdan."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Ultimatum_3",
+      "topic": "Eagon_P2_Mission Success_Ultimatum_3",
+      "en": "I'm glad you survived that encounter - the monsters and the man. ",
+      "tr": "O karşılaşmadan sağ çıkmana sevindim; hem canavarlardan hem adamdan."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Delirium_Random",
+      "topic": "Eagon_P2_Mission Success_Delirium_Random",
+      "en": "We are lucky you stayed sane enough to prevail. ",
+      "tr": "Aklını yitirmeyip galip gelmen büyük şans."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Delirium_2",
+      "topic": "Eagon_P2_Mission Success_Delirium_2",
+      "en": "We are lucky you stayed sane enough to prevail. ",
+      "tr": "Aklını yitirmeyip galip gelmen büyük şans."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Delirium_3",
+      "topic": "Eagon_P2_Mission Success_Delirium_3",
+      "en": "We are lucky you stayed sane enough to prevail. ",
+      "tr": "Aklını yitirmeyip galip gelmen büyük şans."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Settlers_Random",
+      "topic": "Eagon_P2_Mission Success_Settlers_Random",
+      "en": "Extracting natural resources from imagined realities... Fascinating.",
+      "tr": "Hayali gerçeklikten doğal kaynak çıkarmak... Büyüleyici."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Settlers_2",
+      "topic": "Eagon_P2_Mission Success_Settlers_2",
+      "en": "Extracting natural resources from imagined realities... Fascinating.",
+      "tr": "Hayali gerçeklikten doğal kaynak çıkarmak... Büyüleyici."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Settlers_3",
+      "topic": "Eagon_P2_Mission Success_Settlers_3",
+      "en": "Extracting natural resources from imagined realities... Fascinating.",
+      "tr": "Hayali gerçeklikten doğal kaynak çıkarmak... Büyüleyici."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Expedition_Random",
+      "topic": "Eagon_P2_Mission Success_Expedition_Random",
+      "en": "Interesting archeological method, explosives. Let's continue to the vault.",
+      "tr": "İlginç bir arkeoloji yöntemi, patlayıcılar. Kasaya devam edelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Expedition_2",
+      "topic": "Eagon_P2_Mission Success_Expedition_2",
+      "en": "Interesting archeological method, explosives. Let's continue to the vault.",
+      "tr": "İlginç bir arkeoloji yöntemi, patlayıcılar. Kasaya devam edelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Expedition_3",
+      "topic": "Eagon_P2_Mission Success_Expedition_3",
+      "en": "Interesting archeological method, explosives. Let's continue to the vault.",
+      "tr": "İlginç bir arkeoloji yöntemi, patlayıcılar. Kasaya devam edelim."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Legion_Random",
+      "topic": "Eagon_P2_Mission Success_Legion_Random",
+      "en": "How are these armies still alive? No matter, into the vault.",
+      "tr": "Bu ordular hâlâ nasıl hayatta? Boşver, kasaya gir."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Legion_2",
+      "topic": "Eagon_P2_Mission Success_Legion_2",
+      "en": "How are these armies still alive? No matter, into the vault.",
+      "tr": "Bu ordular hâlâ nasıl hayatta? Boşver, kasaya gir."
+    },
+    {
+      "id": "Eagon_P2_MissionSuccess_Legion_3",
+      "topic": "Eagon_P2_Mission Success_Legion_3",
+      "en": "How are these armies still alive? No matter, into the vault.",
+      "tr": "Bu ordular hâlâ nasıl hayatta? Boşver, kasaya gir."
+    },
+    {
+      "id": "Eagon_P2_FirstTimeEnteringTemplarVault",
+      "topic": "Eagon_P2_First Time Entering Templar Vault",
+      "en": "How curious! Zana's thought has manifested itself as a templar vault - an appropriate concept for well kept secrets.\r\n\r\nTake what you must... I'll gather the real treasure: information.",
+      "tr": "Ne ilginç! Zana'nın düşüncesi bir Tapınakçı kasası olarak tezahür etmiş; iyi saklanan sırlar için uygun bir kavram.\r\n\r\nGerekeni al... Ben gerçek hazineyi toplayacağım: bilgiyi."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_Random",
+      "topic": "Eagon_P2_Mission Failed_Random",
+      "en": "That's a pity. ",
+      "tr": "Yazık."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_2",
+      "topic": "Eagon_P2_Mission Failed_2",
+      "en": "That's a pity. ",
+      "tr": "Yazık."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_3",
+      "topic": "Eagon_P2_Mission Failed_3",
+      "en": "That's a pity. ",
+      "tr": "Yazık."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_4",
+      "topic": "Eagon_P2_Mission Failed_4",
+      "en": "We don't have time for this. We need more answers.",
+      "tr": "Buna vaktimiz yok. Daha fazla cevaba ihtiyacımız var."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_5",
+      "topic": "Eagon_P2_Mission Failed_5",
+      "en": "We don't have time for this. We need more answers.",
+      "tr": "Buna vaktimiz yok. Daha fazla cevaba ihtiyacımız var."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_6",
+      "topic": "Eagon_P2_Mission Failed_6",
+      "en": "We don't have time for this. We need more answers.",
+      "tr": "Buna vaktimiz yok. Daha fazla cevaba ihtiyacımız var."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_7",
+      "topic": "Eagon_P2_Mission Failed_7",
+      "en": "I don't mean to alarm you, but the Atlas <i>{is} at stake.",
+      "tr": "Seni alarma geçirmek istemem ama Atlas'ın kendisi <i>{tehlikede}."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_8",
+      "topic": "Eagon_P2_Mission Failed_8",
+      "en": "I don't mean to alarm you, but the Atlas <i>{is} at stake.",
+      "tr": "Seni alarma geçirmek istemem ama Atlas'ın kendisi <i>{tehlikede}."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_9",
+      "topic": "Eagon_P2_Mission Failed_9",
+      "en": "I don't mean to alarm you, but the Atlas <i>{is} at stake.",
+      "tr": "Seni alarma geçirmek istemem ama Atlas'ın kendisi <i>{tehlikede}."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_10",
+      "topic": "Eagon_P2_Mission Failed_10",
+      "en": "I suppose that one seemed... difficult.",
+      "tr": "Sanırım o biraz... zordu."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_11",
+      "topic": "Eagon_P2_Mission Failed_11",
+      "en": "I suppose that one seemed... difficult.",
+      "tr": "Sanırım o biraz... zordu."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_12",
+      "topic": "Eagon_P2_Mission Failed_12",
+      "en": "I suppose that one seemed... difficult.",
+      "tr": "Sanırım o biraz... zordu."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_13",
+      "topic": "Eagon_P2_Mission Failed_13",
+      "en": "Do you need me to jump in next time?",
+      "tr": "Bir dahaki sefere benim devreye girmem gerekir mi?"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_14",
+      "topic": "Eagon_P2_Mission Failed_14",
+      "en": "Do you need <i>{me} to jump in next time?",
+      "tr": "Bir dahaki sefere <i>{benim} devreye girmem gerekir mi?"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_15",
+      "topic": "Eagon_P2_Mission Failed_15",
+      "en": "Do you need me to jump in next time?",
+      "tr": "Bir dahaki sefere benim devreye girmem gerekir mi?"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_16",
+      "topic": "Eagon_P2_Mission Failed_16",
+      "en": "Just a practice run, I take it?",
+      "tr": "Sadece bir deneme turu, öyle mi?"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_17",
+      "topic": "Eagon_P2_Mission Failed_17",
+      "en": "Just a practice run, I take it?",
+      "tr": "Sadece bir deneme turu, öyle mi?"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_18",
+      "topic": "Eagon_P2_Mission Failed_18",
+      "en": "Just a practice run, I take it?",
+      "tr": "Sadece bir deneme turu, öyle mi?"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_19",
+      "topic": "Eagon_P2_Mission Failed_19",
+      "en": "We were so close!",
+      "tr": "Çok yaklaşmıştık!"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_20",
+      "topic": "Eagon_P2_Mission Failed_20",
+      "en": "We were so close!",
+      "tr": "Çok yaklaşmıştık!"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_21",
+      "topic": "Eagon_P2_Mission Failed_21",
+      "en": "We were so close!",
+      "tr": "Çok yaklaşmıştık!"
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_22",
+      "topic": "Eagon_P2_Mission Failed_22",
+      "en": "Ah! Well. Next time, then.",
+      "tr": "Ah! Neyse. O zaman bir dahaki sefere."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_23",
+      "topic": "Eagon_P2_Mission Failed_23",
+      "en": "Ah! Well. Next time, then.",
+      "tr": "Ah! Neyse. O zaman bir dahaki sefere."
+    },
+    {
+      "id": "Eagon_P2_MissionFailed_24",
+      "topic": "Eagon_P2_Mission Failed_24",
+      "en": "Ah! Well. Next time, then.",
+      "tr": "Ah! Neyse. O zaman bir dahaki sefere."
+    }
+  ]
+}

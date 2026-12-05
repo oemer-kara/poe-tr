@@ -148,7 +148,7 @@ Görev adları (9), görev günlüğü (124) ve diyalog seçenekleri (94) de çe
 | Trialmaster | 1 | ✅ Tamamlandı |
 | Helena | 1 | ✅ Tamamlandı |
 
-Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşuyor (Kingsmarch, Metamorph, Trialmaster, Blood Crucible). Görev adları (8), görev günlüğü (110) ve diyalog seçenekleri (75) çevrildi. Diyaloglardan yalnızca bu görevleri yürüten satırlar çevrildi; Kingsmarch ve Trialmaster'ın geri kalan sohbet satırları (yüzlerce) çevrilmedi.
+Epilog'un kendi hikâye NPC'si yok; Act 11 görevleri lig eğitimlerinden oluşuyor (Kingsmarch, Metamorph, Trialmaster, Blood Crucible). Görev adları (8), görev günlüğü (110) ve diyalog seçenekleri (75) çevrildi. Kingsmarch ve Trialmaster'ın sohbet satırları `leagues/settlers-of-kalguur` ve `leagues/ultimatum` altında çevrildi.
 
 ### Boss replikleri, notlar ve kitaplar
 
@@ -165,8 +165,11 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
 |-----|---------|-------|
-| `atlas` | 1794 / 1794 | ✅ Tamamlandı |
+| `misc` | 150 / 150 | ✅ Tamamlandı |
+| `atlas` | 2436 / 2436 | ✅ Tamamlandı |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
+| `unsorted-boss-shouts` | 298 / 298 | ✅ Tamamlandı |
+| `trial-of-the-ancestors` | 1519 / 1519 | ✅ Tamamlandı |
 | `betrayal` | 2404 / 2404 | ✅ Tamamlandı |
 | `bestiary` | 46 / 46 | ✅ Tamamlandı |
 | `incursion` | 62 / 62 | ✅ Tamamlandı |
@@ -176,12 +179,10 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `delirium` | 168 / 168 | ✅ Tamamlandı |
 | `harvest` | 104 / 104 | ✅ Tamamlandı |
 | `heist` | 2630 / 2630 | ✅ Tamamlandı |
-| `unsorted-boss-shouts` | 237 / 237 | ✅ Tamamlandı |
 | `maven` | 2170 / 2170 | ✅ Tamamlandı |
 | `ultimatum` | 1015 / 1015 | ✅ Tamamlandı |
 | `expedition` | 807 / 807 | ✅ Tamamlandı |
-| `cosmetic` | 1951 / 1951 | ✅ Tamamlandı |
-| `trial-of-the-ancestors` | 1442 / 1442 | ✅ Tamamlandı |
+| `cosmetic` | 3929 / 3929 | ✅ Tamamlandı |
 | `affliction` | 323 / 323 | ✅ Tamamlandı |
 | `necropolis` | 166 / 166 | ✅ Tamamlandı |
 | `settlers-of-kalguur` | 1478 / 1478 | ✅ Tamamlandı |
@@ -204,7 +205,7 @@ node tools/extract_league.mjs            # durum tablosu, leagues/TODO.md'yi yen
 node tools/extract_league.mjs betrayal   # sıradaki ligin iskeletini yazar (tr: "")
 ```
 
-Yeni bir sohbette "sıradaki ligi çevir" demek yeterli. TODO.md'deki ilk işaretsiz lig alınır, iskelet çıkarılır, `tr` alanları doldurulur (act kurallarıyla aynı: etiketler korunur, tekrar eden metinlerde aynı çeviri), ardından `npm test` ve `patch_dat.mjs` çalıştırılır. Lig görev ve diyalog seçenekleri (Quest, NPCTalk) henüz dışa aktarılmadı; kapsam dışı. MTX/kozmetik sesler (`cosmetic`) en sona kalır, `[DNT]` yer tutucu satırları çevrilmez ve durum tablosuna sayılmaz.
+Yeni bir sohbette "sıradaki ligi çevir" demek yeterli. TODO.md'deki ilk işaretsiz lig alınır, iskelet çıkarılır, `tr` alanları doldurulur (act kurallarıyla aynı: etiketler korunur, tekrar eden metinlerde aynı çeviri), ardından `npm test` ve `patch_dat.mjs` çalıştırılır. Act'lere ait olmayan Quest, QuestStates ve NPCTalk metinleri `leagues/misc/` altındaki `quests.json`, `quest_log.json`, `dialogue_options.json` dosyalarında. `[DNT]` yer tutucu satırları ve `_token_` gibi iç NPCTalk değerleri çevrilmez, durum tablosuna sayılmaz.
 
 ## Proje Yapısı
 

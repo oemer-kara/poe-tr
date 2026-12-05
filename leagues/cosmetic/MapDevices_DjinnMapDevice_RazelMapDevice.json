@@ -1,0 +1,564 @@
+{
+  "npc": "MapDevices_DjinnMapDevice_RazelMapDevice",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "DjinnDevice_Razel_Approach_Random",
+      "topic": "Djinn Device_Razel_Approach_Random",
+      "en": "What is it you wish?",
+      "tr": "Ne diliyorsun?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_2",
+      "topic": "Djinn Device_Razel_Approach_2",
+      "en": "What is it you wish?",
+      "tr": "Ne diliyorsun?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_3",
+      "topic": "Djinn Device_Razel_Approach_3",
+      "en": "What is it you wish?",
+      "tr": "Ne diliyorsun?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_4",
+      "topic": "Djinn Device_Razel_Approach_4",
+      "en": "Your coming here was foretold...",
+      "tr": "Buraya geleceğin önceden bildirilmişti..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_5",
+      "topic": "Djinn Device_Razel_Approach_5",
+      "en": "Your coming here was foretold...",
+      "tr": "Buraya geleceğin önceden bildirilmişti..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_6",
+      "topic": "Djinn Device_Razel_Approach_6",
+      "en": "Your coming here was foretold...",
+      "tr": "Buraya geleceğin önceden bildirilmişti..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_7",
+      "topic": "Djinn Device_Razel_Approach_7",
+      "en": "The hour is late...",
+      "tr": "Vakit geç..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_8",
+      "topic": "Djinn Device_Razel_Approach_8",
+      "en": "The hour is late...",
+      "tr": "Vakit geç..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_9",
+      "topic": "Djinn Device_Razel_Approach_9",
+      "en": "The hour is late...",
+      "tr": "Vakit geç..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_10",
+      "topic": "Djinn Device_Razel_Approach_10",
+      "en": "A face unknown, yet familiar...",
+      "tr": "Yabancı ama tanıdık bir yüz..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_11",
+      "topic": "Djinn Device_Razel_Approach_11",
+      "en": "A face unknown, yet familiar...",
+      "tr": "Yabancı ama tanıdık bir yüz..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_12",
+      "topic": "Djinn Device_Razel_Approach_12",
+      "en": "A face unknown, yet familiar...",
+      "tr": "Yabancı ama tanıdık bir yüz..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_13",
+      "topic": "Djinn Device_Razel_Approach_13",
+      "en": "The sands slip through your fingers...",
+      "tr": "Kumlar parmaklarının arasından kayıyor..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_14",
+      "topic": "Djinn Device_Razel_Approach_14",
+      "en": "The sands slip through your fingers...",
+      "tr": "Kumlar parmaklarının arasından kayıyor..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_15",
+      "topic": "Djinn Device_Razel_Approach_15",
+      "en": "The sands slip through your fingers...",
+      "tr": "Kumlar parmaklarının arasından kayıyor..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_16",
+      "topic": "Djinn Device_Razel_Approach_16",
+      "en": "Have you come seeking time, or fleeing it?",
+      "tr": "Zaman aramaya mı geldin, yoksa ondan kaçmaya mı?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_17",
+      "topic": "Djinn Device_Razel_Approach_17",
+      "en": "Have you come seeking time, or fleeing it?",
+      "tr": "Zaman aramaya mı geldin, yoksa ondan kaçmaya mı?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_18",
+      "topic": "Djinn Device_Razel_Approach_18",
+      "en": "Have you come seeking time, or fleeing it?",
+      "tr": "Zaman aramaya mı geldin, yoksa ondan kaçmaya mı?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_19",
+      "topic": "Djinn Device_Razel_Approach_19",
+      "en": "The sands shift... and still, I remain.",
+      "tr": "Kumlar kayıyor... ve ben hâlâ buradayım."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_20",
+      "topic": "Djinn Device_Razel_Approach_20",
+      "en": "The sands shift... and still, I remain.",
+      "tr": "Kumlar kayıyor... ve ben hâlâ buradayım."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_21",
+      "topic": "Djinn Device_Razel_Approach_21",
+      "en": "The sands shift... and still, I remain.",
+      "tr": "Kumlar kayıyor... ve ben hâlâ buradayım."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_22",
+      "topic": "Djinn Device_Razel_Approach_22",
+      "en": "Time is a river, and I am caught in the reeds.",
+      "tr": "Zaman bir nehir ve ben kamışlara takıldım."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_23",
+      "topic": "Djinn Device_Razel_Approach_23",
+      "en": "Time is a river, and I am caught in the reeds.",
+      "tr": "Zaman bir nehir ve ben kamışlara takıldım."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_24",
+      "topic": "Djinn Device_Razel_Approach_24",
+      "en": "Time is a river, and I am caught in the reeds.",
+      "tr": "Zaman bir nehir ve ben kamışlara takıldım."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_25",
+      "topic": "Djinn Device_Razel_Approach_25",
+      "en": "Time coils around us like a serpent.",
+      "tr": "Zaman bir yılan gibi etrafımıza dolanıyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_26",
+      "topic": "Djinn Device_Razel_Approach_26",
+      "en": "Time coils around us like a serpent.",
+      "tr": "Zaman bir yılan gibi etrafımıza dolanıyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_27",
+      "topic": "Djinn Device_Razel_Approach_27",
+      "en": "Time coils around us like a serpent.",
+      "tr": "Zaman bir yılan gibi etrafımıza dolanıyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_28",
+      "topic": "Djinn Device_Razel_Approach_28",
+      "en": "<i>{Akh'salla...}",
+      "tr": "<i>{Akh'salla...}"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_29",
+      "topic": "Djinn Device_Razel_Approach_29",
+      "en": "<i>{Akh'salla...}",
+      "tr": "<i>{Akh'salla...}"
+    },
+    {
+      "id": "DjinnDevice_Razel_Approach_30",
+      "topic": "Djinn Device_Razel_Approach_30",
+      "en": "<i>{Akh'salla...}",
+      "tr": "<i>{Akh'salla...}"
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_Random",
+      "topic": "Djinn Device_Razel_Freed_Random",
+      "en": "At last, I am free...",
+      "tr": "Sonunda özgürüm..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_2",
+      "topic": "Djinn Device_Razel_Freed_2",
+      "en": "At last, I am free...",
+      "tr": "Sonunda özgürüm..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_3",
+      "topic": "Djinn Device_Razel_Freed_3",
+      "en": "At last, I am free...",
+      "tr": "Sonunda özgürüm..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_4",
+      "topic": "Djinn Device_Razel_Freed_4",
+      "en": "A new day dawns.",
+      "tr": "Yeni bir gün doğuyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_5",
+      "topic": "Djinn Device_Razel_Freed_5",
+      "en": "A new day dawns.",
+      "tr": "Yeni bir gün doğuyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_6",
+      "topic": "Djinn Device_Razel_Freed_6",
+      "en": "A new day dawns.",
+      "tr": "Yeni bir gün doğuyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_7",
+      "topic": "Djinn Device_Razel_Freed_7",
+      "en": "A new sun rises over the sands.",
+      "tr": "Kumların üzerinde yeni bir güneş yükseliyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_8",
+      "topic": "Djinn Device_Razel_Freed_8",
+      "en": "A new sun rises over the sands.",
+      "tr": "Kumların üzerinde yeni bir güneş yükseliyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_9",
+      "topic": "Djinn Device_Razel_Freed_9",
+      "en": "A new sun rises over the sands.",
+      "tr": "Kumların üzerinde yeni bir güneş yükseliyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_10",
+      "topic": "Djinn Device_Razel_Freed_10",
+      "en": "This, too, was foretold...",
+      "tr": "Bu da önceden bildirilmişti..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_11",
+      "topic": "Djinn Device_Razel_Freed_11",
+      "en": "This, too, was foretold...",
+      "tr": "Bu da önceden bildirilmişti..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_12",
+      "topic": "Djinn Device_Razel_Freed_12",
+      "en": "This, too, was foretold...",
+      "tr": "Bu da önceden bildirilmişti..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_13",
+      "topic": "Djinn Device_Razel_Freed_13",
+      "en": "The wheel turns anew.",
+      "tr": "Çark yeniden dönüyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_14",
+      "topic": "Djinn Device_Razel_Freed_14",
+      "en": "The wheel turns anew.",
+      "tr": "Çark yeniden dönüyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_15",
+      "topic": "Djinn Device_Razel_Freed_15",
+      "en": "The wheel turns anew.",
+      "tr": "Çark yeniden dönüyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_16",
+      "topic": "Djinn Device_Razel_Freed_16",
+      "en": "I am unshackled... and the world shifts.",
+      "tr": "Zincirlerim çözüldü... ve dünya kayıyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_17",
+      "topic": "Djinn Device_Razel_Freed_17",
+      "en": "I am unshackled... and the world shifts.",
+      "tr": "Zincirlerim çözüldü... ve dünya kayıyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_18",
+      "topic": "Djinn Device_Razel_Freed_18",
+      "en": "I am unshackled... and the world shifts.",
+      "tr": "Zincirlerim çözüldü... ve dünya kayıyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_19",
+      "topic": "Djinn Device_Razel_Freed_19",
+      "en": "At last, the hour has struck.",
+      "tr": "Sonunda saat çaldı."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_20",
+      "topic": "Djinn Device_Razel_Freed_20",
+      "en": "At last, the hour has struck.",
+      "tr": "Sonunda saat çaldı."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_21",
+      "topic": "Djinn Device_Razel_Freed_21",
+      "en": "At last, the hour has struck.",
+      "tr": "Sonunda saat çaldı."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_22",
+      "topic": "Djinn Device_Razel_Freed_22",
+      "en": "A prisoner no longer...",
+      "tr": "Artık esir değilim..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_23",
+      "topic": "Djinn Device_Razel_Freed_23",
+      "en": "A prisoner no longer...",
+      "tr": "Artık esir değilim..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_24",
+      "topic": "Djinn Device_Razel_Freed_24",
+      "en": "A prisoner no longer...",
+      "tr": "Artık esir değilim..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_25",
+      "topic": "Djinn Device_Razel_Freed_25",
+      "en": "The wheel turns, as it always must.",
+      "tr": "Çark dönüyor, her zaman döneceği gibi."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_26",
+      "topic": "Djinn Device_Razel_Freed_26",
+      "en": "The wheel turns, as it always must.",
+      "tr": "Çark dönüyor, her zaman döneceği gibi."
+    },
+    {
+      "id": "DjinnDevice_Razel_Freed_27",
+      "topic": "Djinn Device_Razel_Freed_27",
+      "en": "The wheel turns, as it always must.",
+      "tr": "Çark dönüyor, her zaman döneceği gibi."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_Random",
+      "topic": "Djinn Device_Razel_Open_Random",
+      "en": "Beware the ravages of time.",
+      "tr": "Zamanın tahribatından sakın."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_2",
+      "topic": "Djinn Device_Razel_Open_2",
+      "en": "Beware the ravages of time.",
+      "tr": "Zamanın tahribatından sakın."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_3",
+      "topic": "Djinn Device_Razel_Open_3",
+      "en": "Beware the ravages of time.",
+      "tr": "Zamanın tahribatından sakın."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_4",
+      "topic": "Djinn Device_Razel_Open_4",
+      "en": "Time makes fools of us all...",
+      "tr": "Zaman hepimizi aptal yerine koyar..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_5",
+      "topic": "Djinn Device_Razel_Open_5",
+      "en": "Time makes fools of us all...",
+      "tr": "Zaman hepimizi aptal yerine koyar..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_6",
+      "topic": "Djinn Device_Razel_Open_6",
+      "en": "Time makes fools of us all...",
+      "tr": "Zaman hepimizi aptal yerine koyar..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_7",
+      "topic": "Djinn Device_Razel_Open_7",
+      "en": "Cast off the shackles of fate.",
+      "tr": "Kaderin zincirlerini at."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_8",
+      "topic": "Djinn Device_Razel_Open_8",
+      "en": "Cast off the shackles of fate.",
+      "tr": "Kaderin zincirlerini at."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_9",
+      "topic": "Djinn Device_Razel_Open_9",
+      "en": "Cast off the shackles of fate.",
+      "tr": "Kaderin zincirlerini at."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_10",
+      "topic": "Djinn Device_Razel_Open_10",
+      "en": "Steel yourself.",
+      "tr": "Kendini hazırla."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_11",
+      "topic": "Djinn Device_Razel_Open_11",
+      "en": "Steel yourself.",
+      "tr": "Kendini hazırla."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_12",
+      "topic": "Djinn Device_Razel_Open_12",
+      "en": "Steel yourself.",
+      "tr": "Kendini hazırla."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_13",
+      "topic": "Djinn Device_Razel_Open_13",
+      "en": "Courage for what lies ahead.",
+      "tr": "Önümüzde olacaklar için cesaret."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_14",
+      "topic": "Djinn Device_Razel_Open_14",
+      "en": "Courage for what lies ahead.",
+      "tr": "Önümüzde olacaklar için cesaret."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_15",
+      "topic": "Djinn Device_Razel_Open_15",
+      "en": "Courage for what lies ahead.",
+      "tr": "Önümüzde olacaklar için cesaret."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_16",
+      "topic": "Djinn Device_Razel_Open_16",
+      "en": "Time splinters...",
+      "tr": "Zaman paramparça oluyor..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_17",
+      "topic": "Djinn Device_Razel_Open_17",
+      "en": "Time splinters...",
+      "tr": "Zaman paramparça oluyor..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_18",
+      "topic": "Djinn Device_Razel_Open_18",
+      "en": "Time splinters...",
+      "tr": "Zaman paramparça oluyor..."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_19",
+      "topic": "Djinn Device_Razel_Open_19",
+      "en": "Time ticks ever onwards.",
+      "tr": "Zaman durmaksızın ilerliyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_20",
+      "topic": "Djinn Device_Razel_Open_20",
+      "en": "Time ticks ever onwards.",
+      "tr": "Zaman durmaksızın ilerliyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_21",
+      "topic": "Djinn Device_Razel_Open_21",
+      "en": "Time ticks ever onwards.",
+      "tr": "Zaman durmaksızın ilerliyor."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_22",
+      "topic": "Djinn Device_Razel_Open_22",
+      "en": "Change is the only certainty.",
+      "tr": "Değişim tek kesinlik."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_23",
+      "topic": "Djinn Device_Razel_Open_23",
+      "en": "Change is the only certainty.",
+      "tr": "Değişim tek kesinlik."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_24",
+      "topic": "Djinn Device_Razel_Open_24",
+      "en": "Change is the only certainty.",
+      "tr": "Değişim tek kesinlik."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_25",
+      "topic": "Djinn Device_Razel_Open_25",
+      "en": "The future calls... Will you listen?",
+      "tr": "Gelecek çağırıyor... Dinleyecek misin?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_26",
+      "topic": "Djinn Device_Razel_Open_26",
+      "en": "The future calls... Will you listen?",
+      "tr": "Gelecek çağırıyor... Dinleyecek misin?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_27",
+      "topic": "Djinn Device_Razel_Open_27",
+      "en": "The future calls... Will you listen?",
+      "tr": "Gelecek çağırıyor... Dinleyecek misin?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_28",
+      "topic": "Djinn Device_Razel_Open_28",
+      "en": "Time grants no favours.",
+      "tr": "Zaman kimseye iyilik yapmaz."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_29",
+      "topic": "Djinn Device_Razel_Open_29",
+      "en": "Time grants no favours.",
+      "tr": "Zaman kimseye iyilik yapmaz."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_30",
+      "topic": "Djinn Device_Razel_Open_30",
+      "en": "Time grants no favours.",
+      "tr": "Zaman kimseye iyilik yapmaz."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_31",
+      "topic": "Djinn Device_Razel_Open_31",
+      "en": "The sands flow... Heed their call.",
+      "tr": "Kumlar akıyor... Çağrılarına kulak ver."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_32",
+      "topic": "Djinn Device_Razel_Open_32",
+      "en": "The sands flow... Heed their call.",
+      "tr": "Kumlar akıyor... Çağrılarına kulak ver."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_33",
+      "topic": "Djinn Device_Razel_Open_33",
+      "en": "The sands flow... Heed their call.",
+      "tr": "Kumlar akıyor... Çağrılarına kulak ver."
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_34",
+      "topic": "Djinn Device_Razel_Open_34",
+      "en": "Fate is but a thread; will you weave it, or sever it?",
+      "tr": "Kader yalnızca bir iptir; onu dokuyacak mısın, yoksa kesecek misin?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_35",
+      "topic": "Djinn Device_Razel_Open_35",
+      "en": "Fate is but a thread; will you weave it, or sever it?",
+      "tr": "Kader yalnızca bir iptir; onu dokuyacak mısın, yoksa kesecek misin?"
+    },
+    {
+      "id": "DjinnDevice_Razel_Open_36",
+      "topic": "Djinn Device_Razel_Open_36",
+      "en": "Fate is but a thread; will you weave it, or sever it?",
+      "tr": "Kader yalnızca bir iptir; onu dokuyacak mısın, yoksa kesecek misin?"
+    }
+  ]
+}

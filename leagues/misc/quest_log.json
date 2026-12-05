@@ -1,0 +1,2955 @@
+{
+  "table": "QuestStates",
+  "columns": [
+    "Text",
+    "Message",
+    "MapPinsTexts"
+  ],
+  "strings": [
+    {
+      "context": "",
+      "en": "Mission Failed",
+      "tr": "Görev Başarısız"
+    },
+    {
+      "context": "",
+      "en": "Mission Complete",
+      "tr": "Görev Tamamlandı"
+    },
+    {
+      "context": "",
+      "en": "Complete Kirac's Mission",
+      "tr": "Kirac'ın görevini tamamla"
+    },
+    {
+      "context": "",
+      "en": "Choose a Map",
+      "tr": "Bir Harita Seç"
+    },
+    {
+      "context": "",
+      "en": "Find Voltaxic Sulphite for Niko",
+      "tr": "Niko için Voltaxic Sulphite bul"
+    },
+    {
+      "context": "",
+      "en": "Complete Alva's Incursions",
+      "tr": "Alva'nın Incursion'larını tamamla"
+    },
+    {
+      "context": "",
+      "en": "Capture the Beasts for Einhar",
+      "tr": "Einhar için canavarları yakala"
+    },
+    {
+      "context": "",
+      "en": "Complete the remaining Syndicate encounters",
+      "tr": "Kalan Syndicate karşılaşmalarını tamamla"
+    },
+    {
+      "context": "",
+      "en": "Question the defeated Syndicate members",
+      "tr": "Yenilen Syndicate üyelerini sorgula"
+    },
+    {
+      "context": "",
+      "en": "Defeat the Fortification guards",
+      "tr": "Tahkimat muhafızlarını yen"
+    },
+    {
+      "context": "",
+      "en": "Complete the Immortal Syndicate encounters",
+      "tr": "Immortal Syndicate karşılaşmalarını tamamla"
+    },
+    {
+      "context": "",
+      "en": "Defeat the Intervention assassins",
+      "tr": "Intervention suikastçılarını yen"
+    },
+    {
+      "context": "",
+      "en": "Quickly find and defeat the Research guards",
+      "tr": "Araştırma muhafızlarını çabucak bul ve yen"
+    },
+    {
+      "context": "",
+      "en": "Enter the Syndicate Laboratory",
+      "tr": "Syndicate Laboratuvarı'na gir"
+    },
+    {
+      "context": "",
+      "en": "Safehouse Abandoned",
+      "tr": "Güvenli Ev Terk Edildi"
+    },
+    {
+      "context": "",
+      "en": "Execute the Leader",
+      "tr": "Lideri infaz et"
+    },
+    {
+      "context": "",
+      "en": "Defeat the Syndicate Members",
+      "tr": "Syndicate Üyelerini yen"
+    },
+    {
+      "context": "",
+      "en": "Raid the Safehouse",
+      "tr": "Güvenli Ev'e baskın yap"
+    },
+    {
+      "context": "",
+      "en": "Execute Catarina",
+      "tr": "Catarina'yı infaz et"
+    },
+    {
+      "context": "",
+      "en": "Defeat Catarina",
+      "tr": "Catarina'yı yen"
+    },
+    {
+      "context": "",
+      "en": "Follow Catarina",
+      "tr": "Catarina'yı takip et"
+    },
+    {
+      "context": "",
+      "en": "Find the Mastermind",
+      "tr": "Beyin Takımını bul"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve the Trial of Ascendancy in this Area. Complete Trials to obtain the Offerings to the Goddess required to access the Eternal Labyrinth.",
+      "tr": "Bu bölgedeki Ascendancy Sınavı'nı çöz. Eternal Labyrinth'e girmek için gereken Tanrıça Adaklarını elde etmek üzere Sınavları tamamla."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have solved all the Trials of Ascendancy. Access the Eternal Labyrinth from the Sarn Encampment.",
+      "tr": "Tüm Ascendancy Sınavlarını çözdün. Eternal Labyrinth'e Sarn Encampment'tan gir."
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "You have completed the Merciless Labyrinth. But could there be yet more secrets to unlock?",
+      "tr": "Merciless Labyrinth'i tamamladın. Ama açılacak daha fazla sır olabilir mi?"
+    },
+    {
+      "context": "The Lord's Labyrinth",
+      "en": "Solve Trials of Ascendancy to obtain the Offerings to the Goddess required to access the Eternal Labyrinth.",
+      "tr": "Eternal Labyrinth'e girmek için gereken Tanrıça Adaklarını elde etmek üzere Ascendancy Sınavlarını çöz."
+    },
+    {
+      "context": "Lost Voidstones (map pin)",
+      "en": "Talk to Kirac to recover your lost Voidstones",
+      "tr": "Kayıp Voidstone'larını geri almak için Kirac ile konuş"
+    },
+    {
+      "context": "Shrinking Light",
+      "en": "Spend Azurite at the Voltaxic Generator to upgrade your light radius at the Mine Encampment.",
+      "tr": "Mine Encampment'taki ışık yarıçapını yükseltmek için Voltaxic Generator'da Azurite harca."
+    },
+    {
+      "context": "Shrinking Light",
+      "en": "Upgrade your light radius at the Generator",
+      "tr": "Generator'da ışık yarıçapını yükselt"
+    },
+    {
+      "context": "Shrinking Light (map pin)",
+      "en": "Use the Voltaxic Generator to upgrade your light radius at the Mine Encampment",
+      "tr": "Mine Encampment'taki ışık yarıçapını yükseltmek için Voltaxic Generator'ı kullan"
+    },
+    {
+      "context": "Strengthening Darkness",
+      "en": "Spend Azurite at the Voltaxic Generator to upgrade your darkness resistance at the Mine Encampment.",
+      "tr": "Mine Encampment'taki karanlık direncini yükseltmek için Voltaxic Generator'da Azurite harca."
+    },
+    {
+      "context": "Strengthening Darkness",
+      "en": "Upgrade your darkness resistance at the Generator",
+      "tr": "Generator'da karanlık direncini yükselt"
+    },
+    {
+      "context": "Strengthening Darkness (map pin)",
+      "en": "Use the Voltaxic Generator to upgrade your darkness resistance at the Mine Encampment",
+      "tr": "Mine Encampment'taki karanlık direncini yükseltmek için Voltaxic Generator'ı kullan"
+    },
+    {
+      "context": "",
+      "en": "Clear the Hideout",
+      "tr": "Sığınağı temizle"
+    },
+    {
+      "context": "Heist",
+      "en": "Grand Heist Complete",
+      "tr": "Büyük Soygun Tamamlandı"
+    },
+    {
+      "context": "Heist",
+      "en": "Contract Failed",
+      "tr": "Contract Başarısız"
+    },
+    {
+      "context": "Heist",
+      "en": "Contract Complete",
+      "tr": "Contract Tamamlandı"
+    },
+    {
+      "context": "Heist",
+      "en": "Escape the Facility",
+      "tr": "Tesisten kaç"
+    },
+    {
+      "context": "Heist",
+      "en": "Take the Target Item and Escape",
+      "tr": "Hedef Eşyayı al ve kaç"
+    },
+    {
+      "context": "Heist",
+      "en": "Steal the Target Item Before Lockdown",
+      "tr": "Lockdown'dan önce Hedef Eşyayı çal"
+    },
+    {
+      "context": "Heist",
+      "en": "Steal the Target Item",
+      "tr": "Hedef Eşyayı çal"
+    },
+    {
+      "context": "Heist",
+      "en": "Fight through the Lockdown",
+      "tr": "Lockdown'u yararak çık"
+    },
+    {
+      "context": "Heist",
+      "en": "Break into the Facility",
+      "tr": "Tesise sız"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Contract Complete - You have successfully stolen the Urn of Farud for Kurai.",
+      "tr": "Contract Tamamlandı - Kurai için Urn of Farud'u başarıyla çaldın."
+    },
+    {
+      "context": "Contract: Trial Run (map pin)",
+      "en": "Escape with the Urn of Farud",
+      "tr": "Urn of Farud ile kaç"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Take the Urn of Farud and Escape",
+      "tr": "Urn of Farud'u al ve kaç"
+    },
+    {
+      "context": "Contract: Trial Run (map pin)",
+      "en": "Contract Failed\nReturn to the Rogue Harbour and try again",
+      "tr": "Contract Başarısız\r\nRogue Harbour'a dön ve tekrar dene"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Steal the Urn of Farud before Lockdown",
+      "tr": "Lockdown'dan önce Urn of Farud'u çal"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Steal the Urn of Farud",
+      "tr": "Urn of Farud'u çal"
+    },
+    {
+      "context": "Contract: Trial Run (map pin)",
+      "en": "Break into the Facility\nSteal the Urn of Farud",
+      "tr": "Tesise sız\r\nUrn of Farud'u çal"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Enter Adiyah's Portal",
+      "tr": "Adiyah'nın Portal'ına gir"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Initiate the Contract",
+      "tr": "Contract'ı başlat"
+    },
+    {
+      "context": "Contract: Trial Run (map pin)",
+      "en": "Talk to Adiyah to initiate the Contract",
+      "tr": "Contract'ı başlatmak için Adiyah ile konuş"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Talk to Adiyah",
+      "tr": "Adiyah ile konuş"
+    },
+    {
+      "context": "Contract: Trial Run",
+      "en": "Talk to Karst",
+      "tr": "Karst ile konuş"
+    },
+    {
+      "context": "Contract: Trial Run (map pin)",
+      "en": "Talk to Karst about the Contract",
+      "tr": "Contract hakkında Karst ile konuş"
+    },
+    {
+      "context": "Contract: Trial Run (map pin)",
+      "en": "Take the Contract from Kurai",
+      "tr": "Contract'ı Kurai'den al"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks (map pin)",
+      "en": "Escape with Karst's Lockpicks",
+      "tr": "Karst'ın Maymuncukları ile kaç"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks",
+      "en": "Take the Lockpicks and Escape",
+      "tr": "Maymuncukları al ve kaç"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks (map pin)",
+      "en": "Take Karst's Lockpicks and Escape",
+      "tr": "Karst'ın Maymuncuklarını al ve kaç"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks (map pin)",
+      "en": "Contract Failed\nReturn to the Rogue Harbour and await a new Contract",
+      "tr": "Contract Başarısız\r\nRogue Harbour'a dön ve yeni bir Contract bekle"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks",
+      "en": "Steal the Lockpicks Before Lockdown",
+      "tr": "Lockdown'dan önce Maymuncukları çal"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks (map pin)",
+      "en": "Steal back Karst's Lockpicks before Lockdown",
+      "tr": "Lockdown'dan önce Karst'ın Maymuncuklarını geri çal"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks",
+      "en": "Steal the Lockpicks",
+      "tr": "Maymuncukları çal"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks (map pin)",
+      "en": "Steal back Karst's Lockpicks",
+      "tr": "Karst'ın Maymuncuklarını geri çal"
+    },
+    {
+      "context": "Contract: Stolen Lockpicks (map pin)",
+      "en": "Talk to Karst in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Karst ile konuş"
+    },
+    {
+      "context": "Contract: Karst's Revenge (map pin)",
+      "en": "Escape the Facility\nTalk to Karst",
+      "tr": "Tesisten kaç\r\nKarst ile konuş"
+    },
+    {
+      "context": "Contract: Karst's Revenge",
+      "en": "Poison the Treasure before Lockdown",
+      "tr": "Lockdown'dan önce Hazineyi zehirle"
+    },
+    {
+      "context": "Contract: Karst's Revenge (map pin)",
+      "en": "Plant the Poison before Lockdown",
+      "tr": "Lockdown'dan önce Zehri yerleştir"
+    },
+    {
+      "context": "Contract: Karst's Revenge",
+      "en": "Poison the Treasure",
+      "tr": "Hazineyi zehirle"
+    },
+    {
+      "context": "Contract: Karst's Revenge (map pin)",
+      "en": "Plant the Poison",
+      "tr": "Zehri yerleştir"
+    },
+    {
+      "context": "Contract: Karst's Revenge (map pin)",
+      "en": "Take the Poison from Karst",
+      "tr": "Zehri Karst'tan al"
+    },
+    {
+      "context": "Contract: Credit Where Credit's Due",
+      "en": "Place the Poisoned Lockpick Before Lockdown",
+      "tr": "Lockdown'dan önce Zehirli Maymuncuğu yerleştir"
+    },
+    {
+      "context": "Contract: Credit Where Credit's Due (map pin)",
+      "en": "Place the Poisoned Lockpick where Karst's rival will find it before Lockdown",
+      "tr": "Lockdown'dan önce Zehirli Maymuncuğu Karst'ın rakibinin bulacağı bir yere yerleştir"
+    },
+    {
+      "context": "Contract: Credit Where Credit's Due",
+      "en": "Place the Poisoned Lockpick",
+      "tr": "Zehirli Maymuncuğu yerleştir"
+    },
+    {
+      "context": "Contract: Credit Where Credit's Due (map pin)",
+      "en": "Place the Poisoned Lockpick where Karst's rival will find it",
+      "tr": "Zehirli Maymuncuğu Karst'ın rakibinin bulacağı bir yere yerleştir"
+    },
+    {
+      "context": "Contract: Credit Where Credit's Due (map pin)",
+      "en": "Take the Poisoned Lockpicks from Karst",
+      "tr": "Zehirli Maymuncukları Karst'tan al"
+    },
+    {
+      "context": "Contract: Finding Opal",
+      "en": "Talk to Tibbs",
+      "tr": "Tibbs ile konuş"
+    },
+    {
+      "context": "Contract: Finding Opal (map pin)",
+      "en": "Escape with the Census Records",
+      "tr": "Nüfus Kayıtları ile kaç"
+    },
+    {
+      "context": "Contract: Finding Opal",
+      "en": "Take the Census Records and Escape",
+      "tr": "Nüfus Kayıtlarını al ve kaç"
+    },
+    {
+      "context": "Contract: Finding Opal",
+      "en": "Steal the Census Records Before Lockdown",
+      "tr": "Lockdown'dan önce Nüfus Kayıtlarını çal"
+    },
+    {
+      "context": "Contract: Finding Opal (map pin)",
+      "en": "Steal the Census Records before Lockdown",
+      "tr": "Lockdown'dan önce Nüfus Kayıtlarını çal"
+    },
+    {
+      "context": "Contract: Finding Opal",
+      "en": "Steal the Census Records",
+      "tr": "Nüfus Kayıtlarını çal"
+    },
+    {
+      "context": "Contract: Finding Opal (map pin)",
+      "en": "Talk to Tibbs in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Tibbs ile konuş"
+    },
+    {
+      "context": "Contract: Opal's Jewels (map pin)",
+      "en": "Escape the Facility\nTalk to Tibbs",
+      "tr": "Tesisten kaç\r\nTibbs ile konuş"
+    },
+    {
+      "context": "Contract: Opal's Jewels",
+      "en": "Place Tibbs' Wealth in the Vault Before Lockdown",
+      "tr": "Lockdown'dan önce Tibbs'in Servetini Kasa'ya yerleştir"
+    },
+    {
+      "context": "Contract: Opal's Jewels (map pin)",
+      "en": "Place Tibbs' Wealth in the Vault before Lockdown",
+      "tr": "Lockdown'dan önce Tibbs'in Servetini Kasa'ya yerleştir"
+    },
+    {
+      "context": "Contract: Opal's Jewels",
+      "en": "Place Tibbs' Wealth in the Vault",
+      "tr": "Tibbs'in Servetini Kasa'ya yerleştir"
+    },
+    {
+      "context": "Contract: Opal's Jewels (map pin)",
+      "en": "Take Tibbs' Wealth from Tibbs",
+      "tr": "Tibbs'in Servetini Tibbs'ten al"
+    },
+    {
+      "context": "Contract: Enoch's Whereabouts",
+      "en": "Talk to Huck",
+      "tr": "Huck ile konuş"
+    },
+    {
+      "context": "Contract: Enoch's Whereabouts (map pin)",
+      "en": "Escape with the Blackguard Personnel Files",
+      "tr": "Blackguard Personnel Files ile kaç"
+    },
+    {
+      "context": "Contract: Enoch's Whereabouts",
+      "en": "Take the Blackguard Personnel Files and Escape",
+      "tr": "Blackguard Personnel Files'ı al ve kaç"
+    },
+    {
+      "context": "Contract: Enoch's Whereabouts",
+      "en": "Steal the Blackguard Personnel Files Before Lockdown",
+      "tr": "Lockdown'dan önce Blackguard Personnel Files'ı çal"
+    },
+    {
+      "context": "Contract: Enoch's Whereabouts (map pin)",
+      "en": "Steal the Blackguard Personnel Files before Lockdown",
+      "tr": "Lockdown'dan önce Blackguard Personnel Files'ı çal"
+    },
+    {
+      "context": "Contract: Enoch's Whereabouts",
+      "en": "Steal the Blackguard Personnel Files",
+      "tr": "Blackguard Personnel Files'ı çal"
+    },
+    {
+      "context": "Contract: Enoch's Whereabouts (map pin)",
+      "en": "Talk to Huck in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Huck ile konuş"
+    },
+    {
+      "context": "Contract: Enoch's Remains (map pin)",
+      "en": "Escape with Enoch's Tags",
+      "tr": "Enoch'un Künyeleri ile kaç"
+    },
+    {
+      "context": "Contract: Enoch's Remains",
+      "en": "Take Enoch's Tags and Escape",
+      "tr": "Enoch'un Künyelerini al ve kaç"
+    },
+    {
+      "context": "Contract: Enoch's Remains",
+      "en": "Find Enoch's Remains Before Lockdown",
+      "tr": "Lockdown'dan önce Enoch'un Kalıntılarını bul"
+    },
+    {
+      "context": "Contract: Enoch's Remains (map pin)",
+      "en": "Find Enoch's Remains before Lockdown",
+      "tr": "Lockdown'dan önce Enoch'un Kalıntılarını bul"
+    },
+    {
+      "context": "Contract: Enoch's Remains",
+      "en": "Find Enoch's Remains",
+      "tr": "Enoch'un Kalıntılarını bul"
+    },
+    {
+      "context": "Contract: Grocery List",
+      "en": "Talk to Vinderi",
+      "tr": "Vinderi ile konuş"
+    },
+    {
+      "context": "Contract: Grocery List (map pin)",
+      "en": "Escape with the Alchemy Supplies",
+      "tr": "Alchemy Supplies ile kaç"
+    },
+    {
+      "context": "Contract: Grocery List",
+      "en": "Take the Alchemy Supplies and Escape",
+      "tr": "Alchemy Supplies'ı al ve kaç"
+    },
+    {
+      "context": "Contract: Grocery List",
+      "en": "Steal the Alchemy Supplies Before Lockdown",
+      "tr": "Lockdown'dan önce Alchemy Supplies'ı çal"
+    },
+    {
+      "context": "Contract: Grocery List (map pin)",
+      "en": "Steal the Alchemy Supplies before Lockdown",
+      "tr": "Lockdown'dan önce Alchemy Supplies'ı çal"
+    },
+    {
+      "context": "Contract: Grocery List",
+      "en": "Steal the Alchemy Supplies",
+      "tr": "Alchemy Supplies'ı çal"
+    },
+    {
+      "context": "Contract: Grocery List (map pin)",
+      "en": "Talk to Vinderi in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Vinderi ile konuş"
+    },
+    {
+      "context": "Contract: The Vinderi Bomb (map pin)",
+      "en": "Escape with the  Fumarole Tar",
+      "tr": "Fumarole Tar ile kaç"
+    },
+    {
+      "context": "Contract: The Vinderi Bomb",
+      "en": "Take the Fumarole Tar and Escape",
+      "tr": "Fumarole Tar'ı al ve kaç"
+    },
+    {
+      "context": "Contract: The Vinderi Bomb (map pin)",
+      "en": "Take the  Fumarole Tar and Escape",
+      "tr": "Fumarole Tar'ı al ve kaç"
+    },
+    {
+      "context": "Contract: The Vinderi Bomb",
+      "en": "Steal the Fumarole Tar Before Lockdown",
+      "tr": "Lockdown'dan önce Fumarole Tar'ı çal"
+    },
+    {
+      "context": "Contract: The Vinderi Bomb (map pin)",
+      "en": "Steal the  Fumarole Tar before Lockdown",
+      "tr": "Lockdown'dan önce Fumarole Tar'ı çal"
+    },
+    {
+      "context": "Contract: The Vinderi Bomb",
+      "en": "Steal the Fumarole Tar",
+      "tr": "Fumarole Tar'ı çal"
+    },
+    {
+      "context": "Contract: The Nameless Play",
+      "en": "Talk to Gianna",
+      "tr": "Gianna ile konuş"
+    },
+    {
+      "context": "Contract: The Nameless Play (map pin)",
+      "en": "Escape with the Nameless Play Script",
+      "tr": "Nameless Play Script ile kaç"
+    },
+    {
+      "context": "Contract: The Nameless Play",
+      "en": "Take the Nameless Play Script and Escape",
+      "tr": "Nameless Play Script'i al ve kaç"
+    },
+    {
+      "context": "Contract: The Nameless Play",
+      "en": "Steal the Nameless Play Script Before Lockdown",
+      "tr": "Lockdown'dan önce Nameless Play Script'i çal"
+    },
+    {
+      "context": "Contract: The Nameless Play (map pin)",
+      "en": "Steal the Nameless Play Script before Lockdown",
+      "tr": "Lockdown'dan önce Nameless Play Script'i çal"
+    },
+    {
+      "context": "Contract: The Nameless Play",
+      "en": "Steal the Nameless Play Script",
+      "tr": "Nameless Play Script'i çal"
+    },
+    {
+      "context": "Contract: The Nameless Play (map pin)",
+      "en": "Talk to Gianna in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Gianna ile konuş"
+    },
+    {
+      "context": "Contract: The Finest Costumes (map pin)",
+      "en": "Escape with the Templar Uniforms",
+      "tr": "Templar Uniforms ile kaç"
+    },
+    {
+      "context": "Contract: The Finest Costumes",
+      "en": "Take the Templar Uniforms and Escape",
+      "tr": "Templar Uniforms'u al ve kaç"
+    },
+    {
+      "context": "Contract: The Finest Costumes",
+      "en": "Steal the Templar Uniforms Before Lockdown",
+      "tr": "Lockdown'dan önce Templar Uniforms'u çal"
+    },
+    {
+      "context": "Contract: The Finest Costumes (map pin)",
+      "en": "Steal the Templar Uniforms before Lockdown",
+      "tr": "Lockdown'dan önce Templar Uniforms'u çal"
+    },
+    {
+      "context": "Contract: The Finest Costumes",
+      "en": "Steal the Templar Uniforms",
+      "tr": "Templar Uniforms'u çal"
+    },
+    {
+      "context": "Contract: The Wedding Dress",
+      "en": "Talk to Tullina",
+      "tr": "Tullina ile konuş"
+    },
+    {
+      "context": "Contract: The Wedding Dress (map pin)",
+      "en": "Escape with Merveil's Wedding Dress",
+      "tr": "Merveil'in Gelinliği ile kaç"
+    },
+    {
+      "context": "Contract: The Wedding Dress",
+      "en": "Take Merveil's Wedding Dress and Escape",
+      "tr": "Merveil'in Gelinliğini al ve kaç"
+    },
+    {
+      "context": "Contract: The Wedding Dress",
+      "en": "Steal Merveil's Wedding Dress Before Lockdown",
+      "tr": "Lockdown'dan önce Merveil'in Gelinliğini çal"
+    },
+    {
+      "context": "Contract: The Wedding Dress (map pin)",
+      "en": "Steal Merveil's Wedding Dress before Lockdown",
+      "tr": "Lockdown'dan önce Merveil'in Gelinliğini çal"
+    },
+    {
+      "context": "Contract: The Wedding Dress",
+      "en": "Steal Merveil's Wedding Dress",
+      "tr": "Merveil'in Gelinliğini çal"
+    },
+    {
+      "context": "Contract: The Wedding Dress (map pin)",
+      "en": "Talk to Tullina in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Tullina ile konuş"
+    },
+    {
+      "context": "Contract: Disengagement (map pin)",
+      "en": "Escape the Facility\nTalk to Tullina",
+      "tr": "Tesisten kaç\r\nTullina ile konuş"
+    },
+    {
+      "context": "Contract: Disengagement",
+      "en": "Return the Engagement Ring before Lockdown",
+      "tr": "Lockdown'dan önce Nişan Yüzüğünü iade et"
+    },
+    {
+      "context": "Contract: Disengagement",
+      "en": "Return the Engagement Ring",
+      "tr": "Nişan Yüzüğünü iade et"
+    },
+    {
+      "context": "Contract: Disengagement (map pin)",
+      "en": "Take the Engagement Ring from Tullina",
+      "tr": "Nişan Yüzüğünü Tullina'dan al"
+    },
+    {
+      "context": "Contract: Rational Tools",
+      "en": "Talk to Niles",
+      "tr": "Niles ile konuş"
+    },
+    {
+      "context": "Contract: Rational Tools (map pin)",
+      "en": "Escape with the Thought Extractor",
+      "tr": "Thought Extractor ile kaç"
+    },
+    {
+      "context": "Contract: Rational Tools",
+      "en": "Take the Thought Extractor and Escape",
+      "tr": "Thought Extractor'ı al ve kaç"
+    },
+    {
+      "context": "Contract: Rational Tools",
+      "en": "Steal the Thought Extractor Before Lockdown",
+      "tr": "Lockdown'dan önce Thought Extractor'ı çal"
+    },
+    {
+      "context": "Contract: Rational Tools (map pin)",
+      "en": "Steal the Thought Extractor before Lockdown",
+      "tr": "Lockdown'dan önce Thought Extractor'ı çal"
+    },
+    {
+      "context": "Contract: Rational Tools",
+      "en": "Steal the Thought Extractor",
+      "tr": "Thought Extractor'ı çal"
+    },
+    {
+      "context": "Contract: Rational Tools (map pin)",
+      "en": "Talk to Niles in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Niles ile konuş"
+    },
+    {
+      "context": "Contract: A Mundane Sample (map pin)",
+      "en": "Escape with Viridi's Finger",
+      "tr": "Viridi'nin Parmağı ile kaç"
+    },
+    {
+      "context": "Contract: A Mundane Sample",
+      "en": "Take Viridi's Finger and Escape",
+      "tr": "Viridi'nin Parmağını al ve kaç"
+    },
+    {
+      "context": "Contract: A Mundane Sample",
+      "en": "Steal Viridi's Finger Before Lockdown",
+      "tr": "Lockdown'dan önce Viridi'nin Parmağını çal"
+    },
+    {
+      "context": "Contract: A Mundane Sample (map pin)",
+      "en": "Steal Viridi's Finger before Lockdown",
+      "tr": "Lockdown'dan önce Viridi'nin Parmağını çal"
+    },
+    {
+      "context": "Contract: A Mundane Sample",
+      "en": "Steal Viridi's Finger",
+      "tr": "Viridi'nin Parmağını çal"
+    },
+    {
+      "context": "Contract: The Book of Jamanra",
+      "en": "Talk to Nenet",
+      "tr": "Nenet ile konuş"
+    },
+    {
+      "context": "Contract: The Book of Jamanra (map pin)",
+      "en": "Escape with the Book of Jamanra",
+      "tr": "Book of Jamanra ile kaç"
+    },
+    {
+      "context": "Contract: The Book of Jamanra",
+      "en": "Take the Book of Jamanra and Escape",
+      "tr": "Book of Jamanra'yı al ve kaç"
+    },
+    {
+      "context": "Contract: The Book of Jamanra",
+      "en": "Steal the Book of Jamanra Before Lockdown",
+      "tr": "Lockdown'dan önce Book of Jamanra'yı çal"
+    },
+    {
+      "context": "Contract: The Book of Jamanra",
+      "en": "Steal the Book of Jamanra",
+      "tr": "Book of Jamanra'yı çal"
+    },
+    {
+      "context": "Contract: The Book of Jamanra (map pin)",
+      "en": "Talk to Nenet in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Nenet ile konuş"
+    },
+    {
+      "context": "Contract: Jamanra's Rest",
+      "en": "Defeat Jamanra the Great",
+      "tr": "Büyük Jamanra'yı yen"
+    },
+    {
+      "context": "Contract: Jamanra's Rest",
+      "en": "Find and Defeat Jamanra the Great",
+      "tr": "Büyük Jamanra'yı bul ve yen"
+    },
+    {
+      "context": "Contract: Isla's Prototypes",
+      "en": "Talk to Isla",
+      "tr": "Isla ile konuş"
+    },
+    {
+      "context": "Contract: Isla's Prototypes (map pin)",
+      "en": "Escape with the Pile of Inexplicable Junk",
+      "tr": "Pile of Inexplicable Junk ile kaç"
+    },
+    {
+      "context": "Contract: Isla's Prototypes",
+      "en": "Take the Pile of Inexplicable Junk and Escape",
+      "tr": "Pile of Inexplicable Junk'ı al ve kaç"
+    },
+    {
+      "context": "Contract: Isla's Prototypes",
+      "en": "Steal the Pile of Inexplicable Junk Before Lockdown",
+      "tr": "Lockdown'dan önce Pile of Inexplicable Junk'ı çal"
+    },
+    {
+      "context": "Contract: Isla's Prototypes",
+      "en": "Steal the Pile of Inexplicable Junk",
+      "tr": "Pile of Inexplicable Junk'ı çal"
+    },
+    {
+      "context": "Contract: Isla's Prototypes (map pin)",
+      "en": "Talk to Isla in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Isla ile konuş"
+    },
+    {
+      "context": "Contract: Isla's Designs (map pin)",
+      "en": "Escape with the Baffling Blueprints",
+      "tr": "Baffling Blueprints ile kaç"
+    },
+    {
+      "context": "Contract: Isla's Designs",
+      "en": "Take the Baffling Blueprints and Escape",
+      "tr": "Baffling Blueprints'i al ve kaç"
+    },
+    {
+      "context": "Contract: Isla's Designs",
+      "en": "Steal the Baffling Blueprints Before Lockdown",
+      "tr": "Lockdown'dan önce Baffling Blueprints'i çal"
+    },
+    {
+      "context": "Contract: Isla's Designs (map pin)",
+      "en": "Steal the Baffling Blueprints before Lockdown",
+      "tr": "Lockdown'dan önce Baffling Blueprints'i çal"
+    },
+    {
+      "context": "Contract: Isla's Designs",
+      "en": "Steal the Baffling Blueprints",
+      "tr": "Baffling Blueprints'i çal"
+    },
+    {
+      "context": "Contract: Breaking the Unbreakable",
+      "en": "Defeat The Unbreakable",
+      "tr": "The Unbreakable'ı yen"
+    },
+    {
+      "context": "Contract: Breaking the Unbreakable",
+      "en": "Find and defeat The Unbreakable",
+      "tr": "The Unbreakable'ı bul ve yen"
+    },
+    {
+      "context": "Contract: A Matter of Honour (map pin)",
+      "en": "Escape with Solerai's Spear",
+      "tr": "Solerai'nin Mızrağı ile kaç"
+    },
+    {
+      "context": "Contract: A Matter of Honour",
+      "en": "Take Solerai's Spear and Escape",
+      "tr": "Solerai'nin Mızrağını al ve kaç"
+    },
+    {
+      "context": "Contract: A Matter of Honour",
+      "en": "Steal Solerai's Spear Before Lockdown",
+      "tr": "Lockdown'dan önce Solerai'nin Mızrağını çal"
+    },
+    {
+      "context": "Contract: A Matter of Honour (map pin)",
+      "en": "Steal Solerai's Spear before Lockdown",
+      "tr": "Lockdown'dan önce Solerai'nin Mızrağını çal"
+    },
+    {
+      "context": "Contract: A Matter of Honour",
+      "en": "Steal Solerai's Spear",
+      "tr": "Solerai'nin Mızrağını çal"
+    },
+    {
+      "context": "Contract: A Matter of Honour (map pin)",
+      "en": "Talk to Adiyah in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Adiyah ile konuş"
+    },
+    {
+      "context": "Contract: Flying False Colours (map pin)",
+      "en": "Escape with Nashta's War Journal",
+      "tr": "Nashta'nın Savaş Günlüğü ile kaç"
+    },
+    {
+      "context": "Contract: Flying False Colours",
+      "en": "Take Nashta's War Journal and Escape",
+      "tr": "Nashta'nın Savaş Günlüğünü al ve kaç"
+    },
+    {
+      "context": "Contract: Flying False Colours",
+      "en": "Steal Nashta's War Journal Before Lockdown",
+      "tr": "Lockdown'dan önce Nashta'nın Savaş Günlüğünü çal"
+    },
+    {
+      "context": "Contract: Flying False Colours (map pin)",
+      "en": "Steal Nashta's War Journal before Lockdown",
+      "tr": "Lockdown'dan önce Nashta'nın Savaş Günlüğünü çal"
+    },
+    {
+      "context": "Contract: Flying False Colours",
+      "en": "Steal Nashta's War Journal",
+      "tr": "Nashta'nın Savaş Günlüğünü çal"
+    },
+    {
+      "context": "Contract: Heart of Glory",
+      "en": "Defeat Nashta",
+      "tr": "Nashta'yı yen"
+    },
+    {
+      "context": "Contract: Heart of Glory",
+      "en": "Find Nashta and Confront Her",
+      "tr": "Nashta'yı bul ve onunla yüzleş"
+    },
+    {
+      "context": "Contract: Slaver's Revenge",
+      "en": "Talk to Whakano",
+      "tr": "Whakano ile konuş"
+    },
+    {
+      "context": "Contract: Slaver's Revenge (map pin)",
+      "en": "Escape with Hapihapi's Charm",
+      "tr": "Hapihapi'nin Tılsımı ile kaç"
+    },
+    {
+      "context": "Contract: Slaver's Revenge",
+      "en": "Take Hapihapi's Charm and Escape",
+      "tr": "Hapihapi'nin Tılsımını al ve kaç"
+    },
+    {
+      "context": "Contract: Slaver's Revenge",
+      "en": "Rescue Hapihapi Before Lockdown",
+      "tr": "Lockdown'dan önce Hapihapi'yi kurtar"
+    },
+    {
+      "context": "Contract: Slaver's Revenge (map pin)",
+      "en": "Rescue Hapihapi before Lockdown",
+      "tr": "Lockdown'dan önce Hapihapi'yi kurtar"
+    },
+    {
+      "context": "Contract: Slaver's Revenge",
+      "en": "Rescue Hapihapi",
+      "tr": "Hapihapi'yi kurtar"
+    },
+    {
+      "context": "Contract: Slaver's Revenge (map pin)",
+      "en": "Talk to Whakano in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Whakano ile konuş"
+    },
+    {
+      "context": "Contract: Follow the Paper Trail (map pin)",
+      "en": "Escape with the Slaver's Records",
+      "tr": "Köle Taciri'nin Kayıtları ile kaç"
+    },
+    {
+      "context": "Contract: Follow the Paper Trail",
+      "en": "Take the Slaver's Records and Escape",
+      "tr": "Köle Taciri'nin Kayıtlarını al ve kaç"
+    },
+    {
+      "context": "Contract: Follow the Paper Trail",
+      "en": "Steal the Slaver's Records Before Lockdown",
+      "tr": "Lockdown'dan önce Köle Taciri'nin Kayıtlarını çal"
+    },
+    {
+      "context": "Contract: Follow the Paper Trail (map pin)",
+      "en": "Steal the Slaver's Records before Lockdown",
+      "tr": "Lockdown'dan önce Köle Taciri'nin Kayıtlarını çal"
+    },
+    {
+      "context": "Contract: Follow the Paper Trail",
+      "en": "Steal the Slaver's Records ",
+      "tr": "Köle Taciri'nin Kayıtlarını çal "
+    },
+    {
+      "context": "Contract: Follow the Paper Trail (map pin)",
+      "en": "Steal the Slaver's Records",
+      "tr": "Köle Taciri'nin Kayıtlarını çal"
+    },
+    {
+      "context": "Contract: The Slaver King",
+      "en": "Defeat Friedrich Tarollo",
+      "tr": "Friedrich Tarollo'yu yen"
+    },
+    {
+      "context": "Contract: The Slaver King",
+      "en": "Find and Kill Friedrich Tarollo",
+      "tr": "Friedrich Tarollo'yu bul ve öldür"
+    },
+    {
+      "context": "Contract: The Admiral's Records",
+      "en": "Talk to Faustus",
+      "tr": "Faustus ile konuş"
+    },
+    {
+      "context": "Contract: The Admiral's Records (map pin)",
+      "en": "Escape with Admiral Darnaw's Papers",
+      "tr": "Amiral Darnaw'ın Evrakları ile kaç"
+    },
+    {
+      "context": "Contract: The Admiral's Records",
+      "en": "Take Admiral Darnaw's Papers and Escape",
+      "tr": "Amiral Darnaw'ın Evraklarını al ve kaç"
+    },
+    {
+      "context": "Contract: The Admiral's Records",
+      "en": "Steal Admiral Darnaw's Papers Before Lockdown",
+      "tr": "Lockdown'dan önce Amiral Darnaw'ın Evraklarını çal"
+    },
+    {
+      "context": "Contract: The Admiral's Records (map pin)",
+      "en": "Steal Admiral Darnaw's Papers before Lockdown",
+      "tr": "Lockdown'dan önce Amiral Darnaw'ın Evraklarını çal"
+    },
+    {
+      "context": "Contract: The Admiral's Records",
+      "en": "Steal Admiral Darnaw's Papers",
+      "tr": "Amiral Darnaw'ın Evraklarını çal"
+    },
+    {
+      "context": "Contract: The Admiral's Records (map pin)",
+      "en": "Talk to Faustus in the Rogue Harbour",
+      "tr": "Rogue Harbour'da Faustus ile konuş"
+    },
+    {
+      "context": "Contract: Findings for Fidium (map pin)",
+      "en": "Escape with the Fleet Orders",
+      "tr": "Fleet Orders ile kaç"
+    },
+    {
+      "context": "Contract: Findings for Fidium",
+      "en": "Take the Fleet Orders and Escape",
+      "tr": "Fleet Orders'ı al ve kaç"
+    },
+    {
+      "context": "Contract: Findings for Fidium",
+      "en": "Plant Admiral Darnaw's Papers Before Lockdown",
+      "tr": "Lockdown'dan önce Amiral Darnaw'ın Evraklarını yerleştir"
+    },
+    {
+      "context": "Contract: Findings for Fidium (map pin)",
+      "en": "Place Admiral Darnaw's Papers on Captain Fidium's desk before Lockdown",
+      "tr": "Lockdown'dan önce Amiral Darnaw'ın Evraklarını Kaptan Fidium'un masasına bırak"
+    },
+    {
+      "context": "Contract: Findings for Fidium",
+      "en": "Plant Admiral Darnaw's Papers",
+      "tr": "Amiral Darnaw'ın Evraklarını yerleştir"
+    },
+    {
+      "context": "Contract: Findings for Fidium (map pin)",
+      "en": "Place Admiral Darnaw's Papers on Captain Fidium's desk",
+      "tr": "Amiral Darnaw'ın Evraklarını Kaptan Fidium'un masasına bırak"
+    },
+    {
+      "context": "Contract: Findings for Fidium (map pin)",
+      "en": "Take Admiral Darnaw's Papers from Faustus",
+      "tr": "Amiral Darnaw'ın Evraklarını Faustus'tan al"
+    },
+    {
+      "context": "Contract: Death to Darnaw",
+      "en": "Kill Admiral Darnaw",
+      "tr": "Amiral Darnaw'ı öldür"
+    },
+    {
+      "context": "Contract: Death to Darnaw",
+      "en": "Find and Kill Admiral Darnaw",
+      "tr": "Amiral Darnaw'ı bul ve öldür"
+    },
+    {
+      "context": "Contract: Hyrri's Gift (map pin)",
+      "en": "Escape with \"O' Eternal\"",
+      "tr": "\"O' Eternal\" ile kaç"
+    },
+    {
+      "context": "Contract: Hyrri's Gift",
+      "en": "Take \"O' Eternal\" and Escape",
+      "tr": "\"O' Eternal\"ı al ve kaç"
+    },
+    {
+      "context": "Contract: Hyrri's Gift",
+      "en": "Steal \"O' Eternal\" Before Lockdown",
+      "tr": "Lockdown'dan önce \"O' Eternal\"ı çal"
+    },
+    {
+      "context": "Contract: Hyrri's Gift (map pin)",
+      "en": "Steal \"O' Eternal\" before Lockdown",
+      "tr": "Lockdown'dan önce \"O' Eternal\"ı çal"
+    },
+    {
+      "context": "Contract: Hyrri's Gift",
+      "en": "Steal \"O' Eternal\"",
+      "tr": "\"O' Eternal\"ı çal"
+    },
+    {
+      "context": "Contract: The Negotiation",
+      "en": "Leave with Kurai",
+      "tr": "Kurai ile birlikte ayrıl"
+    },
+    {
+      "context": "Contract: The Negotiation",
+      "en": "Negotiate with the Client Before Lockdown",
+      "tr": "Lockdown'dan önce Müşteri ile pazarlık et"
+    },
+    {
+      "context": "Contract: The Negotiation",
+      "en": "Negotiate with the Client",
+      "tr": "Müşteri ile pazarlık et"
+    },
+    {
+      "context": "Contract: The Negotiation",
+      "en": "Enter the Client's Mansion",
+      "tr": "Müşterinin Konağı'na gir"
+    },
+    {
+      "context": "Contract: The Rescue",
+      "en": "Rescue Hana before Lockdown",
+      "tr": "Lockdown'dan önce Hana'yı kurtar"
+    },
+    {
+      "context": "Contract: The Rescue",
+      "en": "Rescue Hana",
+      "tr": "Hana'yı kurtar"
+    },
+    {
+      "context": "Contract: The Twins",
+      "en": "Defeat the Vox Twins",
+      "tr": "Vox İkizlerini yen"
+    },
+    {
+      "context": "Contract: The Twins",
+      "en": "Find the Vox Twins and Kill Them",
+      "tr": "Vox İkizlerini bul ve öldür"
+    },
+    {
+      "context": "The Maven",
+      "en": "Quest Complete - You have bested the Maven's challenges and been rewarded for doing so.",
+      "tr": "Görev Tamamlandı - The Maven'ın meydan okumalarını aştın ve bunun için ödüllendirildin."
+    },
+    {
+      "context": "The Maven",
+      "en": "Defeat all of the Maven's creations.",
+      "tr": "The Maven'ın bütün yaratımlarını yen."
+    },
+    {
+      "context": "The Maven",
+      "en": "Complete the Maven's Challenge",
+      "tr": "The Maven'ın Meydan Okumasını tamamla"
+    },
+    {
+      "context": "The Maven",
+      "en": "Use the device to begin the Maven's challenge.",
+      "tr": "The Maven'ın meydan okumasını başlatmak için cihazı kullan."
+    },
+    {
+      "context": "The Maven",
+      "en": "Initiate the Maven's Challenge",
+      "tr": "The Maven'ın Meydan Okumasını başlat"
+    },
+    {
+      "context": "The Maven",
+      "en": "Enter the Maven's Crucible to attempt her challenge.",
+      "tr": "Meydan okumasını denemek için The Maven'ın Crucible'ına gir."
+    },
+    {
+      "context": "The Maven",
+      "en": "Enter the Maven's Crucible",
+      "tr": "The Maven'ın Crucible'ına gir"
+    },
+    {
+      "context": "The Maven",
+      "en": "The Maven has invited you to attempt a greater challenge. Talk to Kirac in your Hideout to attempt it.",
+      "tr": "The Maven seni daha büyük bir meydan okumayı denemeye davet etti. Denemek için Sığınağında Kirac ile konuş."
+    },
+    {
+      "context": "The Maven",
+      "en": "Accept the Maven's Invitation",
+      "tr": "The Maven'ın Davetini kabul et"
+    },
+    {
+      "context": "The Maven (map pin)",
+      "en": "Talk to Kirac in your Hideout to attempt the Maven's Invitation",
+      "tr": "The Maven'ın Davetini denemek için Sığınağında Kirac ile konuş"
+    },
+    {
+      "context": "The Maven",
+      "en": "Call the Maven to Tier {0}+ Maps and complete them as she watches. You have defeated {1} out of {2}.",
+      "tr": "The Maven'ı Tier {0}+ Haritalara çağır ve o izlerken bunları tamamla. {2} taneden {1} tanesini yendin."
+    },
+    {
+      "context": "The Maven (map pin)",
+      "en": "Collect Map Bosses in Tier {0}+ Maps ({1}/{2})",
+      "tr": "Tier {0}+ Haritalarda Map Boss'ları topla ({1}/{2})"
+    },
+    {
+      "context": "The Maven",
+      "en": "Collect more Map Bosses for the Maven",
+      "tr": "The Maven için daha fazla Map Boss topla"
+    },
+    {
+      "context": "The Maven",
+      "en": "The Maven's Beacon appears to be compatible with the Map Device. Open the Map Device to attach it.",
+      "tr": "The Maven'ın Beacon'ı Map Device ile uyumlu görünüyor. Takmak için Map Device'ı aç."
+    },
+    {
+      "context": "The Maven",
+      "en": "Use the Maven's Beacon to Augment your Map Device",
+      "tr": "Map Device'ını güçlendirmek için The Maven'ın Beacon'ını kullan"
+    },
+    {
+      "context": "The Maven",
+      "en": "The Maven has gifted you her Beacon. Take it to the Map Device.",
+      "tr": "The Maven sana Beacon'ını hediye etti. Onu Map Device'a götür."
+    },
+    {
+      "context": "The Maven",
+      "en": "Pick Up the Maven's Beacon",
+      "tr": "The Maven'ın Beacon'ını al"
+    },
+    {
+      "context": "The Maven",
+      "en": "The Maven wants to witness your attempt to defeat this map's boss encounter.",
+      "tr": "The Maven bu haritanın boss karşılaşmasını yenme girişimine tanık olmak istiyor."
+    },
+    {
+      "context": "The Maven",
+      "en": "Complete the Map as the Maven watches",
+      "tr": "The Maven izlerken Haritayı tamamla"
+    },
+    {
+      "context": "The Maven (map pin)",
+      "en": "Defeat the Map's Boss Encounter as the Maven watches",
+      "tr": "The Maven izlerken Haritanın Boss Karşılaşmasını yen"
+    },
+    {
+      "context": "The Maven's Game",
+      "en": "Quest Complete - You have defeated the Maven and unlocked the Ceremonial Voidstone and gained {0}.",
+      "tr": "Görev Tamamlandı - The Maven'ı yendin, Ceremonial Voidstone'un kilidini açtın ve {0} kazandın."
+    },
+    {
+      "context": "The Maven's Game",
+      "en": "You have defeated the Maven and unlocked the Ceremonial Voidstone. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "The Maven'ı yendin ve Ceremonial Voidstone'un kilidini açtın. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "The Maven's Game (map pin)",
+      "en": "Use the Atlas Book of Skill",
+      "tr": "Atlas Book of Skill'i kullan"
+    },
+    {
+      "context": "The Maven's Game",
+      "en": "You have defeated the Maven and unlocked the Ceremonial Voidstone. Talk to Commander Kirac for a reward.",
+      "tr": "The Maven'ı yendin ve Ceremonial Voidstone'un kilidini açtın. Ödülün için Komutan Kirac ile konuş."
+    },
+    {
+      "context": "The Maven's Game",
+      "en": "Talk to Commander Kirac",
+      "tr": "Komutan Kirac ile konuş"
+    },
+    {
+      "context": "The Maven's Game",
+      "en": "The Maven wants to capture you for all eternity. Defeat her so that she cannot.",
+      "tr": "The Maven seni sonsuza dek yakalamak istiyor. Yakalayamasın diye onu yen."
+    },
+    {
+      "context": "The Maven's Game",
+      "en": "Defeat the Maven",
+      "tr": "The Maven'ı yen"
+    },
+    {
+      "context": "The Maven's Game",
+      "en": "You have been invited to the Maven's realm for one final challenge.",
+      "tr": "The Maven'ın diyarına son bir meydan okuma için davet edildin."
+    },
+    {
+      "context": "The Maven's Game (map pin)",
+      "en": "Challenge the Maven",
+      "tr": "The Maven'a meydan oku"
+    },
+    {
+      "context": "The Elder",
+      "en": "Quest Complete - You have defeated The Elder, unlocked the Decayed Voidstone and gained {0}.",
+      "tr": "Görev Tamamlandı - The Elder'ı yendin, Decayed Voidstone'un kilidini açtın ve {0} kazandın."
+    },
+    {
+      "context": "The Elder",
+      "en": "You have defeated The Elder and unlocked the Decayed Voidstone. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "The Elder'ı yendin ve Decayed Voidstone'un kilidini açtın. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "The Elder",
+      "en": "You have defeated a memory of The Elder. Talk to Commander Kirac for a reward.",
+      "tr": "The Elder'ın bir anısını yendin. Ödülün için Komutan Kirac ile konuş."
+    },
+    {
+      "context": "The Elder",
+      "en": "A memory of The Elder still remains in the Atlas. Enter the Shaper's Realm and defeat it with the aid of the memory of a certain rogue cartographer.",
+      "tr": "The Elder'ın bir anısı hâlâ Atlas'ta duruyor. Shaper's Realm'e gir ve belirli bir haydut haritacının anısının yardımıyla onu yen."
+    },
+    {
+      "context": "The Elder (map pin)",
+      "en": "Defeat the memory of The Elder in the Shaper's Realm",
+      "tr": "Shaper's Realm'de The Elder'ın anısını yen"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Quest Complete - You have defeated The Eater of Worlds and the Infinite Hunger. You have gained 3 Atlas Passive Skill Points and 4 Atlas Passive Respec Points.",
+      "tr": "Görev Tamamlandı - The Eater of Worlds ve Infinite Hunger'ı yendin. 3 Atlas Passive Skill Puanı ve 4 Atlas Passive Respec Puanı kazandın."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "You have defeated the Eater of Worlds. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "The Eater of Worlds'ü yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "You have defeated The Eater of Worlds and the Infinite Hunger. Talk to Commander Kirac for a reward.",
+      "tr": "The Eater of Worlds ve Infinite Hunger'ı yendin. Ödülün için Komutan Kirac ile konuş."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Defeat The Eater of Worlds.",
+      "tr": "The Eater of Worlds'ü yen."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Defeat The Eater of Worlds",
+      "tr": "The Eater of Worlds'ü yen"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Enter The Eater of Worlds' arena.",
+      "tr": "The Eater of Worlds'ün arenasına gir."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Enter The Absence of Symmetry and Harmony",
+      "tr": "Simetri ve Uyum Yokluğu'na gir"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Use the Screaming Invitation at the Absence of Symmetry and Harmony on your Atlas to gain access to the Eater of Worlds' arena.",
+      "tr": "The Eater of Worlds'ün arenasına girmek için Atlas'ındaki Simetri ve Uyum Yokluğu'nda Screaming Invitation'ı kullan."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Use the Screaming Invitation at the Absence of Symmetry and Harmony on your Atlas",
+      "tr": "Atlas'ındaki Simetri ve Uyum Yokluğu'nda Screaming Invitation'ı kullan"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pick up the Screaming Invitation.",
+      "tr": "Screaming Invitation'ı al."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pick up the Screaming Invitation",
+      "tr": "Screaming Invitation'ı al"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Defeat the map boss to receive an invitation.",
+      "tr": "Davetiye almak için harita boss'unu yen."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Defeat the Map Boss",
+      "tr": "Map Boss'u yen"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pursue The Eater of Worlds' influence in a Tier {0}+ map.",
+      "tr": "Tier {0}+ bir haritada The Eater of Worlds'ün etkisinin peşine düş."
+    },
+    {
+      "context": "The Eater of Worlds (map pin)",
+      "en": "Pursue The Eater of Worlds' influence in a Tier {0}+ Map",
+      "tr": "Tier {0}+ bir Haritada The Eater of Worlds'ün etkisinin peşine düş"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pursue The Eater of Worlds' influence",
+      "tr": "The Eater of Worlds'ün etkisinin peşine düş"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Defeat The Infinite Hunger.",
+      "tr": "The Infinite Hunger'ı yen."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Defeat The Infinite Hunger",
+      "tr": "The Infinite Hunger'ı yen"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Enter The Infinite Hunger's arena.",
+      "tr": "The Infinite Hunger'ın arenasına gir."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Enter Seething Chyme",
+      "tr": "Seething Chyme'a gir"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Use the Writhing Invitation at the Seething Chyme on your Atlas to gain access to the Infinite Hunger's arena.",
+      "tr": "The Infinite Hunger'ın arenasına girmek için Atlas'ındaki Seething Chyme'da Writhing Invitation'ı kullan."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Use the Writhing Invitation at the Seething Chyme on your Atlas",
+      "tr": "Atlas'ındaki Seething Chyme'da Writhing Invitation'ı kullan"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pick up the Writhing Invitation.",
+      "tr": "Writhing Invitation'ı al."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pick up the Writhing Invitation",
+      "tr": "Writhing Invitation'ı al"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pursue the Eater of Worlds' influence in a Tier {0}+ map.",
+      "tr": "Tier {0}+ bir haritada The Eater of Worlds'ün etkisinin peşine düş."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Use the Flesh Compass to augment your map device to enable you to perceive the influence of The Eater of Worlds.",
+      "tr": "The Eater of Worlds'ün etkisini algılayabilmen için Flesh Compass'ı kullanarak Map Device'ını güçlendir."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Use the Flesh Compass to augment your Map Device",
+      "tr": "Map Device'ını güçlendirmek için Flesh Compass'ı kullan"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pick up The Eater of Worlds' beacon.",
+      "tr": "The Eater of Worlds'ün beacon'ını al."
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "Pick up the Flesh Compass",
+      "tr": "Flesh Compass'ı al"
+    },
+    {
+      "context": "The Eater of Worlds",
+      "en": "You have defeated the Infinite Hunger. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "The Infinite Hunger'ı yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Quest Complete - You have defeated The Searing Exarch and the Black Star. You have gained 3 Atlas Passive Skill Points and 4 Atlas Passive Respec Points.",
+      "tr": "Görev Tamamlandı - The Searing Exarch ve Black Star'ı yendin. 3 Atlas Passive Skill Puanı ve 4 Atlas Passive Respec Puanı kazandın."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "You have defeated The Searing Exarch. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "The Searing Exarch'ı yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "You have defeated The Searing Exarch and the Black Star. Talk to Commander Kirac for a reward.",
+      "tr": "The Searing Exarch ve Black Star'ı yendin. Ödülün için Komutan Kirac ile konuş."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Defeat The Searing Exarch.",
+      "tr": "The Searing Exarch'ı yen."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Defeat The Searing Exarch",
+      "tr": "The Searing Exarch'ı yen"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Enter The Searing Exarch's arena.",
+      "tr": "The Searing Exarch'ın arenasına gir."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Enter The Absence of Patience and Wisdom",
+      "tr": "Sabır ve Bilgelik Yokluğu'na gir"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Use the Incandescent Invitation at the Absence of Patience and Wisdom on your Atlas to gain access to The Searing Exarch's arena.",
+      "tr": "The Searing Exarch'ın arenasına girmek için Atlas'ındaki Sabır ve Bilgelik Yokluğu'nda Incandescent Invitation'ı kullan."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Use the Incandescent Invitation at the Absence of Patience and Wisdom on your Atlas",
+      "tr": "Atlas'ındaki Sabır ve Bilgelik Yokluğu'nda Incandescent Invitation'ı kullan"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pick up the Incandescent Invitation.",
+      "tr": "Incandescent Invitation'ı al."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pick up the Incandescent Invitation",
+      "tr": "Incandescent Invitation'ı al"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pursue The Searing Exarch's influence in a Tier {0}+ map.",
+      "tr": "Tier {0}+ bir haritada The Searing Exarch'ın etkisinin peşine düş."
+    },
+    {
+      "context": "The Searing Exarch (map pin)",
+      "en": "Pursue the Searing Exarch's influence in a Tier {0}+ Map",
+      "tr": "Tier {0}+ bir Haritada The Searing Exarch'ın etkisinin peşine düş"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pursue The Searing Exarch's influence",
+      "tr": "The Searing Exarch'ın etkisinin peşine düş"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Defeat The Black Star.",
+      "tr": "The Black Star'ı yen."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Defeat The Black Star",
+      "tr": "The Black Star'ı yen"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Enter The Black Star's arena.",
+      "tr": "The Black Star'ın arenasına gir."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Enter Polaric Void",
+      "tr": "Polaric Void'e gir"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Use the Polaric Invitation at the Polaric Void on your Atlas to gain access to The Black Star's arena.",
+      "tr": "The Black Star'ın arenasına girmek için Atlas'ındaki Polaric Void'de Polaric Invitation'ı kullan."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Use the Polaric Invitation at the Polaric Void on your Atlas",
+      "tr": "Atlas'ındaki Polaric Void'de Polaric Invitation'ı kullan"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pick up the Polaric Invitation.",
+      "tr": "Polaric Invitation'ı al."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pick up the Polaric Invitation",
+      "tr": "Polaric Invitation'ı al"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Use the Luminous Astrolabe to augment your map device to enable you to perceive the influence of The Searing Exarch.",
+      "tr": "The Searing Exarch'ın etkisini algılayabilmen için Luminous Astrolabe'u kullanarak Map Device'ını güçlendir."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Use the Luminous Astrolabe to augment your Map Device",
+      "tr": "Map Device'ını güçlendirmek için Luminous Astrolabe'u kullan"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pick up The Searing Exarch's beacon.",
+      "tr": "The Searing Exarch'ın beacon'ını al."
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "Pick up the Luminous Astrolabe",
+      "tr": "Luminous Astrolabe'u al"
+    },
+    {
+      "context": "The Searing Exarch",
+      "en": "You have defeated the Black Star. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "The Black Star'ı yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "Quest Complete - You have entered the Atlas of Worlds, slain a Map Boss, and been commissioned by Commander Kirac to aid the Citizen Vanguard.",
+      "tr": "Görev Tamamlandı - Dünyalar Atlası'na girdin, bir Map Boss öldürdün ve Komutan Kirac tarafından Citizen Vanguard'a yardım etmekle görevlendirildin."
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "You have enter the Atlas and slain a Map Boss. Find Commander Kirac and talk to him about your experience.",
+      "tr": "Atlas'a girdin ve bir Map Boss öldürdün. Komutan Kirac'ı bul ve ona yaşadıklarını anlat."
+    },
+    {
+      "context": "A Call to Arms (map pin)",
+      "en": "Return to Commander Kirac",
+      "tr": "Komutan Kirac'a dön"
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "This Map contains a powerful Boss somewhere within its depths. Find that Boss and slay it.",
+      "tr": "Bu Haritanın derinliklerinde bir yerde güçlü bir Boss var. O Boss'u bul ve öldür."
+    },
+    {
+      "context": "A Call to Arms (map pin)",
+      "en": "Find and defeat the Map Boss",
+      "tr": "Map Boss'u bul ve yen"
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "The Map Device has created several portals. Enter them and explore a new world.",
+      "tr": "Map Device birkaç portal yarattı. Onlara gir ve yeni bir dünyayı keşfet."
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "Enter a Map Device Portal",
+      "tr": "Bir Map Device Portalı'na gir"
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "Commander Kirac has given you a Map. Place it in the Map Device and activate it.",
+      "tr": "Komutan Kirac sana bir Harita verdi. Onu Map Device'a yerleştir ve etkinleştir."
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "Use a Map in the Map Device",
+      "tr": "Map Device'da bir Harita kullan"
+    },
+    {
+      "context": "A Call to Arms (map pin)",
+      "en": "Place a Map in the Map Device and activate it",
+      "tr": "Map Device'a bir Harita yerleştir ve etkinleştir"
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "Take a Map from Commander Kirac.",
+      "tr": "Komutan Kirac'tan bir Harita al."
+    },
+    {
+      "context": "A Call to Arms (map pin)",
+      "en": "Take a Map from Commander Kirac",
+      "tr": "Komutan Kirac'tan bir Harita al"
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "Find and talk to Commander Kirac in the War Room through the tunnel.",
+      "tr": "Tünelin ötesindeki War Room'da Komutan Kirac'ı bul ve onunla konuş."
+    },
+    {
+      "context": "A Call to Arms (map pin)",
+      "en": "Find the tunnel to the War Room and talk to Commander Kirac",
+      "tr": "War Room'a giden tüneli bul ve Komutan Kirac ile konuş"
+    },
+    {
+      "context": "A Call to Arms",
+      "en": "Helena has awakened you for something important. Talk to her.",
+      "tr": "Helena seni önemli bir iş için uyandırdı. Onunla konuş."
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "Quest Complete - You have discovered all of the Primordial Entities and fully upgraded your Map Device.",
+      "tr": "Görev Tamamlandı - Bütün Primordial Entity'leri keşfettin ve Map Device'ını tamamen yükselttin."
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "Explore the Atlas of Worlds in search of power and information that might help the Citizen Vanguard defend Wraeclast against the coming darkness.",
+      "tr": "Citizen Vanguard'ın Wraeclast'ı yaklaşan karanlığa karşı savunmasına yardımcı olabilecek güç ve bilgi arayışıyla Dünyalar Atlası'nı keşfet."
+    },
+    {
+      "context": "The Atlas of Worlds (map pin)",
+      "en": "Explore the Atlas of Worlds",
+      "tr": "Dünyalar Atlası'nı keşfet"
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "You have caught the interest of the Maven, and she has given you a beacon to summon her to witness your battles. Bring it to the Map Device to upgrade it.",
+      "tr": "The Maven'ın ilgisini çektin ve savaşlarına tanık olması için onu çağıracağın bir beacon verdi. Yükseltmek için onu Map Device'a götür."
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "Upgrade the Map Device",
+      "tr": "Map Device'ı yükselt"
+    },
+    {
+      "context": "The Atlas of Worlds (map pin)",
+      "en": "Use the Maven's Beacon to augment the Map Device",
+      "tr": "Map Device'ı güçlendirmek için The Maven'ın Beacon'ını kullan"
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "The Envoy has warned you that the Maven has arrived and wishes to watch a glorious battle. Slay the Map Boss while she gives witness, then accept her prize. Do not disappoint her.",
+      "tr": "The Envoy, The Maven'ın geldiği ve görkemli bir savaş izlemek istediği konusunda seni uyardı. O tanıklık ederken Map Boss'u öldür, sonra ödülünü kabul et. Onu hayal kırıklığına uğratma."
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "Kill the Map Boss",
+      "tr": "Map Boss'u öldür"
+    },
+    {
+      "context": "The Atlas of Worlds (map pin)",
+      "en": "Win the Maven's favour",
+      "tr": "The Maven'ın lütfunu kazan"
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "Commander Kirac has revealed his true mission for you: to find a bloodthirsty eldritch entity known as The Maven. Continue to explore the Atlas in search of her.",
+      "tr": "Komutan Kirac sana gerçek görevini açıkladı: The Maven adlı kan susamış ezoterik bir varlığı bulmak. Onu aramak için Atlas'ı keşfetmeye devam et."
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "Explore the Atlas",
+      "tr": "Atlas'ı keşfet"
+    },
+    {
+      "context": "The Atlas of Worlds (map pin)",
+      "en": "Search the Atlas for The Maven",
+      "tr": "Atlas'ta The Maven'ı ara"
+    },
+    {
+      "context": "The Atlas of Worlds",
+      "en": "While exploring the Atlas, you have encountered a strange entity known as The Envoy. Report back to Commander Kirac.",
+      "tr": "Atlas'ı keşfederken The Envoy adlı garip bir varlıkla karşılaştın. Komutan Kirac'a rapor ver."
+    },
+    {
+      "context": "The Atlas of Worlds (map pin)",
+      "en": "Speak to Commander Kirac about The Envoy",
+      "tr": "Komutan Kirac ile The Envoy hakkında konuş"
+    },
+    {
+      "context": "The Forbidden Sanctum",
+      "en": "Room Complete",
+      "tr": "Oda Tamamlandı"
+    },
+    {
+      "context": "The Forbidden Sanctum (map pin)",
+      "en": "Find the Exit",
+      "tr": "Çıkışı bul"
+    },
+    {
+      "context": "The Forbidden Sanctum (map pin)",
+      "en": "Defeat all the Guards and Rare Monsters",
+      "tr": "Bütün Muhafızları ve Rare Canavarları yen"
+    },
+    {
+      "context": "The Forbidden Sanctum (map pin)",
+      "en": "Solve the Puzzle",
+      "tr": "Bulmacayı çöz"
+    },
+    {
+      "context": "The Forbidden Sanctum",
+      "en": "Floor Complete",
+      "tr": "Kat Tamamlandı"
+    },
+    {
+      "context": "The Forbidden Sanctum (map pin)",
+      "en": "Defeat the Floor Boss",
+      "tr": "Kat Boss'unu yen"
+    },
+    {
+      "context": "The Forbidden Sanctum (map pin)",
+      "en": "Defeat the Boss",
+      "tr": "Boss'u yen"
+    },
+    {
+      "context": "Vivid Rescue",
+      "en": "Quest Complete - You have rescued 4000 Vivid Wisps, and the Warden of Eaves has trained you in her Wildwood Specialisation.",
+      "tr": "Görev Tamamlandı - 4000 Vivid Wisp'i kurtardın ve Warden of Eaves seni Wildwood Uzmanlığı'nda eğitti."
+    },
+    {
+      "context": "Vivid Rescue",
+      "en": "You have rescued 4000 Vivid Wisps, as the Warden of Eaves requested. Return to her for further training.",
+      "tr": "Warden of Eaves'in istediği gibi 4000 Vivid Wisp'i kurtardın. Daha fazla eğitim için ona dön."
+    },
+    {
+      "context": "Vivid Rescue",
+      "en": "Return to the Warden of Eaves",
+      "tr": "Warden of Eaves'e dön"
+    },
+    {
+      "context": "Vivid Rescue",
+      "en": "The Warden of Eaves has asked you to rescue 4000 Vivid Wisps by destroying afflicted Treants.",
+      "tr": "Warden of Eaves senden hastalıklı Treant'ları yok ederek 4000 Vivid Wisp'i kurtarmanı istedi."
+    },
+    {
+      "context": "Vivid Rescue",
+      "en": "Rescue Vivid Wisps",
+      "tr": "Vivid Wisp'leri kurtar"
+    },
+    {
+      "context": "Vivid Rescue (map pin)",
+      "en": "Rescue Vivid Wisps from afflicted Treants ({0}/4000)",
+      "tr": "Hastalıklı Treant'lardan Vivid Wisp'leri kurtar ({0}/4000)"
+    },
+    {
+      "context": "Spiteful Winter",
+      "en": "Quest Complete - You have defeated the Bíle trio, and the Warden of Eaves has trained you further in her Wildwood Specialisation.",
+      "tr": "Görev Tamamlandı - Bíle üçlüsünü yendin ve Warden of Eaves seni Wildwood Uzmanlığı'nda daha da eğitti."
+    },
+    {
+      "context": "Spiteful Winter",
+      "en": "You have defeated the Bíle trio as the Warden of Eaves requested. Return to her for further training.",
+      "tr": "Warden of Eaves'in istediği gibi Bíle üçlüsünü yendin. Daha fazla eğitim için ona dön."
+    },
+    {
+      "context": "Spiteful Winter",
+      "en": "The Warden of Eaves has asked you to defeat three Bíles, a trio of sacred trees that have become afflicted and now seek to bring an untimely winter to the Wildwood.",
+      "tr": "Warden of Eaves senden üç Bíle'yi, hastalanmış ve şimdi Wildwood'a vakitsiz bir kış getirmeye çalışan kutsal ağaç üçlüsünü yenmeni istedi."
+    },
+    {
+      "context": "Spiteful Winter",
+      "en": "Defeat the Bíle Trio",
+      "tr": "Bíle Üçlüsünü yen"
+    },
+    {
+      "context": "Spiteful Winter (map pin)",
+      "en": "Find and defeat the three diseased Sacred Trees that seek to bring about an early winter",
+      "tr": "Erken bir kış getirmeye çalışan üç hastalıklı Kutsal Ağacı bul ve yen"
+    },
+    {
+      "context": "Culling the Cultists",
+      "en": "Quest Complete - You have culled 500 of the King in the Mists' cultists, and the Breaker of Oaths has trained you in his Wildwood Specialisation.",
+      "tr": "Görev Tamamlandı - King in the Mists'in 500 tarikatçısını ayıkladın ve Breaker of Oaths seni Wildwood Uzmanlığı'nda eğitti."
+    },
+    {
+      "context": "Culling the Cultists",
+      "en": "You have culled 500 of the King in the Mists' cultists. Return to the Breaker of Oaths for further training.",
+      "tr": "King in the Mists'in 500 tarikatçısını ayıkladın. Daha fazla eğitim için Breaker of Oaths'a dön."
+    },
+    {
+      "context": "Culling the Cultists",
+      "en": "Return to the Breaker of Oaths",
+      "tr": "Breaker of Oaths'a dön"
+    },
+    {
+      "context": "Culling the Cultists",
+      "en": "The Breaker of Oaths has tasked you with slaying 500 of the King in the Mists' cultists.",
+      "tr": "Breaker of Oaths seni King in the Mists'in 500 tarikatçısını öldürmekle görevlendirdi."
+    },
+    {
+      "context": "Culling the Cultists",
+      "en": "Slay Cultists",
+      "tr": "Tarikatçıları öldür"
+    },
+    {
+      "context": "Culling the Cultists (map pin)",
+      "en": "Find and slay Cultists of the King in the Mists ({0}/500)",
+      "tr": "King in the Mists'in Tarikatçılarını bul ve öldür ({0}/500)"
+    },
+    {
+      "context": "Become the Darkness",
+      "en": "Quest Complete - You have disrupted the creation of a Ritual altar, and the Breaker of Oaths has trained you further in his Wildwood Specialisation.",
+      "tr": "Görev Tamamlandı - Bir Ritual altarının yaratılışını bozdun ve Breaker of Oaths seni Wildwood Uzmanlığı'nda daha da eğitti."
+    },
+    {
+      "context": "Become the Darkness",
+      "en": "You have interrupted the creation of a Ritual. Return to the Breaker of Oaths for further training.",
+      "tr": "Bir Ritual'in yaratılışını böldün. Daha fazla eğitim için Breaker of Oaths'a dön."
+    },
+    {
+      "context": "Become the Darkness",
+      "en": "The Breaker of Oaths has tasked you with finding and disrupting the King in the Mists while he is in the process of creating a Ritual altar.",
+      "tr": "Breaker of Oaths seni, King in the Mists bir Ritual altarı yaratma sürecindeyken onu bulup engellemekle görevlendirdi."
+    },
+    {
+      "context": "Become the Darkness",
+      "en": "Find and disrupt an active Ritual",
+      "tr": "Etkin bir Ritual'i bul ve boz"
+    },
+    {
+      "context": "Become the Darkness (map pin)",
+      "en": "Find and disrupt the King in the Mists while he is in the process of creating a Ritual altar",
+      "tr": "King in the Mists bir Ritual altarı yaratma sürecindeyken onu bul ve engelle"
+    },
+    {
+      "context": "A Merciful Hunt",
+      "en": "Quest Complete - You have hunted and slain 500 Nameless creatures, and the Primal Huntress has trained you in her Wildwood Specialisation.",
+      "tr": "Görev Tamamlandı - 500 Nameless yaratığı avladın ve öldürdün, Primal Huntress seni Wildwood Uzmanlığı'nda eğitti."
+    },
+    {
+      "context": "A Merciful Hunt",
+      "en": "You have hunted and slain 500 Nameless creatures. Return to the Primal Huntress for further training.",
+      "tr": "500 Nameless yaratığı avladın ve öldürdün. Daha fazla eğitim için Primal Huntress'e dön."
+    },
+    {
+      "context": "A Merciful Hunt",
+      "en": "Return to the Primal Huntress",
+      "tr": "Primal Huntress'e dön"
+    },
+    {
+      "context": "A Merciful Hunt",
+      "en": "The Primal Huntress has asked you to hunt 500 Nameless creatures and put them out of their misery.",
+      "tr": "Primal Huntress senden 500 Nameless yaratığı avlayıp onları ıstıraplarından kurtarmanı istedi."
+    },
+    {
+      "context": "A Merciful Hunt",
+      "en": "Defeat Primal Nameless creatures",
+      "tr": "Primal Nameless yaratıkları yen"
+    },
+    {
+      "context": "A Merciful Hunt (map pin)",
+      "en": "Find and defeat Nameless creatures ({0}/500)",
+      "tr": "Nameless yaratıkları bul ve yen ({0}/500)"
+    },
+    {
+      "context": "Hunt for the Crow",
+      "en": "Quest Complete - You have hunted and defeated the Black Mórrigan, and the Primal Huntress has trained you further in her Wildwood Specialisation.",
+      "tr": "Görev Tamamlandı - Black Mórrigan'ı avladın ve yendin, Primal Huntress seni Wildwood Uzmanlığı'nda daha da eğitti."
+    },
+    {
+      "context": "Hunt for the Crow",
+      "en": "You have hunted and defeated the Black Mórrigan. Return to the Primal Huntress for further training.",
+      "tr": "Black Mórrigan'ı avladın ve yendin. Daha fazla eğitim için Primal Huntress'e dön."
+    },
+    {
+      "context": "Hunt for the Crow",
+      "en": "The Primal Huntress has tasked you with hunting and defeating the Black Mórrigan.",
+      "tr": "Primal Huntress seni Black Mórrigan'ı avlayıp yenmekle görevlendirdi."
+    },
+    {
+      "context": "Hunt for the Crow",
+      "en": "Defeat the Black Mórrigan",
+      "tr": "Black Mórrigan'ı yen"
+    },
+    {
+      "context": "Hunt for the Crow (map pin)",
+      "en": "Find and defeat the Black Mórrigan",
+      "tr": "Black Mórrigan'ı bul ve yen"
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Quest Complete - You have defeated the King in the Mists at the Crux of Nothingness, and achieved mastery of your Wildwood Specialisation.",
+      "tr": "Görev Tamamlandı - King in the Mists'i Crux of Nothingness'ta yendin ve Wildwood Uzmanlığı'nda ustalaştın."
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Return to the Warden of Eaves and tell her of your righteous victory over evil.",
+      "tr": "Warden of Eaves'e dön ve ona kötülüğe karşı haklı zaferini anlat."
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Return to the Breaker of Oaths so that the two of you may take advantage of your victory.",
+      "tr": "Breaker of Oaths'a dön, zaferinizden ikiniz birlikte yararlanın."
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Return to the Primal Huntress as the new apex hunter of the Wildwood.",
+      "tr": "Wildwood'un yeni en üst avcısı olarak Primal Huntress'e dön."
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Find someone in the Viridian Wildwood who will reward you for defeating the King in the Mists.",
+      "tr": "Viridian Wildwood'da King in the Mists'i yendiğin için seni ödüllendirecek birini bul."
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Tell someone about your victory over the King in the Mists",
+      "tr": "King in the Mists'e karşı zaferini birine anlat"
+    },
+    {
+      "context": "War for the Wildwood (map pin)",
+      "en": "Find someone in the Viridian Wildwood who will reward you for defeating the King in the Mists",
+      "tr": "Viridian Wildwood'da King in the Mists'i yendiğin için seni ödüllendirecek birini bul"
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Defeat the King in the Mists in the Crux of Nothingness.",
+      "tr": "King in the Mists'i Crux of Nothingness'ta yen."
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Defeat the King in the Mists",
+      "tr": "King in the Mists'i yen"
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "You have been tasked with finding and defeating the King in the Mists. Search for his stronghold.",
+      "tr": "King in the Mists'i bulup yenmekle görevlendirildin. Kalesini ara."
+    },
+    {
+      "context": "War for the Wildwood",
+      "en": "Search for the King in the Mists",
+      "tr": "King in the Mists'i ara"
+    },
+    {
+      "context": "War for the Wildwood (map pin)",
+      "en": "Search for the King in the Mists' stronghold",
+      "tr": "King in the Mists'in kalesini ara"
+    },
+    {
+      "context": "Kingsmarch Shipping",
+      "en": "Quest Complete - You have unlocked Shipping and begun trading with other ports. Johan has given you a reward.",
+      "tr": "Görev Tamamlandı - Nakliyenin kilidini açtın ve diğer limanlarla ticarete başladın. Johan sana ödül verdi."
+    },
+    {
+      "context": "Kingsmarch Shipping",
+      "en": "Collect the rewards of a shipment in Kingsmarch.",
+      "tr": "Kingsmarch'ta bir sevkiyatın ödüllerini topla."
+    },
+    {
+      "context": "Kingsmarch Shipping",
+      "en": "Collect Shipment Rewards",
+      "tr": "Sevkiyat Ödüllerini Topla"
+    },
+    {
+      "context": "Kingsmarch Shipping (map pin)",
+      "en": "Collect the Rewards of a Shipment in Kingsmarch",
+      "tr": "Kingsmarch'ta bir Sevkiyatın Ödüllerini Topla"
+    },
+    {
+      "context": "Kingsmarch Shipping",
+      "en": "Dispatch a Ship to carry cargo from Kingsmarch to another port.",
+      "tr": "Kargoyu Kingsmarch'tan başka bir limana taşımak için bir Gemi gönder."
+    },
+    {
+      "context": "Kingsmarch Shipping",
+      "en": "Send a Shipment",
+      "tr": "Bir Sevkiyat Gönder"
+    },
+    {
+      "context": "Kingsmarch Shipping",
+      "en": "Speak to Tujen about the shipping industry.",
+      "tr": "Tujen ile nakliye işi hakkında konuş."
+    },
+    {
+      "context": "Kingsmarch Shipping",
+      "en": "Speak to Tujen",
+      "tr": "Tujen ile konuş"
+    },
+    {
+      "context": "Kingsmarch Shipping (map pin)",
+      "en": "Speak to Tujen about Shipping",
+      "tr": "Tujen ile Nakliye hakkında konuş"
+    },
+    {
+      "context": "Kingsmarch Smelting",
+      "en": "Quest Complete - You have unlocked Smelting infrastructure and smelted a bar. Johan has given you a reward.",
+      "tr": "Görev Tamamlandı - Eritme altyapısının kilidini açtın ve bir külçe eritin. Johan sana ödül verdi."
+    },
+    {
+      "context": "Kingsmarch Smelting",
+      "en": "Smelt some Ore into a Bar.",
+      "tr": "Biraz Cevheri Külçeye erit."
+    },
+    {
+      "context": "Kingsmarch Smelting",
+      "en": "Smelt a Bar",
+      "tr": "Bir Külçe Erit"
+    },
+    {
+      "context": "Kingsmarch Smelting (map pin)",
+      "en": "Smelt a Bar out of Ore",
+      "tr": "Cevherden bir Külçe erit"
+    },
+    {
+      "context": "Kingsmarch Smelting",
+      "en": "Speak to Dannig about Smelting.",
+      "tr": "Dannig ile Eritme hakkında konuş."
+    },
+    {
+      "context": "Kingsmarch Smelting",
+      "en": "Speak to Dannig about Smelting",
+      "tr": "Dannig ile Eritme hakkında konuş"
+    },
+    {
+      "context": "Kingsmarch Farming",
+      "en": "Quest Complete - You have unlocked Farming infrastructure and assigned crops to a plot. Johan has given you a reward.",
+      "tr": "Görev Tamamlandı - Çiftçilik altyapısının kilidini açtın ve bir parsele ekin atadın. Johan sana ödül verdi."
+    },
+    {
+      "context": "Kingsmarch Farming",
+      "en": "Assign Crops to a Plot near Sonja.",
+      "tr": "Sonja'nın yakınındaki bir Parsele Ekin ata."
+    },
+    {
+      "context": "Kingsmarch Farming",
+      "en": "Assign Crops to a Plot",
+      "tr": "Bir Parsele Ekin Ata"
+    },
+    {
+      "context": "Kingsmarch Farming",
+      "en": "Speak to Sonja about clearing some land to grow some crops.",
+      "tr": "Ekin yetiştirmek için biraz arazi temizlemek hakkında Sonja ile konuş."
+    },
+    {
+      "context": "Kingsmarch Farming",
+      "en": "Speak to Sonja",
+      "tr": "Sonja ile konuş"
+    },
+    {
+      "context": "Kingsmarch Farming (map pin)",
+      "en": "Speak to Sonja about Farming",
+      "tr": "Sonja ile Çiftçilik hakkında konuş"
+    },
+    {
+      "context": "Kingsmarch Disenchanting",
+      "en": "Quest Complete - You have unlocked Disenchanting infastructure and disenchanted an item. Johan has given you a reward.",
+      "tr": "Görev Tamamlandı - Disenchanting altyapısının kilidini açtın ve bir eşyayı disenchant ettin. Johan sana ödül verdi."
+    },
+    {
+      "context": "Kingsmarch Disenchanting",
+      "en": "Disenchant an item at Rog's Disenchanting shop.",
+      "tr": "Bir eşyayı Rog'un Disenchanting dükkânında disenchant et."
+    },
+    {
+      "context": "Kingsmarch Disenchanting",
+      "en": "Disenchant an Item",
+      "tr": "Bir Eşyayı Disenchant Et"
+    },
+    {
+      "context": "Kingsmarch Disenchanting",
+      "en": "Talk to Rog about setting up a Disenchanting shop.",
+      "tr": "Bir Disenchanting dükkânı kurmak hakkında Rog ile konuş."
+    },
+    {
+      "context": "Kingsmarch Disenchanting",
+      "en": "Talk to Rog",
+      "tr": "Rog ile konuş"
+    },
+    {
+      "context": "Kingsmarch Disenchanting (map pin)",
+      "en": "Talk to Rog about Disenchanting",
+      "tr": "Rog ile Disenchanting hakkında konuş"
+    },
+    {
+      "context": "Kingsmarch Mapping",
+      "en": "Quest Complete - You have unlocked Map Running infrastructure and had your runners complete a Map. Johan has given you a reward.",
+      "tr": "Görev Tamamlandı - Harita Koşturma altyapısının kilidini açtın ve koşucularına bir Harita tamamlattın. Johan sana ödül verdi."
+    },
+    {
+      "context": "Kingsmarch Mapping",
+      "en": "Assign Runners and have them complete a Map through the Kingsmarch Map Device.",
+      "tr": "Koşucuları ata ve Kingsmarch Map Device'ı üzerinden bir Harita tamamlamalarını sağla."
+    },
+    {
+      "context": "Kingsmarch Mapping",
+      "en": "Run a Map",
+      "tr": "Bir Harita Koştur"
+    },
+    {
+      "context": "Kingsmarch Mapping (map pin)",
+      "en": "Run a Map in Kingsmarch",
+      "tr": "Kingsmarch'ta bir Harita Koştur"
+    },
+    {
+      "context": "Kingsmarch Mapping",
+      "en": "Talk to Isla about setting up a Map Device in Kingsmarch.",
+      "tr": "Kingsmarch'ta bir Map Device kurmak hakkında Isla ile konuş."
+    },
+    {
+      "context": "Kingsmarch Mapping (map pin)",
+      "en": "Talk to Isla about Map Running",
+      "tr": "Isla ile Harita Koşturma hakkında konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Quest Complete - You have relived the Originator's core Memories. You can now find more Memory Tears in Tier 16+ Maps. In total you have gained 6 Atlas Passive Skill Points and 6 Atlas Passive Respec Points.",
+      "tr": "Görev Tamamlandı - Originator'ın temel Anılarını yeniden yaşadın. Artık Tier 16+ Haritalarda daha fazla Memory Tear bulabilirsin. Toplamda 6 Atlas Passive Skill Puanı ve 6 Atlas Passive Respec Puanı kazandın."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "You have defeated the Incarnation of Dread. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "Incarnation of Dread'i yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "You have defeated the Incarnation of Fear. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "Incarnation of Fear'ı yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "You have defeated the Incarnation of Neglect. Use the Atlas Book of Skill to gain {0}.",
+      "tr": "Incarnation of Neglect'i yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "You have discovered all the Memory Vaults. Speak to Eagon in your Hideout to report your findings.",
+      "tr": "Bütün Memory Vault'ları keşfettin. Bulduklarını bildirmek için Sığınağında Eagon ile konuş."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout",
+      "tr": "Sığınağında Eagon ile konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Pinnacle Atlas Bosses in each Atlas Quadrant to have a chance to manifest a Memory Vault Atlas Anomaly. Memory Vaults found so far 3/4.",
+      "tr": "Bir Memory Vault Atlas Anomaly'sinin belirme şansı için her Atlas Çeyreğinde Pinnacle Atlas Boss'larını yen. Şimdiye dek bulunan Memory Vault'lar 3/4."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore Memory Vaults",
+      "tr": "Memory Vault'ları Keşfet"
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Explore Memory Vaults in different Atlas Quadrants (3/4)",
+      "tr": "Farklı Atlas Çeyreklerindeki Memory Vault'ları keşfet (3/4)"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Pinnacle Atlas Bosses in each Atlas Quadrant to have a chance to manifest a Memory Vault Atlas Anomaly. Memory Vaults found so far 2/4.",
+      "tr": "Bir Memory Vault Atlas Anomaly'sinin belirme şansı için her Atlas Çeyreğinde Pinnacle Atlas Boss'larını yen. Şimdiye dek bulunan Memory Vault'lar 2/4."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Explore Memory Vaults in different Atlas Quadrants (2/4)",
+      "tr": "Farklı Atlas Çeyreklerindeki Memory Vault'ları keşfet (2/4)"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Pinnacle Atlas Bosses in each Atlas Quadrant to have a chance to manifest a Memory Vault Atlas Anomaly. Memory Vaults found so far 1/4.",
+      "tr": "Bir Memory Vault Atlas Anomaly'sinin belirme şansı için her Atlas Çeyreğinde Pinnacle Atlas Boss'larını yen. Şimdiye dek bulunan Memory Vault'lar 1/4."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Explore Memory Vaults in different Atlas Quadrants (1/4)",
+      "tr": "Farklı Atlas Çeyreklerindeki Memory Vault'ları keşfet (1/4)"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout to discuss what you found in the Memory Vault.",
+      "tr": "Memory Vault'ta bulduklarını konuşmak için Sığınağında Eagon ile konuş."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Machinist's Vault.",
+      "tr": "Machinist's Vault'u keşfet."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Machinist's Vault",
+      "tr": "Machinist's Vault'u keşfet"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Zealot's Vault.",
+      "tr": "Zealot's Vault'u keşfet."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Zealot's Vault",
+      "tr": "Zealot's Vault'u keşfet"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Arkhon's Vault.",
+      "tr": "Arkhon's Vault'u keşfet."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Arkhon's Vault",
+      "tr": "Arkhon's Vault'u keşfet"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Scholar's Vault.",
+      "tr": "Scholar's Vault'u keşfet."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Explore the Scholar's Vault",
+      "tr": "Scholar's Vault'u keşfet"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Memory Vault.",
+      "tr": "Memory Vault'a gir."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Memory Vault",
+      "tr": "Memory Vault'a gir"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Pinnacle Atlas Bosses in each Atlas Quadrant to have a chance to manifest a Memory Vault Atlas Anomaly. Memory Vaults found so far 0/4.",
+      "tr": "Bir Memory Vault Atlas Anomaly'sinin belirme şansı için her Atlas Çeyreğinde Pinnacle Atlas Boss'larını yen. Şimdiye dek bulunan Memory Vault'lar 0/4."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Explore Memory Vaults in different Atlas Quadrants (0/4)",
+      "tr": "Farklı Atlas Çeyreklerindeki Memory Vault'ları keşfet (0/4)"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Use your Map Device to enter the Memory Vault Anomaly that manifested on the Atlas.",
+      "tr": "Atlas'ta beliren Memory Vault Anomaly'sine girmek için Map Device'ını kullan."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Enter the Memory Vault Anomaly that manifested on the Atlas.",
+      "tr": "Atlas'ta beliren Memory Vault Anomaly'sine gir."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout for a reward.",
+      "tr": "Ödülün için Sığınağında Eagon ile konuş."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Memory Tear.",
+      "tr": "Memory Tear'a gir."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Memory Tear",
+      "tr": "Memory Tear'a gir"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Witness Zana and Eagon.",
+      "tr": "Zana ve Eagon'a tanık ol."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Witness Zana and Eagon",
+      "tr": "Zana ve Eagon'a tanık ol"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout to travel to the Memory Tear.",
+      "tr": "Memory Tear'a gitmek için Sığınağında Eagon ile konuş."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Speak to Eagon in your Hideout to travel to the Memory Tear",
+      "tr": "Memory Tear'a gitmek için Sığınağında Eagon ile konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat the Incarnation of Dread.",
+      "tr": "Incarnation of Dread'i yen."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat the Incarnation of Dread",
+      "tr": "Incarnation of Dread'i yen"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find the Incarnation of Dread.",
+      "tr": "Incarnation of Dread'i bul."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find the Incarnation of Dread",
+      "tr": "Incarnation of Dread'i bul"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Moment of Reverence.",
+      "tr": "Moment of Reverence'a gir."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Moment of Reverence",
+      "tr": "Moment of Reverence'a gir"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout to open portals to the Moment of Reverence.",
+      "tr": "Moment of Reverence'a portallar açmak için Sığınağında Eagon ile konuş."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Speak to Eagon in your Hideout to open portals to the Moment of Reverence",
+      "tr": "Moment of Reverence'a portallar açmak için Sığınağında Eagon ile konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Witness Eagon siphoning the Memory.",
+      "tr": "Eagon'un Anıyı çekmesine tanık ol."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Witness Eagon",
+      "tr": "Eagon'a tanık ol"
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Witness Eagon siphoning the Memory",
+      "tr": "Eagon'un Anıyı çekmesine tanık ol"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat The Deceitful God.",
+      "tr": "The Deceitful God'u yen."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat The Deceitful God",
+      "tr": "The Deceitful God'u yen"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Theatre of Lies.",
+      "tr": "Theatre of Lies'ı tamamla."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Theatre of Lies",
+      "tr": "Theatre of Lies'ı tamamla"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Originator's Memory of Reverence by speaking to Eagon in your Hideout.",
+      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Reverence Anısı'nı tamamla."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Originator's Memory of Reverence",
+      "tr": "Originator'ın Reverence Anısı'nı tamamla"
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Complete the Originator's Memory of Reverence by speaking to Eagon in your Hideout",
+      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Reverence Anısı'nı tamamla"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout about the Memory.",
+      "tr": "Sığınağında Eagon ile Anı hakkında konuş."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Speak to Eagon in your Hideout about the Memory",
+      "tr": "Sığınağında Eagon ile Anı hakkında konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Witness Zana, the Originator.",
+      "tr": "Originator olan Zana'ya tanık ol."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Witness Zana, the Originator",
+      "tr": "Originator olan Zana'ya tanık ol"
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Witness Zana",
+      "tr": "Zana'ya tanık ol"
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "the Originator",
+      "tr": "Originator"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find another Memory Tear in a Tier 16+ Map.",
+      "tr": "Tier 16+ bir Haritada başka bir Memory Tear bul."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find another Memory Tear in a Tier 16+ Map",
+      "tr": "Tier 16+ bir Haritada başka bir Memory Tear bul"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Incarnation of Fear.",
+      "tr": "Incarnation of Fear'ı yen."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Incarnation of Fear",
+      "tr": "Incarnation of Fear'ı yen"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find Incarnation of Fear.",
+      "tr": "Incarnation of Fear'ı bul."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find Incarnation of Fear",
+      "tr": "Incarnation of Fear'ı bul"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Moment of Trauma.",
+      "tr": "Moment of Trauma'ya gir."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Moment of Trauma",
+      "tr": "Moment of Trauma'ya gir"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout to open portals to the Moment of Trauma.",
+      "tr": "Moment of Trauma'ya portallar açmak için Sığınağında Eagon ile konuş."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Speak to Eagon in your Hideout to open portals to the Moment of Trauma",
+      "tr": "Moment of Trauma'ya portallar açmak için Sığınağında Eagon ile konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat The Cardinal of Fear.",
+      "tr": "The Cardinal of Fear'ı yen."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat The Cardinal of Fear",
+      "tr": "The Cardinal of Fear'ı yen"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Chambers of Impurity.",
+      "tr": "Chambers of Impurity'yi tamamla."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Chambers of Impurity",
+      "tr": "Chambers of Impurity'yi tamamla"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Originator's Memory of Trauma by speaking to Eagon in your Hideout.",
+      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Trauma Anısı'nı tamamla."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Originator's Memory of Trauma",
+      "tr": "Originator'ın Trauma Anısı'nı tamamla"
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Complete the Originator's Memory of Trauma by speaking to Eagon in your Hideout",
+      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Trauma Anısı'nı tamamla"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find another Memory Tear in a Tier 15+ Map.",
+      "tr": "Tier 15+ bir Haritada başka bir Memory Tear bul."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find another Memory Tear in a Tier 15+ Map",
+      "tr": "Tier 15+ bir Haritada başka bir Memory Tear bul"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Incarnation of Neglect.",
+      "tr": "Incarnation of Neglect'i yen."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat Incarnation of Neglect",
+      "tr": "Incarnation of Neglect'i yen"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find Incarnation of Neglect.",
+      "tr": "Incarnation of Neglect'i bul."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find Incarnation of Neglect",
+      "tr": "Incarnation of Neglect'i bul"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Moment of Loneliness.",
+      "tr": "Moment of Loneliness'a gir."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Enter the Moment of Loneliness",
+      "tr": "Moment of Loneliness'a gir"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon in your Hideout to open portals to the Moment of Loneliness.",
+      "tr": "Moment of Loneliness'a portallar açmak için Sığınağında Eagon ile konuş."
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Speak to Eagon in your Hideout to open portals to the Moment of Loneliness",
+      "tr": "Moment of Loneliness'a portallar açmak için Sığınağında Eagon ile konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat The Neglected Flame.",
+      "tr": "The Neglected Flame'i yen."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Defeat The Neglected Flame",
+      "tr": "The Neglected Flame'i yen"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Courtyard of Wasting.",
+      "tr": "Courtyard of Wasting'i tamamla."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Courtyard of Wasting",
+      "tr": "Courtyard of Wasting'i tamamla"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Memory of Loneliness by speaking to Eagon in your Hideout.",
+      "tr": "Sığınağında Eagon ile konuşarak Loneliness Anısı'nı tamamla."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Complete the Memory of Loneliness",
+      "tr": "Loneliness Anısı'nı tamamla"
+    },
+    {
+      "context": "Threads of the Originator (map pin)",
+      "en": "Complete the Memory of Loneliness by speaking to Eagon in your Hideout",
+      "tr": "Sığınağında Eagon ile konuşarak Loneliness Anısı'nı tamamla"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find another Memory Tear in a Tier 14+ Map.",
+      "tr": "Tier 14+ bir Haritada başka bir Memory Tear bul."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Find another Memory Tear in a Tier 14+ Map",
+      "tr": "Tier 14+ bir Haritada başka bir Memory Tear bul"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Use the Memory Tear.",
+      "tr": "Memory Tear'ı kullan."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Use the Memory Tear",
+      "tr": "Memory Tear'ı kullan"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon Caeserius.",
+      "tr": "Eagon Caeserius ile konuş."
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "Speak to Eagon Caeserius",
+      "tr": "Eagon Caeserius ile konuş"
+    },
+    {
+      "context": "Threads of the Originator",
+      "en": "You have defeated the Incarnation of Neglect Use the Atlas Book of Skill to gain {0}.",
+      "tr": "Incarnation of Neglect'i yendin. {0} kazanmak için Atlas Book of Skill'i kullan."
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Bring the Blue Rose to the Incarnation of Dread.",
+      "tr": "Blue Rose'u Incarnation of Dread'e götür."
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Bring the Blue Rose to the Incarnation of Dread",
+      "tr": "Blue Rose'u Incarnation of Dread'e götür"
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Bring the Red Rose to the Incarnation of Dread.",
+      "tr": "Red Rose'u Incarnation of Dread'e götür."
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Bring the Red Rose to the Incarnation of Dread",
+      "tr": "Red Rose'u Incarnation of Dread'e götür"
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Collect the Blue Rose.",
+      "tr": "Blue Rose'u topla."
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Collect the Blue Rose",
+      "tr": "Blue Rose'u topla"
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Collect the Red Rose.",
+      "tr": "Red Rose'u topla."
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Collect the Red Rose",
+      "tr": "Red Rose'u topla"
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Collect the Roses.",
+      "tr": "Gülleri topla."
+    },
+    {
+      "context": "Colourful Roses",
+      "en": "Collect the Roses",
+      "tr": "Gülleri topla"
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Quest Complete - You have found all the Hiveborn body parts required to grow the Genesis Tree.",
+      "tr": "Görev Tamamlandı - Genesis Tree'yi büyütmek için gereken bütün Hiveborn vücut parçalarını buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Bring the Body Part you've found to Ailith at the Monastery to grow the Genesis Tree.",
+      "tr": "Genesis Tree'yi büyütmek için bulduğun Vücut Parçasını Monastery'deki Ailith'e getir."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Bring the Body Part to Ailith",
+      "tr": "Vücut Parçasını Ailith'e getir"
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 9 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 9 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts",
+      "tr": "Hiveborn Vücut Parçaları bul"
+    },
+    {
+      "context": "Gifts for the Genesis Tree (map pin)",
+      "en": "Find Hiveborn Body Parts for Ailith",
+      "tr": "Ailith için Hiveborn Vücut Parçaları bul"
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 8 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 8 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 7 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 7 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 6 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 6 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 5 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 5 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 4 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 4 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 3 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 3 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 2 body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 2 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found 1 body part so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek 1 vücut parçası buldun."
+    },
+    {
+      "context": "Gifts for the Genesis Tree",
+      "en": "Find Hiveborn Body Parts for Ailith to grow the Genesis Tree. You have found no body parts so far.",
+      "tr": "Genesis Tree'yi büyütmek için Ailith'e Hiveborn Vücut Parçaları bul. Şimdiye dek hiç vücut parçası bulamadın."
+    },
+    {
+      "context": "Fertilising the Genesis Tree",
+      "en": "Quest Complete - You have fertilised the Genesis Tree with all the Hiveblood it needs, and you have been bonded to it.",
+      "tr": "Görev Tamamlandı - Genesis Tree'yi ihtiyacı olan bütün Hiveblood ile gübreledin ve ona bağlandın."
+    },
+    {
+      "context": "Fertilising the Genesis Tree",
+      "en": "Speak to Ailith in the Monastery about the Genesis Tree's progress.",
+      "tr": "Genesis Tree'nin ilerleyişi hakkında Monastery'deki Ailith ile konuş."
+    },
+    {
+      "context": "Fertilising the Genesis Tree (map pin)",
+      "en": "Speak to Ailith about the Tree's progress",
+      "tr": "Ağacın ilerleyişi hakkında Ailith ile konuş"
+    },
+    {
+      "context": "Fertilising the Genesis Tree",
+      "en": "Ailith has asked you to feed {0} Hiveblood to the Genesis Tree.",
+      "tr": "Ailith senden Genesis Tree'ye {0} Hiveblood yedirmeni istedi."
+    },
+    {
+      "context": "Fertilising the Genesis Tree",
+      "en": "Fertilise the Genesis Tree",
+      "tr": "Genesis Tree'yi gübrele"
+    },
+    {
+      "context": "Fertilising the Genesis Tree (map pin)",
+      "en": "Gift Hiveblood to the Genesis Tree ({1}/{0})",
+      "tr": "Genesis Tree'ye Hiveblood hediye et ({1}/{0})"
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Quest Complete - You have defeated Velka and helped Vesper regain his full power.",
+      "tr": "Görev Tamamlandı - Velka'yı yendin ve Vesper'ın gücünü tamamen geri kazanmasına yardım ettin."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "You have defeated Velka and retrieved her Allflame. Bring it to Valerie aboard the Sovereign.",
+      "tr": "Velka'yı yendin ve Allflame'ini geri aldın. Onu Sovereign'daki Valerie'ye götür."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Bring Velka's Allflame to Valerie",
+      "tr": "Velka'nın Allflame'ini Valerie'ye götür"
+    },
+    {
+      "context": "Turning the Tide (map pin)",
+      "en": "Bring Velka's Allflame to Valerie aboard the Sovereign",
+      "tr": "Velka'nın Allflame'ini Sovereign'daki Valerie'ye götür"
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "You have defeated Velka. Speak with Valerie aboard the Sovereign.",
+      "tr": "Velka'yı yendin. Sovereign'daki Valerie ile konuş."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "You have defeated Velka, the Tide Witch. Retrieve her Allflame.",
+      "tr": "Gelgit Cadısı Velka'yı yendin. Allflame'ini geri al."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Retrieve Velka's Allflame",
+      "tr": "Velka'nın Allflame'ini geri al"
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "You have succeeded in piercing Velka's barrier. Defeat Velka, the Tide Witch.",
+      "tr": "Velka'nın bariyerini delmeyi başardın. Gelgit Cadısı Velka'yı yen."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Defeat Velka",
+      "tr": "Velka'yı yen"
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Vesper has given you the means to pierce Velka's barrier. Plot a Voyage to track Velka down.",
+      "tr": "Vesper sana Velka'nın bariyerini delme imkânı verdi. Velka'nın izini sürmek için bir Seyahat planla."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Find Velka",
+      "tr": "Velka'yı bul"
+    },
+    {
+      "context": "Turning the Tide (map pin)",
+      "en": "Plot a Voyage to find Velka",
+      "tr": "Velka'yı bulmak için bir Seyahat planla"
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Vesper has given you the means to pierce Velka's barrier. Talk to Valerie and plot a Voyage to track Velka down.",
+      "tr": "Vesper sana Velka'nın bariyerini delme imkânı verdi. Valerie ile konuş ve Velka'nın izini sürmek için bir Seyahat planla."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Vesper has given you the means to pierce Velka's barrier. Talk to Valerie aboard the Sovereign and plot a Voyage to track Velka down.",
+      "tr": "Vesper sana Velka'nın bariyerini delme imkânı verdi. Sovereign'daki Valerie ile konuş ve Velka'nın izini sürmek için bir Seyahat planla."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "A barrier stands between you and Velka. Speak with Vesper belowdecks to find a way through.",
+      "tr": "Seninle Velka arasında bir bariyer var. Geçmenin yolunu bulmak için güvertenin altında Vesper ile konuş."
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "Talk to Vesper",
+      "tr": "Vesper ile konuş"
+    },
+    {
+      "context": "Turning the Tide (map pin)",
+      "en": "Talk to Vesper belowdecks",
+      "tr": "Güvertenin altında Vesper ile konuş"
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "A barrier stands between you and Velka. Speak with Vesper aboard the Sovereign to find a way through.",
+      "tr": "Seninle Velka arasında bir bariyer var. Geçmenin yolunu bulmak için Sovereign'daki Vesper ile konuş."
+    },
+    {
+      "context": "Turning the Tide (map pin)",
+      "en": "Talk to Vesper aboard the Sovereign",
+      "tr": "Sovereign'daki Vesper ile konuş"
+    },
+    {
+      "context": "Turning the Tide",
+      "en": "A barrier stands between you and Velka. Speak with Valerie aboard the Sovereign to find a way through.",
+      "tr": "Seninle Velka arasında bir bariyer var. Geçmenin yolunu bulmak için Sovereign'daki Valerie ile konuş."
+    },
+    {
+      "context": "Confirm Hideout Submission",
+      "en": "Hideout submitted.",
+      "tr": "Sığınak gönderildi."
+    },
+    {
+      "context": "Confirm Hideout Submission",
+      "en": "Hideout submitted",
+      "tr": "Sığınak gönderildi"
+    },
+    {
+      "context": "Confirm Hideout Submission",
+      "en": "Activate the Corrupted Precursor Beacon.",
+      "tr": "Corrupted Precursor Beacon'ı etkinleştir."
+    },
+    {
+      "context": "Confirm Hideout Submission",
+      "en": "Activate the Corrupted Precursor Beacon",
+      "tr": "Corrupted Precursor Beacon'ı etkinleştir"
+    },
+    {
+      "context": "Corrupted Precursor Beacon",
+      "en": "Quest Complete - You have activated the Corrupted Precursor Beacon.",
+      "tr": "Görev Tamamlandı - Corrupted Precursor Beacon'ı etkinleştirdin."
+    },
+    {
+      "context": "Corrupted Precursor Beacon",
+      "en": "Find the Corrupted Precursor Beacon and activate it.",
+      "tr": "Corrupted Precursor Beacon'ı bul ve etkinleştir."
+    }
+  ]
+}

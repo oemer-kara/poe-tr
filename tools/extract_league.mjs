@@ -38,7 +38,8 @@ const NPC_LEAGUES = {
   bestiary: ['Einhar'],
   atlas: ['Zana', 'ZanaCombat', 'ZanaCombatNarrator', 'ShaperNarrator', 'ShaperCombatNarrator', 'Kirac', 'Leo', 'DroxTheWarlord', 'DroxTheWarlordCombat', 'Al-Hezmin', 'Al-HezminCombat', 'Veritania', 'VeritaniaCombat', 'BaranTheCrusader', 'BaranTheCrusaderCombat', 'Sirus', 'SirusCombat', 'Medved', 'Uhtred', 'Vorana', 'Olroth', 'TheBlackStar', 'CleansingFire', 'TheEaterOfWorlds', 'TheInfiniteHunger', 'TheInfiniteHunger2D', 'Cadiro', 'CadiroNew', 'TheMoltenOne', 'TheMoltenOneGlyph'],
   cosmetic: ['LoyalCompanion_Happy', 'LoyalCompanion_Angry', 'LoyalCompanion_Sad', 'LoyalCompanionDecoration_Happy', 'LoyalCompanionDecoration_Angry', 'LoyalCompanionDecoration_Sad', 'MercenarySpirit_WeaponEffect', 'CultistSpirit_WeaponEffect', 'TemplarZealotSpirit_WeaponEffect', 'PyromaniacSpirit_WeaponEffect', 'WarlordsLieutenant_Portal', 'Chieftain_Portal', 'ChaosOrbArmour', 'DemonCraftingBench', 'MaataMTX', 'FirstMateMTX', 'SnakeCompanion'],
-  'unsorted-boss-shouts': ['Kadaris', 'Ara', 'Khor', 'Ormud', 'Ciergan', 'Clayborne', 'Freidrich', 'Whakano', 'Faustus'],
+  'trial-of-the-ancestors': ['Navali'],
+  'unsorted-boss-shouts': ['Rigwald', 'Darnaw', 'Kadaris', 'Ara', 'Khor', 'Ormud', 'Ciergan', 'Clayborne', 'Freidrich', 'Whakano', 'Faustus'],
 };
 const NPC_TO_LEAGUE = new Map(Object.entries(NPC_LEAGUES).flatMap(([l, ns]) => ns.map((n) => [n, l])));
 
@@ -46,6 +47,9 @@ const NPC_TO_LEAGUE = new Map(Object.entries(NPC_LEAGUES).flatMap(([l, ns]) => n
 export function classify(audio) {
   const p = (audio || '').split('/');
   if (p[2] === 'Leagues' && LEAGUE_FOLDERS[p[3]]) return { league: LEAGUE_FOLDERS[p[3]], speaker: p[4] && p.length > 5 ? p[4] : 'misc' };
+  if (p[2] === 'MTX') return { league: 'cosmetic', speaker: p.slice(3, Math.min(p.length - 1, 6)).join('_') };
+  if (p[2] === 'Atlas') return { league: 'atlas', speaker: p[4] || p[3] };
+  if (p[2] === 'Character') return { league: 'misc', speaker: p[3] };
   if (p[2] === 'NPC') {
     const league = NPC_TO_LEAGUE.get(p[3]) ?? NPC_TO_LEAGUE.get(p[3].replace(/(Wild|Combat|Glyph|Narrator)$/, ''));
     if (league) return { league, speaker: p[3] };
@@ -75,7 +79,7 @@ function main() {
   const byLeague = new Map(); // league -> speaker -> rows
   for (const r of rows) {
     if (!r.Text?.trim() || r.Text.startsWith('[DNT]')) continue; // placeholder rows are never translated
-    const c = classify(r.Mono_AudioFile);
+    const c = classify(r.Mono_AudioFile) ?? (r.Mono_AudioFile ? null : { league: 'misc', speaker: 'NoAudio' }); // rows without an audio path (quest-text-only lines)
     if (!c) continue;
     const speakers = byLeague.get(c.league) ?? new Map();
     byLeague.set(c.league, speakers);

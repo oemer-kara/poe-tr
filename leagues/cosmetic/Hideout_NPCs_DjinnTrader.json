@@ -1,0 +1,1524 @@
+{
+  "npc": "Hideout_NPCs_DjinnTrader",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "DjinnTrader_SpecialIdle_01_Random",
+      "topic": "Djinn Trader_Special Idle_01_Random",
+      "en": "Now what <i>{was} her name? So beautiful... so long ago...",
+      "tr": "Adı neydi <i>{acaba}? Ne kadar güzeldi... çok uzun zaman önce..."
+    },
+    {
+      "id": "DjinnTrader_SpecialIdle_01_2",
+      "topic": "Djinn Trader_Special Idle_01_2",
+      "en": "Now what <i>{was} her name? So beautiful... so long ago...",
+      "tr": "Adı neydi <i>{acaba}? Ne kadar güzeldi... çok uzun zaman önce..."
+    },
+    {
+      "id": "DjinnTrader_SpecialIdle_01_3",
+      "topic": "Djinn Trader_Special Idle_01_3",
+      "en": "Now what <i>{was} her name? So beautiful... so long ago...",
+      "tr": "Adı neydi <i>{acaba}? Ne kadar güzeldi... çok uzun zaman önce..."
+    },
+    {
+      "id": "DjinnTrader_SpecialIdle_02_Random",
+      "topic": "Djinn Trader_Special Idle_02_Random",
+      "en": "Wait, what's <i>{my} name?",
+      "tr": "Dur, <i>{benim} adım ne?"
+    },
+    {
+      "id": "DjinnTrader_SpecialIdle_02_2",
+      "topic": "Djinn Trader_Special Idle_02_2",
+      "en": "Wait, what's <i>{my} name?",
+      "tr": "Dur, <i>{benim} adım ne?"
+    },
+    {
+      "id": "DjinnTrader_SpecialIdle_02_3",
+      "topic": "Djinn Trader_Special Idle_02_3",
+      "en": "Wait, what's <i>{my} name?",
+      "tr": "Dur, <i>{benim} adım ne?"
+    },
+    {
+      "id": "DjinnTrader_Idle_Random",
+      "topic": "Djinn Trader_Idle_Random",
+      "en": "Forever is a long time. Longer than you think...",
+      "tr": "Sonsuzluk uzun bir zaman. Sandığından daha uzun..."
+    },
+    {
+      "id": "DjinnTrader_Idle_2",
+      "topic": "Djinn Trader_Idle_2",
+      "en": "Forever is a long time. Longer than you think...",
+      "tr": "Sonsuzluk uzun bir zaman. Sandığından daha uzun..."
+    },
+    {
+      "id": "DjinnTrader_Idle_3",
+      "topic": "Djinn Trader_Idle_3",
+      "en": "Ah, forever is a long time. Longer than you think...",
+      "tr": "Ah, sonsuzluk uzun bir zaman. Sandığından daha uzun..."
+    },
+    {
+      "id": "DjinnTrader_Idle_4",
+      "topic": "Djinn Trader_Idle_4",
+      "en": "Oh, how far I've fallen since Keth...",
+      "tr": "Ah, Keth'ten bu yana ne kadar düştüm..."
+    },
+    {
+      "id": "DjinnTrader_Idle_5",
+      "topic": "Djinn Trader_Idle_5",
+      "en": "Oh, how far I've fallen since Keth...",
+      "tr": "Ah, Keth'ten bu yana ne kadar düştüm..."
+    },
+    {
+      "id": "DjinnTrader_Idle_6",
+      "topic": "Djinn Trader_Idle_6",
+      "en": "Oh, how far I've fallen since Keth...",
+      "tr": "Ah, Keth'ten bu yana ne kadar düştüm..."
+    },
+    {
+      "id": "DjinnTrader_Idle_7",
+      "topic": "Djinn Trader_Idle_7",
+      "en": "At least I don't get hungry.",
+      "tr": "En azından acıkmıyorum."
+    },
+    {
+      "id": "DjinnTrader_Idle_8",
+      "topic": "Djinn Trader_Idle_8",
+      "en": "At least I don't get hungry.",
+      "tr": "En azından acıkmıyorum."
+    },
+    {
+      "id": "DjinnTrader_Idle_9",
+      "topic": "Djinn Trader_Idle_9",
+      "en": "At least I don't get hungry.",
+      "tr": "En azından acıkmıyorum."
+    },
+    {
+      "id": "DjinnTrader_Idle_10",
+      "topic": "Djinn Trader_Idle_10",
+      "en": "Ah, I miss sleeping... Dreaming.",
+      "tr": "Ah, uyumayı özlüyorum. Rüya görmeyi."
+    },
+    {
+      "id": "DjinnTrader_Idle_11",
+      "topic": "Djinn Trader_Idle_11",
+      "en": "Ah, I miss sleeping. Dreaming.",
+      "tr": "Ah, uyumayı özlüyorum. Rüya görmeyi."
+    },
+    {
+      "id": "DjinnTrader_Idle_12",
+      "topic": "Djinn Trader_Idle_12",
+      "en": "I miss sleeping. Dreaming.",
+      "tr": "Uyumayı özlüyorum. Rüya görmeyi."
+    },
+    {
+      "id": "DjinnTrader_Idle_13",
+      "topic": "Djinn Trader_Idle_13",
+      "en": "Ah, the clink of gold!",
+      "tr": "Ah, altın şıngırtısı!"
+    },
+    {
+      "id": "DjinnTrader_Idle_14",
+      "topic": "Djinn Trader_Idle_14",
+      "en": "Ah, the clink of gold!",
+      "tr": "Ah, altın şıngırtısı!"
+    },
+    {
+      "id": "DjinnTrader_Idle_15",
+      "topic": "Djinn Trader_Idle_15",
+      "en": "Ah, the clink of gold!",
+      "tr": "Ah, altın şıngırtısı!"
+    },
+    {
+      "id": "DjinnTrader_Idle_16",
+      "topic": "Djinn Trader_Idle_16",
+      "en": "I'd trade my soul for a sip of wine.",
+      "tr": "Bir yudum şarap için ruhumu takas ederdim."
+    },
+    {
+      "id": "DjinnTrader_Idle_17",
+      "topic": "Djinn Trader_Idle_17",
+      "en": "I'd trade my soul for a sip of wine.",
+      "tr": "Bir yudum şarap için ruhumu takas ederdim."
+    },
+    {
+      "id": "DjinnTrader_Idle_18",
+      "topic": "Djinn Trader_Idle_18",
+      "en": "Ah, I'd trade my soul for a sip of wine.",
+      "tr": "Ah, bir yudum şarap için ruhumu takas ederdim."
+    },
+    {
+      "id": "DjinnTrader_Idle_19",
+      "topic": "Djinn Trader_Idle_19",
+      "en": "Heh. You're dead, <i>{brother}, and I'm still... well, <i>{here}.",
+      "tr": "Heh. Sen öldün, <i>{kardeşim}, ben ise hâlâ... şey, <i>{buradayım}."
+    },
+    {
+      "id": "DjinnTrader_Idle_20",
+      "topic": "Djinn Trader_Idle_20",
+      "en": "Heh. You're dead, <i>{brother}, and I'm still... well, <i>{here}.",
+      "tr": "Heh. Sen öldün, <i>{kardeşim}, ben ise hâlâ... şey, <i>{buradayım}."
+    },
+    {
+      "id": "DjinnTrader_Idle_21",
+      "topic": "Djinn Trader_Idle_21",
+      "en": "Heh. You're dead, <i>{brother}, and I'm still... well, <i>{here}.",
+      "tr": "Heh. Sen öldün, <i>{kardeşim}, ben ise hâlâ... şey, <i>{buradayım}."
+    },
+    {
+      "id": "DjinnTrader_Idle_22",
+      "topic": "Djinn Trader_Idle_22",
+      "en": "The trade boats on the river were so vibrant...",
+      "tr": "Nehirdeki ticaret tekneleri ne kadar canlıydı..."
+    },
+    {
+      "id": "DjinnTrader_Idle_23",
+      "topic": "Djinn Trader_Idle_23",
+      "en": "Ah, the trade boats on the river were so vibrant...",
+      "tr": "Ah, nehirdeki ticaret tekneleri ne kadar canlıydı..."
+    },
+    {
+      "id": "DjinnTrader_Idle_24",
+      "topic": "Djinn Trader_Idle_24",
+      "en": "The trade boats on the river were so vibrant...",
+      "tr": "Nehirdeki ticaret tekneleri ne kadar canlıydı..."
+    },
+    {
+      "id": "DjinnTrader_Listing_Random",
+      "topic": "Djinn Trader_Listing_Random",
+      "en": "Your wish is my command.",
+      "tr": "Dileğin benim için emirdir."
+    },
+    {
+      "id": "DjinnTrader_Listing_2",
+      "topic": "Djinn Trader_Listing_2",
+      "en": "Your wish is my command.",
+      "tr": "Dileğin benim için emirdir."
+    },
+    {
+      "id": "DjinnTrader_Listing_3",
+      "topic": "Djinn Trader_Listing_3",
+      "en": "Your wish is my command.",
+      "tr": "Dileğin benim için emirdir."
+    },
+    {
+      "id": "DjinnTrader_Listing_4",
+      "topic": "Djinn Trader_Listing_4",
+      "en": "<i>{Beleh.}",
+      "tr": "<i>{Beleh.}"
+    },
+    {
+      "id": "DjinnTrader_Listing_5",
+      "topic": "Djinn Trader_Listing_5",
+      "en": "<i>{Beleh.}",
+      "tr": "<i>{Beleh.}"
+    },
+    {
+      "id": "DjinnTrader_Listing_6",
+      "topic": "Djinn Trader_Listing_6",
+      "en": "<i>{Beleh.}",
+      "tr": "<i>{Beleh.}"
+    },
+    {
+      "id": "DjinnTrader_Listing_7",
+      "topic": "Djinn Trader_Listing_7",
+      "en": "<i>{Beleh.}",
+      "tr": "<i>{Beleh.}"
+    },
+    {
+      "id": "DjinnTrader_Listing_8",
+      "topic": "Djinn Trader_Listing_8",
+      "en": "We shall soon be fat and rich.",
+      "tr": "Yakında semirip zengin olacağız."
+    },
+    {
+      "id": "DjinnTrader_Listing_9",
+      "topic": "Djinn Trader_Listing_9",
+      "en": "We shall soon be fat and rich.",
+      "tr": "Yakında semirip zengin olacağız."
+    },
+    {
+      "id": "DjinnTrader_Listing_10",
+      "topic": "Djinn Trader_Listing_10",
+      "en": "We shall soon be fat and rich.",
+      "tr": "Yakında semirip zengin olacağız."
+    },
+    {
+      "id": "DjinnTrader_Listing_11",
+      "topic": "Djinn Trader_Listing_11",
+      "en": "The glint of gold awaits.",
+      "tr": "Altının parıltısı bekliyor."
+    },
+    {
+      "id": "DjinnTrader_Listing_12",
+      "topic": "Djinn Trader_Listing_12",
+      "en": "The glint of gold awaits.",
+      "tr": "Altının parıltısı bekliyor."
+    },
+    {
+      "id": "DjinnTrader_Listing_13",
+      "topic": "Djinn Trader_Listing_13",
+      "en": "Ah, the glint of gold awaits.",
+      "tr": "Ah, altının parıltısı bekliyor."
+    },
+    {
+      "id": "DjinnTrader_Listing_14",
+      "topic": "Djinn Trader_Listing_14",
+      "en": "A prize fit for the markets!",
+      "tr": "Pazara yaraşır bir ganimet!"
+    },
+    {
+      "id": "DjinnTrader_Listing_15",
+      "topic": "Djinn Trader_Listing_15",
+      "en": "A prize fit for the markets!",
+      "tr": "Pazara yaraşır bir ganimet!"
+    },
+    {
+      "id": "DjinnTrader_Listing_16",
+      "topic": "Djinn Trader_Listing_16",
+      "en": "A prize fit for the markets!",
+      "tr": "Pazara yaraşır bir ganimet!"
+    },
+    {
+      "id": "DjinnTrader_Listing_17",
+      "topic": "Djinn Trader_Listing_17",
+      "en": "Ah, a prize fit for the markets!",
+      "tr": "Ah, pazara yaraşır bir ganimet!"
+    },
+    {
+      "id": "DjinnTrader_Listing_18",
+      "topic": "Djinn Trader_Listing_18",
+      "en": "That... might sell.",
+      "tr": "Bu... satabilir."
+    },
+    {
+      "id": "DjinnTrader_Listing_19",
+      "topic": "Djinn Trader_Listing_19",
+      "en": "That... might sell.",
+      "tr": "Bu... satabilir."
+    },
+    {
+      "id": "DjinnTrader_Listing_20",
+      "topic": "Djinn Trader_Listing_20",
+      "en": "That... might sell.",
+      "tr": "Bu... satabilir."
+    },
+    {
+      "id": "DjinnTrader_Listing_21",
+      "topic": "Djinn Trader_Listing_21",
+      "en": "If you insist.",
+      "tr": "Israr edersen."
+    },
+    {
+      "id": "DjinnTrader_Listing_22",
+      "topic": "Djinn Trader_Listing_22",
+      "en": "If you insist.",
+      "tr": "Israr edersen."
+    },
+    {
+      "id": "DjinnTrader_Listing_23",
+      "topic": "Djinn Trader_Listing_23",
+      "en": "If you insist...",
+      "tr": "Israr edersen..."
+    },
+    {
+      "id": "DjinnTrader_Listing_24",
+      "topic": "Djinn Trader_Listing_24",
+      "en": "How far the art of trade has fallen...",
+      "tr": "Ticaret sanatı ne hâle gelmiş..."
+    },
+    {
+      "id": "DjinnTrader_Listing_25",
+      "topic": "Djinn Trader_Listing_25",
+      "en": "How far the art of trade has fallen...",
+      "tr": "Ticaret sanatı ne hâle gelmiş..."
+    },
+    {
+      "id": "DjinnTrader_Listing_26",
+      "topic": "Djinn Trader_Listing_26",
+      "en": "How far the art of trade has fallen...",
+      "tr": "Ticaret sanatı ne hâle gelmiş..."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_Random",
+      "topic": "Djinn Trader_Adjust Lower_Random",
+      "en": "That seems wise.",
+      "tr": "Akıllıca görünüyor."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_2",
+      "topic": "Djinn Trader_Adjust Lower_2",
+      "en": "That seems wise.",
+      "tr": "Akıllıca görünüyor."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_3",
+      "topic": "Djinn Trader_Adjust Lower_3",
+      "en": "That seems wise.",
+      "tr": "Akıllıca görünüyor."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_4",
+      "topic": "Djinn Trader_Adjust Lower_4",
+      "en": "We'll be paupers at this rate.",
+      "tr": "Bu gidişle yoksul kalırız."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_5",
+      "topic": "Djinn Trader_Adjust Lower_5",
+      "en": "We'll be paupers at this rate.",
+      "tr": "Bu gidişle yoksul kalırız."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_6",
+      "topic": "Djinn Trader_Adjust Lower_6",
+      "en": "We'll be paupers at this rate.",
+      "tr": "Bu gidişle yoksul kalırız."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_7",
+      "topic": "Djinn Trader_Adjust Lower_7",
+      "en": "Selling yourself short, I'd say...",
+      "tr": "Kendini ucuza satıyorsun, bence..."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_8",
+      "topic": "Djinn Trader_Adjust Lower_8",
+      "en": "Selling yourself short, I'd say...",
+      "tr": "Kendini ucuza satıyorsun, bence..."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_9",
+      "topic": "Djinn Trader_Adjust Lower_9",
+      "en": "Selling yourself short, I'd say...",
+      "tr": "Kendini ucuza satıyorsun, bence..."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_10",
+      "topic": "Djinn Trader_Adjust Lower_10",
+      "en": "As you desire.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_11",
+      "topic": "Djinn Trader_Adjust Lower_11",
+      "en": "As you desire.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_12",
+      "topic": "Djinn Trader_Adjust Lower_12",
+      "en": "As you desire.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_13",
+      "topic": "Djinn Trader_Adjust Lower_13",
+      "en": "Perhaps now it will sell.",
+      "tr": "Belki şimdi satar."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_14",
+      "topic": "Djinn Trader_Adjust Lower_14",
+      "en": "Perhaps now it will sell.",
+      "tr": "Belki şimdi satar."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_15",
+      "topic": "Djinn Trader_Adjust Lower_15",
+      "en": "Perhaps now it will sell.",
+      "tr": "Belki şimdi satar."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_16",
+      "topic": "Djinn Trader_Adjust Lower_16",
+      "en": "Certainly.",
+      "tr": "Elbette."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_17",
+      "topic": "Djinn Trader_Adjust Lower_17",
+      "en": "Certainly.",
+      "tr": "Elbette."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_18",
+      "topic": "Djinn Trader_Adjust Lower_18",
+      "en": "Certainly.",
+      "tr": "Elbette."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_19",
+      "topic": "Djinn Trader_Adjust Lower_19",
+      "en": "Certainly.",
+      "tr": "Elbette."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_20",
+      "topic": "Djinn Trader_Adjust Lower_20",
+      "en": "Who needs wealth anyway?",
+      "tr": "Kimin servete ihtiyacı var ki?"
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_21",
+      "topic": "Djinn Trader_Adjust Lower_21",
+      "en": "Who needs wealth anyway?",
+      "tr": "Kimin servete ihtiyacı var ki?"
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_22",
+      "topic": "Djinn Trader_Adjust Lower_22",
+      "en": "Who needs wealth anyway?",
+      "tr": "Kimin servete ihtiyacı var ki?"
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_23",
+      "topic": "Djinn Trader_Adjust Lower_23",
+      "en": "They'll be all over this one.",
+      "tr": "Buna çok talep olacak."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_24",
+      "topic": "Djinn Trader_Adjust Lower_24",
+      "en": "They'll be all over this one.",
+      "tr": "Buna çok talep olacak."
+    },
+    {
+      "id": "DjinnTrader_AdjustLower_25",
+      "topic": "Djinn Trader_Adjust Lower_25",
+      "en": "They'll be all over this one.",
+      "tr": "Buna çok talep olacak."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_Random",
+      "topic": "Djinn Trader_Adjust Higher_Random",
+      "en": "You've a keen eye.",
+      "tr": "Keskin bir gözün var."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_2",
+      "topic": "Djinn Trader_Adjust Higher_2",
+      "en": "Ah, you've a keen eye.",
+      "tr": "Ah, keskin bir gözün var."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_3",
+      "topic": "Djinn Trader_Adjust Higher_3",
+      "en": "You have a keen eye.",
+      "tr": "Keskin bir gözün var."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_4",
+      "topic": "Djinn Trader_Adjust Higher_4",
+      "en": "The market might just pay it.",
+      "tr": "Pazar bunu ödeyebilir."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_5",
+      "topic": "Djinn Trader_Adjust Higher_5",
+      "en": "Ah, the market might just pay it.",
+      "tr": "Ah, pazar bunu ödeyebilir."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_6",
+      "topic": "Djinn Trader_Adjust Higher_6",
+      "en": "The market might just pay it.",
+      "tr": "Pazar bunu ödeyebilir."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_7",
+      "topic": "Djinn Trader_Adjust Higher_7",
+      "en": "A wise adjustment.",
+      "tr": "Akıllıca bir ayar."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_8",
+      "topic": "Djinn Trader_Adjust Higher_8",
+      "en": "A wise adjustment.",
+      "tr": "Akıllıca bir ayar."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_9",
+      "topic": "Djinn Trader_Adjust Higher_9",
+      "en": "A wise adjustment.",
+      "tr": "Akıllıca bir ayar."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_10",
+      "topic": "Djinn Trader_Adjust Higher_10",
+      "en": "Done.",
+      "tr": "Bitti."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_11",
+      "topic": "Djinn Trader_Adjust Higher_11",
+      "en": "Done.",
+      "tr": "Bitti."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_12",
+      "topic": "Djinn Trader_Adjust Higher_12",
+      "en": "Done.",
+      "tr": "Bitti."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_13",
+      "topic": "Djinn Trader_Adjust Higher_13",
+      "en": "I'll update the listing.",
+      "tr": "İlanı güncelleyeceğim."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_14",
+      "topic": "Djinn Trader_Adjust Higher_14",
+      "en": "I'll update the listing.",
+      "tr": "İlanı güncelleyeceğim."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_15",
+      "topic": "Djinn Trader_Adjust Higher_15",
+      "en": "I'll update the listing.",
+      "tr": "İlanı güncelleyeceğim."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_16",
+      "topic": "Djinn Trader_Adjust Higher_16",
+      "en": "You're certain? Alright...",
+      "tr": "Emin misin? Peki..."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_17",
+      "topic": "Djinn Trader_Adjust Higher_17",
+      "en": "You're certain? Alright...",
+      "tr": "Emin misin? Peki..."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_18",
+      "topic": "Djinn Trader_Adjust Higher_18",
+      "en": "You're certain? Alright...",
+      "tr": "Emin misin? Peki..."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_19",
+      "topic": "Djinn Trader_Adjust Higher_19",
+      "en": "Closer to the true value.",
+      "tr": "Gerçek değere daha yakın."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_20",
+      "topic": "Djinn Trader_Adjust Higher_20",
+      "en": "Closer to the true value.",
+      "tr": "Gerçek değere daha yakın."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_21",
+      "topic": "Djinn Trader_Adjust Higher_21",
+      "en": "Closer to the true value.",
+      "tr": "Gerçek değere daha yakın."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_22",
+      "topic": "Djinn Trader_Adjust Higher_22",
+      "en": "Hmmm. Curious change.",
+      "tr": "Hmmm. Merak uyandıran bir değişiklik."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_23",
+      "topic": "Djinn Trader_Adjust Higher_23",
+      "en": "Hmmm. Curious change.",
+      "tr": "Hmmm. Merak uyandıran bir değişiklik."
+    },
+    {
+      "id": "DjinnTrader_AdjustHigher_24",
+      "topic": "Djinn Trader_Adjust Higher_24",
+      "en": "Hmmm. Curious change.",
+      "tr": "Hmmm. Merak uyandıran bir değişiklik."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_Random",
+      "topic": "Djinn Trader_Sold While Next To_Random",
+      "en": "Another trade complete!",
+      "tr": "Bir takas daha tamam!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_2",
+      "topic": "Djinn Trader_Sold While Next To_2",
+      "en": "Another trade complete!",
+      "tr": "Bir takas daha tamam!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_3",
+      "topic": "Djinn Trader_Sold While Next To_3",
+      "en": "Another trade complete!",
+      "tr": "Bir takas daha tamam!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_4",
+      "topic": "Djinn Trader_Sold While Next To_4",
+      "en": "Just like that, we're a little bit richer.",
+      "tr": "Bir anda biraz daha zenginiz."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_5",
+      "topic": "Djinn Trader_Sold While Next To_5",
+      "en": "Just like that, we're a little bit richer.",
+      "tr": "Bir anda biraz daha zenginiz."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_6",
+      "topic": "Djinn Trader_Sold While Next To_6",
+      "en": "Just like that, we're a little bit richer.",
+      "tr": "Bir anda biraz daha zenginiz."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_7",
+      "topic": "Djinn Trader_Sold While Next To_7",
+      "en": "Ah, the clink of coins!",
+      "tr": "Ah, altın şıngırtısı!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_8",
+      "topic": "Djinn Trader_Sold While Next To_8",
+      "en": "Ah, the clink of coins!",
+      "tr": "Ah, altın şıngırtısı!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_9",
+      "topic": "Djinn Trader_Sold While Next To_9",
+      "en": "Ah, the clink of coins!",
+      "tr": "Ah, altın şıngırtısı!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_10",
+      "topic": "Djinn Trader_Sold While Next To_10",
+      "en": "I've made a trade!",
+      "tr": "Bir takas yaptım!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_11",
+      "topic": "Djinn Trader_Sold While Next To_11",
+      "en": "I've made a trade!",
+      "tr": "Bir takas yaptım!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_12",
+      "topic": "Djinn Trader_Sold While Next To_12",
+      "en": "I've made a trade!",
+      "tr": "Bir takas yaptım!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_13",
+      "topic": "Djinn Trader_Sold While Next To_13",
+      "en": "One's been sold!",
+      "tr": "Biri satıldı!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_14",
+      "topic": "Djinn Trader_Sold While Next To_14",
+      "en": "One's been sold!",
+      "tr": "Biri satıldı!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_15",
+      "topic": "Djinn Trader_Sold While Next To_15",
+      "en": "One's been sold!",
+      "tr": "Biri satıldı!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_16",
+      "topic": "Djinn Trader_Sold While Next To_16",
+      "en": "This fool just fell for it!",
+      "tr": "Bu aptal tuzağa düştü!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_17",
+      "topic": "Djinn Trader_Sold While Next To_17",
+      "en": "This fool just fell for it!",
+      "tr": "Bu aptal tuzağa düştü!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_18",
+      "topic": "Djinn Trader_Sold While Next To_18",
+      "en": "This fool just fell for it!",
+      "tr": "Bu aptal tuzağa düştü!"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_19",
+      "topic": "Djinn Trader_Sold While Next To_19",
+      "en": "Fair deal.",
+      "tr": "Adil anlaşma."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_20",
+      "topic": "Djinn Trader_Sold While Next To_20",
+      "en": "Fair deal.",
+      "tr": "Adil anlaşma."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileNextTo_21",
+      "topic": "Djinn Trader_Sold While Next To_21",
+      "en": "Fair deal.",
+      "tr": "Adil anlaşma."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_Random",
+      "topic": "Djinn Trader_Sold While Away_Random",
+      "en": "It's been a busy trading day.",
+      "tr": "Yoğun bir ticaret günü oldu."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_2",
+      "topic": "Djinn Trader_Sold While Away_2",
+      "en": "It's been a busy trading day.",
+      "tr": "Yoğun bir ticaret günü oldu."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_3",
+      "topic": "Djinn Trader_Sold While Away_3",
+      "en": "It's been a busy trading day.",
+      "tr": "Yoğun bir ticaret günü oldu."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_4",
+      "topic": "Djinn Trader_Sold While Away_4",
+      "en": "Your wealth awaits.",
+      "tr": "Servetin seni bekliyor."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_5",
+      "topic": "Djinn Trader_Sold While Away_5",
+      "en": "Your wealth awaits.",
+      "tr": "Servetin seni bekliyor."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_6",
+      "topic": "Djinn Trader_Sold While Away_6",
+      "en": "Your wealth awaits.",
+      "tr": "Servetin seni bekliyor."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_7",
+      "topic": "Djinn Trader_Sold While Away_7",
+      "en": "Returned to claim your riches, have you?",
+      "tr": "Zenginliklerini almaya döndün mü?"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_8",
+      "topic": "Djinn Trader_Sold While Away_8",
+      "en": "Returned to claim your riches, have you?",
+      "tr": "Zenginliklerini almaya döndün mü?"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_9",
+      "topic": "Djinn Trader_Sold While Away_9",
+      "en": "Returned to claim your riches, have you?",
+      "tr": "Zenginliklerini almaya döndün mü?"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_10",
+      "topic": "Djinn Trader_Sold While Away_10",
+      "en": "Trades have been made in your absence.",
+      "tr": "Sen yokken takaslar yapıldı."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_11",
+      "topic": "Djinn Trader_Sold While Away_11",
+      "en": "Trades have been made in your absence.",
+      "tr": "Sen yokken takaslar yapıldı."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_12",
+      "topic": "Djinn Trader_Sold While Away_12",
+      "en": "Trades have been made in your absence.",
+      "tr": "Sen yokken takaslar yapıldı."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_13",
+      "topic": "Djinn Trader_Sold While Away_13",
+      "en": "Come, talk with me.",
+      "tr": "Gel, benimle konuş."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_14",
+      "topic": "Djinn Trader_Sold While Away_14",
+      "en": "Come, talk with me.",
+      "tr": "Gel, benimle konuş."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_15",
+      "topic": "Djinn Trader_Sold While Away_15",
+      "en": "Come, talk with me.",
+      "tr": "Gel, benimle konuş."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_16",
+      "topic": "Djinn Trader_Sold While Away_16",
+      "en": "We're rich! I think...",
+      "tr": "Zenginiz! Sanırım..."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_17",
+      "topic": "Djinn Trader_Sold While Away_17",
+      "en": "We're rich! I think...",
+      "tr": "Zenginiz! Sanırım..."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_18",
+      "topic": "Djinn Trader_Sold While Away_18",
+      "en": "What are all these orbs worth, anyway?",
+      "tr": "Bu orblar kaç para eder ki?"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_19",
+      "topic": "Djinn Trader_Sold While Away_19",
+      "en": "What are all these orbs worth, anyway?",
+      "tr": "Bu orblar kaç para eder ki?"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_20",
+      "topic": "Djinn Trader_Sold While Away_20",
+      "en": "What are all these orbs worth, anyway?",
+      "tr": "Bu orblar kaç para eder ki?"
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_21",
+      "topic": "Djinn Trader_Sold While Away_21",
+      "en": "You missed all the haggling.",
+      "tr": "Bütün pazarlığı kaçırdın."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_22",
+      "topic": "Djinn Trader_Sold While Away_22",
+      "en": "You missed all the haggling.",
+      "tr": "Bütün pazarlığı kaçırdın."
+    },
+    {
+      "id": "DjinnTrader_SoldWhileAway_23",
+      "topic": "Djinn Trader_Sold While Away_23",
+      "en": "Ah, you missed all the haggling.",
+      "tr": "Ah, bütün pazarlığı kaçırdın."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_Random",
+      "topic": "Djinn Trader_Something Bought_Random",
+      "en": "A pleasure doing business.",
+      "tr": "Seninle iş yapmak bir zevkti."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_2",
+      "topic": "Djinn Trader_Something Bought_2",
+      "en": "A pleasure doing business.",
+      "tr": "Seninle iş yapmak bir zevkti."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_3",
+      "topic": "Djinn Trader_Something Bought_3",
+      "en": "A pleasure doing business.",
+      "tr": "Seninle iş yapmak bir zevkti."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_4",
+      "topic": "Djinn Trader_Something Bought_4",
+      "en": "A pleasure doing business.",
+      "tr": "Seninle iş yapmak bir zevkti."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_5",
+      "topic": "Djinn Trader_Something Bought_5",
+      "en": "Here you are.",
+      "tr": "Buyur."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_6",
+      "topic": "Djinn Trader_Something Bought_6",
+      "en": "Here you are.",
+      "tr": "Buyur."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_7",
+      "topic": "Djinn Trader_Something Bought_7",
+      "en": "Here you are.",
+      "tr": "Buyur."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_8",
+      "topic": "Djinn Trader_Something Bought_8",
+      "en": "Fair trade. No returns!",
+      "tr": "Adil takas. İade yok!"
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_9",
+      "topic": "Djinn Trader_Something Bought_9",
+      "en": "Fair trade. No returns!",
+      "tr": "Adil takas. İade yok!"
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_10",
+      "topic": "Djinn Trader_Something Bought_10",
+      "en": "Fair trade. No returns!",
+      "tr": "Adil takas. İade yok!"
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_11",
+      "topic": "Djinn Trader_Something Bought_11",
+      "en": "Fine, but I'm losing on the deal!",
+      "tr": "Tamam, ama bu anlaşmada zarardayım!"
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_12",
+      "topic": "Djinn Trader_Something Bought_12",
+      "en": "Fine, but I'm losing on the deal!",
+      "tr": "Tamam, ama bu anlaşmada zarardayım!"
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_13",
+      "topic": "Djinn Trader_Something Bought_13",
+      "en": "Fine, but I'm losing on the deal!",
+      "tr": "Tamam, ama bu anlaşmada zarardayım!"
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_14",
+      "topic": "Djinn Trader_Something Bought_14",
+      "en": "<i>{Mamnoon}.",
+      "tr": "<i>{Mamnoon}."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_15",
+      "topic": "Djinn Trader_Something Bought_15",
+      "en": "<i>{Mamnoon}.",
+      "tr": "<i>{Mamnoon}."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_16",
+      "topic": "Djinn Trader_Something Bought_16",
+      "en": "<i>{Mamnoon}.",
+      "tr": "<i>{Mamnoon}."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_17",
+      "topic": "Djinn Trader_Something Bought_17",
+      "en": "Ah, leave me be now.",
+      "tr": "Ah, şimdi beni rahat bırak."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_18",
+      "topic": "Djinn Trader_Something Bought_18",
+      "en": "Ah, leave me be now.",
+      "tr": "Ah, şimdi beni rahat bırak."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_19",
+      "topic": "Djinn Trader_Something Bought_19",
+      "en": "Ah, leave me be now.",
+      "tr": "Ah, şimdi beni rahat bırak."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_20",
+      "topic": "Djinn Trader_Something Bought_20",
+      "en": "Hardly worth it.",
+      "tr": "Pek değmez."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_21",
+      "topic": "Djinn Trader_Something Bought_21",
+      "en": "Hardly worth it.",
+      "tr": "Pek değmez."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_22",
+      "topic": "Djinn Trader_Something Bought_22",
+      "en": "Hardly worth it.",
+      "tr": "Pek değmez."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_23",
+      "topic": "Djinn Trader_Something Bought_23",
+      "en": "Agreed.",
+      "tr": "Kabul."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_24",
+      "topic": "Djinn Trader_Something Bought_24",
+      "en": "Agreed.",
+      "tr": "Kabul."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_25",
+      "topic": "Djinn Trader_Something Bought_25",
+      "en": "Ah, agreed.",
+      "tr": "Ah, kabul."
+    },
+    {
+      "id": "DjinnTrader_SomethingBought_26",
+      "topic": "Djinn Trader_Something Bought_26",
+      "en": "Agreed.",
+      "tr": "Kabul."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_Random",
+      "topic": "Djinn Trader_Currency Place Order_Random",
+      "en": "I'll place the listing.",
+      "tr": "İlanı vereceğim."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_2",
+      "topic": "Djinn Trader_Currency Place Order_2",
+      "en": "I'll place the listing.",
+      "tr": "İlanı vereceğim."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_3",
+      "topic": "Djinn Trader_Currency Place Order_3",
+      "en": "I'll place the listing.",
+      "tr": "İlanı vereceğim."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_4",
+      "topic": "Djinn Trader_Currency Place Order_4",
+      "en": "Someone will bite. I'm certain.",
+      "tr": "Biri yutacak. Eminim."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_5",
+      "topic": "Djinn Trader_Currency Place Order_5",
+      "en": "Someone will bite. I'm certain.",
+      "tr": "Biri yutacak. Eminim."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_6",
+      "topic": "Djinn Trader_Currency Place Order_6",
+      "en": "Ah... someone will bite. I'm certain.",
+      "tr": "Ah... biri yutacak. Eminim."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_7",
+      "topic": "Djinn Trader_Currency Place Order_7",
+      "en": "Little by little, we grow our empire.",
+      "tr": "Azar azar imparatorluğumuzu büyütüyoruz."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_8",
+      "topic": "Djinn Trader_Currency Place Order_8",
+      "en": "Little by little, we grow our empire.",
+      "tr": "Azar azar imparatorluğumuzu büyütüyoruz."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_9",
+      "topic": "Djinn Trader_Currency Place Order_9",
+      "en": "Little by little, we grow our empire.",
+      "tr": "Azar azar imparatorluğumuzu büyütüyoruz."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_10",
+      "topic": "Djinn Trader_Currency Place Order_10",
+      "en": "Hopefully, this will be quick.",
+      "tr": "Umarım bu çabuk olur."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_11",
+      "topic": "Djinn Trader_Currency Place Order_11",
+      "en": "Hopefully, this will be quick.",
+      "tr": "Umarım bu çabuk olur."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_12",
+      "topic": "Djinn Trader_Currency Place Order_12",
+      "en": "Hopefully, this will be quick.",
+      "tr": "Umarım bu çabuk olur."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_13",
+      "topic": "Djinn Trader_Currency Place Order_13",
+      "en": "Hopefully, this will be quick.",
+      "tr": "Umarım bu çabuk olur."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_14",
+      "topic": "Djinn Trader_Currency Place Order_14",
+      "en": "Let's hope someone's desperate.",
+      "tr": "Umalım da biri çaresiz olsun."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_15",
+      "topic": "Djinn Trader_Currency Place Order_15",
+      "en": "Let's hope someone's desperate.",
+      "tr": "Umalım da biri çaresiz olsun."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_16",
+      "topic": "Djinn Trader_Currency Place Order_16",
+      "en": "Let's hope someone's desperate.",
+      "tr": "Umalım da biri çaresiz olsun."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_17",
+      "topic": "Djinn Trader_Currency Place Order_17",
+      "en": "This is how the merchants of old grew wealthy.",
+      "tr": "Eski tüccarlar böyle zengin oldu."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_18",
+      "topic": "Djinn Trader_Currency Place Order_18",
+      "en": "This is how the merchants of old grew wealthy.",
+      "tr": "Eski tüccarlar böyle zengin oldu."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_19",
+      "topic": "Djinn Trader_Currency Place Order_19",
+      "en": "Ah, <i>{this} is how the merchants of old grew wealthy.",
+      "tr": "Ah, eski tüccarlar <i>{böyle} zengin oldu."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_20",
+      "topic": "Djinn Trader_Currency Place Order_20",
+      "en": "Simple enough.",
+      "tr": "Yeterince basit."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_21",
+      "topic": "Djinn Trader_Currency Place Order_21",
+      "en": "Simple enough.",
+      "tr": "Yeterince basit."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_22",
+      "topic": "Djinn Trader_Currency Place Order_22",
+      "en": "Simple enough.",
+      "tr": "Yeterince basit."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_23",
+      "topic": "Djinn Trader_Currency Place Order_23",
+      "en": "Only a matter of time.",
+      "tr": "Sadece zaman meselesi."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_24",
+      "topic": "Djinn Trader_Currency Place Order_24",
+      "en": "Only a matter of time.",
+      "tr": "Sadece zaman meselesi."
+    },
+    {
+      "id": "DjinnTrader_CurrencyPlaceOrder_25",
+      "topic": "Djinn Trader_Currency Place Order_25",
+      "en": "Only a matter of time.",
+      "tr": "Sadece zaman meselesi."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_Random",
+      "topic": "Djinn Trader_Currency Shipment Received_Random",
+      "en": "A currency shipment has come in.",
+      "tr": "Bir döviz sevkiyatı geldi."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_2",
+      "topic": "Djinn Trader_Currency Shipment Received_2",
+      "en": "A currency shipment has come in.",
+      "tr": "Bir döviz sevkiyatı geldi."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_3",
+      "topic": "Djinn Trader_Currency Shipment Received_3",
+      "en": "A currency shipment has come in.",
+      "tr": "Bir döviz sevkiyatı geldi."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_4",
+      "topic": "Djinn Trader_Currency Shipment Received_4",
+      "en": "One of our currency trades has been fulfilled.",
+      "tr": "Döviz takaslarımızdan biri gerçekleşti."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_5",
+      "topic": "Djinn Trader_Currency Shipment Received_5",
+      "en": "One of our currency trades has been fulfilled.",
+      "tr": "Döviz takaslarımızdan biri gerçekleşti."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_6",
+      "topic": "Djinn Trader_Currency Shipment Received_6",
+      "en": "One of our currency trades has been fulfilled.",
+      "tr": "Döviz takaslarımızdan biri gerçekleşti."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_7",
+      "topic": "Djinn Trader_Currency Shipment Received_7",
+      "en": "Take the spoils of trade.",
+      "tr": "Ticaretin ganimetini al."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_8",
+      "topic": "Djinn Trader_Currency Shipment Received_8",
+      "en": "Take the spoils of trade.",
+      "tr": "Ticaretin ganimetini al."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_9",
+      "topic": "Djinn Trader_Currency Shipment Received_9",
+      "en": "Take the spoils of trade.",
+      "tr": "Ticaretin ganimetini al."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_10",
+      "topic": "Djinn Trader_Currency Shipment Received_10",
+      "en": "We are victorious in the market.",
+      "tr": "Pazarda zafer kazandık."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_11",
+      "topic": "Djinn Trader_Currency Shipment Received_11",
+      "en": "We are victorious in the market.",
+      "tr": "Pazarda zafer kazandık."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_12",
+      "topic": "Djinn Trader_Currency Shipment Received_12",
+      "en": "We are victorious in the market.",
+      "tr": "Pazarda zafer kazandık."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_13",
+      "topic": "Djinn Trader_Currency Shipment Received_13",
+      "en": "A trade has been completed.",
+      "tr": "Bir takas tamamlandı."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_14",
+      "topic": "Djinn Trader_Currency Shipment Received_14",
+      "en": "A trade has been completed.",
+      "tr": "Bir takas tamamlandı."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_15",
+      "topic": "Djinn Trader_Currency Shipment Received_15",
+      "en": "A trade has been completed.",
+      "tr": "Bir takas tamamlandı."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_16",
+      "topic": "Djinn Trader_Currency Shipment Received_16",
+      "en": "I've made some trades while you've been away.",
+      "tr": "Sen yokken birkaç takas yaptım."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_17",
+      "topic": "Djinn Trader_Currency Shipment Received_17",
+      "en": "I've made some trades while you've been away.",
+      "tr": "Sen yokken birkaç takas yaptım."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_18",
+      "topic": "Djinn Trader_Currency Shipment Received_18",
+      "en": "I've made some trades while you've been away.",
+      "tr": "Sen yokken birkaç takas yaptım."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_19",
+      "topic": "Djinn Trader_Currency Shipment Received_19",
+      "en": "Come, take your wealth.",
+      "tr": "Gel, servetini al."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_20",
+      "topic": "Djinn Trader_Currency Shipment Received_20",
+      "en": "Come, take your wealth.",
+      "tr": "Gel, servetini al."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_21",
+      "topic": "Djinn Trader_Currency Shipment Received_21",
+      "en": "Come, take your wealth.",
+      "tr": "Gel, servetini al."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_22",
+      "topic": "Djinn Trader_Currency Shipment Received_22",
+      "en": "We have done well this day.",
+      "tr": "Bugün iyi iş çıkardık."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_23",
+      "topic": "Djinn Trader_Currency Shipment Received_23",
+      "en": "We have done well this day.",
+      "tr": "Bugün iyi iş çıkardık."
+    },
+    {
+      "id": "DjinnTrader_CurrencyShipmentReceived_24",
+      "topic": "Djinn Trader_Currency Shipment Received_24",
+      "en": "Ah, we have done well this day.",
+      "tr": "Ah, bugün iyi iş çıkardık."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_Random",
+      "topic": "Djinn Trader_Open Shop Others Hideout_Random",
+      "en": "Here are my wares.",
+      "tr": "İşte mallarım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_2",
+      "topic": "Djinn Trader_Open Shop Others Hideout_2",
+      "en": "Here are my wares.",
+      "tr": "İşte mallarım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_3",
+      "topic": "Djinn Trader_Open Shop Others Hideout_3",
+      "en": "<i>{Here} are my wares.",
+      "tr": "<i>{İşte} mallarım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_4",
+      "topic": "Djinn Trader_Open Shop Others Hideout_4",
+      "en": "Here are my wares.",
+      "tr": "İşte mallarım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_5",
+      "topic": "Djinn Trader_Open Shop Others Hideout_5",
+      "en": "Does anything catch your eye?",
+      "tr": "Gözüne bir şey çarptı mı?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_6",
+      "topic": "Djinn Trader_Open Shop Others Hideout_6",
+      "en": "Does anything catch your eye?",
+      "tr": "Gözüne bir şey çarptı mı?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_7",
+      "topic": "Djinn Trader_Open Shop Others Hideout_7",
+      "en": "Does anything catch your eye?",
+      "tr": "Gözüne bir şey çarptı mı?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_8",
+      "topic": "Djinn Trader_Open Shop Others Hideout_8",
+      "en": "What interests you?",
+      "tr": "Seni ne ilgilendiriyor?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_9",
+      "topic": "Djinn Trader_Open Shop Others Hideout_9",
+      "en": "What interests you?",
+      "tr": "Seni ne ilgilendiriyor?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_10",
+      "topic": "Djinn Trader_Open Shop Others Hideout_10",
+      "en": "What interests you?",
+      "tr": "Seni ne ilgilendiriyor?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_11",
+      "topic": "Djinn Trader_Open Shop Others Hideout_11",
+      "en": "What interests you?",
+      "tr": "Seni ne ilgilendiriyor?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_12",
+      "topic": "Djinn Trader_Open Shop Others Hideout_12",
+      "en": "Let's make a trade.",
+      "tr": "Bir takas yapalım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_13",
+      "topic": "Djinn Trader_Open Shop Others Hideout_13",
+      "en": "Let's make a trade.",
+      "tr": "Bir takas yapalım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_14",
+      "topic": "Djinn Trader_Open Shop Others Hideout_14",
+      "en": "Let's make a trade.",
+      "tr": "Bir takas yapalım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_15",
+      "topic": "Djinn Trader_Open Shop Others Hideout_15",
+      "en": "Let's make a trade.",
+      "tr": "Bir takas yapalım."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_16",
+      "topic": "Djinn Trader_Open Shop Others Hideout_16",
+      "en": "I hope you've brought currency.",
+      "tr": "Umarım döviz getirmişsindir."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_17",
+      "topic": "Djinn Trader_Open Shop Others Hideout_17",
+      "en": "I hope you've brought currency.",
+      "tr": "Umarım döviz getirmişsindir."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_18",
+      "topic": "Djinn Trader_Open Shop Others Hideout_18",
+      "en": "I hope you've brought currency.",
+      "tr": "Umarım döviz getirmişsindir."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_19",
+      "topic": "Djinn Trader_Open Shop Others Hideout_19",
+      "en": "All the wonders under the sun.",
+      "tr": "Güneşin altındaki bütün harikalar."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_20",
+      "topic": "Djinn Trader_Open Shop Others Hideout_20",
+      "en": "All the wonders under the sun.",
+      "tr": "Güneşin altındaki bütün harikalar."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_21",
+      "topic": "Djinn Trader_Open Shop Others Hideout_21",
+      "en": "All the wonders under the sun.",
+      "tr": "Güneşin altındaki bütün harikalar."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_22",
+      "topic": "Djinn Trader_Open Shop Others Hideout_22",
+      "en": "All the wonders under the sun.",
+      "tr": "Güneşin altındaki bütün harikalar."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_23",
+      "topic": "Djinn Trader_Open Shop Others Hideout_23",
+      "en": "Welcome to my humble shop.",
+      "tr": "Mütevazı dükkânıma hoş geldin."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_24",
+      "topic": "Djinn Trader_Open Shop Others Hideout_24",
+      "en": "Welcome to my humble shop.",
+      "tr": "Mütevazı dükkânıma hoş geldin."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_25",
+      "topic": "Djinn Trader_Open Shop Others Hideout_25",
+      "en": "Welcome to my humble shop.",
+      "tr": "Mütevazı dükkânıma hoş geldin."
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_26",
+      "topic": "Djinn Trader_Open Shop Others Hideout_26",
+      "en": "What do you seek?",
+      "tr": "Ne arıyorsun?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_27",
+      "topic": "Djinn Trader_Open Shop Others Hideout_27",
+      "en": "What do you seek?",
+      "tr": "Ne arıyorsun?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_28",
+      "topic": "Djinn Trader_Open Shop Others Hideout_28",
+      "en": "Ah, what do you seek?",
+      "tr": "Ah, ne arıyorsun?"
+    },
+    {
+      "id": "DjinnTrader_OpenShopOthersHideout_29",
+      "topic": "Djinn Trader_Open Shop Others Hideout_29",
+      "en": "What do you seek?",
+      "tr": "Ne arıyorsun?"
+    }
+  ]
+}

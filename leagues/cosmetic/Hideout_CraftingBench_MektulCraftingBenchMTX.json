@@ -1,0 +1,564 @@
+{
+  "npc": "Hideout_CraftingBench_MektulCraftingBenchMTX",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "Mektul_CraftingBench_Approach_Random",
+      "topic": "Mektul_Crafting Bench_Approach_Random",
+      "en": "I serve.",
+      "tr": "Hizmetindeyim."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_2",
+      "topic": "Mektul_Crafting Bench_Approach_2",
+      "en": "I serve.",
+      "tr": "Hizmetindeyim."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_3",
+      "topic": "Mektul_Crafting Bench_Approach_3",
+      "en": "I serve.",
+      "tr": "Hizmetindeyim."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_4",
+      "topic": "Mektul_Crafting Bench_Approach_4",
+      "en": "The forge awaits.",
+      "tr": "Ocak bekliyor."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_5",
+      "topic": "Mektul_Crafting Bench_Approach_5",
+      "en": "The forge awaits.",
+      "tr": "Ocak bekliyor."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_6",
+      "topic": "Mektul_Crafting Bench_Approach_6",
+      "en": "The forge awaits.",
+      "tr": "Ocak bekliyor."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_7",
+      "topic": "Mektul_Crafting Bench_Approach_7",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_8",
+      "topic": "Mektul_Crafting Bench_Approach_8",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "Mektul_CraftingBench_Approach_9",
+      "topic": "Mektul_Crafting Bench_Approach_9",
+      "en": "Greetings.",
+      "tr": "Selamlar."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_Random",
+      "topic": "Mektul_Crafting Bench_Low Tier_Random",
+      "en": "This is beneath me.",
+      "tr": "Bu, benim seviyemin altında."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_2",
+      "topic": "Mektul_Crafting Bench_Low Tier_2",
+      "en": "This is beneath me.",
+      "tr": "Bu, benim seviyemin altında."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_3",
+      "topic": "Mektul_Crafting Bench_Low Tier_3",
+      "en": "This is beneath me.",
+      "tr": "Bu, benim seviyemin altında."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_4",
+      "topic": "Mektul_Crafting Bench_Low Tier_4",
+      "en": "Such work is trivial.",
+      "tr": "Bu iş çocuk oyuncağı."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_5",
+      "topic": "Mektul_Crafting Bench_Low Tier_5",
+      "en": "Such work is trivial.",
+      "tr": "Bu iş çocuk oyuncağı."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_6",
+      "topic": "Mektul_Crafting Bench_Low Tier_6",
+      "en": "Such work is trivial.",
+      "tr": "Bu iş çocuk oyuncağı."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_7",
+      "topic": "Mektul_Crafting Bench_Low Tier_7",
+      "en": "If I must.",
+      "tr": "Mecbursam."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_8",
+      "topic": "Mektul_Crafting Bench_Low Tier_8",
+      "en": "If I must.",
+      "tr": "Mecbursam."
+    },
+    {
+      "id": "Mektul_CraftingBench_LowTier_9",
+      "topic": "Mektul_Crafting Bench_Low Tier_9",
+      "en": "If I must.",
+      "tr": "Mecbursam."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_Random",
+      "topic": "Mektul_Crafting Bench_Mid Tier_Random",
+      "en": "By your command.",
+      "tr": "Emrin olur."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_2",
+      "topic": "Mektul_Crafting Bench_Mid Tier_2",
+      "en": "By your command.",
+      "tr": "Emrin olur."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_3",
+      "topic": "Mektul_Crafting Bench_Mid Tier_3",
+      "en": "By your command.",
+      "tr": "Emrin olur."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_4",
+      "topic": "Mektul_Crafting Bench_Mid Tier_4",
+      "en": "It is honest work.",
+      "tr": "Dürüst bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_5",
+      "topic": "Mektul_Crafting Bench_Mid Tier_5",
+      "en": "It is honest work.",
+      "tr": "Dürüst bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_6",
+      "topic": "Mektul_Crafting Bench_Mid Tier_6",
+      "en": "It is honest work.",
+      "tr": "Dürüst bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_7",
+      "topic": "Mektul_Crafting Bench_Mid Tier_7",
+      "en": "As you wish.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_8",
+      "topic": "Mektul_Crafting Bench_Mid Tier_8",
+      "en": "As you wish.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "Mektul_CraftingBench_MidTier_9",
+      "topic": "Mektul_Crafting Bench_Mid Tier_9",
+      "en": "As you wish.",
+      "tr": "Dilediğin gibi."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_Random",
+      "topic": "Mektul_Crafting Bench_High Tier_Random",
+      "en": "Worthy of my skills.",
+      "tr": "Yeteneklerime layık."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_2",
+      "topic": "Mektul_Crafting Bench_High Tier_2",
+      "en": "Worthy of my skills.",
+      "tr": "Yeteneklerime layık."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_3",
+      "topic": "Mektul_Crafting Bench_High Tier_3",
+      "en": "Worthy of my skills.",
+      "tr": "Yeteneklerime layık."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_4",
+      "topic": "Mektul_Crafting Bench_High Tier_4",
+      "en": "A masterwork.",
+      "tr": "Bir şaheser."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_5",
+      "topic": "Mektul_Crafting Bench_High Tier_5",
+      "en": "A masterwork.",
+      "tr": "Bir şaheser."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_6",
+      "topic": "Mektul_Crafting Bench_High Tier_6",
+      "en": "A masterwork.",
+      "tr": "Bir şaheser."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_7",
+      "topic": "Mektul_Crafting Bench_High Tier_7",
+      "en": "My finest effort.",
+      "tr": "En iyi işim."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_8",
+      "topic": "Mektul_Crafting Bench_High Tier_8",
+      "en": "My finest effort.",
+      "tr": "En iyi işim."
+    },
+    {
+      "id": "Mektul_CraftingBench_HighTier_9",
+      "topic": "Mektul_Crafting Bench_High Tier_9",
+      "en": "My finest effort.",
+      "tr": "En iyi işim."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_Random",
+      "topic": "Mektul_Crafting Bench_Flask_Random",
+      "en": "An elegant task.",
+      "tr": "Zarif bir görev."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_2",
+      "topic": "Mektul_Crafting Bench_Flask_2",
+      "en": "An elegant task.",
+      "tr": "Zarif bir görev."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_3",
+      "topic": "Mektul_Crafting Bench_Flask_3",
+      "en": "An elegant task.",
+      "tr": "Zarif bir görev."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_4",
+      "topic": "Mektul_Crafting Bench_Flask_4",
+      "en": "Glass is just another material.",
+      "tr": "Cam da sadece başka bir malzeme."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_5",
+      "topic": "Mektul_Crafting Bench_Flask_5",
+      "en": "Glass is just another material.",
+      "tr": "Cam da sadece başka bir malzeme."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_6",
+      "topic": "Mektul_Crafting Bench_Flask_6",
+      "en": "Glass is just another material.",
+      "tr": "Cam da sadece başka bir malzeme."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_7",
+      "topic": "Mektul_Crafting Bench_Flask_7",
+      "en": "Drink, and be invigorated.",
+      "tr": "İç ve canlan."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_8",
+      "topic": "Mektul_Crafting Bench_Flask_8",
+      "en": "Drink, and be invigorated.",
+      "tr": "İç ve canlan."
+    },
+    {
+      "id": "Mektul_CraftingBench_Flask_9",
+      "topic": "Mektul_Crafting Bench_Flask_9",
+      "en": "Drink, and be invigorated.",
+      "tr": "İç ve canlan."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_Random",
+      "topic": "Mektul_Crafting Bench_Fire_Random",
+      "en": "From the heart of the forge.",
+      "tr": "Ocağın kalbinden."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_2",
+      "topic": "Mektul_Crafting Bench_Fire_2",
+      "en": "From the heart of the forge.",
+      "tr": "Ocağın kalbinden."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_3",
+      "topic": "Mektul_Crafting Bench_Fire_3",
+      "en": "From the heart of the forge.",
+      "tr": "Ocağın kalbinden."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_4",
+      "topic": "Mektul_Crafting Bench_Fire_4",
+      "en": "Embrace the heat.",
+      "tr": "Sıcağı kucakla."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_5",
+      "topic": "Mektul_Crafting Bench_Fire_5",
+      "en": "Embrace the heat.",
+      "tr": "Sıcağı kucakla."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_6",
+      "topic": "Mektul_Crafting Bench_Fire_6",
+      "en": "Embrace the heat.",
+      "tr": "Sıcağı kucakla."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_7",
+      "topic": "Mektul_Crafting Bench_Fire_7",
+      "en": "May you sear your enemies.",
+      "tr": "Düşmanlarını kavurasın."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_8",
+      "topic": "Mektul_Crafting Bench_Fire_8",
+      "en": "May you sear your enemies.",
+      "tr": "Düşmanlarını kavurasın."
+    },
+    {
+      "id": "Mektul_CraftingBench_Fire_9",
+      "topic": "Mektul_Crafting Bench_Fire_9",
+      "en": "May you sear your enemies.",
+      "tr": "Düşmanlarını kavurasın."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_Random",
+      "topic": "Mektul_Crafting Bench_Remove_Random",
+      "en": "A simple matter for a hammer.",
+      "tr": "Bir çekiç için basit bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_2",
+      "topic": "Mektul_Crafting Bench_Remove_2",
+      "en": "A simple matter for a hammer.",
+      "tr": "Bir çekiç için basit bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_3",
+      "topic": "Mektul_Crafting Bench_Remove_3",
+      "en": "A simple matter for a hammer.",
+      "tr": "Bir çekiç için basit bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_4",
+      "topic": "Mektul_Crafting Bench_Remove_4",
+      "en": "Melt away the unwanted.",
+      "tr": "İstenmeyeni eriyip gitsin."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_5",
+      "topic": "Mektul_Crafting Bench_Remove_5",
+      "en": "Melt away the unwanted.",
+      "tr": "İstenmeyeni eriyip gitsin."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_6",
+      "topic": "Mektul_Crafting Bench_Remove_6",
+      "en": "Melt away the unwanted.",
+      "tr": "İstenmeyeni eriyip gitsin."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_7",
+      "topic": "Mektul_Crafting Bench_Remove_7",
+      "en": "Done.",
+      "tr": "Bitti."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_8",
+      "topic": "Mektul_Crafting Bench_Remove_8",
+      "en": "Done.",
+      "tr": "Bitti."
+    },
+    {
+      "id": "Mektul_CraftingBench_Remove_9",
+      "topic": "Mektul_Crafting Bench_Remove_9",
+      "en": "Done.",
+      "tr": "Bitti."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_Random",
+      "topic": "Mektul_Crafting Bench_Meta Mod_Random",
+      "en": "Ah, a student of the craft.",
+      "tr": "Ah, zanaatın bir öğrencisi."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_2",
+      "topic": "Mektul_Crafting Bench_Meta Mod_2",
+      "en": "Ah, a student of the craft.",
+      "tr": "Ah, zanaatın bir öğrencisi."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_3",
+      "topic": "Mektul_Crafting Bench_Meta Mod_3",
+      "en": "Ah, a student of the craft.",
+      "tr": "Ah, zanaatın bir öğrencisi."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_4",
+      "topic": "Mektul_Crafting Bench_Meta Mod_4",
+      "en": "A delicate work.",
+      "tr": "Narin bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_5",
+      "topic": "Mektul_Crafting Bench_Meta Mod_5",
+      "en": "A delicate work.",
+      "tr": "Narin bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_6",
+      "topic": "Mektul_Crafting Bench_Meta Mod_6",
+      "en": "A delicate work.",
+      "tr": "Narin bir iş."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_7",
+      "topic": "Mektul_Crafting Bench_Meta Mod_7",
+      "en": "You'll need luck for that.",
+      "tr": "Bunun için şansa ihtiyacın olacak."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_8",
+      "topic": "Mektul_Crafting Bench_Meta Mod_8",
+      "en": "You'll need luck for that.",
+      "tr": "Bunun için şansa ihtiyacın olacak."
+    },
+    {
+      "id": "Mektul_CraftingBench_MetaMod_9",
+      "topic": "Mektul_Crafting Bench_Meta Mod_9",
+      "en": "You'll need luck for that.",
+      "tr": "Bunun için şansa ihtiyacın olacak."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_Random",
+      "topic": "Mektul_Crafting Bench_Leave_Random",
+      "en": "I shall remain.",
+      "tr": "Kalacağım."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_2",
+      "topic": "Mektul_Crafting Bench_Leave_2",
+      "en": "I shall remain.",
+      "tr": "Kalacağım."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_3",
+      "topic": "Mektul_Crafting Bench_Leave_3",
+      "en": "I shall remain.",
+      "tr": "Kalacağım."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_4",
+      "topic": "Mektul_Crafting Bench_Leave_4",
+      "en": "My service continues.",
+      "tr": "Hizmetim sürüyor."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_5",
+      "topic": "Mektul_Crafting Bench_Leave_5",
+      "en": "My service continues.",
+      "tr": "Hizmetim sürüyor."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_6",
+      "topic": "Mektul_Crafting Bench_Leave_6",
+      "en": "My service continues.",
+      "tr": "Hizmetim sürüyor."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_7",
+      "topic": "Mektul_Crafting Bench_Leave_7",
+      "en": "Kamasa grace you.",
+      "tr": "Kamasa seni korusun."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_8",
+      "topic": "Mektul_Crafting Bench_Leave_8",
+      "en": "Kamasa grace you.",
+      "tr": "Kamasa seni korusun."
+    },
+    {
+      "id": "Mektul_CraftingBench_Leave_9",
+      "topic": "Mektul_Crafting Bench_Leave_9",
+      "en": "Kamasa grace you.",
+      "tr": "Kamasa seni korusun."
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_Random",
+      "topic": "Mektul_Crafting Bench_Idle_Random",
+      "en": "The Vaal will rise once again.",
+      "tr": "Vaal bir kez daha yükselecek."
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_2",
+      "topic": "Mektul_Crafting Bench_Idle_2",
+      "en": "The Vaal will rise once again.",
+      "tr": "Vaal bir kez daha yükselecek."
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_3",
+      "topic": "Mektul_Crafting Bench_Idle_3",
+      "en": "The Vaal will rise once again.",
+      "tr": "Vaal bir kez daha yükselecek."
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_4",
+      "topic": "Mektul_Crafting Bench_Idle_4",
+      "en": "Stoke the forge... stoke the fires...",
+      "tr": "Ocağı körükle... ateşleri körükle..."
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_5",
+      "topic": "Mektul_Crafting Bench_Idle_5",
+      "en": "Stoke the forge... stoke the fires...",
+      "tr": "Ocağı körükle... ateşleri körükle..."
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_6",
+      "topic": "Mektul_Crafting Bench_Idle_6",
+      "en": "Stoke the forge... stoke the fires...",
+      "tr": "Ocağı körükle... ateşleri körükle..."
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_7",
+      "topic": "Mektul_Crafting Bench_Idle_7",
+      "en": "Am I... dead?",
+      "tr": "Ben... öldüm mü?"
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_8",
+      "topic": "Mektul_Crafting Bench_Idle_8",
+      "en": "Am I... dead?",
+      "tr": "Ben... öldüm mü?"
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_9",
+      "topic": "Mektul_Crafting Bench_Idle_9",
+      "en": "Am I... dead?",
+      "tr": "Ben... öldüm mü?"
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_10",
+      "topic": "Mektul_Crafting Bench_Idle_10",
+      "en": "Kamasa, why have you forsaken me?",
+      "tr": "Kamasa, neden beni terk ettin?"
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_11",
+      "topic": "Mektul_Crafting Bench_Idle_11",
+      "en": "Kamasa, why have you forsaken me?",
+      "tr": "Kamasa, neden beni terk ettin?"
+    },
+    {
+      "id": "Mektul_CraftingBench_Idle_12",
+      "topic": "Mektul_Crafting Bench_Idle_12",
+      "en": "Kamasa, why have you forsaken me?",
+      "tr": "Kamasa, neden beni terk ettin?"
+    }
+  ]
+}

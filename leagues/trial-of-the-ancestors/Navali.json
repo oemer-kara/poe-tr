@@ -3,6 +3,468 @@
   "league": "trial-of-the-ancestors",
   "dialogues": [
     {
+      "id": "NavaliWildFreed",
+      "topic": "Navali Wild Freed",
+      "en": "Thank you for freeing me. The Mother of Death likes to play these little tricks on me. To remind me of my place. But she also sent you here to help.\r\n \r\nLet me return the favour, exile. We will meet again in town, and then I will help you illuminate your path.",
+      "tr": "Beni kurtardığın için teşekkürler. Ölüm Anası bana bu küçük oyunları oynamayı sever. Yerimi hatırlatmak için. Ama seni de yardım etmek için buraya gönderdi.\r\n\r\nİyiliğine karşılık vereyim, sürgün. Kasabada tekrar buluşacağız, sonra yolunu aydınlatmana yardım edeceğim."
+    },
+    {
+      "id": "NavaliWildAttention",
+      "topic": "Navali Wild Attention",
+      "en": "I've been waiting for you...",
+      "tr": "Seni bekliyordum..."
+    },
+    {
+      "id": "NavaliInviteToHideout",
+      "topic": "Navali Invite To Hideout",
+      "en": "So you've finally found yourself a dwelling. Perhaps you have room for another lost soul?",
+      "tr": "Demek sonunda kendine bir mesken buldun. Belki başka bir kayıp ruha da yerin vardır?"
+    },
+    {
+      "id": "NavaliDismissFromHideout",
+      "topic": "Navali Dismiss From Hideout",
+      "en": "I'm sure we will see each other again soon.",
+      "tr": "Yakında yeniden görüşeceğimizden eminim."
+    },
+    {
+      "id": "NavaliIntroAct1",
+      "topic": "Navali Intro Act 1",
+      "en": "Is it choice that carries you here, or is it fate? I see a need in you. A need to peer into your future. A need to follow the right path. But your future has already been cast. So open your mind and embrace it.\r\n\r\nLong ago, my people called me a <i>{hatungo}. A wise woman. Now they call me a revenant. But it is not my fate to return to the Mother of Death just yet. For now I stand with one foot in this world, and the other foot in the realm of the dead. I'm an inquirer of the living and an interpreter of death.\r\n\r\nI sense you have questions. For a gift of silver, I will answer them. But you seek more than answers. Riches. Power. These I can also provide, in a way... All you have to do is join me. Heed my words, but walk your path. The future is mine to tell, but yours to claim. It is time to fulfil your prophecy.",
+      "tr": "Seni buraya getiren seçim mi, yoksa kader mi? İçinde bir ihtiyaç görüyorum. Geleceğine göz atma ihtiyacı. Doğru yolu izleme ihtiyacı. Ama geleceğin çoktan dökülmüş. O yüzden zihnini aç ve onu kucakla.\r\n\r\nÇok önceleri halkım bana <i>{hatungo} derdi. Bilge kadın. Şimdi bana ölüden dönmüş derler. Ama henüz Ölüm Anası'na dönmek benim kaderim değil. Şimdilik bir ayağım bu dünyada, öbür ayağım ölüler diyarında duruyorum. Yaşayanları sorgulayan ve ölümü yorumlayan biriyim.\r\n\r\nSorularının olduğunu hissediyorum. Gümüş bir hediye karşılığında onları cevaplayacağım. Ama cevaplardan fazlasını arıyorsun. Zenginlik. Güç. Bunları da bir şekilde sağlayabilirim... Tek yapman gereken bana katılmak. Sözlerimi dinle ama yolunu kendin yürü. Geleceği anlatmak bana, onu talep etmek sana ait. Kehanetini yerine getirme vakti."
+    },
+    {
+      "id": "NavaliIntroAct2",
+      "topic": "Navali Intro Act 2",
+      "en": "And so your path leads you here, exile. Be careful where you step, for as one foot leads the other, so too does each foot leave its mark. A trace of what was. A guide to what will be.",
+      "tr": "Ve böylece yolun seni buraya getiriyor, sürgün. Nereye bastığına dikkat et, çünkü bir ayak diğerini nasıl öne götürürse her ayak da izini bırakır. Olanın bir kalıntısı. Olacak olana bir rehber."
+    },
+    {
+      "id": "NavaliIntroAct3",
+      "topic": "Navali Intro Act 3",
+      "en": "Our paths meet in the shell of a long-dead snail. An empire slow to see where its path was taking it. Built on the husk of another, and destined to be buried time and time again. This city will see great things yet, exile. But not in your lifetime.",
+      "tr": "Yollarımız çoktan ölmüş bir salyangozun kabuğunda buluşuyor. Yolunun onu nereye götürdüğünü görmekte yavaş kalmış bir imparatorluk. Bir başkasının kabuğu üzerine kurulu ve defalarca gömülmeye mahkûm. Bu şehir daha büyük şeyler görecek, sürgün. Ama senin ömründe değil."
+    },
+    {
+      "id": "NavaliIntroAct4",
+      "topic": "Navali Intro Act 4",
+      "en": "Many great things begin at the foot of a mountain, exile. So too do many tragedies. Often a path becomes a fork, and the echoes of your actions push you down one side or the other. Do you know where you are being carried? ...Would you like to?",
+      "tr": "Birçok büyük şey bir dağın eteğinde başlar, sürgün. Birçok trajedi de öyle. Çoğu zaman bir yol çatallanır ve eylemlerinin yankıları seni bir tarafa ya da ötekine iter. Seni nereye taşıdıklarını biliyor musun? ...Bilmek ister misin?"
+    },
+    {
+      "id": "NavaliIntroAct5",
+      "topic": "Navali Intro Act 5",
+      "en": "The Mother of Death watches over this city with great interest. You have joined us just in time. Before you lies a great many paths, each walked by a different life. But each must come to the same end. Eventually.",
+      "tr": "Ölüm Anası bu şehri büyük bir ilgiyle izliyor. Tam zamanında aramıza katıldın. Önünde, her biri farklı bir hayatın yürüdüğü çok sayıda yol uzanıyor. Ama hepsi eninde sonunda aynı sona varmalı."
+    },
+    {
+      "id": "NavaliPcBuysProphecy1",
+      "topic": "Navali Pc Buys Prophecy 1",
+      "en": "Go, fulfil your prophecy.",
+      "tr": "Git, kehanetini yerine getir."
+    },
+    {
+      "id": "NavaliPcBuysProphecy2",
+      "topic": "Navali Pc Buys Prophecy 2",
+      "en": "Go, fulfil your prophecy.",
+      "tr": "Git, kehanetini yerine getir."
+    },
+    {
+      "id": "NavaliPcBuysProphecy3",
+      "topic": "Navali Pc Buys Prophecy 3",
+      "en": "Go, fulfil your prophecy.",
+      "tr": "Git, kehanetini yerine getir."
+    },
+    {
+      "id": "NavaliPcBuysProphecy4",
+      "topic": "Navali Pc Buys Prophecy 4",
+      "en": "The path is clear. You must face your prophecy.",
+      "tr": "Yol açık. Kehanetinle yüzleşmelisin."
+    },
+    {
+      "id": "NavaliPcBuysProphecy5",
+      "topic": "Navali Pc Buys Prophecy 5",
+      "en": "The path is clear. You must face your prophecy.",
+      "tr": "Yol açık. Kehanetinle yüzleşmelisin."
+    },
+    {
+      "id": "NavaliPcBuysProphecy6",
+      "topic": "Navali Pc Buys Prophecy 6",
+      "en": "The path is clear. You must face your prophecy.",
+      "tr": "Yol açık. Kehanetinle yüzleşmelisin."
+    },
+    {
+      "id": "NavaliPcBuysProphecy7",
+      "topic": "Navali Pc Buys Prophecy 7",
+      "en": "Fate is revealed. Complete your prophecy.",
+      "tr": "Kader ortaya çıktı. Kehanetini tamamla."
+    },
+    {
+      "id": "NavaliPcBuysProphecy8",
+      "topic": "Navali Pc Buys Prophecy 8",
+      "en": "Fate is revealed. Complete your prophecy.",
+      "tr": "Kader ortaya çıktı. Kehanetini tamamla."
+    },
+    {
+      "id": "NavaliPcCompletesProph1",
+      "topic": "Navali Pc Completes Proph 1",
+      "en": "What was prophecy has become history.",
+      "tr": "Kehanet olan şey tarih oldu."
+    },
+    {
+      "id": "NavaliPcCompletesProph2",
+      "topic": "Navali Pc Completes Proph 2",
+      "en": "What was prophecy has become history.",
+      "tr": "Kehanet olan şey tarih oldu."
+    },
+    {
+      "id": "NavaliPcCompletesProph3",
+      "topic": "Navali Pc Completes Proph 3",
+      "en": "The prophecy is fulfilled.",
+      "tr": "Kehanet gerçekleşti."
+    },
+    {
+      "id": "NavaliPcCompletesProph4",
+      "topic": "Navali Pc Completes Proph 4",
+      "en": "The prophecy is fulfilled.",
+      "tr": "Kehanet gerçekleşti."
+    },
+    {
+      "id": "NavaliPcCompletesProph5",
+      "topic": "Navali Pc Completes Proph 5",
+      "en": "The prophecy is fulfilled.",
+      "tr": "Kehanet gerçekleşti."
+    },
+    {
+      "id": "NavaliPcCompletesProph6",
+      "topic": "Navali Pc Completes Proph 6",
+      "en": "The prophecy has come true.",
+      "tr": "Kehanet doğru çıktı."
+    },
+    {
+      "id": "NavaliPcCompletesProph7",
+      "topic": "Navali Pc Completes Proph 7",
+      "en": "The prophecy has come true.",
+      "tr": "Kehanet doğru çıktı."
+    },
+    {
+      "id": "NavaliPcCompletesProph8",
+      "topic": "Navali Pc Completes Proph 8",
+      "en": "The prophecy has come true.",
+      "tr": "Kehanet doğru çıktı."
+    },
+    {
+      "id": "NavaliPcPostpone1",
+      "topic": "Navali Pc Postpone 1",
+      "en": "Fate cannot be stopped. But it can be... contained.",
+      "tr": "Kader durdurulamaz. Ama... hapsedilebilir."
+    },
+    {
+      "id": "NavaliPcPostpone2",
+      "topic": "Navali Pc Postpone 2",
+      "en": "Fate cannot be stopped. But it can be... contained.",
+      "tr": "Kader durdurulamaz. Ama... hapsedilebilir."
+    },
+    {
+      "id": "NavaliPcPostpone3",
+      "topic": "Navali Pc Postpone 3",
+      "en": "Fate is like a wild beast. It can be chained, but it can't be tamed.",
+      "tr": "Kader vahşi bir hayvan gibidir. Zincirlenebilir ama evcilleştirilemez."
+    },
+    {
+      "id": "NavaliPcPostpone4",
+      "topic": "Navali Pc Postpone 4",
+      "en": "Fate is like a wild beast. It can be chained, but it can't be tamed.",
+      "tr": "Kader vahşi bir hayvan gibidir. Zincirlenebilir ama evcilleştirilemez."
+    },
+    {
+      "id": "NavaliPcPostpone5",
+      "topic": "Navali Pc Postpone 5",
+      "en": "Fate is like a wild beast. It can be chained, but it can't be tamed.",
+      "tr": "Kader vahşi bir hayvan gibidir. Zincirlenebilir ama evcilleştirilemez."
+    },
+    {
+      "id": "NavaliPcDestroy1",
+      "topic": "Navali Pc Destroy 1",
+      "en": "The future is undone.",
+      "tr": "Gelecek çözüldü."
+    },
+    {
+      "id": "NavaliPcDestroy2",
+      "topic": "Navali Pc Destroy 2",
+      "en": "The future is undone.",
+      "tr": "Gelecek çözüldü."
+    },
+    {
+      "id": "NavaliPcDestroy3",
+      "topic": "Navali Pc Destroy 3",
+      "en": "The future is undone.",
+      "tr": "Gelecek çözüldü."
+    },
+    {
+      "id": "NavaliOnThePaleCourt",
+      "topic": "Navali On The Pale Court",
+      "en": "Dark minds hide in dark places, but it was not always so.\r\n \r\nThe wise Red rulers were long-dead, and the strong seized power. But an unwise leader pulls the people towards ruin. So it came to pass that milk fresh from the nipple was soured, grass grew hard and sharp, and flesh walked the earth without a soul. Hinekora cast her net towards the new kings and queens, but four slipped through the holes and fled into darkness. There they remain. Beyond the reach of the Mother of Death. But not beyond her sight.",
+      "tr": "Karanlık zihinler karanlık yerlerde saklanır, ama her zaman böyle değildi.\r\n\r\nBilge Kırmızı hükümdarlar çoktan ölmüştü ve güçlüler iktidarı ele geçirdi. Ama akılsız bir lider halkı yıkıma sürükler. Böylece memeden yeni sağılan süt ekşidi, otlar sert ve keskin büyüdü, ruhsuz et dünyada dolaşmaya başladı. Hinekora ağını yeni krallara ve kraliçelere doğru savurdu, ama dördü deliklerden sıyrılıp karanlığa kaçtı. Orada kalıyorlar. Ölüm Anası'nın erişiminin ötesinde. Ama bakışının ötesinde değil."
+    },
+    {
+      "id": "NavaliOnWraeclast",
+      "topic": "Navali On Wraeclast",
+      "en": "I travelled here through death's darkened halls, walking the paths of the Remembered. I am but a memory of the woman I was. A memory treasured and sustained by the Mother of Death.",
+      "tr": "Buraya ölümün karanlık salonlarından geçerek, Hatırlananların yollarında yürüyerek geldim. Ben olduğum kadının bir anısından ibaretim. Ölüm Anası'nın değer verdiği ve sürdürdüğü bir anı."
+    },
+    {
+      "id": "NavaliOnYama",
+      "topic": "Navali On Yama",
+      "en": "I awoke in the halls of death with the life I once led little more than a dream half-remembered. Yama the White, my furry companion, stood before me with the Seeing Stone he holds now. Both were given a hair of Hinekora's dark knowledge, but each serves a separate purpose.\r\n\r\nThe Seeing Stone drags me deep into its core, where every instant into eternity is known all at once, like limitless rings on a tree trunk. Yama, like a torch in the mist, guides me back from the stone's infinite visions.",
+      "tr": "Bir zamanlar yaşadığım hayat yarım hatırlanan bir rüyadan biraz fazlası olarak ölüm salonlarında uyandım. Tüylü yoldaşım Beyaz Yama, şimdi elinde tuttuğu Seeing Stone ile karşımda duruyordu. İkisine de Hinekora'nın karanlık bilgisinden bir tutam verilmişti, ama her biri ayrı bir amaca hizmet ediyor.\r\n\r\nSeeing Stone beni çekirdeğine, sonsuzluğa kadar her anın bir ağaç gövdesindeki sınırsız halkalar gibi aynı anda bilindiği yere sürüklüyor. Yama ise sisteki bir meşale gibi beni taşın sonsuz görümlerinden geri çıkarıyor."
+    },
+    {
+      "id": "NavaliOnEber",
+      "topic": "Navali On Eber",
+      "en": "The old red ones left this land barren. Crops grew stunted and disease filled the air. If you don't feed an animal it will soon cast a hungry eye upon its brothers and sisters, and man is no different. The Plaguemaw and his people soon feasted on their own, devouring the very life essence of the young and innocent.",
+      "tr": "Eski kırmızılar bu toprakları çorak bıraktı. Ekinler bodur kaldı, havayı hastalık doldurdu. Bir hayvanı beslemezsen çok geçmeden aç gözlerini kardeşlerine dikecektir; insan da farklı değil. Plaguemaw ve halkı kısa sürede kendilerini yemeye, genç ve masumların yaşam özünü yutmaya başladı."
+    },
+    {
+      "id": "NavaliOnYriel",
+      "topic": "Navali On Yriel",
+      "en": "When the rains stopped, the Lord fed his farms with the blood of the beasts. But blood carries corruption with it, and the crops soon towered, monstrous and thorned. In the thick jungle of his own making, it was not only he who turned feral.",
+      "tr": "Yağmurlar kesilince Lord çiftliklerini canavarların kanıyla besledi. Ama kan yozlaşmayı da beraberinde taşır ve ekinler kısa sürede canavarca ve dikenli şekilde yükseldi. Kendi yarattığı sık ormanda yabanileşen yalnızca o değildi."
+    },
+    {
+      "id": "NavaliOnInya",
+      "topic": "Navali On Inya",
+      "en": "Wisdom and knowledge are not one and the same. The queen's thirst for learning was unending. As she tore through the pages of countless tomes, her knowledge grew and her wisdom slipped away, buckling beneath the weight of insanity.",
+      "tr": "Bilgelik ve bilgi aynı şey değildir. Kraliçenin öğrenme susuzluğu bitmek bilmiyordu. Sayısız ciltlerin sayfalarını yırtıp geçerken bilgisi büyüdü, bilgeliği ise delilik ağırlığı altında bükülüp kayboldu."
+    },
+    {
+      "id": "NavaliOnVolkuur",
+      "topic": "Navali On Volkuur",
+      "en": "Sometimes death is a thief, quick on its feet and quicker with a blade. Sometimes it is a vine, slowly growing tighter and tighter around your neck. But death is not a toy. The unbreathing queen has raised an army of soulless corpses. Her actions mock death, turning it into little more than an obstacle for her puppetry of the flesh.",
+      "tr": "Bazen ölüm bir hırsızdır, ayakları hızlı, bıçağı daha hızlı. Bazen bir sarmaşıktır, boynunun etrafında yavaş yavaş sıkılaşan. Ama ölüm oyuncak değildir. Nefes almayan kraliça ruhsuz cesetlerden bir ordu kaldırdı. Eylemleri ölümle alay ediyor, onu etin kuklacılığı için bir engelden fazlası olmaktan çıkarıyor."
+    },
+    {
+      "id": "NavaliOnAncientRivalries",
+      "topic": "Navali On Ancient Rivalries",
+      "en": "Wraeclast teems with the memories of a violent past. Although the flesh and minds of its original inhabitants are long-gone, their emotions - anger, fear, envy - remain in the artefacts they have left behind. \r\n\r\nDoedre Darktongue, Marceus Lioneye, Shavronne of Umbra, Maligaro, Victario. If these names mean nothing to you now, they will soon. Keep an eye out for their long-lost possessions. Each holds the memory of failure, sadness and a desire for revenge.",
+      "tr": "Wraeclast şiddetli bir geçmişin anılarıyla dolup taşıyor. Asıl sakinlerinin eti ve zihni çoktan gitmiş olsa da duyguları (öfke, korku, kıskançlık) bıraktıkları eserlerde duruyor.\r\n\r\nDoedre Darktongue, Marceus Lioneye, Shavronne of Umbra, Maligaro, Victario. Bu isimler şimdilik sana hiçbir şey ifade etmiyorsa yakında edecek. Uzun süredir kayıp eşyalarına göz kulak ol. Her biri başarısızlığın, hüznün ve intikam arzusunun anısını taşıyor."
+    },
+    {
+      "id": "NavaliOnThaumaturgy",
+      "topic": "Navali On Thaumaturgy",
+      "en": "The great thaumaturgists of the past considered themselves artists of the highest calibre. Their paints were the hidden energies that flow around and through us. Their canvas: the finely-woven fabric of reality itself. And like every great artist, there were times when their brush strokes wavered, when errors were made. Unfortunately, their errors have persisted far longer than their great creations.",
+      "tr": "Geçmişin büyük thaumaturji ustaları kendilerini en yüksek kalibrede sanatçılar sayardı. Boyaları, etrafımızda ve içimizden akan gizli enerjilerdi. Tuvalleri: gerçekliğin ince dokunmuş kumaşının kendisi. Ve her büyük sanatçı gibi fırça darbelerinin titrediği, hataların yapıldığı zamanlar oldu. Ne yazık ki hataları büyük yaratımlarından çok daha uzun süre kalıcı oldu."
+    },
+    {
+      "id": "NavaliOnCult",
+      "topic": "Navali On Cult",
+      "en": "I have not heard of such a cult, nor have I seen visions of them, but if you say you witnessed their presence in Wraeclast, then I believe you.\r\n\r\nBe careful. If they can avoid the gaze of the Seeing Stone then they may be beyond the grasp of even the Mother of Death. And that is truly something to fear.",
+      "tr": "Böyle bir tarikatı duymadım, görümlerimde de görmedim, ama Wraeclast'ta varlıklarına tanık olduğunu söylüyorsan sana inanırım.\r\n\r\nDikkatli ol. Seeing Stone'un bakışından kaçabiliyorlarsa Ölüm Anası'nın bile erişiminin ötesinde olabilirler. Ve bu gerçekten korkulacak bir şey."
+    },
+    {
+      "id": "NavaliOnWarbands",
+      "topic": "Navali On Warbands",
+      "en": "Rats on a sinking ship fight to the death for a splinter of dry wood, not knowing that it too will soon be at the bottom of the sea. We are not the only rats on this ship.",
+      "tr": "Batan gemideki fareler kuru bir tahta kıymığı için ölümüne savaşır, onun da yakında denizin dibinde olacağını bilmeden. Bu gemideki tek fare biz değiliz."
+    },
+    {
+      "id": "NavaliOnRivalry",
+      "topic": "Navali On Rivalry",
+      "en": "I sense great anger across the land, directed at you. There is another, exiled like you, who wants you dead. For this individual, anger and desperation blur the lines of mortality.",
+      "tr": "Diyar boyunca sana yönelik büyük bir öfke hissediyorum. Senin gibi sürgün edilmiş, seni ölü görmek isteyen başka biri var. Bu kişi için öfke ve çaresizlik ölümlülük sınırlarını bulanıklaştırıyor."
+    },
+    {
+      "id": "NavaliOnTools",
+      "topic": "Navali On Tools",
+      "en": "The tools of divination found on the body of an exile. I have seen it. There are more tools, and the exiles who hold them are gathering in number.",
+      "tr": "Bir sürgünün cesedinde bulunan kehanet araçları. Gördüm. Daha fazla araç var ve onları tutan sürgünlerin sayısı artıyor."
+    },
+    {
+      "id": "NavaliOnKaruiGods",
+      "topic": "Navali On Karui Gods",
+      "en": "Hinekora, my Mother of Death, is not the only god, exile. The Karui are watched over by many. Ngamahu lends us fire, which illuminates the path. Tawhoa gives us the trees and birds that line the path, so that we may enjoy beauty and peace. Tukohama provides us with weapons and knowledge of war, which lets us walk the path safely. \r\n\r\nAnd in the final days of this world, Kitava, whose hunger knows no bounds, will take it all away.",
+      "tr": "Ölüm Anam Hinekora tek tanrı değil, sürgün. Karui'yi pek çoğu gözetir. Ngamahu bize yolu aydınlatan ateşi ödünç verir. Tawhoa bize yolun kenarındaki ağaçları ve kuşları verir, böylece güzelliğin ve huzurun tadını çıkarabiliriz. Tukohama bize silahlar ve savaş bilgisi sağlar, yolu güvenle yürümemizi mümkün kılar.\r\n\r\nVe bu dünyanın son günlerinde açlığı sınır tanımayan Kitava hepsini alıp götürecek."
+    },
+    {
+      "id": "NavaliPcNoRoom",
+      "topic": "Navali Pc No Room",
+      "en": "Too many prophecies remain unfulfilled. Do not risk fracturing your fate.",
+      "tr": "Çok fazla kehanet gerçekleşmemiş duruyor. Kaderini parçalama riskini alma."
+    },
+    {
+      "id": "NavaliPcError",
+      "topic": "Navali Pc Error",
+      "en": "No amount of silver will help if the wrong questions are asked.",
+      "tr": "Yanlış sorular sorulursa hiçbir miktarda gümüş yardım etmez."
+    },
+    {
+      "id": "NavaliPcLacksSilver1",
+      "topic": "Navali Pc Lacks Silver 1",
+      "en": "Wisdom of one's fate has a price, and you do not have the silver to pay it.",
+      "tr": "Kaderin bilgeliğinin bir bedeli var ve ödeyecek gümüşün yok."
+    },
+    {
+      "id": "NavaliPcLacksSilver2",
+      "topic": "Navali Pc Lacks Silver 2",
+      "en": "Guidance is priced in silver. If the price is not paid, the stone will stay silent.",
+      "tr": "Rehberliğin bedeli gümüşle ödenir. Bedel ödenmezse taş sessiz kalır."
+    },
+    {
+      "id": "NavaliPcLacksSilver3",
+      "topic": "Navali Pc Lacks Silver 3",
+      "en": "Return when you can pay the silver fee. Only then will your fate be known.",
+      "tr": "Gümüş ücretini ödeyebildiğinde dön. Ancak o zaman kaderin bilinecek."
+    },
+    {
+      "id": "NavaliOnCrafting",
+      "topic": "Navali On Crafting",
+      "en": "The onyx amulet you have begun to reshape is special, and it's metamorphosis is not yet complete. Keep it somewhere safe, for there is more yet to do.",
+      "tr": "Yeniden şekillendirmeye başladığın oniks tılsım özel ve metamorfozu henüz tamamlanmadı. Güvenli bir yerde sakla, çünkü yapılacak daha çok şey var."
+    },
+    {
+      "id": "NavaliOnVaalBoxes",
+      "topic": "Navali On Vaal Boxes",
+      "en": "The fragment you have recovered leads to a very dangerous realm. The Red Queen waits in her dark stronghold, and a thousand years of anger bubble just beneath the surface of her flawless, ill-gotten beauty.",
+      "tr": "Kurtardığın parça çok tehlikeli bir diyara çıkıyor. Kızıl Kraliçe karanlık kalesinde bekliyor ve kusursuz, haksız yere edinilmiş güzelliğinin hemen altında bin yıllık bir öfke kaynıyor."
+    },
+    {
+      "id": "NavaliPcErrorAlt",
+      "topic": "Navali Pc Error Alt",
+      "en": "The stone is silent. Please come back later.",
+      "tr": "Taş sessiz. Lütfen daha sonra tekrar gel."
+    },
+    {
+      "id": "NavaliProphecyCost",
+      "topic": "Navali Prophecy Cost",
+      "en": "The more deeply woven into fate, the more difficult it is to undo what I have seen. And, the more costly.",
+      "tr": "Kadere ne kadar derin dokunmuşsan gördüklerimi geri almak o kadar zor. Ve o kadar pahalı."
+    },
+    {
+      "id": "NavaliProphecy1",
+      "topic": "Navali Prophecy 1",
+      "en": "Pagan mouths worship pagan gods\r\nFalse idols for false promises",
+      "tr": "Putperest ağızlar putperest tanrılara tapar\r\nSahte vaatler için sahte putlar"
+    },
+    {
+      "id": "NavaliProphecy2",
+      "topic": "Navali Prophecy 2",
+      "en": "A circle of silent giants imprisons a memory of undying misery.\r\nA dark tongue whispers dark words carried by the western winds.",
+      "tr": "Sessiz devlerin bir çemberi dinmeyen sefaletin bir anısını hapsediyor.\r\nKaranlık bir dil, batı rüzgârlarının taşıdığı karanlık sözler fısıldıyor."
+    },
+    {
+      "id": "NavaliProphecy3",
+      "topic": "Navali Prophecy 3",
+      "en": "Roots grow from a sky of stone and \r\nsoldiers of a forgotten time march once again.\r\n",
+      "tr": "Taştan bir gökten kökler büyüyor ve\r\nunutulmuş bir zamanın askerleri yeniden yürüyor.\r\n"
+    },
+    {
+      "id": "NavaliProphecy4",
+      "topic": "Navali Prophecy 4",
+      "en": "Four of shared flesh and blood \r\nraise an army of borrowed blood and bone.",
+      "tr": "Aynı etten kandan dört kişi\r\nödünç kandan ve kemikten bir ordu kuruyor."
+    },
+    {
+      "id": "NavaliProphecy5",
+      "topic": "Navali Prophecy 5",
+      "en": "The echo of the aesthete haunts her greatest creation\r\n bestowing great powers once more.",
+      "tr": "Estetin yankısı en büyük eserini dolaşıyor\r\nve yeniden büyük güçler bahşediyor."
+    },
+    {
+      "id": "NavaliProphecy6",
+      "topic": "Navali Prophecy 6",
+      "en": "At the site of a great atrocity, \r\nthe shadows of the distant past hang over the risen red army.",
+      "tr": "Büyük bir vahşetin mekânında,\r\nuzak geçmişin gölgeleri dirilen kırmızı ordunun üzerinde asılı duruyor."
+    },
+    {
+      "id": "NavaliProphecy7",
+      "topic": "Navali Prophecy 7",
+      "en": "Beyond the golden gears, the edges of reality crack, \r\nand something hidden from sight spills through.",
+      "tr": "Altın dişlilerin ötesinde gerçekliğin kenarları çatlıyor\r\nve gözden saklı bir şey içeri sızıyor."
+    },
+    {
+      "id": "NavaliProphecy8",
+      "topic": "Navali Prophecy 8",
+      "en": "Carried by the southern winds,\r\na master of metal seeks aid.",
+      "tr": "Güney rüzgârlarının taşıdığı,\r\nbir maden ustası yardım arıyor."
+    },
+    {
+      "id": "NavaliProphecy9",
+      "topic": "Navali Prophecy 9",
+      "en": "Smelling of beast and blood,\r\nA master hunter seeks aid.",
+      "tr": "Canavar ve kan kokan,\r\nbir usta avcı yardım arıyor."
+    },
+    {
+      "id": "NavaliProphecy10",
+      "topic": "Navali Prophecy 10",
+      "en": "Guarding a sculpture of flesh and bone and magic,\r\na master of necromancy seeks aid.",
+      "tr": "Et, kemik ve büyüden bir heykeli koruyan,\r\nbir nekromansi ustası yardım arıyor."
+    },
+    {
+      "id": "NavaliProphecy11",
+      "topic": "Navali Prophecy 11",
+      "en": "Forged in battle, stewing in arrogance,\r\na master of weapons seeks aid.",
+      "tr": "Savaşta dövülmüş, kibirde pişmiş,\r\nbir silah ustası yardım arıyor."
+    },
+    {
+      "id": "NavaliProphecy12",
+      "topic": "Navali Prophecy 12",
+      "en": "Turning life to death, turning death to art,\r\na master of the darkness seeks aid.",
+      "tr": "Hayatı ölüme, ölümü sanata çeviren,\r\nbir karanlık ustası yardım arıyor."
+    },
+    {
+      "id": "NavaliProphecy13",
+      "topic": "Navali Prophecy 13",
+      "en": "Forsaken by the light he has sworn to protect,\r\na master of prayer seeks aid.",
+      "tr": "Koruyacağına yemin ettiği ışık tarafından terk edilmiş,\r\nbir dua ustası yardım arıyor."
+    },
+    {
+      "id": "NavaliProphecy14",
+      "topic": "Navali Prophecy 14",
+      "en": "Lost in the miasma of dream,\r\na master of many realms seeks aid.",
+      "tr": "Rüya miyazmasında kaybolmuş,\r\nbirçok diyarın ustası yardım arıyor."
+    },
+    {
+      "id": "NavaliOnAmbitiousBandit",
+      "topic": "Navali On Ambitious Bandit",
+      "en": "Thieves make do with what they can find or take by force. When thieves outnumber their victims, they must look farther and farther for what they can take. It is their own greed that carries them into danger.",
+      "tr": "Hırsızlar bulabildikleri ya da zorla aldıkları ile idare eder. Hırsızların sayısı kurbanlarından fazla olunca alabilecekleri şeyler için gitgide daha uzaklara bakmak zorunda kalırlar. Onları tehlikeye taşıyan kendi açgözlülükleridir."
+    },
+    {
+      "id": "NavaliGenericProphecy1",
+      "topic": "Navali Generic Prophecy 1",
+      "en": "Trouble brews hidden from light,\r\nAnd spills onto the soil.",
+      "tr": "Sıkıntı ışıktan saklı kaynıyor,\r\nve toprağa taşıyor."
+    },
+    {
+      "id": "NavaliGenericProphecy2",
+      "topic": "Navali Generic Prophecy 2",
+      "en": "Malevolence swells and spreads in minds\r\nThat can only be cleansed with the spilling of blood.",
+      "tr": "Kötülük zihinlerde şişiyor ve yayılıyor,\r\nyalnızca kan dökülerek arındırılabilen."
+    },
+    {
+      "id": "NavaliGenericProphecy3",
+      "topic": "Navali Generic Prophecy 3",
+      "en": "Treasures hide in foul flesh\r\nthe flesh is weak, but the gift is strong",
+      "tr": "Hazineler pis etin içinde saklanır\r\net zayıf, ama armağan güçlü"
+    },
+    {
+      "id": "NavaliGenericProphecy4",
+      "topic": "Navali Generic Prophecy 4",
+      "en": "A great threat lies in wait\r\nin a long forgotten landmark",
+      "tr": "Büyük bir tehdit pusuda bekliyor\r\nuzun zamandır unutulmuş bir yer işaretinde"
+    },
+    {
+      "id": "NavaliGenericProphecy5",
+      "topic": "Navali Generic Prophecy 5",
+      "en": "He whose name is written out of history\r\nlongs to leave his mark",
+      "tr": "Adı tarihten silinen\r\niz bırakmayı arzuluyor"
+    },
+    {
+      "id": "NavaliGenericProphecy6",
+      "topic": "Navali Generic Prophecy 6",
+      "en": "A mind mired in dark thoughts\r\nfeeds on darker acts",
+      "tr": "Karanlık düşüncelere saplanmış bir zihin\r\ndaha karanlık eylemlerle besleniyor"
+    },
+    {
       "id": "NavaliBackroomCallForward1",
       "topic": "Navali Backroom Call Forward 1",
       "en": "Come closer, mortal.",
@@ -763,24 +1225,6 @@
       "topic": "Navali Ready Your Weapons",
       "en": "Ready your weapons!",
       "tr": "Silahlarınızı hazırlayın!"
-    },
-    {
-      "id": "AzmeriWardenTest",
-      "topic": "Azmeri Warden Test",
-      "en": "[DNT]",
-      "tr": ""
-    },
-    {
-      "id": "AzmeriShamanTest",
-      "topic": "Azmeri Shaman Test",
-      "en": "[DNT]",
-      "tr": ""
-    },
-    {
-      "id": "AzmeriPrimalistTest",
-      "topic": "Azmeri Primalist Test",
-      "en": "[DNT]",
-      "tr": ""
     }
   ]
 }

@@ -1,0 +1,3724 @@
+{
+  "table": "NPCTalk",
+  "columns": [
+    "DialogueOption",
+    "DialogueOption2"
+  ],
+  "strings": [
+    {
+      "context": "NPC 30",
+      "en": "Swig of Hope Reward",
+      "tr": "Swig of Hope Ödülü"
+    },
+    {
+      "context": "NPC 30",
+      "en": "Decanter Spiritus",
+      "tr": "Decanter Spiritus"
+    },
+    {
+      "context": "NPC 30",
+      "en": "Chitus' Plum",
+      "tr": "Chitus'un Eriği"
+    },
+    {
+      "context": "NPC 30",
+      "en": "Resurrection",
+      "tr": "Diriliş"
+    },
+    {
+      "context": "NPC 58",
+      "en": "Unlocked",
+      "tr": "Kilidi Açıldı"
+    },
+    {
+      "context": "NPC 32",
+      "en": "The Game",
+      "tr": "Oyun"
+    },
+    {
+      "context": "NPC 125",
+      "en": "Talk to Zana",
+      "tr": "Zana ile konuş"
+    },
+    {
+      "context": "NPC 125",
+      "en": "Select Mission",
+      "tr": "Görev Seç"
+    },
+    {
+      "context": "NPC 125",
+      "en": "View Missions",
+      "tr": "Görevleri Görüntüle"
+    },
+    {
+      "context": "NPC 126",
+      "en": "Zana, Master Cartographer",
+      "tr": "Zana, Usta Haritacı"
+    },
+    {
+      "context": "NPC 126",
+      "en": "Fishing",
+      "tr": "Balık Tutma"
+    },
+    {
+      "context": "NPC 126",
+      "en": "Claim Fish Reward",
+      "tr": "Balık Ödülünü Al"
+    },
+    {
+      "context": "NPC 165",
+      "en": "Perandus Coins",
+      "tr": "Perandus Coins"
+    },
+    {
+      "context": "NPC 165",
+      "en": "Chitus Perandus",
+      "tr": "Chitus Perandus"
+    },
+    {
+      "context": "NPC 165",
+      "en": "The Perandus Family",
+      "tr": "Perandus Ailesi"
+    },
+    {
+      "context": "NPC 165",
+      "en": "Izaro",
+      "tr": "Izaro"
+    },
+    {
+      "context": "NPC 165",
+      "en": "Cadiro's Offer",
+      "tr": "Cadiro'nun Teklifi"
+    },
+    {
+      "context": "NPC 180",
+      "en": "The Shaper",
+      "tr": "The Shaper"
+    },
+    {
+      "context": "NPC 313",
+      "en": "Karui Shores",
+      "tr": "Karui Shores"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 1",
+      "tr": "Sayfa 1"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 2",
+      "tr": "Sayfa 2"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 3",
+      "tr": "Sayfa 3"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 4",
+      "tr": "Sayfa 4"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 5",
+      "tr": "Sayfa 5"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 6",
+      "tr": "Sayfa 6"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 7",
+      "tr": "Sayfa 7"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 8",
+      "tr": "Sayfa 8"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 9",
+      "tr": "Sayfa 9"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 10",
+      "tr": "Sayfa 10"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 11",
+      "tr": "Sayfa 11"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 12",
+      "tr": "Sayfa 12"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 13",
+      "tr": "Sayfa 13"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 14",
+      "tr": "Sayfa 14"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 15",
+      "tr": "Sayfa 15"
+    },
+    {
+      "context": "NPC 321",
+      "en": "Page 16",
+      "tr": "Sayfa 16"
+    },
+    {
+      "context": "NPC 178",
+      "en": "The Elder",
+      "tr": "The Elder"
+    },
+    {
+      "context": "NPC 174",
+      "en": "The First Ones",
+      "tr": "Birinciler"
+    },
+    {
+      "context": "NPC 174",
+      "en": "The Menagerie",
+      "tr": "Menagerie"
+    },
+    {
+      "context": "NPC 174",
+      "en": "View Bestiary",
+      "tr": "Bestiary'yi Görüntüle"
+    },
+    {
+      "context": "NPC 174",
+      "en": "Visit Menagerie",
+      "tr": "Menagerie'yi Ziyaret Et"
+    },
+    {
+      "context": "NPC 174",
+      "en": "Saqawal, First of the Sky",
+      "tr": "Saqawal, Gökyüzünün Birincisi"
+    },
+    {
+      "context": "NPC 174",
+      "en": "Farrul, First of the Plains",
+      "tr": "Farrul, Ovaların Birincisi"
+    },
+    {
+      "context": "NPC 174",
+      "en": "Craiceann, First of the Deep",
+      "tr": "Craiceann, Derinliklerin Birincisi"
+    },
+    {
+      "context": "NPC 174",
+      "en": "Fenumus, First of the Night",
+      "tr": "Fenumus, Gecenin Birincisi"
+    },
+    {
+      "context": "NPC 172",
+      "en": "Jun",
+      "tr": "Jun"
+    },
+    {
+      "context": "NPC 172",
+      "en": "Einhar's Mask",
+      "tr": "Einhar'ın Maskesi"
+    },
+    {
+      "context": "NPC 172",
+      "en": "The Atlas",
+      "tr": "Atlas"
+    },
+    {
+      "context": "NPC 176",
+      "en": "This Menagerie",
+      "tr": "Bu Menagerie"
+    },
+    {
+      "context": "NPC 176",
+      "en": "The Blood Altar",
+      "tr": "Blood Altar"
+    },
+    {
+      "context": "NPC 344",
+      "en": "The Temple of Atzoatl",
+      "tr": "Atzoatl Tapınağı"
+    },
+    {
+      "context": "NPC 344",
+      "en": "Alva's Past",
+      "tr": "Alva'nın Geçmişi"
+    },
+    {
+      "context": "NPC 344",
+      "en": "Atzoatl",
+      "tr": "Atzoatl"
+    },
+    {
+      "context": "NPC 344",
+      "en": "View Temple",
+      "tr": "Tapınağı Görüntüle"
+    },
+    {
+      "context": "NPC 344",
+      "en": "Hideout",
+      "tr": "Sığınak"
+    },
+    {
+      "context": "NPC 344",
+      "en": "Enter Temple",
+      "tr": "Tapınağa Gir"
+    },
+    {
+      "context": "NPC 344",
+      "en": "Take Temple Chronicle",
+      "tr": "Tapınak Günlüğünü Al"
+    },
+    {
+      "context": "NPC 328",
+      "en": "Talk to Alva",
+      "tr": "Alva ile konuş"
+    },
+    {
+      "context": "NPC 328",
+      "en": "Time Loop",
+      "tr": "Zaman Döngüsü"
+    },
+    {
+      "context": "NPC 328",
+      "en": "Enter Incursion",
+      "tr": "Incursion'a Gir"
+    },
+    {
+      "context": "NPC 328",
+      "en": "Congratulations",
+      "tr": "Tebrikler"
+    },
+    {
+      "context": "NPC 336",
+      "en": "The Crawler",
+      "tr": "The Crawler"
+    },
+    {
+      "context": "NPC 335",
+      "en": "Flares and Dynamite",
+      "tr": "Fişekler ve Dinamit"
+    },
+    {
+      "context": "NPC 335",
+      "en": "Light Radius",
+      "tr": "Işık Yarıçapı"
+    },
+    {
+      "context": "NPC 335",
+      "en": "Darkness Resistance",
+      "tr": "Karanlık Direnci"
+    },
+    {
+      "context": "NPC 173",
+      "en": "Begin the Hunt",
+      "tr": "Ava Başla"
+    },
+    {
+      "context": "NPC 341",
+      "en": "Clear the Hideout",
+      "tr": "Sığınağı Temizle"
+    },
+    {
+      "context": "NPC 342",
+      "en": "Crafting Bench",
+      "tr": "Crafting Bench"
+    },
+    {
+      "context": "NPC 342",
+      "en": "Crafting",
+      "tr": "Craft"
+    },
+    {
+      "context": "NPC 342",
+      "en": "Transmutia Device",
+      "tr": "Transmutia Device"
+    },
+    {
+      "context": "NPC 342",
+      "en": "Other Hideouts",
+      "tr": "Diğer Sığınaklar"
+    },
+    {
+      "context": "NPC 342",
+      "en": "Education",
+      "tr": "Eğitim"
+    },
+    {
+      "context": "NPC 342",
+      "en": "Helena's Dream",
+      "tr": "Helena'nın Rüyası"
+    },
+    {
+      "context": "NPC 339",
+      "en": "Underground Lab",
+      "tr": "Yeraltı Laboratuvarı"
+    },
+    {
+      "context": "NPC 343",
+      "en": "Syndicate Supplies",
+      "tr": "Syndicate Malzemeleri"
+    },
+    {
+      "context": "NPC 363",
+      "en": "Jun's Secret",
+      "tr": "Jun'un Sırrı"
+    },
+    {
+      "context": "NPC 368",
+      "en": "Oriath's Curse",
+      "tr": "Oriath'ın Laneti"
+    },
+    {
+      "context": "NPC 368",
+      "en": "Sirus",
+      "tr": "Sirus"
+    },
+    {
+      "context": "NPC 368",
+      "en": "The Citizen Vanguard",
+      "tr": "Citizen Vanguard"
+    },
+    {
+      "context": "NPC 368",
+      "en": "The Map Device",
+      "tr": "Map Device"
+    },
+    {
+      "context": "NPC 368",
+      "en": "Zana Caeserius",
+      "tr": "Zana Caeserius"
+    },
+    {
+      "context": "NPC 368",
+      "en": "The First War",
+      "tr": "İlk Savaş"
+    },
+    {
+      "context": "NPC 368",
+      "en": "The Conquerors",
+      "tr": "Conqueror'lar"
+    },
+    {
+      "context": "NPC 368",
+      "en": "These People",
+      "tr": "Bu İnsanlar"
+    },
+    {
+      "context": "NPC 368",
+      "en": "New Role",
+      "tr": "Yeni Rol"
+    },
+    {
+      "context": "NPC 368",
+      "en": "Commander Kirac",
+      "tr": "Komutan Kirac"
+    },
+    {
+      "context": "NPC 375",
+      "en": "Cavas' Past",
+      "tr": "Cavas'ın Geçmişi"
+    },
+    {
+      "context": "NPC 375",
+      "en": "Memory Bridges",
+      "tr": "Anı Köprüleri"
+    },
+    {
+      "context": "NPC 375",
+      "en": "The Synthesiser",
+      "tr": "Synthesiser"
+    },
+    {
+      "context": "NPC 375",
+      "en": "league",
+      "tr": "lig"
+    },
+    {
+      "context": "NPC 378",
+      "en": "Linked Memories",
+      "tr": "Bağlı Anılar"
+    },
+    {
+      "context": "NPC 327",
+      "en": "Vaal Ruins Reward",
+      "tr": "Vaal Ruins Ödülü"
+    },
+    {
+      "context": "NPC 327",
+      "en": "Envoy Reward",
+      "tr": "Envoy Ödülü"
+    },
+    {
+      "context": "NPC 327",
+      "en": "Searing Exarch Reward",
+      "tr": "Searing Exarch Ödülü"
+    },
+    {
+      "context": "NPC 327",
+      "en": "Atlas Miniboss Reward",
+      "tr": "Atlas Miniboss Ödülü"
+    },
+    {
+      "context": "NPC 395",
+      "en": "Replacement",
+      "tr": "Yedek"
+    },
+    {
+      "context": "NPC 395",
+      "en": "Devices",
+      "tr": "Cihazlar"
+    },
+    {
+      "context": "NPC 395",
+      "en": "Fungi",
+      "tr": "Mantarlar"
+    },
+    {
+      "context": "NPC 395",
+      "en": "The Templar",
+      "tr": "Tapınakçı"
+    },
+    {
+      "context": "NPC 395",
+      "en": "Blighted Maps",
+      "tr": "Blighted Haritalar"
+    },
+    {
+      "context": "NPC 395",
+      "en": "The Blightheart",
+      "tr": "Blightheart"
+    },
+    {
+      "context": "NPC 395",
+      "en": "Anointing Oils",
+      "tr": "Anointing Oils"
+    },
+    {
+      "context": "NPC 395",
+      "en": "Anoint Items",
+      "tr": "Eşyalara Anoint Yap"
+    },
+    {
+      "context": "NPC 399",
+      "en": "Greater Samples",
+      "tr": "Greater Samples"
+    },
+    {
+      "context": "NPC 399",
+      "en": "Tane's Laboratory",
+      "tr": "Tane'in Laboratuvarı"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Take Voidstones",
+      "tr": "Voidstone'ları Al"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Enter the Atlas",
+      "tr": "Atlas'a Gir"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Explore the Atlas",
+      "tr": "Atlas'ı Keşfet"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Envoy",
+      "tr": "The Envoy"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Maven",
+      "tr": "The Maven"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Enemy Entities",
+      "tr": "Düşman Varlıklar"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Flesh Compass",
+      "tr": "Flesh Compass"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Luminous Astrolabe",
+      "tr": "Luminous Astrolabe"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Writhing Invitation",
+      "tr": "Writhing Invitation"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Polaric Invitation",
+      "tr": "Polaric Invitation"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Infinite Hunger Defeated",
+      "tr": "The Infinite Hunger Yenildi"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Black Star Defeated",
+      "tr": "The Black Star Yenildi"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Screaming Invitation",
+      "tr": "Screaming Invitation"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Incandescent Invitation",
+      "tr": "Incandescent Invitation"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Eater of Worlds Defeated",
+      "tr": "The Eater of Worlds Yenildi"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Searing Exarch Defeated",
+      "tr": "The Searing Exarch Yenildi"
+    },
+    {
+      "context": "NPC 410",
+      "en": "A Moment's Respite",
+      "tr": "Bir Anlık Mola"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Coming Darkness",
+      "tr": "Yaklaşan Karanlık"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Brother",
+      "tr": "Kardeş"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Elderslayers",
+      "tr": "Elderslayer'lar"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Petals in the Atlas",
+      "tr": "Atlas'ta Taç Yapraklar"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Eagon",
+      "tr": "Eagon"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Zana's Fate",
+      "tr": "Zana'nın Kaderi"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Zana's Plan",
+      "tr": "Zana'nın Planı"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Originator",
+      "tr": "The Originator"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Destruction of the Atlas",
+      "tr": "Atlas'ın Yıkımı"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Take Map",
+      "tr": "Haritayı Al"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Elder Reward",
+      "tr": "Elder Ödülü"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Maven Reward",
+      "tr": "Maven Ödülü"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Eater of Worlds Reward",
+      "tr": "Eater of Worlds Ödülü"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Cassia",
+      "tr": "Cassia"
+    },
+    {
+      "context": "NPC 410",
+      "en": "The Maven's Defeat",
+      "tr": "The Maven'ın Yenilgisi"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Infinite Hunger Reward",
+      "tr": "Infinite Hunger Ödülü"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Black Star Reward",
+      "tr": "Black Star Ödülü"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Tane",
+      "tr": "Tane"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Invitation: The Atlas",
+      "tr": "Davet: The Atlas"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Invitation: The Formed",
+      "tr": "Davet: The Formed"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Invitation: The Twisted",
+      "tr": "Davet: The Twisted"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Invitation: The Forgotten",
+      "tr": "Davet: The Forgotten"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Invitation: The Remembered",
+      "tr": "Davet: The Remembered"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Invitation: The Feared",
+      "tr": "Davet: The Feared"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Invitation: The Elderslayers",
+      "tr": "Davet: The Elderslayers"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Atlas Respecialisation",
+      "tr": "Atlas Yeniden Uzmanlaşma"
+    },
+    {
+      "context": "NPC 410",
+      "en": "Anomalies",
+      "tr": "Anomaliler"
+    },
+    {
+      "context": "NPC 402",
+      "en": "The Grove",
+      "tr": "The Grove"
+    },
+    {
+      "context": "NPC 402",
+      "en": "Lifeforce",
+      "tr": "Lifeforce"
+    },
+    {
+      "context": "NPC 402",
+      "en": "The Slaying of Malachai",
+      "tr": "Malachai'nin Öldürülmesi"
+    },
+    {
+      "context": "NPC 402",
+      "en": "The Slaying of the Gods",
+      "tr": "Tanrıların Öldürülmesi"
+    },
+    {
+      "context": "NPC 402",
+      "en": "Sin's Path",
+      "tr": "Sin'in Yolu"
+    },
+    {
+      "context": "NPC 402",
+      "en": "Penance for Innocence",
+      "tr": "Innocence İçin Kefaret"
+    },
+    {
+      "context": "NPC 402",
+      "en": "Monsters",
+      "tr": "Canavarlar"
+    },
+    {
+      "context": "NPC 402",
+      "en": "Exile from the Azmeri",
+      "tr": "Azmeri'den Sürgün"
+    },
+    {
+      "context": "NPC 455",
+      "en": "Markers",
+      "tr": "İşaretler"
+    },
+    {
+      "context": "NPC 455",
+      "en": "Contracts",
+      "tr": "Contract'lar"
+    },
+    {
+      "context": "NPC 455",
+      "en": "Blueprints",
+      "tr": "Blueprint'ler"
+    },
+    {
+      "context": "NPC 455",
+      "en": "The Vox Twins",
+      "tr": "Vox İkizleri"
+    },
+    {
+      "context": "NPC 455",
+      "en": "Your First Job",
+      "tr": "İlk İşin"
+    },
+    {
+      "context": "NPC 455",
+      "en": "Take Contract",
+      "tr": "Contract Al"
+    },
+    {
+      "context": "NPC 455",
+      "en": "Hyrri's Gift",
+      "tr": "Hyrri'nin Hediyesi"
+    },
+    {
+      "context": "NPC 455",
+      "en": "The Negotiation",
+      "tr": "Müzakere"
+    },
+    {
+      "context": "NPC 455",
+      "en": "The Rescue",
+      "tr": "Kurtarma"
+    },
+    {
+      "context": "NPC 455",
+      "en": "The Twins",
+      "tr": "İkizler"
+    },
+    {
+      "context": "NPC 455",
+      "en": "The Twins Reward",
+      "tr": "İkizler Ödülü"
+    },
+    {
+      "context": "NPC 455",
+      "en": "Hyrri's Gift Reward",
+      "tr": "Hyrri'nin Hediyesi Ödülü"
+    },
+    {
+      "context": "NPC 455",
+      "en": "The Negotiation Reward",
+      "tr": "Müzakere Ödülü"
+    },
+    {
+      "context": "NPC 455",
+      "en": "The Rescue Reward",
+      "tr": "Kurtarma Ödülü"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Prepare Heist",
+      "tr": "Heist Hazırla"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Nenet",
+      "tr": "Nenet"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Prepare Grand Heist",
+      "tr": "Büyük Heist Hazırla"
+    },
+    {
+      "context": "NPC 457",
+      "en": "A Matter of Honour",
+      "tr": "Onur Meselesi"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Flying False Colours",
+      "tr": "Sahte Bayrak Altında"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Bad Blood",
+      "tr": "Kötü Kan"
+    },
+    {
+      "context": "NPC 457",
+      "en": "A Matter of Honour Reward",
+      "tr": "Onur Meselesi Ödülü"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Flying False Colours Reward",
+      "tr": "Sahte Bayrak Altında Ödülü"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Bad Blood Reward",
+      "tr": "Kötü Kan Ödülü"
+    },
+    {
+      "context": "NPC 457",
+      "en": "Buy Contracts",
+      "tr": "Contract Satın Al"
+    },
+    {
+      "context": "NPC 458",
+      "en": "Slaves",
+      "tr": "Köleler"
+    },
+    {
+      "context": "NPC 458",
+      "en": "Vigilantes",
+      "tr": "Kanunsuz Adalet Dağıtıcıları"
+    },
+    {
+      "context": "NPC 458",
+      "en": "Reveal Blueprint Details",
+      "tr": "Blueprint Ayrıntılarını Göster"
+    },
+    {
+      "context": "NPC 458",
+      "en": "Slaver's Revenge",
+      "tr": "Köle Taciri'nin İntikamı"
+    },
+    {
+      "context": "NPC 458",
+      "en": "Follow the Paper Trail",
+      "tr": "Kâğıt İzini Sür"
+    },
+    {
+      "context": "NPC 458",
+      "en": "The Slaver King",
+      "tr": "Köle Taciri Kral"
+    },
+    {
+      "context": "NPC 458",
+      "en": "Slaver's Revenge Reward",
+      "tr": "Köle Taciri'nin İntikamı Ödülü"
+    },
+    {
+      "context": "NPC 458",
+      "en": "Follow the Paper Trail Reward",
+      "tr": "Kâğıt İzini Sür Ödülü"
+    },
+    {
+      "context": "NPC 458",
+      "en": "The Slaver King Reward",
+      "tr": "Köle Taciri Kral Ödülü"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Show Inventory",
+      "tr": "Envanteri Göster"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Stolen Lockpicks",
+      "tr": "Çalınan Maymuncuklar"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Karst's Revenge",
+      "tr": "Karst'ın İntikamı"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Take Vial of Poison",
+      "tr": "Zehir Şişesini Al"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Credit Where Credit's Due",
+      "tr": "Hakkı Teslim Et"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Take Poisoned Lockpick",
+      "tr": "Zehirli Maymuncuğu Al"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Trial Run",
+      "tr": "Deneme Turu"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Stolen Lockpicks Reward",
+      "tr": "Çalınan Maymuncuklar Ödülü"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Karst's Revenge Reward",
+      "tr": "Karst'ın İntikamı Ödülü"
+    },
+    {
+      "context": "NPC 459",
+      "en": "Credit Where Credit's Due Reward",
+      "tr": "Hakkı Teslim Et Ödülü"
+    },
+    {
+      "context": "NPC 460",
+      "en": "The Truth",
+      "tr": "Gerçek"
+    },
+    {
+      "context": "NPC 460",
+      "en": "Godslayer",
+      "tr": "Godslayer"
+    },
+    {
+      "context": "NPC 460",
+      "en": "The Outer Realms",
+      "tr": "Dış Diyarlar"
+    },
+    {
+      "context": "NPC 460",
+      "en": "Rational Tools",
+      "tr": "Akılcı Aletler"
+    },
+    {
+      "context": "NPC 460",
+      "en": "A Mundane Sample",
+      "tr": "Sıradan Bir Numune"
+    },
+    {
+      "context": "NPC 460",
+      "en": "Rational Tools Reward",
+      "tr": "Akılcı Aletler Ödülü"
+    },
+    {
+      "context": "NPC 460",
+      "en": "A Mundane Sample Reward",
+      "tr": "Sıradan Bir Numune Ödülü"
+    },
+    {
+      "context": "NPC 461",
+      "en": "Enoch's Whereabouts",
+      "tr": "Enoch'un Nerede Olduğu"
+    },
+    {
+      "context": "NPC 461",
+      "en": "Enoch's Remains",
+      "tr": "Enoch'un Kalıntıları"
+    },
+    {
+      "context": "NPC 461",
+      "en": "Enoch's Whereabouts Reward",
+      "tr": "Enoch'un Nerede Olduğu Ödülü"
+    },
+    {
+      "context": "NPC 461",
+      "en": "Enoch's Remains Reward",
+      "tr": "Enoch'un Kalıntıları Ödülü"
+    },
+    {
+      "context": "NPC 462",
+      "en": "Finding Opal",
+      "tr": "Opal'i Bulmak"
+    },
+    {
+      "context": "NPC 462",
+      "en": "Opal's Jewels",
+      "tr": "Opal'in Mücevherleri"
+    },
+    {
+      "context": "NPC 462",
+      "en": "Take Tibbs' Wealth",
+      "tr": "Tibbs'in Servetini Al"
+    },
+    {
+      "context": "NPC 462",
+      "en": "Finding Opal Reward",
+      "tr": "Opal'i Bulmak Ödülü"
+    },
+    {
+      "context": "NPC 462",
+      "en": "Opal's Jewels Reward",
+      "tr": "Opal'in Mücevherleri Ödülü"
+    },
+    {
+      "context": "NPC 463",
+      "en": "The Plains of Vastiri",
+      "tr": "Vastiri Ovaları"
+    },
+    {
+      "context": "NPC 463",
+      "en": "Isla",
+      "tr": "Isla"
+    },
+    {
+      "context": "NPC 463",
+      "en": "Strange Voice",
+      "tr": "Tuhaf Ses"
+    },
+    {
+      "context": "NPC 463",
+      "en": "The Book of Jamanra",
+      "tr": "Jamanra'nın Kitabı"
+    },
+    {
+      "context": "NPC 463",
+      "en": "Jamanra's Rest",
+      "tr": "Jamanra'nın Dinlenme Yeri"
+    },
+    {
+      "context": "NPC 463",
+      "en": "The Book of Jamanra Reward",
+      "tr": "Jamanra'nın Kitabı Ödülü"
+    },
+    {
+      "context": "NPC 463",
+      "en": "Jamanra's Rest Reward",
+      "tr": "Jamanra'nın Dinlenme Yeri Ödülü"
+    },
+    {
+      "context": "NPC 464",
+      "en": "Grocery List",
+      "tr": "Market Listesi"
+    },
+    {
+      "context": "NPC 464",
+      "en": "The Vinderi Bomb",
+      "tr": "Vinderi Bombası"
+    },
+    {
+      "context": "NPC 464",
+      "en": "Fireworks",
+      "tr": "Havai Fişekler"
+    },
+    {
+      "context": "NPC 464",
+      "en": "Grocery List Reward",
+      "tr": "Market Listesi Ödülü"
+    },
+    {
+      "context": "NPC 464",
+      "en": "The Vinderi Bomb Reward",
+      "tr": "Vinderi Bombası Ödülü"
+    },
+    {
+      "context": "NPC 465",
+      "en": "The Wedding Dress",
+      "tr": "Gelinlik"
+    },
+    {
+      "context": "NPC 465",
+      "en": "Disengagement",
+      "tr": "Ayrılık"
+    },
+    {
+      "context": "NPC 465",
+      "en": "Take Engagement Ring",
+      "tr": "Nişan Yüzüğünü Al"
+    },
+    {
+      "context": "NPC 465",
+      "en": "The Wedding Dress Reward",
+      "tr": "Gelinlik Ödülü"
+    },
+    {
+      "context": "NPC 465",
+      "en": "Disengagement Reward",
+      "tr": "Ayrılık Ödülü"
+    },
+    {
+      "context": "NPC 466",
+      "en": "The Nameless Play",
+      "tr": "İsimsiz Oyun"
+    },
+    {
+      "context": "NPC 466",
+      "en": "The Finest Costumes",
+      "tr": "En Güzel Kostümler"
+    },
+    {
+      "context": "NPC 466",
+      "en": "The Nameless Play Reward",
+      "tr": "İsimsiz Oyun Ödülü"
+    },
+    {
+      "context": "NPC 466",
+      "en": "The Finest Costumes Reward",
+      "tr": "En Güzel Kostümler Ödülü"
+    },
+    {
+      "context": "NPC 467",
+      "en": "Isla's Prototypes",
+      "tr": "Isla'nın Prototipleri"
+    },
+    {
+      "context": "NPC 467",
+      "en": "Isla's Designs",
+      "tr": "Isla'nın Tasarımları"
+    },
+    {
+      "context": "NPC 467",
+      "en": "Breaking the Unbreakable",
+      "tr": "Kırılmazı Kırmak"
+    },
+    {
+      "context": "NPC 467",
+      "en": "Isla's Prototypes Reward",
+      "tr": "Isla'nın Prototipleri Ödülü"
+    },
+    {
+      "context": "NPC 467",
+      "en": "Isla's Designs Reward",
+      "tr": "Isla'nın Tasarımları Ödülü"
+    },
+    {
+      "context": "NPC 467",
+      "en": "Breaking the Unbreakable Reward",
+      "tr": "Kırılmazı Kırmak Ödülü"
+    },
+    {
+      "context": "NPC 474",
+      "en": "Rogue Marker",
+      "tr": "Rogue Marker"
+    },
+    {
+      "context": "NPC 484",
+      "en": "A Warning",
+      "tr": "Bir Uyarı"
+    },
+    {
+      "context": "NPC 484",
+      "en": "A Challenge",
+      "tr": "Bir Meydan Okuma"
+    },
+    {
+      "context": "NPC 484",
+      "en": "An Invitation",
+      "tr": "Bir Davet"
+    },
+    {
+      "context": "NPC 484",
+      "en": "Those It Serves",
+      "tr": "Hizmet Ettikleri"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Fire",
+      "tr": "Ateş"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Folly",
+      "tr": "Budalalık"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Silence",
+      "tr": "Sessizlik"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Her Progenitor",
+      "tr": "Atası"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Shape",
+      "tr": "Şekil"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Her Question",
+      "tr": "Sorusu"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Her Wonder",
+      "tr": "Merakı"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Survival",
+      "tr": "Hayatta Kalma"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Delusion",
+      "tr": "Hayal"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Perpetuation",
+      "tr": "Süreklilik"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Beyond",
+      "tr": "Ötesi"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Fool",
+      "tr": "Aptal"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Circle",
+      "tr": "Çember"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Waking Slumber",
+      "tr": "Uyanık Uyku"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Stagnation",
+      "tr": "Durgunluk"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Terminus",
+      "tr": "Son Durak"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Bound",
+      "tr": "Bağlı"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Vanquished",
+      "tr": "Yenilenler"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Mortal Edifice Undone",
+      "tr": "Çözülen Ölümlü Yapı"
+    },
+    {
+      "context": "NPC 485",
+      "en": "To Wander Alone",
+      "tr": "Yalnız Dolaşmak"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Unending",
+      "tr": "Bitmeyen"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Long Ago Sorrow",
+      "tr": "Çok Eski Keder"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Rift",
+      "tr": "Yarık"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Bastion",
+      "tr": "Bastion"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Punishment",
+      "tr": "Ceza"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Agony",
+      "tr": "Azap"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Her Restlessness",
+      "tr": "Huzursuzluğu"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Her Escape",
+      "tr": "Kaçışı"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Lightkeeper",
+      "tr": "Lightkeeper"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Lightkeeper's Wrath",
+      "tr": "Lightkeeper'ın Gazabı"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Dreamer",
+      "tr": "Rüya Gören"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Tangle",
+      "tr": "The Tangle"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Movement",
+      "tr": "Hareket"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Countless Gazes",
+      "tr": "Sayısız Bakış"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Collapse of Order",
+      "tr": "Düzenin Çöküşü"
+    },
+    {
+      "context": "NPC 485",
+      "en": "Renewed",
+      "tr": "Yenilenmiş"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The Bastion's Hunger",
+      "tr": "Bastion'ın Açlığı"
+    },
+    {
+      "context": "NPC 485",
+      "en": "The One to Fear",
+      "tr": "Korkulması Gereken"
+    },
+    {
+      "context": "NPC 486",
+      "en": "Admonishment",
+      "tr": "Uyarı"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Take a Chance",
+      "tr": "Şansını Dene"
+    },
+    {
+      "context": "NPC 512",
+      "en": "The Successful Job",
+      "tr": "Başarılı İş"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Open Expedition Locker",
+      "tr": "Expedition Dolabını Aç"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Risky Remnants",
+      "tr": "Riskli Kalıntılar"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Tujen",
+      "tr": "Tujen"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Rog",
+      "tr": "Rog"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Dannig",
+      "tr": "Dannig"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Luck",
+      "tr": "Şans"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Failed Rebellion",
+      "tr": "Başarısız İsyan"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Druids of the Broken Circle",
+      "tr": "Broken Circle Druidleri"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Medved",
+      "tr": "Medved"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Medved's Defeat",
+      "tr": "Medved'in Yenilgisi"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Johan",
+      "tr": "Johan"
+    },
+    {
+      "context": "NPC 512",
+      "en": "Middengard",
+      "tr": "Middengard"
+    },
+    {
+      "context": "NPC 512",
+      "en": "'Another' Rebellion",
+      "tr": "'Başka' Bir İsyan"
+    },
+    {
+      "context": "NPC 513",
+      "en": "Haggle for Items",
+      "tr": "Eşyalar İçin Pazarlık Et"
+    },
+    {
+      "context": "NPC 513",
+      "en": "Gwennen",
+      "tr": "Gwennen"
+    },
+    {
+      "context": "NPC 513",
+      "en": "The Kalguur",
+      "tr": "Kalguur"
+    },
+    {
+      "context": "NPC 513",
+      "en": "The Black Scythe Mercenaries",
+      "tr": "Black Scythe Paralı Askerleri"
+    },
+    {
+      "context": "NPC 513",
+      "en": "Vorana",
+      "tr": "Vorana"
+    },
+    {
+      "context": "NPC 513",
+      "en": "Uhtred's Defeat",
+      "tr": "Uhtred'in Yenilgisi"
+    },
+    {
+      "context": "NPC 514",
+      "en": "Deal for Items",
+      "tr": "Eşyalar İçin Anlaş"
+    },
+    {
+      "context": "NPC 514",
+      "en": "Disenchanting",
+      "tr": "Disenchant"
+    },
+    {
+      "context": "NPC 514",
+      "en": "The Order of the Chalice",
+      "tr": "Order of the Chalice"
+    },
+    {
+      "context": "NPC 514",
+      "en": "Uhtred",
+      "tr": "Uhtred"
+    },
+    {
+      "context": "NPC 514",
+      "en": "Olroth's Defeat",
+      "tr": "Olroth'un Yenilgisi"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Show Expedition Map",
+      "tr": "Expedition Haritasını Göster"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Exchange Items",
+      "tr": "Eşya Takas Et"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Knights of the Sun",
+      "tr": "Güneşin Şövalyeleri"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Runes",
+      "tr": "Runeler"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Triskelion Flame",
+      "tr": "Triskelion Flame"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Gems",
+      "tr": "Gem'ler"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Omen I",
+      "tr": "Omen I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Journey I",
+      "tr": "Yolculuk I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Journey II",
+      "tr": "Yolculuk II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Arrival I",
+      "tr": "Varış I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Arrival II",
+      "tr": "Varış II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Arrival III",
+      "tr": "Varış III"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Arrival IV",
+      "tr": "Varış IV"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Arrival V",
+      "tr": "Varış V"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Colonisation I",
+      "tr": "Kolonileşme I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Colonisation II",
+      "tr": "Kolonileşme II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Colonisation III",
+      "tr": "Kolonileşme III"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Colonisation IV",
+      "tr": "Kolonileşme IV"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Darkness Descends I",
+      "tr": "Karanlık Çöküyor I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Darkness Descends II",
+      "tr": "Karanlık Çöküyor II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Darkness Descends III",
+      "tr": "Karanlık Çöküyor III"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Darkness Descends IV",
+      "tr": "Karanlık Çöküyor IV"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Darkness Descends V",
+      "tr": "Karanlık Çöküyor V"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Olroth's Journal I",
+      "tr": "Olroth'un Günlüğü I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Olroth's Journal II",
+      "tr": "Olroth'un Günlüğü II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Olroth's Journal III",
+      "tr": "Olroth'un Günlüğü III"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Olroth's Journal IV",
+      "tr": "Olroth'un Günlüğü IV"
+    },
+    {
+      "context": "NPC 511",
+      "en": "Olroth's Journal V",
+      "tr": "Olroth'un Günlüğü V"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Broken Circle I",
+      "tr": "Broken Circle I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Broken Circle II",
+      "tr": "Broken Circle II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Broken Circle III",
+      "tr": "Broken Circle III"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Broken Circle IV",
+      "tr": "Broken Circle IV"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Priesthood I",
+      "tr": "Rahiplik I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Priesthood II",
+      "tr": "Rahiplik II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Priesthood III",
+      "tr": "Rahiplik III"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Priesthood IV",
+      "tr": "Rahiplik IV"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Last to Fall I",
+      "tr": "Düşen Son Kişi I"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Last to Fall II",
+      "tr": "Düşen Son Kişi II"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Last to Fall III",
+      "tr": "Düşen Son Kişi III"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Last to Fall IV",
+      "tr": "Düşen Son Kişi IV"
+    },
+    {
+      "context": "NPC 511",
+      "en": "The Last to Fall V",
+      "tr": "Düşen Son Kişi V"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Take Blood Crucible",
+      "tr": "Blood Crucible'ı Al"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Dream Furnace",
+      "tr": "Dream Furnace"
+    },
+    {
+      "context": "NPC 531",
+      "en": "The Nightmare",
+      "tr": "Kâbus"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Demonic Scourge",
+      "tr": "Demonic Scourge"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Flesh Scourge",
+      "tr": "Flesh Scourge"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Pale Scourge",
+      "tr": "Pale Scourge"
+    },
+    {
+      "context": "NPC 531",
+      "en": "The Blood Crucible",
+      "tr": "Blood Crucible"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Other Wraeclasts",
+      "tr": "Diğer Wraeclast'lar"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Reset Blood Crucible Skills",
+      "tr": "Blood Crucible Yeteneklerini Sıfırla"
+    },
+    {
+      "context": "NPC 531",
+      "en": "Viscera Cauldron",
+      "tr": "Viscera Cauldron"
+    },
+    {
+      "context": "NPC 487",
+      "en": "Their Arrival",
+      "tr": "Varışları"
+    },
+    {
+      "context": "NPC 487",
+      "en": "The Struggle",
+      "tr": "Mücadele"
+    },
+    {
+      "context": "NPC 487",
+      "en": "Order",
+      "tr": "Düzen"
+    },
+    {
+      "context": "NPC 488",
+      "en": "The Cleansing Fire",
+      "tr": "The Cleansing Fire"
+    },
+    {
+      "context": "NPC 489",
+      "en": "The Infinite Hunger",
+      "tr": "The Infinite Hunger"
+    },
+    {
+      "context": "NPC 490",
+      "en": "The Eater of Worlds",
+      "tr": "The Eater of Worlds"
+    },
+    {
+      "context": "NPC 490",
+      "en": "Not the End",
+      "tr": "Son Değil"
+    },
+    {
+      "context": "NPC 491",
+      "en": "The Black Star",
+      "tr": "The Black Star"
+    },
+    {
+      "context": "NPC 492",
+      "en": "The Searing Exarch",
+      "tr": "The Searing Exarch"
+    },
+    {
+      "context": "NPC 552",
+      "en": "Ancient Etchings I",
+      "tr": "Ancient Etchings I"
+    },
+    {
+      "context": "NPC 553",
+      "en": "Ancient Etchings II",
+      "tr": "Ancient Etchings II"
+    },
+    {
+      "context": "NPC 554",
+      "en": "Ancient Etchings III",
+      "tr": "Ancient Etchings III"
+    },
+    {
+      "context": "NPC 555",
+      "en": "Ancient Etchings IV",
+      "tr": "Ancient Etchings IV"
+    },
+    {
+      "context": "NPC 556",
+      "en": "Ancient Etchings V",
+      "tr": "Ancient Etchings V"
+    },
+    {
+      "context": "NPC 557",
+      "en": "Ancient Etchings VI",
+      "tr": "Ancient Etchings VI"
+    },
+    {
+      "context": "NPC 558",
+      "en": "Ancient Etchings VII",
+      "tr": "Ancient Etchings VII"
+    },
+    {
+      "context": "NPC 560",
+      "en": "Cadiro",
+      "tr": "Cadiro"
+    },
+    {
+      "context": "NPC 584",
+      "en": "The Redblade Caldera",
+      "tr": "Redblade Caldera"
+    },
+    {
+      "context": "NPC 585",
+      "en": "An Unlikely Alliance",
+      "tr": "Beklenmedik İttifak"
+    },
+    {
+      "context": "NPC 587",
+      "en": "View Favours",
+      "tr": "Lütufları Görüntüle"
+    },
+    {
+      "context": "NPC 587",
+      "en": "Well of Passing",
+      "tr": "Well of Passing"
+    },
+    {
+      "context": "NPC 587",
+      "en": "The Halls of the Dead",
+      "tr": "Halls of the Dead"
+    },
+    {
+      "context": "NPC 587",
+      "en": "The Awakening of the Gods",
+      "tr": "Tanrıların Uyanışı"
+    },
+    {
+      "context": "NPC 587",
+      "en": "Tukohama's Defeat",
+      "tr": "Tukohama'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 587",
+      "en": "The Future-Past",
+      "tr": "Gelecek-Geçmiş"
+    },
+    {
+      "context": "NPC 587",
+      "en": "The Slumber of the Gods",
+      "tr": "Tanrıların Uykusu"
+    },
+    {
+      "context": "NPC 587",
+      "en": "Hatungo",
+      "tr": "Hatungo"
+    },
+    {
+      "context": "NPC 587",
+      "en": "Hyrri's Soul",
+      "tr": "Hyrri'nin Ruhu"
+    },
+    {
+      "context": "NPC 587",
+      "en": "Silver Coins",
+      "tr": "Gümüş Sikkeler"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Ikiaho's Defeat",
+      "tr": "Ikiaho'nun Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Ikiaho's Victory",
+      "tr": "Ikiaho'nun Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Kiloava's Defeat",
+      "tr": "Kiloava'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Kiloava's Victory",
+      "tr": "Kiloava'nın Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Maata's Defeat",
+      "tr": "Maata'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Maata's Victory",
+      "tr": "Maata'nın Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Rakiata's Defeat",
+      "tr": "Rakiata'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Rakiata's Victory",
+      "tr": "Rakiata'nın Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Ahuana's Defeat",
+      "tr": "Ahuana'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Ahuana's Victory",
+      "tr": "Ahuana'nın Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Kaom's Defeat",
+      "tr": "Kaom'un Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Kaom's Victory",
+      "tr": "Kaom'un Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Utula's Defeat",
+      "tr": "Utula'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Utula's Victory",
+      "tr": "Utula'nın Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Kahuturoa's Defeat",
+      "tr": "Kahuturoa'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Kahuturoa's Victory",
+      "tr": "Kahuturoa'nın Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Match Victory",
+      "tr": "Maç Zaferi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Match Loss",
+      "tr": "Maç Yenilgisi"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Rongokurai",
+      "tr": "Rongokurai"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Ramako",
+      "tr": "Ramako"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Ikiaho",
+      "tr": "Ikiaho"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Ngamakanui",
+      "tr": "Ngamakanui"
+    },
+    {
+      "context": "NPC 598",
+      "en": "The Fall of the Vaal",
+      "tr": "Vaal'ın Çöküşü"
+    },
+    {
+      "context": "NPC 598",
+      "en": "The Cataclysm",
+      "tr": "Büyük Felaket"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Oriath's Destruction",
+      "tr": "Oriath'ın Yıkımı"
+    },
+    {
+      "context": "NPC 598",
+      "en": "The Vastiri Desert",
+      "tr": "Vastiri Çölü"
+    },
+    {
+      "context": "NPC 598",
+      "en": "The Plague of Ezomyr",
+      "tr": "Ezomyr Vebası"
+    },
+    {
+      "context": "NPC 598",
+      "en": "The Caaltu",
+      "tr": "Caaltu"
+    },
+    {
+      "context": "NPC 598",
+      "en": "Death",
+      "tr": "Ölüm"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Tawhanuku's Defeat",
+      "tr": "Tawhanuku'nun Yenilgisi"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Tawhanuku's Victory",
+      "tr": "Tawhanuku'nun Zaferi"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Akoya's Defeat",
+      "tr": "Akoya'nın Yenilgisi"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Akoya's Victory",
+      "tr": "Akoya'nın Zaferi"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Ngakuramakoi",
+      "tr": "Ngakuramakoi"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Ngamahu",
+      "tr": "Ngamahu"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Tawhanuku",
+      "tr": "Tawhanuku"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Ahuana",
+      "tr": "Ahuana"
+    },
+    {
+      "context": "NPC 597",
+      "en": "Kiloava",
+      "tr": "Kiloava"
+    },
+    {
+      "context": "NPC 597",
+      "en": "The Return of the Gods",
+      "tr": "Tanrıların Dönüşü"
+    },
+    {
+      "context": "NPC 596",
+      "en": "Kahutora's Victory",
+      "tr": "Kahutora'nın Zaferi"
+    },
+    {
+      "context": "NPC 596",
+      "en": "Match Win",
+      "tr": "Maç Zaferi"
+    },
+    {
+      "context": "NPC 596",
+      "en": "Tavukai",
+      "tr": "Tavukai"
+    },
+    {
+      "context": "NPC 596",
+      "en": "Hyrri",
+      "tr": "Hyrri"
+    },
+    {
+      "context": "NPC 596",
+      "en": "Being Queen",
+      "tr": "Kraliçe Olmak"
+    },
+    {
+      "context": "NPC 596",
+      "en": "Lani Hua",
+      "tr": "Lani Hua"
+    },
+    {
+      "context": "NPC 595",
+      "en": "You",
+      "tr": "Sen"
+    },
+    {
+      "context": "NPC 595",
+      "en": "Rakiata",
+      "tr": "Rakiata"
+    },
+    {
+      "context": "NPC 595",
+      "en": "The Karui Way",
+      "tr": "Karui Yolu"
+    },
+    {
+      "context": "NPC 594",
+      "en": "Tawhoa",
+      "tr": "Tawhoa"
+    },
+    {
+      "context": "NPC 594",
+      "en": "Maata's Role",
+      "tr": "Maata'nın Rolü"
+    },
+    {
+      "context": "NPC 594",
+      "en": "The Vaal",
+      "tr": "Vaal"
+    },
+    {
+      "context": "NPC 594",
+      "en": "Inner Peace",
+      "tr": "İç Huzur"
+    },
+    {
+      "context": "NPC 594",
+      "en": "Lessons",
+      "tr": "Dersler"
+    },
+    {
+      "context": "NPC 594",
+      "en": "Interconnectedness",
+      "tr": "Birbirine Bağlılık"
+    },
+    {
+      "context": "NPC 594",
+      "en": "Kahuturoa",
+      "tr": "Kahuturoa"
+    },
+    {
+      "context": "NPC 593",
+      "en": "Akoya",
+      "tr": "Akoya"
+    },
+    {
+      "context": "NPC 593",
+      "en": "Maata",
+      "tr": "Maata"
+    },
+    {
+      "context": "NPC 592",
+      "en": "Valako",
+      "tr": "Valako"
+    },
+    {
+      "context": "NPC 592",
+      "en": "Souls",
+      "tr": "Ruhlar"
+    },
+    {
+      "context": "NPC 592",
+      "en": "Herald of War",
+      "tr": "Herald of War"
+    },
+    {
+      "context": "NPC 592",
+      "en": "Tribes",
+      "tr": "Kabileler"
+    },
+    {
+      "context": "NPC 592",
+      "en": "Bloodline",
+      "tr": "Soy"
+    },
+    {
+      "context": "NPC 591",
+      "en": "Arohongui",
+      "tr": "Arohongui"
+    },
+    {
+      "context": "NPC 591",
+      "en": "The Deceiver",
+      "tr": "Aldatıcı"
+    },
+    {
+      "context": "NPC 591",
+      "en": "Traditions",
+      "tr": "Gelenekler"
+    },
+    {
+      "context": "NPC 591",
+      "en": "Knowledge",
+      "tr": "Bilgi"
+    },
+    {
+      "context": "NPC 590",
+      "en": "First Battle",
+      "tr": "İlk Savaş"
+    },
+    {
+      "context": "NPC 590",
+      "en": "The Way",
+      "tr": "Yol"
+    },
+    {
+      "context": "NPC 590",
+      "en": "Tasalio",
+      "tr": "Tasalio"
+    },
+    {
+      "context": "NPC 590",
+      "en": "Sneak Out",
+      "tr": "Gizlice Çık"
+    },
+    {
+      "context": "NPC 590",
+      "en": "The Flow",
+      "tr": "Akış"
+    },
+    {
+      "context": "NPC 589",
+      "en": "Invasion of Wraeclast",
+      "tr": "Wraeclast'ın İstilası"
+    },
+    {
+      "context": "NPC 589",
+      "en": "Respect",
+      "tr": "Saygı"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Teaching",
+      "tr": "Öğreti"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Duty",
+      "tr": "Görev"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Old World",
+      "tr": "Eski Dünya"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Primal Huntress",
+      "tr": "Primal Huntress"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Breaker of Oaths",
+      "tr": "Breaker of Oaths"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Wildwood",
+      "tr": "Wildwood"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Draíocht",
+      "tr": "Draíocht"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Goddess",
+      "tr": "Tanrıça"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Catha",
+      "tr": "Catha"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Mórrigan",
+      "tr": "Mórrigan"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The King in the Mists",
+      "tr": "King in the Mists"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Cultists",
+      "tr": "Tarikatçılar"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Incarnation of Agony",
+      "tr": "Incarnation of Agony"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Maji",
+      "tr": "Maji"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Nameless",
+      "tr": "Nameless"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Affliction",
+      "tr": "Affliction"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Tears of the Maji",
+      "tr": "Maji'nin Gözyaşları"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Naming",
+      "tr": "İsimlendirme"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Seasons",
+      "tr": "Mevsimler"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Warring Sisters",
+      "tr": "Savaşan Kızkardeşler"
+    },
+    {
+      "context": "NPC 621",
+      "en": "The Raven Trickster",
+      "tr": "Raven Trickster"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Statue of the Goddess",
+      "tr": "Tanrıça Heykeli"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Formal Greeting",
+      "tr": "Resmî Selamlama"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Choose Wildwood Specialisation",
+      "tr": "Wildwood Uzmanlığı Seç"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Vivid Rescue",
+      "tr": "Canlı Kurtarma"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Vivid Rescue Complete",
+      "tr": "Canlı Kurtarma Tamamlandı"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Spiteful Winter",
+      "tr": "Kinci Kış"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Spiteful Winter Complete",
+      "tr": "Kinci Kış Tamamlandı"
+    },
+    {
+      "context": "NPC 621",
+      "en": "War for the Wildwood",
+      "tr": "Wildwood Savaşı"
+    },
+    {
+      "context": "NPC 621",
+      "en": "War for the Wildwood Complete",
+      "tr": "Wildwood Savaşı Tamamlandı"
+    },
+    {
+      "context": "NPC 621",
+      "en": "Return Later",
+      "tr": "Sonra Dön"
+    },
+    {
+      "context": "NPC 622",
+      "en": "Journey's End",
+      "tr": "Yolculuğun Sonu"
+    },
+    {
+      "context": "NPC 622",
+      "en": "Role",
+      "tr": "Rol"
+    },
+    {
+      "context": "NPC 622",
+      "en": "Travelers",
+      "tr": "Yolcular"
+    },
+    {
+      "context": "NPC 622",
+      "en": "The Sun",
+      "tr": "Güneş"
+    },
+    {
+      "context": "NPC 622",
+      "en": "The Sky",
+      "tr": "Gökyüzü"
+    },
+    {
+      "context": "NPC 622",
+      "en": "The Wildwood's Origin",
+      "tr": "Wildwood'un Kökeni"
+    },
+    {
+      "context": "NPC 622",
+      "en": "The Porcelain Queen",
+      "tr": "Porselen Kraliçe"
+    },
+    {
+      "context": "NPC 622",
+      "en": "The Warden of Eaves",
+      "tr": "Warden of Eaves"
+    },
+    {
+      "context": "NPC 622",
+      "en": "The Warring Sisters Statue",
+      "tr": "Savaşan Kızkardeşler Heykeli"
+    },
+    {
+      "context": "NPC 622",
+      "en": "A Merciful Hunt",
+      "tr": "Merhametli Av"
+    },
+    {
+      "context": "NPC 622",
+      "en": "A Merciful Hunt Complete",
+      "tr": "Merhametli Av Tamamlandı"
+    },
+    {
+      "context": "NPC 622",
+      "en": "Hunt for the Crow",
+      "tr": "Karga Avı"
+    },
+    {
+      "context": "NPC 622",
+      "en": "Hunt for the Crow Complete",
+      "tr": "Karga Avı Tamamlandı"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Oathbreaker",
+      "tr": "Yeminbozan"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Replacing the King",
+      "tr": "Kralın Yerini Almak"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Ritual Altars",
+      "tr": "Ritual Altarları"
+    },
+    {
+      "context": "NPC 623",
+      "en": "The Realm of the Nameless",
+      "tr": "Nameless Diyarı"
+    },
+    {
+      "context": "NPC 623",
+      "en": "The Four Humors",
+      "tr": "Dört Özsu"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Wild Humors",
+      "tr": "Yabani Özsu"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Primal Humors",
+      "tr": "İlkel Özsu"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Vivid Humors",
+      "tr": "Canlı Özsu"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Sacred Humors",
+      "tr": "Kutsal Özsu"
+    },
+    {
+      "context": "NPC 623",
+      "en": "The Wisps",
+      "tr": "Wisp'ler"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Strange Harvests",
+      "tr": "Garip Hasatlar"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Culling the Cultists",
+      "tr": "Tarikatçıları Ayıklamak"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Culling the Cultists Complete",
+      "tr": "Tarikatçıları Ayıklamak Tamamlandı"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Become the Darkness",
+      "tr": "Karanlık Olmak"
+    },
+    {
+      "context": "NPC 623",
+      "en": "Become the Darkness Complete",
+      "tr": "Karanlık Olmak Tamamlandı"
+    },
+    {
+      "context": "NPC 624",
+      "en": "Choose Gift",
+      "tr": "Hediye Seç"
+    },
+    {
+      "context": "NPC 636",
+      "en": "Lost Etching",
+      "tr": "Kayıp Etching"
+    },
+    {
+      "context": "NPC 637",
+      "en": "Aided Etching",
+      "tr": "Yardım Edilmiş Etching"
+    },
+    {
+      "context": "NPC 638",
+      "en": "Compelling Etching",
+      "tr": "Etkileyici Etching"
+    },
+    {
+      "context": "NPC 639",
+      "en": "Whispering Etching",
+      "tr": "Fısıldayan Etching"
+    },
+    {
+      "context": "NPC 640",
+      "en": "Deafened Etching",
+      "tr": "Sağır Etching"
+    },
+    {
+      "context": "NPC 642",
+      "en": "Experimental Harvest",
+      "tr": "Deneysel Hasat"
+    },
+    {
+      "context": "NPC 643",
+      "en": "Wildwood Greeting",
+      "tr": "Wildwood Selamı"
+    },
+    {
+      "context": "NPC 644",
+      "en": "Maji Proclamation",
+      "tr": "Maji Bildirisi"
+    },
+    {
+      "context": "NPC 645",
+      "en": "The Exquisite Light of Meaning",
+      "tr": "Anlamın Enfes Işığı"
+    },
+    {
+      "context": "NPC 646",
+      "en": "Determination",
+      "tr": "Kararlılık"
+    },
+    {
+      "context": "NPC 653",
+      "en": "Beloved Sister",
+      "tr": "Sevgili Kızkardeş"
+    },
+    {
+      "context": "NPC 658",
+      "en": "The Necropolis",
+      "tr": "The Necropolis"
+    },
+    {
+      "context": "NPC 658",
+      "en": "View Necropolis Morgue",
+      "tr": "Necropolis Morgunu Görüntüle"
+    },
+    {
+      "context": "NPC 658",
+      "en": "The Life of an Undertaker",
+      "tr": "Cenaze Levazımcısının Hayatı"
+    },
+    {
+      "context": "NPC 658",
+      "en": "Arimor's Lantern",
+      "tr": "Arimor'un Feneri"
+    },
+    {
+      "context": "NPC 659",
+      "en": "Burial Patterns",
+      "tr": "Gömme Kalıpları"
+    },
+    {
+      "context": "NPC 659",
+      "en": "The Job's Purpose",
+      "tr": "İşin Amacı"
+    },
+    {
+      "context": "NPC 659",
+      "en": "Exorcisms",
+      "tr": "Ruh Kovma"
+    },
+    {
+      "context": "NPC 659",
+      "en": "Plasm",
+      "tr": "Plasm"
+    },
+    {
+      "context": "NPC 659",
+      "en": "Other Exiles",
+      "tr": "Diğer Sürgünler"
+    },
+    {
+      "context": "NPC 659",
+      "en": "Former Apprentice",
+      "tr": "Eski Çırak"
+    },
+    {
+      "context": "NPC 659",
+      "en": "Emperor Chitus",
+      "tr": "İmparator Chitus"
+    },
+    {
+      "context": "NPC 655",
+      "en": "Scry a Map",
+      "tr": "Haritaya Bak"
+    },
+    {
+      "context": "NPC 808",
+      "en": "Choose Corrupted Gift",
+      "tr": "Bozulmuş Hediye Seç"
+    },
+    {
+      "context": "NPC 679",
+      "en": "Manage Shop",
+      "tr": "Dükkânı Yönet"
+    },
+    {
+      "context": "NPC 673",
+      "en": "Smithing",
+      "tr": "Demircilik"
+    },
+    {
+      "context": "NPC 673",
+      "en": "Verisium",
+      "tr": "Verisium"
+    },
+    {
+      "context": "NPC 672",
+      "en": "The Charter",
+      "tr": "Berat"
+    },
+    {
+      "context": "NPC 672",
+      "en": "Taxes",
+      "tr": "Vergiler"
+    },
+    {
+      "context": "NPC 674",
+      "en": "Shipping",
+      "tr": "Nakliye"
+    },
+    {
+      "context": "NPC 674",
+      "en": "Expeditions",
+      "tr": "Seferler"
+    },
+    {
+      "context": "NPC 674",
+      "en": "Ngakanu",
+      "tr": "Ngakanu"
+    },
+    {
+      "context": "NPC 674",
+      "en": "Te Onui",
+      "tr": "Te Onui"
+    },
+    {
+      "context": "NPC 674",
+      "en": "Riben Fell",
+      "tr": "Riben Fell"
+    },
+    {
+      "context": "NPC 674",
+      "en": "Kalguur",
+      "tr": "Kalguur"
+    },
+    {
+      "context": "NPC 676",
+      "en": "The Recombinator",
+      "tr": "Recombinator"
+    },
+    {
+      "context": "NPC 676",
+      "en": "Map Running",
+      "tr": "Harita Koşturma"
+    },
+    {
+      "context": "NPC 676",
+      "en": "Previous Experience",
+      "tr": "Önceki Deneyim"
+    },
+    {
+      "context": "NPC 671",
+      "en": "Sonja",
+      "tr": "Sonja"
+    },
+    {
+      "context": "NPC 671",
+      "en": "The Soil",
+      "tr": "Toprak"
+    },
+    {
+      "context": "NPC 671",
+      "en": "Oshabi",
+      "tr": "Oshabi"
+    },
+    {
+      "context": "NPC 688",
+      "en": "Oil-smudged Letter",
+      "tr": "Yağ Lekeli Mektup"
+    },
+    {
+      "context": "NPC 689",
+      "en": "Crumpled Note",
+      "tr": "Buruşturulmuş Not"
+    },
+    {
+      "context": "NPC 692",
+      "en": "Ominous Correspondence",
+      "tr": "Uğursuz Yazışma"
+    },
+    {
+      "context": "NPC 693",
+      "en": "Dear Rog",
+      "tr": "Sevgili Rog"
+    },
+    {
+      "context": "NPC 694",
+      "en": "Legal Response",
+      "tr": "Hukuki Yanıt"
+    },
+    {
+      "context": "NPC 695",
+      "en": "Ideas List",
+      "tr": "Fikir Listesi"
+    },
+    {
+      "context": "NPC 696",
+      "en": "Sonja's Journal",
+      "tr": "Sonja'nın Günlüğü"
+    },
+    {
+      "context": "NPC 697",
+      "en": "Drunken Scrawl",
+      "tr": "Sarhoş Karalaması"
+    },
+    {
+      "context": "NPC 698",
+      "en": "Cryptic Refusal",
+      "tr": "Esrarengiz Ret"
+    },
+    {
+      "context": "NPC 699",
+      "en": "Statue of Hillock",
+      "tr": "Hillock Heykeli"
+    },
+    {
+      "context": "NPC 700",
+      "en": "Statue of the Vaal Oversoul",
+      "tr": "Vaal Oversoul Heykeli"
+    },
+    {
+      "context": "NPC 701",
+      "en": "Statue of Dominus",
+      "tr": "Dominus Heykeli"
+    },
+    {
+      "context": "NPC 702",
+      "en": "Statue of Malachai",
+      "tr": "Malachai Heykeli"
+    },
+    {
+      "context": "NPC 709",
+      "en": "Zana's Memories",
+      "tr": "Zana'nın Anıları"
+    },
+    {
+      "context": "NPC 709",
+      "en": "Trace Coordinates",
+      "tr": "Koordinatları İzle"
+    },
+    {
+      "context": "NPC 714",
+      "en": "Isla's Vault",
+      "tr": "Isla'nın Kasası"
+    },
+    {
+      "context": "NPC 714",
+      "en": "Venarius' Vault",
+      "tr": "Venarius'un Kasası"
+    },
+    {
+      "context": "NPC 714",
+      "en": "Valdo's Vault",
+      "tr": "Valdo'nun Kasası"
+    },
+    {
+      "context": "NPC 714",
+      "en": "Zana's Vault",
+      "tr": "Zana'nın Kasası"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Originator's Memory of Loneliness",
+      "tr": "Originator'ın Loneliness Anısı"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Originator's Memory of Trauma",
+      "tr": "Originator'ın Trauma Anısı"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Originator's Memory of Reverence",
+      "tr": "Originator'ın Reverence Anısı"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Moment of Loneliness",
+      "tr": "Moment of Loneliness"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Moment of Trauma",
+      "tr": "Moment of Trauma"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Moment of Reverence",
+      "tr": "Moment of Reverence"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Memory Tear",
+      "tr": "Memory Tear"
+    },
+    {
+      "context": "NPC 707",
+      "en": "View Eagon's Map Device",
+      "tr": "Eagon'un Map Device'ını Görüntüle"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Incarnation of Neglect Reward",
+      "tr": "Incarnation of Neglect Ödülü"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Incarnation of Fear Reward",
+      "tr": "Incarnation of Fear Ödülü"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Incarnation of Dread Reward",
+      "tr": "Incarnation of Dread Ödülü"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Astrolabe Reward",
+      "tr": "Astrolabe Ödülü"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Memory Tears",
+      "tr": "Memory Tear'lar"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Pushing our Limits",
+      "tr": "Sınırlarımızı Zorlamak"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Saving Zana",
+      "tr": "Zana'yı Kurtarmak"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Destroying the Atlas",
+      "tr": "Atlas'ı Yok Etmek"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Entering a Memory",
+      "tr": "Bir Anıya Girmek"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Zana's Thoughts",
+      "tr": "Zana'nın Düşünceleri"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Seeking Answers",
+      "tr": "Cevap Aramak"
+    },
+    {
+      "context": "NPC 707",
+      "en": "My Sister",
+      "tr": "Kız Kardeşim"
+    },
+    {
+      "context": "NPC 707",
+      "en": "My Father",
+      "tr": "Babam"
+    },
+    {
+      "context": "NPC 707",
+      "en": "The Realisation",
+      "tr": "Farkındalık"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Exceeding Potential",
+      "tr": "Potansiyeli Aşmak"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Sirus, Awakener of Worlds",
+      "tr": "Sirus, Dünyaları Uyandıran"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Penny of Zana's Thoughts",
+      "tr": "Zana'nın Düşüncelerinin Meblağı"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Eagon's History",
+      "tr": "Eagon'un Geçmişi"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Our Next Steps",
+      "tr": "Sonraki Adımlarımız"
+    },
+    {
+      "context": "NPC 707",
+      "en": "The Substance",
+      "tr": "Madde"
+    },
+    {
+      "context": "NPC 707",
+      "en": "The Consuming Question",
+      "tr": "Tüketen Soru"
+    },
+    {
+      "context": "NPC 707",
+      "en": "The Templar Vaults",
+      "tr": "Tapınakçı Kasaları"
+    },
+    {
+      "context": "NPC 707",
+      "en": "Apply Memory Trace",
+      "tr": "Memory Trace Uygula"
+    },
+    {
+      "context": "NPC 735",
+      "en": "The Journey",
+      "tr": "Yolculuk"
+    },
+    {
+      "context": "NPC 736",
+      "en": "The Neglected Flame",
+      "tr": "The Neglected Flame"
+    },
+    {
+      "context": "NPC 737",
+      "en": "The Success",
+      "tr": "Başarı"
+    },
+    {
+      "context": "NPC 738",
+      "en": "Rage of the Templars",
+      "tr": "Tapınakçıların Öfkesi"
+    },
+    {
+      "context": "NPC 739",
+      "en": "The Outcome",
+      "tr": "Sonuç"
+    },
+    {
+      "context": "NPC 740",
+      "en": "Mind of a God",
+      "tr": "Bir Tanrının Zihni"
+    },
+    {
+      "context": "NPC 741",
+      "en": "The Blinded One",
+      "tr": "Kör Edilmiş"
+    },
+    {
+      "context": "NPC 742",
+      "en": "The Dreamlands",
+      "tr": "Rüya Diyarları"
+    },
+    {
+      "context": "NPC 743",
+      "en": "Twilight",
+      "tr": "Alacakaranlık"
+    },
+    {
+      "context": "NPC 744",
+      "en": "Little Moments",
+      "tr": "Küçük Anlar"
+    },
+    {
+      "context": "NPC 745",
+      "en": "Uncle",
+      "tr": "Amca"
+    },
+    {
+      "context": "NPC 746",
+      "en": "Isla's Tinkerings",
+      "tr": "Isla'nın Kurcalamaları"
+    },
+    {
+      "context": "NPC 747",
+      "en": "Venarius' Depravity",
+      "tr": "Venarius'un Sapkınlığı"
+    },
+    {
+      "context": "NPC 748",
+      "en": "Valdo's Nexus",
+      "tr": "Valdo'nun Nexus'u"
+    },
+    {
+      "context": "NPC 749",
+      "en": "Zana's Determination",
+      "tr": "Zana'nın Kararlılığı"
+    },
+    {
+      "context": "NPC 750",
+      "en": "Epithet",
+      "tr": "Lakap"
+    },
+    {
+      "context": "NPC 772",
+      "en": "The Assault",
+      "tr": "Saldırı"
+    },
+    {
+      "context": "NPC 772",
+      "en": "The Hive",
+      "tr": "Kovan"
+    },
+    {
+      "context": "NPC 772",
+      "en": "The Keepers",
+      "tr": "Koruyucular"
+    },
+    {
+      "context": "NPC 772",
+      "en": "Destruction",
+      "tr": "Yıkım"
+    },
+    {
+      "context": "NPC 775",
+      "en": "Fertilising the Genesis Tree",
+      "tr": "Genesis Tree'yi Gübrelemek"
+    },
+    {
+      "context": "NPC 775",
+      "en": "Gifts for the Genesis Tree",
+      "tr": "Genesis Tree İçin Hediyeler"
+    },
+    {
+      "context": "NPC 775",
+      "en": "The Genesis Tree",
+      "tr": "Genesis Tree"
+    },
+    {
+      "context": "NPC 775",
+      "en": "The Hiveborn",
+      "tr": "Hiveborn"
+    },
+    {
+      "context": "NPC 775",
+      "en": "The Monastery",
+      "tr": "Monastery"
+    },
+    {
+      "context": "NPC 775",
+      "en": "Visions",
+      "tr": "Görümler"
+    },
+    {
+      "context": "NPC 775",
+      "en": "Destroyed Hive",
+      "tr": "Yıkılan Kovan"
+    },
+    {
+      "context": "NPC 775",
+      "en": "Xesht",
+      "tr": "Xesht"
+    },
+    {
+      "context": "NPC 775",
+      "en": "The Hidden Room",
+      "tr": "Gizli Oda"
+    },
+    {
+      "context": "NPC 775",
+      "en": "Looking Pale",
+      "tr": "Solgun Görünüyorsun"
+    },
+    {
+      "context": "NPC 775",
+      "en": "Tell Ailith the Truth",
+      "tr": "Ailith'e Gerçeği Söyle"
+    },
+    {
+      "context": "NPC 776",
+      "en": "Visit the Monastery",
+      "tr": "Monastery'yi Ziyaret Et"
+    },
+    {
+      "context": "NPC 774",
+      "en": "About Power",
+      "tr": "Güç Hakkında"
+    },
+    {
+      "context": "NPC 774",
+      "en": "The Barrier",
+      "tr": "Bariyer"
+    },
+    {
+      "context": "NPC 774",
+      "en": "Welcome to the War",
+      "tr": "Savaşa Hoş Geldin"
+    },
+    {
+      "context": "NPC 780",
+      "en": "Who are you?",
+      "tr": "Sen kimsin?"
+    },
+    {
+      "context": "NPC 780",
+      "en": "What do you want?",
+      "tr": "Ne istiyorsun?"
+    },
+    {
+      "context": "NPC 780",
+      "en": "How do they know you?",
+      "tr": "Seni nereden tanıyorlar?"
+    },
+    {
+      "context": "NPC 780",
+      "en": "Why should I trust you?",
+      "tr": "Sana neden güveneyim?"
+    },
+    {
+      "context": "NPC 780",
+      "en": "Who is our enemy?",
+      "tr": "Düşmanımız kim?"
+    },
+    {
+      "context": "NPC 780",
+      "en": "What does Xesht want?",
+      "tr": "Xesht ne istiyor?"
+    },
+    {
+      "context": "NPC 780",
+      "en": "What now?",
+      "tr": "Şimdi ne olacak?"
+    },
+    {
+      "context": "NPC 786",
+      "en": "Visions I, 40: Birth",
+      "tr": "Görümler I, 40: Doğum"
+    },
+    {
+      "context": "NPC 786",
+      "en": "Visions II, 18: Flame",
+      "tr": "Görümler II, 18: Alev"
+    },
+    {
+      "context": "NPC 786",
+      "en": "Visions III, 91: Thought",
+      "tr": "Görümler III, 91: Düşünce"
+    },
+    {
+      "context": "NPC 786",
+      "en": "Visions IV, 7: Death",
+      "tr": "Görümler IV, 7: Ölüm"
+    },
+    {
+      "context": "NPC 786",
+      "en": "Visions V, 104: His Gift",
+      "tr": "Görümler V, 104: Onun Armağanı"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Make A Wish",
+      "tr": "Bir Dilek Dile"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Breaking the Chain",
+      "tr": "Zinciri Kırmak"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Broken Chain",
+      "tr": "Kırık Zincir"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Afarud",
+      "tr": "Afarud"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Zarokh",
+      "tr": "Zarokh"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Prison of Time",
+      "tr": "Zamanın Hapishanesi"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Trial of the Sekhemas",
+      "tr": "Sekhema'ların Sınavı"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Saresh's Darkness",
+      "tr": "Saresh'in Karanlığı"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Solerai's Radiance",
+      "tr": "Solerai'nin Parlaklığı"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Flame of Hope",
+      "tr": "Umut Alevi"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Bane of Hope",
+      "tr": "Umudun Belası"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Fleshrender",
+      "tr": "Fleshrender"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Skysunder",
+      "tr": "Skysunder"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Desecrated Chalice",
+      "tr": "Kutsalsızlaştırılmış Kadeh"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Sacred Chalice",
+      "tr": "Kutsal Kadeh"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Khatal's Weeping",
+      "tr": "Khatal'ın Ağıtı"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Khatal's Geyser",
+      "tr": "Khatal'ın Gayzeri"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Winter Sekhema",
+      "tr": "Kış Sekhema'sı"
+    },
+    {
+      "context": "NPC 789",
+      "en": "The Winter of the World",
+      "tr": "Dünyanın Kışı"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Kulemak",
+      "tr": "Kulemak"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Djinn",
+      "tr": "Djinn"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Sentenced Criminals",
+      "tr": "Hüküm Giymiş Suçlular"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Mirages",
+      "tr": "Mirage'lar"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Saresh",
+      "tr": "Saresh"
+    },
+    {
+      "context": "NPC 789",
+      "en": "Saresh's Defeat",
+      "tr": "Saresh'in Yenilgisi"
+    },
+    {
+      "context": "NPC 802",
+      "en": "Appeal to Logic",
+      "tr": "Mantığa Başvuru"
+    },
+    {
+      "context": "NPC 802",
+      "en": "Appeal to Empathy",
+      "tr": "Empatiye Başvuru"
+    },
+    {
+      "context": "NPC 802",
+      "en": "Aspersions",
+      "tr": "İftiralar"
+    },
+    {
+      "context": "NPC 802",
+      "en": "The Fall of Night",
+      "tr": "Gecenin Düşüşü"
+    },
+    {
+      "context": "NPC 805",
+      "en": "Where We Are From",
+      "tr": "Nereden Geldiğimiz"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Allflame Crafting",
+      "tr": "Allflame Crafting"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Velka's Barrier",
+      "tr": "Velka'nın Bariyeri"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Take Sulphur",
+      "tr": "Sulphur Al"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Take Ring",
+      "tr": "Yüzük Al"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Take Orb",
+      "tr": "Orb Al"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Return the Favour",
+      "tr": "İyiliğe Karşılık Ver"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Life as a Spirit",
+      "tr": "Ruh Olarak Yaşam"
+    },
+    {
+      "context": "NPC 796",
+      "en": "How This Happened",
+      "tr": "Bu Nasıl Oldu"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Valerie",
+      "tr": "Valerie"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Turn in Deadcaller Bellows",
+      "tr": "Deadcaller Bellows Teslim Et"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Turn in Sulphur Purifier",
+      "tr": "Sulphur Purifier Teslim Et"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Turn in Spectral Infuser",
+      "tr": "Spectral Infuser Teslim Et"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Turn in Alchemical Exchange",
+      "tr": "Alchemical Exchange Teslim Et"
+    },
+    {
+      "context": "NPC 796",
+      "en": "Turn in Forbidden Scripture",
+      "tr": "Forbidden Scripture Teslim Et"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Embark on a Voyage",
+      "tr": "Seyahate Çık"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Keep Charting",
+      "tr": "Haritalamaya Devam Et"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Salvaged Sulphur",
+      "tr": "Kurtarılmış Sulphur"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Better Luck Next Time",
+      "tr": "Bir Dahaki Sefere Daha İyi Şans"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Time to go Charting!",
+      "tr": "Haritalama Zamanı!"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Take Chart",
+      "tr": "Harita Al"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Welcome Aboard!",
+      "tr": "Gemiye Hoş Geldin!"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Ready for Adventure?",
+      "tr": "Maceraya Hazır mısın?"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Chart Area",
+      "tr": "Bölgeyi Haritala"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Plan Voyage",
+      "tr": "Seyahat Planla"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Come Aboard",
+      "tr": "Gemiye Gel"
+    },
+    {
+      "context": "NPC 791",
+      "en": "The Forge",
+      "tr": "The Forge"
+    },
+    {
+      "context": "NPC 791",
+      "en": "The Brinerot",
+      "tr": "The Brinerot"
+    },
+    {
+      "context": "NPC 791",
+      "en": "The Sovereign",
+      "tr": "The Sovereign"
+    },
+    {
+      "context": "NPC 791",
+      "en": "The Sovereign's Builders",
+      "tr": "The Sovereign'ın İnşacıları"
+    },
+    {
+      "context": "NPC 791",
+      "en": "The Bathysphere",
+      "tr": "Batisfer"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Tagg",
+      "tr": "Tagg"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Stop Velka",
+      "tr": "Velka'yı Durdur"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Enable Auto-Lanterns",
+      "tr": "Otomatik Fenerleri Etkinleştir"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Disable Auto-Lanterns",
+      "tr": "Otomatik Fenerleri Devre Dışı Bırak"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Take Sulphur Purifier",
+      "tr": "Sulphur Purifier Al"
+    },
+    {
+      "context": "NPC 791",
+      "en": "Take Cursed Ducats",
+      "tr": "Cursed Ducats Al"
+    },
+    {
+      "context": "NPC 807",
+      "en": "Spare A Moment?",
+      "tr": "Bir Dakikan Var mı?"
+    },
+    {
+      "context": "NPC 809",
+      "en": "Pirate's Orders",
+      "tr": "Korsanın Emirleri"
+    },
+    {
+      "context": "NPC 810",
+      "en": "Pirate's Journal",
+      "tr": "Korsanın Günlüğü"
+    },
+    {
+      "context": "NPC 793",
+      "en": "The Allflame's Power",
+      "tr": "Allflame'in Gücü"
+    },
+    {
+      "context": "NPC 793",
+      "en": "Fairgraves Defeated",
+      "tr": "Fairgraves Yenildi"
+    },
+    {
+      "context": "NPC 793",
+      "en": "Vesper's Potential",
+      "tr": "Vesper'ın Potansiyeli"
+    },
+    {
+      "context": "NPC 793",
+      "en": "Craft",
+      "tr": "Craft"
+    },
+    {
+      "context": "NPC 794",
+      "en": "Take Velka's Allflame",
+      "tr": "Velka'nın Allflame'ini Al"
+    },
+    {
+      "context": "NPC 794",
+      "en": "Velka's Allflame",
+      "tr": "Velka'nın Allflame'i"
+    },
+    {
+      "context": "NPC 817",
+      "en": "This Is The Life",
+      "tr": "İşte Hayat Bu"
+    },
+    {
+      "context": "NPC 817",
+      "en": "Theo",
+      "tr": "Theo"
+    },
+    {
+      "context": "NPC 821",
+      "en": "Investigate",
+      "tr": "İncele"
+    },
+    {
+      "context": "NPC 821",
+      "en": "CloseWindowInstantly",
+      "tr": ""
+    },
+    {
+      "context": "NPC 826",
+      "en": "Memories of Umbra",
+      "tr": "Umbra'nın Anıları"
+    }
+  ]
+}

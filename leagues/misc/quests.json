@@ -1,0 +1,328 @@
+{
+  "table": "Quest",
+  "columns": [
+    "Name"
+  ],
+  "strings": [
+    {
+      "context": "a11q1",
+      "en": "A Call to Arms",
+      "tr": "Silah Çağrısı"
+    },
+    {
+      "context": "voidstones",
+      "en": "Lost Voidstones",
+      "tr": "Kayıp Voidstone'lar"
+    },
+    {
+      "context": "delve4",
+      "en": "Shrinking Light",
+      "tr": "Azalan Işık"
+    },
+    {
+      "context": "delve5",
+      "en": "Strengthening Darkness",
+      "tr": "Güçlenen Karanlık"
+    },
+    {
+      "context": "heist",
+      "en": "Heist",
+      "tr": "Heist"
+    },
+    {
+      "context": "heist_tutorial",
+      "en": "Contract: Trial Run",
+      "tr": "Contract: Deneme Turu"
+    },
+    {
+      "context": "heist_quest_karst1",
+      "en": "Contract: Stolen Lockpicks",
+      "tr": "Contract: Çalınan Maymuncuklar"
+    },
+    {
+      "context": "heist_quest_karst2",
+      "en": "Contract: Karst's Revenge",
+      "tr": "Contract: Karst'ın İntikamı"
+    },
+    {
+      "context": "heist_quest_karst3",
+      "en": "Contract: Credit Where Credit's Due",
+      "tr": "Contract: Hakkı Teslim Et"
+    },
+    {
+      "context": "heist_quest_tibbs1",
+      "en": "Contract: Finding Opal",
+      "tr": "Contract: Opal'i Bulmak"
+    },
+    {
+      "context": "heist_quest_tibbs2",
+      "en": "Contract: Opal's Jewels",
+      "tr": "Contract: Opal'in Mücevherleri"
+    },
+    {
+      "context": "heist_quest_huck1",
+      "en": "Contract: Enoch's Whereabouts",
+      "tr": "Contract: Enoch'un Nerede Olduğu"
+    },
+    {
+      "context": "heist_quest_huck2",
+      "en": "Contract: Enoch's Remains",
+      "tr": "Contract: Enoch'un Kalıntıları"
+    },
+    {
+      "context": "heist_quest_vinderi1",
+      "en": "Contract: Grocery List",
+      "tr": "Contract: Market Listesi"
+    },
+    {
+      "context": "heist_quest_vinderi2",
+      "en": "Contract: The Vinderi Bomb",
+      "tr": "Contract: Vinderi Bombası"
+    },
+    {
+      "context": "heist_quest_gianna1",
+      "en": "Contract: The Nameless Play",
+      "tr": "Contract: İsimsiz Oyun"
+    },
+    {
+      "context": "heist_quest_gianna2",
+      "en": "Contract: The Finest Costumes",
+      "tr": "Contract: En Güzel Kostümler"
+    },
+    {
+      "context": "heist_quest_tullina1",
+      "en": "Contract: The Wedding Dress",
+      "tr": "Contract: Gelinlik"
+    },
+    {
+      "context": "heist_quest_tullina2",
+      "en": "Contract: Disengagement",
+      "tr": "Contract: Ayrılık"
+    },
+    {
+      "context": "heist_quest_niles1",
+      "en": "Contract: Rational Tools",
+      "tr": "Contract: Akılcı Aletler"
+    },
+    {
+      "context": "heist_quest_niles2",
+      "en": "Contract: A Mundane Sample",
+      "tr": "Contract: Sıradan Bir Numune"
+    },
+    {
+      "context": "heist_quest_nenet1",
+      "en": "Contract: The Book of Jamanra",
+      "tr": "Contract: Jamanra'nın Kitabı"
+    },
+    {
+      "context": "heist_quest_nenet2",
+      "en": "Contract: Jamanra's Rest",
+      "tr": "Contract: Jamanra'nın Dinlenme Yeri"
+    },
+    {
+      "context": "heist_quest_isla1",
+      "en": "Contract: Isla's Prototypes",
+      "tr": "Contract: Isla'nın Prototipleri"
+    },
+    {
+      "context": "heist_quest_isla2",
+      "en": "Contract: Isla's Designs",
+      "tr": "Contract: Isla'nın Tasarımları"
+    },
+    {
+      "context": "heist_quest_isla3",
+      "en": "Contract: Breaking the Unbreakable",
+      "tr": "Contract: Kırılmazı Kırmak"
+    },
+    {
+      "context": "heist_quest_adiyah1",
+      "en": "Contract: A Matter of Honour",
+      "tr": "Contract: Onur Meselesi"
+    },
+    {
+      "context": "heist_quest_adiyah2",
+      "en": "Contract: Flying False Colours",
+      "tr": "Contract: Sahte Bayrak Altında"
+    },
+    {
+      "context": "heist_quest_adiyah3",
+      "en": "Contract: Heart of Glory",
+      "tr": "Contract: Şanın Kalbi"
+    },
+    {
+      "context": "heist_quest_whakano1",
+      "en": "Contract: Slaver's Revenge",
+      "tr": "Contract: Köle Taciri'nin İntikamı"
+    },
+    {
+      "context": "heist_quest_whakano2",
+      "en": "Contract: Follow the Paper Trail",
+      "tr": "Contract: Kâğıt İzini Sür"
+    },
+    {
+      "context": "heist_quest_whakano3",
+      "en": "Contract: The Slaver King",
+      "tr": "Contract: Köle Taciri Kral"
+    },
+    {
+      "context": "heist_quest_faustus1",
+      "en": "Contract: The Admiral's Records",
+      "tr": "Contract: Amiralin Kayıtları"
+    },
+    {
+      "context": "heist_quest_faustus2",
+      "en": "Contract: Findings for Fidium",
+      "tr": "Contract: Fidium İçin Bulgular"
+    },
+    {
+      "context": "heist_quest_faustus3",
+      "en": "Contract: Death to Darnaw",
+      "tr": "Contract: Darnaw'a Ölüm"
+    },
+    {
+      "context": "heist_quest_kurai1",
+      "en": "Contract: Hyrri's Gift",
+      "tr": "Contract: Hyrri'nin Hediyesi"
+    },
+    {
+      "context": "heist_quest_kurai2",
+      "en": "Contract: The Negotiation",
+      "tr": "Contract: Müzakere"
+    },
+    {
+      "context": "heist_quest_kurai3",
+      "en": "Contract: The Rescue",
+      "tr": "Contract: Kurtarma"
+    },
+    {
+      "context": "heist_quest_kurai4",
+      "en": "Contract: The Twins",
+      "tr": "Contract: İkizler"
+    },
+    {
+      "context": "maven_atlas",
+      "en": "The Maven",
+      "tr": "The Maven"
+    },
+    {
+      "context": "maven_boss",
+      "en": "The Maven's Game",
+      "tr": "The Maven'ın Oyunu"
+    },
+    {
+      "context": "uberelder",
+      "en": "The Elder",
+      "tr": "The Elder"
+    },
+    {
+      "context": "tangle",
+      "en": "The Eater of Worlds",
+      "tr": "The Eater of Worlds"
+    },
+    {
+      "context": "cleansing_fire",
+      "en": "The Searing Exarch",
+      "tr": "The Searing Exarch"
+    },
+    {
+      "context": "kirac_atlas",
+      "en": "The Atlas of Worlds",
+      "tr": "Dünyalar Atlası"
+    },
+    {
+      "context": "azmeri_warden_collect_wisps",
+      "en": "Vivid Rescue",
+      "tr": "Canlı Kurtarma"
+    },
+    {
+      "context": "azmeri_warden_kill_miniboss",
+      "en": "Spiteful Winter",
+      "tr": "Kinci Kış"
+    },
+    {
+      "context": "azmeri_voodoo_shaman_collect_wisps",
+      "en": "Culling the Cultists",
+      "tr": "Tarikatçıları Ayıklamak"
+    },
+    {
+      "context": "azmeri_voodoo_shaman_kill_miniboss",
+      "en": "Become the Darkness",
+      "tr": "Karanlık Olmak"
+    },
+    {
+      "context": "azmeri_primalist_collect_wisps",
+      "en": "A Merciful Hunt",
+      "tr": "Merhametli Av"
+    },
+    {
+      "context": "azmeri_primalist_kill_miniboss",
+      "en": "Hunt for the Crow",
+      "tr": "Karga Avı"
+    },
+    {
+      "context": "azmeri_voodoo_king",
+      "en": "War for the Wildwood",
+      "tr": "Wildwood Savaşı"
+    },
+    {
+      "context": "settlers_shipping",
+      "en": "Kingsmarch Shipping",
+      "tr": "Kingsmarch Nakliyesi"
+    },
+    {
+      "context": "settlers_smelting",
+      "en": "Kingsmarch Smelting",
+      "tr": "Kingsmarch Eritmesi"
+    },
+    {
+      "context": "settlers_farming",
+      "en": "Kingsmarch Farming",
+      "tr": "Kingsmarch Çiftçiliği"
+    },
+    {
+      "context": "settlers_disenchanting",
+      "en": "Kingsmarch Disenchanting",
+      "tr": "Kingsmarch Disenchant'ı"
+    },
+    {
+      "context": "settlers_mapping",
+      "en": "Kingsmarch Mapping",
+      "tr": "Kingsmarch Haritacılığı"
+    },
+    {
+      "context": "ThreadsOfTheOriginator",
+      "en": "Threads of the Originator",
+      "tr": "Originator'ın İpleri"
+    },
+    {
+      "context": "EndgameMemoryTearBenevolenceQuest",
+      "en": "Colourful Roses",
+      "tr": "Renkli Güller"
+    },
+    {
+      "context": "ChayulaFindingBodyParts",
+      "en": "Gifts for the Genesis Tree",
+      "tr": "Genesis Tree İçin Hediyeler"
+    },
+    {
+      "context": "ChayulaJuicingTheTree",
+      "en": "Fertilising the Genesis Tree",
+      "tr": "Genesis Tree'yi Gübrelemek"
+    },
+    {
+      "context": "DeepwaterVelkaQuest",
+      "en": "Turning the Tide",
+      "tr": "Gelgiti Çevirmek"
+    },
+    {
+      "context": "ConfirmStagedSubmittedHideout",
+      "en": "Confirm Hideout Submission",
+      "tr": "Sığınak Gönderimini Onayla"
+    },
+    {
+      "context": "CompleteSubmittedHideoutMap",
+      "en": "Corrupted Precursor Beacon",
+      "tr": "Bozulmuş Precursor Beacon"
+    }
+  ]
+}

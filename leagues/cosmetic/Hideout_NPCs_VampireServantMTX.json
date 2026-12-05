@@ -1,0 +1,912 @@
+{
+  "npc": "Hideout_NPCs_VampireServantMTX",
+  "league": "cosmetic",
+  "dialogues": [
+    {
+      "id": "VampireServant_AdjustHigher_Random",
+      "topic": "Vampire Servant_Adjust Higher_Random",
+      "en": "The master seeks wealth... we must deliver!",
+      "tr": "Efendi servet arıyor... getirmeliyiz!"
+    },
+    {
+      "id": "VampireServant_AdjustHigher_2",
+      "topic": "Vampire Servant_Adjust Higher_2",
+      "en": "The master seeks wealth... we will deliver!",
+      "tr": "Efendi servet arıyor... getireceğiz!"
+    },
+    {
+      "id": "VampireServant_AdjustHigher_3",
+      "topic": "Vampire Servant_Adjust Higher_3",
+      "en": "The master seeks wealth... we will deliver!",
+      "tr": "Efendi servet arıyor... getireceğiz!"
+    },
+    {
+      "id": "VampireServant_AdjustHigher_4",
+      "topic": "Vampire Servant_Adjust Higher_4",
+      "en": "More is more. More is good.",
+      "tr": "Çok iyidir. Çok güzeldir."
+    },
+    {
+      "id": "VampireServant_AdjustHigher_5",
+      "topic": "Vampire Servant_Adjust Higher_5",
+      "en": "More is more. More is good.",
+      "tr": "Çok iyidir. Çok güzeldir."
+    },
+    {
+      "id": "VampireServant_AdjustHigher_6",
+      "topic": "Vampire Servant_Adjust Higher_6",
+      "en": "We'll work hard to fill the coffers.",
+      "tr": "Kasaları doldurmak için çok çalışacağız."
+    },
+    {
+      "id": "VampireServant_AdjustHigher_7",
+      "topic": "Vampire Servant_Adjust Higher_7",
+      "en": "We'll work hard to fill the coffers.",
+      "tr": "Kasaları doldurmak için çok çalışacağız."
+    },
+    {
+      "id": "VampireServant_AdjustHigher_8",
+      "topic": "Vampire Servant_Adjust Higher_8",
+      "en": "We'll work hard to fill the coffers.",
+      "tr": "Kasaları doldurmak için çok çalışacağız."
+    },
+    {
+      "id": "VampireServant_AdjustHigher_9",
+      "topic": "Vampire Servant_Adjust Higher_9",
+      "en": "It's not greed... it's confidence!",
+      "tr": "Açgözlülük değil... özgüven!"
+    },
+    {
+      "id": "VampireServant_AdjustHigher_10",
+      "topic": "Vampire Servant_Adjust Higher_10",
+      "en": "It's not greed... it's confidence!",
+      "tr": "Açgözlülük değil... özgüven!"
+    },
+    {
+      "id": "VampireServant_AdjustHigher_11",
+      "topic": "Vampire Servant_Adjust Higher_11",
+      "en": "It's not greed... it's confidence!",
+      "tr": "Açgözlülük değil... özgüven!"
+    },
+    {
+      "id": "VampireServant_AdjustHigher_12",
+      "topic": "Vampire Servant_Adjust Higher_12",
+      "en": "We are glad... Master knows their worth.",
+      "tr": "Memnunuz... Efendi kendi değerini biliyor."
+    },
+    {
+      "id": "VampireServant_AdjustHigher_13",
+      "topic": "Vampire Servant_Adjust Higher_13",
+      "en": "We are glad... Master knows their worth.",
+      "tr": "Memnunuz... Efendi kendi değerini biliyor."
+    },
+    {
+      "id": "VampireServant_AdjustLower_Random",
+      "topic": "Vampire Servant_Adjust Lower_Random",
+      "en": "Yes, yes... we'll move it on quickly.",
+      "tr": "Evet, evet... çabucak satacağız."
+    },
+    {
+      "id": "VampireServant_AdjustLower_2",
+      "topic": "Vampire Servant_Adjust Lower_2",
+      "en": "Yes, yes... we'll move it on quickly.",
+      "tr": "Evet, evet... çabucak satacağız."
+    },
+    {
+      "id": "VampireServant_AdjustLower_3",
+      "topic": "Vampire Servant_Adjust Lower_3",
+      "en": "No... we've driven you desperate. We must be punished.",
+      "tr": "Hayır... sizi çaresiz bıraktık. Cezalandırılmalıyız."
+    },
+    {
+      "id": "VampireServant_AdjustLower_4",
+      "topic": "Vampire Servant_Adjust Lower_4",
+      "en": "No... we've driven you desperate. We must be punished.",
+      "tr": "Hayır... sizi çaresiz bıraktık. Cezalandırılmalıyız."
+    },
+    {
+      "id": "VampireServant_AdjustLower_5",
+      "topic": "Vampire Servant_Adjust Lower_5",
+      "en": "No... we've driven you desperate. We must be punished.",
+      "tr": "Hayır... sizi çaresiz bıraktık. Cezalandırılmalıyız."
+    },
+    {
+      "id": "VampireServant_AdjustLower_6",
+      "topic": "Vampire Servant_Adjust Lower_6",
+      "en": "We've failed you. Please, beat us promptly!",
+      "tr": "Size başarısız olduk. Lütfen hemen bizi dövün!"
+    },
+    {
+      "id": "VampireServant_AdjustLower_7",
+      "topic": "Vampire Servant_Adjust Lower_7",
+      "en": "We've failed you. Please, beat us promptly!",
+      "tr": "Size başarısız olduk. Lütfen hemen bizi dövün!"
+    },
+    {
+      "id": "VampireServant_AdjustLower_8",
+      "topic": "Vampire Servant_Adjust Lower_8",
+      "en": "We've failed you. Please, beat us promptly!",
+      "tr": "Size başarısız olduk. Lütfen hemen bizi dövün!"
+    },
+    {
+      "id": "VampireServant_AdjustLower_9",
+      "topic": "Vampire Servant_Adjust Lower_9",
+      "en": "We tried our best at that price... we must suffer for our failure.",
+      "tr": "O fiyata elimizden geleni yaptık... başarısızlığımız için acı çekmeliyiz."
+    },
+    {
+      "id": "VampireServant_AdjustLower_10",
+      "topic": "Vampire Servant_Adjust Lower_10",
+      "en": "We tried our best at that price... we must suffer for our failure.",
+      "tr": "O fiyata elimizden geleni yaptık... başarısızlığımız için acı çekmeliyiz."
+    },
+    {
+      "id": "VampireServant_ApproachFirst",
+      "topic": "Vampire Servant_Approach First",
+      "en": "Master! We are pleased to see you.",
+      "tr": "Efendi! Sizi gördüğümüze memnunuz."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_Random",
+      "topic": "Vampire Servant_Exchange Place_Random",
+      "en": "Your order is placed.",
+      "tr": "Siparişiniz verildi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_2",
+      "topic": "Vampire Servant_Exchange Place_2",
+      "en": "Your order is placed.",
+      "tr": "Siparişiniz verildi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_3",
+      "topic": "Vampire Servant_Exchange Place_3",
+      "en": "Your order is placed.",
+      "tr": "Siparişiniz verildi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_4",
+      "topic": "Vampire Servant_Exchange Place_4",
+      "en": "Your order is placed.",
+      "tr": "Siparişiniz verildi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_5",
+      "topic": "Vampire Servant_Exchange Place_5",
+      "en": "By your command, master.",
+      "tr": "Emriniz üzerine, efendi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_6",
+      "topic": "Vampire Servant_Exchange Place_6",
+      "en": "By your command, master.",
+      "tr": "Emriniz üzerine, efendi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_7",
+      "topic": "Vampire Servant_Exchange Place_7",
+      "en": "By your command, master.",
+      "tr": "Emriniz üzerine, efendi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_8",
+      "topic": "Vampire Servant_Exchange Place_8",
+      "en": "By your command, master.",
+      "tr": "Emriniz üzerine, efendi."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_9",
+      "topic": "Vampire Servant_Exchange Place_9",
+      "en": "Of course. It is done.",
+      "tr": "Elbette. Yapıldı."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_10",
+      "topic": "Vampire Servant_Exchange Place_10",
+      "en": "Of course. It is done.",
+      "tr": "Elbette. Yapıldı."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_11",
+      "topic": "Vampire Servant_Exchange Place_11",
+      "en": "Of course. It is done.",
+      "tr": "Elbette. Yapıldı."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_12",
+      "topic": "Vampire Servant_Exchange Place_12",
+      "en": "Of course. It is done.",
+      "tr": "Elbette. Yapıldı."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_13",
+      "topic": "Vampire Servant_Exchange Place_13",
+      "en": "We are pleased to serve.",
+      "tr": "Hizmet etmekten memnunuz."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_14",
+      "topic": "Vampire Servant_Exchange Place_14",
+      "en": "We are pleased to serve.",
+      "tr": "Hizmet etmekten memnunuz."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_15",
+      "topic": "Vampire Servant_Exchange Place_15",
+      "en": "We are pleased to serve.",
+      "tr": "Hizmet etmekten memnunuz."
+    },
+    {
+      "id": "VampireServant_ExchangePlace_16",
+      "topic": "Vampire Servant_Exchange Place_16",
+      "en": "We are pleased to serve.",
+      "tr": "Hizmet etmekten memnunuz."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_Random",
+      "topic": "Vampire Servant_Exchange Recieve_Random",
+      "en": "Your request has been fulfilled.",
+      "tr": "İsteğiniz yerine getirildi."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_2",
+      "topic": "Vampire Servant_Exchange Recieve_2",
+      "en": "Your request has been fulfilled.",
+      "tr": "İsteğiniz yerine getirildi."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_3",
+      "topic": "Vampire Servant_Exchange Recieve_3",
+      "en": "Your request has been fulfilled.",
+      "tr": "İsteğiniz yerine getirildi."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_4",
+      "topic": "Vampire Servant_Exchange Recieve_4",
+      "en": "Shipment received.",
+      "tr": "Sevkiyat alındı."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_5",
+      "topic": "Vampire Servant_Exchange Recieve_5",
+      "en": "Shipment received.",
+      "tr": "Sevkiyat alındı."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_6",
+      "topic": "Vampire Servant_Exchange Recieve_6",
+      "en": "Shipment received.",
+      "tr": "Sevkiyat alındı."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_7",
+      "topic": "Vampire Servant_Exchange Recieve_7",
+      "en": "Master, your will is done.",
+      "tr": "Efendi, isteğiniz yerine geldi."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_8",
+      "topic": "Vampire Servant_Exchange Recieve_8",
+      "en": "Master, your will is done.",
+      "tr": "Efendi, isteğiniz yerine geldi."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_9",
+      "topic": "Vampire Servant_Exchange Recieve_9",
+      "en": "Master, your will is done.",
+      "tr": "Efendi, isteğiniz yerine geldi."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_10",
+      "topic": "Vampire Servant_Exchange Recieve_10",
+      "en": "Here! We have what you requested.",
+      "tr": "İşte! İstediğinizi getirdik."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_11",
+      "topic": "Vampire Servant_Exchange Recieve_11",
+      "en": "Here! We have what you requested.",
+      "tr": "İşte! İstediğinizi getirdik."
+    },
+    {
+      "id": "VampireServant_ExchangeRecieve_12",
+      "topic": "Vampire Servant_Exchange Recieve_12",
+      "en": "Here! We have what you requested.",
+      "tr": "İşte! İstediğinizi getirdik."
+    },
+    {
+      "id": "VampireServant_Idle_Random",
+      "topic": "Vampire Servant_Idle_Random",
+      "en": "We won't disappoint you. But if we do... you've our permission to beat us most violently.",
+      "tr": "Sizi hayal kırıklığına uğratmayacağız. Ama uğratırsak... bizi en şiddetli şekilde dövmenize izin veriyoruz."
+    },
+    {
+      "id": "VampireServant_Idle_2",
+      "topic": "Vampire Servant_Idle_2",
+      "en": "We won't disappoint you. But if we do... you've our permission to beat us most violently.",
+      "tr": "Sizi hayal kırıklığına uğratmayacağız. Ama uğratırsak... bizi en şiddetli şekilde dövmenize izin veriyoruz."
+    },
+    {
+      "id": "VampireServant_Idle_3",
+      "topic": "Vampire Servant_Idle_3",
+      "en": "The master relaxes at home! It is a good day.",
+      "tr": "Efendi evde dinleniyor! Güzel bir gün."
+    },
+    {
+      "id": "VampireServant_Idle_4",
+      "topic": "Vampire Servant_Idle_4",
+      "en": "The master relaxes at home! It is a good day.",
+      "tr": "Efendi evde dinleniyor! Güzel bir gün."
+    },
+    {
+      "id": "VampireServant_Idle_5",
+      "topic": "Vampire Servant_Idle_5",
+      "en": "The master relaxes at home! It is a good day.",
+      "tr": "Efendi evde dinleniyor! Güzel bir gün."
+    },
+    {
+      "id": "VampireServant_Idle_6",
+      "topic": "Vampire Servant_Idle_6",
+      "en": "May it please you to know, we've not had a single day off since we saw you last.",
+      "tr": "Bilmenizi isteriz, sizi son gördüğümüzden beri tek bir gün izin yapmadık."
+    },
+    {
+      "id": "VampireServant_Idle_7",
+      "topic": "Vampire Servant_Idle_7",
+      "en": "May it please you to know, we've not had a single day off since we saw you last.",
+      "tr": "Bilmenizi isteriz, sizi son gördüğümüzden beri tek bir gün izin yapmadık."
+    },
+    {
+      "id": "VampireServant_Idle_8",
+      "topic": "Vampire Servant_Idle_8",
+      "en": "Look busy... or you'll get it.",
+      "tr": "Meşgul görün... yoksa yersin."
+    },
+    {
+      "id": "VampireServant_Idle_9",
+      "topic": "Vampire Servant_Idle_9",
+      "en": "Look busy... or you'll get it.",
+      "tr": "Meşgul görün... yoksa yersin."
+    },
+    {
+      "id": "VampireServant_Idle_10",
+      "topic": "Vampire Servant_Idle_10",
+      "en": "Look busy... or you'll get it.",
+      "tr": "Meşgul görün... yoksa yersin."
+    },
+    {
+      "id": "VampireServant_Idle_11",
+      "topic": "Vampire Servant_Idle_11",
+      "en": "Minkleton... pull your weight, or we'll both be for the guillotine.",
+      "tr": "Minkleton... payına düşeni yap, yoksa ikimiz de giyotine gideriz."
+    },
+    {
+      "id": "VampireServant_Idle_12",
+      "topic": "Vampire Servant_Idle_12",
+      "en": "Minkleton... pull your weight, or we'll both be for the guillotine.",
+      "tr": "Minkleton... payına düşeni yap, yoksa ikimiz de giyotine gideriz."
+    },
+    {
+      "id": "VampireServant_Idle_13",
+      "topic": "Vampire Servant_Idle_13",
+      "en": "Rest assured, master. Where we come from... a light bashing now and then is important for productivity.",
+      "tr": "İçiniz rahat olsun efendi. Geldiğimiz yerde ara sıra hafif bir dayak verimlilik için önemlidir."
+    },
+    {
+      "id": "VampireServant_Idle_14",
+      "topic": "Vampire Servant_Idle_14",
+      "en": "Rest assured, master. Where we come from... a light bashing now and then is important for productivity.",
+      "tr": "İçiniz rahat olsun efendi. Geldiğimiz yerde ara sıra hafif bir dayak verimlilik için önemlidir."
+    },
+    {
+      "id": "VampireServant_Idle_15",
+      "topic": "Vampire Servant_Idle_15",
+      "en": "Rest assured, master. Where we come from... a light bashing now and then is important for productivity.",
+      "tr": "İçiniz rahat olsun efendi. Geldiğimiz yerde ara sıra hafif bir dayak verimlilik için önemlidir."
+    },
+    {
+      "id": "VampireServant_Idle_16",
+      "topic": "Vampire Servant_Idle_16",
+      "en": "I've stared into the void and seen the darkness stare back... but in you, master... I see only light!",
+      "tr": "Boşluğa baktım ve karanlığın bana geri baktığını gördüm... ama sizde, efendi... yalnızca ışık görüyorum!"
+    },
+    {
+      "id": "VampireServant_Idle_17",
+      "topic": "Vampire Servant_Idle_17",
+      "en": "I've stared into the void and seen the darkness stare back... but in you, master... I see only light!",
+      "tr": "Boşluğa baktım ve karanlığın bana geri baktığını gördüm... ama sizde, efendi... yalnızca ışık görüyorum!"
+    },
+    {
+      "id": "VampireServant_IdleWetWilly_Random",
+      "topic": "Vampire Servant_Idle Wet Willy_Random",
+      "en": "Oof. Minkleton you little bastard...",
+      "tr": "Of. Minkleton seni küçük piç..."
+    },
+    {
+      "id": "VampireServant_IdleWetWilly_2",
+      "topic": "Vampire Servant_Idle Wet Willy_2",
+      "en": "Oof. Minkleton you little bastard...",
+      "tr": "Of. Minkleton seni küçük piç..."
+    },
+    {
+      "id": "VampireServant_IdleWetWilly_3",
+      "topic": "Vampire Servant_Idle Wet Willy_3",
+      "en": "Oof. Minkleton you little bastard...",
+      "tr": "Of. Minkleton seni küçük piç..."
+    },
+    {
+      "id": "VampireServant_IdleWetWilly_4",
+      "topic": "Vampire Servant_Idle Wet Willy_4",
+      "en": "Not now, Minkleton... not, now.",
+      "tr": "Şimdi değil, Minkleton... şimdi değil."
+    },
+    {
+      "id": "VampireServant_IdleWetWilly_5",
+      "topic": "Vampire Servant_Idle Wet Willy_5",
+      "en": "Not now, Minkleton... not, now.",
+      "tr": "Şimdi değil, Minkleton... şimdi değil."
+    },
+    {
+      "id": "VampireServant_IdleWetWilly_6",
+      "topic": "Vampire Servant_Idle Wet Willy_6",
+      "en": "Ugh. Forgive us, master... he's a pest.",
+      "tr": "Off. Bizi bağışlayın efendi... o bir baş belası."
+    },
+    {
+      "id": "VampireServant_IdleWetWilly_7",
+      "topic": "Vampire Servant_Idle Wet Willy_7",
+      "en": "Ugh. Forgive us, master... he's a pest.",
+      "tr": "Off. Bizi bağışlayın efendi... o bir baş belası."
+    },
+    {
+      "id": "VampireServant_ListSale_Random",
+      "topic": "Vampire Servant_List Sale_Random",
+      "en": "We shall not fail you, master.",
+      "tr": "Size başarısız olmayacağız, efendi."
+    },
+    {
+      "id": "VampireServant_ListSale_2",
+      "topic": "Vampire Servant_List Sale_2",
+      "en": "We shall not fail you, master.",
+      "tr": "Size başarısız olmayacağız, efendi."
+    },
+    {
+      "id": "VampireServant_ListSale_3",
+      "topic": "Vampire Servant_List Sale_3",
+      "en": "We live to serve.",
+      "tr": "Hizmet etmek için yaşıyoruz."
+    },
+    {
+      "id": "VampireServant_ListSale_4",
+      "topic": "Vampire Servant_List Sale_4",
+      "en": "We live to serve.",
+      "tr": "Hizmet etmek için yaşıyoruz."
+    },
+    {
+      "id": "VampireServant_ApproachSubs_Random",
+      "topic": "Vampire Servant_Approach Subs_Random",
+      "en": "Welcome back, master!",
+      "tr": "Tekrar hoş geldiniz, efendi!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_2",
+      "topic": "Vampire Servant_Approach Subs_2",
+      "en": "Welcome back, master!",
+      "tr": "Tekrar hoş geldiniz, efendi!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_3",
+      "topic": "Vampire Servant_Approach Subs_3",
+      "en": "Welcome back, master!",
+      "tr": "Tekrar hoş geldiniz, efendi!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_4",
+      "topic": "Vampire Servant_Approach Subs_4",
+      "en": "You look splendid today! Have you lost weight, master?",
+      "tr": "Bugün harika görünüyorsunuz! Kilo mu verdiniz, efendi?"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_5",
+      "topic": "Vampire Servant_Approach Subs_5",
+      "en": "You look splendid today! Have you lost weight, master?",
+      "tr": "Bugün harika görünüyorsunuz! Kilo mu verdiniz, efendi?"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_6",
+      "topic": "Vampire Servant_Approach Subs_6",
+      "en": "The master returns!",
+      "tr": "Efendi döndü!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_7",
+      "topic": "Vampire Servant_Approach Subs_7",
+      "en": "The master returns!",
+      "tr": "Efendi döndü!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_8",
+      "topic": "Vampire Servant_Approach Subs_8",
+      "en": "The master returns!",
+      "tr": "Efendi döndü!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_9",
+      "topic": "Vampire Servant_Approach Subs_9",
+      "en": "Your posture is astounding!",
+      "tr": "Duruşunuz şaşırtıcı!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_10",
+      "topic": "Vampire Servant_Approach Subs_10",
+      "en": "Your posture is astounding!",
+      "tr": "Duruşunuz şaşırtıcı!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_11",
+      "topic": "Vampire Servant_Approach Subs_11",
+      "en": "Your posture is astounding!",
+      "tr": "Duruşunuz şaşırtıcı!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_12",
+      "topic": "Vampire Servant_Approach Subs_12",
+      "en": "Behold, perfection approaches!",
+      "tr": "Bakın, mükemmellik yaklaşıyor!"
+    },
+    {
+      "id": "VampireServant_ApproachSubs_13",
+      "topic": "Vampire Servant_Approach Subs_13",
+      "en": "Behold, perfection approaches!",
+      "tr": "Bakın, mükemmellik yaklaşıyor!"
+    },
+    {
+      "id": "VampireServant_ThrowOut_Random",
+      "topic": "Vampire Servant_Throw Out_Random",
+      "en": "Minkleton! Stop that!",
+      "tr": "Minkleton! Bırak şunu!"
+    },
+    {
+      "id": "VampireServant_ThrowOut_2",
+      "topic": "Vampire Servant_Throw Out_2",
+      "en": "Minkleton! Stop that!",
+      "tr": "Minkleton! Bırak şunu!"
+    },
+    {
+      "id": "VampireServant_ThrowOut_3",
+      "topic": "Vampire Servant_Throw Out_3",
+      "en": "Minkleton! Stop that!",
+      "tr": "Minkleton! Bırak şunu!"
+    },
+    {
+      "id": "VampireServant_ThrowOut_4",
+      "topic": "Vampire Servant_Throw Out_4",
+      "en": "Minkleton! Stop that!",
+      "tr": "Minkleton! Bırak şunu!"
+    },
+    {
+      "id": "VampireServant_ThrowOut_5",
+      "topic": "Vampire Servant_Throw Out_5",
+      "en": "Ugh... you're pushing my limits, Minkleton.",
+      "tr": "Off... sabrımı zorluyorsun, Minkleton."
+    },
+    {
+      "id": "VampireServant_ThrowOut_6",
+      "topic": "Vampire Servant_Throw Out_6",
+      "en": "Ugh... you're pushing my limits, Minkleton.",
+      "tr": "Off... sabrımı zorluyorsun, Minkleton."
+    },
+    {
+      "id": "VampireServant_ThrowOut_7",
+      "topic": "Vampire Servant_Throw Out_7",
+      "en": "Ugh... you're pushing my limits, Minkleton.",
+      "tr": "Off... sabrımı zorluyorsun, Minkleton."
+    },
+    {
+      "id": "VampireServant_ThrowOut_8",
+      "topic": "Vampire Servant_Throw Out_8",
+      "en": "Oh dear... you better pick all that up.",
+      "tr": "Hay aksi... şunların hepsini toplasan iyi olur."
+    },
+    {
+      "id": "VampireServant_ThrowOut_9",
+      "topic": "Vampire Servant_Throw Out_9",
+      "en": "Oh dear... you better pick all that up.",
+      "tr": "Hay aksi... şunların hepsini toplasan iyi olur."
+    },
+    {
+      "id": "VampireServant_ThrowOut_10",
+      "topic": "Vampire Servant_Throw Out_10",
+      "en": "Oh dear... you better pick all that up.",
+      "tr": "Hay aksi... şunların hepsini toplasan iyi olur."
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_Random",
+      "topic": "Vampire Servant_Buy Other Hideout_Random",
+      "en": "Now... be gone from here!",
+      "tr": "Şimdi... defol buradan!"
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_2",
+      "topic": "Vampire Servant_Buy Other Hideout_2",
+      "en": "Now... be gone from here!",
+      "tr": "Şimdi... defol buradan!"
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_3",
+      "topic": "Vampire Servant_Buy Other Hideout_3",
+      "en": "The Master is pleased to have had your custom.",
+      "tr": "Efendi müşterinizden memnun kaldı."
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_4",
+      "topic": "Vampire Servant_Buy Other Hideout_4",
+      "en": "The Master is pleased to have had your custom.",
+      "tr": "Efendi müşterinizden memnun kaldı."
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_5",
+      "topic": "Vampire Servant_Buy Other Hideout_5",
+      "en": "The Master is pleased to have had your custom.",
+      "tr": "Efendi müşterinizden memnun kaldı."
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_6",
+      "topic": "Vampire Servant_Buy Other Hideout_6",
+      "en": "Minkleton...did they steal anything?",
+      "tr": "Minkleton... bir şey çaldılar mı?"
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_7",
+      "topic": "Vampire Servant_Buy Other Hideout_7",
+      "en": "Minkleton...did they steal anything?",
+      "tr": "Minkleton... bir şey çaldılar mı?"
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_8",
+      "topic": "Vampire Servant_Buy Other Hideout_8",
+      "en": "Minkleton...did they steal anything?",
+      "tr": "Minkleton... bir şey çaldılar mı?"
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_9",
+      "topic": "Vampire Servant_Buy Other Hideout_9",
+      "en": "Go on then. Take it and get out of here!",
+      "tr": "Hadi bakalım. Al ve defol buradan!"
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_10",
+      "topic": "Vampire Servant_Buy Other Hideout_10",
+      "en": "Go on then. Take it and get out of here!",
+      "tr": "Hadi bakalım. Al ve defol buradan!"
+    },
+    {
+      "id": "VampireServant_BuyOtherHideout_11",
+      "topic": "Vampire Servant_Buy Other Hideout_11",
+      "en": "Go on then. Take it and get out of here!",
+      "tr": "Hadi bakalım. Al ve defol buradan!"
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_Random",
+      "topic": "Vampire Servant_Open Other Shop_Random",
+      "en": "Keep your hands to yourself while in the Master's home!",
+      "tr": "Efendinin evindeyken ellerini başkasına dokundurma!"
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_2",
+      "topic": "Vampire Servant_Open Other Shop_2",
+      "en": "Keep your hands to yourself while in the Master's home!",
+      "tr": "Efendinin evindeyken ellerini başkasına dokundurma!"
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_3",
+      "topic": "Vampire Servant_Open Other Shop_3",
+      "en": "Finally... you've arrived.",
+      "tr": "Sonunda... geldiniz."
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_4",
+      "topic": "Vampire Servant_Open Other Shop_4",
+      "en": "Finally... you've arrived.",
+      "tr": "Sonunda... geldiniz."
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_5",
+      "topic": "Vampire Servant_Open Other Shop_5",
+      "en": "Ah yes... we've been expecting you.",
+      "tr": "Ah evet... sizi bekliyorduk."
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_6",
+      "topic": "Vampire Servant_Open Other Shop_6",
+      "en": "Ah yes... we've been expecting you.",
+      "tr": "Ah evet... sizi bekliyorduk."
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_7",
+      "topic": "Vampire Servant_Open Other Shop_7",
+      "en": "Ah yes... we've been expecting you.",
+      "tr": "Ah evet... sizi bekliyorduk."
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_8",
+      "topic": "Vampire Servant_Open Other Shop_8",
+      "en": "Minkleton! We have... visitors.",
+      "tr": "Minkleton! Ziyaretçilerimiz... var."
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_9",
+      "topic": "Vampire Servant_Open Other Shop_9",
+      "en": "Minkleton! We have... visitors.",
+      "tr": "Minkleton! Ziyaretçilerimiz... var."
+    },
+    {
+      "id": "VampireServant_OpenOtherShop_10",
+      "topic": "Vampire Servant_Open Other Shop_10",
+      "en": "Minkleton! We have... visitors.",
+      "tr": "Minkleton! Ziyaretçilerimiz... var."
+    },
+    {
+      "id": "VampireServant_Sold_Random",
+      "topic": "Vampire Servant_Sold_Random",
+      "en": "We've done it, master!",
+      "tr": "Başardık, efendi!"
+    },
+    {
+      "id": "VampireServant_Sold_2",
+      "topic": "Vampire Servant_Sold_2",
+      "en": "We've done it, master!",
+      "tr": "Başardık, efendi!"
+    },
+    {
+      "id": "VampireServant_Sold_3",
+      "topic": "Vampire Servant_Sold_3",
+      "en": "We've done it, master!",
+      "tr": "Başardık, efendi!"
+    },
+    {
+      "id": "VampireServant_Sold_4",
+      "topic": "Vampire Servant_Sold_4",
+      "en": "We shall live to see another day!",
+      "tr": "Bir gün daha yaşayacağız!"
+    },
+    {
+      "id": "VampireServant_Sold_5",
+      "topic": "Vampire Servant_Sold_5",
+      "en": "We shall live to see another day!",
+      "tr": "Bir gün daha yaşayacağız!"
+    },
+    {
+      "id": "VampireServant_Sold_6",
+      "topic": "Vampire Servant_Sold_6",
+      "en": "We shall live to see another day!",
+      "tr": "Bir gün daha yaşayacağız!"
+    },
+    {
+      "id": "VampireServant_Sold_7",
+      "topic": "Vampire Servant_Sold_7",
+      "en": "Task accomplished!",
+      "tr": "Görev tamam!"
+    },
+    {
+      "id": "VampireServant_Sold_8",
+      "topic": "Vampire Servant_Sold_8",
+      "en": "Task accomplished!",
+      "tr": "Görev tamam!"
+    },
+    {
+      "id": "VampireServant_Sold_9",
+      "topic": "Vampire Servant_Sold_9",
+      "en": "Task accomplished!",
+      "tr": "Görev tamam!"
+    },
+    {
+      "id": "VampireServant_Sold_10",
+      "topic": "Vampire Servant_Sold_10",
+      "en": "Behold! Success!",
+      "tr": "Bakın! Başarı!"
+    },
+    {
+      "id": "VampireServant_Sold_11",
+      "topic": "Vampire Servant_Sold_11",
+      "en": "Behold! Success!",
+      "tr": "Bakın! Başarı!"
+    },
+    {
+      "id": "VampireServant_Sold_12",
+      "topic": "Vampire Servant_Sold_12",
+      "en": "Sold to a happy customer!",
+      "tr": "Mutlu bir müşteriye satıldı!"
+    },
+    {
+      "id": "VampireServant_Sold_13",
+      "topic": "Vampire Servant_Sold_13",
+      "en": "Sold to a happy customer!",
+      "tr": "Mutlu bir müşteriye satıldı!"
+    },
+    {
+      "id": "VampireServant_Sold_14",
+      "topic": "Vampire Servant_Sold_14",
+      "en": "Sold to a happy customer!",
+      "tr": "Mutlu bir müşteriye satıldı!"
+    },
+    {
+      "id": "VampireServant_Sold_15",
+      "topic": "Vampire Servant_Sold_15",
+      "en": "We've a victim... I mean, a buyer!",
+      "tr": "Bir kurbanımız var... yani alıcımız!"
+    },
+    {
+      "id": "VampireServant_Sold_16",
+      "topic": "Vampire Servant_Sold_16",
+      "en": "We've a victim... I mean, a buyer!",
+      "tr": "Bir kurbanımız var... yani alıcımız!"
+    },
+    {
+      "id": "VampireServant_SoldAway_Random",
+      "topic": "Vampire Servant_Sold Away_Random",
+      "en": "Master! We've good news!",
+      "tr": "Efendi! İyi haberlerimiz var!"
+    },
+    {
+      "id": "VampireServant_SoldAway_2",
+      "topic": "Vampire Servant_Sold Away_2",
+      "en": "Master! We've good news!",
+      "tr": "Efendi! İyi haberlerimiz var!"
+    },
+    {
+      "id": "VampireServant_SoldAway_3",
+      "topic": "Vampire Servant_Sold Away_3",
+      "en": "Master! We've good news!",
+      "tr": "Efendi! İyi haberlerimiz var!"
+    },
+    {
+      "id": "VampireServant_SoldAway_4",
+      "topic": "Vampire Servant_Sold Away_4",
+      "en": "We got it sold, master!",
+      "tr": "Sattık, efendi!"
+    },
+    {
+      "id": "VampireServant_SoldAway_5",
+      "topic": "Vampire Servant_Sold Away_5",
+      "en": "We got it sold, master!",
+      "tr": "Sattık, efendi!"
+    },
+    {
+      "id": "VampireServant_SoldAway_6",
+      "topic": "Vampire Servant_Sold Away_6",
+      "en": "We got it sold, master!",
+      "tr": "Sattık, efendi!"
+    },
+    {
+      "id": "VampireServant_SoldAway_7",
+      "topic": "Vampire Servant_Sold Away_7",
+      "en": "Your wish was our command!",
+      "tr": "Dileğiniz bizim için emirdi!"
+    },
+    {
+      "id": "VampireServant_SoldAway_8",
+      "topic": "Vampire Servant_Sold Away_8",
+      "en": "Your wish was our command!",
+      "tr": "Dileğiniz bizim için emirdi!"
+    },
+    {
+      "id": "VampireServant_SoldAway_9",
+      "topic": "Vampire Servant_Sold Away_9",
+      "en": "May it please you master, we moved your goods.",
+      "tr": "Memnuniyetle bildirelim efendi, mallarınızı sattık."
+    },
+    {
+      "id": "VampireServant_SoldAway_10",
+      "topic": "Vampire Servant_Sold Away_10",
+      "en": "May it please you master, we moved your goods.",
+      "tr": "Memnuniyetle bildirelim efendi, mallarınızı sattık."
+    },
+    {
+      "id": "VampireServant_Gossip",
+      "topic": "Vampire Servant_Gossip",
+      "en": "You... ask us... such a question? You care to know? We are not worthy of such compassion! \r\n\r\nMy brother and I... we were bound for Pondium to serve a master with quite a reputation... But it seems fate intervened. The ship sank and we... we floated our way across the sea in a barrel. \r\n\r\nA couple of our brothers... well... they didn't make it. But they meant our survival, at least. Once we landed ashore... we were Masterless. A fate worse than death. We fought each other bloody out of sheer anger and confusion. \r\n\r\nThen you appeared... a light in the darkness. You saved us, master. And so... we are... <i>{eternally} grateful.",
+      "tr": "Siz... bize... böyle bir şey mi soruyorsunuz? Bilmek mi istiyorsunuz? Böyle bir şefkate layık değiliz!\r\n\r\nKardeşim ve ben... oldukça şöhretli bir efendiye hizmet etmek için Pondium'a gidiyorduk... Ama kader araya girdi. Gemi battı ve biz... bir fıçının içinde denizde yüzdük.\r\n\r\nBirkaç kardeşimiz... şey... başaramadı. Ama en azından hayatta kalmamız onlar sayesindeydi. Karaya çıktığımızda... Efendisizdik. Ölümden beter bir akıbet. Öfke ve şaşkınlıkla birbirimizi kanlar içinde bırakana kadar dövüştük.\r\n\r\nSonra siz çıkageldiniz... karanlıkta bir ışık. Bizi kurtardınız, efendi. Ve bu yüzden... biz... <i>{sonsuza dek} minnettarız."
+    }
+  ]
+}

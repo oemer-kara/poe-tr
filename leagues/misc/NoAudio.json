@@ -1,0 +1,300 @@
+{
+  "npc": "NoAudio",
+  "league": "misc",
+  "dialogues": [
+    {
+      "id": "GraviciusDescent2Intro",
+      "topic": "Gravicius Descent 2Intro",
+      "en": "There is no turning back now. The Trial has begun, and death waits for no one.\r\n\r\nDescend into the depths and conquer the demons within, and your valiant efforts will be immortalised in the hearts and minds of our patrons. But only the worthy will return alive and triumphant.\r\n\r\nGod be with you, brave challenger.",
+      "tr": "Artık geri dönüş yok. Sınav başladı ve ölüm kimseyi beklemez.\r\n\r\nDerinliklere in ve içindeki iblisleri yen; cesur çabaların hamilerimizin kalplerinde ve zihinlerinde ölümsüzleşecek. Ama yalnızca layık olanlar canlı ve muzaffer dönecek.\r\n\r\nTanrı seninle olsun, cesur meydan okuyucu."
+    },
+    {
+      "id": "GraviciusDescent2Aggro",
+      "topic": "Gravicius Descent 2Aggro",
+      "en": "Incurable fool! You will not be the one to complete this Trial!",
+      "tr": "Çaresiz aptal! Bu Sınav'ı tamamlayacak kişi sen olmayacaksın!"
+    },
+    {
+      "id": "ShaperTrueDefeat2_NoAudio",
+      "topic": "Shaper True Defeat 2_No Audio",
+      "en": "The creature... Gods, how could we have known...?",
+      "tr": "Yaratık... Tanrılar, bunu nasıl bilebilirdik...?"
+    },
+    {
+      "id": "ShaperTrueDefeat3_NoAudio",
+      "topic": "Shaper True Defeat 3_No Audio",
+      "en": "I'm so glad to see your face again.",
+      "tr": "Yüzünü yeniden gördüğüme çok sevindim."
+    },
+    {
+      "id": "ShaperTrueDefeat4_NoAudio",
+      "topic": "Shaper True Defeat 4_No Audio",
+      "en": "Zana, my study... you must unlock my private study!",
+      "tr": "Zana, çalışma odam... özel çalışma odamı açmalısın!"
+    },
+    {
+      "id": "ShaperTrueDefeat5_NoAudio",
+      "topic": "Shaper True Defeat 5_No Audio",
+      "en": "The weapon, it's our only chance! I have the key here somewhere... ah!",
+      "tr": "Silah, tek şansımız o! Anahtar burada bir yerde olmalı... ah!"
+    },
+    {
+      "id": "ShaperTrueDefeat6_NoAudio",
+      "topic": "Shaper True Defeat 6_No Audio",
+      "en": "Foul beast! Once more into the abyss with you!",
+      "tr": "Pis canavar! Seni bir kez daha uçuruma gönderiyorum!"
+    },
+    {
+      "id": "ShaperTrueDefeat7_NoAudio",
+      "topic": "Shaper True Defeat 7_No Audio",
+      "en": "Argh! No, my mind! My memories... fading... Argh!",
+      "tr": "Argh! Hayır, zihnim! Anılarım... siliniyor... Argh!"
+    },
+    {
+      "id": "ShaperMemoryFragment1",
+      "topic": "Shaper Memory Fragment 1",
+      "en": "I am Valdo Caeserius, chief Arkhon of the Oriath academy in Theopolis. Servant of the High Templar Venarius.\r\n\r\nI begin these writings as a record of events transpired, in hopes that the penning of such horrors will help bring sense to the matters at present. Some time ago, I was commissioned in the repairing of a strange device delivered into my hands. A golden machine found broken in the ruins of Wraeclast. Believing it to contain some dark infernal secret, the High Templar asked that I restore it and weaponize whatever powers it might contain.\r\n\r\nThough I saw it as mostly inconsequential at the time, it is worth noting, my daughter, a quiet young thing of five, suffered nightmares and tantrums unlike any I'd seen, during those former weeks I spent working on the device. I'd assumed that she missed her mother and was going through a rough patch grieving. Now, however, I can't help but wonder if perhaps it was a sign.\r\n\r\nI'd considered refusing Venarius, though not in any serious nature. Though my personal politics remain my own, I've often struggled to follow his instructions and rule – filled with such malice and hunger. Regretfully, I accepted his orders, for I know of many families who have refused the High Templar before. They have all vanished now.",
+      "tr": "Ben Valdo Caeserius, Theopolis'teki Oriath akademisinin baş Arkhon'uyum. Yüce Tapınakçı Venarius'un hizmetkârı.\r\n\r\nBu yazılara olup bitenlerin kaydı olarak başlıyorum; bu dehşetleri kaleme almanın şu anki meseleleri anlamlandırmaya yardımcı olacağını umuyorum. Bir süre önce elime teslim edilen garip bir aletin onarımıyla görevlendirildim. Wraeclast'ın kalıntılarında kırık bulunmuş altın bir makine. İçinde karanlık, cehennemî bir sır taşıdığına inanan Yüce Tapınakçı onu onarmamı ve içerdiği her ne güç varsa silahlaştırmamı istedi.\r\n\r\nO sırada çoğunlukla önemsiz görsem de belirtmekte fayda var: aleti onardığım o ilk haftalarda beş yaşındaki sessiz kızım hiç görmediğim kâbuslar ve nöbetler geçirdi. Annesini özlediğini ve yas yüzünden zor bir dönemden geçtiğini sanmıştım. Ama şimdi, bunun bir işaret olup olmadığını düşünmeden edemiyorum.\r\n\r\nVenarius'u reddetmeyi düşünmüştüm, gerçi ciddi bir biçimde değil. Kişisel siyasetim bana ait olsa da onun talimatlarına ve yönetimine uymakta, bu kadar kin ve açlık dolu bir yönetime uymakta sık sık zorlandım. Ne yazık ki emirlerini kabul ettim, çünkü Yüce Tapınakçı'yı reddetmiş pek çok aile biliyorum. Hepsi şimdi ortadan kayboldu."
+    },
+    {
+      "id": "ShaperMemoryFragment2",
+      "topic": "Shaper Memory Fragment 2",
+      "en": "The device lay on my work table, shattered and in pieces. I'm ashamed to admit now that not once did I ask of what design it belonged to. Rather, I busied myself on all the little pieces, ignoring the sum of its parts. I pondered on how it had been structured for days on end, until at last, a creeping dread submerged me.\r\n\r\nI was unable to rebuild this relic – whatever it was. Though it seemed to be mostly functioning, something... important appeared to be missing. Worse still, it seemed as if the part required, well... it didn't exist. Not in our reality anyhow. The thing that made it tick, the thing that was mysteriously vacant, I could only conceive of in the half-baked imaginings of my own mind.\r\n\r\nMy thoughts felt like a fleeting dream during the first few minutes of waking. I worked tirelessly in search of answers, exhausting myself beyond what I'd ever done before, until finally, at the base of that cruel device, I fell into a deep, deep sleep.",
+      "tr": "Alet çalışma masamın üzerinde parçalanmış hâlde duruyordu. Utanarak itiraf ediyorum ki hangi tasarıma ait olduğunu bir kez bile sormadım. Bunun yerine parçalarla uğraştım, toplamlarını görmezden geldim. Nasıl yapılandığını günlerce düşündüm, sonunda sinsi bir korku beni kapladı.\r\n\r\nBu kalıntıyı, her neyse, yeniden inşa edemedim. Çoğunlukla çalışıyor görünse de önemli bir şey eksikti. Daha da kötüsü, gereken parça... yoktu. En azından bizim gerçekliğimizde. Onu çalıştıran, gizemli biçimde boş olan şeyi ancak kendi zihnimin yarım yamalak hayallerinde kavrayabiliyordum.\r\n\r\nDüşüncelerim uyanışın ilk dakikalarındaki geçici bir rüya gibiydi. Cevap aramak için yorulmak bilmeden çalıştım, eskiden hiç olmadığım kadar bitkin düştüm ve sonunda o zalim aletin dibinde derin, çok derin bir uykuya daldım."
+    },
+    {
+      "id": "ShaperMemoryFragment3",
+      "topic": "Shaper Memory Fragment 3",
+      "en": "I awoke in the most beautiful of places. The skies were blue, unlike the greyness of Oriath. Birds fluttered through the air, singing pleasantly. Around me, a warm wind brushed my face, and tall grass tickled playfully against my skin. I couldn't know where I was, though even then I suspected the place was somehow connected to the infernal mechanism lying dormant on my workbench.\r\n\r\nAs I wandered this strange new land, I felt a growing sense of realization that I was not alone. Exploring the fields of tall grass, I sought a peace within the brush. It was in that moment that I met a fellow wanderer. It was a Shade - a whisper of embodied smoke, barely heard or seen amongst the vegetation. It rose and spoke to me not through language, but through thoughts and pictures, colours and emotions, bursting into my mind like water, billowing up through cracks in the earth.\r\n\r\nThe Shade welcomed me to its land and asked how it was that I arrived. Eager for answers, I found myself enthusiastically volunteering information in detail of Oriath, of my daughter and of course, the strange and mysterious device I suspected had lead me to this place.",
+      "tr": "En güzel yerde uyandım. Gökyüzü Oriath'ın grisinden farklı olarak maviydi. Kuşlar havada çırpınarak hoş hoş ötüyordu. Etrafımda ılık bir rüzgâr yüzümü okşuyor, uzun otlar tenime oyuncu oyuncu değiyordu. Nerede olduğumu bilemiyordum, ama o zaman bile burasının çalışma masamda yatan cehennemî mekanizmayla bir şekilde bağlantılı olduğundan şüphelenmiştim.\r\n\r\nBu garip yeni diyarda gezinirken yalnız olmadığıma dair bir sezgi büyüdü. Uzun otların arasında huzur ararken bir yol arkadaşıyla karşılaştım. Bir Gölge'ydi; bitki örtüsünün arasında zar zor duyulan ya da görülen, cisimleşmiş bir duman fısıltısı. Yükselip bana dille değil, düşüncelerle, görüntülerle, renklerle ve duygularla konuştu; zihnimde su gibi patladı, yerin çatlaklarından kabarıp yükseldi.\r\n\r\nGölge beni diyarına karşıladı ve oraya nasıl geldiğimi sordu. Cevap arayan ben, Oriath'tan, kızımdan ve elbette beni buraya getirdiğinden şüphelendiğim garip, gizemli aletten ayrıntılı biçimde heyecanla söz ettim."
+    },
+    {
+      "id": "ShaperMemoryFragment4",
+      "topic": "Shaper Memory Fragment 4",
+      "en": "The Shade nodded thoughtfully. It knew of the device. The machine was a doorway between my world and the dreamlands, I was told. The device had been lost. Broken and torn apart by villains and thieves. The Shade was overjoyed to hear it found, and offered to help me rebuild that final missing part.\r\n\r\nIt seemed too good to be true. We would open the gateway between worlds, and then, all the goodness of these lands would flow out into Oriath leading us into a new age of prosperity. I agreed wholeheartedly – for I feared, and I still do fear, what will become of my daughter under High Templar Venarius' reign. All that the Shade asked of me was to return the favour, when the time came.\r\n\r\nAnd as I lay down in the cool grass bathing myself in the soothing sun, I found that sleep once more took my body, only this time, when I closed my eyes there, I also opened them in the cold, empty darkness of my study...",
+      "tr": "Gölge düşünceli düşünceli başını salladı. Aleti tanıyordu. Bana makinenin dünyam ile rüya diyarları arasında bir kapı olduğu söylendi. Alet kaybolmuştu. Kötüler ve hırsızlar tarafından kırılıp parçalanmıştı. Gölge bulunduğunu duyunca çok sevindi ve son eksik parçayı yeniden inşa etmeme yardım etmeyi teklif etti.\r\n\r\nGerçek olamayacak kadar iyi görünüyordu. Dünyalar arasındaki geçidi açacaktık, sonra bu diyarların bütün iyiliği Oriath'a akıp bizi yeni bir refah çağına götürecekti. Bütün kalbimle kabul ettim, çünkü kızımın Yüce Tapınakçı Venarius'un yönetiminde ne olacağından korkuyordum, hâlâ da korkuyorum. Gölge'nin benden istediği tek şey, zamanı geldiğinde iyiliğine karşılık vermemdi.\r\n\r\nSerin otlara uzanıp güneşin yatıştırıcı sıcağında yıkanırken uykunun bedenimi bir kez daha ele geçirdiğini gördüm; ama bu sefer orada gözlerimi kapattığımda, çalışma odamın soğuk, boş karanlığında da gözlerimi açtım..."
+    },
+    {
+      "id": "ShaperMemoryFragment5",
+      "topic": "Shaper Memory Fragment 5",
+      "en": "Weeks passed. The sun set and the moon rose countless times. And every night, I found myself asleep at the foot of the strange device, awoken to the reality of another world inside my own. I would transition into the dreamlands.\r\n\r\nIn my sleep, I would apprentice myself to the Shade, allowing it to teach me the ways of this strange place. I learnt how to shape and build things from my imagination, forming them in thin air as if by some great, thaumaturgical marvel. It was through this tempering of the mind that I, under its instructions began rebuilding the missing component of the device. And most exciting of all, how to transport such phantasmagorical treasures back into the world of man. \r\n\r\nWhen High Templar Venarius visited during Oriath hours, I'd lie to him and make excuses. Arrogantly, I didn't want him to know of the power I'd uncovered. I wanted these dreamlands to be my secret, to belong to me and me alone. Not even my daughter could know...",
+      "tr": "Haftalar geçti. Güneş sayısız kez battı, ay sayısız kez doğdu. Her gece kendimi garip aletin dibinde uyurken buluyordum; kendi dünyamın içinde başka bir dünyanın gerçekliğine uyanıyor, rüya diyarlarına geçiyordum.\r\n\r\nUykumda Gölge'ye çıraklık ediyor, bu garip yerin yollarını öğrenmesine izin veriyordum. Hayal gücümden bir şeyler şekillendirip inşa etmeyi öğrendim; sanki büyük bir mucize sanatıyla ince havadan biçimler çıkarıyordum. Zihnin bu şekilde terbiye edilmesiyle, onun talimatları altında aletin eksik parçasını yeniden inşa etmeye başladım. En heyecan vericisi de bu hayalî hazineleri insanların dünyasına geri taşımayı öğrenmekti.\r\n\r\nYüce Tapınakçı Venarius Oriath saatlerinde ziyarete geldiğinde ona yalan söyler, mazeretler uydururdum. Kibirli bir şekilde, keşfettiğim gücü bilmesini istemiyordum. Bu rüya diyarlarının benim sırrım olmasını, yalnızca bana ait olmasını istiyordum. Kızım bile bilemezdi..."
+    },
+    {
+      "id": "ShaperMemoryFragment6",
+      "topic": "Shaper Memory Fragment 6",
+      "en": "The day came when the missing part of the great device had finally been formed. A bizarre segment meant to hold mystical images of ancient maps. It was on this day that the Shade requested its one favour.\r\n\r\nI was shown suddenly images of the past, of the Shade's once proud rule as King of all the dreamlands. I saw his good and noble kingdom, and the shadow that fell upon his domain. A sect of hateful men and women – The Watchers of Decay rose up to destroy the Shade. Questing to control the land, these terrorists fashioned a powerful blade meant to divorce the King's spirit from his body and curse it to wander his former kingdom while his body blistered in stone.\r\n\r\nI was mortified! How could people do such cruel things to this humble creature? And where were these villains now? Had they been the same ones whom had made off with the device? Had they been the ones who severed the connection between worlds and ruined its function?\r\n\r\nThe Shade led me deep into a dark forest and revealed to me in the depths of a forgotten cave, a statue, cast from black marble, pierced by what I assumed to be the very same sword from my visions. The effigy was frightening. Utterly terrifying to behold. The creature it depicted – a violent and abhorrent thing, stood amidst an altar of ancient wood and bone. I felt a chill go up my spine as in that moment, the Shade closed in behind...",
+      "tr": "Büyük aletin eksik parçasının nihayet şekillendiği gün geldi. Eski haritaların mistik görüntülerini tutmak için tasarlanmış tuhaf bir bölüm. Gölge'nin tek iyiliğini istediği gün işte o gündü.\r\n\r\nBirdenbire bana geçmişin görüntüleri gösterildi; Gölge'nin bütün rüya diyarlarının Kralı olarak bir zamanlar gururlu hükümdarlığı. Onun iyi, asil krallığını ve diyarının üzerine düşen gölgeyi gördüm. Nefret dolu bir erkek ve kadın tarikatı, Çürümenin Gözcüleri, Gölge'yi yok etmek için ayaklandı. Diyara hükmetmek isteyen bu teröristler, Kral'ın ruhunu bedeninden ayırıp eski krallığında dolaşmaya lanetleyecek, bedenini ise taşta kabarcıklandıracak güçlü bir kılıç yaptılar.\r\n\r\nDehşete kapıldım! İnsanlar bu mütevazı yaratığa nasıl böyle zalimce şeyler yapabilirdi? Peki bu kötüler şimdi neredeydi? Aleti götürenler de onlar mıydı? Dünyalar arasındaki bağlantıyı kesip işlevini mahveden de onlar mıydı?\r\n\r\nGölge beni karanlık bir ormanın derinliklerine götürdü ve unutulmuş bir mağaranın dibinde bana bir heykel gösterdi; siyah mermerden dökülmüş, görümlerimde gördüğüm kılıcın aynısı olduğunu sandığım bir kılıçla delinmiş. Put korkutucuydu. Bakması tamamen dehşet vericiydi. Tasvir ettiği yaratık, şiddet dolu ve iğrenç bir şeydi; eski ahşap ve kemikten bir sunağın ortasında duruyordu. O anda Gölge'nin arkamdan yaklaşmasıyla sırtımdan bir ürperti geçti..."
+    },
+    {
+      "id": "ShaperMemoryFragment7",
+      "topic": "Shaper Memory Fragment 7",
+      "en": "\"Pull the blade from my chest.\" the Shade imposed upon my mind in both image and thought, \"remove the sword. Free me.\" But as I found myself reaching out to do as asked, a great horror came upon me and for the first time, doubt entered my mind. I wondered if this creature was who it had told me. I resolved to hold off for a moment, to ask more questions and discover a greater understanding of the Shade, and so in trepidation, I refused.\r\n\r\nAt merely the suggestion of rebellion, the Shade flew into a fury! It flamed red, full of rage! And though it could not speak, it made its intentions very clear. I felt my mind torn asunder as images of murder and mutilation were forced upon me. I was... doing things. Terrible things to the ones I loved... to my daughter.\r\n\r\nI fled in a panic, running from the cave, through the dark forest, cursing myself for ever trusting such a strange creature so blindly. At last, in desperation, I found a small, abandoned fox-hole and burrowed inside. The Shade passed by, still flaming in anger, searching desperately for me. It was in that dark damp hole that I trembled with revulsion and terror, weeping in silence until at last I fell into sleep returning once more to my laboratory.\r\n\r\nOnce back, I fled into the streets, arriving home in the dead of night. Bursting through my daughter's bedroom, I woke her and hugged her tight, shaking and crying as I did so. Promising that I would never, ever, let her go again.",
+      "tr": "\"Bıçağı göğsümden çek,\" diye zihnime dayattı Gölge hem görüntü hem düşünceyle, \"kılıcı çıkar. Beni özgür bırak.\" Ama istenileni yapmak için elimi uzattığımı fark ettiğimde üzerime büyük bir dehşet çöktü ve ilk kez zihnime şüphe girdi. Bu yaratığın söylediği kişi olup olmadığını merak ettim. Bir an beklemeye, daha fazla soru sormaya ve Gölge'yi daha iyi anlamaya karar verdim; bu yüzden tedirgin bir şekilde reddettim.\r\n\r\nİsyan ihtimalinin ima edilmesi bile Gölge'yi öfkeye sürükledi! Kırmızı alev aldı, öfkeyle doldu! Konuşamasa da niyetini çok açık etti. Zihnim cinayet ve sakatlama görüntüleriyle parçalara ayrıldı. Ben... şeyler yapıyordum. Sevdiklerime korkunç şeyler... kızıma.\r\n\r\nPaniğe kapılıp kaçtım; mağaradan, karanlık ormandan, böyle garip bir yaratığa körü körüne güvendiğim için kendime lanet ederek. Sonunda çaresizlikten küçük, terk edilmiş bir tilki ininde buldum kendimi ve içine girdim. Gölge öfkeyle yanmaya devam ederek yanımdan geçti, beni çaresizce arıyordu. O karanlık, nemli delikte iğrenme ve dehşetle titredim, sessizce ağladım ve sonunda uykuya daldım, bir kez daha laboratuvarıma döndüm.\r\n\r\nGeri döner dönmez sokaklara fırladım, gecenin ortasında eve vardım. Kızımın odasına dalıp onu uyandırdım ve titreyerek, ağlayarak sıkıca sarıldım. Onu bir daha asla, asla bırakmayacağıma söz verdim."
+    },
+    {
+      "id": "ShaperMemoryFragment8",
+      "topic": "Shaper Memory Fragment 8",
+      "en": "Months have now passed since my horrifying descent into that fox-hole, since the Shade revealed its true nature. Every day, the slimed and poisoned tendrils of fear grip ever tighter into my flesh, and each morning, I lock myself inside my study, delving into the darkest tomes one can find, searching for some infernal, occult knowledge that might save us from the thing I fled.\r\n\r\nI'd almost given up hope, so little did I really know about the Shade and its \"dreamlands\". That is, until this morning when a shipment arrived for me from Eramir, a scholar whom I greatly admire. Sifting through the countless fragments of parchments and books he has sent me, I have found at last, some information which could be of some use.\r\n\r\nThese Watchers of Decay did indeed exist at one time in our world's distant past, and now, I've some of their work! The truth of their history... it's... it is so unutterable that I hesitate even now, to write it down, to put the words to my own journal. Yet I am an Arkhon and us Arkhons record all...",
+      "tr": "O tilki ininde yaşadığım dehşet verici inişten, Gölge'nin gerçek doğasını ortaya çıkarmasından bu yana aylar geçti. Her gün korkunun balçıklı, zehirli dokunaçları etime daha sıkı yapışıyor ve her sabah çalışma odama kilitleniyor, kaçtığım şeyden bizi kurtarabilecek cehennemî, gizli bir bilgi bulmak için bulunabilecek en karanlık kitapları kurcalıyorum.\r\n\r\nNeredeyse umudumu yitirmiştim; Gölge ve onun \"rüya diyarları\" hakkında bilgim o kadar azdı. Ta ki bu sabah, hayranlık duyduğum bir bilgin olan Eramir'den bir sevkiyat gelene kadar. Bana gönderdiği sayısız parşömen ve kitap parçasını karıştırırken sonunda işe yarayabilecek bazı bilgiler buldum.\r\n\r\nBu Çürümenin Gözcüleri gerçekten de dünyamızın uzak geçmişinde bir zamanlar vardı ve şimdi onların çalışmalarından bazıları bende! Tarihlerinin gerçeği... o kadar anlatılmaz ki şimdi bile yazmaya, kelimeleri kendi günlüğüme dökmeye tereddüt ediyorum. Yine de ben bir Arkhon'um ve biz Arkhon'lar her şeyi kaydederiz..."
+    },
+    {
+      "id": "ShaperMemoryFragment9",
+      "topic": "Shaper Memory Fragment 9",
+      "en": "They called it the Elder. A creature of malignant madness, born of that oblivion from before time itself began. Once only an abstract expression, the Elder was given physical form. It entered our realm. It fashioned for itself a bauble of chaos and secret worlds to use as a kind of... hunting ground. This \"bauble\" is undoubtedly the dreamlands I've uncovered. \r\n\r\nThe Elder came here out of hunger. Preferring victims of a younger flesh, it became the bogeyman, dragging our children off into the night, casting them into its realm of shadow and feasting upon their nightmares undisturbed, for it was imagination that truly satiated it.\r\n\r\nWith such sustenance, the Elder deigned to cultivate something. To... sustain and birth forth its true goal. Its true self. The Oblivion from outside time and space. The Decay. \r\n\r\nBy the gods... Even now as I write this, I feel my hand trembling, and I struggle to keep my mind on the task ahead... The Elder. It cannot be killed. The Watchers, they built the device, so as to travel to and lock tight its kingdom of torment, bringing with them the blade I saw – Starforge – it was called. A weapon capable of divorcing agency from form, to give the Elder a kind of eternal rest... There in its den, amongst the gibbering nightmares of child victims, the Elder became trapped. Starved. Unable to hunt. Held in ungodly chains. \r\n\r\nThe Elder's form may be trapped in stone. But its agency roams free. I have met it. What if someone else were to enter the dreamlands and encounter the Shade? What if Venarius...? My meeting with the Elder, must have invigorated and refreshed its fervour. I must find a way to put a stop to it, before it finds a path to freedom. If not for my own sake, then for that of my daughter...",
+      "tr": "Ona Elder dediler. Zamanın kendisinin başlamasından önceki yokluktan doğmuş, kötücül delilik dolu bir yaratık. Bir zamanlar yalnızca soyut bir ifade olan Elder'a fiziksel bir biçim verildi. Alemimize girdi. Kendisine bir tür... av sahası olarak kullanacağı kaos ve gizli dünyalardan bir süs eşyası şekillendirdi. Bu \"süs eşyası\" şüphesiz benim keşfettiğim rüya diyarları.\r\n\r\nElder buraya açlıktan geldi. Daha genç etli kurbanları tercih ederek ucubeye dönüştü; çocuklarımızı geceye sürükleyip gölge diyarına attı ve kâbuslarıyla rahatça beslendi, çünkü onu gerçekten doyuran hayal gücüydü.\r\n\r\nBu gıdayla Elder bir şeyi beslemeyi, gerçek amacını... sürdürüp doğurmayı uygun gördü. Gerçek benliğini. Zaman ve uzay dışındaki Yokluğu. Çürümeyi.\r\n\r\nTanrılar aşkına... Şimdi bunu yazarken bile elimin titrediğini hissediyorum ve zihnimi önümdeki göreve odaklamakta zorlanıyorum... Elder. Öldürülemez. Gözcüler, onun işkence krallığına gidip kilitlemek için aleti inşa etti ve yanlarında gördüğüm kılıcı getirdiler; adı Starforge'du. İradeyi biçimden ayırabilen bir silah; Elder'a bir tür ebedî huzur vermek için... Orada, inindeki çocuk kurbanların saçmalayan kâbuslarının arasında Elder tuzağa düştü. Aç kaldı. Avlanamıyordu. Kutsal olmayan zincirlerle tutuluyordu.\r\n\r\nElder'ın biçimi taşa hapsedilmiş olabilir. Ama iradesi serbestçe dolaşıyor. Onunla karşılaştım. Peki ya biri rüya diyarlarına girip Gölge'yle karşılaşırsa? Ya Venarius...? Elder'la buluşmam, şevkini yenilemiş ve tazelemiş olmalı. Özgürlüğe giden bir yol bulmadan önce bunu durdurmanın bir yolunu bulmalıyım. Kendi hatırım için olmasa da kızımın hatırı için..."
+    },
+    {
+      "id": "ShaperMemoryFragment10",
+      "topic": "Shaper Memory Fragment 10",
+      "en": "Time has passed since my last entry, of that I am aware. I've spent every waking hour since, trying to find a way to end this unholy Elder, though nothing has, yet, fit.\r\n\r\nWithin my secret study, I've begun work on a device of my own. Whereas the Watcher's map device was designed to enter and lock tight the Elder's pocket dimension, my machine is of a different nature, though not entirely dissimilar.\r\n\r\nDay and night, I have toiled away, tinkering and shaping this invention. When I'm finished, this Elder will never bother our world again. The creature cannot be killed, and divorcing its spirit from its body has not kept it silent, but maybe... just maybe... It can be exiled...",
+      "tr": "Son kaydımdan bu yana zaman geçti, bunun farkındayım. O günden beri her uyanık saatimi bu kutsal olmayan Elder'ı bitirmenin bir yolunu bulmaya harcadım ama henüz hiçbir şey uymadı.\r\n\r\nGizli çalışma odamda kendi aletim üzerinde çalışmaya başladım. Gözcülerin map device'ı Elder'ın cep boyutuna girip onu sıkıca kilitlemek için tasarlanmışken benim makinem farklı bir yapıda, tamamen farklı olmasa da. \r\n\r\nGece gündüz bu icadı kurcalayıp şekillendirerek çalıştım. Bitirdiğimde bu Elder bir daha dünyamıza zarar veremeyecek. Yaratık öldürülemez ve ruhunu bedeninden ayırmak onu susturmadı, ama belki... sadece belki... sürgün edilebilir..."
+    },
+    {
+      "id": "ShaperMemoryFragment11",
+      "topic": "Shaper Memory Fragment 11",
+      "en": "How could I have been so stupid? So caught up in this whole nightmare that I forgot my work as an Arkhon! My \"supposed\" lack of progress on the Map Device has given the High Templar cause for suspicion.\r\n\r\nAt noon, as I neared the completion of my work, he and his guards interrupted my tinkering with a furious rage! Tossing my machine to the ground, he destroyed much of my research, demanding to know why I no longer focused on the task given to me. Clapped in irons I was led off to the Theopolis prisons for my insubordination.\r\n\r\nI write this now, due only to the kindness of a friend in the Templar guard, he knows of my partiality to journaling and so as soon as he heard of my capture, managed to sneak in a diary for me scribble upon.\r\n\r\nI don't know what Venarius plans to do with me. I've heard whispers of public shaming and lashes, but none of that is certain. What is certain, is that the Elder is coming for us. It's coming for us all. No matter whether you are High Templar or the lowest of the Karui slaves, the Elder knocks at the threshold. Bringing Decay... I must find my way from these chains at all costs. Only I can save us from this blasphemy that has fallen upon Oriath...",
+      "tr": "Nasıl bu kadar aptal olabildim? Bu kâbusa o kadar kapılmıştım ki Arkhon olarak işimi unuttum! Map Device üzerindeki \"güya\" ilerleme eksikliğim Yüce Tapınakçı'ya şüphelenmek için sebep verdi.\r\n\r\nÖğlen, çalışmamın bitimine yaklaşırken o ve muhafızları öfkeyle gelip uğraşımı böldü! Makinemi yere fırlatıp araştırmalarımın çoğunu mahvetti ve bana verilen göreve neden artık odaklanmadığımı sorguladı. İtaatsizlik suçuyla demir zincirlere vurulup Theopolis zindanlarına götürüldüm.\r\n\r\nBunu şimdi yalnızca Tapınakçı muhafızlarından bir dostun iyiliği sayesinde yazıyorum; günlük tutmaya düşkünlüğümü bildiği için yakalandığımı duyar duymaz bana karalamam için bir defter sokmayı başardı.\r\n\r\nVenarius'un benimle ne yapmayı planladığını bilmiyorum. Alenî aşağılama ve kırbaç fısıltıları duydum ama hiçbiri kesin değil. Kesin olan şey Elder'ın bizim peşimizde olduğu. Hepimizin peşinde. Yüce Tapınakçı da olsanız en aşağıdaki Karui köle de olsanız, Elder eşiğinizde kapıyı çalıyor. Çürümeyi getirerek... Ne pahasına olursa olsun bu zincirlerden bir çıkış yolu bulmalıyım. Oriath'ın başına gelen bu küfürden bizi yalnızca ben kurtarabilirim..."
+    },
+    {
+      "id": "ShaperMemoryFragment12",
+      "topic": "Shaper Memory Fragment 12",
+      "en": "My daughter... My darling daughter... By the gods. So much has transpired since last I wrote. So much horror... I've not a moment to lose, but I need to... I have to... I must write down what has occurred. It's the only way I shall keep my sanity. I believe I'm safe for the moment, so I shall rest and reflect, in the hope that it will give me new insight on how to proceed in this current disaster.\r\n\r\nVenarius, that bastard... Enraged by my lack of progress on his occult weaponry, he marched me through the streets. \"This man has betrayed me!\" he shouted as his men stripped me of my robes and beat me with sticks. When I was but an inch from death, he took me aside once more, demanding to know why I'd failed him. In my... in my foolishness, I... I told him everything. \r\n\r\nI'd hoped to appeal to his better nature, to his higher self, that he might rally the Templar army behind me. Together we could defeat the Elder once and for all! But you should never appeal to a man's better nature. He may not have one. Venarius... he... he took Zana! Held her at knife point. Demanded... demanded that I take all of us through, into the dreamlands - to meet with the Elder!\r\n\r\nPlease, whoever you are, reading this – do not think wrong of me. If it were your daughter's life at risk, would you have done this any differently? I... I did as I was asked. Using the Map Device, we stepped through a gateway and I found myself once more setting foot in this atlas of worlds...",
+      "tr": "Kızım... Biricik kızım... Tanrılar aşkına. Son yazdığımdan beri o kadar çok şey oldu ki. O kadar çok dehşet... Kaybedecek bir dakikam yok ama yazmalıyım... olanları yazıya dökmem gerek. Aklımı korumanın tek yolu bu. Şimdilik güvende olduğuma inanıyorum, bu yüzden dinlenip düşüneceğim; bu içinde bulunduğumuz felakette nasıl ilerleyeceğime dair yeni bir kavrayış sağlayacağını umarak.\r\n\r\nVenarius, o piç... Gizemli silahları üzerindeki ilerleme eksikliğime öfkelenerek beni sokaklarda yürüttü. \"Bu adam bana ihanet etti!\" diye bağırdı; adamları cübbemi çıkarıp beni sopalarla dövdü. Ölümün eşiğindeyken beni bir kez daha kenara çekip ona neden başarısız olduğumu sordu. Benim... benim aptallığımla... ona her şeyi anlattım.\r\n\r\nİyi tarafına, yüce benliğine seslenmeyi umuyordum; belki Tapınakçı ordusunu arkamda toplar, birlikte Elder'ı bir kez ve herkes için yenerdik! Ama bir adamın iyi tarafına asla seslenmeyin. Olmayabilir. Venarius... o... Zana'yı aldı! Bıçak boğazında tuttu. Hepimizi rüya diyarlarına, Elder'la buluşmaya götürmemi... talep etti!\r\n\r\nLütfen, bunu okuyan kim olursan ol, beni yanlış düşünme. Hayatı riskte olan senin kızın olsaydı bunu başka türlü mü yapardın? Ben... istendiği gibi yaptım. Map Device'ı kullanarak bir geçitten geçtik ve kendimi bu dünyalar atlasına bir kez daha ayak basarken buldum..."
+    },
+    {
+      "id": "ShaperMemoryFragment13",
+      "topic": "Shaper Memory Fragment 13",
+      "en": "The land was as beautiful as it'd been when last I'd visited. The breeze rippled across the meadows and the sun beat affectionately down on our necks. The High Templar and his men marvelled at such wonders. My daughter cried in fear. I felt sick to my bones.\r\n\r\nAs we trampled through the wilderness, it wasn't long before we were met by the overwhelming presence of the Shade itself. The very essence of the Elder stood silently before us. I felt its eyes bore deep into my skin. Demanding of me in visions to tell it why I had returned. But before I could answer, Venarius stepped forward and greeted the phantom, offering his words up into the air:\r\n\r\n\"He tells me you are King of this land,\" he said, \"My poor, poor scholar says that you are imprisoned, that you need a key.\" \r\n\r\nAs he spoke, the shade stayed quiet, listening and smouldering smugly.\r\n\r\n\"I can be that key for you.\" The High Templar announced.\r\n\r\nFor a moment more, the Shade did not respond. A perverse, pensive, pregnant pause lay heavily upon us all. Then finally, casting an image at once upon all of our minds, we felt it ask of Venarius:\r\n\r\n\"What dost thou want?\"\r\n\r\nThe High Templar smiled. \"Why, power, of course.\" He replied.",
+      "tr": "Diyar, son ziyaretimdeki kadar güzeldi. Esinti çayırlarda dalgalanıyor, güneş boyunlarımıza şefkatle vuruyordu. Yüce Tapınakçı ve adamları bu harikalara hayran kaldı. Kızım korkudan ağladı. Kemiklerime kadar hasta hissettim.\r\n\r\nYabanı çiğneyerek ilerlerken çok geçmeden Gölge'nin ezici varlığıyla karşılaştık. Elder'ın özü sessizce önümüzde duruyordu. Gözlerinin tenimin derinliklerine işlediğini hissettim. Görümlerle bana neden döndüğümü açıklamamı talep ediyordu. Ama cevap veremeden Venarius öne çıkıp hayaleti selamladı ve sözlerini havaya sundu:\r\n\r\n\"Bana senin bu diyarın Kralı olduğunu söyledi,\" dedi, \"zavallı, zavallı bilginim hapsedildiğini ve bir anahtara ihtiyacın olduğunu söylüyor.\"\r\n\r\nO konuşurken Gölge sessiz kaldı, dinledi ve kendini beğenmiş bir şekilde için için yandı.\r\n\r\n\"Senin için o anahtar olabilirim.\" diye duyurdu Yüce Tapınakçı.\r\n\r\nGölge bir an daha cevap vermedi. Sapkın, düşünceli, ağır bir sessizlik hepimizin üzerine çöktü. Sonunda hepimizin zihnine aynı anda bir görüntü düşürerek Venarius'a sorduğunu hissettik:\r\n\r\n\"Ne dilersin?\"\r\n\r\nYüce Tapınakçı gülümsedi. \"Güç, elbette.\" diye cevap verdi."
+    },
+    {
+      "id": "ShaperMemoryFragment14",
+      "topic": "Shaper Memory Fragment 14",
+      "en": "The shade spluttered into a great shimmering blaze, moving rapidly forward into trees up ahead. The High Templar gave chase, his soldiers dragging my daughter and I along behind. I recognised where we were headed. The forest was as dark as I remembered, and the cave, just as terrible. Before we knew it, we stood at the base of that blasphemous effigy seated atop its crude pagan altar.\r\n\r\n\"Pull the sword from my chest.\"\r\n\r\nThe Elder imposed and the man, in all his vanity, didn't hesitate for a second. He took the sword and yanked it forward. A great earthquake shook the land! It was as if the very ground itself was cowering in the face of the Elder's reunion with its frigid body. \r\n\r\nBursting forth from cold stone, the Elder approached us all. The blade dropped from Venarius' quivering hand and clattered to the ground, a white light in the hilt flickered and shrank until it at last was put out by the great darkness of a tentacular void.\r\n\r\nRealizing what it meant to look upon its face, I turned and shielded my daughter's eyes, and as the true scope of the Elder befell the High Templar and his men. I could hear screaming and mad gibbering! The Elder did not speak. Visions no longer left its mind. It was free. It had no need to communicate with mankind any longer.\r\n\r\nAs the richness of life fled from the quickly shrivelling bodies of the High Templar and his men, I readied myself and my daughter to flee. While the Elder began to feed, starved from millennium upon millennium of constraint, I took up the Map Device Venarius had dropped and together, we ran...",
+      "tr": "Gölge büyük, parıldayan bir alev hâlinde fışkırdı ve ilerideki ağaçlara doğru hızla ilerledi. Yüce Tapınakçı peşinden koştu, askerleri kızımı ve beni arkalarından sürükledi. Nereye gittiğimizi tanıdım. Orman hatırladığım kadar karanlıktı, mağara da aynı derecede korkunç. Ne olduğunu anlamadan o küfürlü putun, kaba putperest sunağının tepesinde oturan heykelin dibinde durduk.\r\n\r\n\"Kılıcı göğsümden çek.\"\r\n\r\nElder zihnimize dayattı ve adam bütün kibriyle bir an bile tereddüt etmedi. Kılıcı alıp ileri çekti. Büyük bir deprem diyarı sarstı! Sanki zemin bile Elder'ın donuk bedeniyle yeniden birleşmesi karşısında korkuyla büzülüyordu.\r\n\r\nSoğuk taştan fışkırarak Elder hepimize yaklaştı. Bıçak Venarius'un titreyen elinden düşüp yere çarptı; kabzasındaki beyaz ışık titredi, küçüldü ve sonunda dokunaçlı bir boşluğun büyük karanlığı tarafından söndürüldü.\r\n\r\nYüzüne bakmanın ne anlama geldiğini kavrayarak döndüm ve kızımın gözlerini kapattım; Elder'ın gerçek boyutu Yüce Tapınakçı ve adamlarının başına gelirken çığlıklar ve çılgınca saçmalamalar duydum! Elder konuşmadı. Zihninden artık görüntüler çıkmıyordu. Özgürdü. Artık insanlıkla iletişim kurmaya ihtiyacı yoktu.\r\n\r\nYüce Tapınakçı ve adamlarının hızla büzülen bedenlerinden yaşamın zenginliği kaçarken, binlerce yıllık hapsedilmişlikten aç kalan Elder beslenmeye başladı. Ben kendimi ve kızımı kaçmaya hazırladım, Venarius'un düşürdüğü Map Device'ı alıp birlikte koştuk..."
+    },
+    {
+      "id": "ShaperMemoryFragment15",
+      "topic": "Shaper Memory Fragment 15",
+      "en": "I fear this to be the end. Not just the end for me, but the end of all things. The Elder has been freed. Soon it will feast on me and then, my daughter. Once it has finished with us, it will turn its sights on the rest of the world.\r\n\r\nTimes will become as they were in the days of old, when the Watchers of Decay were formed. Children will go missing from their beds. Parents will mourn, darkness will descend, and then birthed from that carnage, the Decay will arrive, finding its physical form in our dimension – for that is the Elder's true master! The fungal monstrosity will manifest and spread forth its mighty tendrils. The mould from before time and space began, will seek out the destruction of all things...\r\n\r\nAs we fled through the forest, I focused my resolve. It was too late for me. I knew of the shaping powers. Only I could have a hope at defeating the Elder. Preoccupied with its feast, the eldritch abomination had somehow forgotten us, and as we made our way back, retracing our steps, I found myself standing once more before the portal home. Not even stopping to look behind, I dove through the shimmering window, and together, we collapsed into Oriath.\r\n\r\nWith not a minute to waste, I took a nearby tool and jammed it into the infernal device, where it hummed, ominously entrenched in my laboratory floor. The Elder had to be stopped, and so... I left her there, bidding her to hide in a closet or beneath a work table. Then, with the portal flickering and shrinking steadily, I turned back and stepped forward into the dreamlands, one final time.",
+      "tr": "Bunun sonumuz olduğundan korkuyorum. Yalnızca benim sonum değil, her şeyin sonu. Elder serbest kaldı. Yakında önce beni, sonra kızımı yiyecek. Bizimle işi bitince gözünü dünyanın geri kalanına dikecek.\r\n\r\nZamanlar, Çürümenin Gözcüleri'nin kurulduğu eski günlerdeki gibi olacak. Çocuklar yataklarından kaybolacak. Ebeveynler yas tutacak, karanlık inecek ve sonra o katliamdan doğarak Çürüme gelecek, bizim boyutumuzda fiziksel biçimini bulacak; çünkü Elder'ın gerçek efendisi o! Mantarımsı canavar belirecek ve güçlü dokunaçlarını yayacak. Zamanın ve uzayın başlangıcından önceki küf, her şeyin yıkımını arayacak...\r\n\r\nOrmanda kaçarken kararlılığımı topladım. Benim için artık çok geçti. Şekillendirme güçlerini biliyordum. Elder'ı yenme umudu yalnızca bende vardı. Ziyafetiyle meşgul olan ezoterik canavar bizi bir şekilde unutmuştu ve izlerimizi tersine takip ederek geri dönerken kendimi bir kez daha eve açılan portalın önünde buldum. Arkama bakmak için bile durmadan parıldayan pencereden daldım ve birlikte Oriath'a yığıldık.\r\n\r\nBir dakika bile kaybetmeden yakındaki bir aleti alıp laboratuvar zeminime uğursuzca gömülü, uğuldayan cehennemî aletin içine sapladım. Elder durdurulmalıydı, bu yüzden... onu orada bıraktım, bir dolabın içinde ya da çalışma masasının altında saklanmasını söyleyerek. Sonra portal titreyip sürekli küçülürken geri dönüp son bir kez rüya diyarlarına adım attım."
+    },
+    {
+      "id": "ShaperMemoryFragment16",
+      "topic": "Shaper Memory Fragment 16",
+      "en": "My dearest Zana,\r\n\r\nWhere are you now? I hope, as a father often does, that you are happy and tucked away in the safest of places. I hope you grow up kind and strong, that you love and are loved. It is my life's greatest regret that I will not see you again, but I must do what I can to protect you from the evils of this outer dark.\r\n\r\nI have failed against the Elder. To be honest, I never had a chance. The creature was too strong, too well versed in the shaping ways. If Venarius had not damaged the weapon I built, that day he arrested me in my study, then perhaps I could've opened a void, forced it from its physical shell and out of this reality. But I no longer possess such a device and the Elder has suckled at my mind so many times now, that I fear I could not remember how to rebuild it, even if I tried.\r\n\r\nMy war with the creature is far from over however. I've no upper hand. But like a cornered animal, I will bite until I am gone. I've attempted to sleep and awaken in Oriath, many times. Hoped that one night I might get to hold you in my arms once again. But instead of my study, I dream of nothing. \r\n\r\nI know this letter might never reach you, but I write it anyway – if not for you, then for the sake of my own fragile wits. I love you my darling daughter, and hope the best for you, far away from all this... cosmic darkness. You've made me very proud, and I've considered each day a blessing that I've been able to call you my daughter...\r\n\r\nI must keep moving. I must keep fighting. Perhaps one day, if the gods allow it, we shall see each other once more. I love you greatly.\r\n\r\nYour Papa, Valdo Caeserius",
+      "tr": "En sevgili Zana'm,\r\n\r\nŞimdi neredesin? Bir baba olarak umuyorum ki mutlusun ve en güvenli yerlerden birine sığınmışsındır. Nazik ve güçlü büyümeni, sevmeni ve sevilmeni umuyorum. Seni bir daha göremeyecek olmam hayatımın en büyük pişmanlığı, ama seni bu dış karanlığın kötülüklerinden korumak için elimden geleni yapmalıyım.\r\n\r\nElder karşısında başarısız oldum. Dürüst olmak gerekirse hiç şansım yoktu. Yaratık çok güçlüydü, şekillendirme yollarına çok aşinaydı. Venarius beni çalışma odamda tutuklayıp inşa ettiğim silaha zarar vermeseydi belki bir boşluk açıp onu fiziksel kabuğundan ve bu gerçeklikten çıkarabilirdim. Ama artık böyle bir alete sahip değilim ve Elder zihnimi o kadar çok kez emdi ki denesem bile onu nasıl yeniden inşa edeceğimi hatırlayamayacağımdan korkuyorum.\r\n\r\nYaratıkla savaşım bitmekten çok uzak. Üstünlüğüm yok. Ama köşeye sıkışmış bir hayvan gibi yok olana kadar ısıracağım. Oriath'ta uyanmak için defalarca uyumayı denedim. Bir gece belki seni yeniden kollarımda tutabilirim diye umdum. Ama çalışma odam yerine hiçbir şey görmüyorum rüyamda.\r\n\r\nBu mektubun sana asla ulaşmayabileceğini biliyorum, yine de yazıyorum; senin için olmasa da kendi kırılgan aklım için. Seni seviyorum canım kızım, tüm bu... kozmik karanlıktan uzakta sana en iyisini diliyorum. Beni çok gururlandırdın ve sana kızım diyebilmiş olmayı her gün bir nimet saydım.\r\n\r\nHareket etmeye devam etmeliyim. Savaşmaya devam etmeliyim. Belki bir gün, tanrılar izin verirse, birbirimizi yeniden görürüz. Seni çok seviyorum.\r\n\r\nBabacığın, Valdo Caeserius"
+    },
+    {
+      "id": "ZanaShaperDefeat1_NoAudio",
+      "topic": "Zana Shaper Defeat 1_No Audio",
+      "en": "Father! Are you alright?",
+      "tr": "Baba! İyi misin?"
+    },
+    {
+      "id": "ZanaShaperDefeat2_NoAudio",
+      "topic": "Zana Shaper Defeat 2_No Audio",
+      "en": "We'll stop it. You and I...",
+      "tr": "Bunu durduracağız. Sen ve ben..."
+    },
+    {
+      "id": "ZanaShaperDefeat3_NoAudio",
+      "topic": "Zana Shaper Defeat 3_No Audio",
+      "en": "Father!",
+      "tr": "Baba!"
+    },
+    {
+      "id": "EinharIntroductionQuest",
+      "topic": "Einhar Introduction Quest",
+      "en": "That look in your eye... I recognise it. A survivor, just like Einhar.\r\n\r\nThat is my name, exile. Einhar. In my native tongue it means 'lone fighter'. That is what Einhar was for many years.\r\n\r\nBut it is dangerous now to fight alone. Too dangerous, even for the mighty Einhar. We are in the final days of this world, exile. Of that, I am sure. We survivors must unite, prepare for the end, and delay its arrival as long as we can. \r\n\r\nFor that we will need supplies. Weapons. Shelter. Food. \r\n\r\nThe others here do not understand me the way you do. Meet me in the Riverways, and Einhar will explain what must be done.",
+      "tr": "Gözündeki o bakış... tanıyorum. Einhar gibi bir hayatta kalan. \r\n\r\nBu benim adım, sürgün. Einhar. Ana dilimde 'yalnız savaşçı' demek. Einhar uzun yıllar boyunca buydu.\r\n\r\nAma artık yalnız savaşmak tehlikeli. Güçlü Einhar için bile fazla tehlikeli. Bu dünyanın son günlerindeyiz, sürgün. Bundan eminim. Biz hayatta kalanlar birleşmeli, sona hazırlanmalı ve gelişini elimizden geldiğince geciktirmeliyiz.\r\n\r\nBunun için erzağa ihtiyacımız olacak. Silahlara. Barınağa. Yiyeceğe.\r\n\r\nBuradaki diğerleri beni senin gibi anlamıyor. Riverways'te buluş, Einhar ne yapılması gerektiğini anlatacak."
+    },
+    {
+      "id": "EinharFirstMissionStart",
+      "topic": "Einhar First Mission Start",
+      "en": "This land is dying. But even a rotting carcass has its uses, yes? \r\n\r\nThen it is settled. We will make rotting carcasses, and use them to produce the tools we will need to survive.\r\n\r\nBut only the finest rotting carcasses will do. Einhar is not picky, but I cannot say the same for the First Ones. There are a few beasts nearby, exile. Special beasts. We will find them. We will fight them. I will catch them. You will enjoy the fruits of my labour. We will be best friends!\r\n\r\nNow, let's hunt. Together!",
+      "tr": "Bu diyar ölüyor. Ama çürüyen bir leşin bile faydası vardır, değil mi?\r\n\r\nO zaman karar verildi. Çürüyen leşler yapacağız ve onlarla hayatta kalmak için ihtiyacımız olan aletleri üreteceğiz.\r\n\r\nAma yalnızca en seçkin çürük leşler olur. Einhar seçici değil, ama Kadimler için aynısını söyleyemem. Yakınlarda birkaç canavar var, sürgün. Özel canavarlar. Onları bulacağız. Onlarla savaşacağız. Ben onları yakalayacağım. Sen emeğimin meyvelerinin tadını çıkaracaksın. En iyi arkadaş olacağız!\r\n\r\nŞimdi avlanalım. Birlikte!"
+    },
+    {
+      "id": "EinharEpicPoem",
+      "topic": "Einhar Epic Poem",
+      "en": "Some beasts are yellow, \r\nSome beasts are red, \r\nAll beasts are stupid,\r\nBut useful when dead.",
+      "tr": "Bazı canavarlar sarıdır,\r\nBazı canavarlar kırmızı,\r\nHer canavar aptaldır,\r\nAma ölüyken işe yarar."
+    },
+    {
+      "id": "AlvaTempleFeature_LegionRoomIII",
+      "topic": "Alva Temple Feature_Legion Room III",
+      "en": "Careful, exile... Something unseen still dwells here.",
+      "tr": "Dikkat et, sürgün... Görünmeyen bir şey hâlâ burada yaşıyor."
+    },
+    {
+      "id": "NikoMineOpened",
+      "topic": "Niko Mine Opened",
+      "en": "Oooooooh! Look at that!",
+      "tr": "Oooooooh! Şuna bak!"
+    },
+    {
+      "id": "RiddleQuest1",
+      "topic": "Riddle Quest 1",
+      "en": "Even the simplest person may grow wise, given enough time. To do so as quickly as you did is no small feat. Very impressive, exile.",
+      "tr": "En basit insan bile yeterince zaman verildiğinde bilgeleşebilir. Bunu senin kadar çabuk yapmak küçük bir başarı değil. Çok etkileyici, sürgün."
+    },
+    {
+      "id": "RiddleQuest2",
+      "topic": "Riddle Quest 2",
+      "en": "I have witnessed the rise and fall of empires. I have seen the sun set on this world more times than you could fathom. Yet never have I seen something so graceful as your movements in the face of overwhelming odds. You are truly something special, exile.",
+      "tr": "İmparatorlukların yükselişini ve çöküşünü gördüm. Bu dünyada güneşin hayal edemeyeceğin kadar çok kez battığını izledim. Yine de ezici ihtimaller karşısında senin hareketlerin kadar zarif bir şey hiç görmedim. Gerçekten çok özelsin, sürgün."
+    },
+    {
+      "id": "RiddleQuest3",
+      "topic": "Riddle Quest 3",
+      "en": "To face such an evil is a worthy feat unto itself. To do so in the manner you did... That is truly divine. You have the gratitude of all who died defending this world, and all who yet live. Thank you, exile.",
+      "tr": "Böyle bir kötülükle yüzleşmek başlı başına değerli bir başarı. Bunu senin yaptığın şekilde yapmak... gerçekten ilahî. Bu dünyayı savunurken ölen herkesin ve hâlâ yaşayan herkesin minnetini kazandın. Teşekkürler, sürgün."
+    },
+    {
+      "id": "NinjaCopIntro",
+      "topic": "Ninja Cop Intro",
+      "en": "I am Jun Ortoi, of the sun-scorched plains of Vastiri. I am investigating the disappearance of several prominent exiles. I have surreptitiously been observing your movements since you washed ashore. The way you handled the blacksmith showed me you are suitable for the task I must ask of you. \r\n\r\nWraeclast is lawless, but it is not without justice, and some here are more deserving of death than others. The missing were good people. Capable fighters doing what they could to bring light to a situation mired in darkness. I believe they were taken by a group calling themselves the Immortal Syndicate, and I fear they will not be the last.",
+      "tr": "Ben Jun Ortoi, Vastiri'nin güneşten kavrulmuş ovalarından geliyorum. Birkaç önde gelen sürgünün kayboluşunu araştırıyorum. Sahile vurduğundan beri hareketlerini gizlice izliyorum. Demirciyle başa çıkış şeklin, senden isteyeceğim görev için uygun olduğunu gösterdi.\r\n\r\nWraeclast kanunsuz ama adaletsiz değil ve buradakilerden bazıları ölümü diğerlerinden daha çok hak ediyor. Kaybolanlar iyi insanlardı. Karanlığa batmış bir durumda ışık getirmek için elinden geleni yapan yetenekli savaşçılar. Kendilerine Immortal Syndicate diyen bir grup tarafından alındıklarına inanıyorum ve sonuncuları olmayacaklarından korkuyorum."
+    },
+    {
+      "id": "NinjaCopFirstTraitor",
+      "topic": "Ninja Cop First Traitor",
+      "en": "Cannibals roam the shores here, but hidden amongst them is a small fortification I believe to be an Immortal Syndicate outpost. They have posted guards along the perimeter, so we must be cautious. Seek it out. I will meet you there, and together we will infiltrate it.",
+      "tr": "Yamyamlar buradaki kıyılarda dolaşıyor ama aralarında gizlenmiş küçük bir tahkimat var; Immortal Syndicate'in karakolu olduğuna inanıyorum. Çevreye nöbetçiler yerleştirmişler, bu yüzden dikkatli olmalıyız. Orayı bul. Seninle orada buluşacağım ve birlikte sızacağız."
+    },
+    {
+      "id": "NinjaCopUndergroundLab",
+      "topic": "Ninja Cop Underground Lab",
+      "en": "This is no beast den. Through these tunnels lies an Immortal Syndicate shelter. I fear they are in the process of dismantling, leaving us with no evidence. Together, we must rush inside and stop them as best we can. We are certain to find important information within.",
+      "tr": "Bu bir canavar ini değil. Bu tünellerin ötesinde Immortal Syndicate'in bir sığınağı var. Sökülmekte olduğundan, bize delil bırakmayacaklarından korkuyorum. Birlikte içeri dalıp onları elimizden geldiğince durdurmalıyız. İçeride önemli bilgiler bulacağımızdan eminiz."
+    },
+    {
+      "id": "VaganReplyToBetrayalAcceptedSeven",
+      "topic": "Vagan Reply To Betrayal Accepted Seven",
+      "en": "Best sleep in your armour from now on, warrior.",
+      "tr": "Bundan sonra zırhınla uyusan iyi olur, savaşçı."
+    },
+    {
+      "id": "HakuReplyToBetrayalAcceptedSeven",
+      "topic": "Haku Reply To Betrayal Accepted Seven",
+      "en": "You made the right choice, Karui.",
+      "tr": "Doğru seçimi yaptın, Karui."
+    },
+    {
+      "id": "ItThatFledReplyToBetrayalAcceptedSeven",
+      "topic": "It That Fled Reply To Betrayal Accepted Seven",
+      "en": "You'd do well to return to wherever it is you came from.",
+      "tr": "Geldiğin yere dönsen iyi edersin."
+    },
+    {
+      "id": "JorginReplyToBetrayalAcceptedSeven",
+      "topic": "Jorgin Reply To Betrayal Accepted Seven",
+      "en": "Brave, Ezomyte. Brave and foolish.",
+      "tr": "Cesur, Ezomyte. Cesur ve aptal."
+    },
+    {
+      "id": "AislingReplyToBetrayalAcceptedSeven",
+      "topic": "Aisling Reply To Betrayal Accepted Seven",
+      "en": "You're a monster, Aisling, but at least you're not a fool as well.",
+      "tr": "Canavarsın Aisling, ama en azından aptal da değilsin."
+    },
+    {
+      "id": "CameriaReplyToBetrayalAcceptedSeven",
+      "topic": "Cameria Reply To Betrayal Accepted Seven",
+      "en": "You can go, ogre. Your past will catch up to you soon enough.",
+      "tr": "Gidebilirsin, dev. Geçmişin yakında seni bulur."
+    },
+    {
+      "id": "LeoReplyToBetrayalAcceptedEight",
+      "topic": "Leo Reply To Betrayal Accepted Eight",
+      "en": "Not every conflict must end with death, gladiator.",
+      "tr": "Her çatışma ölümle bitmek zorunda değil, gladyatör."
+    },
+    {
+      "id": "MetamorphLabCrumpledNote",
+      "topic": "Metamorph Lab Crumpled Note",
+      "en": "<b>{Further Improvements to the Preserving Fluid}\r\n\r\n4 Parts pure and fine powder of Virtue Gem\r\n4 Parts Trarthan Acid, superfluous humidity removed\r\n2 Parts Aqueous Umbra, distilled\r\n2 Parts Thaumetic Sulphite in its most crystalline form\r\n1 Part Voltaxic Sulphite, kept in an ice water bath overnight\r\n1 Part Blood (uncoagulated)\r\n1 Part Blessed Water of Innocence \r\n\r\nMix the thaumetic sulphite with the virtue dust slowly and carefully, adding the trarthan acid one part at a time until the acid takes on a foul green hue. Wait for the dust to dissolve completely.\r\n\r\nAdd the aqueous umbra and blood at the same time. Ensure the blood is fresh. Coagulants were the cause of error last time, and the boy has paid for it in kind. Mix quickly to prevent separation of blood and umbra. The ichor will foam with dizzying fumes.\r\n\r\nSlowly add the voltaxic sulphite, avoiding contact with the skin. Stir out the impure bodies and skim the top.\r\n\r\nAdd the blessed water and immediately imbibe. \r\n\r\n<i>{There are some separately scribbled notes}\r\n\r\nThe subject refuses to open his mouth. I have sent him to fetch the chains. I pray this delay does not spoil the mixture, for it is very time sensitive.\r\n\r\nResults:\r\n\r\n<i>{This part of the page was never completed}",
+      "tr": "<b>{Koruyucu Sıvıda Daha Fazla İyileştirme}\r\n\r\n4 Kısım saf ve ince Virtue Gem tozu\r\n4 Kısım Trarthan Asidi, fazla nemi alınmış\r\n2 Kısım Aqueous Umbra, damıtılmış\r\n2 Kısım Thaumetic Sulphite, en kristalin hâlinde\r\n1 Kısım Voltaxic Sulphite, bir gece buzlu su banyosunda bekletilmiş\r\n1 Kısım Kan (pıhtılaşmamış)\r\n1 Kısım Innocence'ın Kutsal Suyu\r\n\r\nThaumetic sulphite'ı virtue tozuyla yavaşça ve dikkatle karıştır, asit pis bir yeşil renk alana kadar trarthan asidini birer kısım ekle. Tozun tamamen çözünmesini bekle.\r\n\r\nAqueous umbra ve kanı aynı anda ekle. Kanın taze olduğundan emin ol. Geçen seferki hatanın sebebi pıhtılaştırıcılardı, çocuk bunun bedelini ödedi. Kan ve umbra ayrışmasın diye hızlıca karıştır. Ichor baş döndürücü dumanlarla köpürecek.\r\n\r\nVoltaxic sulphite'ı yavaşça ekle, cilde temasından kaçın. Saf olmayan cisimleri karıştırıp ayıkla, üstünü sıyır.\r\n\r\nKutsal suyu ekle ve hemen iç.\r\n\r\n<i>{Ayrıca ayrı karalanmış notlar var}\r\n\r\nDeneğim ağzını açmayı reddediyor. Zincirleri getirmesi için onu gönderdim. Bu gecikmenin karışımı bozmamasını umut ediyorum; çok zamana duyarlı.\r\n\r\nSonuçlar:\r\n\r\n<i>{Sayfanın bu kısmı hiç tamamlanmamış}"
+    },
+    {
+      "id": "OtherBanterWhakanoToAdiyah",
+      "topic": "Other Banter Whakano To Adiyah",
+      "en": "You've no tattoos, Maraketh. Have you ever fought a battle?",
+      "tr": "Dövmen yok, Maraketh. Hiç savaşa girdin mi?"
+    },
+    {
+      "id": "OtherBanterWhakanoToAdiyahTwo",
+      "topic": "Other Banter Whakano To Adiyah Two",
+      "en": "Well that's arse backwards.",
+      "tr": "Bu da hepten ters oldu."
+    },
+    {
+      "id": "NecropolisNPCWildIntroduction",
+      "topic": "Necropolis NPCWild Introduction",
+      "en": "Hi, I'm Greg. There are a number of spirits haunting monsters throughout Wraeclast making them behave in abnormal ways and become even more dangerous. If you can help me by defeating them and calling upon me when you defeat monsters that are haunted by very powerful spirits. I can take them make to my cemetery and you can join me there so we can bury them and exorcise the spirits from them. Here take this, this is the Lantern of Arimor, it will allow you to see the Spirits and even manipulate them to haunt different monsters.",
+      "tr": "Merhaba, ben Greg. Wraeclast'ta canavarlara musallat olan ve onları olağandışı şekilde davranmaya, daha da tehlikeli olmaya iten bir sürü ruh var. Onları yenerek ve çok güçlü ruhların musallat olduğu canavarları yendiğinde beni çağırarak bana yardım edersen onları mezarlığıma götürebilirim; sen de bana katılırsın, onları gömer ve ruhları üzerlerinden kovarız. Al şunu, bu Arimor'un Feneri, Ruhları görmeni ve hatta onları farklı canavarlara musallat edecek şekilde yönlendirmeni sağlar."
+    }
+  ]
+}
