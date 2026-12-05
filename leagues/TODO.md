@@ -5,11 +5,11 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 
 | Lig | Çevrilen / Toplam | Konuşmacı dosyası | Durum |
 |---|---|---|---|
-| `betrayal` | 11 / 2404 | 2 | [ ] |
 | `maven` | 0 / 2170 | 3 | [ ] |
 | `cosmetic` | 13 / 1951 | 16 | [ ] |
 | `atlas` | 2 / 1794 | 30 | [ ] |
 | `synthesis` | 415 / 415 | 4 | [x] |
+| `betrayal` | 2404 / 2404 | 2 | [x] |
 | `bestiary` | 46 / 46 | 1 | [x] |
 | `incursion` | 62 / 62 | 2 | [x] |
 | `delve` | 191 / 191 | 5 | [x] |

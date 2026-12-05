@@ -165,11 +165,11 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
 |-----|---------|-------|
-| `betrayal` | 11 / 2404 | 🚧 Devam ediyor |
 | `maven` | 0 / 2170 | ⏳ Bekliyor |
 | `cosmetic` | 13 / 1951 | 🚧 Devam ediyor |
 | `atlas` | 2 / 1794 | 🚧 Devam ediyor |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
+| `betrayal` | 2404 / 2404 | ✅ Tamamlandı |
 | `bestiary` | 46 / 46 | ✅ Tamamlandı |
 | `incursion` | 62 / 62 | ✅ Tamamlandı |
 | `delve` | 191 / 191 | ✅ Tamamlandı |

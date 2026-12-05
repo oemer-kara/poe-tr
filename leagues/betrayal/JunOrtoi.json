@@ -1,0 +1,1524 @@
+{
+  "npc": "JunOrtoi",
+  "league": "betrayal",
+  "dialogues": [
+    {
+      "id": "JunOrtoiIntroduction",
+      "topic": "Jun Ortoi Introduction",
+      "en": "I am Jun Ortoi, of the sun-scorched plains of Vastiri. I am investigating the disappearance of several prominent exiles. I have surreptitiously been observing your movements since you washed ashore. The way you handled the blacksmith showed me you are suitable for the task I must ask of you. \r\n\r\nWraeclast is lawless, but it is not without justice, and some here are more deserving of death than others. The missing were good people. Capable fighters doing what they could to bring light to a situation mired in darkness. I believe they were taken by a group calling themselves the Immortal Syndicate, and I fear they will not be the last.",
+      "tr": "Ben Jun Ortoi, Vastiri'nin güneşte kavrulmuş ovalarından. Birkaç tanınmış sürgünün ortadan kayboluşunu araştırıyorum. Sahile vurduğun günden beri seni gizlice izliyorum. Demircinin işini halletme biçimin, senden isteyeceğim görev için uygun biri olduğunu gösterdi.\r\n\r\nWraeclast kanunsuzdur ama adaletsiz değildir; buradakilerin bazıları ölümü ötekilerden daha çok hak ediyor. Kaybolanlar iyi insanlardı. Karanlığa gömülmüş bu duruma ışık tutmaya çalışan yetenekli savaşçılar. Onları kendine Immortal Syndicate diyen bir grubun kaçırdığına inanıyorum ve sonuncuları olmayacaklarından korkuyorum."
+    },
+    {
+      "id": "JunOrtoiFirstFortMission",
+      "topic": "Jun Ortoi First Fort Mission",
+      "en": "Cannibals roam the shores here, but hidden amongst them is a small fortification I believe to be an Immortal Syndicate outpost. They have posted guards along the perimeter, so we must be cautious. Seek it out. I will meet you there, and together we will infiltrate it.",
+      "tr": "Sahilde yamyamlar dolaşıyor, ama aralarına saklanmış küçük bir tahkimat var. Bence Immortal Syndicate'in bir karakolu. Çevresine nöbetçi dikmişler, o yüzden dikkatli olmalıyız. Bul onu. Orada buluşuruz, birlikte içeri sızarız."
+    },
+    {
+      "id": "JunOrtoiCloseToFort",
+      "topic": "Jun Ortoi Close To Fort",
+      "en": "Here, exile! I will follow your lead. Be careful.",
+      "tr": "Buraya, sürgün! Ben senin peşinden gelirim. Dikkatli ol."
+    },
+    {
+      "id": "JunOrtoiFirstEncounterComplete",
+      "topic": "Jun Ortoi First Encounter Complete",
+      "en": "This person... they were dead. I saw their body, cold and blue as the sea. Yet here they are, as alive as you or I.",
+      "tr": "Bu kişi... ölmüştü. Cesedini gördüm, deniz gibi soğuk ve mavi. Şimdiyse tıpkı senin ya da benim gibi dimdik ayakta."
+    },
+    {
+      "id": "JunOrtoiFirstEncounter2",
+      "topic": "Jun Ortoi First Encounter 2",
+      "en": "We must decide what we will do with our captive. What you choose to do will impact our ability to investigate further. Talk to our captive. I will watch your back.",
+      "tr": "Esirimizle ne yapacağımıza karar vermeliyiz. Seçimin, soruşturmayı ne kadar ilerletebileceğimizi belirleyecek. Esirle konuş. Arkanı ben kollarım."
+    },
+    {
+      "id": "JunOrtoiIfBargain",
+      "topic": "Jun Ortoi If Bargain",
+      "en": "Catch and release? You may scare the other fish away, but you may also follow it to a hidden reef. Information is important, and can be gathered by force or by politics. Go now. It is risky to be seen with each other.",
+      "tr": "Tut ve bırak, öyle mi? Diğer balıkları ürkütebilirsin, ama balığın peşinden gizli bir resife de gidebilirsin. Bilgi önemlidir; zorla da toplanır, siyasetle de. Şimdi git. İkimizin birlikte görünmesi riskli."
+    },
+    {
+      "id": "JunOrtoiIfRelease",
+      "topic": "Jun Ortoi If Release",
+      "en": "So be it. I will take them to a secret location and extract what information I can about their co-conspirators. Go, I will seek you out again soon.",
+      "tr": "Öyle olsun. Onu gizli bir yere götüreceğim, suç ortakları hakkında ne kadar bilgi koparabilirsem koparacağım. Git, yakında seni yine bulurum."
+    },
+    {
+      "id": "JunOrtoiFirstCartMission",
+      "topic": "Jun Ortoi First Cart Mission",
+      "en": "Exile! I have found another member of this Immortal Syndicate not far from here. They appear to be loading strange cargo. I fear if we do not act quickly, they will escape. I will join you once you near them.",
+      "tr": "Sürgün! Syndicate'in bir üyesini daha buldum, buradan uzak değil. Tuhaf bir yük yüklüyorlar gibi. Çabuk davranmazsak kaçacaklar, korkarım. Onlara yaklaştığında ben de katılırım."
+    },
+    {
+      "id": "JunOrtoiCloseToCart",
+      "topic": "Jun Ortoi Close To Cart",
+      "en": "Exile, they are trying to escape. We must defeat them quickly!",
+      "tr": "Sürgün, kaçmaya çalışıyorlar. Hemen alt etmeliyiz!"
+    },
+    {
+      "id": "JunOrtoiOnCompletionCart",
+      "topic": "Jun Ortoi On Completion Cart",
+      "en": "Great work, exile. What do you want to do with our captive?",
+      "tr": "Aferin, sürgün. Esirimizle ne yapmak istiyorsun?"
+    },
+    {
+      "id": "JunOrtoiOnFailureCart",
+      "topic": "Jun Ortoi On Failure Cart",
+      "en": "We were too slow. They have escaped with the cargo and any hope of discovering more about them. Perhaps we will run into them again soon.",
+      "tr": "Geç kaldık. Yükle birlikte onlar hakkında daha fazlasını öğrenme umudumuz da kaçtı. Belki yakında yine karşılaşırız."
+    },
+    {
+      "id": "JunOrtoiFirstLabMission",
+      "topic": "Jun Ortoi First Lab Mission",
+      "en": "This is no beast den. Through these tunnels lies an Immortal Syndicate shelter. I fear they are in the process of dismantling, leaving us with no evidence. Together, we must rush inside and stop them as best we can. We are certain to find important information within.",
+      "tr": "Burası bir canavar yuvası değil. Bu tünellerin ucunda Immortal Syndicate'in bir sığınağı var. Sanırım orayı söküp götürüyorlar, geriye hiçbir kanıt bırakmayacaklar. İçeri dalıp ellerinden geldiğince durdurmalıyız. İçeride önemli bilgiler bulacağımızdan eminim."
+    },
+    {
+      "id": "JunOrtoiOnCompletionLab",
+      "topic": "Jun Ortoi On Completion Lab",
+      "en": "Excellent. I knew you could do it. What shall we do with our captive?",
+      "tr": "Harika. Yapabileceğini biliyordum. Esirimizle ne yapalım?"
+    },
+    {
+      "id": "JunOrtoiOnFailureLab",
+      "topic": "Jun Ortoi On Failure Lab",
+      "en": "We were too slow. They have destroyed everything, and on top of that, they have escaped. It may be some time before another opportunity such as this arises. We should make sure that next time we are ready for it.",
+      "tr": "Geç kaldık. Her şeyi yok ettiler, üstüne kaçtılar da. Bunun gibi bir fırsat yeniden çıkana kadar epey zaman geçebilir. Bir dahaki sefere hazırlıklı olalım."
+    },
+    {
+      "id": "JunOrtoiAfterSecondMission",
+      "topic": "Jun Ortoi After Second Mission",
+      "en": "Exile, I want to show you something. I have been carefully tracking the Syndicate members we have encountered. Understanding how they interrelate will help us paint a picture of the rest of the organisation, and eventually, lead us to whoever is in charge.\r\n\r\nI believe we can manipulate and take advantage of their relationships to bring us closer to the head of the Syndicate, and I have made this chart to keep track of all the details. I believe you will find it useful.",
+      "tr": "Sürgün, sana bir şey göstermek istiyorum. Karşılaştığımız Syndicate üyelerini dikkatle takip ediyorum. Aralarındaki ilişkileri anlarsak örgütün geri kalanını da çözeriz, sonunda başlarındaki kişiye ulaşırız.\r\n\r\nBence bu ilişkileri kullanıp Syndicate'in başına yaklaşabiliriz. Ayrıntıların hepsini kaybetmemek için bu şemayı hazırladım. İşine yarayacağını düşünüyorum."
+    },
+    {
+      "id": "JunOrtoiDuringFirstAssassination",
+      "topic": "Jun Ortoi During First Assassination",
+      "en": "Exile! I came as quickly as I could - be careful!",
+      "tr": "Sürgün! Gelebildiğim kadar hızlı geldim, dikkat et!"
+    },
+    {
+      "id": "JunOrtoiAfterFirstAssassination",
+      "topic": "Jun Ortoi After First Assassination",
+      "en": "I am so sorry, exile. It seems we have raised the ire of the Syndicate, and now they wish us dead. I too was attacked, and I sought you out as soon as I was safe, but I was too late. I brought this on us. I hope you can forgive me.\r\n\r\nAt least we can make the most of a bad situation... Every defeated Syndicate member is a new opportunity for information and manipulation.",
+      "tr": "Çok üzgünüm, sürgün. Anlaşılan Syndicate'in öfkesini üzerimize çektik, şimdi ikimizin de ölmesini istiyorlar. Bana da saldırdılar. Güvene çıkar çıkmaz seni aradım ama geç kalmışım. Bunu başımıza ben getirdim. Umarım affedebilirsin.\r\n\r\nHiç değilse kötü durumdan yararlanabiliriz... Yenilen her Syndicate üyesi, bilgi toplamak ve işlerini çevirmek için yeni bir fırsat."
+    },
+    {
+      "id": "JunOrtoiSyndicateMembers",
+      "topic": "Jun Ortoi Syndicate Members",
+      "en": "Some of the members we have come across... well... they have come back from the dead. I don't have any better way of putting it. \r\n\r\nThey are no mindless zombies. Somehow they are returning... whole. This must be why they call themselves the Immortal Syndicate. Immortality is dangerous, even in the hands of those with good intentions.",
+      "tr": "Karşılaştığımız üyelerin bazıları... şey... ölümden geri geldiler. Daha iyi bir ifade bulamıyorum.\r\n\r\nAkılsız zombiler değiller. Bir şekilde bütün olarak dönüyorlar. Kendilerine Immortal Syndicate demelerinin sebebi bu olsa gerek. Ölümsüzlük tehlikelidir, iyi niyetli ellerde bile."
+    },
+    {
+      "id": "JunOrtoiWhyJunFights",
+      "topic": "Jun Ortoi Why Jun Fights",
+      "en": "Do I really need a reason? For what reason did you help the sick and dying in Lioneye's Watch? We do these things because no one else will. We do these things because the world has enough pain in it already. Would you have me sit idly by, watching the few good souls left on this wretched stretch of land fall into the shadows? \r\n\r\nCreation cannot occur without destruction, nor destruction without creation. Light and darkness. The two must coexist. One cannot be without the other. But forces work to break Wraeclast's already precarious balance. And who but us can put it right?",
+      "tr": "Gerçekten bir sebep mi lazım? Lioneye's Watch'ta hastalara ve ölmek üzere olanlara sen niye yardım ettin? Başkası etmeyeceği için ediyoruz bunları. Dünyada zaten yeterince acı olduğu için ediyoruz. Bu lanetli topraklarda kalan birkaç iyi ruhun gölgelere karışışını oturup seyretmemi mi isterdin?\r\n\r\nYıkım olmadan yaratım, yaratım olmadan yıkım olmaz. Işık ve karanlık. İkisi bir arada var olmak zorunda. Biri olmadan öbürü olmaz. Ama bazı güçler, Wraeclast'ın zaten kırılgan olan dengesini bozmaya çalışıyor. Bunu düzeltecek biz değilsek kim?"
+    },
+    {
+      "id": "JunOrtoiCatarina",
+      "topic": "Jun Ortoi Catarina",
+      "en": "At last, we have a name; Catarina. I know of her. She was a powerful necromancer whose talents were... misdirected. I do not know for certain how she learned to raise the dead back to true life, but... I have my suspicions. And I have reason to believe that such power does not come without a great price. \r\n\r\nIt is likely she is paying that price in very inhumane ways.\r\n\r\nWe must find out where she is hiding. Too much is at stake to let her continue.",
+      "tr": "Sonunda bir isim var: Catarina. Onu tanırım. Yeteneği yanlış yola sapmış, güçlü bir ölü çağıranıydı. Ölüleri gerçek hayata nasıl döndürmeyi öğrendiğini kesin bilmiyorum, ama... şüphelerim var. Ve böyle bir gücün çok ağır bir bedeli olduğuna inanmak için sebebim var.\r\n\r\nO bedeli büyük ihtimalle çok gayriinsani yollarla ödüyor.\r\n\r\nNerede saklandığını bulmalıyız. Devam etmesine izin veremeyiz, bahis çok büyük."
+    },
+    {
+      "id": "JunOrtoiAtTheVault",
+      "topic": "Jun Ortoi At The Vault",
+      "en": "Exile, I fear I have not been entirely honest with you. This dusty pit was once the Forbidden Vault, and I its guardian. That you have not heard of it is not surprising; it was kept in absolute secrecy for countless generations, known only to my <i>{akhara}, the-... the Order of the Djinn. \r\n\r\nIt feels so strange to tell someone. To speak so plainly would have been a sin of the highest order, punishable by death. It seems harsh to an outsider like yourself, but you do not know the importance of what we did...",
+      "tr": "Sürgün, sana tamamen dürüst davranmadığımdan korkuyorum. Bu tozlu çukur bir zamanlar Forbidden Vault'tu, ben de bekçisiydim. Adını duymamış olman şaşırtıcı değil; sayısız nesil boyunca mutlak bir gizlilik içinde saklandı, bir tek <i>{akhara}'mın, Order of the Djinn'in bilgisi dahilindeydi.\r\n\r\nBirine anlatmak çok tuhaf geliyor. Bu kadar açık konuşmak en büyük günahlardan sayılırdı, cezası ölümdü. Senin gibi bir yabancıya sert gelebilir ama yaptığımız işin önemini bilmiyorsun..."
+    },
+    {
+      "id": "JunOrtoiTheForbiddenVault",
+      "topic": "Jun Ortoi The Forbidden Vault",
+      "en": "My <i>{akhara}, my people, were long ago tasked with protecting the people of Wraeclast from themselves. Many artefacts of great power exist - you have come across some such in your travels. But there are some artefacts whose power is so great that to use them would put the world in jeopardy. Artefacts like the Horns of Kulemak. We, the Order of the Djinn, existed to keep such power sealed away and secret. Better that the world forget that it, and we, exist, than fight for control of a power they have no hope of controlling.",
+      "tr": "<i>{akhara}'ma, halkıma, çok eskiden Wraeclast halkını kendi elinden korumak görevi verildi. Büyük güç taşıyan pek çok kadim eser var; yolculuklarında birkaçıyla karşılaştın. Ama bazı eserlerin gücü o kadar büyük ki, kullanmak dünyayı tehlikeye atar. Horns of Kulemak gibi. Biz, Order of the Djinn, böyle güçleri mühürlü ve gizli tutmak için vardık. Dünyanın, hükmedebileceğine asla ihtimal olmayan bir gücü ele geçirmek için savaşmasındansa, bizi ve onu unutması daha iyiydi."
+    },
+    {
+      "id": "JunOrtoiTheOrderOfTheDjinn",
+      "topic": "Jun Ortoi The Order Of The Djinn",
+      "en": "You have not heard of us because you were never meant to hear of us. I say us... in truth, it is just me left. We came from all walks of life, but we were all orphans, taken in and raised by the Order, and taught never to speak of it under punishment of death. It sounds harsh, I understand, but such was the importance of our duty that a life of solitude and secrecy was necessary. \r\n\r\nFor hundreds, maybe thousands of years, we remained secret, until Janus Perandus... that... that imbecile... He sold us out. Reaching for the last vestiges of his ancestral glory. Just like his great grandfather Chitus, he may have doomed us all.",
+      "tr": "Bizi duymadın, çünkü duymaman gerekiyordu. Biz diyorum ama... aslında geriye yalnızca ben kaldım. Hepimiz farklı hayatlardan gelmiştik, ama hepimiz öksüzdük; Order bizi aldı, büyüttü, bundan söz etmemeyi öğretti. Söz edene ölüm vardı. Sert geliyor, anlıyorum. Ama görevimiz öyle önemliydi ki yalnızlık ve gizlilik dolu bir hayat şarttı.\r\n\r\nYüzlerce, belki binlerce yıl gizli kaldık. Ta ki Janus Perandus... o... o ahmak... bizi satana kadar. Atalarının son ihtişam kırıntısına uzanırken. Tıpkı büyük dedesi Chitus gibi, o da hepimizi mahvetmiş olabilir."
+    },
+    {
+      "id": "JunOrtoiCatarinaAfterVault",
+      "topic": "Jun Ortoi Catarina After Vault",
+      "en": "The picture is at last clear. Catarina has obtained the Horns of Kulemak, an artefact capable of shifting the very energies of life freely. She sought power, not just magical, but political power. To be able to grant immortality is a powerful bargaining tool indeed. \r\n\r\nWraeclast is fractured. Many little societies separated by vast tracts of land. But it will not always be so, and Catarina knows this. She is playing the long game. She sees herself as an immortal Queen just biding her time. \r\n\r\nHer subordinates dare not cross her, for she has the power to gift them immortality, but also to take it away. \r\n\r\nThere is a reason my Order hid the Horns for so long, and we are seeing it play out before our very eyes.",
+      "tr": "Sonunda tablo netleşti. Catarina, Horns of Kulemak'ı ele geçirmiş; yaşamın enerjisini dilediği gibi kaydırabilen bir eser bu. Güç peşinde, hem büyüsel hem siyasi güç. Ölümsüzlük bahşedebilmek gerçekten çok güçlü bir pazarlık kozu.\r\n\r\nWraeclast parçalanmış durumda. Uçsuz bucaksız arazilerle birbirinden ayrılmış küçük topluluklar var. Ama hep böyle kalmayacak, Catarina bunu biliyor. Uzun oyun oynuyor. Kendini, sırasını bekleyen ölümsüz bir Kraliçe olarak görüyor.\r\n\r\nMaiyeti ona karşı gelmeye cesaret edemez, çünkü onlara ölümsüzlük bahşedebildiği gibi geri de alabilir.\r\n\r\nOrder'ımın Horns'u bunca zaman saklamasının bir sebebi vardı. Şimdi gözümüzün önünde yaşanıyor."
+    },
+    {
+      "id": "JunOrtoiTheHornsOfKulemak",
+      "topic": "Jun Ortoi The Horns Of Kulemak",
+      "en": "We were only taught what was passed down for generations. We believed the Horns to be the ultimate tool of life and death; capable of siphoning the very breath of life from any living thing. We do not know where it came from. Perhaps the remains of a powerful, long-dead animal. Perhaps a creation of the gods themselves.\r\n\r\nRegardless of its provenance, I believe the Horns are what have given the Immortal Syndicate their miraculous ability to return from the dead unscathed.",
+      "tr": "Bize yalnızca nesilden nesile aktarılanlar öğretildi. Horns'u yaşamın ve ölümün nihai aracı sanırdık; canlı her şeyin soluğunu çekip alabilen bir şey. Nereden geldiğini bilmiyoruz. Belki güçlü, çoktan ölmüş bir hayvanın kalıntısıdır. Belki tanrıların kendi eseridir.\r\n\r\nKaynağı ne olursa olsun, Immortal Syndicate'e ölümden sağ salim dönme mucizesini veren şeyin Horns olduğuna inanıyorum."
+    },
+    {
+      "id": "JunOrtoiSafehouse",
+      "topic": "Jun Ortoi Safehouse",
+      "en": "Thanks to your hard work, we have at last pinpointed the location of a Syndicate safehouse. I believe a leader to be sending orders from there.\r\n\r\nWhen you are ready, I can take us close. Together we will infiltrate and dismantle it. If we can capture the leader, they may be able to get us closer to the one they call \"The Lifegiver\".",
+      "tr": "Sayende sonunda bir Syndicate sığınağının yerini tespit ettik. Emirleri oradan bir lider gönderiyor olmalı.\r\n\r\nHazır olduğunda bizi yakına götürürüm. Birlikte içeri sızıp orayı dağıtırız. Lideri yakalayabilirsek, bizi \"The Lifegiver\" dedikleri kişiye yaklaştırabilir."
+    },
+    {
+      "id": "JunOrtoiAssassinationOngoingArrival",
+      "topic": "Jun Ortoi Assassination Ongoing Arrival",
+      "en": "Exile, I'm here. Keep fighting!",
+      "tr": "Sürgün, geldim. Dövüşmeye devam et!"
+    },
+    {
+      "id": "JunOrtoiAssassinationOverIntro",
+      "topic": "Jun Ortoi Assassination Over Intro",
+      "en": "I came to warn you of a plot on your life, but clearly you have a handle on the situation. Let's use this as an opportunity to extract some information.",
+      "tr": "Hayatına kastedildiğini haber vermeye geldim, ama durumu zaten idare ettiğin belli. Bundan yararlanıp biraz bilgi koparalım."
+    },
+    {
+      "id": "JunOrtoiInviteToHideout",
+      "topic": "Jun Ortoi Invite To Hideout",
+      "en": "My home died with my <i>{akhara}. Already, I cannot repay you for all you have done, but if you have room for me in your hideout, I would gladly accept a place.",
+      "tr": "<i>{akhara}'mla birlikte evim de öldü. Zaten yaptıklarının karşılığını ödeyemem, ama saklanma yerinde bana yer varsa seve seve kabul ederim."
+    },
+    {
+      "id": "JunOrtoiJoinHideout",
+      "topic": "Jun Ortoi Join Hideout",
+      "en": "I cannot thank you enough.",
+      "tr": "Teşekkür etsem az kalır."
+    },
+    {
+      "id": "JunOrtoiFightCatarina",
+      "topic": "Jun Ortoi Fight Catarina",
+      "en": "Thanks to our continued, fastidious work, we now know Catarina leads the Immortal Syndicate. We also know exactly where she is hiding.\r\n\r\nExile, we must defeat her, but we must be ready for anything. Catarina has not only an army at her disposal, but some of the most powerful artefacts ever known, including the Horns of Kulemak.\r\n\r\nYou must be prepared to face her. When you are ready, I will open a way.",
+      "tr": "Aralıksız ve titiz çalışmamız sayesinde Immortal Syndicate'in başında Catarina'nın olduğunu öğrendik. Nerede saklandığını da tam olarak biliyoruz.\r\n\r\nSürgün, onu yenmeliyiz, ama her şeye hazırlıklı olmalıyız. Catarina'nın emrinde yalnızca bir ordu yok, bilinen en güçlü eserlerden bazıları da var, Horns of Kulemak dahil.\r\n\r\nOnunla yüzleşmeye hazır olmalısın. Hazır olduğunda yolu açarım."
+    },
+    {
+      "id": "JunOrtoiJanusPerandus",
+      "topic": "Jun Ortoi Janus Perandus",
+      "en": "You have heard of the famed Perandus family, I have no doubt. Wealthy and powerful and responsible for putting Malachai in position to bring Wraeclast to ruin all those centuries ago. Though Emperor Chitus is the most famous of the Perandus family, some remnants of his vile bloodline linger even still.\r\n\r\nJanus was one such remnant. He too was orphaned, but with the Perandus coffers dry and the Perandus name worth its weight in gold, no one took him in. No one except my <i>{akhara}. \r\n\r\n\r\nThat he is the only other survivor, and is now a powerful member of the Immortal Syndicate leaves no doubt in my mind that it was he who sold us out.\r\n\r\nIf there is but one silver lining in all of this, it is that I may get to sink my blades into his flesh over, and over, and over again.",
+      "tr": "Ünlü Perandus ailesini duymuşsundur, hiç şüphem yok. Zengin, güçlü ve asırlar önce Malachai'yi Wraeclast'ı yıkıma sürükleyecek konuma getirenlerden. İmparator Chitus ailenin en meşhur ismi olsa da, o menfur soyun kalıntıları hâlâ aramızda.\r\n\r\nJanus da bu kalıntılardan biriydi. O da öksüz kaldı, ama Perandus'ların kasası boşalmış, adı ise altın değerindeyken kimse onu bağrına basmadı. Benim <i>{akhara}'m dışında hiç kimse.\r\n\r\n\r\nHayatta kalan tek diğer kişinin o olması ve şimdi Immortal Syndicate'in güçlü bir üyesi olması, bizi satanın o olduğuna dair aklımda hiçbir şüphe bırakmıyor.\r\n\r\nTüm bunlarda tek bir umut ışığı varsa, o da bıçaklarımı etine defalarca, defalarca saplayabilecek olmam."
+    },
+    {
+      "id": "JunOrtoiAboutEinhar",
+      "topic": "Jun Ortoi About Einhar",
+      "en": "Anyone who believes the world is coming to an end raises some red flags. He has that unusual accent, but he claims to be from Oriath. I think Einhar is hiding more than just his face.\r\n\r\nBut... who am I to talk?",
+      "tr": "Dünyanın sonu geliyor diyen herkes bende kuşku uyandırır. Tuhaf bir aksanı var, ama Oriath'tan olduğunu söylüyor. Bence Einhar yüzünden fazlasını saklıyor.\r\n\r\nAma... ben kimim ki konuşayım?"
+    },
+    {
+      "id": "JunOrtoiAboutAlva",
+      "topic": "Jun Ortoi About Alva",
+      "en": "Greed has spilled more blood than all the other vices combined, and Alva is one of the greediest people I have ever met. That you have aligned with her makes me question your own motives.",
+      "tr": "Açgözlülük, diğer bütün kusurların toplamından fazla kan döktü. Alva da tanıdığım en açgözlü insanlardan biri. Onunla aynı safta olman, senin niyetini de sorgulatıyor bana."
+    },
+    {
+      "id": "JunOrtoiAboutNavali",
+      "topic": "Jun Ortoi About Navali",
+      "en": "Navali can see the future, yet she does nothing to prevent malicious acts. Am I just supposed to act like that is fine?",
+      "tr": "Navali geleceği görüyor, ama kötülüğü önlemek için hiçbir şey yapmıyor. Bunun sorun olmadığı gibi mi davranmam gerekiyor?"
+    },
+    {
+      "id": "JunOrtoiAboutHelena",
+      "topic": "Jun Ortoi About Helena",
+      "en": "Helena looked within herself and chose to turn her back on what she was made to believe, even under fear of death. She is a woman worthy of admiration.",
+      "tr": "Helena kendi içine baktı ve inandırıldığı her şeye, ölüm korkusuna rağmen sırtını döndü. Hayranlığa layık bir kadın."
+    },
+    {
+      "id": "JunOrtoiAboutNiko",
+      "topic": "Jun Ortoi About Niko",
+      "en": "Niko is... a strange one. I believe there is a good person buried within him somewhere, but he is lost within his own darkness, struggling to climb out.",
+      "tr": "Niko... tuhaf biri. Bence içinde bir yerlerde iyi bir insan gömülü, ama kendi karanlığında kaybolmuş, çıkmaya çabalıyor."
+    },
+    {
+      "id": "JunOrtoiAboutZana",
+      "topic": "Jun Ortoi About Zana",
+      "en": "The rules of my <i>{akhara} forbid women ever feeling the touch of a man. No families, no loose lips, no loose ends. But it makes no mention of two women... When our jobs are done at last, I believe I would like a stronger bond with her. Perhaps we could find some orphans of our own to take in.",
+      "tr": "<i>{akhara}'mın kuralları kadınların bir erkeğe dokunmasını yasaklıyordu. Aile yok, gevşek dil yok, açıkta iş yok. Ama iki kadından hiç söz etmiyor... İşlerimiz sonunda bittiğinde, onunla daha sıkı bir bağ kurmak isterim sanırım. Belki biz de kendi yetimlerimizi bulup bağrımıza basarız."
+    },
+    {
+      "id": "JunOrtoiGenericMissionIntro",
+      "topic": "Jun Ortoi Generic Mission Intro",
+      "en": "I've been tracking a member of the Immortal Syndicate. They're near here. We need to move quickly and quietly and dismantle their operation before they can seek reinforcements. I will follow your lead, exile.",
+      "tr": "Immortal Syndicate'in bir üyesini izliyordum. Buralarda bir yerde. Çabuk ve sessiz davranmalıyız; yardım çağırmaya fırsat bulamadan operasyonlarını dağıtmalıyız. Seni takip edeceğim, sürgün."
+    },
+    {
+      "id": "JunOrtoiAssassinationOverArrival",
+      "topic": "Jun Ortoi Assassination Over Arrival",
+      "en": "Exile! Carefu-... Oh. It seems I'm late.",
+      "tr": "Sürgün! Dikkat et-... Ah. Geç kalmışım."
+    },
+    {
+      "id": "JunOrtoiWildGreetingRandom",
+      "topic": "Jun Ortoi Wild Greeting Random",
+      "en": "Akh'salla, exile!",
+      "tr": "Akh'salla, sürgün!"
+    },
+    {
+      "id": "JunOrtoiWildGreeting2",
+      "topic": "Jun Ortoi Wild Greeting 2",
+      "en": "Akh'salla, exile!",
+      "tr": "Akh'salla, sürgün!"
+    },
+    {
+      "id": "JunOrtoiWildGreeting3",
+      "topic": "Jun Ortoi Wild Greeting 3",
+      "en": "Akh'salla, exile!",
+      "tr": "Akh'salla, sürgün!"
+    },
+    {
+      "id": "JunOrtoiWildGreeting4",
+      "topic": "Jun Ortoi Wild Greeting 4",
+      "en": "Exile, we must speak.",
+      "tr": "Sürgün, konuşmamız lazım."
+    },
+    {
+      "id": "JunOrtoiWildGreeting5",
+      "topic": "Jun Ortoi Wild Greeting 5",
+      "en": "Exile, we must speak.",
+      "tr": "Sürgün, konuşmamız lazım."
+    },
+    {
+      "id": "JunOrtoiWildGreeting6",
+      "topic": "Jun Ortoi Wild Greeting 6",
+      "en": "Exile, we must speak.",
+      "tr": "Sürgün, konuşmamız lazım."
+    },
+    {
+      "id": "JunOrtoiStealthedGreetingRandom",
+      "topic": "Jun Ortoi Stealthed Greeting Random",
+      "en": "Over here!",
+      "tr": "Buraya!"
+    },
+    {
+      "id": "JunOrtoiStealthedGreeting1",
+      "topic": "Jun Ortoi Stealthed Greeting 1",
+      "en": "Over here!",
+      "tr": "Buraya!"
+    },
+    {
+      "id": "JunOrtoiStealthedGreeting2",
+      "topic": "Jun Ortoi Stealthed Greeting 2",
+      "en": "Over here!",
+      "tr": "Buraya!"
+    },
+    {
+      "id": "JunOrtoiStealthedGreetingAltRandom",
+      "topic": "Jun Ortoi Stealthed Greeting Alt Random",
+      "en": "Quickly and quietly, exile.",
+      "tr": "Çabuk ve sessiz, sürgün."
+    },
+    {
+      "id": "JunOrtoiStealthedGreetingAlt1",
+      "topic": "Jun Ortoi Stealthed Greeting Alt 1",
+      "en": "Quickly and quietly, exile.",
+      "tr": "Çabuk ve sessiz, sürgün."
+    },
+    {
+      "id": "JunOrtoiStealthedGreetingAlt2",
+      "topic": "Jun Ortoi Stealthed Greeting Alt 2",
+      "en": "Quickly and quietly, exile.",
+      "tr": "Çabuk ve sessiz, sürgün."
+    },
+    {
+      "id": "VaganPrimaryDefenderStartsFightFifteen",
+      "topic": "Vagan Primary Defender Starts Fight Fifteen",
+      "en": "This one smiles, but his eyes are deadly serious.",
+      "tr": "Bu gülümsüyor ama gözleri son derece ciddi."
+    },
+    {
+      "id": "VaganEscapeThree",
+      "topic": "Vagan Escape Three",
+      "en": "Since when does a warrior run from a fight?",
+      "tr": "Hangi zamandan beri bir savaşçı dövüşten kaçar?"
+    },
+    {
+      "id": "VaganDefeatedEleven",
+      "topic": "Vagan Defeated Eleven",
+      "en": "An impressive display, warrior, but not enough.",
+      "tr": "Etkileyici bir gösteri, savaşçı, ama yetmedi."
+    },
+    {
+      "id": "VaganBargainAcceptedSix",
+      "topic": "Vagan Bargain Accepted Six",
+      "en": "I expect you will come at us with a new strategy next time, Vagan. I look forward to it.",
+      "tr": "Bir dahaki sefere yeni bir stratejiyle çıkacağını umuyorum, Vagan. Sabırsızlıkla bekliyorum."
+    },
+    {
+      "id": "VaganInterrogatedThree",
+      "topic": "Vagan Interrogated Three",
+      "en": "I will be cruel in my methods, because he can take it.",
+      "tr": "Yöntemlerim acımasız olacak, çünkü o kaldırır."
+    },
+    {
+      "id": "VaganSecondaryDefenderArrivalTwentyTwo",
+      "topic": "Vagan Secondary Defender Arrival Twenty Two",
+      "en": "Vagan, are you so desperate to win?",
+      "tr": "Vagan, kazanmak için bu kadar mı çaresizsin?"
+    },
+    {
+      "id": "VaganSecondaryDefenderArrivalTwentyThree",
+      "topic": "Vagan Secondary Defender Arrival Twenty Three",
+      "en": "Surely you want the thrill of a free for all, warrior!",
+      "tr": "Herkesin birbirine girdiği bir dövüşün heyecanını istediğin kesin, savaşçı!"
+    },
+    {
+      "id": "VaganReplyToSecondaryDefenderArrivalTwenty",
+      "topic": "Vagan Reply To Secondary Defender Arrival Twenty",
+      "en": "Warrior, how do you stand for this?",
+      "tr": "Savaşçı, buna nasıl katlanıyorsun?"
+    },
+    {
+      "id": "VaganReplyToSecondaryDefenderArrivalTwentyOne",
+      "topic": "Vagan Reply To Secondary Defender Arrival Twenty One",
+      "en": "I was hoping to avoid clashing with the warrior here.",
+      "tr": "Buradaki savaşçıyla karşı karşıya gelmemeyi umuyordum."
+    },
+    {
+      "id": "VaganReplyToSecondaryDefenderArrivalTwentyTwo",
+      "topic": "Vagan Reply To Secondary Defender Arrival Twenty Two",
+      "en": "Come on, warrior, you don't need help!",
+      "tr": "Hadi ama savaşçı, yardıma ihtiyacın yok!"
+    },
+    {
+      "id": "HakuPrimaryDefenderStartsFightFifteen",
+      "topic": "Haku Primary Defender Starts Fight Fifteen",
+      "en": "Care, exile... a Karui and his fortress are not easily separated.",
+      "tr": "Dikkat et, sürgün... bir Karui'yi kalesinden ayırmak kolay değildir."
+    },
+    {
+      "id": "HakuPrimaryDefenderStartsFightSixteen",
+      "topic": "Haku Primary Defender Starts Fight Sixteen",
+      "en": "Did Hinekora reject you, Karui?",
+      "tr": "Hinekora seni reddetti mi, Karui?"
+    },
+    {
+      "id": "HakuEscapeThree",
+      "topic": "Haku Escape Three",
+      "en": "A truce, Karui... for now.",
+      "tr": "Ateşkes, Karui... şimdilik."
+    },
+    {
+      "id": "HakuDefeatedEleven",
+      "topic": "Haku Defeated Eleven",
+      "en": "Stay down, Haku.",
+      "tr": "Yerde kal, Haku."
+    },
+    {
+      "id": "HakuInterrogatedThree",
+      "topic": "Haku Interrogated Three",
+      "en": "Your body is strong, Karui... but the cell will test your mind.",
+      "tr": "Bedenin güçlü, Karui... ama hücre aklını sınayacak."
+    },
+    {
+      "id": "HakuSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Haku Secondary Defender Arrival Thirty Two",
+      "en": "You're better than this, Karui!",
+      "tr": "Bundan daha iyisin, Karui!"
+    },
+    {
+      "id": "HakuSecondaryDefenderArrivalThirtyThree",
+      "topic": "Haku Secondary Defender Arrival Thirty Three",
+      "en": "Have you come to your senses at last, Karui?",
+      "tr": "Sonunda aklın başına geldi mi, Karui?"
+    },
+    {
+      "id": "HakuReplyToSecondaryDefenderArrivalNineteen",
+      "topic": "Haku Reply To Secondary Defender Arrival Nineteen",
+      "en": "Witness the Syndicate's treachery, Karui.",
+      "tr": "Syndicate'in ihanetine tanık ol, Karui."
+    },
+    {
+      "id": "HakuReplyToSecondaryDefenderArrivalTwenty",
+      "topic": "Haku Reply To Secondary Defender Arrival Twenty",
+      "en": "The Karui will make this much harder.",
+      "tr": "Karui bunu çok daha zorlaştıracak."
+    },
+    {
+      "id": "HakuReplyToSecondaryDefenderArrivalTwentyOne",
+      "topic": "Haku Reply To Secondary Defender Arrival Twenty One",
+      "en": "They clearly don't trust you, Karui.",
+      "tr": "Sana güvenmedikleri belli, Karui."
+    },
+    {
+      "id": "ItThatFledPrimaryDefenderStartsFightEighteen",
+      "topic": "It That Fled Primary Defender Starts Fight Eighteen",
+      "en": "Whatever the Syndicate is telling you, monster, you should not listen.",
+      "tr": "Syndicate sana ne söylüyorsa söylesin, canavar, dinleme onları."
+    },
+    {
+      "id": "ItThatFledDefeatedEleven",
+      "topic": "It That Fled Defeated Eleven",
+      "en": "Don't get back up, fiend.",
+      "tr": "Kalkma sakın, iblis."
+    },
+    {
+      "id": "ItThatFledBargainAcceptedSix",
+      "topic": "It That Fled Bargain Accepted Six",
+      "en": "We have come to an accord... I think.",
+      "tr": "Bir anlaşmaya vardık... galiba."
+    },
+    {
+      "id": "ItThatFledInterrogatedThree",
+      "topic": "It That Fled Interrogated Three",
+      "en": "Beasts belong behind bars.",
+      "tr": "Canavarların yeri parmaklıkların arkasıdır."
+    },
+    {
+      "id": "ItThatFledReplyToExecutionThree",
+      "topic": "It That Fled Reply To Execution Three",
+      "en": "Did you see that, fiend? Talk.",
+      "tr": "Gördün mü, iblis? Konuş."
+    },
+    {
+      "id": "ItThatFledSecondaryDefenderArrivalThirtyTwo",
+      "topic": "It That Fled Secondary Defender Arrival Thirty Two",
+      "en": "The Syndicate knows no limits, no law. Look at what they fight with!",
+      "tr": "Syndicate'in ne sınırı var ne kanunu. Neyle dövüştüklerine bak!"
+    },
+    {
+      "id": "ItThatFledSecondaryDefenderArrivalThirtyThree",
+      "topic": "It That Fled Secondary Defender Arrival Thirty Three",
+      "en": "Have you had enough of your new family, creature?",
+      "tr": "Yeni ailenden yeterince çektin mi, yaratık?"
+    },
+    {
+      "id": "ItThatFledReplyToSecondaryDefenderArrivalTwenty",
+      "topic": "It That Fled Reply To Secondary Defender Arrival Twenty",
+      "en": "That poor creature doesn't even understand.",
+      "tr": "O zavallı yaratık anlamıyor bile."
+    },
+    {
+      "id": "ItThatFledReplyToSecondaryDefenderArrivalTwentyOne",
+      "topic": "It That Fled Reply To Secondary Defender Arrival Twenty One",
+      "en": "This is not your hive, creature. Begone!",
+      "tr": "Burası senin kovanın değil, yaratık. Defol!"
+    },
+    {
+      "id": "ItThatFledReplyToSecondaryDefenderArrivalTwentyTwo",
+      "topic": "It That Fled Reply To Secondary Defender Arrival Twenty Two",
+      "en": "The Syndicate... helping that creature...?",
+      "tr": "Syndicate... o yaratığa yardım mı ediyor...?"
+    },
+    {
+      "id": "JunVeiledMods",
+      "topic": "Jun Veiled Mods",
+      "en": "I've spent some time around powerful magical objects. There are some whose magical properties are obscured and tangled, trapped and restricted by a curse placed upon it. I cannot restore such items to their original glory, but I can at least break the curse and release some of its power, if you bring it to me.",
+      "tr": "Güçlü büyülü nesnelerle epey vakit geçirdim. Bazılarının büyüsel özellikleri bir lanetle gizlenmiş, dolaşmış, kısıtlanmış halde tutuluyor. Böyle eşyaları eski ihtişamlarına döndüremem, ama bana getirirsen en azından laneti kırıp gücünün bir kısmını serbest bırakabilirim."
+    },
+    {
+      "id": "JunCatarinaEncounterOne",
+      "topic": "Jun Catarina Encounter One",
+      "en": "It can't be! This... this... it's the Forbidden Vault!",
+      "tr": "Olamaz! Burası... burası... Forbidden Vault!"
+    },
+    {
+      "id": "JunZombiesRaisedOne",
+      "topic": "Jun Zombies Raised One",
+      "en": "No! Why...? My - my family! Please, no!",
+      "tr": "Hayır! Neden...? Ailem! Ailem! Lütfen, hayır!"
+    },
+    {
+      "id": "JunZombiesRaisedTwo",
+      "topic": "Jun Zombies Raised Two",
+      "en": "No more games, Catarina. I'm going to kill you.",
+      "tr": "Oyun bitti, Catarina. Seni öldüreceğim."
+    },
+    {
+      "id": "JunZombiesRaisedThree",
+      "topic": "Jun Zombies Raised Three",
+      "en": "We can't let her escape!",
+      "tr": "Kaçmasına izin veremeyiz!"
+    },
+    {
+      "id": "JunCatarinaGauntletOne",
+      "topic": "Jun Catarina Gauntlet One",
+      "en": "Ignore her, exile. We need to get closer. We need to stop her!",
+      "tr": "Aldırma ona, sürgün. Yaklaşmamız lazım. Onu durdurmalıyız!"
+    },
+    {
+      "id": "JunCatarinaGauntletTwo",
+      "topic": "Jun Catarina Gauntlet Two",
+      "en": "I would rather die than join her.",
+      "tr": "Ona katılacağıma ölürüm daha iyi."
+    },
+    {
+      "id": "JunCatarinaEncounterTwo",
+      "topic": "Jun Catarina Encounter Two",
+      "en": "I wouldn't be here if I didn't.",
+      "tr": "Katılmayacak olsam burada olmazdım."
+    },
+    {
+      "id": "JunCatarinaEncounterPOne",
+      "topic": "Jun Catarina Encounter POne",
+      "en": "You're no immortal. You're a thief. Nothing more.",
+      "tr": "Sen ölümsüz değilsin. Sen bir hırsızsın. Başka bir şey değil."
+    },
+    {
+      "id": "JunCatarinaEncounterPTwo",
+      "topic": "Jun Catarina Encounter PTwo",
+      "en": "We must persevere! Too much hinges on this!",
+      "tr": "Dayanmalıyız! Çok şey buna bağlı!"
+    },
+    {
+      "id": "JunCatarinaEncounterPThree",
+      "topic": "Jun Catarina Encounter PThree",
+      "en": "My cause fuels me!",
+      "tr": "Davam bana güç veriyor!"
+    },
+    {
+      "id": "JunCatarinaEncounterPFour",
+      "topic": "Jun Catarina Encounter PFour",
+      "en": "Then come, take it from me.",
+      "tr": "O zaman gel, al benden."
+    },
+    {
+      "id": "JunOnKillingCatarinaOne",
+      "topic": "Jun On Killing Catarina One",
+      "en": "Shut up.",
+      "tr": "Sus."
+    },
+    {
+      "id": "JunOnKillingCatarinaTwo",
+      "topic": "Jun On Killing Catarina Two",
+      "en": "They wouldn't want that... not if it took the life of another.",
+      "tr": "Onlar bunu istemezdi... başkasının canına mal oluyorsa istemezdi."
+    },
+    {
+      "id": "JunOnKillingCatarinaThree",
+      "topic": "Jun On Killing Catarina Three",
+      "en": "No deal.",
+      "tr": "Anlaşma yok."
+    },
+    {
+      "id": "JunTalkAfterKillingCatarina",
+      "topic": "Jun Talk After Killing Catarina",
+      "en": "Then... it is done. Catarina is dead. The Syndicate is fractured. My <i>{akhara} can at last find peace.\r\n\r\nThe road to justice is long and bloody, exile, and is best travelled with friends. I am glad we travelled this road together. \r\n\r\nFrom the bottom of my heart... for all that you've done... thank you.",
+      "tr": "Demek... bitti. Catarina öldü. Syndicate dağıldı. <i>{akhara}'m sonunda huzura kavuşabilir.\r\n\r\nAdalete giden yol uzun ve kanlıdır, sürgün; dostlarla yürümek en iyisi. Bu yolu seninle yürüdüğüm için memnunum.\r\n\r\nYüreğimin derinliklerinden... yaptığın her şey için... teşekkür ederim."
+    },
+    {
+      "id": "JunPetarusAndVanja",
+      "topic": "Jun Petarus And Vanja",
+      "en": "I am not overly fond of relic hunters. Some things should stay buried.",
+      "tr": "Kalıntı avcılarından pek hazzetmem. Bazı şeyler gömülü kalmalı."
+    },
+    {
+      "id": "JunSiegeHealersRandom",
+      "topic": "Jun Siege Healers Random",
+      "en": "Something is healing them!",
+      "tr": "Bir şey onları iyileştiriyor!"
+    },
+    {
+      "id": "JunSiegeHealersOne",
+      "topic": "Jun Siege Healers One",
+      "en": "Something is healing them!",
+      "tr": "Bir şey onları iyileştiriyor!"
+    },
+    {
+      "id": "JunSiegeHealersTwo",
+      "topic": "Jun Siege Healers Two",
+      "en": "Something is healing them!",
+      "tr": "Bir şey onları iyileştiriyor!"
+    },
+    {
+      "id": "JunSiegeHealersThree",
+      "topic": "Jun Siege Healers Three",
+      "en": "We must destroy whatever is healing them!",
+      "tr": "Onları iyileştiren her neyse yok etmeliyiz!"
+    },
+    {
+      "id": "JunSiegeHealersFour",
+      "topic": "Jun Siege Healers Four",
+      "en": "We must destroy whatever is healing them!",
+      "tr": "Onları iyileştiren her neyse yok etmeliyiz!"
+    },
+    {
+      "id": "JunSiegeHealersFive",
+      "topic": "Jun Siege Healers Five",
+      "en": "We must destroy whatever is healing them!",
+      "tr": "Onları iyileştiren her neyse yok etmeliyiz!"
+    },
+    {
+      "id": "JunSiegeHealersSix",
+      "topic": "Jun Siege Healers Six",
+      "en": "Destroy the source of the healing, exile!",
+      "tr": "Şifanın kaynağını yok et, sürgün!"
+    },
+    {
+      "id": "JunSiegeHealersSeven",
+      "topic": "Jun Siege Healers Seven",
+      "en": "Destroy the source of the healing, exile!",
+      "tr": "Şifanın kaynağını yok et, sürgün!"
+    },
+    {
+      "id": "JunSiegeHealersEight",
+      "topic": "Jun Siege Healers Eight",
+      "en": "Destroy the source of the healing, exile!",
+      "tr": "Şifanın kaynağını yok et, sürgün!"
+    },
+    {
+      "id": "JunUndergroundLabHintRandom",
+      "topic": "Jun Underground Lab Hint Random",
+      "en": "We must hurry! They're destroying vital evidence!",
+      "tr": "Acele etmeliyiz! Hayati kanıtları yok ediyorlar!"
+    },
+    {
+      "id": "JunUndergroundLabHintOne",
+      "topic": "Jun Underground Lab Hint One",
+      "en": "We must hurry! They're destroying vital evidence!",
+      "tr": "Acele etmeliyiz! Hayati kanıtları yok ediyorlar!"
+    },
+    {
+      "id": "JunUndergroundLabHintTwo",
+      "topic": "Jun Underground Lab Hint Two",
+      "en": "We must hurry! They're destroying vital evidence!",
+      "tr": "Acele etmeliyiz! Hayati kanıtları yok ediyorlar!"
+    },
+    {
+      "id": "JunUndergroundLabHintThree",
+      "topic": "Jun Underground Lab Hint Three",
+      "en": "Quickly, we must stop them from destroying evidence!",
+      "tr": "Çabuk, kanıtları yok etmelerini engellemeliyiz!"
+    },
+    {
+      "id": "JunUndergroundLabHintFour",
+      "topic": "Jun Underground Lab Hint Four",
+      "en": "Quickly, we must stop them from destroying evidence!",
+      "tr": "Çabuk, kanıtları yok etmelerini engellemeliyiz!"
+    },
+    {
+      "id": "JunUndergroundLabHintFive",
+      "topic": "Jun Underground Lab Hint Five",
+      "en": "Quickly, we must stop them from destroying evidence!",
+      "tr": "Çabuk, kanıtları yok etmelerini engellemeliyiz!"
+    },
+    {
+      "id": "JunCatarinaBeforeVault",
+      "topic": "Jun Catarina Before Vault",
+      "en": "The picture is at last clear. Catarina has obtained an artefact capable of shifting the very energies of life freely. She sought power, not just magical, but political power. To be able to grant immortality is a powerful bargaining tool indeed. \r\n\r\nWraeclast is fractured. Many little societies separated by vast tracts of land. But it will not always be so, and Catarina knows this. She is playing the long game. She sees herself as an immortal Queen just biding her time. \r\n\r\nHer subordinates dare not cross her, for she has the power to gift them immortality, but also to take it away. \r\n\r\nShe is a tyrant in the making, and the longer we let her accumulate power, the harder it will be to depose her.",
+      "tr": "Sonunda tablo netleşti. Catarina, yaşamın enerjisini dilediği gibi kaydırabilen bir eser ele geçirmiş. Güç peşinde, hem büyüsel hem siyasi güç. Ölümsüzlük bahşedebilmek gerçekten çok güçlü bir pazarlık kozu.\r\n\r\nWraeclast parçalanmış durumda. Uçsuz bucaksız arazilerle birbirinden ayrılmış küçük topluluklar var. Ama hep böyle kalmayacak, Catarina bunu biliyor. Uzun oyun oynuyor. Kendini, sırasını bekleyen ölümsüz bir Kraliçe olarak görüyor.\r\n\r\nMaiyeti ona karşı gelmeye cesaret edemez, çünkü onlara ölümsüzlük bahşedebildiği gibi geri de alabilir.\r\n\r\nKendini bir zorba olmaya hazırlıyor ve güç biriktirmesine ne kadar izin verirsek, onu devirmek o kadar zorlaşacak."
+    },
+    {
+      "id": "JorginPrimaryDefenderStartsFightEighteen",
+      "topic": "Jorgin Primary Defender Starts Fight Eighteen",
+      "en": "Watch yourself exile... this one's feral.",
+      "tr": "Kendine dikkat et sürgün... bu vahşi biri."
+    },
+    {
+      "id": "JorginDefeatedEleven",
+      "topic": "Jorgin Defeated Eleven",
+      "en": "Where are your First Ones now, Ezomyte?",
+      "tr": "İlk Olanlar'ın nerede şimdi, Ezomyte?"
+    },
+    {
+      "id": "JorginEscapeThree",
+      "topic": "Jorgin Escape Three",
+      "en": "How brave, Thane. How brave.",
+      "tr": "Ne cesaret, Thane. Ne cesaret."
+    },
+    {
+      "id": "JorginInterrogatedThree",
+      "topic": "Jorgin Interrogated Three",
+      "en": "I wonder how much more of an animal you will be when we're through...",
+      "tr": "Bu işimiz bittiğinde ne kadar hayvana dönersin, merak ediyorum..."
+    },
+    {
+      "id": "JorginDefeatedTwelve",
+      "topic": "Jorgin Defeated Twelve",
+      "en": "You're not the strongest here. We are. Tell us what we want to know.",
+      "tr": "Buradaki en güçlü sen değilsin. Biziz. Bilmek istediklerimizi söyle."
+    },
+    {
+      "id": "JorginSecondaryDefenderArrivalThirtyOne",
+      "topic": "Jorgin Secondary Defender Arrival Thirty One",
+      "en": "You are nothing but a wild animal, Thane.",
+      "tr": "Vahşi bir hayvandan başka bir şey değilsin, Thane."
+    },
+    {
+      "id": "JorginSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Jorgin Secondary Defender Arrival Thirty Two",
+      "en": "Ezomyte, test your strength against your own allies!",
+      "tr": "Ezomyte, gücünü kendi müttefiklerinle sına!"
+    },
+    {
+      "id": "JorginReplyToSecondaryDefenderArrivalTwenty",
+      "topic": "Jorgin Reply To Secondary Defender Arrival Twenty",
+      "en": "Ezomyte, they don't care about your code!",
+      "tr": "Ezomyte, senin yasan umurlarında değil!"
+    },
+    {
+      "id": "JorginReplyToSecondaryDefenderArrivalTwentyOne",
+      "topic": "Jorgin Reply To Secondary Defender Arrival Twenty One",
+      "en": "We'll take your test of strength, Ezomyte, and surpass you.",
+      "tr": "Güç sınavını kabul ederiz, Ezomyte; hem de seni geride bırakırız."
+    },
+    {
+      "id": "JorginReplyToSecondaryDefenderArrivalTwentyTwo",
+      "topic": "Jorgin Reply To Secondary Defender Arrival Twenty Two",
+      "en": "It's not a true test of strength now, is it, Ezomyte?",
+      "tr": "Artık gerçek bir güç sınavı değil, öyle değil mi, Ezomyte?"
+    },
+    {
+      "id": "AislingPrimaryDefenderStartsFightEighteen",
+      "topic": "Aisling Primary Defender Starts Fight Eighteen",
+      "en": "Growing tired of dying yet? We're not growing tired of killing you.",
+      "tr": "Ölmekten henüz bıkmadın mı? Biz seni öldürmekten bıkmadık."
+    },
+    {
+      "id": "AislingDefeatedEleven",
+      "topic": "Aisling Defeated Eleven",
+      "en": "You're done, Aisling.",
+      "tr": "Bitti, Aisling."
+    },
+    {
+      "id": "AislingInterrogatedThree",
+      "topic": "Aisling Interrogated Three",
+      "en": "Death's too kind for a monster like you.",
+      "tr": "Senin gibi bir canavara ölüm bile fazla merhametli."
+    },
+    {
+      "id": "AislingDefeatedTwelve",
+      "topic": "Aisling Defeated Twelve",
+      "en": "Your reign of terror's over. Talk.",
+      "tr": "Dehşet saltanatın sona erdi. Konuş."
+    },
+    {
+      "id": "AislingSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Aisling Secondary Defender Arrival Thirty Two",
+      "en": "Have you no conscience, assassin?",
+      "tr": "Hiç vicdanın yok mu, tetikçi?"
+    },
+    {
+      "id": "AislingSecondaryDefenderArrivalThirtyThree",
+      "topic": "Aisling Secondary Defender Arrival Thirty Three",
+      "en": "Have you finally snapped, Aisling?",
+      "tr": "Sonunda aklını mı yitirdin, Aisling?"
+    },
+    {
+      "id": "AislingReplyToSecondaryDefenderArrivalTwenty",
+      "topic": "Aisling Reply To Secondary Defender Arrival Twenty",
+      "en": "I can't say you don't deserve this, Aisling.",
+      "tr": "Bunu hak etmediğini söyleyemem, Aisling."
+    },
+    {
+      "id": "AislingReplyToSecondaryDefenderArrivalTwentyOne",
+      "topic": "Aisling Reply To Secondary Defender Arrival Twenty One",
+      "en": "Aisling, keep your corpse-art far from us!",
+      "tr": "Aisling, ceset sanatını bizden uzak tut!"
+    },
+    {
+      "id": "AislingReplyToSecondaryDefenderArrivalTwentyTwo",
+      "topic": "Aisling Reply To Secondary Defender Arrival Twenty Two",
+      "en": "Why do you put up with this coddling, Aisling?",
+      "tr": "Bu şımartmaya neden katlanıyorsun, Aisling?"
+    },
+    {
+      "id": "CameriaPrimaryDefenderStartsFightEighteen",
+      "topic": "Cameria Primary Defender Starts Fight Eighteen",
+      "en": "Beware, the ogre has new tricks.",
+      "tr": "Dikkat, dev yeni numaralar öğrenmiş."
+    },
+    {
+      "id": "CameriaDefeatedEleven",
+      "topic": "Cameria Defeated Eleven",
+      "en": "See? Even nightmares may be defeated.",
+      "tr": "Gördün mü? Kâbuslar bile yenilebilir."
+    },
+    {
+      "id": "CameriaInterrogatedThree",
+      "topic": "Cameria Interrogated Three",
+      "en": "A big tough man like you should be fine in solitary, Cameria.",
+      "tr": "Senin gibi koca, sert bir adam hücrede tek başına gayet iyi olur, Cameria."
+    },
+    {
+      "id": "CameriaEscapeThree",
+      "topic": "Cameria Escape Three",
+      "en": "Run away, scared little child. We'll get him next time...",
+      "tr": "Kaç bakalım, korkak velet. Bir dahaki sefere yakalarız onu..."
+    },
+    {
+      "id": "CameriaSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Cameria Secondary Defender Arrival Thirty Two",
+      "en": "One as cruel as you does not deserve to breathe, Cameria.",
+      "tr": "Senin kadar zalim biri nefes almayı hak etmiyor, Cameria."
+    },
+    {
+      "id": "CameriaSecondaryDefenderArrivalThirtyThree",
+      "topic": "Cameria Secondary Defender Arrival Thirty Three",
+      "en": "Dismember indiscriminately, ogre!",
+      "tr": "Ayırt etmeden parçala, dev!"
+    },
+    {
+      "id": "CameriaReplyToSecondaryDefenderArrivalTwenty",
+      "topic": "Cameria Reply To Secondary Defender Arrival Twenty",
+      "en": "Some beasts should be betrayed.",
+      "tr": "Bazı canavarlara ihanet etmek gerekir."
+    },
+    {
+      "id": "CameriaReplyToSecondaryDefenderArrivalTwentyOne",
+      "topic": "Cameria Reply To Secondary Defender Arrival Twenty One",
+      "en": "This battlefield is about to get bloodier.",
+      "tr": "Bu savaş meydanı birazdan daha da kana bulanacak."
+    },
+    {
+      "id": "CameriaReplyToSecondaryDefenderArrivalTwentyTwo",
+      "topic": "Cameria Reply To Secondary Defender Arrival Twenty Two",
+      "en": "The Syndicate's trying to restrain your baser impulses, ogre.",
+      "tr": "Syndicate alçak güdülerini dizginlemeye çalışıyor, dev."
+    },
+    {
+      "id": "LeoPrimaryDefenderStartsFightEighteen",
+      "topic": "Leo Primary Defender Starts Fight Eighteen",
+      "en": "You must miss the cell, gladiator.",
+      "tr": "Hücreyi özlemişsindir, gladyatör."
+    },
+    {
+      "id": "LeoDefeatedEleven",
+      "topic": "Leo Defeated Eleven",
+      "en": "Talk, or else I will make you talk.",
+      "tr": "Konuş, yoksa konuşturuyorum."
+    },
+    {
+      "id": "LeoEscapeThree",
+      "topic": "Leo Escape Three",
+      "en": "Go on then, coward. Run away.",
+      "tr": "Haydi öyleyse, korkak. Kaç."
+    },
+    {
+      "id": "LeoInterrogatedThree",
+      "topic": "Leo Interrogated Three",
+      "en": "You fight well in a cage. Let's see how you live in one.",
+      "tr": "Kafeste iyi dövüşüyorsun. Bir de içinde nasıl yaşıyorsun görelim."
+    },
+    {
+      "id": "LeoDefeatedTwelve",
+      "topic": "Leo Defeated Twelve",
+      "en": "It's over, Leo. Where's the Lifegiver?",
+      "tr": "Bitti, Leo. Lifegiver nerede?"
+    },
+    {
+      "id": "LeoSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Leo Secondary Defender Arrival Thirty Two",
+      "en": "Gladiator, where do your loyalties truly lie?",
+      "tr": "Gladyatör, sadakatin gerçekten kimden yana?"
+    },
+    {
+      "id": "LeoReplyToSecondaryDefenderArrivalNine",
+      "topic": "Leo Reply To Secondary Defender Arrival Nine",
+      "en": "You should be leading the Syndicate, arena master!",
+      "tr": "Syndicate'in başında sen olmalısın, arena ustası!"
+    },
+    {
+      "id": "LeoReplyToSecondaryDefenderArrivalTen",
+      "topic": "Leo Reply To Secondary Defender Arrival Ten",
+      "en": "No respect, gladiator. Not from them.",
+      "tr": "Saygı yok, gladyatör. Onlardan yok."
+    },
+    {
+      "id": "LeoReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Leo Reply To Secondary Defender Arrival Eleven",
+      "en": "Arena master, why do you step into the fight yourself?",
+      "tr": "Arena ustası, neden dövüşe kendin giriyorsun?"
+    },
+    {
+      "id": "LeoSecondaryDefenderArrivalThirtyThree",
+      "topic": "Leo Secondary Defender Arrival Thirty Three",
+      "en": "Leo. You used to fight with honour.",
+      "tr": "Leo. Eskiden onurlu dövüşürdün."
+    },
+    {
+      "id": "ElreonPrimaryDefenderStartsFightFifteen",
+      "topic": "Elreon Primary Defender Starts Fight Fifteen",
+      "en": "Others say you've long helped this land, holy man. Why turn your back on it now?",
+      "tr": "Bu topraklara uzun süredir yardım ettiğini söylüyorlar, kutsal adam. Şimdi neden sırtını dönüyorsun?"
+    },
+    {
+      "id": "ElreonEscapeThree",
+      "topic": "Elreon Escape Three",
+      "en": "I underestimated Elreon. That won't happen again.",
+      "tr": "Elreon'u hafife aldım. Bir daha olmaz."
+    },
+    {
+      "id": "ElreonDefeatedEleven",
+      "topic": "Elreon Defeated Eleven",
+      "en": "I'm sorry, holy man, but you've chosen the wrong crusade.",
+      "tr": "Üzgünüm kutsal adam, ama yanlış seferi seçmişsin."
+    },
+    {
+      "id": "ElreonBargainAcceptedSix",
+      "topic": "Elreon Bargain Accepted Six",
+      "en": "Better a deal than having to kill you, old man.",
+      "tr": "Anlaşma, seni öldürmek zorunda kalmaktan iyidir, ihtiyar."
+    },
+    {
+      "id": "ElreonInterrogatedThree",
+      "topic": "Elreon Interrogated Three",
+      "en": "I will not be too hard on him, exile... as long as he talks.",
+      "tr": "Ona çok yüklenmem, sürgün... konuştuğu sürece."
+    },
+    {
+      "id": "ElreonSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Elreon Secondary Defender Arrival Thirty Two",
+      "en": "Elreon, have you become so blind to the light?",
+      "tr": "Elreon, ışığa karşı bu kadar mı kör oldun?"
+    },
+    {
+      "id": "ElreonSecondaryDefenderArrivalThirtyThree",
+      "topic": "Elreon Secondary Defender Arrival Thirty Three",
+      "en": "Did your God send you to us, holy man?",
+      "tr": "Tanrın mı gönderdi seni bize, kutsal adam?"
+    },
+    {
+      "id": "ElreonReplyToSecondaryDefenderArrivalTen",
+      "topic": "Elreon Reply To Secondary Defender Arrival Ten",
+      "en": "You're too good for the Syndicate, holy man.",
+      "tr": "Syndicate için fazla iyisin, kutsal adam."
+    },
+    {
+      "id": "ElreonReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Elreon Reply To Secondary Defender Arrival Eleven",
+      "en": "Be careful! The crusader fights with conviction!",
+      "tr": "Dikkat et! Haçlı inançla dövüşür!"
+    },
+    {
+      "id": "ElreonReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Elreon Reply To Secondary Defender Arrival Twelve",
+      "en": "They're keeping a close eye on you, holy man.",
+      "tr": "Seni yakından izliyorlar, kutsal adam."
+    },
+    {
+      "id": "ToraPrimaryDefenderStartsFightFifteen",
+      "topic": "Tora Primary Defender Starts Fight Fifteen",
+      "en": "Deadly and swift, like a wild and beautiful animal.",
+      "tr": "Ölümcül ve çevik, vahşi ve güzel bir hayvan gibi."
+    },
+    {
+      "id": "ToraEscapeThree",
+      "topic": "Tora Escape Three",
+      "en": "I'm sorry, exile, I got distracted...",
+      "tr": "Üzgünüm sürgün, dikkatim dağıldı..."
+    },
+    {
+      "id": "ToraDefeatedEleven",
+      "topic": "Tora Defeated Eleven",
+      "en": "You forced us down this path, Tora.",
+      "tr": "Bizi bu yola sen mecbur ettin, Tora."
+    },
+    {
+      "id": "ToraBargainAcceptedSix",
+      "topic": "Tora Bargain Accepted Six",
+      "en": "I'm glad we could come to an understanding.",
+      "tr": "Anlaşabildiğimize sevindim."
+    },
+    {
+      "id": "ToraInterrogatedThree",
+      "topic": "Tora Interrogated Three",
+      "en": "This one will be difficult to tame.",
+      "tr": "Bunu evcilleştirmek zor olacak."
+    },
+    {
+      "id": "ToraSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Tora Secondary Defender Arrival Thirty Two",
+      "en": "Tora, this is not natural! Don't you see?",
+      "tr": "Tora, bu doğal değil! Görmüyor musun?"
+    },
+    {
+      "id": "ToraSecondaryDefenderArrivalThirtyThree",
+      "topic": "Tora Secondary Defender Arrival Thirty Three",
+      "en": "Have you chosen to follow your own path once more, Tora?",
+      "tr": "Yine kendi yolunu mu seçtin, Tora?"
+    },
+    {
+      "id": "ToraReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Tora Reply To Secondary Defender Arrival Twelve",
+      "en": "Tora, why are you working with them and not us?",
+      "tr": "Tora, neden bizimle değil de onlarla çalışıyorsun?"
+    },
+    {
+      "id": "ToraReplyToSecondaryDefenderArrivalThirteen",
+      "topic": "Tora Reply To Secondary Defender Arrival Thirteen",
+      "en": "How can you take orders from them, Tora?",
+      "tr": "Onlardan nasıl emir alırsın, Tora?"
+    },
+    {
+      "id": "ToraSecondaryDefenderArrivalThirtyFour",
+      "topic": "Tora Secondary Defender Arrival Thirty Four",
+      "en": "Tora, our conflict is not with you!",
+      "tr": "Tora, bizim kavgamız seninle değil!"
+    },
+    {
+      "id": "VoriciPrimaryDefenderStartsFightFifteen",
+      "topic": "Vorici Primary Defender Starts Fight Fifteen",
+      "en": "You picked the wrong job, assassin.",
+      "tr": "Yanlış işi seçtin, tetikçi."
+    },
+    {
+      "id": "VoriciReplyToExecutionThree",
+      "topic": "Vorici Reply To Execution Three",
+      "en": "What's wrong Vorici? This is what you do.",
+      "tr": "Ne oldu Vorici? Senin işin bu."
+    },
+    {
+      "id": "VoriciDefeatedEleven",
+      "topic": "Vorici Defeated Eleven",
+      "en": "Too easy, assassin.",
+      "tr": "Çok kolaydı, tetikçi."
+    },
+    {
+      "id": "VoriciDefeatedTwelve",
+      "topic": "Vorici Defeated Twelve",
+      "en": "You've lost. Time to speak, silent brother.",
+      "tr": "Kaybettin. Konuşma vakti, suskun kardeş."
+    },
+    {
+      "id": "VoriciInterrogatedThree",
+      "topic": "Vorici Interrogated Three",
+      "en": "You should have no trouble in that dark little cage, assassin.",
+      "tr": "O karanlık küçük kafeste sorun yaşamazsın, tetikçi."
+    },
+    {
+      "id": "VoriciSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Vorici Secondary Defender Arrival Thirty Two",
+      "en": "Dishonourable, I'd expect nothing less from you Vorici.",
+      "tr": "Onursuzca. Senden başkasını beklemezdim, Vorici."
+    },
+    {
+      "id": "VoriciSecondaryDefenderArrivalThirtyThree",
+      "topic": "Vorici Secondary Defender Arrival Thirty Three",
+      "en": "You're so skilled at murder, assassin. Why limit yourself?",
+      "tr": "Cinayette çok yeteneklisin, tetikçi. Neden kendini sınırlıyorsun?"
+    },
+    {
+      "id": "VoriciReplyToSecondaryDefenderArrivalTen",
+      "topic": "Vorici Reply To Secondary Defender Arrival Ten",
+      "en": "An assassin betrayed by his masters. Inevitable.",
+      "tr": "Efendilerinin ihanetine uğrayan bir tetikçi. Kaçınılmaz."
+    },
+    {
+      "id": "VoriciReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Vorici Reply To Secondary Defender Arrival Eleven",
+      "en": "What kind of cowardice is this, assassin?",
+      "tr": "Bu nasıl bir korkaklık, tetikçi?"
+    },
+    {
+      "id": "VoriciReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Vorici Reply To Secondary Defender Arrival Twelve",
+      "en": "Eyes sharp! Assassin on the scene!",
+      "tr": "Gözünüzü açın! Tetikçi geldi!"
+    },
+    {
+      "id": "GuffPrimaryDefenderStartsFightFifteen",
+      "topic": "Guff Primary Defender Starts Fight Fifteen",
+      "en": "Brinerot! Dead ahead!",
+      "tr": "Brinerot! Tam karşıda!"
+    },
+    {
+      "id": "GuffPrimaryDefenderStartsFightSixteen",
+      "topic": "Guff Primary Defender Starts Fight Sixteen",
+      "en": "You Brinerots are as stupid as they say, aren't you?",
+      "tr": "Siz Brinerot'lar söylendiği kadar aptalsınız, değil mi?"
+    },
+    {
+      "id": "GuffDefeatedEleven",
+      "topic": "Guff Defeated Eleven",
+      "en": "Fun's over, Brinerot.",
+      "tr": "Eğlence bitti, Brinerot."
+    },
+    {
+      "id": "GuffBargainAcceptedSix",
+      "topic": "Guff Bargain Accepted Six",
+      "en": "Keep your word, or lose your head.",
+      "tr": "Sözünde dur, yoksa kafanı kaybedersin."
+    },
+    {
+      "id": "GuffInterrogatedThree",
+      "topic": "Guff Interrogated Three",
+      "en": "Know where you're going? I believe you know it as the brig.",
+      "tr": "Nereye gittiğini biliyor musun? Sanırım sen ona gemi hapsi dersin."
+    },
+    {
+      "id": "GuffSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Guff Secondary Defender Arrival Thirty Two",
+      "en": "Brinerot, show the Syndicate you're still your own man!",
+      "tr": "Brinerot, Syndicate'e hâlâ kendi başına buyruk biri olduğunu göster!"
+    },
+    {
+      "id": "GuffSecondaryDefenderArrivalThirtyThree",
+      "topic": "Guff Secondary Defender Arrival Thirty Three",
+      "en": "Villainous scoundrel. Slink back to the seas, Brinerot.",
+      "tr": "Alçak hergele. Denizlerine geri sürün, Brinerot."
+    },
+    {
+      "id": "GuffReplyToSecondaryDefenderArrivalNine",
+      "topic": "Guff Reply To Secondary Defender Arrival Nine",
+      "en": "Brinerot, you've been betrayed!",
+      "tr": "Brinerot, sana ihanet ettiler!"
+    },
+    {
+      "id": "GuffReplyToSecondaryDefenderArrivalTen",
+      "topic": "Guff Reply To Secondary Defender Arrival Ten",
+      "en": "Since when does a Brinerot accept help?",
+      "tr": "Brinerot ne zamandan beri yardım kabul ediyor?"
+    },
+    {
+      "id": "GuffReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Guff Reply To Secondary Defender Arrival Eleven",
+      "en": "You dare face us head on, Brinerot?",
+      "tr": "Bize karşı dikilmeye cüret mi ediyorsun, Brinerot?"
+    },
+    {
+      "id": "JanusPrimaryDefenderStartsFightFifteen",
+      "topic": "Janus Primary Defender Starts Fight Fifteen",
+      "en": "At last, a chance to drive a sword through that Perandus skull.",
+      "tr": "Sonunda şu Perandus kafatasına kılıç saplama fırsatı."
+    },
+    {
+      "id": "JanusDefeatedEleven",
+      "topic": "Janus Defeated Eleven",
+      "en": "In the dirt, worm.",
+      "tr": "Çamura, solucan."
+    },
+    {
+      "id": "JanusDefeatedTwelve",
+      "topic": "Janus Defeated Twelve",
+      "en": "Beg for your life, Perandus.",
+      "tr": "Yaşamak için yalvar, Perandus."
+    },
+    {
+      "id": "JanusBargainAcceptedSix",
+      "topic": "Janus Bargain Accepted Six",
+      "en": "I'm going to kill you Janus... Just not yet.",
+      "tr": "Seni öldüreceğim Janus... Sadece henüz değil."
+    },
+    {
+      "id": "JanusInterrogatedThree",
+      "topic": "Janus Interrogated Three",
+      "en": "Rot in that cage, bastard.",
+      "tr": "O kafeste çürü, piç."
+    },
+    {
+      "id": "JanusSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Janus Secondary Defender Arrival Thirty Two",
+      "en": "A vile devil of lies and greed betrays his own.",
+      "tr": "Yalan ve açgözlülük dolu iğrenç bir şeytan, kendi adamlarına ihanet ediyor."
+    },
+    {
+      "id": "JanusSecondaryDefenderArrivalThirtyThree",
+      "topic": "Janus Secondary Defender Arrival Thirty Three",
+      "en": "Janus... You-... You-...! You are going to pay for what you did to my- to OUR family.",
+      "tr": "Janus... Sen-... Sen-...! Benim... bizim ailemize ettiklerinin bedelini ödeyeceksin."
+    },
+    {
+      "id": "JanusReplyToSecondaryDefenderArrivalTen",
+      "topic": "Janus Reply To Secondary Defender Arrival Ten",
+      "en": "Nothing you don't deserve, Janus.",
+      "tr": "Hak etmediğin hiçbir şey değil, Janus."
+    },
+    {
+      "id": "JanusReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Janus Reply To Secondary Defender Arrival Eleven",
+      "en": "Be careful how you help Janus... He may stab you in the back too.",
+      "tr": "Janus'a nasıl yardım ettiğine dikkat et... Seni de arkandan bıçaklayabilir."
+    },
+    {
+      "id": "JanusReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Janus Reply To Secondary Defender Arrival Twelve",
+      "en": "Janus! I'm going to enjoy killing you.",
+      "tr": "Janus! Seni öldürmekten zevk alacağım."
+    },
+    {
+      "id": "HillockPrimaryDefenderStartsFightFifteen",
+      "topic": "Hillock Primary Defender Starts Fight Fifteen",
+      "en": "You'll need more than brawn to best us, brute!",
+      "tr": "Bizi yenmek için kasdan fazlası gerek, hödük!"
+    },
+    {
+      "id": "HillockEscape0Three",
+      "topic": "Hillock Escape 0Three",
+      "en": "How did we lose to that bowl of rocks on a body?",
+      "tr": "Gövdeli bir kaya yığınına nasıl yenildik?"
+    },
+    {
+      "id": "HillockDefeatedTwelve",
+      "topic": "Hillock Defeated Twelve",
+      "en": "Brains over brawn, every time.",
+      "tr": "Kas değil akıl, her zaman."
+    },
+    {
+      "id": "HillockBargainAcceptedSix",
+      "topic": "Hillock Bargain Accepted Six",
+      "en": "You surprise me, Hillock.",
+      "tr": "Beni şaşırttın, Hillock."
+    },
+    {
+      "id": "HillockInterrogatedThree",
+      "topic": "Hillock Interrogated Three",
+      "en": "I hope this one can tell us something!",
+      "tr": "Umarım bu bize bir şey söyler!"
+    },
+    {
+      "id": "HillockSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Hillock Secondary Defender Arrival Thirty Two",
+      "en": "Brute, wouldn't it be more fun to bash everyone?",
+      "tr": "Hödük, herkesi ezmek daha eğlenceli olmaz mıydı?"
+    },
+    {
+      "id": "HillockSecondaryDefenderArrivalThirtyThree",
+      "topic": "Hillock Secondary Defender Arrival Thirty Three",
+      "en": "You should have stayed dead, brute.",
+      "tr": "Ölü kalmalıydın, hödük."
+    },
+    {
+      "id": "HillockReplyToSecondaryDefenderArrivalTen",
+      "topic": "Hillock Reply To Secondary Defender Arrival Ten",
+      "en": "The brute clearly doesn't care.",
+      "tr": "Hödüğün umurunda değil, belli."
+    },
+    {
+      "id": "HillockReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Hillock Reply To Secondary Defender Arrival Eleven",
+      "en": "A brute with backup is twice as fearsome.",
+      "tr": "Arkasında destek olan bir hödük iki kat daha korkunç."
+    },
+    {
+      "id": "HillockReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Hillock Reply To Secondary Defender Arrival Twelve",
+      "en": "Brute, you take on more than you can handle.",
+      "tr": "Hödük, altından kalkamayacağın işe girişiyorsun."
+    },
+    {
+      "id": "GraviciusPrimaryDefenderStartsFightSixteen",
+      "topic": "Gravicius Primary Defender Starts Fight Sixteen",
+      "en": "Has failure taught you nothing, General?",
+      "tr": "Başarısızlık sana hiçbir şey öğretmedi mi, General?"
+    },
+    {
+      "id": "GraviciusReplyToExecutionThree",
+      "topic": "Gravicius Reply To Execution Three",
+      "en": "Last chance, General...",
+      "tr": "Son şans, General..."
+    },
+    {
+      "id": "GraviciusDefeatedTwelve",
+      "topic": "Gravicius Defeated Twelve",
+      "en": "On your knees, General.",
+      "tr": "Diz çök, General."
+    },
+    {
+      "id": "GraviciusBargainAcceptedSix",
+      "topic": "Gravicius Bargain Accepted Six",
+      "en": "A truce... for now.",
+      "tr": "Ateşkes... şimdilik."
+    },
+    {
+      "id": "GraviciusInterrogatedThree",
+      "topic": "Gravicius Interrogated Three",
+      "en": "I will enjoy watching you break, Gravicius.",
+      "tr": "Çöküşünü izlemekten zevk alacağım, Gravicius."
+    },
+    {
+      "id": "GraviciusSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Gravicius Secondary Defender Arrival Thirty Two",
+      "en": "The General is a renowned monster. This is no surprise.",
+      "tr": "General adı çıkmış bir canavar. Şaşırtıcı değil."
+    },
+    {
+      "id": "GraviciusSecondaryDefenderArrivalThirtyThree",
+      "topic": "Gravicius Secondary Defender Arrival Thirty Three",
+      "en": "Has death taught you nothing, General?",
+      "tr": "Ölüm sana hiçbir şey öğretmedi mi, General?"
+    },
+    {
+      "id": "GraviciusReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Gravicius Reply To Secondary Defender Arrival Eleven",
+      "en": "Good, yes, good. Turn against the General.",
+      "tr": "İyi, evet, iyi. General'e karşı dönün."
+    },
+    {
+      "id": "GraviciusReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Gravicius Reply To Secondary Defender Arrival Twelve",
+      "en": "The little General needs aid, does he?",
+      "tr": "Küçük General yardıma mı muhtaç?"
+    },
+    {
+      "id": "GraviciusReplyToSecondaryDefenderArrivalThirteen",
+      "topic": "Gravicius Reply To Secondary Defender Arrival Thirteen",
+      "en": "Exile, take out the General before he can rally these fools to order!",
+      "tr": "Sürgün, General bu aptalları toparlamadan onu etkisiz hale getir!"
+    },
+    {
+      "id": "RikerPrimaryDefenderStartsFightSeventeen",
+      "topic": "Riker Primary Defender Starts Fight Seventeen",
+      "en": "Do I know you? You wear a mask, but your eyes...",
+      "tr": "Seni tanıyor muyum? Maske takıyorsun ama gözlerin..."
+    },
+    {
+      "id": "RikerEscapeThree",
+      "topic": "Riker Escape Three",
+      "en": "He planned for this. He expected our interference!",
+      "tr": "Bunu planlamış. Müdahalemizi beklemiş!"
+    },
+    {
+      "id": "RikerDefeatedEleven",
+      "topic": "Riker Defeated Eleven",
+      "en": "Leave the mask on. I don't care who he is.",
+      "tr": "Maske kalsın. Kim olduğunu umursamıyorum."
+    },
+    {
+      "id": "RikerBargainAcceptedSix",
+      "topic": "Riker Bargain Accepted Six",
+      "en": "Somehow, trusting this 'Riker Maloney' feels like a mistake... but I see no better option right now.",
+      "tr": "Nedense bu 'Riker Maloney'e güvenmek hata gibi geliyor... ama şu an daha iyi bir seçenek göremiyorum."
+    },
+    {
+      "id": "RikerInterrogatedThree",
+      "topic": "Riker Interrogated Three",
+      "en": "You may despise the machine, rogue, but you'll hate my prison even more.",
+      "tr": "Makineden nefret edebilirsin, düzenbaz, ama hapishanemden daha çok nefret edeceksin."
+    },
+    {
+      "id": "RikerSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Riker Secondary Defender Arrival Thirty Two",
+      "en": "Help us smash the machine you despise so much, rogue!",
+      "tr": "Bu kadar nefret ettiğin makineyi parçalamamıza yardım et, düzenbaz!"
+    },
+    {
+      "id": "RikerSecondaryDefenderArrivalThirtyThree",
+      "topic": "Riker Secondary Defender Arrival Thirty Three",
+      "en": "Humanity has left you, Riker. What is left to fight for?",
+      "tr": "İnsanlık seni terk etti, Riker. Neyin için dövüşecek kaldı?"
+    },
+    {
+      "id": "RikerReplyToSecondaryDefenderArrivalTen",
+      "topic": "Riker Reply To Secondary Defender Arrival Ten",
+      "en": "You don't seem surprised, rogue.",
+      "tr": "Şaşırmış görünmüyorsun, düzenbaz."
+    },
+    {
+      "id": "RikerReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Riker Reply To Secondary Defender Arrival Eleven",
+      "en": "All part of your machinations, rogue?",
+      "tr": "Hepsi senin entrikalarının parçası mı, düzenbaz?"
+    },
+    {
+      "id": "RikerReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Riker Reply To Secondary Defender Arrival Twelve",
+      "en": "The rogue eyes a new step in his plan. Let us disappoint him!",
+      "tr": "Düzenbaz planının yeni bir adımına göz dikmiş. Onu hayal kırıklığına uğratalım!"
+    },
+    {
+      "id": "KorellPrimaryDefenderStartsFightSeventeen",
+      "topic": "Korell Primary Defender Starts Fight Seventeen",
+      "en": "Where there's smoke, there's a Redblade. Get ready.",
+      "tr": "Duman olan yerde Redblade vardır. Hazır ol."
+    },
+    {
+      "id": "KorellDefeatedEleven",
+      "topic": "Korell Defeated Eleven",
+      "en": "Don't try anything stupid, Korell.",
+      "tr": "Aptalca bir şeye kalkışma, Korell."
+    },
+    {
+      "id": "KorellDefeatedTwelve",
+      "topic": "Korell Defeated Twelve",
+      "en": "Your fight's done, Redblade. Information. Now.",
+      "tr": "Dövüşün bitti, Redblade. Bilgi. Şimdi."
+    },
+    {
+      "id": "KorellBargainAcceptedSix",
+      "topic": "Korell Bargain Accepted Six",
+      "en": "Not as dumb as you seem, Redblade.",
+      "tr": "Göründüğün kadar aptal değilmişsin, Redblade."
+    },
+    {
+      "id": "KorellInterrogatedThree",
+      "topic": "Korell Interrogated Three",
+      "en": "We'll let you smolder behind bars for a while.",
+      "tr": "Bir süre parmaklıklar ardında için için yanmana izin vereceğiz."
+    },
+    {
+      "id": "KorellSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Korell Secondary Defender Arrival Thirty Two",
+      "en": "Redblade! Let your flames rage in every direction!",
+      "tr": "Redblade! Alevlerin her yöne yayılsın!"
+    },
+    {
+      "id": "KorellReplyToSecondaryDefenderArrivalNine",
+      "topic": "Korell Reply To Secondary Defender Arrival Nine",
+      "en": "Burn them, Redblade. Set them aflame!",
+      "tr": "Yak onları, Redblade. Ateşe ver!"
+    },
+    {
+      "id": "KorellReplyToSecondaryDefenderArrivalTen",
+      "topic": "Korell Reply To Secondary Defender Arrival Ten",
+      "en": "A Redblade sullies his pride by relying on numbers.",
+      "tr": "Sayıya güvenen bir Redblade gururunu lekeler."
+    },
+    {
+      "id": "KorellSecondaryDefenderArrivalThirtyThree",
+      "topic": "Korell Secondary Defender Arrival Thirty Three",
+      "en": "Go back to your volcano, Redblade!",
+      "tr": "Yanardağına geri dön, Redblade!"
+    },
+    {
+      "id": "KorellSecondaryDefenderArrivalThirtyFour",
+      "topic": "Korell Secondary Defender Arrival Thirty Four",
+      "en": "There is no honour in this fight, Redblade. Turn back.",
+      "tr": "Bu dövüşte onur yok, Redblade. Geri dön."
+    },
+    {
+      "id": "RinPrimaryDefenderStartsFightFifteen",
+      "topic": "Rin Primary Defender Starts Fight Fifteen",
+      "en": "I spy a Mutewind! Careful, exile.",
+      "tr": "Bir Mutewind görüyorum! Dikkatli ol, sürgün."
+    },
+    {
+      "id": "RinPrimaryDefenderStartsFightSixteen",
+      "topic": "Rin Primary Defender Starts Fight Sixteen",
+      "en": "Your blood didn't look that pure to me last time, Mutewind.",
+      "tr": "Kanın geçen sefer bu kadar saf görünmüyordu bana, Mutewind."
+    },
+    {
+      "id": "RinDefeatedEleven",
+      "topic": "Rin Defeated Eleven",
+      "en": "Pathetic. Stay, dog.",
+      "tr": "Acınası. Yat, it."
+    },
+    {
+      "id": "RinBargainAcceptedSix",
+      "topic": "Rin Bargain Accepted Six",
+      "en": "Don't make us regret this, Mutewind.",
+      "tr": "Bizi pişman etme, Mutewind."
+    },
+    {
+      "id": "RinInterrogatedThree",
+      "topic": "Rin Interrogated Three",
+      "en": "We'll get what we need from you one way or another, Rin.",
+      "tr": "İhtiyacımız olanı senden bir şekilde alacağız, Rin."
+    },
+    {
+      "id": "RinSecondaryDefenderArrivalThirtyTwo",
+      "topic": "Rin Secondary Defender Arrival Thirty Two",
+      "en": "Are you skilled enough to take us all on, Rin?",
+      "tr": "Hepimizle başa çıkacak kadar yetenekli misin, Rin?"
+    },
+    {
+      "id": "RinSecondaryDefenderArrivalThirtyThree",
+      "topic": "Rin Secondary Defender Arrival Thirty Three",
+      "en": "You fight for a lie, Mutewind. Go home.",
+      "tr": "Bir yalan için dövüşüyorsun, Mutewind. Eve dön."
+    },
+    {
+      "id": "RinReplyToSecondaryDefenderArrivalTen",
+      "topic": "Rin Reply To Secondary Defender Arrival Ten",
+      "en": "Rin, you're too cunning to fall for the Syndicate's lies!",
+      "tr": "Rin, Syndicate'in yalanlarına kanamayacak kadar kurnazsın!"
+    },
+    {
+      "id": "RinReplyToSecondaryDefenderArrivalEleven",
+      "topic": "Rin Reply To Secondary Defender Arrival Eleven",
+      "en": "Clever, Rin, very clever.",
+      "tr": "Zekice, Rin, çok zekice."
+    },
+    {
+      "id": "RinReplyToSecondaryDefenderArrivalTwelve",
+      "topic": "Rin Reply To Secondary Defender Arrival Twelve",
+      "en": "If Rin is here, she sees some advantage we don't expect!",
+      "tr": "Rin buradaysa, beklemediğimiz bir avantaj görüyor demektir!"
+    }
+  ]
+}
