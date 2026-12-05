@@ -1,0 +1,678 @@
+{
+  "npc": "HuckWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "HuckLockpickingOne",
+      "topic": "Huck Lockpicking One",
+      "en": "Standard issue lock. Shouldn't be too difficult.",
+      "tr": "Standart kilit. Çok zor olmamalı."
+    },
+    {
+      "id": "HuckLockpickingTwo",
+      "topic": "Huck Lockpicking Two",
+      "en": "Trained on this exact kind.",
+      "tr": "Tam bu türüyle eğitim aldım."
+    },
+    {
+      "id": "HuckLockpickingThree",
+      "topic": "Huck Lockpicking Three",
+      "en": "Yessir.",
+      "tr": "Başüstüne."
+    },
+    {
+      "id": "HuckLockpickingFour",
+      "topic": "Huck Lockpicking Four",
+      "en": "Tricky one, but doable.",
+      "tr": "Zor ama yapılabilir."
+    },
+    {
+      "id": "HuckLockpickingFive",
+      "topic": "Huck Lockpicking Five",
+      "en": "I'll do my damndest.",
+      "tr": "Elimden geleni yapacağım."
+    },
+    {
+      "id": "HuckLockpickingSix",
+      "topic": "Huck Lockpicking Six",
+      "en": "Ought to be able to open it.",
+      "tr": "Açabilmem lazım."
+    },
+    {
+      "id": "HuckBruteforceOne",
+      "topic": "Huck Bruteforce One",
+      "en": "Sir!",
+      "tr": "Efendim!"
+    },
+    {
+      "id": "HuckBruteforceTwo",
+      "topic": "Huck Bruteforce Two",
+      "en": "Trained for this.",
+      "tr": "Bunun için eğitildim."
+    },
+    {
+      "id": "HuckBruteforceThree",
+      "topic": "Huck Bruteforce Three",
+      "en": "Not a problem.",
+      "tr": "Sorun değil."
+    },
+    {
+      "id": "HuckBruteforceFour",
+      "topic": "Huck Bruteforce Four",
+      "en": "Difficult, not impossible.",
+      "tr": "Zor, imkânsız değil."
+    },
+    {
+      "id": "HuckBruteforceFive",
+      "topic": "Huck Bruteforce Five",
+      "en": "Leave it to me.",
+      "tr": "Bana bırak."
+    },
+    {
+      "id": "HuckBruteforceSix",
+      "topic": "Huck Bruteforce Six",
+      "en": "Looks heavy, but not too heavy.",
+      "tr": "Ağır görünüyor ama çok ağır değil."
+    },
+    {
+      "id": "HuckDemolitionOne",
+      "topic": "Huck Demolition One",
+      "en": "Yessir.",
+      "tr": "Başüstüne."
+    },
+    {
+      "id": "HuckDemolitionTwo",
+      "topic": "Huck Demolition Two",
+      "en": "Putting down a charge.",
+      "tr": "Patlayıcı yerleştiriliyor."
+    },
+    {
+      "id": "HuckDemolitionThree",
+      "topic": "Huck Demolition Three",
+      "en": "Lighting up.",
+      "tr": "Ateşleniyor."
+    },
+    {
+      "id": "HuckDemolitionFour",
+      "topic": "Huck Demolition Four",
+      "en": "Stand back, this won't be pretty.",
+      "tr": "Geri çekilin, güzel olmayacak."
+    },
+    {
+      "id": "HuckDemolitionFive",
+      "topic": "Huck Demolition Five",
+      "en": "Get to a safe distance",
+      "tr": "Güvenli mesafeye çekilin"
+    },
+    {
+      "id": "HuckDemolitionSix",
+      "topic": "Huck Demolition Six",
+      "en": "Careful. Need to blow it up.",
+      "tr": "Dikkat. Patlatmam gerek."
+    },
+    {
+      "id": "HuckBusyOne",
+      "topic": "Huck Busy One",
+      "en": "Currently following other orders.",
+      "tr": "Şu an başka emirleri yerine getiriyorum."
+    },
+    {
+      "id": "HuckBusyTwo",
+      "topic": "Huck Busy Two",
+      "en": "One job at a time.",
+      "tr": "Her seferinde tek iş."
+    },
+    {
+      "id": "HuckBusyThree",
+      "topic": "Huck Busy Three",
+      "en": "Once this task is complete.",
+      "tr": "Bu görev bittiğinde."
+    },
+    {
+      "id": "HuckBusyFour",
+      "topic": "Huck Busy Four",
+      "en": "I've got to finish this task first.",
+      "tr": "Önce bu görevi bitirmem gerek."
+    },
+    {
+      "id": "HuckBusyFive",
+      "topic": "Huck Busy Five",
+      "en": "Other orders take priority.",
+      "tr": "Diğer emirler öncelikli."
+    },
+    {
+      "id": "HuckInterruptedOne",
+      "topic": "Huck Interrupted One",
+      "en": "I require backup.",
+      "tr": "Takviye istiyorum."
+    },
+    {
+      "id": "HuckInterruptedTwo",
+      "topic": "Huck Interrupted Two",
+      "en": "I'm under attack.",
+      "tr": "Saldırı altındayım."
+    },
+    {
+      "id": "HuckInterruptedThree",
+      "topic": "Huck Interrupted Three",
+      "en": "Need help over here.",
+      "tr": "Burada yardım lazım."
+    },
+    {
+      "id": "HuckInterruptedFour",
+      "topic": "Huck Interrupted Four",
+      "en": "Can't finish my task like this.",
+      "tr": "Böyle görevi bitiremem."
+    },
+    {
+      "id": "HuckCombatStartOne",
+      "topic": "Huck Combat Start One",
+      "en": "Guards, incoming.",
+      "tr": "Muhafızlar, geliyorlar."
+    },
+    {
+      "id": "HuckCombatStartTwo",
+      "topic": "Huck Combat Start Two",
+      "en": "Security inbound.",
+      "tr": "Güvenlik geliyor."
+    },
+    {
+      "id": "HuckCombatStartThree",
+      "topic": "Huck Combat Start Three",
+      "en": "Guards. Get in position.",
+      "tr": "Muhafızlar. Pozisyon alın."
+    },
+    {
+      "id": "HuckCombatStartFour",
+      "topic": "Huck Combat Start Four",
+      "en": "Ready yourself for combat.",
+      "tr": "Savaşa hazırlanın."
+    },
+    {
+      "id": "HuckCombatStartFive",
+      "topic": "Huck Combat Start Five",
+      "en": "Got a fight on our hands.",
+      "tr": "Başımızda bir dövüş var."
+    },
+    {
+      "id": "HuckCombatEndOne",
+      "topic": "Huck Combat End One",
+      "en": "All clear.",
+      "tr": "Temiz."
+    },
+    {
+      "id": "HuckCombatEndTwo",
+      "topic": "Huck Combat End Two",
+      "en": "No more hostiles.",
+      "tr": "Düşman kalmadı."
+    },
+    {
+      "id": "HuckCombatEndThree",
+      "topic": "Huck Combat End Three",
+      "en": "Clean. Good.",
+      "tr": "Temiz. İyi."
+    },
+    {
+      "id": "HuckCombatEndFour",
+      "topic": "Huck Combat End Four",
+      "en": "Combat has ended. Let's continue.",
+      "tr": "Çatışma bitti. Devam edelim."
+    },
+    {
+      "id": "HuckCombatEndFive",
+      "topic": "Huck Combat End Five",
+      "en": "Good. Lead the way.",
+      "tr": "İyi. Öncülük et."
+    },
+    {
+      "id": "HuckLootOne",
+      "topic": "Huck Loot One",
+      "en": "The spoils of war.",
+      "tr": "Savaş ganimeti."
+    },
+    {
+      "id": "HuckLootTwo",
+      "topic": "Huck Loot Two",
+      "en": "Worth fighting for?",
+      "tr": "Uğruna dövüşmeye değer mi?"
+    },
+    {
+      "id": "HuckLootThree",
+      "topic": "Huck Loot Three",
+      "en": "All yours. Don't need it.",
+      "tr": "Hepsi senin. Bana gerekmez."
+    },
+    {
+      "id": "HuckLootFour",
+      "topic": "Huck Loot Four",
+      "en": "Store it somewhere safe.",
+      "tr": "Güvenli bir yerde sakla."
+    },
+    {
+      "id": "HuckLootFive",
+      "topic": "Huck Loot Five",
+      "en": "Take it. It's yours.",
+      "tr": "Al. Senin."
+    },
+    {
+      "id": "HuckAlertOne",
+      "topic": "Huck Alert One",
+      "en": "Careful.",
+      "tr": "Dikkat."
+    },
+    {
+      "id": "HuckAlertTwo",
+      "topic": "Huck Alert Two",
+      "en": "We might get noticed.",
+      "tr": "Fark edilebiliriz."
+    },
+    {
+      "id": "HuckAlertThree",
+      "topic": "Huck Alert Three",
+      "en": "Shh, we're making too much noise.",
+      "tr": "Şş, fazla gürültü yapıyoruz."
+    },
+    {
+      "id": "HuckAlertFour",
+      "topic": "Huck Alert Four",
+      "en": "I'm certain they're onto us.",
+      "tr": "Eminim bizi fark ettiler."
+    },
+    {
+      "id": "HuckAlarmOne",
+      "topic": "Huck Alarm One",
+      "en": "Follow our escape plan!",
+      "tr": "Kaçış planını izleyin!"
+    },
+    {
+      "id": "HuckAlarmTwo",
+      "topic": "Huck Alarm Two",
+      "en": "To the exit, swiftly!",
+      "tr": "Çıkışa, çabuk!"
+    },
+    {
+      "id": "HuckAlarmThree",
+      "topic": "Huck Alarm Three",
+      "en": "Move, and don't stop moving!",
+      "tr": "Hareket et ve durma!"
+    },
+    {
+      "id": "HuckAlarmSurpriseOne",
+      "topic": "Huck Alarm Surprise One",
+      "en": "Damn, might have to cut this trip short!",
+      "tr": "Kahretsin, bu geziyi kısa kesmemiz gerekebilir!"
+    },
+    {
+      "id": "HuckAlarmSurpriseTwo",
+      "topic": "Huck Alarm Surprise Two",
+      "en": "We're busted! Just try to escape!",
+      "tr": "Yakalandık! Sadece kaçmaya bakın!"
+    },
+    {
+      "id": "HuckAlarmSurpriseThree",
+      "topic": "Huck Alarm Surprise Three",
+      "en": "Might have to forget the target. Focus on survival!",
+      "tr": "Hedefi unutmak gerekebilir. Hayatta kalmaya odaklanın!"
+    },
+    {
+      "id": "HuckFinalRoomOne",
+      "topic": "Huck Final Room One",
+      "en": "Target, dead ahead.",
+      "tr": "Hedef, tam karşıda."
+    },
+    {
+      "id": "HuckFinalRoomTwo",
+      "topic": "Huck Final Room Two",
+      "en": "Eyes on the target.",
+      "tr": "Gözler hedefte."
+    },
+    {
+      "id": "HuckFinalRoomThree",
+      "topic": "Huck Final Room Three",
+      "en": "Target's right there.",
+      "tr": "Hedef hemen orada."
+    },
+    {
+      "id": "HuckFinalRoomFour",
+      "topic": "Huck Final Room Four",
+      "en": "Spotted the target.",
+      "tr": "Hedefi gördüm."
+    },
+    {
+      "id": "HuckFinalRoomFive",
+      "topic": "Huck Final Room Five",
+      "en": "Go get the target. I've got you.",
+      "tr": "Git hedefi al. Seni kolluyorum."
+    },
+    {
+      "id": "HuckObjectiveOne",
+      "topic": "Huck Objective One",
+      "en": "Target acquired. Let's move out.",
+      "tr": "Hedef elde. Çıkalım."
+    },
+    {
+      "id": "HuckObjectiveTwo",
+      "topic": "Huck Objective Two",
+      "en": "Target obtained. Make tracks.",
+      "tr": "Hedef alındı. Yol alın."
+    },
+    {
+      "id": "HuckObjectiveThree",
+      "topic": "Huck Objective Three",
+      "en": "Got it. Time to escape.",
+      "tr": "Aldım. Kaçma vakti."
+    },
+    {
+      "id": "HuckObjectiveFour",
+      "topic": "Huck Objective Four",
+      "en": "Protect it with--, well not your life, but protect it.",
+      "tr": "Onu--, hayatınla olmasa da, ama koru."
+    },
+    {
+      "id": "HuckLockpickingLoudOne",
+      "topic": "Huck Lockpicking Loud One",
+      "en": "Not a problem!",
+      "tr": "Sorun değil!"
+    },
+    {
+      "id": "HuckLockpickingLoudTwo",
+      "topic": "Huck Lockpicking Loud Two",
+      "en": "Yessir!",
+      "tr": "Başüstüne!"
+    },
+    {
+      "id": "HuckLockpickingLoudThree",
+      "topic": "Huck Lockpicking Loud Three",
+      "en": "On it!",
+      "tr": "Üzerindeyim!"
+    },
+    {
+      "id": "HuckLockpickingLoudFour",
+      "topic": "Huck Lockpicking Loud Four",
+      "en": "Buy me some time!",
+      "tr": "Bana zaman kazandır!"
+    },
+    {
+      "id": "HuckLockpickingLoudFive",
+      "topic": "Huck Lockpicking Loud Five",
+      "en": "I'll do my best!",
+      "tr": "Elimden geleni yaparım!"
+    },
+    {
+      "id": "HuckLockpickingLoudSix",
+      "topic": "Huck Lockpicking Loud Six",
+      "en": "Right! I've got this!",
+      "tr": "Tamam! Hallederim!"
+    },
+    {
+      "id": "HuckBruteforceLoudOne",
+      "topic": "Huck Bruteforce Loud One",
+      "en": "Right!",
+      "tr": "Tamam!"
+    },
+    {
+      "id": "HuckBruteforceLoudTwo",
+      "topic": "Huck Bruteforce Loud Two",
+      "en": "Sir!",
+      "tr": "Efendim!"
+    },
+    {
+      "id": "HuckBruteforceLoudThree",
+      "topic": "Huck Bruteforce Loud Three",
+      "en": "Got it!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "id": "HuckBruteforceLoudFour",
+      "topic": "Huck Bruteforce Loud Four",
+      "en": "Gods, reckon I can handle it!",
+      "tr": "Tanrılar, halledebilirim sanırım!"
+    },
+    {
+      "id": "HuckBruteforceLoudFive",
+      "topic": "Huck Bruteforce Loud Five",
+      "en": "Should've stretched for this!",
+      "tr": "Bunun için ısınmalıydım!"
+    },
+    {
+      "id": "HuckBruteforceLoudSix",
+      "topic": "Huck Bruteforce Loud Six",
+      "en": "C'mon soldier! C'mon!",
+      "tr": "Hadi asker! Hadi!"
+    },
+    {
+      "id": "HuckDemolitionLoudOne",
+      "topic": "Huck Demolition Loud One",
+      "en": "Sir!",
+      "tr": "Efendim!"
+    },
+    {
+      "id": "HuckDemolitionLoudTwo",
+      "topic": "Huck Demolition Loud Two",
+      "en": "Yes!",
+      "tr": "Evet!"
+    },
+    {
+      "id": "HuckDemolitionLoudThree",
+      "topic": "Huck Demolition Loud Three",
+      "en": "Stand clear!",
+      "tr": "Çekilin!"
+    },
+    {
+      "id": "HuckDemolitionLoudFour",
+      "topic": "Huck Demolition Loud Four",
+      "en": "Get back!",
+      "tr": "Geri çekilin!"
+    },
+    {
+      "id": "HuckDemolitionLoudFive",
+      "topic": "Huck Demolition Loud Five",
+      "en": "Ordinance going down!",
+      "tr": "Mühimmat geliyor!"
+    },
+    {
+      "id": "HuckDemolitionLoudSix",
+      "topic": "Huck Demolition Loud Six",
+      "en": "Keep back! Keep back!",
+      "tr": "Geri durun! Geri durun!"
+    },
+    {
+      "id": "HuckBusyLoudOne",
+      "topic": "Huck Busy Loud One",
+      "en": "Got a higher priority!",
+      "tr": "Daha öncelikli bir iş var!"
+    },
+    {
+      "id": "HuckBusyLoudTwo",
+      "topic": "Huck Busy Loud Two",
+      "en": "Next on the list!",
+      "tr": "Listede sıradaki!"
+    },
+    {
+      "id": "HuckBusyLoudThree",
+      "topic": "Huck Busy Loud Three",
+      "en": "Not now! Not now!",
+      "tr": "Şimdi değil! Şimdi değil!"
+    },
+    {
+      "id": "HuckBusyLoudFour",
+      "topic": "Huck Busy Loud Four",
+      "en": "No, I need time!",
+      "tr": "Hayır, zamana ihtiyacım var!"
+    },
+    {
+      "id": "HuckBusyLoudFive",
+      "topic": "Huck Busy Loud Five",
+      "en": "This first! Then that!",
+      "tr": "Önce bu! Sonra şu!"
+    },
+    {
+      "id": "HuckInterruptedLoudOne",
+      "topic": "Huck Interrupted Loud One",
+      "en": "Get off me!",
+      "tr": "Çekil üstümden!"
+    },
+    {
+      "id": "HuckInterruptedLoudTwo",
+      "topic": "Huck Interrupted Loud Two",
+      "en": "Need help here!",
+      "tr": "Burada yardım lazım!"
+    },
+    {
+      "id": "HuckInterruptedLoudThree",
+      "topic": "Huck Interrupted Loud Three",
+      "en": "Where's my backup, dammit!",
+      "tr": "Takviyem nerede, kahretsin!"
+    },
+    {
+      "id": "HuckInterruptedLoudFour",
+      "topic": "Huck Interrupted Loud Four",
+      "en": "Under attack!",
+      "tr": "Saldırı altındayız!"
+    },
+    {
+      "id": "HuckCombatStartLoudOne",
+      "topic": "Huck Combat Start Loud One",
+      "en": "Incoming!",
+      "tr": "Geliyorlar!"
+    },
+    {
+      "id": "HuckCombatStartLoudTwo",
+      "topic": "Huck Combat Start Loud Two",
+      "en": "Got company!",
+      "tr": "Misafirimiz var!"
+    },
+    {
+      "id": "HuckCombatStartLoudThree",
+      "topic": "Huck Combat Start Loud Three",
+      "en": "Arms ready!",
+      "tr": "Silahlar hazır!"
+    },
+    {
+      "id": "HuckCombatStartLoudFour",
+      "topic": "Huck Combat Start Loud Four",
+      "en": "Combat positions!",
+      "tr": "Savaş pozisyonları!"
+    },
+    {
+      "id": "HuckCombatStartLoudFive",
+      "topic": "Huck Combat Start Loud Five",
+      "en": "Fighters inbound!",
+      "tr": "Savaşçılar geliyor!"
+    },
+    {
+      "id": "HuckCombatEndLoudOne",
+      "topic": "Huck Combat End Loud One",
+      "en": "Clear! Move!",
+      "tr": "Temiz! Hareket!"
+    },
+    {
+      "id": "HuckCombatEndLoudTwo",
+      "topic": "Huck Combat End Loud Two",
+      "en": "All clear!",
+      "tr": "Temiz!"
+    },
+    {
+      "id": "HuckCombatEndLoudThree",
+      "topic": "Huck Combat End Loud Three",
+      "en": "Go! Go! Go!",
+      "tr": "Gidin! Gidin! Gidin!"
+    },
+    {
+      "id": "HuckCombatEndLoudFour",
+      "topic": "Huck Combat End Loud Four",
+      "en": "Don't lose momentum!",
+      "tr": "Hızınızı kaybetmeyin!"
+    },
+    {
+      "id": "HuckCombatEndLoudFive",
+      "topic": "Huck Combat End Loud Five",
+      "en": "Good! Keep going!",
+      "tr": "İyi! Devam edin!"
+    },
+    {
+      "id": "HuckLootLoudOne",
+      "topic": "Huck Loot Loud One",
+      "en": "Don't put me at risk for this!",
+      "tr": "Bunun için beni riske atma!"
+    },
+    {
+      "id": "HuckLootLoudTwo",
+      "topic": "Huck Loot Loud Two",
+      "en": "Stash it and move!",
+      "tr": "Sakla ve hareket et!"
+    },
+    {
+      "id": "HuckLootLoudThree",
+      "topic": "Huck Loot Loud Three",
+      "en": "Secure it! We're moving!",
+      "tr": "Güvene al! Hareket ediyoruz!"
+    },
+    {
+      "id": "HuckLootLoudFour",
+      "topic": "Huck Loot Loud Four",
+      "en": "Got it? Good! Go!",
+      "tr": "Aldın mı? İyi! Git!"
+    },
+    {
+      "id": "HuckLootLoudFive",
+      "topic": "Huck Loot Loud Five",
+      "en": "Greed gets people killed!",
+      "tr": "Açgözlülük insanı öldürür!"
+    },
+    {
+      "id": "HuckFinalRoomLoudOne",
+      "topic": "Huck Final Room Loud One",
+      "en": "Target spotted!",
+      "tr": "Hedef görüldü!"
+    },
+    {
+      "id": "HuckFinalRoomLoudTwo",
+      "topic": "Huck Final Room Loud Two",
+      "en": "There's the objective!",
+      "tr": "İşte hedef!"
+    },
+    {
+      "id": "HuckFinalRoomLoudThree",
+      "topic": "Huck Final Room Loud Three",
+      "en": "Secure the objective!",
+      "tr": "Hedefi güvene alın!"
+    },
+    {
+      "id": "HuckFinalRoomLoudFour",
+      "topic": "Huck Final Room Loud Four",
+      "en": "It's there! Close in!",
+      "tr": "Orada! Yaklaşın!"
+    },
+    {
+      "id": "HuckFinalRoomLoudFive",
+      "topic": "Huck Final Room Loud Five",
+      "en": "Right there! Exile, go!",
+      "tr": "Hemen orada! Sürgün, git!"
+    },
+    {
+      "id": "HuckObjectiveLoudOne",
+      "topic": "Huck Objective Loud One",
+      "en": "Great! Mission ain't over yet!",
+      "tr": "Harika! Görev daha bitmedi!"
+    },
+    {
+      "id": "HuckObjectiveLoudTwo",
+      "topic": "Huck Objective Loud Two",
+      "en": "Time to retreat!",
+      "tr": "Geri çekilme vakti!"
+    },
+    {
+      "id": "HuckObjectiveLoudThree",
+      "topic": "Huck Objective Loud Three",
+      "en": "Move to the exit!",
+      "tr": "Çıkışa gidin!"
+    },
+    {
+      "id": "HuckObjectiveLoudFour",
+      "topic": "Huck Objective Loud Four",
+      "en": "Got it? Then move!",
+      "tr": "Aldın mı? O zaman hareket!"
+    }
+  ]
+}

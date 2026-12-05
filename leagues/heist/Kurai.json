@@ -1,0 +1,1074 @@
+{
+  "npc": "Kurai",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "KuraiTownIntro",
+      "topic": "Kurai Town Intro",
+      "en": "My apologies, exile, but I'm waiting for someone. Perhaps you could attend to the needs of the others here.",
+      "tr": "Özür dilerim sürgün, ama birini bekliyorum. Belki buradaki diğerlerinin ihtiyaçlarıyla ilgilenebilirsin."
+    },
+    {
+      "id": "KuraiAccessGranted",
+      "topic": "Kurai Access Granted",
+      "en": "Do I hear the clink of markers in your pockets? Claimed from one of your victims, or perhaps from the victim of one of your victims. It is impossible to know how far back that chain could unwind, but now they belong to you, and you seem to be in good health. To the victor, et cetera. It seems you are the one I have patiently waited for. Yes, you will do just fine. \r\n\r\nTake a marker in your hand. Speak these words into your mind: The Ring binds us all, and to all within I shall do no harm.\r\n\r\nI will see you soon.",
+      "tr": "Ceplerinde marker şıngırtısı mı duyuyorum? Kurbanlarından birinden, ya da belki kurbanlarının birinin kurbanından aldın. O zincirin ne kadar geriye uzandığını bilmek imkânsız, ama artık senin ve sağlığın yerinde görünüyor. Galibe, vesaire. Sabırla beklediğim kişi sensin gibi. Evet, iş görürsün.\r\n\r\nElinize bir marker al. Şu sözleri zihninden geçir: Ring hepimizi bağlar ve içindekilerin hiçbirine zarar vermeyeceğim.\r\n\r\nYakında görüşürüz."
+    },
+    {
+      "id": "KuraiHubIntro",
+      "topic": "Kurai Hub Intro",
+      "en": "Welcome, exile, to the Ring. I am Kurai. While you are here, you will do no harm to any of its members. You are a guest of the Ring, and the Boss has no tolerance for guests who do not obey his rules. What goes around, comes around, if you will excuse the aphorism.\r\n\r\nTake your time and look around. Introduce yourself to the others here. When you are ready, find me. The Ring has a job for you, if you are willing.",
+      "tr": "Ring'e hoş geldin, sürgün. Ben Kurai. Burada olduğun sürece üyelerinin hiçbirine zarar vermeyeceksin. Ring'in misafirisin ve Patron, kurallarına uymayan misafirlere hoşgörü göstermez. Ne ekersen onu biçersin, özdeyiş için kusura bakma.\r\n\r\nAcele etme, etrafa bak. Buradaki diğerlerine kendini tanıt. Hazır olduğunda beni bul. Ring'in sana bir işi var, istersen."
+    },
+    {
+      "id": "KuraiTheRing",
+      "topic": "Kurai The Ring",
+      "en": "The Ring operates outside whatever semblance of the 'law' remains out here. But lawlessness does not exclude civility, and does not need to create chaos. If someone is intent on taking what is not theirs, better to have a professional handle it and avoid unnecessary violence and confusion. \r\n\r\nThe Ring is contracted by those who seek a solution to the... misallocation of resources. We assign members based on the needs of the job, and we take a small cut. Everyone wins, other than the target of our work.",
+      "tr": "Ring, burada 'yasa'dan geriye kalan her neyse onun dışında çalışır. Ama kanunsuzluk nezaketi dışlamaz ve kaos yaratmak zorunda değildir. Biri kendisine ait olmayanı almaya niyetliyse, bunu bir profesyonelin halletmesi ve gereksiz şiddet ile karışıklıktan kaçınılması daha iyidir.\r\n\r\nRing, kaynakların... yanlış paylaşımına çözüm arayanlarca tutulur. Üyeleri işin ihtiyacına göre görevlendiririz ve küçük bir pay alırız. Çalışmamızın hedefi dışında herkes kazanır."
+    },
+    {
+      "id": "KuraiFirstMission",
+      "topic": "Kurai First Mission",
+      "en": "A client wishes to utilise our services. The Boss would like to offer you the opportunity to assist member Karst on this job. There is room yet in the Ring, if you can handle the work. The details are on the contract. I suggest you review it before you set off.\r\n\r\nSpeak to Adiyah when you are ready. She will get you within range of the mark.  \r\n\r\nAnd try to keep your partner safe, so he may do what he is best at. Karst is not as tough as he believes, but the Boss has never seen another Lockpick as talented.",
+      "tr": "Bir müşteri hizmetlerimizden yararlanmak istiyor. Patron sana bu işte üye Karst'a yardım etme fırsatı sunmak istiyor. İşi kaldırabilirsen Ring'de hâlâ yer var. Ayrıntılar Contract'ta. Yola çıkmadan önce gözden geçirmeni öneririm.\r\n\r\nHazır olduğunda Adiyah ile konuş. Seni hedefin menziline götürecek.\r\n\r\nVe ortağını güvende tutmaya çalış, en iyi yaptığı işi yapabilsin. Karst sandığı kadar sert değil, ama Patron onun kadar yetenekli bir kilit ustası görmedi."
+    },
+    {
+      "id": "KuraiFirstMissionComplete",
+      "topic": "Kurai First Mission Complete",
+      "en": "I hope you enjoyed your first job. Karst spoke highly of you. Well, he did not outright speak poorly of you, which, for Karst, means a great deal. \r\n\r\nThe items you procure should be exchanged with Faustus for markers. In addition to allowing entry onto Ring premises, markers can be redeemed with the residents of the Ring for various goods and services, including Blueprints. Please, do not hesitate to speak to me if you need further elucidation.\r\n\r\nI suggest you return to your ordinary duties, whatever they may be, until another Contract crosses your path.",
+      "tr": "Umarım ilk işinden hoşlanmışsındır. Karst senden iyi söz etti. Yani, açıkça kötü söylemedi, ki Karst için bu çok şey demek.\r\n\r\nEdindiğin eşyaları marker karşılığında Faustus ile takas etmelisin. Ring'e giriş izni vermenin yanı sıra, markerlar Ring sakinleriyle çeşitli mal ve hizmetler için, Blueprint'ler dahil, takas edilebilir. Daha fazla açıklamaya ihtiyacın olursa bana sormaktan çekinme.\r\n\r\nBaşka bir Contract yoluna çıkana kadar sıradan işlerine dönmeni öneririm, neyse onlar."
+    },
+    {
+      "id": "KuraiSeals",
+      "topic": "Kurai Seals",
+      "en": "The Ring operates based on favours. Markers allow us to track those favours, and to ensure no one is taking advantage of, or being taken advantage of, by any other Ring member. They are also how you got here. You'll excuse me if that seemed obvious. At times I must deal with people whose talents are... not intellectual in nature.",
+      "tr": "Ring iyilikler üzerine çalışır. Markerlar bu iyilikleri takip etmemizi ve hiçbir Ring üyesinin başka biri tarafından kullanılmamasını ya da başkasını kullanmamasını sağlar. Buraya da onlarla geldin. Bariz görünüyorsa kusura bakma. Bazen yetenekleri... entelektüel olmayan kişilerle uğraşmam gerekiyor."
+    },
+    {
+      "id": "KuraiContracts",
+      "topic": "Kurai Contracts",
+      "en": "What is valuable to you or I may not be valuable to the Boss or Faustus. Where you see a worthless trinket, another may see a precious heirloom, or the final piece in a life-long collection. Contracts allow our clients to hire the Ring to pursue goods that hold no objective value on the client's behalf. Sometimes that value comes from knowing the original owner no longer has it. \r\n\r\nThe Ring makes few moral judgements on what it is hired to obtain. So long as it is not breathing and it is not liable to put the entire Ring at risk, we will not turn a contract down. And neither should you.",
+      "tr": "Senin ya da benim için değerli olan, Patron ya da Faustus için değerli olmayabilir. Sen değersiz bir biblo görürken başkası kıymetli bir yadigâr ya da ömür boyu sürmüş bir koleksiyonun son parçasını görebilir. Contract'lar, müşterilerimizin Ring'i nesnel değeri olmayan malları kendi adlarına peşinden koşmak üzere tutmasını sağlar. Bazen o değer, asıl sahibinin artık ona sahip olmadığını bilmekten gelir.\r\n\r\nRing, tutulduğu şeyler hakkında pek ahlaki yargıda bulunmaz. Nefes almadığı ve tüm Ring'i riske atma ihtimali olmadığı sürece, bir Contract'ı geri çevirmeyiz. Sen de çevirmemelisin."
+    },
+    {
+      "id": "KuraiBlueprints",
+      "topic": "Kurai Blueprints",
+      "en": "Though Contracts allow the Ring to keep spinning, we are skilled professionals, and skilled professionals wish to test the limits of their skills. The Ring has obtained the layouts of locations known to hold objects of great value. Naturally, these locations are heavily protected and patrolled, and to pull off a job in such a location requires a team. \r\n\r\nThe Boss is happy to provide blueprints for these highly secure locations and access to the skills and resources needed to strip such a location bare... for a price. Complete contracts, earn markers, and you will be able to utilise those services.",
+      "tr": "Contract'lar Ring'in dönmesini sağlasa da, biz yetenekli profesyoneliz ve yetenekli profesyoneller becerilerinin sınırlarını sınamak ister. Ring, büyük değerde nesneler barındırdığı bilinen yerlerin planlarını ele geçirdi. Doğal olarak bu yerler ağır korunur ve devriye gezilir, böyle bir yerde iş çevirmek ekip gerektirir.\r\n\r\nPatron, bu yüksek güvenlikli yerlerin Blueprint'lerini ve böyle bir yeri soyup soğana çevirmek için gereken beceri ve kaynaklara erişimi sağlamaktan memnun... bir bedel karşılığında. Contract'ları tamamla, marker kazan, bu hizmetlerden yararlanabilirsin."
+    },
+    {
+      "id": "KuraiTheBoss",
+      "topic": "Kurai The Boss",
+      "en": "The Boss is an extraordinarily busy man, so I enact his orders and allocate tasks to members as needed on his behalf. I am, for all intents and purposes, his administrator. If you have any issues, please take them to me and I can raise it with The Boss when he is available.",
+      "tr": "Patron olağanüstü meşgul bir adam, bu yüzden emirlerini ben yürütüyorum ve gerektiğinde onun adına üyelere görev dağıtıyorum. Her bakımdan onun yöneticisiyim. Bir sorunun olursa bana getir, Patron müsait olduğunda ona iletirim."
+    },
+    {
+      "id": "KuraiVoxTwins",
+      "topic": "Kurai Vox Twins",
+      "en": "The Vox family has enjoyed a place among Oriath's nobility for several generations, but in recent years, Victario and Vincent Vox have used coercion, blackmail, and violence to ensure the family sits at the centre of Oriath's business and social ecosystem. The twins enjoy a legitimate public persona, all while they bury their hands deep in the criminal underworld.\r\n\r\nThe Boss would, of course, love to see the Vox criminal enterprise dismantled. The Ring competes with the Vox crime family for many of the same jobs. But removing competition is secondary to freeing hard-working families from their looming threat. The Boss is shrewd, not heartless.",
+      "tr": "Vox ailesi Oriath asaletinde birkaç nesildir yer ediniyor, ama son yıllarda Victario ve Vincent Vox, ailenin Oriath'ın iş ve toplum düzeninin merkezinde yer almasını zorlama, şantaj ve şiddetle sağlıyor. İkizler meşru bir kamusal kimliğin keyfini sürerken elleri suç dünyasında derinlere gömülü.\r\n\r\nPatron tabii ki Vox suç örgütünün dağıtıldığını görmek isterdi. Ring, Vox suç ailesiyle pek çok aynı iş için rekabet ediyor. Ama rekabeti ortadan kaldırmak, çalışkan aileleri üzerlerindeki tehditten kurtarmanın yanında ikinci planda. Patron kurnazdır, kalpsiz değil."
+    },
+    {
+      "id": "KuraiDominus",
+      "topic": "Kurai Dominus",
+      "en": "Dominus was a terrible human being, but the Ring owes a great debt to him. Without his overzealous exilings, the Ring would not have a rich pool of talent to draw upon. The Boss himself learned a great deal about the power of anonymity and mythos from Dominus. Lessons he employs today.",
+      "tr": "Dominus korkunç bir insandı, ama Ring ona büyük bir borç taşıyor. Aşırı gayretli sürgünleri olmasa Ring'in yararlanacağı zengin bir yetenek havuzu olmazdı. Patron'un kendisi de Dominus'tan anonimliğin ve mitosun gücü hakkında çok şey öğrendi. Bugün de kullandığı dersler."
+    },
+    {
+      "id": "KuraiKaom",
+      "topic": "Kurai Kaom",
+      "en": "A king is human, mortal, vulnerable to the same temptations and vices as are we all. A legend lives on for as long as it is told, its meaning and message shifting to fit the needs of the speaker or the audience. Kaom seems to have found himself stuck somewhere in the middle. \r\n\r\nThe greatest lesson to take away from the story of the fallen Karui king is this: A leader is nothing without the loyalty of their followers. And, I suppose, that those followers should still have their heads attached.",
+      "tr": "Bir kral insandır, ölümlüdür, hepimiz gibi aynı ayartılara ve kötülüklere açıktır. Bir efsane anlatıldığı sürece yaşar, anlamı ve mesajı anlatanın ya da dinleyenin ihtiyacına göre değişir. Kaom kendini bir yerlerin ortasında sıkışmış bulmuş gibi.\r\n\r\nDüşen Karui kralının hikâyesinden çıkarılacak en büyük ders şu: Bir lider, takipçilerinin sadakati olmadan hiçbir şeydir. Ve sanırım o takipçilerin başları da yerinde olmalı."
+    },
+    {
+      "id": "KuraiOriath",
+      "topic": "Kurai Oriath",
+      "en": "I do not like to talk about my younger days, except to say that I did what I had to in order to survive, and I am glad that time is behind me.",
+      "tr": "Gençlik günlerimden bahsetmeyi sevmem; sadece hayatta kalmak için gerekeni yaptığımı ve o dönemin geride kaldığına sevindiğimi söyleyeyim."
+    },
+    {
+      "id": "KuraiOriathPostFall",
+      "topic": "Kurai Oriath Post Fall",
+      "en": "While I feel for those lost in the wake of Oriath's fall, forgive me if I do not shed a tear for the city which, even now, fills my nights with terror.",
+      "tr": "Oriath'ın düşüşünde kaybolanlara üzülsem de, geceleri bugün bile beni dehşete boğan şehir için gözyaşı dökmediğim için beni bağışla."
+    },
+    {
+      "id": "KuraiTheGods",
+      "topic": "Kurai The Gods",
+      "en": "It takes a lot to surprise me, but I must admit, I did not expect to contend with the divine in my lifetime. It goes to show that there's a seed of truth in every story.",
+      "tr": "Beni şaşırtmak çok zaman alır, ama itiraf etmeliyim ki ömrümde ilahi olanla uğraşmayı beklemiyordum. Her hikâyede bir doğruluk tohumu olduğunu gösteriyor."
+    },
+    {
+      "id": "KuraiContractOne",
+      "topic": "Kurai Contract One",
+      "en": "You've got a contract I have taken out. Excuse me if you know the tale, but I find a well-informed thief is a better thief. \r\n\r\nA few hundred years ago, Kaom, a Karui king of note, landed on the shores of Wraeclast and began an ill-fated conquest north. He won a decisive battle against the Eternals with the help of his niece, Hyrri. She and many other women took up bows and ambushed General Lioneye when hubris got the better of him. It was an ingenious workaround of a restriction of the Karui Way. \r\n\r\nThe poet Victario was present at the battle and later gifted Hyrri with a signed copy of \"O' Eternal\", one of his works. It now sits in the vault of an Oriathan nobleman. I'd like you to bring it home. It should be a straightforward job.",
+      "tr": "Benim aldığım bir Contract'ın var. Hikâyeyi biliyorsan kusura bakma, ama iyi bilgilendirilmiş bir hırsızın daha iyi hırsız olduğunu düşünürüm.\r\n\r\nBirkaç yüz yıl önce, ünlü bir Karui kralı olan Kaom, Wraeclast kıyılarına çıktı ve kuzeye talihsiz bir fetih başlattı. Yeğeni Hyrri'nin yardımıyla Eternal'lara karşı belirleyici bir savaşı kazandı. Hyrri ve pek çok kadın yay alıp kibre kapılan General Lioneye'a pusu kurdu. Karui Yolu'nun bir kısıtlamasına karşı dâhice bir çözümdü.\r\n\r\nŞair Victario savaşta bulunuyordu ve sonra Hyrri'ye eserlerinden biri olan \"O' Eternal\"in imzalı bir kopyasını hediye etti. O kitap şimdi Oriathlı bir soylunun kasasında duruyor. Onu eve getirmeni istiyorum. Basit bir iş olmalı."
+    },
+    {
+      "id": "KuraiContractOneCompleted",
+      "topic": "Kurai Contract One Completed",
+      "en": "You got the book. Some moisture damage, but otherwise it seems to be in good condition.\r\n\r\n<italic>{To my Karui Queen,\r\nThe Ngamakanui rose has never been so beautiful\r\nnor its thorns so deadly.\r\nLet your aim never waver,\r\nAnd your story ever be told.}\r\n\r\nThank you. I'll make sure it finds its way back to Ngamakanui, where it belongs.",
+      "tr": "Kitabı aldın. Biraz nem hasarı var, ama başka türlü iyi durumda görünüyor.\r\n\r\n<italic>{Karui Kraliçeme,\r\nNgamakanui gülü hiç bu kadar güzel,\r\nDikenleri hiç bu kadar ölümcül olmamıştı.\r\nNişanın hiç şaşmasın,\r\nHikâyen hep anlatılsın.}\r\n\r\nTeşekkür ederim. Ait olduğu yere, Ngamakanui'ye ulaşmasını sağlayacağım."
+    },
+    {
+      "id": "KuraiContractTwo",
+      "topic": "Kurai Contract Two",
+      "en": "This job is a bit... unorthodox. Do you recall the book I had you rehome? Well, its owner was quite fond of it. He took out a contract and, it seems, wants to negotiate for the book's return. \r\n\r\nI don't wish to involve The Boss in this, since the original contract was mine. I'm going to travel with you to meet the client to make sure there's no funny-business.",
+      "tr": "Bu iş biraz... alışılmadık. Eve yerleştirmeni istediğim kitabı hatırlıyor musun? Sahibi ona epey düşkünmüş. Bir Contract çıkarmış ve görünüşe göre kitabın iadesi için pazarlık etmek istiyor.\r\n\r\nPatron'u bu işe karıştırmak istemiyorum, çünkü asıl Contract benimdi. Bir tuhaflık olmasın diye müşteriyle buluşmaya seninle birlikte gideceğim."
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicOne",
+      "topic": "Kurai Contract Two Kurai To Vic One",
+      "en": "We can skip the pleasantries, Vox.",
+      "tr": "Nezaket cümlelerini atlayabiliriz, Vox."
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicTwo",
+      "topic": "Kurai Contract Two Kurai To Vic Two",
+      "en": "<italic>{The} book is no longer in my possession.",
+      "tr": "<italic>{O} kitap artık bende değil."
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicThree",
+      "topic": "Kurai Contract Two Kurai To Vic Three",
+      "en": "Where it belongs. Are we done?",
+      "tr": "Ait olduğu yerde. Bitti mi?"
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicFour",
+      "topic": "Kurai Contract Two Kurai To Vic Four",
+      "en": "Tell me what you want.",
+      "tr": "Ne istediğini söyle."
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicFive",
+      "topic": "Kurai Contract Two Kurai To Vic Five",
+      "en": "Vic...",
+      "tr": "Vic..."
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicSix",
+      "topic": "Kurai Contract Two Kurai To Vic Six",
+      "en": "Ha! You cannot be serious.",
+      "tr": "Ha! Ciddi olamazsın."
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicSeven",
+      "topic": "Kurai Contract Two Kurai To Vic Seven",
+      "en": "And if I don't?",
+      "tr": "Ya yapmazsam?"
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicEight",
+      "topic": "Kurai Contract Two Kurai To Vic Eight",
+      "en": "You leave me no choice. I'm sorry, exile. Victario Vox... it appears we are now at war.",
+      "tr": "Bana seçenek bırakmıyorsun. Üzgünüm, sürgün. Victario Vox... görünüşe göre artık savaştayız."
+    },
+    {
+      "id": "KuraiContractTwoKuraiToVicNine",
+      "topic": "Kurai Contract Two Kurai To Vic Nine",
+      "en": "Goodbye Mr. Vox. And regards to your brother.",
+      "tr": "Hoşça kal, Bay Vox. Kardeşine de selamlar."
+    },
+    {
+      "id": "KuraiContractTwoCompleted",
+      "topic": "Kurai Contract Two Completed",
+      "en": "I should have known better. The meeting was pointless from the start. It was a distraction, exile. They took Hana, my cat, and left a note saying they would be in touch. It was all just a setup. \r\n\r\nThis is only the beginning, I fear. I'm deeply sorry that I got you involved.\r\n\r\nBe careful.",
+      "tr": "Daha iyisini bilmeliydim. Toplantı baştan beri anlamsızdı. Dikkat dağıtmaydı, sürgün. Kedim Hana'yı aldılar ve iletişime geçeceklerini yazan bir not bıraktılar. Hepsi bir tuzaktı.\r\n\r\nKorkarım bu sadece başlangıç. Seni işin içine soktuğum için çok üzgünüm.\r\n\r\nDikkatli ol."
+    },
+    {
+      "id": "KuraiContractThree",
+      "topic": "Kurai Contract Three",
+      "en": "The Vox twins are offering to return Hana and negotiate a truce, so long as we are willing to meet them in person once more. I doubt this meeting will be any more useful than the last. In fact, we may be walking into an ambush, but I want Hana back. I've put all members on high alert while we are gone, and Adiyah is ready to help us escape if it comes to that.\r\n\r\nWe'll go when you're ready.",
+      "tr": "Vox ikizleri, onlarla bir kez daha yüz yüze görüşmeyi kabul edersek Hana'yı geri verip ateşkes için pazarlık etmeyi teklif ediyor. Bu görüşmenin ötekinden daha faydalı olacağından şüpheliyim. Hatta bir pusuya yürüyor olabiliriz, ama Hana'yı geri istiyorum. Biz yokken tüm üyeleri yüksek alarma geçirdim ve gerekirse kaçmamıza yardım etmek için Adiyah hazır.\r\n\r\nSen hazır olunca gideriz."
+    },
+    {
+      "id": "KuraiContractThreeKuraiToVinnyOne",
+      "topic": "Kurai Contract Three Kurai To Vinny One",
+      "en": "Hello?",
+      "tr": "Merhaba?"
+    },
+    {
+      "id": "KuraiContractThreeKuraiToExileOne",
+      "topic": "Kurai Contract Three Kurai To Exile One",
+      "en": "Ignore them. Keep moving.",
+      "tr": "Aldırma onlara. Hareket etmeye devam et."
+    },
+    {
+      "id": "KuraiContractThreeKuraiToExileTwo",
+      "topic": "Kurai Contract Three Kurai To Exile Two",
+      "en": "Do you see them anywhere? I--... Oh... oh no. No, no, no...",
+      "tr": "Onları herhangi bir yerde görüyor musun? Ben--... Ah... ah hayır. Hayır, hayır, hayır..."
+    },
+    {
+      "id": "KuraiContractThreeKuraiToVicOne",
+      "topic": "Kurai Contract Three Kurai To Vic One",
+      "en": "... I understand.",
+      "tr": "... Anlıyorum."
+    },
+    {
+      "id": "KuraiContractThreeKuraiToVinnyThree",
+      "topic": "Kurai Contract Three Kurai To Vinny Three",
+      "en": "... I have a counter-proposal. How about we kill you, Vincent. And you, Victario. How about we kill both of you, and every member of your wretched family. How about <italic>{that}? How does <italic>{that} deal sound!?",
+      "tr": "... Benim karşı teklifim var. Seni öldürsek, Vincent? Ve seni, Victario? İkinizi de, ve sizin sefil ailenin her üyesini öldürsek? <italic>{Buna} ne dersin? <italic>{Bu} anlaşma nasıl!?"
+    },
+    {
+      "id": "KuraiContractThreeCompleted",
+      "topic": "Kurai Contract Three Completed",
+      "en": "Vic and Vinny are monsters, exile. Monsters. They terrorise anyone who does not submit and swear fealty. <italic>{They killed Hana}. \r\n\r\nWhen it comes to business, The Boss does not normally take personal feelings into consideration, but he has made an exception here. He wants the Vox family dead. Plans are in motion. Stay alert.",
+      "tr": "Vic ile Vinny canavar, sürgün. Canavarlar. Boyun eğip bağlılık yemini etmeyen herkesi yıldırıyorlar. <italic>{Hana'yı öldürdüler}.\r\n\r\nİş söz konusu olduğunda Patron normalde kişisel duyguları hesaba katmaz, ama burada bir istisna yaptı. Vox ailesinin ölmesini istiyor. Planlar işliyor. Tetikte kal."
+    },
+    {
+      "id": "KuraiContractFour",
+      "topic": "Kurai Contract Four",
+      "en": "We have been monitoring communications in the Vox crime family for some time. Vic and Vinny have been careful to remain separate, so as not to invite an ambush, but we believe they are uniting very soon for a celebration. \r\n\r\nThis is the best time to strike. Please ready yourself.",
+      "tr": "Vox suç ailesinin yazışmalarını bir süredir izliyoruz. Vic ile Vinny, pusuya düşmemek için ayrı kalmaya özen gösterdi, ama çok yakında bir kutlama için birleşeceklerine inanıyoruz.\r\n\r\nVurmak için en iyi zaman bu. Lütfen hazırlan."
+    },
+    {
+      "id": "KuraiContractFourBeginning",
+      "topic": "Kurai Contract Four Beginning",
+      "en": "The Boss expects we will face enormous resistance. If you wish to back out, speak up. I will understand.\r\n\r\n...\r\n\r\n...Thank you. Everyone.",
+      "tr": "Patron muazzam bir direnç bekliyor. Vazgeçmek istersen söyle. Anlayış gösteririm.\r\n\r\n...\r\n\r\n...Teşekkür ederim. Hepinize."
+    },
+    {
+      "id": "KuraiContractFourKuraiToVoxOne",
+      "topic": "Kurai Contract Four Kurai To Vox One",
+      "en": "Vincent and Victario Vox!",
+      "tr": "Vincent ve Victario Vox!"
+    },
+    {
+      "id": "KuraiContractFourKuraiToVoxsTwo",
+      "topic": "Kurai Contract Four Kurai To Voxs Two",
+      "en": "You petulant, overgrown children! Today you face justice.",
+      "tr": "Seni huysuz, büyümüş çocuklar! Bugün adaletle yüzleşiyorsunuz."
+    },
+    {
+      "id": "KuraiContractFourKuraiToVoxTwo",
+      "topic": "Kurai Contract Four Kurai To Vox Two",
+      "en": "No... for the <italic>{family}.",
+      "tr": "Hayır... <italic>{aile} için."
+    },
+    {
+      "id": "KuraiContractFourKuraiToVoxTwoB",
+      "topic": "Kurai Contract Four Kurai To Vox Two B",
+      "en": "Revenge.",
+      "tr": "İntikam."
+    },
+    {
+      "id": "KuraiContractFourCompleted",
+      "topic": "Kurai Contract Four Completed",
+      "en": "Death cannot bring back the dead, but it can bring peace to the living. The Vox family was a source of anguish for more people than I care to mention. With the twins gone, their hold on civilian life is relinquished, at least for now. The increased business we will now receive is a simply a happy coincidence. \r\n\r\nAnd I know, somewhere in Hinekora's hallowed halls, Hana is sinking her claws deep into Vox flesh.\r\n\r\nThe Boss has authorised me to give you a bonus. Thank you again, exile.",
+      "tr": "Ölüm ölüleri geri getiremez, ama yaşayanlara huzur getirebilir. Vox ailesi, saymak istemeyeceğim kadar çok insanın acısının kaynağıydı. İkizler gidince, sivil hayat üzerindeki hâkimiyetleri sona erdi, en azından şimdilik. Bundan sonra alacağımız artan iş de sadece mutlu bir tesadüf.\r\n\r\nVe biliyorum, Hinekora'nın kutsal salonlarının bir yerinde Hana pençelerini Vox'ların etine derin derin geçiriyor.\r\n\r\nPatron bana sana bir prim verme yetkisi verdi. Tekrar teşekkürler, sürgün."
+    },
+    {
+      "id": "KuraiGreetingOneA",
+      "topic": "Kurai Greeting One A",
+      "en": "Mmhm?",
+      "tr": "Mmhm?"
+    },
+    {
+      "id": "KuraiGreetingOneB",
+      "topic": "Kurai Greeting One B",
+      "en": "Mmhm?",
+      "tr": "Mmhm?"
+    },
+    {
+      "id": "KuraiGreetingOneC",
+      "topic": "Kurai Greeting One C",
+      "en": "Mmhm?",
+      "tr": "Mmhm?"
+    },
+    {
+      "id": "KuraiGreetingTwoA",
+      "topic": "Kurai Greeting Two A",
+      "en": "How can I help?",
+      "tr": "Nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "KuraiGreetingTwoB",
+      "topic": "Kurai Greeting Two B",
+      "en": "How can I help?",
+      "tr": "Nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "KuraiGreetingTwoC",
+      "topic": "Kurai Greeting Two C",
+      "en": "How can I help?",
+      "tr": "Nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "KuraiGreetingThreeA",
+      "topic": "Kurai Greeting Three A",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "KuraiGreetingThreeB",
+      "topic": "Kurai Greeting Three B",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "KuraiGreetingThreeC",
+      "topic": "Kurai Greeting Three C",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "KuraiGreetingFourA",
+      "topic": "Kurai Greeting Four A",
+      "en": "How's business?",
+      "tr": "İşler nasıl?"
+    },
+    {
+      "id": "KuraiGreetingFourB",
+      "topic": "Kurai Greeting Four B",
+      "en": "How's business?",
+      "tr": "İşler nasıl?"
+    },
+    {
+      "id": "KuraiGreetingFourC",
+      "topic": "Kurai Greeting Four C",
+      "en": "How's business?",
+      "tr": "İşler nasıl?"
+    },
+    {
+      "id": "KuraiGreetingFiveA",
+      "topic": "Kurai Greeting Five A",
+      "en": "Keeping out of trouble?",
+      "tr": "Belaya bulaşmadan duruyor musun?"
+    },
+    {
+      "id": "KuraiGreetingFiveB",
+      "topic": "Kurai Greeting Five B",
+      "en": "Keeping out of trouble?",
+      "tr": "Belaya bulaşmadan duruyor musun?"
+    },
+    {
+      "id": "KuraiGreetingFiveC",
+      "topic": "Kurai Greeting Five C",
+      "en": "Keeping out of trouble?",
+      "tr": "Belaya bulaşmadan duruyor musun?"
+    },
+    {
+      "id": "KuraiFarewellOneA",
+      "topic": "Kurai Farewell One A",
+      "en": "Mmhm.",
+      "tr": "Mmhm."
+    },
+    {
+      "id": "KuraiFarewellOneB",
+      "topic": "Kurai Farewell One B",
+      "en": "Mmhm.",
+      "tr": "Mmhm."
+    },
+    {
+      "id": "KuraiFarewellOneC",
+      "topic": "Kurai Farewell One C",
+      "en": "Mmhm.",
+      "tr": "Mmhm."
+    },
+    {
+      "id": "KuraiFarewellTwoA",
+      "topic": "Kurai Farewell Two A",
+      "en": "Stay safe.",
+      "tr": "Güvende kal."
+    },
+    {
+      "id": "KuraiFarewellTwoB",
+      "topic": "Kurai Farewell Two B",
+      "en": "Stay safe.",
+      "tr": "Güvende kal."
+    },
+    {
+      "id": "KuraiFarewellTwoC",
+      "topic": "Kurai Farewell Two C",
+      "en": "Stay safe.",
+      "tr": "Güvende kal."
+    },
+    {
+      "id": "KuraiFarewellThreeA",
+      "topic": "Kurai Farewell Three A",
+      "en": "Stay out of trouble.",
+      "tr": "Belaya bulaşma."
+    },
+    {
+      "id": "KuraiFarewellThreeB",
+      "topic": "Kurai Farewell Three B",
+      "en": "Stay out of trouble.",
+      "tr": "Belaya bulaşma."
+    },
+    {
+      "id": "KuraiFarewellThreeC",
+      "topic": "Kurai Farewell Three C",
+      "en": "Stay out of trouble.",
+      "tr": "Belaya bulaşma."
+    },
+    {
+      "id": "KuraiFarewellFourA",
+      "topic": "Kurai Farewell Four A",
+      "en": "Anytime.",
+      "tr": "Her zaman."
+    },
+    {
+      "id": "KuraiFarewellFourB",
+      "topic": "Kurai Farewell Four B",
+      "en": "Anytime.",
+      "tr": "Her zaman."
+    },
+    {
+      "id": "KuraiFarewellFourC",
+      "topic": "Kurai Farewell Four C",
+      "en": "Anytime.",
+      "tr": "Her zaman."
+    },
+    {
+      "id": "KuraiFarewellFiveA",
+      "topic": "Kurai Farewell Five A",
+      "en": "I'll be here when you need me.",
+      "tr": "İhtiyacın olduğunda buradayım."
+    },
+    {
+      "id": "KuraiFarewellFiveB",
+      "topic": "Kurai Farewell Five B",
+      "en": "I'll be here when you need me.",
+      "tr": "İhtiyacın olduğunda buradayım."
+    },
+    {
+      "id": "KuraiFarewellFiveC",
+      "topic": "Kurai Farewell Five C",
+      "en": "I'll be here when you need me.",
+      "tr": "İhtiyacın olduğunda buradayım."
+    },
+    {
+      "id": "SelectionBanterTullinaKuraiReply",
+      "topic": "Selection Banter Tullina Kurai Reply",
+      "en": "Doing that as we speak. Did you want any input?",
+      "tr": "Şu an onu yapıyorum. Görüşün var mıydı?"
+    },
+    {
+      "id": "SelectionBanterTullinaKuraiReplyTwo",
+      "topic": "Selection Banter Tullina Kurai Reply Two",
+      "en": "Nothing specific, but he is aware of this operation, and he wishes us good fortune.",
+      "tr": "Belirli bir şey yok, ama bu operasyondan haberdar ve bize bol şans diliyor."
+    },
+    {
+      "id": "SelectionBanterTullinaKuraiToIsla",
+      "topic": "Selection Banter Tullina Kurai To Isla",
+      "en": "...This is the first I've heard of your invention. May I suggest you bench it and we review its progress next time?",
+      "tr": "...İcadını ilk kez duyuyorum. Rafa kaldırıp ilerlemesini bir dahaki sefere gözden geçirmeyi önerebilir miyim?"
+    },
+    {
+      "id": "SelectionBanterTullinaKuraiReplyFour",
+      "topic": "Selection Banter Tullina Kurai Reply Four",
+      "en": "It's what I'm here for.",
+      "tr": "Bunun için buradayım."
+    },
+    {
+      "id": "SelectionBanterTullinaKuraiToBoth",
+      "topic": "Selection Banter Tullina Kurai To Both",
+      "en": "Quiet. Both of you. Tullina, no more threatening Niles. Niles, stop making everyone uncomfortable.",
+      "tr": "Sessiz. İkiniz de. Tullina, Niles'ı tehdit etmeyi bırak. Niles, herkesi rahatsız etmeyi bırak."
+    },
+    {
+      "id": "SelectionBanterTullinaKuraiToNiles",
+      "topic": "Selection Banter Tullina Kurai To Niles",
+      "en": "You are.",
+      "tr": "Öylesin."
+    },
+    {
+      "id": "SelectionBanterTullinaKuraiToNilesTwo",
+      "topic": "Selection Banter Tullina Kurai To Niles Two",
+      "en": "So stop.",
+      "tr": "O yüzden bırak."
+    },
+    {
+      "id": "SelectionBanterKuraiToTullina",
+      "topic": "Selection Banter Kurai To Tullina",
+      "en": "Welcome, Tullina.",
+      "tr": "Hoş geldin, Tullina."
+    },
+    {
+      "id": "SelectionBanterKuraiToTullinaTwo",
+      "topic": "Selection Banter Kurai To Tullina Two",
+      "en": "New contracts are coming in steadily, but today we're planning something larger.",
+      "tr": "Yeni Contract'lar düzenli geliyor, ama bugün daha büyük bir şey planlıyoruz."
+    },
+    {
+      "id": "SelectionBanterKuraiToTullinaThree",
+      "topic": "Selection Banter Kurai To Tullina Three",
+      "en": "Mmhm. The latest information indicates it will be quite lucrative.",
+      "tr": "Mmhm. Son bilgiler epey kazançlı olacağını gösteriyor."
+    },
+    {
+      "id": "SelectionBanterKuraiToTullinaFour",
+      "topic": "Selection Banter Kurai To Tullina Four",
+      "en": "The boss is always eager to have you involved.",
+      "tr": "Patron seni dahil etmekten hep memnun."
+    },
+    {
+      "id": "SelectionBanterHuckKuraiToBoth",
+      "topic": "Selection Banter Huck Kurai To Both",
+      "en": "How about we just have a little quiet time, hmm?",
+      "tr": "Biraz sessizce otursak, ne dersiniz, hmm?"
+    },
+    {
+      "id": "SelectionBanterGiannaKuraiReply",
+      "topic": "Selection Banter Gianna Kurai Reply",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "id": "SelectionBanterTibbsKuraiReply",
+      "topic": "Selection Banter Tibbs Kurai Reply",
+      "en": "The Boss is always happy to have you involved, Tibbs. How are your nerves?",
+      "tr": "Patron seni dahil etmekten hep memnun, Tibbs. Sinirlerin nasıl?"
+    },
+    {
+      "id": "SelectionBanterTibbsKuraiReplyTwo",
+      "topic": "Selection Banter Tibbs Kurai Reply Two",
+      "en": "I understand. Please look after yourself.",
+      "tr": "Anlıyorum. Lütfen kendine iyi bak."
+    },
+    {
+      "id": "SelectionBanterTibbsKuraiReplyThree",
+      "topic": "Selection Banter Tibbs Kurai Reply Three",
+      "en": "That includes physically. You start feeling the wear and tear of the work, you tell me, understood?",
+      "tr": "Bu fiziksel olarak da geçerli. İşin yıpratıcı etkisini hissetmeye başlarsan bana söyle, anlaşıldı mı?"
+    },
+    {
+      "id": "SelectionBanterTibbsKuraiToHuck",
+      "topic": "Selection Banter Tibbs Kurai To Huck",
+      "en": "Excuse me?",
+      "tr": "Affedersin?"
+    },
+    {
+      "id": "SelectionBanterKuraiToTibbs",
+      "topic": "Selection Banter Kurai To Tibbs",
+      "en": "Welcome, Tibbs.",
+      "tr": "Hoş geldin, Tibbs."
+    },
+    {
+      "id": "SelectionBanterKuraiToTibbsTwo",
+      "topic": "Selection Banter Kurai To Tibbs Two",
+      "en": "Busy. Stressed. Worried for the safety of those in his care.",
+      "tr": "Meşgul. Stresli. Emanetindekilerin güvenliği için endişeli."
+    },
+    {
+      "id": "SelectionBanterKuraiToTibbsThree",
+      "topic": "Selection Banter Kurai To Tibbs Three",
+      "en": "The best.",
+      "tr": "En iyisi."
+    },
+    {
+      "id": "SelectionBanterNenetKuraiReply",
+      "topic": "Selection Banter Nenet Kurai Reply",
+      "en": "Thank you, Nenet. Can you be of service?",
+      "tr": "Teşekkür ederim, Nenet. Yardımcı olabilir misin?"
+    },
+    {
+      "id": "SelectionBanterNilesKuraiToTibbs",
+      "topic": "Selection Banter Niles Kurai To Tibbs",
+      "en": "I know, I know.",
+      "tr": "Biliyorum, biliyorum."
+    },
+    {
+      "id": "SelectionBanterGiannaKurai",
+      "topic": "Selection Banter Gianna Kurai",
+      "en": "Hmm?",
+      "tr": "Hmm?"
+    },
+    {
+      "id": "SelectionBanterKarstKuraiReply",
+      "topic": "Selection Banter Karst Kurai Reply",
+      "en": "Karst.",
+      "tr": "Karst."
+    },
+    {
+      "id": "SelectionBanterKarstKuraiReplyTwo",
+      "topic": "Selection Banter Karst Kurai Reply Two",
+      "en": "I will not.",
+      "tr": "Yapmayacağım."
+    },
+    {
+      "id": "SelectionBanterKarstKuraiReplyThree",
+      "topic": "Selection Banter Karst Kurai Reply Three",
+      "en": "I will not.",
+      "tr": "Yapmayacağım."
+    },
+    {
+      "id": "SelectionBanterKarstKuraiReplyFour",
+      "topic": "Selection Banter Karst Kurai Reply Four",
+      "en": "Will not.",
+      "tr": "Yapmayacağım."
+    },
+    {
+      "id": "SelectionBanterKarstKuraiToIsla",
+      "topic": "Selection Banter Karst Kurai To Isla",
+      "en": "Karst is reading a book?",
+      "tr": "Karst kitap mı okuyor?"
+    },
+    {
+      "id": "SelectionBanterKarstKuraiAboutNenet",
+      "topic": "Selection Banter Karst Kurai About Nenet",
+      "en": "Nenet has as much a role as you. Leave personal grievances at the door.",
+      "tr": "Nenet'in de senin kadar rolü var. Kişisel hesapları kapıda bırak."
+    },
+    {
+      "id": "SelectionBanterKarstKuraiAboutNiles",
+      "topic": "Selection Banter Karst Kurai About Niles",
+      "en": "Karst! Be professional.",
+      "tr": "Karst! Profesyonel ol."
+    },
+    {
+      "id": "SelectionBanterKarstKuraiAboutHuck",
+      "topic": "Selection Banter Karst Kurai About Huck",
+      "en": "Karst, have you paid Huck back yet?",
+      "tr": "Karst, Huck'a borcunu ödedin mi?"
+    },
+    {
+      "id": "SelectionBanterKarstKuraiAboutHuckTwo",
+      "topic": "Selection Banter Karst Kurai About Huck Two",
+      "en": "Debts must be repaid. You know that. I'll garnish your fee for this job.",
+      "tr": "Borçlar ödenmeli. Biliyorsun. Bu işteki payına haciz koyacağım."
+    },
+    {
+      "id": "SelectionBanterKuraiToKarst",
+      "topic": "Selection Banter Kurai To Karst",
+      "en": "Thank you for coming, Karst. Please make sure you pay attention.",
+      "tr": "Geldiğin için teşekkürler, Karst. Lütfen dikkatini ver."
+    },
+    {
+      "id": "SelectionBanterKuraiToKarstTwo",
+      "topic": "Selection Banter Kurai To Karst Two",
+      "en": "Pay attention. I don't want a repeat of last time.",
+      "tr": "Dikkat et. Geçen seferin tekrarını istemiyorum."
+    },
+    {
+      "id": "SelectionBanterKuraiToKarstThree",
+      "topic": "Selection Banter Kurai To Karst Three",
+      "en": "When have you ever seen a pair of stone breasts on display?",
+      "tr": "Taştan bir çift göğsün sergilendiğini ne zaman gördün?"
+    },
+    {
+      "id": "SelectionBanterKuraiToKarstFour",
+      "topic": "Selection Banter Kurai To Karst Four",
+      "en": "Other than your collection.",
+      "tr": "Koleksiyonun dışında."
+    },
+    {
+      "id": "SelectionBanterNenetKuraiToKarst",
+      "topic": "Selection Banter Nenet Kurai To Karst",
+      "en": "Is that going to be an issue?",
+      "tr": "Bu sorun olacak mı?"
+    },
+    {
+      "id": "SelectionBanterNenetKuraiToKarstTwo",
+      "topic": "Selection Banter Nenet Kurai To Karst Two",
+      "en": "I understand. Karst, can you still perform your tasks?",
+      "tr": "Anlıyorum. Karst, hâlâ görevlerini yapabilir misin?"
+    },
+    {
+      "id": "SelectionBanterNenetKuraiToNenet",
+      "topic": "Selection Banter Nenet Kurai To Nenet",
+      "en": "Good. Nenet?",
+      "tr": "İyi. Nenet?"
+    },
+    {
+      "id": "SelectionBanterNenetKuraiToNenetTwo",
+      "topic": "Selection Banter Nenet Kurai To Nenet Two",
+      "en": "Good. Then let's continue.",
+      "tr": "İyi. O zaman devam edelim."
+    },
+    {
+      "id": "SelectionBanterKuraiToIsla",
+      "topic": "Selection Banter Kurai To Isla",
+      "en": "Ah good, Isla, at least I know one person will be paying attention.",
+      "tr": "Ah iyi, Isla, en azından bir kişinin dikkat edeceğini biliyorum."
+    },
+    {
+      "id": "SelectionBanterKuraiToIslaTwo",
+      "topic": "Selection Banter Kurai To Isla Two",
+      "en": "Unless you're thinking about one of your inventions.",
+      "tr": "İcatlarından birini düşünmüyorsan tabii."
+    },
+    {
+      "id": "SelectionBanterKuraiToIslaThree",
+      "topic": "Selection Banter Kurai To Isla Three",
+      "en": "Even when you shouldn't be.",
+      "tr": "Düşünmemen gerekirken bile."
+    },
+    {
+      "id": "SelectionBanterIslaKuraiReply",
+      "topic": "Selection Banter Isla Kurai Reply",
+      "en": "I've never known you to be excited for this part, Isla.",
+      "tr": "Bu kısım için seni hiç heyecanlı görmemiştim, Isla."
+    },
+    {
+      "id": "SelectionBanterIslaKuraiReplyTwo",
+      "topic": "Selection Banter Isla Kurai Reply Two",
+      "en": "Why?",
+      "tr": "Neden?"
+    },
+    {
+      "id": "SelectionBanterIslaKuraiReplyThree",
+      "topic": "Selection Banter Isla Kurai Reply Three",
+      "en": "Your what?!",
+      "tr": "Senin ne?!"
+    },
+    {
+      "id": "SelectionBanterIslaKuraiToAll",
+      "topic": "Selection Banter Isla Kurai To All",
+      "en": "Isla, terrorise Niles later.",
+      "tr": "Isla, Niles'ı sonra terörize et."
+    },
+    {
+      "id": "SelectionBanterIslaKuraiToIsla",
+      "topic": "Selection Banter Isla Kurai To Isla",
+      "en": "I'm leading this planning session.",
+      "tr": "Bu planlama oturumunu ben yönetiyorum."
+    },
+    {
+      "id": "SelectionBanterKuraiGiannaReply",
+      "topic": "Selection Banter Kurai Gianna Reply",
+      "en": "Always nice to have you.",
+      "tr": "Seni görmek hep güzel."
+    },
+    {
+      "id": "SelectionBanterKuraiGiannaReplyTwo",
+      "topic": "Selection Banter Kurai Gianna Reply Two",
+      "en": "Well, it depends quite a lot on--",
+      "tr": "Şey, epey şeye bağlı--"
+    },
+    {
+      "id": "SelectionBanterKuraiGiannaReplyThree",
+      "topic": "Selection Banter Kurai Gianna Reply Three",
+      "en": "That might draw too much att--",
+      "tr": "Bu çok fazla dikkat çek--"
+    },
+    {
+      "id": "SelectionBanterKuraiGiannaReplyFour",
+      "topic": "Selection Banter Kurai Gianna Reply Four",
+      "en": "... Good. Well, now I know we have that to fall back on.",
+      "tr": "... İyi. Peki, en azından başvuracak bir yedeğimiz olduğunu biliyorum."
+    },
+    {
+      "id": "SelectionBanterGiannaKuraiAboutHuck",
+      "topic": "Selection Banter Gianna Kurai About Huck",
+      "en": "Okay Gi, give it a rest. We have work to do.",
+      "tr": "Tamam Gi, bırak artık. Yapacak işimiz var."
+    },
+    {
+      "id": "SelectionBanterKuraiToGiannaFive",
+      "topic": "Selection Banter Kurai To Gianna Five",
+      "en": "Welcome, Gianna.",
+      "tr": "Hoş geldin, Gianna."
+    },
+    {
+      "id": "SelectionBanterKuraiToGiannaSix",
+      "topic": "Selection Banter Kurai To Gianna Six",
+      "en": "That, I suspect, is up to you.",
+      "tr": "Bu, bence, sana kalmış."
+    },
+    {
+      "id": "SelectionBanterKuraiToGiannaSeven",
+      "topic": "Selection Banter Kurai To Gianna Seven",
+      "en": "We still have a little more planning to do, but I hope you'll find whatever role you are given fulfilling.",
+      "tr": "Hâlâ biraz daha planlama yapmamız gerek, ama sana verilen rolü tatmin edici bulacağını umuyorum."
+    },
+    {
+      "id": "SelectionBanterNilesKuraiAboutGianna",
+      "topic": "Selection Banter Niles Kurai About Gianna",
+      "en": "Niles!",
+      "tr": "Niles!"
+    },
+    {
+      "id": "SelectionBanterNilesKuraiAboutGiannaTwo",
+      "topic": "Selection Banter Niles Kurai About Gianna Two",
+      "en": "Niles.",
+      "tr": "Niles."
+    },
+    {
+      "id": "SelectionBanterHuckKuraiToGianna",
+      "topic": "Selection Banter Huck Kurai To Gianna",
+      "en": "Gianna, enough!",
+      "tr": "Gianna, yeter!"
+    },
+    {
+      "id": "SelectionBanterVinderiKuraiReply",
+      "topic": "Selection Banter Vinderi Kurai Reply",
+      "en": "Oh? I was just about to look for you!",
+      "tr": "Ah? Seni aramak üzereydim!"
+    },
+    {
+      "id": "SelectionBanterVinderiKuraiReplyTwo",
+      "topic": "Selection Banter Vinderi Kurai Reply Two",
+      "en": "No, but it sounds like you might be.",
+      "tr": "Hayır, ama öyle olabileceğin anlaşılıyor."
+    },
+    {
+      "id": "SelectionBanterVinderiKuraiReplyThree",
+      "topic": "Selection Banter Vinderi Kurai Reply Three",
+      "en": "It is not granted.",
+      "tr": "İzin verilmedi."
+    },
+    {
+      "id": "SelectionBanterVinderiKuraiReplyFour",
+      "topic": "Selection Banter Vinderi Kurai Reply Four",
+      "en": "No you can't.",
+      "tr": "Hayır, yapamazsın."
+    },
+    {
+      "id": "SelectionBanterKuraiToVinderi",
+      "topic": "Selection Banter Kurai To Vinderi",
+      "en": "Vinderi, thank you for joining us.",
+      "tr": "Vinderi, bize katıldığın için teşekkürler."
+    },
+    {
+      "id": "SelectionBanterKuraiToVinderiTwo",
+      "topic": "Selection Banter Kurai To Vinderi Two",
+      "en": "We're hoping you can help us on a job.",
+      "tr": "Bir işte bize yardım edebileceğini umuyoruz."
+    },
+    {
+      "id": "SelectionBanterKuraiToVinderiThree",
+      "topic": "Selection Banter Kurai To Vinderi Three",
+      "en": "There will be several others.",
+      "tr": "Birkaç kişi daha olacak."
+    },
+    {
+      "id": "SelectionBanterKuraiToVinderiFour",
+      "topic": "Selection Banter Kurai To Vinderi Four",
+      "en": "That easy?",
+      "tr": "Bu kadar kolay mı?"
+    },
+    {
+      "id": "SelectionBanterHuckKuraiReply",
+      "topic": "Selection Banter Huck Kurai Reply",
+      "en": "There's a--",
+      "tr": "Bir--"
+    },
+    {
+      "id": "SelectionBanterHuckKuraiReplyTwo",
+      "topic": "Selection Banter Huck Kurai Reply Two",
+      "en": "Vin.",
+      "tr": "Vin."
+    },
+    {
+      "id": "SelectionBanterHuckKuraiReplyThree",
+      "topic": "Selection Banter Huck Kurai Reply Three",
+      "en": "Vin.",
+      "tr": "Vin."
+    },
+    {
+      "id": "SelectionBanterKuraiToNenet",
+      "topic": "Selection Banter Kurai To Nenet",
+      "en": "Nenet, good to have you here.",
+      "tr": "Nenet, burada olman güzel."
+    },
+    {
+      "id": "SelectionBanterKuraiToNenetTwo",
+      "topic": "Selection Banter Kurai To Nenet Two",
+      "en": "Yes, truly.",
+      "tr": "Evet, gerçekten."
+    },
+    {
+      "id": "SelectionBanterKuraiNenetReplyThree",
+      "topic": "Selection Banter Kurai Nenet Reply Three",
+      "en": "Yes, we'll need your skills for this one.",
+      "tr": "Evet, bu iş için becerilerine ihtiyacımız olacak."
+    },
+    {
+      "id": "SelectionBanterHuckKuraiReplyFour",
+      "topic": "Selection Banter Huck Kurai Reply Four",
+      "en": "Glad you could join us, Huck. We've got a job in the works.",
+      "tr": "Bize katılmana sevindim, Huck. Hazırlıkta bir iş var."
+    },
+    {
+      "id": "SelectionBanterHuckKuraiReplyFive",
+      "topic": "Selection Banter Huck Kurai Reply Five",
+      "en": "I thought you might be. Before we set off, the Boss wanted me to check in with you.",
+      "tr": "Öyle düşünmüştüm. Yola çıkmadan önce Patron seninle konuşmamı istedi."
+    },
+    {
+      "id": "SelectionBanterHuckKuraiReplySix",
+      "topic": "Selection Banter Huck Kurai Reply Six",
+      "en": "How are you feeling? Mentally.",
+      "tr": "Nasıl hissediyorsun? Zihnen."
+    },
+    {
+      "id": "SelectionBanterHuckKuraiReplySeven",
+      "topic": "Selection Banter Huck Kurai Reply Seven",
+      "en": "I understand. The Boss is intent on giving you the support you need, but realise that if you harm any members again, you will be asked to leave.",
+      "tr": "Anlıyorum. Patron sana ihtiyacın olan desteği vermeye kararlı, ama bil ki bir daha üyelere zarar verirsen ayrılman istenir."
+    },
+    {
+      "id": "SelectionBanterKuraiToHuck",
+      "topic": "Selection Banter Kurai To Huck",
+      "en": "Huck, thank you for coming.",
+      "tr": "Huck, geldiğin için teşekkürler."
+    },
+    {
+      "id": "SelectionBanterKuraiToHuckTwo",
+      "topic": "Selection Banter Kurai To Huck Two",
+      "en": "Whakano informs me you have been looking for old acquaintances.",
+      "tr": "Whakano eski tanıdıkları aradığını söyledi."
+    },
+    {
+      "id": "SelectionBanterKuraiToHuckThree",
+      "topic": "Selection Banter Kurai To Huck Three",
+      "en": "I see. In that case, the Boss will cover the costs of your search.",
+      "tr": "Anlıyorum. O halde Patron aramanın masraflarını karşılayacak."
+    },
+    {
+      "id": "SelectionBanterKuraiToHuckFour",
+      "topic": "Selection Banter Kurai To Huck Four",
+      "en": "He wants to.",
+      "tr": "Yapmak istiyor."
+    },
+    {
+      "id": "SelectionBanterKuraiToNiles",
+      "topic": "Selection Banter Kurai To Niles",
+      "en": "Hello, Niles. Please, join us.",
+      "tr": "Merhaba, Niles. Lütfen, bize katıl."
+    },
+    {
+      "id": "SelectionBanterKuraiToNilesTwo",
+      "topic": "Selection Banter Kurai To Niles Two",
+      "en": "Not ill-advised, just risky.",
+      "tr": "Akılsızca değil, sadece riskli."
+    },
+    {
+      "id": "SelectionBanterKuraiToNilesThree",
+      "topic": "Selection Banter Kurai To Niles Three",
+      "en": "Do we pay you well enough to consider that an acceptable risk?",
+      "tr": "Sana bunu kabul edilebilir bir risk saymaya yetecek kadar iyi ödüyor muyuz?"
+    },
+    {
+      "id": "KuraiGreetingHana1",
+      "topic": "Kurai Greeting Hana 1",
+      "en": "Hana, Hana!",
+      "tr": "Hana, Hana!"
+    },
+    {
+      "id": "KuraiGreetingHana2",
+      "topic": "Kurai Greeting Hana 2",
+      "en": "Here Hana!",
+      "tr": "Gel Hana!"
+    },
+    {
+      "id": "KuraiGreetingHana3",
+      "topic": "Kurai Greeting Hana 3",
+      "en": "Good kitty.",
+      "tr": "Aferin kedi."
+    },
+    {
+      "id": "KuraiGreetingHana4",
+      "topic": "Kurai Greeting Hana 4",
+      "en": "Who's a pretty little girl?",
+      "tr": "Kim bu güzel kız?"
+    },
+    {
+      "id": "KuraiGreetingHana5",
+      "topic": "Kurai Greeting Hana 5",
+      "en": "Come on, Hana! ... No? Fine.",
+      "tr": "Hadi Hana! ... Yok mu? Peki."
+    },
+    {
+      "id": "KuraiInterrupt1",
+      "topic": "Kurai Interrupt 1",
+      "en": "Quiet. We're still planning.",
+      "tr": "Sessiz. Hâlâ planlama yapıyoruz."
+    },
+    {
+      "id": "KuraiInterrupt2",
+      "topic": "Kurai Interrupt 2",
+      "en": "Sorry, plans are still changing.\r\n",
+      "tr": "Pardon, planlar hâlâ değişiyor.\r\n"
+    },
+    {
+      "id": "KuraiInterrupt3",
+      "topic": "Kurai Interrupt 3",
+      "en": "I need quiet.",
+      "tr": "Sessizliğe ihtiyacım var."
+    },
+    {
+      "id": "KuraiInterrupt4",
+      "topic": "Kurai Interrupt 4",
+      "en": "Quiet, we're changing a few things.",
+      "tr": "Sessiz, birkaç şeyi değiştiriyoruz."
+    },
+    {
+      "id": "KuraiInterrupt5",
+      "topic": "Kurai Interrupt 5",
+      "en": "Shh. This is still being worked out.",
+      "tr": "Şş. Bu hâlâ çözülüyor."
+    },
+    {
+      "id": "KuraiInterrupt6",
+      "topic": "Kurai Interrupt 6",
+      "en": "Everyone, quiet.",
+      "tr": "Herkes sessiz."
+    },
+    {
+      "id": "KuraiInterrupt7",
+      "topic": "Kurai Interrupt 7",
+      "en": "Sorry, everyone. New lineup.",
+      "tr": "Pardon herkes. Yeni kadro."
+    },
+    {
+      "id": "KuraiInterrupt8",
+      "topic": "Kurai Interrupt 8",
+      "en": "Alright everyone, new plan.",
+      "tr": "Pekâlâ millet, yeni plan."
+    },
+    {
+      "id": "KuraiInterrupt9",
+      "topic": "Kurai Interrupt 9",
+      "en": "New idea. Listen up.",
+      "tr": "Yeni fikir. Dinleyin."
+    },
+    {
+      "id": "KuraiInterrupt10",
+      "topic": "Kurai Interrupt 10",
+      "en": "Sorry, we're making a few changes.",
+      "tr": "Pardon, birkaç değişiklik yapıyoruz."
+    },
+    {
+      "id": "KuraiBossDoor1",
+      "topic": "Kurai Boss Door 1",
+      "en": "Sorry, exile. The Boss is out right now.",
+      "tr": "Üzgünüm, sürgün. Patron şu an dışarıda."
+    },
+    {
+      "id": "KuraiBossDoor2",
+      "topic": "Kurai Boss Door 2",
+      "en": "Please don't go in there. The Boss is very busy and doesn't wish to be disturbed.",
+      "tr": "Lütfen oraya girme. Patron çok meşgul ve rahatsız edilmek istemiyor."
+    },
+    {
+      "id": "KuraiBossDoor3",
+      "topic": "Kurai Boss Door 3",
+      "en": "I wouldn't go in there if I were you. The Boss has quite a temper.",
+      "tr": "Senin yerinde olsam oraya girmezdim. Patron'un huyu pek iyi değildir."
+    },
+    {
+      "id": "KuraiBossDoor4",
+      "topic": "Kurai Boss Door 4",
+      "en": "Stay out of that room, exile. That's not for you.",
+      "tr": "O odadan uzak dur, sürgün. Orası sana göre değil."
+    },
+    {
+      "id": "KuraiBossDoor5",
+      "topic": "Kurai Boss Door 5",
+      "en": "Please don't disturb the Boss right now. He's got a lot of work to do.",
+      "tr": "Lütfen Patron'u şimdi rahatsız etme. Yapacak çok işi var."
+    },
+    {
+      "id": "KuraiBossDoor6",
+      "topic": "Kurai Boss Door 6",
+      "en": "If you need the Boss for something, please speak to me first.",
+      "tr": "Patron'a bir şey için ihtiyacın olursa, lütfen önce benimle konuş."
+    }
+  ]
+}

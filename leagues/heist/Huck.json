@@ -1,0 +1,762 @@
+{
+  "npc": "Huck",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "EntryBanterTullinaHuckReply",
+      "topic": "Entry Banter Tullina Huck Reply",
+      "en": "--On a swivel--",
+      "tr": "--Tetikte--"
+    },
+    {
+      "id": "EntryBanterHuckToExile",
+      "topic": "Entry Banter Huck To Exile",
+      "en": "Stay alert, stay safe.",
+      "tr": "Tetikte ol, güvende kal."
+    },
+    {
+      "id": "ExitBanterTullinaHuckReply",
+      "topic": "Exit Banter Tullina Huck Reply",
+      "en": "Seems irresponsible to tell your kids about your robberies.",
+      "tr": "Çocuklarına soygunlarını anlatmak sorumsuzluk gibi."
+    },
+    {
+      "id": "ExitBanterHuckToTullina",
+      "topic": "Exit Banter Huck To Tullina",
+      "en": "I love it when a plan comes together.",
+      "tr": "Plan yerine oturunca bayılıyorum."
+    },
+    {
+      "id": "SelectionBanterTullinaHuckReply",
+      "topic": "Selection Banter Tullina Huck Reply",
+      "en": "Mostly. Just some finishing touches.",
+      "tr": "Çoğunlukla. Sadece son rötuşlar kaldı."
+    },
+    {
+      "id": "SelectionBanterTullinaHuckReplyTwo",
+      "topic": "Selection Banter Tullina Huck Reply Two",
+      "en": "Don't I know it. The number of times I've seen an operation turn to chaos because we didn't know about a door--",
+      "tr": "Bilmez miyim. Bir kapıyı hesaba katmadığımız için bir operasyonun kaosa dönüştüğünü kaç kere gördüm--"
+    },
+    {
+      "id": "SelectionBanterTullinaHuckReplyThree",
+      "topic": "Selection Banter Tullina Huck Reply Three",
+      "en": "--or even a door that is open when we expected it to be closed.",
+      "tr": "--ya da kapalı olmasını beklediğimiz bir kapının açık çıkması."
+    },
+    {
+      "id": "SelectionBanterHuckToExile",
+      "topic": "Selection Banter Huck To Exile",
+      "en": "Team.",
+      "tr": "Ekip."
+    },
+    {
+      "id": "SelectionBanterHuckToTullina",
+      "topic": "Selection Banter Huck To Tullina",
+      "en": "Tullina.",
+      "tr": "Tullina."
+    },
+    {
+      "id": "SelectionBanterHuckInteruptOneA",
+      "topic": "Selection Banter Huck Interupt One A",
+      "en": "So how's--",
+      "tr": "Eee, nasıl--"
+    },
+    {
+      "id": "SelectionBanterHuckInteruptTwoB",
+      "topic": "Selection Banter Huck Interupt Two B",
+      "en": "Sorry, you were--",
+      "tr": "Pardon, sen--"
+    },
+    {
+      "id": "SelectionBanterHuckInteruptThreeB",
+      "topic": "Selection Banter Huck Interupt Three B",
+      "en": "What I was trying to--",
+      "tr": "Demeye çalıştığım--"
+    },
+    {
+      "id": "SelectionBanterHuckInteruptFourB",
+      "topic": "Selection Banter Huck Interupt Four B",
+      "en": "You--",
+      "tr": "Sen--"
+    },
+    {
+      "id": "SelectionBanterHuckToKuraA",
+      "topic": "Selection Banter Huck To Kura A",
+      "en": "Thanks Kurai.",
+      "tr": "Sağ ol Kurai."
+    },
+    {
+      "id": "ExitBanterHuckToAdiyah",
+      "topic": "Exit Banter Huck To Adiyah",
+      "en": "That was quite an adventure.",
+      "tr": "Epey macera oldu."
+    },
+    {
+      "id": "ExitBanterAdiyahHuckReply",
+      "topic": "Exit Banter Adiyah Huck Reply",
+      "en": "Always happy to see your portals, Adiyah. And... Call me Huck.",
+      "tr": "Portallarını görmek her zaman güzel, Adiyah. Ve... Bana Huck de."
+    },
+    {
+      "id": "EntryBanterTibbsHuckReply",
+      "topic": "Entry Banter Tibbs Huck Reply",
+      "en": "Sound advice for life in general, really.",
+      "tr": "Genel olarak hayat için de sağlam bir öğüt aslında."
+    },
+    {
+      "id": "EntryBanterHuckToTibbs",
+      "topic": "Entry Banter Huck To Tibbs",
+      "en": "What's the rule, everyone? Be efficient, and...?",
+      "tr": "Kural ne, millet? Verimli ol ve...?"
+    },
+    {
+      "id": "EntryBanterHuckToTibbsTwo",
+      "topic": "Entry Banter Huck To Tibbs Two",
+      "en": "--Silent. Efficient and Silent.",
+      "tr": "--Sessiz. Verimli ve Sessiz."
+    },
+    {
+      "id": "ExitBanterTibbsHuckReply",
+      "topic": "Exit Banter Tibbs Huck Reply",
+      "en": "Definitely more than I could!",
+      "tr": "Kesinlikle benden fazlası!"
+    },
+    {
+      "id": "ExitBanterTibbsHuckReplyTwo",
+      "topic": "Exit Banter Tibbs Huck Reply Two",
+      "en": "You're strong!",
+      "tr": "Güçlüsün!"
+    },
+    {
+      "id": "ExitBanterHuckToTibbs",
+      "topic": "Exit Banter Huck To Tibbs",
+      "en": "Gravicius himself couldn't have planned a better operation.",
+      "tr": "Gravicius'un kendisi bile daha iyi bir operasyon planlayamazdı."
+    },
+    {
+      "id": "SelectionBanterTibbsHuckReply",
+      "topic": "Selection Banter Tibbs Huck Reply",
+      "en": "Joining us on this job, Tibbs?",
+      "tr": "Bu işte bize katılıyor musun, Tibbs?"
+    },
+    {
+      "id": "SelectionBanterTibbsHuckReplyTwo",
+      "topic": "Selection Banter Tibbs Huck Reply Two",
+      "en": "That's a relief, honestly. Normally I'm the largest target.",
+      "tr": "Dürüst olayım, rahatladım. Normalde en büyük hedef ben oluyorum."
+    },
+    {
+      "id": "SelectionBanterTibbsHuckReplyThree",
+      "topic": "Selection Banter Tibbs Huck Reply Three",
+      "en": "I look like Kurai next to you!",
+      "tr": "Yanında Kurai gibi kalıyorum!"
+    },
+    {
+      "id": "SelectionBanterTibbsHuckReplyFour",
+      "topic": "Selection Banter Tibbs Huck Reply Four",
+      "en": "Nothing, ma'am. Sorry.",
+      "tr": "Hiçbir şey, hanımefendi. Pardon."
+    },
+    {
+      "id": "SelectionBanterTibbsHuckToKurai",
+      "topic": "Selection Banter Tibbs Huck To Kurai",
+      "en": "Sorry.",
+      "tr": "Pardon."
+    },
+    {
+      "id": "SelectionBanterHuckToTibbs",
+      "topic": "Selection Banter Huck To Tibbs",
+      "en": "'Ello everyone.",
+      "tr": "Herkese selam."
+    },
+    {
+      "id": "SelectionBanterHuckToTibbsTwo",
+      "topic": "Selection Banter Huck To Tibbs Two",
+      "en": "Ah, blackguard training. Never leave yourself undefended. I used to sleep with my blackguard kit on. Got to the point where I couldn't sleep without it.",
+      "tr": "Ah, Blackguard eğitimi. Kendini asla savunmasız bırakma. Blackguard teçhizatımla uyurdum. Onsuz uyuyamayacak hale geldim."
+    },
+    {
+      "id": "SelectionBanterHuckToTibbsThree",
+      "topic": "Selection Banter Huck To Tibbs Three",
+      "en": "Hah, no, no... I've a lighter chainmail for bedtime.",
+      "tr": "Hah, yok, yok... Yatmak için daha hafif bir zincir zırhım var."
+    },
+    {
+      "id": "IntroductionKarstHuckReply",
+      "topic": "Introduction Karst Huck Reply",
+      "en": "I'm Huck.",
+      "tr": "Ben Huck."
+    },
+    {
+      "id": "IntroductionKarstHuckReplyTwo",
+      "topic": "Introduction Karst Huck Reply Two",
+      "en": "Not really? I suppose the Blackguard training did leave me a bit... rough.",
+      "tr": "Pek sayılmaz? Sanırım Blackguard eğitimi beni biraz... pürüzlü bıraktı."
+    },
+    {
+      "id": "EntryBanterKarstHuckReply",
+      "topic": "Entry Banter Karst Huck Reply",
+      "en": "How brave, Karst.",
+      "tr": "Ne cesur, Karst."
+    },
+    {
+      "id": "EntryBanterHuckToKarst",
+      "topic": "Entry Banter Huck To Karst",
+      "en": "Focus up everyone. Job comes first.",
+      "tr": "Herkes odaklansın. Önce iş."
+    },
+    {
+      "id": "ExitBanterKarstHuckReply",
+      "topic": "Exit Banter Karst Huck Reply",
+      "en": "Honestly kind of wish you didn't. Sorry. Too mean. Sorry.",
+      "tr": "Açıkçası keşke yapmasaydın. Pardon. Çok kötü oldu. Pardon."
+    },
+    {
+      "id": "ExitBanterHuckToKarst",
+      "topic": "Exit Banter Huck To Karst",
+      "en": "Messy in parts, Karst, but we got there.",
+      "tr": "Yer yer dağınık oldu, Karst, ama başardık."
+    },
+    {
+      "id": "SelectionBanterKarstHuckReply",
+      "topic": "Selection Banter Karst Huck Reply",
+      "en": "As am I.",
+      "tr": "Ben de."
+    },
+    {
+      "id": "SelectionBanterKarstHuckReplyToKurai",
+      "topic": "Selection Banter Karst Huck Reply To Kurai",
+      "en": "He hasn't, lady Kurai.",
+      "tr": "Yapmadı, leydi Kurai."
+    },
+    {
+      "id": "SelectionBanterKarstHuckReplyTwo",
+      "topic": "Selection Banter Karst Huck Reply Two",
+      "en": "Appreciate it, Karst.",
+      "tr": "Sağ ol, Karst."
+    },
+    {
+      "id": "SelectionBanterHuckToKarst",
+      "topic": "Selection Banter Huck To Karst",
+      "en": "Team.",
+      "tr": "Ekip."
+    },
+    {
+      "id": "SelectionBanterHuckToKarstTwo",
+      "topic": "Selection Banter Huck To Karst Two",
+      "en": "Bandit.",
+      "tr": "Haydut."
+    },
+    {
+      "id": "SelectionBanterHuckToKarstThree",
+      "topic": "Selection Banter Huck To Karst Three",
+      "en": "That's because it is a bad thing.",
+      "tr": "Çünkü kötü bir şey."
+    },
+    {
+      "id": "SelectionBanterHuckToIsla",
+      "topic": "Selection Banter Huck To Isla",
+      "en": "Good, Isla's here! A unit's only as good as its engineer, I always say.",
+      "tr": "İyi, Isla burada! Bir birlik mühendisi kadar iyidir, hep derim."
+    },
+    {
+      "id": "SelectionBanterHuckToIslaTwo",
+      "topic": "Selection Banter Huck To Isla Two",
+      "en": "Not that I... meant anything by that...",
+      "tr": "Bununla bir şey... demek istemedim..."
+    },
+    {
+      "id": "SelectionBanterIslaHuckReply",
+      "topic": "Selection Banter Isla Huck Reply",
+      "en": "Who, me?",
+      "tr": "Kim, ben mi?"
+    },
+    {
+      "id": "EntryBanterHuckToIsla",
+      "topic": "Entry Banter Huck To Isla",
+      "en": "I'll watch your back, keep you safe.",
+      "tr": "Arkanı kollarım, seni güvende tutarım."
+    },
+    {
+      "id": "EntryBanterHuckToIslaTwo",
+      "topic": "Entry Banter Huck To Isla Two",
+      "en": "It was a figure of speech.",
+      "tr": "Deyim yerindeydi."
+    },
+    {
+      "id": "EntryBanterIslaHuckReply",
+      "topic": "Entry Banter Isla Huck Reply",
+      "en": "Fear keeps a disciplined man alive.",
+      "tr": "Korku, disiplinli bir adamı hayatta tutar."
+    },
+    {
+      "id": "EntryBanterIslaHuckReplyTwo",
+      "topic": "Entry Banter Isla Huck Reply Two",
+      "en": "I'm never going to wear that infernal thing, Isla. Stop asking, I beg of you.",
+      "tr": "O lanet şeyi asla takmayacağım, Isla. Sormayı bırak, yalvarırım."
+    },
+    {
+      "id": "ExitBanterHuckToIsla",
+      "topic": "Exit Banter Huck To Isla",
+      "en": "At some point, after so many close calls, a man's gotta admit he's just tired.",
+      "tr": "Bir noktada, bunca kıl payı kurtulmadan sonra adam yorgun olduğunu kabul etmek zorunda kalıyor."
+    },
+    {
+      "id": "ExitBanterHuckToIslaTwo",
+      "topic": "Exit Banter Huck To Isla Two",
+      "en": "How about that? A second wind! I'm fine now, plenty fine.",
+      "tr": "Ne dersin? İkinci bir soluk! Şimdi iyiyim, gayet iyiyim."
+    },
+    {
+      "id": "ExitBanterIslaHuckReply",
+      "topic": "Exit Banter Isla Huck Reply",
+      "en": "That thing ripped a mannequin in half!",
+      "tr": "O şey bir mankeni ikiye böldü!"
+    },
+    {
+      "id": "ExitBanterIslaHuckReplyTwo",
+      "topic": "Exit Banter Isla Huck Reply Two",
+      "en": "Oh, I am! I-, I am!",
+      "tr": "Ah, öyleyim! Ben-, öyleyim!"
+    },
+    {
+      "id": "EntryBanterGiannaHuckReply",
+      "topic": "Entry Banter Gianna Huck Reply",
+      "en": "What an horrible, horrible thing to say.",
+      "tr": "Ne korkunç, korkunç bir söz."
+    },
+    {
+      "id": "EntryBanterHuckToGianna",
+      "topic": "Entry Banter Huck To Gianna",
+      "en": "Don't want to hear no complaints. We all signed up for this.",
+      "tr": "Şikâyet duymak istemiyorum. Hepimiz bunu kabul ettik."
+    },
+    {
+      "id": "ExitBanterGiannaHuckReply",
+      "topic": "Exit Banter Gianna Huck Reply",
+      "en": "Yes, I did see you, which is very much the opposite of what we wanted. You got lucky.",
+      "tr": "Evet, seni gördüm ve bu istediğimizin tam tersi. Şanslıydın."
+    },
+    {
+      "id": "ExitBanterHuckToGiana",
+      "topic": "Exit Banter Huck To Giana",
+      "en": "Gianna, you nearly bloody blew it for us.",
+      "tr": "Gianna, neredeyse işimizi berbat ediyordun."
+    },
+    {
+      "id": "ExitBanterHuckToGianaTwo",
+      "topic": "Exit Banter Huck To Giana Two",
+      "en": "You need to keep a lower bloody profile.",
+      "tr": "Daha düşük profil tutman lazım, kahretsin."
+    },
+    {
+      "id": "SelectionBanterGiannaHuckReply",
+      "topic": "Selection Banter Gianna Huck Reply",
+      "en": "Welcome, Gianna.",
+      "tr": "Hoş geldin, Gianna."
+    },
+    {
+      "id": "SelectionBanterGiannaHuckReplyTwo",
+      "topic": "Selection Banter Gianna Huck Reply Two",
+      "en": "Thanks, polished it m'self.",
+      "tr": "Sağ ol, kendim parlattım."
+    },
+    {
+      "id": "SelectionBanterHuckToGianna",
+      "topic": "Selection Banter Huck To Gianna",
+      "en": "What are my orders?",
+      "tr": "Emirlerim neler?"
+    },
+    {
+      "id": "SelectionBanterHuckToGiannaTwo",
+      "topic": "Selection Banter Huck To Gianna Two",
+      "en": "Ha. Really, what are my orders.",
+      "tr": "Ha. Gerçekten, emirlerim neler."
+    },
+    {
+      "id": "SelectionBanterHuckToGiannaThree",
+      "topic": "Selection Banter Huck To Gianna Three",
+      "en": "Gi, I think we need to focus.",
+      "tr": "Gi, sanırım odaklanmamız lazım."
+    },
+    {
+      "id": "EntryBanterVinderiHuckReply",
+      "topic": "Entry Banter Vinderi Huck Reply",
+      "en": "Will do.",
+      "tr": "Tamamdır."
+    },
+    {
+      "id": "EntryBanterVinderiHuckReplyTwo",
+      "topic": "Entry Banter Vinderi Huck Reply Two",
+      "en": "Wh-No! Nonono--",
+      "tr": "Ne-Hayır! Hayırhayır--"
+    },
+    {
+      "id": "EntryBanterHuckToVinderi",
+      "topic": "Entry Banter Huck To Vinderi",
+      "en": "Pace yourselves. Exhaustion down there means death.",
+      "tr": "Hızınızı ayarlayın. Aşağıda yorgunluk ölüm demek."
+    },
+    {
+      "id": "ExitBanterVinderiHuckReply",
+      "topic": "Exit Banter Vinderi Huck Reply",
+      "en": "E-Excuse me!?",
+      "tr": "Ö-Özür dilerim!?"
+    },
+    {
+      "id": "ExitBanterHuckToVinderi",
+      "topic": "Exit Banter Huck To Vinderi",
+      "en": "Better than I hoped. Much better than I feared.",
+      "tr": "Umduğumdan iyi. Korktuğumdan çok daha iyi."
+    },
+    {
+      "id": "ExitBanterHuckToVinderiTwo",
+      "topic": "Exit Banter Huck To Vinderi Two",
+      "en": "Honestly, thought you'd blow us up.",
+      "tr": "Dürüst olayım, bizi havaya uçuracağını sanıyordum."
+    },
+    {
+      "id": "SelectionBanterVinderiHuckReply",
+      "topic": "Selection Banter Vinderi Huck Reply",
+      "en": "Vinderi, been meaning to ask you. Where'd you come up with the powder mixes?",
+      "tr": "Vinderi, sormak istiyordum. Barut karışımlarını nereden buldun?"
+    },
+    {
+      "id": "SelectionBanterVinderiHuckReplyTwo",
+      "topic": "Selection Banter Vinderi Huck Reply Two",
+      "en": "Not at all!",
+      "tr": "Hiç de değil!"
+    },
+    {
+      "id": "SelectionBanterVinderiHuckReplyThree",
+      "topic": "Selection Banter Vinderi Huck Reply Three",
+      "en": "Forget it, Vin. Just making small-talk.",
+      "tr": "Boş ver, Vin. Sadece sohbet ediyorum."
+    },
+    {
+      "id": "SelectionBanterVinderiHuckReplyFour",
+      "topic": "Selection Banter Vinderi Huck Reply Four",
+      "en": "Thanks, Vin.",
+      "tr": "Sağ ol, Vin."
+    },
+    {
+      "id": "SelectionBanterHuckToKurai",
+      "topic": "Selection Banter Huck To Kurai",
+      "en": "Right, what've we got?",
+      "tr": "Eee, elimizde ne var?"
+    },
+    {
+      "id": "SelectionBanterHuckToVinderi",
+      "topic": "Selection Banter Huck To Vinderi",
+      "en": "S'fine. Just focus on the job, yeah?",
+      "tr": "Önemli değil. Sen işe odaklan, tamam mı?"
+    },
+    {
+      "id": "SelectionBanterHuckToNenet",
+      "topic": "Selection Banter Huck To Nenet",
+      "en": "Alert and ready, scout?",
+      "tr": "Tetikte ve hazır mısın, izci?"
+    },
+    {
+      "id": "SelectionBanterHuckToNenetTwo",
+      "topic": "Selection Banter Huck To Nenet Two",
+      "en": "Hah, I'm no Captain, but I appreciate it.",
+      "tr": "Hah, ben Kaptan değilim ama takdir ettim."
+    },
+    {
+      "id": "SelectionBanterNenetHuckReply",
+      "topic": "Selection Banter Nenet Huck Reply",
+      "en": "You better be. This is going to be a tough one.",
+      "tr": "Olsan iyi olur. Bu zor bir iş olacak."
+    },
+    {
+      "id": "EntryBanterHuckToNenet",
+      "topic": "Entry Banter Huck To Nenet",
+      "en": "Remember, stay alert, eyes peeled.",
+      "tr": "Unutma, tetikte ol, gözün açık olsun."
+    },
+    {
+      "id": "EntryBanterNenetHuckReply",
+      "topic": "Entry Banter Nenet Huck Reply",
+      "en": "...You mean for our enemies, right?",
+      "tr": "...Düşmanlarımız için demek istedin, değil mi?"
+    },
+    {
+      "id": "ExitBanterHuckToNenet",
+      "topic": "Exit Banter Huck To Nenet",
+      "en": "Gods, I feel immortal! What a rush.",
+      "tr": "Tanrılar, ölümsüz hissediyorum! Ne heyecan."
+    },
+    {
+      "id": "ExitBanterNenetHuckReply",
+      "topic": "Exit Banter Nenet Huck Reply",
+      "en": "Reckon that calls for a celebration!",
+      "tr": "Bunu kutlamak lazım!"
+    },
+    {
+      "id": "HuckIntroduction",
+      "topic": "Huck Introduction",
+      "en": "Sir! Sorry, old habit. You'll get used to it. Blackguard training did a number on me. I'm Huck. Served in the Oriath 3rd for five years. Dishonourably discharged, though I consider that an honour. \r\n\r\nMy time with the Blackguards put a lot of things in perspective, least once I had some distance from them. What we do here might be illegal, but that don't make it wrong. \r\n\r\nYou need something -- anything -- you come to me, yeah? We're family now. Family look out for each other.",
+      "tr": "Efendim! Pardon, eski alışkanlık. Alışırsın. Blackguard eğitimi beni mahvetti. Ben Huck. Oriath 3. Birliği'nde beş yıl görev yaptım. Şerefsizce terhis edildim, ama bunu bir şeref sayıyorum.\r\n\r\nBlackguard'larla geçirdiğim zaman, onlardan biraz uzaklaşınca, birçok şeyi yerine oturttu. Burada yaptığımız şey yasa dışı olabilir, ama bu onu yanlış yapmaz.\r\n\r\nBir şeye ihtiyacın olursa, ne olursa, bana gel, tamam mı? Artık aileyiz. Aile birbirini kollar."
+    },
+    {
+      "id": "HuckAboutBoss",
+      "topic": "Huck About Boss",
+      "en": "Haven't actually met him myself. Been dealing mostly with lady Kurai. Bit like the old days, really. Orders come down the chain and stop when they hit the right pair of ears.\r\n\r\nI'm eager to meet him though. Owe him my life. Had some very dark days after I got discharged. Not a lot of people want to hire veterans, especially when they leave the service under less-than-ideal circumstances. But the Boss secured me a place to live, and gave me a steady income and work to keep me busy.",
+      "tr": "Kendisiyle bizzat tanışmadım. Çoğunlukla leydi Kurai ile muhatap oluyorum. Eski günler gibi biraz. Emirler zincirden iner ve doğru kulağa varınca durur.\r\n\r\nYine de tanışmaya hevesliyim. Hayatımı ona borçluyum. Terhis edildikten sonra çok karanlık günler yaşadım. Pek az kişi gazi çalıştırmak ister, özellikle de ordudan pek hoş olmayan koşullarda ayrıldıysan. Ama Patron bana kalacak bir yer sağladı, sabit bir gelir ve beni meşgul edecek iş verdi."
+    },
+    {
+      "id": "HuckContractOne",
+      "topic": "Huck Contract One",
+      "en": "Ah, my contract. Took it out not long after joining the Ring to track down a mate of mine. Man named Enoch. Not easy making friends at my age, but active duty has a way of forging near-unbreakable bonds. Enoch and I got real close. Might as well've been brothers. Right before I got discharged, Enoch was called up to a special unit we'd heard rumours about. A group under the direction of Piety, of all people. Supposedly some elite strike force, but no one personally knew anyone who was a part of it. 'Til Enoch, that is. \r\n\r\nAfter I started working for the Boss, I asked Whakano to find Enoch. Thought he might be a good fit. But Whakano found no traces. I want to break into the Blackguard Records and find out where he's deployed.",
+      "tr": "Ah, Contract'ım. Ring'e katıldıktan kısa süre sonra bir dostumu bulmak için aldım. Enoch adında bir adam. Benim yaşımda arkadaş edinmek kolay değil, ama aktif görev neredeyse kırılmaz bağlar kurmanın yolunu bulur. Enoch'la çok yakınlaştık. Kardeş sayılırdık. Ben terhis edilmeden hemen önce, Enoch hakkında söylentiler duyduğumuz özel bir birliğe çağrıldı. Hem de Piety'nin komutasındaki bir grup. Güya seçkin bir vurucu güçmüş ama kimse içinde kimseyi şahsen tanımıyordu. Enoch'a kadar.\r\n\r\nPatron için çalışmaya başladıktan sonra Whakano'dan Enoch'u bulmasını istedim. Ona uygun olabileceğini düşünmüştüm. Ama Whakano hiçbir iz bulamadı. Blackguard Records'a girip nereye konuşlandırıldığını öğrenmek istiyorum."
+    },
+    {
+      "id": "HuckContractOneDuring",
+      "topic": "Huck Contract One During",
+      "en": "Let's see... Good. Enoch's file is in here. Let's go.",
+      "tr": "Bakalım... İyi. Enoch'un dosyası burada. Gidelim."
+    },
+    {
+      "id": "HuckContractOneEnd",
+      "topic": "Huck Contract One End",
+      "en": "Gods damn them. Piety, Dominus, Gravicius, the whole lot of 'em. They moved Enoch into an 'Unspecified Research' unit. Dead a month later, the cause listed as 'Severe reaction to subdermal augmentations'. They tried to turn him into a gods-damned gemling, and killed him in the process. Oh, Enoch. I'm so sorry, mate. \r\n\r\nI appreciate the backup, exile. I need a bit of time to sort my emotions out, but I reckon I'll have more work for you soon enough.",
+      "tr": "Tanrı kahretsin hepsini. Piety, Dominus, Gravicius, hepsi. Enoch'u 'Belirtilmemiş Araştırma' birimine kaydırmışlar. Bir ay sonra ölmüş, sebep olarak 'deri altı güçlendirmelere ağır tepki' yazıyor. Onu lanet bir gemling'e çevirmeye çalışmışlar, bu sırada da öldürmüşler. Ah, Enoch. Çok üzgünüm, dostum.\r\n\r\nDesteğin için sağ ol, sürgün. Duygularımı toparlamak için biraz zamana ihtiyacım var, ama yakında sana verecek başka işim olacağını sanıyorum."
+    },
+    {
+      "id": "HuckContractTwo",
+      "topic": "Huck Contract Two",
+      "en": "Not long after we found Enoch's file, Whakano informed me that he'd found Enoch's family, and that even they had no idea where he was. They assumed he was still on duty.\r\n\r\nCan you believe that? The bloody Templars had the gall to massacre Enoch and not even tell his family. That just don't sit right with me. \r\n\r\nHis records don't list a final resting place, but I know that most blackguards who died on duty were cremated and put to rest in the tunnels beneath the city. It's a long-shot, but maybe we can find some trace of Enoch, to give his parents peace.",
+      "tr": "Enoch'un dosyasını bulduktan kısa süre sonra Whakano, Enoch'un ailesini bulduğunu ve onların bile nerede olduğunu bilmediğini söyledi. Hâlâ görevde sanıyorlarmış.\r\n\r\nİnanabiliyor musun? Lanet Tapınakçılar, Enoch'u katletmeye cüret edip ailesine haber bile vermemiş. Bu bana yakışmıyor.\r\n\r\nKayıtlarında son yatış yeri yazmıyor, ama görev başında ölen Blackguard'ların çoğunun yakılıp şehrin altındaki tünellere gömüldüğünü biliyorum. Zor bir ihtimal, ama belki Enoch'tan bir iz bulup ailesine huzur verebiliriz."
+    },
+    {
+      "id": "HuckContractTwoEnd",
+      "topic": "Huck Contract Two End",
+      "en": "Enoch was the sort of man who'd starve to make sure you had something to eat. The sort of man whose oath to protect and preserve informed everything he did. He deserved far better than he got, and we can do nothing for him now. But with his service records and his tags, we can at least let his mum and dad know what happened. \r\n\r\nDon't worry, exile. I'll handle this messy part. You've done more than enough. Thank you.",
+      "tr": "Enoch, sana yiyecek olsun diye kendi aç kalacak türden bir adamdı. Koruma ve gözetme yemini yaptığı her şeyi belirleyen türden. Aldığından çok daha fazlasını hak ediyordu ve artık onun için yapabileceğimiz bir şey yok. Ama görev kayıtları ve künyesiyle, en azından annesiyle babasına ne olduğunu söyleyebiliriz.\r\n\r\nMerak etme, sürgün. Bu pis kısmı ben hallederim. Zaten fazlasıyla yaptın. Teşekkür ederim."
+    },
+    {
+      "id": "IntroductionHuckAboutNiles",
+      "topic": "Introduction Huck About Niles",
+      "en": "Thought we might be able to use another hand on this one. Meet Niles.",
+      "tr": "Bu işte bir el daha işe yarar diye düşündük. Niles ile tanış."
+    },
+    {
+      "id": "IntroductionHuckAboutNilesTwo",
+      "topic": "Introduction Huck About Niles Two",
+      "en": "He used to be an interrogator for the Templar. Can read minds a little bit.",
+      "tr": "Eskiden Tapınakçılar için sorgucuydu. Biraz da zihin okuyabiliyor."
+    },
+    {
+      "id": "IntroductionHuckAboutNilesThree",
+      "topic": "Introduction Huck About Niles Three",
+      "en": "Just remember that he's very useful. I find that helps.",
+      "tr": "Çok işe yaradığını unutma yeter. Bana yardımı dokunuyor."
+    },
+    {
+      "id": "HuckSelectedOne",
+      "topic": "Huck Selected One",
+      "en": "Sir!",
+      "tr": "Efendim!"
+    },
+    {
+      "id": "HuckSelectedTwo",
+      "topic": "Huck Selected Two",
+      "en": "Ready for duty!",
+      "tr": "Göreve hazırım!"
+    },
+    {
+      "id": "HuckSelectedThree",
+      "topic": "Huck Selected Three",
+      "en": "Just give me my orders!",
+      "tr": "Bana sadece emrimi ver!"
+    },
+    {
+      "id": "HuckSelectedFour",
+      "topic": "Huck Selected Four",
+      "en": "Happy to be of use!",
+      "tr": "Faydalı olmaktan memnunum!"
+    },
+    {
+      "id": "HuckSelectedFive",
+      "topic": "Huck Selected Five",
+      "en": "Honoured to be chosen!",
+      "tr": "Seçilmekten onur duydum!"
+    },
+    {
+      "id": "HuckSelectedSix",
+      "topic": "Huck Selected Six",
+      "en": "I'll ready my kit.",
+      "tr": "Teçhizatımı hazırlayacağım."
+    },
+    {
+      "id": "HuckEntryBanterOne",
+      "topic": "Huck Entry Banter One",
+      "en": "Peaceful out here. Savour it.",
+      "tr": "Burası huzurlu. Tadını çıkar."
+    },
+    {
+      "id": "HuckEntryBanterTwo",
+      "topic": "Huck Entry Banter Two",
+      "en": "The calm before the battle, eh?",
+      "tr": "Savaş öncesi sessizlik, ha?"
+    },
+    {
+      "id": "HuckEntryBanterThree",
+      "topic": "Huck Entry Banter Three",
+      "en": "Used to always hate the silence before a battle. Still do, actually.",
+      "tr": "Savaştan önceki sessizlikten hep nefret ederdim. Hâlâ ederim aslında."
+    },
+    {
+      "id": "HuckEntryBanterFour",
+      "topic": "Huck Entry Banter Four",
+      "en": "Make sure you're good and ready before we head in.",
+      "tr": "İçeri girmeden iyice hazır olduğundan emin ol."
+    },
+    {
+      "id": "HuckEntryBanterFive",
+      "topic": "Huck Entry Banter Five",
+      "en": "Strike hard, strike true, get out. Got it?",
+      "tr": "Sert vur, doğru vur, çık. Anlaşıldı mı?"
+    },
+    {
+      "id": "HuckExitBanterOne",
+      "topic": "Huck Exit Banter One",
+      "en": "That mission was a damned success!",
+      "tr": "Görev lanet olası başarıydı!"
+    },
+    {
+      "id": "HuckExitBanterTwo",
+      "topic": "Huck Exit Banter Two",
+      "en": "Look at me now, Captain Arturo!",
+      "tr": "Şimdi bana bak, Yüzbaşı Arturo!"
+    },
+    {
+      "id": "HuckExitBanterThree",
+      "topic": "Huck Exit Banter Three",
+      "en": "Victory! Didn't have many of those in my unit!",
+      "tr": "Zafer! Birliğimde pek yaşamamıştık!"
+    },
+    {
+      "id": "HuckExitBanterFour",
+      "topic": "Huck Exit Banter Four",
+      "en": "I knew we could do it! Mostly!",
+      "tr": "Yapabileceğimizi biliyordum! Çoğunlukla!"
+    },
+    {
+      "id": "HuckExitBanterFive",
+      "topic": "Huck Exit Banter Five",
+      "en": "Savour it, exile! Nothing's as sweet as success.",
+      "tr": "Tadını çıkar, sürgün! Başarı kadar tatlı bir şey yok."
+    },
+    {
+      "id": "EntryBanterHuckToNiles",
+      "topic": "Entry Banter Huck To Niles",
+      "en": "Don't let fear control you.",
+      "tr": "Korkunun seni yönetmesine izin verme."
+    },
+    {
+      "id": "EntryBanterNilesHuckReply",
+      "topic": "Entry Banter Niles Huck Reply",
+      "en": "...Yeah. C-Comforting words. Good. Right. Turn back? No. Right.",
+      "tr": "...Evet. T-Teselli verici sözler. İyi. Tamam. Geri mi dönelim? Hayır. Tamam."
+    },
+    {
+      "id": "ExitBanterHuckToNiles",
+      "topic": "Exit Banter Huck To Niles",
+      "en": "What a blessed day, eh?",
+      "tr": "Ne mübarek bir gün, ha?"
+    },
+    {
+      "id": "ExitBanterNilesHuckReply",
+      "topic": "Exit Banter Niles Huck Reply",
+      "en": "Let's hope we live long enough to find out, eh?",
+      "tr": "Umarım öğrenecek kadar yaşarız, ha?"
+    },
+    {
+      "id": "SelectionBanterHuckToKuraiFour",
+      "topic": "Selection Banter Huck To Kurai Four",
+      "en": "Lady Kurai.",
+      "tr": "Leydi Kurai."
+    },
+    {
+      "id": "SelectionBanterHuckToKuraiFive",
+      "topic": "Selection Banter Huck To Kurai Five",
+      "en": "I see! Well, I'm happy to help in any way I can.",
+      "tr": "Anlıyorum! Peki, elimden gelen her şekilde yardımcı olurum."
+    },
+    {
+      "id": "SelectionBanterHuckToKuraiSix",
+      "topic": "Selection Banter Huck To Kurai Six",
+      "en": "Oh?",
+      "tr": "Ah?"
+    },
+    {
+      "id": "SelectionBanterHuckToKuraiSeven",
+      "topic": "Selection Banter Huck To Kurai Seven",
+      "en": "Still a bit... uneven. Still getting angry over little things.",
+      "tr": "Hâlâ biraz... dengesizim. Küçük şeylere hâlâ sinirleniyorum."
+    },
+    {
+      "id": "SelectionBanterHuckToKuraiEight",
+      "topic": "Selection Banter Huck To Kurai Eight",
+      "en": "Understood. And... Sorry.",
+      "tr": "Anlaşıldı. Ve... Pardon."
+    },
+    {
+      "id": "SelectionBanterHuckToNiles",
+      "topic": "Selection Banter Huck To Niles",
+      "en": "Sounds like we've got some work to do.",
+      "tr": "Yapacak işimiz var galiba."
+    },
+    {
+      "id": "SelectionBanterHuckToNilesTwo",
+      "topic": "Selection Banter Huck To Niles Two",
+      "en": "Mate, we've talked about this.",
+      "tr": "Dostum, bunu konuştuk."
+    },
+    {
+      "id": "SelectionBanterHuckToNilesThree",
+      "topic": "Selection Banter Huck To Niles Three",
+      "en": "Isn't it, though?",
+      "tr": "Öyle değil mi ama?"
+    },
+    {
+      "id": "SelectionBanterKuraiHuckReply",
+      "topic": "Selection Banter Kurai Huck Reply",
+      "en": "No worries, my lady.",
+      "tr": "Önemli değil, leydim."
+    },
+    {
+      "id": "SelectionBanterKuraiHuckReplyTwo",
+      "topic": "Selection Banter Kurai Huck Reply Two",
+      "en": "Yeah. Not looking to get back into the unit or anything, don't worry. Just miss a few people.",
+      "tr": "Evet. Birliğe dönmek gibi bir niyetim yok, merak etmeyin. Sadece birkaç kişiyi özlüyorum."
+    },
+    {
+      "id": "SelectionBanterKuraiHuckReplyThree",
+      "topic": "Selection Banter Kurai Huck Reply Three",
+      "en": "Oh, no, he doesn't have to do that.",
+      "tr": "Ah, yok, bunu yapmasına gerek yok."
+    },
+    {
+      "id": "SelectionBanterKuraiHuckReplyFour",
+      "topic": "Selection Banter Kurai Huck Reply Four",
+      "en": "Thank you, lady Kurai.",
+      "tr": "Teşekkür ederim, leydi Kurai."
+    },
+    {
+      "id": "SelectionBanterNilesHuckReply",
+      "topic": "Selection Banter Niles Huck Reply",
+      "en": "That one of your mind skills, Niles? You can peer into the future?",
+      "tr": "Bu senin zihin becerilerinden biri mi, Niles? Geleceği görebiliyor musun?"
+    },
+    {
+      "id": "SelectionBanterNilesHuckReplyTwo",
+      "topic": "Selection Banter Niles Huck Reply Two",
+      "en": "My fault for asking.",
+      "tr": "Sormak benim hatam."
+    }
+  ]
+}

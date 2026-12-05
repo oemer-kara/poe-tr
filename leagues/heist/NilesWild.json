@@ -1,0 +1,624 @@
+{
+  "npc": "NilesWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "NilesThaumaturgyShortOne",
+      "topic": "Niles Thaumaturgy Short One",
+      "en": "I shall make it so.",
+      "tr": "Öyle yapacağım."
+    },
+    {
+      "id": "NilesThaumaturgyShortTwo",
+      "topic": "Niles Thaumaturgy Short Two",
+      "en": "Of course.",
+      "tr": "Tabii ki."
+    },
+    {
+      "id": "NilesThaumaturgyShortThree",
+      "topic": "Niles Thaumaturgy Short Three",
+      "en": "Focusing...",
+      "tr": "Odaklanıyorum..."
+    },
+    {
+      "id": "NilesThaumaturgyLongOne",
+      "topic": "Niles Thaumaturgy Long One",
+      "en": "My mind shall dwarf theirs.",
+      "tr": "Zihnim onlarınkini cüceleştirecek."
+    },
+    {
+      "id": "NilesThaumaturgyLongTwo",
+      "topic": "Niles Thaumaturgy Long Two",
+      "en": "I am a mental giant.",
+      "tr": "Ben zihinsel bir devim."
+    },
+    {
+      "id": "NilesThaumaturgyLongThree",
+      "topic": "Niles Thaumaturgy Long Three",
+      "en": "Allow me to focus...",
+      "tr": "Odaklanmama izin ver..."
+    },
+    {
+      "id": "NilesThaumaturgyShortAlarmOne",
+      "topic": "Niles Thaumaturgy Short Alarm One",
+      "en": "Right away!",
+      "tr": "Hemen!"
+    },
+    {
+      "id": "NilesThaumaturgyShortAlarmTwo",
+      "topic": "Niles Thaumaturgy Short Alarm Two",
+      "en": "I'll try to be quick!",
+      "tr": "Çabuk olmaya çalışacağım!"
+    },
+    {
+      "id": "NilesThaumaturgyShortAlarmThree",
+      "topic": "Niles Thaumaturgy Short Alarm Three",
+      "en": "Of course!",
+      "tr": "Elbette!"
+    },
+    {
+      "id": "NilesThaumaturgyLongAlarmOne",
+      "topic": "Niles Thaumaturgy Long Alarm One",
+      "en": "Mind control is a delicate art!",
+      "tr": "Zihin kontrolü hassas bir sanattır!"
+    },
+    {
+      "id": "NilesThaumaturgyLongAlarmTwo",
+      "topic": "Niles Thaumaturgy Long Alarm Two",
+      "en": "I'll be as quick as I can!",
+      "tr": "Elimden geldiğince çabuk olacağım!"
+    },
+    {
+      "id": "NilesThaumaturgyLongAlarmThree",
+      "topic": "Niles Thaumaturgy Long Alarm Three",
+      "en": "Uggggh, if I must.",
+      "tr": "Uffff, mecbursam."
+    },
+    {
+      "id": "NilesDeceptionShortOne",
+      "topic": "Niles Deception Short One",
+      "en": "Easily fooled.",
+      "tr": "Kolayca kandırılır."
+    },
+    {
+      "id": "NilesDeceptionShortTwo",
+      "topic": "Niles Deception Short Two",
+      "en": "Practiced lies, deceived eyes.",
+      "tr": "Alıştırılmış yalanlar, aldanmış gözler."
+    },
+    {
+      "id": "NilesDeceptionShortThree",
+      "topic": "Niles Deception Short Three",
+      "en": "Watch and learn.",
+      "tr": "İzle ve öğren."
+    },
+    {
+      "id": "NilesDeceptionLongOne",
+      "topic": "Niles Deception Long One",
+      "en": "They'll never even suspect.",
+      "tr": "Asla şüphelenmeyecekler bile."
+    },
+    {
+      "id": "NilesDeceptionLongTwo",
+      "topic": "Niles Deception Long Two",
+      "en": "This should be easy. Should be.",
+      "tr": "Bu kolay olmalı. Olmalı."
+    },
+    {
+      "id": "NilesDeceptionLongThree",
+      "topic": "Niles Deception Long Three",
+      "en": "Just another form of mind control.",
+      "tr": "Sadece başka bir zihin kontrolü biçimi."
+    },
+    {
+      "id": "NilesDeceptionShortAlarmOne",
+      "topic": "Niles Deception Short Alarm One",
+      "en": "I'll try!",
+      "tr": "Deneyeceğim!"
+    },
+    {
+      "id": "NilesDeceptionShortAlarmTwo",
+      "topic": "Niles Deception Short Alarm Two",
+      "en": "Fine!",
+      "tr": "Peki!"
+    },
+    {
+      "id": "NilesDeceptionShortAlarmThree",
+      "topic": "Niles Deception Short Alarm Three",
+      "en": "Alright!",
+      "tr": "Tamam!"
+    },
+    {
+      "id": "NilesDeceptionLongAlarmOne",
+      "topic": "Niles Deception Long Alarm One",
+      "en": "This is a mess!",
+      "tr": "Bu bir karmaşa!"
+    },
+    {
+      "id": "NilesDeceptionLongAlarmTwo",
+      "topic": "Niles Deception Long Alarm Two",
+      "en": "This might still work!",
+      "tr": "Bu yine de işe yarayabilir!"
+    },
+    {
+      "id": "NilesDeceptionLongAlarmThree",
+      "topic": "Niles Deception Long Alarm Three",
+      "en": "Not a problem!",
+      "tr": "Sorun değil!"
+    },
+    {
+      "id": "NilesBusyOne",
+      "topic": "Niles Busy One",
+      "en": "I've already got a task!",
+      "tr": "Zaten bir görevim var!"
+    },
+    {
+      "id": "NilesBusyTwo",
+      "topic": "Niles Busy Two",
+      "en": "I can't really hear you.",
+      "tr": "Seni pek duyamıyorum."
+    },
+    {
+      "id": "NilesBusyThree",
+      "topic": "Niles Busy Three",
+      "en": "I'm busy...",
+      "tr": "Meşgulüm..."
+    },
+    {
+      "id": "NilesBusyFour",
+      "topic": "Niles Busy Four",
+      "en": "Not yet!",
+      "tr": "Henüz değil!"
+    },
+    {
+      "id": "NilesBusyFive",
+      "topic": "Niles Busy Five",
+      "en": "You have no idea what you're doing, do you?",
+      "tr": "Ne yaptığın hakkında hiçbir fikrin yok, değil mi?"
+    },
+    {
+      "id": "NilesBusyAlarmOne",
+      "topic": "Niles Busy Alarm One",
+      "en": "Buzz off, pest!",
+      "tr": "Defol, haşere!"
+    },
+    {
+      "id": "NilesBusyAlarmTwo",
+      "topic": "Niles Busy Alarm Two",
+      "en": "Not now!",
+      "tr": "Şimdi değil!"
+    },
+    {
+      "id": "NilesBusyAlarmThree",
+      "topic": "Niles Busy Alarm Three",
+      "en": "I'm focusing!",
+      "tr": "Odaklanıyorum!"
+    },
+    {
+      "id": "NilesBusyAlarmFour",
+      "topic": "Niles Busy Alarm Four",
+      "en": "Quit pestering me!",
+      "tr": "Başımın etini yemeyi bırak!"
+    },
+    {
+      "id": "NilesBusyAlarmFive",
+      "topic": "Niles Busy Alarm Five",
+      "en": "Grrrr!",
+      "tr": "Grrrr!"
+    },
+    {
+      "id": "NilesInterruptedOne",
+      "topic": "Niles Interrupted One",
+      "en": "Heretics!",
+      "tr": "Sapkınlar!"
+    },
+    {
+      "id": "NilesInterruptedTwo",
+      "topic": "Niles Interrupted Two",
+      "en": "Infidels!",
+      "tr": "Kâfirler!"
+    },
+    {
+      "id": "NilesInterruptedThree",
+      "topic": "Niles Interrupted Three",
+      "en": "That hurt!",
+      "tr": "Acıdı!"
+    },
+    {
+      "id": "NilesInterruptedFour",
+      "topic": "Niles Interrupted Four",
+      "en": "Hey, stop it!",
+      "tr": "Hey, dur!"
+    },
+    {
+      "id": "NilesInterruptedAlarmOne",
+      "topic": "Niles Interrupted Alarm One",
+      "en": "Yeowch!",
+      "tr": "Ayyy!"
+    },
+    {
+      "id": "NilesInterruptedAlarmTwo",
+      "topic": "Niles Interrupted Alarm Two",
+      "en": "Exile, save me!",
+      "tr": "Sürgün, kurtar beni!"
+    },
+    {
+      "id": "NilesInterruptedAlarmThree",
+      "topic": "Niles Interrupted Alarm Three",
+      "en": "I'm bleeding!",
+      "tr": "Kanıyorum!"
+    },
+    {
+      "id": "NilesInterruptedAlarmFour",
+      "topic": "Niles Interrupted Alarm Four",
+      "en": "Stabbed AGAIN?",
+      "tr": "Yine BIÇAKLANDIM mı?"
+    },
+    {
+      "id": "NilesInterruptedAlarmFive",
+      "topic": "Niles Interrupted Alarm Five",
+      "en": "I <italic>{need} to <italic>{focus}!",
+      "tr": "<italic>{Odaklanmam} <italic>{gerek}!"
+    },
+    {
+      "id": "NilesCombatStartOne",
+      "topic": "Niles Combat Start One",
+      "en": "Commence the bloody work.",
+      "tr": "Kanlı işe başlayın."
+    },
+    {
+      "id": "NilesCombatStartTwo",
+      "topic": "Niles Combat Start Two",
+      "en": "Time for a tussle.",
+      "tr": "Kapışma zamanı."
+    },
+    {
+      "id": "NilesCombatStartThree",
+      "topic": "Niles Combat Start Three",
+      "en": "Torture quickened counts as combat.",
+      "tr": "Hızlandırılmış işkence savaş sayılır."
+    },
+    {
+      "id": "NilesCombatStartFour",
+      "topic": "Niles Combat Start Four",
+      "en": "You can handle this, yes?",
+      "tr": "Bunu halledebilirsin, değil mi?"
+    },
+    {
+      "id": "NilesCombatStartFive",
+      "topic": "Niles Combat Start Five",
+      "en": "I really don't want to get stabbed again.",
+      "tr": "Gerçekten bir daha bıçaklanmak istemiyorum."
+    },
+    {
+      "id": "NilesCombatStartAlarmOne",
+      "topic": "Niles Combat Start Alarm One",
+      "en": "You have chosen death!",
+      "tr": "Ölümü seçtiniz!"
+    },
+    {
+      "id": "NilesCombatStartAlarmTwo",
+      "topic": "Niles Combat Start Alarm Two",
+      "en": "I refuse to die here!",
+      "tr": "Burada ölmeyi reddediyorum!"
+    },
+    {
+      "id": "NilesCombatStartAlarmThree",
+      "topic": "Niles Combat Start Alarm Three",
+      "en": "To battle!",
+      "tr": "Savaşa!"
+    },
+    {
+      "id": "NilesCombatStartAlarmFour",
+      "topic": "Niles Combat Start Alarm Four",
+      "en": "Clash of arms!",
+      "tr": "Silahların çatışması!"
+    },
+    {
+      "id": "NilesCombatStartAlarmFive",
+      "topic": "Niles Combat Start Alarm Five",
+      "en": "Not today!",
+      "tr": "Bugün değil!"
+    },
+    {
+      "id": "NilesCombatEndOne",
+      "topic": "Niles Combat End One",
+      "en": "Mortal strength carries the day.",
+      "tr": "Ölümlü güç günü kurtarır."
+    },
+    {
+      "id": "NilesCombatEndTwo",
+      "topic": "Niles Combat End Two",
+      "en": "Glad you're on my side.",
+      "tr": "Yanımda olmana sevindim."
+    },
+    {
+      "id": "NilesCombatEndThree",
+      "topic": "Niles Combat End Three",
+      "en": "No afterlife for them. A shame.",
+      "tr": "Onlara ahiret yok. Yazık."
+    },
+    {
+      "id": "NilesCombatEndFour",
+      "topic": "Niles Combat End Four",
+      "en": "Thank God we survived. Wait, I didn't mean that!",
+      "tr": "Tanrıya şükür hayatta kaldık. Dur, bunu kastetmedim!"
+    },
+    {
+      "id": "NilesCombatEndFive",
+      "topic": "Niles Combat End Five",
+      "en": "I didn't get stabbed?",
+      "tr": "Bıçaklanmadım mı?"
+    },
+    {
+      "id": "NilesCombatEndSix",
+      "topic": "Niles Combat End Six",
+      "en": "Well, glad that's over.",
+      "tr": "Neyse, bittiğine sevindim."
+    },
+    {
+      "id": "NilesCombatEndSeven",
+      "topic": "Niles Combat End Seven",
+      "en": "All this gore reminds me of home.",
+      "tr": "Bütün bu kan bana evi hatırlatıyor."
+    },
+    {
+      "id": "NilesCombatEndAlarmOne",
+      "topic": "Niles Combat End Alarm One",
+      "en": "Keep going! Run!",
+      "tr": "Devam edin! Koşun!"
+    },
+    {
+      "id": "NilesCombatEndAlarmTwo",
+      "topic": "Niles Combat End Alarm Two",
+      "en": "We can't stop now!",
+      "tr": "Şimdi duramayız!"
+    },
+    {
+      "id": "NilesCombatEndAlarmThree",
+      "topic": "Niles Combat End Alarm Three",
+      "en": "What next?!",
+      "tr": "Sırada ne var?!"
+    },
+    {
+      "id": "NilesCombatEndAlarmFour",
+      "topic": "Niles Combat End Alarm Four",
+      "en": "It would seem our luck has not yet run out!",
+      "tr": "Görünüşe göre şansımız henüz tükenmedi!"
+    },
+    {
+      "id": "NilesCombatEndAlarmFive",
+      "topic": "Niles Combat End Alarm Five",
+      "en": "Absolutely brutal.",
+      "tr": "Kesinlikle gaddar."
+    },
+    {
+      "id": "NilesLootOne",
+      "topic": "Niles Loot One",
+      "en": "Lovely. Just lovely.",
+      "tr": "Güzel. Çok güzel."
+    },
+    {
+      "id": "NilesLootTwo",
+      "topic": "Niles Loot Two",
+      "en": "Don't you owe me a few markers?",
+      "tr": "Bana birkaç marker borçlu değil misin?"
+    },
+    {
+      "id": "NilesLootThree",
+      "topic": "Niles Loot Three",
+      "en": "Avarice is not entirely without merit.",
+      "tr": "Hırs tamamen değersiz değildir."
+    },
+    {
+      "id": "NilesLootFour",
+      "topic": "Niles Loot Four",
+      "en": "Not all treasure is silver and gold.",
+      "tr": "Her hazine gümüş ve altın değildir."
+    },
+    {
+      "id": "NilesLootFive",
+      "topic": "Niles Loot Five",
+      "en": "I'm unimpressed.",
+      "tr": "Etkilenmedim."
+    },
+    {
+      "id": "NilesLootAlarmOne",
+      "topic": "Niles Loot Alarm One",
+      "en": "Leave it, there are more important matters!",
+      "tr": "Bırak, daha önemli işler var!"
+    },
+    {
+      "id": "NilesLootAlarmTwo",
+      "topic": "Niles Loot Alarm Two",
+      "en": "Are you seriously doing that right now?",
+      "tr": "Şu an bunu mu yapıyorsun, ciddi misin?"
+    },
+    {
+      "id": "NilesLootAlarmThree",
+      "topic": "Niles Loot Alarm Three",
+      "en": "Your avarice knows no bounds!",
+      "tr": "Hırsının sınırı yok!"
+    },
+    {
+      "id": "NilesLootAlarmFour",
+      "topic": "Niles Loot Alarm Four",
+      "en": "Pecuniary sloth!",
+      "tr": "Parasal tembellik!"
+    },
+    {
+      "id": "NilesLootAlarmFive",
+      "topic": "Niles Loot Alarm Five",
+      "en": "Quit wasting time!",
+      "tr": "Zaman kaybetmeyi bırak!"
+    },
+    {
+      "id": "NilesAlertOne",
+      "topic": "Niles Alert One",
+      "en": "You do know we're about to get caught?",
+      "tr": "Yakalanmak üzere olduğumuzu biliyorsun, değil mi?"
+    },
+    {
+      "id": "NilesAlertTwo",
+      "topic": "Niles Alert Two",
+      "en": "I sense suspicion. They may be on to us.",
+      "tr": "Şüphe seziyorum. Bizi fark etmiş olabilirler."
+    },
+    {
+      "id": "NilesAlertThree",
+      "topic": "Niles Alert Three",
+      "en": "To err is human, but one more mistake and we'll be ruined.",
+      "tr": "Yanılmak insana mahsus, ama bir hata daha yaparsak mahvoluruz."
+    },
+    {
+      "id": "NilesAlertFour",
+      "topic": "Niles Alert Four",
+      "en": "They're about to notice us.",
+      "tr": "Bizi fark etmek üzereler."
+    },
+    {
+      "id": "NilesAlarmTriggeredOne",
+      "topic": "Niles Alarm Triggered One",
+      "en": "Time to go, I take it?",
+      "tr": "Gitme vakti, anlıyorum?"
+    },
+    {
+      "id": "NilesAlarmTriggeredTwo",
+      "topic": "Niles Alarm Triggered Two",
+      "en": "This was part of the plan, right?",
+      "tr": "Bu planın parçasıydı, değil mi?"
+    },
+    {
+      "id": "NilesAlarmTriggeredThree",
+      "topic": "Niles Alarm Triggered Three",
+      "en": "Was that supposed to happen?",
+      "tr": "Bunun olması gerekiyor muydu?"
+    },
+    {
+      "id": "NilesAlarmTriggeredEarlyOne",
+      "topic": "Niles Alarm Triggered Early One",
+      "en": "Drat.",
+      "tr": "Lanet."
+    },
+    {
+      "id": "NilesAlarmTriggeredEarlyTwo",
+      "topic": "Niles Alarm Triggered Early Two",
+      "en": "Flee!",
+      "tr": "Kaçın!"
+    },
+    {
+      "id": "NilesAlarmTriggeredEarlyThree",
+      "topic": "Niles Alarm Triggered Early Three",
+      "en": "You've done it now!",
+      "tr": "Şimdi işi bozdun!"
+    },
+    {
+      "id": "NilesFinalRoomOne",
+      "topic": "Niles Final Room One",
+      "en": "The inner sanctum...",
+      "tr": "İç mabet..."
+    },
+    {
+      "id": "NilesFinalRoomTwo",
+      "topic": "Niles Final Room Two",
+      "en": "Do what you must.",
+      "tr": "Gerekeni yap."
+    },
+    {
+      "id": "NilesFinalRoomThree",
+      "topic": "Niles Final Room Three",
+      "en": "I half expected us not to make it this far.",
+      "tr": "Buraya kadar gelemeyeceğimizi yarı yarıya bekliyordum."
+    },
+    {
+      "id": "NilesFinalRoomFour",
+      "topic": "Niles Final Room Four",
+      "en": "There may be traps. You go first.",
+      "tr": "Tuzak olabilir. Sen önden git."
+    },
+    {
+      "id": "NilesFinalRoomFive",
+      "topic": "Niles Final Room Five",
+      "en": "Time to make an acquisition.",
+      "tr": "Edinme zamanı."
+    },
+    {
+      "id": "NilesFinalRoomAlarmOne",
+      "topic": "Niles Final Room Alarm One",
+      "en": "Hurry!",
+      "tr": "Acele!"
+    },
+    {
+      "id": "NilesFinalRoomAlarmTwo",
+      "topic": "Niles Final Room Alarm Two",
+      "en": "Don't waste time!",
+      "tr": "Zaman kaybetme!"
+    },
+    {
+      "id": "NilesFinalRoomAlarmThree",
+      "topic": "Niles Final Room Alarm Three",
+      "en": "Move like your life depends upon it!",
+      "tr": "Hayatın buna bağlıymış gibi hareket et!"
+    },
+    {
+      "id": "NilesFinalRoomAlarmFour",
+      "topic": "Niles Final Room Alarm Four",
+      "en": "What are you waiting for?!",
+      "tr": "Neyi bekliyorsun?!"
+    },
+    {
+      "id": "NilesFinalRoomAlarmFive",
+      "topic": "Niles Final Room Alarm Five",
+      "en": "Go get it!",
+      "tr": "Git al!"
+    },
+    {
+      "id": "NilesObjectiveOne",
+      "topic": "Niles Objective One",
+      "en": "You've got it!",
+      "tr": "Aldın!"
+    },
+    {
+      "id": "NilesObjectiveTwo",
+      "topic": "Niles Objective Two",
+      "en": "And without any divine aid!",
+      "tr": "Hem de ilahi yardım olmadan!"
+    },
+    {
+      "id": "NilesObjectiveThree",
+      "topic": "Niles Objective Three",
+      "en": "Alright, then. We have it.",
+      "tr": "Pekâlâ. Elimizde."
+    },
+    {
+      "id": "NilesObjectiveFour",
+      "topic": "Niles Objective Four",
+      "en": "Good, very good.",
+      "tr": "İyi, çok iyi."
+    },
+    {
+      "id": "NilesObjectiveAlarmOne",
+      "topic": "Niles Objective Alarm One",
+      "en": "Let's hope it's not too late!",
+      "tr": "Umarım çok geç değildir!"
+    },
+    {
+      "id": "NilesObjectiveAlarmTwo",
+      "topic": "Niles Objective Alarm Two",
+      "en": "Where's the exit?!",
+      "tr": "Çıkış nerede?!"
+    },
+    {
+      "id": "NilesObjectiveAlarmThree",
+      "topic": "Niles Objective Alarm Three",
+      "en": "Let's find Adiyah!",
+      "tr": "Adiyah'ı bulalım!"
+    },
+    {
+      "id": "NilesObjectiveAlarmFour",
+      "topic": "Niles Objective Alarm Four",
+      "en": "There must be some kind of way out of here!",
+      "tr": "Buradan çıkmanın bir yolu olmalı!"
+    }
+  ]
+}

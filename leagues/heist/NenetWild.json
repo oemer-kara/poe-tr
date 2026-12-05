@@ -1,0 +1,678 @@
+{
+  "npc": "NenetWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "NenetPerceptionShortOne",
+      "topic": "Nenet Perception Short One",
+      "en": "I see.",
+      "tr": "Anlıyorum."
+    },
+    {
+      "id": "NenetPerceptionShortTwo",
+      "topic": "Nenet Perception Short Two",
+      "en": "It's quite clear to me.",
+      "tr": "Bana gayet net."
+    },
+    {
+      "id": "NenetPerceptionShortThree",
+      "topic": "Nenet Perception Short Three",
+      "en": "Of course.",
+      "tr": "Tabii ki."
+    },
+    {
+      "id": "NenetPerceptionLongOne",
+      "topic": "Nenet Perception Long One",
+      "en": "Allow me a moment to focus...",
+      "tr": "Odaklanmam için bana bir an ver..."
+    },
+    {
+      "id": "NenetPerceptionLongTwo",
+      "topic": "Nenet Perception Long Two",
+      "en": "Seeing sometimes relies on more than one's eyes.",
+      "tr": "Görmek bazen gözden fazlasına dayanır."
+    },
+    {
+      "id": "NenetPerceptionLongThree",
+      "topic": "Nenet Perception Long Three",
+      "en": "Quiet, I'm listening...",
+      "tr": "Sessiz, dinliyorum..."
+    },
+    {
+      "id": "NenetPerceptionShortAlarmOne",
+      "topic": "Nenet Perception Short Alarm One",
+      "en": "Indeed!",
+      "tr": "Gerçekten!"
+    },
+    {
+      "id": "NenetPerceptionShortAlarmTwo",
+      "topic": "Nenet Perception Short Alarm Two",
+      "en": "Quickly, yes!",
+      "tr": "Çabuk, evet!"
+    },
+    {
+      "id": "NenetPerceptionShortAlarmThree",
+      "topic": "Nenet Perception Short Alarm Three",
+      "en": "Reporting!",
+      "tr": "Rapor veriyorum!"
+    },
+    {
+      "id": "NenetPerceptionLongAlarmOne",
+      "topic": "Nenet Perception Long Alarm One",
+      "en": "I'm trying to focus!",
+      "tr": "Odaklanmaya çalışıyorum!"
+    },
+    {
+      "id": "NenetPerceptionLongAlarmTwo",
+      "topic": "Nenet Perception Long Alarm Two",
+      "en": "Let me listen!",
+      "tr": "Dinlememe izin ver!"
+    },
+    {
+      "id": "NenetPerceptionLongAlarmThree",
+      "topic": "Nenet Perception Long Alarm Three",
+      "en": "Quickly!",
+      "tr": "Çabuk!"
+    },
+    {
+      "id": "NenetVaultShortOne",
+      "topic": "Nenet Vault Short One",
+      "en": "No lock can bar me.",
+      "tr": "Hiçbir kilit beni durduramaz."
+    },
+    {
+      "id": "NenetVaultShortTwo",
+      "topic": "Nenet Vault Short Two",
+      "en": "What's theirs is ours.",
+      "tr": "Onların olan bizimdir."
+    },
+    {
+      "id": "NenetVaultShortThree",
+      "topic": "Nenet Vault Short Three",
+      "en": "Not a problem.",
+      "tr": "Sorun değil."
+    },
+    {
+      "id": "NenetVaultLongOne",
+      "topic": "Nenet Vault Long One",
+      "en": "They might as well have left this unlocked.",
+      "tr": "Bunu açık bıraksalar da olurdu."
+    },
+    {
+      "id": "NenetVaultLongTwo",
+      "topic": "Nenet Vault Long Two",
+      "en": "Did they even try to secure this?",
+      "tr": "Bunu güvenceye almayı denediler mi hiç?"
+    },
+    {
+      "id": "NenetVaultLongThree",
+      "topic": "Nenet Vault Long Three",
+      "en": "I can break this vault. No problem.",
+      "tr": "Bu kasayı kırabilirim. Sorun değil."
+    },
+    {
+      "id": "NenetVaultShortAlarmOne",
+      "topic": "Nenet Vault Short Alarm One",
+      "en": "Working quickly!",
+      "tr": "Hızlı çalışıyorum!"
+    },
+    {
+      "id": "NenetVaultShortAlarmTwo",
+      "topic": "Nenet Vault Short Alarm Two",
+      "en": "Smash and grab!",
+      "tr": "Kır ve kap!"
+    },
+    {
+      "id": "NenetVaultShortAlarmThree",
+      "topic": "Nenet Vault Short Alarm Three",
+      "en": "On it!",
+      "tr": "Üzerindeyim!"
+    },
+    {
+      "id": "NenetVaultLongAlarmOne",
+      "topic": "Nenet Vault Long Alarm One",
+      "en": "You can do this, Nenet...",
+      "tr": "Yapabilirsin, Nenet..."
+    },
+    {
+      "id": "NenetVaultLongAlarmTwo",
+      "topic": "Nenet Vault Long Alarm Two",
+      "en": "I'll do my best!",
+      "tr": "Elimden geleni yaparım!"
+    },
+    {
+      "id": "NenetVaultLongAlarmThree",
+      "topic": "Nenet Vault Long Alarm Three",
+      "en": "I can do it!",
+      "tr": "Yapabilirim!"
+    },
+    {
+      "id": "NenetBusyOne",
+      "topic": "Nenet Busy One",
+      "en": "Sorry, I am busy.",
+      "tr": "Pardon, meşgulüm."
+    },
+    {
+      "id": "NenetBusyTwo",
+      "topic": "Nenet Busy Two",
+      "en": "I cannot just now.",
+      "tr": "Şu an yapamam."
+    },
+    {
+      "id": "NenetBusyThree",
+      "topic": "Nenet Busy Three",
+      "en": "I'll be with you in a moment.",
+      "tr": "Bir dakikaya yanındayım."
+    },
+    {
+      "id": "NenetBusyFour",
+      "topic": "Nenet Busy Four",
+      "en": "I hear you, but cannot yet.",
+      "tr": "Seni duyuyorum, ama henüz yapamam."
+    },
+    {
+      "id": "NenetBusyFive",
+      "topic": "Nenet Busy Five",
+      "en": "I am already tasked!",
+      "tr": "Zaten görevliyim!"
+    },
+    {
+      "id": "NenetBusyAlarmOne",
+      "topic": "Nenet Busy Alarm One",
+      "en": "Busy!",
+      "tr": "Meşgulüm!"
+    },
+    {
+      "id": "NenetBusyAlarmTwo",
+      "topic": "Nenet Busy Alarm Two",
+      "en": "I can't!",
+      "tr": "Yapamam!"
+    },
+    {
+      "id": "NenetBusyAlarmThree",
+      "topic": "Nenet Busy Alarm Three",
+      "en": "I'm otherwise engaged!",
+      "tr": "Başka işle meşgulüm!"
+    },
+    {
+      "id": "NenetBusyAlarmFour",
+      "topic": "Nenet Busy Alarm Four",
+      "en": "No time!",
+      "tr": "Vakit yok!"
+    },
+    {
+      "id": "NenetBusyAlarmFive",
+      "topic": "Nenet Busy Alarm Five",
+      "en": "I can't do that!",
+      "tr": "Bunu yapamam!"
+    },
+    {
+      "id": "NenetInterruptedOne",
+      "topic": "Nenet Interrupted One",
+      "en": "I am under attack!",
+      "tr": "Saldırı altındayım!"
+    },
+    {
+      "id": "NenetInterruptedTwo",
+      "topic": "Nenet Interrupted Two",
+      "en": "I require aid!",
+      "tr": "Yardıma ihtiyacım var!"
+    },
+    {
+      "id": "NenetInterruptedThree",
+      "topic": "Nenet Interrupted Three",
+      "en": "They've caught me!",
+      "tr": "Beni yakaladılar!"
+    },
+    {
+      "id": "NenetInterruptedFour",
+      "topic": "Nenet Interrupted Four",
+      "en": "They have me!",
+      "tr": "Bende onlar!"
+    },
+    {
+      "id": "NenetInterruptedAlarmOne",
+      "topic": "Nenet Interrupted Alarm One",
+      "en": "Help!",
+      "tr": "İmdat!"
+    },
+    {
+      "id": "NenetInterruptedAlarmTwo",
+      "topic": "Nenet Interrupted Alarm Two",
+      "en": "Ouch!",
+      "tr": "Ah!"
+    },
+    {
+      "id": "NenetInterruptedAlarmThree",
+      "topic": "Nenet Interrupted Alarm Three",
+      "en": "To me, quickly!",
+      "tr": "Bana, çabuk!"
+    },
+    {
+      "id": "NenetInterruptedAlarmFour",
+      "topic": "Nenet Interrupted Alarm Four",
+      "en": "Caught!",
+      "tr": "Yakalandım!"
+    },
+    {
+      "id": "NenetCombatStartOne",
+      "topic": "Nenet Combat Start One",
+      "en": "I do not fear death.",
+      "tr": "Ölümden korkmuyorum."
+    },
+    {
+      "id": "NenetCombatStartTwo",
+      "topic": "Nenet Combat Start Two",
+      "en": "So the clash comes.",
+      "tr": "Demek çatışma geliyor."
+    },
+    {
+      "id": "NenetCombatStartThree",
+      "topic": "Nenet Combat Start Three",
+      "en": "So much for stealth.",
+      "tr": "Gizlilik bitti."
+    },
+    {
+      "id": "NenetCombatStartFour",
+      "topic": "Nenet Combat Start Four",
+      "en": "Death, one way or another!",
+      "tr": "Ölüm, bu ya da şu şekilde!"
+    },
+    {
+      "id": "NenetCombatStartFive",
+      "topic": "Nenet Combat Start Five",
+      "en": "Fight together and we shall overcome!",
+      "tr": "Birlikte dövüşürsek üstesinden geliriz!"
+    },
+    {
+      "id": "NenetCombatStartAlarmOne",
+      "topic": "Nenet Combat Start Alarm One",
+      "en": "We shall stand.",
+      "tr": "Dimdik duracağız."
+    },
+    {
+      "id": "NenetCombatStartAlarmTwo",
+      "topic": "Nenet Combat Start Alarm Two",
+      "en": "A fight, then.",
+      "tr": "Demek dövüş."
+    },
+    {
+      "id": "NenetCombatStartAlarmThree",
+      "topic": "Nenet Combat Start Alarm Three",
+      "en": "Unite!",
+      "tr": "Birleşin!"
+    },
+    {
+      "id": "NenetCombatStartAlarmFour",
+      "topic": "Nenet Combat Start Alarm Four",
+      "en": "Here they come!",
+      "tr": "İşte geliyorlar!"
+    },
+    {
+      "id": "NenetCombatStartAlarmFive",
+      "topic": "Nenet Combat Start Alarm Five",
+      "en": "Clash!",
+      "tr": "Çatışma!"
+    },
+    {
+      "id": "NenetCombatEndOne",
+      "topic": "Nenet Combat End One",
+      "en": "Today is not the end, then.",
+      "tr": "Demek bugün son değil."
+    },
+    {
+      "id": "NenetCombatEndTwo",
+      "topic": "Nenet Combat End Two",
+      "en": "I knew we could do it.",
+      "tr": "Yapabileceğimizi biliyordum."
+    },
+    {
+      "id": "NenetCombatEndThree",
+      "topic": "Nenet Combat End Three",
+      "en": "Back to stealth.",
+      "tr": "Gizliliğe geri."
+    },
+    {
+      "id": "NenetCombatEndFour",
+      "topic": "Nenet Combat End Four",
+      "en": "Death... for them.",
+      "tr": "Ölüm... onlara."
+    },
+    {
+      "id": "NenetCombatEndFive",
+      "topic": "Nenet Combat End Five",
+      "en": "Together. Success.",
+      "tr": "Birlikte. Başarı."
+    },
+    {
+      "id": "NenetCombatEndAlarmOne",
+      "topic": "Nenet Combat End Alarm One",
+      "en": "Good. Move!",
+      "tr": "İyi. Hareket!"
+    },
+    {
+      "id": "NenetCombatEndAlarmTwo",
+      "topic": "Nenet Combat End Alarm Two",
+      "en": "Go!",
+      "tr": "Git!"
+    },
+    {
+      "id": "NenetCombatEndAlarmThree",
+      "topic": "Nenet Combat End Alarm Three",
+      "en": "Thank you.",
+      "tr": "Teşekkür ederim."
+    },
+    {
+      "id": "NenetCombatEndAlarmFour",
+      "topic": "Nenet Combat End Alarm Four",
+      "en": "We must continue.",
+      "tr": "Devam etmeliyiz."
+    },
+    {
+      "id": "NenetCombatEndAlarmFive",
+      "topic": "Nenet Combat End Alarm Five",
+      "en": "Good riddance.",
+      "tr": "Defolup gittiler."
+    },
+    {
+      "id": "NenetLootOne",
+      "topic": "Nenet Loot One",
+      "en": "Take what you can. Live for now.",
+      "tr": "Alabildiğini al. Şimdilik yaşa."
+    },
+    {
+      "id": "NenetLootTwo",
+      "topic": "Nenet Loot Two",
+      "en": "Treasure for the taking.",
+      "tr": "Alınmayı bekleyen hazine."
+    },
+    {
+      "id": "NenetLootThree",
+      "topic": "Nenet Loot Three",
+      "en": "I hope you will share that.",
+      "tr": "Umarım onu paylaşırsın."
+    },
+    {
+      "id": "NenetLootFour",
+      "topic": "Nenet Loot Four",
+      "en": "All that glitters.",
+      "tr": "Parlayan her şey."
+    },
+    {
+      "id": "NenetLootFive",
+      "topic": "Nenet Loot Five",
+      "en": "More is better than less.",
+      "tr": "Çok, azdan iyidir."
+    },
+    {
+      "id": "NenetLootAlarmOne",
+      "topic": "Nenet Loot Alarm One",
+      "en": "Is that wise?!",
+      "tr": "Akıllıca mı bu?!"
+    },
+    {
+      "id": "NenetLootAlarmTwo",
+      "topic": "Nenet Loot Alarm Two",
+      "en": "Should we really delay like this?",
+      "tr": "Gerçekten böyle oyalanmalı mıyız?"
+    },
+    {
+      "id": "NenetLootAlarmThree",
+      "topic": "Nenet Loot Alarm Three",
+      "en": "We must make haste!",
+      "tr": "Acele etmeliyiz!"
+    },
+    {
+      "id": "NenetLootAlarmFour",
+      "topic": "Nenet Loot Alarm Four",
+      "en": "Treasure or life?",
+      "tr": "Hazine mi hayat mı?"
+    },
+    {
+      "id": "NenetLootAlarmFive",
+      "topic": "Nenet Loot Alarm Five",
+      "en": "We need to escape!",
+      "tr": "Kaçmamız lazım!"
+    },
+    {
+      "id": "NenetAlertOne",
+      "topic": "Nenet Alert One",
+      "en": "We may be spotted soon.",
+      "tr": "Yakında fark edilebiliriz."
+    },
+    {
+      "id": "NenetAlertTwo",
+      "topic": "Nenet Alert Two",
+      "en": "We are treading too heavily.",
+      "tr": "Fazla ağır basıyoruz."
+    },
+    {
+      "id": "NenetAlertThree",
+      "topic": "Nenet Alert Three",
+      "en": "We can ill afford any more mistakes.",
+      "tr": "Daha fazla hataya tahammülümüz yok."
+    },
+    {
+      "id": "NenetAlertFour",
+      "topic": "Nenet Alert Four",
+      "en": "They will catch on to our presence.",
+      "tr": "Varlığımızı fark edecekler."
+    },
+    {
+      "id": "NenetAlarmTriggeredOne",
+      "topic": "Nenet Alarm Triggered One",
+      "en": "Swiftly, now.",
+      "tr": "Şimdi çabuk."
+    },
+    {
+      "id": "NenetAlarmTriggeredTwo",
+      "topic": "Nenet Alarm Triggered Two",
+      "en": "As expected.",
+      "tr": "Beklendiği gibi."
+    },
+    {
+      "id": "NenetAlarmTriggeredThree",
+      "topic": "Nenet Alarm Triggered Three",
+      "en": "We should escape now.",
+      "tr": "Şimdi kaçmalıyız."
+    },
+    {
+      "id": "NenetAlarmTriggeredEarlyOne",
+      "topic": "Nenet Alarm Triggered Early One",
+      "en": "We have been spotted!",
+      "tr": "Fark edildik!"
+    },
+    {
+      "id": "NenetAlarmTriggeredEarlyTwo",
+      "topic": "Nenet Alarm Triggered Early Two",
+      "en": "Too clumsy!",
+      "tr": "Fazla beceriksiz!"
+    },
+    {
+      "id": "NenetAlarmTriggeredEarlyThree",
+      "topic": "Nenet Alarm Triggered Early Three",
+      "en": "They've seen us!",
+      "tr": "Bizi gördüler!"
+    },
+    {
+      "id": "NenetFinalRoomOne",
+      "topic": "Nenet Final Room One",
+      "en": "Here we are, then.",
+      "tr": "İşte buradayız, o halde."
+    },
+    {
+      "id": "NenetFinalRoomTwo",
+      "topic": "Nenet Final Room Two",
+      "en": "Do you remember what to do?",
+      "tr": "Ne yapacağını hatırlıyor musun?"
+    },
+    {
+      "id": "NenetFinalRoomThree",
+      "topic": "Nenet Final Room Three",
+      "en": "If you need help, I am here.",
+      "tr": "Yardıma ihtiyacın olursa buradayım."
+    },
+    {
+      "id": "NenetFinalRoomFour",
+      "topic": "Nenet Final Room Four",
+      "en": "Exile, make your move.",
+      "tr": "Sürgün, hamleni yap."
+    },
+    {
+      "id": "NenetFinalRoomFive",
+      "topic": "Nenet Final Room Five",
+      "en": "We made it.",
+      "tr": "Başardık."
+    },
+    {
+      "id": "NenetFinalRoomAlarmOne",
+      "topic": "Nenet Final Room Alarm One",
+      "en": "Make your move quickly!",
+      "tr": "Hamleni çabuk yap!"
+    },
+    {
+      "id": "NenetFinalRoomAlarmTwo",
+      "topic": "Nenet Final Room Alarm Two",
+      "en": "Clumsy but speedy, now!",
+      "tr": "Beceriksiz ama hızlı, şimdi!"
+    },
+    {
+      "id": "NenetFinalRoomAlarmThree",
+      "topic": "Nenet Final Room Alarm Three",
+      "en": "Get it done!",
+      "tr": "Bitir şunu!"
+    },
+    {
+      "id": "NenetFinalRoomAlarmFour",
+      "topic": "Nenet Final Room Alarm Four",
+      "en": "Forward!",
+      "tr": "İleri!"
+    },
+    {
+      "id": "NenetFinalRoomAlarmFive",
+      "topic": "Nenet Final Room Alarm Five",
+      "en": "Move like the wind!",
+      "tr": "Rüzgâr gibi hareket et!"
+    },
+    {
+      "id": "NenetObjectiveOne",
+      "topic": "Nenet Objective One",
+      "en": "We have it!",
+      "tr": "Bizde!"
+    },
+    {
+      "id": "NenetObjectiveTwo",
+      "topic": "Nenet Objective Two",
+      "en": "Very good.",
+      "tr": "Çok iyi."
+    },
+    {
+      "id": "NenetObjectiveThree",
+      "topic": "Nenet Objective Three",
+      "en": "It is done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "NenetObjectiveFour",
+      "topic": "Nenet Objective Four",
+      "en": "Ready?",
+      "tr": "Hazır mı?"
+    },
+    {
+      "id": "NenetObjectiveAlarmOne",
+      "topic": "Nenet Objective Alarm One",
+      "en": "Good, go!",
+      "tr": "İyi, git!"
+    },
+    {
+      "id": "NenetObjectiveAlarmTwo",
+      "topic": "Nenet Objective Alarm Two",
+      "en": "Run!",
+      "tr": "Koş!"
+    },
+    {
+      "id": "NenetObjectiveAlarmThree",
+      "topic": "Nenet Objective Alarm Three",
+      "en": "Escape!",
+      "tr": "Kaç!"
+    },
+    {
+      "id": "NenetObjectiveAlarmFour",
+      "topic": "Nenet Objective Alarm Four",
+      "en": "Move!",
+      "tr": "Hareket!"
+    },
+    {
+      "id": "NenetThaumaturgyShortOne",
+      "topic": "Nenet Thaumaturgy Short One",
+      "en": "I shall make it happen.",
+      "tr": "Olmasını sağlayacağım."
+    },
+    {
+      "id": "NenetThaumaturgyShortTwo",
+      "topic": "Nenet Thaumaturgy Short Two",
+      "en": "My will is their command.",
+      "tr": "İradem onların emri."
+    },
+    {
+      "id": "NenetThaumaturgyShortThree",
+      "topic": "Nenet Thaumaturgy Short Three",
+      "en": "Open your mind...",
+      "tr": "Zihnini aç..."
+    },
+    {
+      "id": "NenetThaumaturgyLongOne",
+      "topic": "Nenet Thaumaturgy Long One",
+      "en": "I'll crack their minds like so many rhoa eggs.",
+      "tr": "Zihinlerini rhoa yumurtası gibi çatlatacağım."
+    },
+    {
+      "id": "NenetThaumaturgyLongTwo",
+      "topic": "Nenet Thaumaturgy Long Two",
+      "en": "I can almost hear their thoughts...",
+      "tr": "Neredeyse düşüncelerini duyabiliyorum..."
+    },
+    {
+      "id": "NenetThaumaturgyLongThree",
+      "topic": "Nenet Thaumaturgy Long Three",
+      "en": "Isla says the mind is just another system of gears...",
+      "tr": "Isla zihnin de bir dişli sistemi olduğunu söylüyor..."
+    },
+    {
+      "id": "NenetThaumaturgyShortLoudOne",
+      "topic": "Nenet Thaumaturgy Short Loud One",
+      "en": "Focusing!",
+      "tr": "Odaklanıyorum!"
+    },
+    {
+      "id": "NenetThaumaturgyShortLoudTwo",
+      "topic": "Nenet Thaumaturgy Short Loud Two",
+      "en": "I shall try.",
+      "tr": "Deneyeceğim."
+    },
+    {
+      "id": "NenetThaumaturgyShortLoudThree",
+      "topic": "Nenet Thaumaturgy Short Loud Three",
+      "en": "I hope this works.",
+      "tr": "Umarım işe yarar."
+    },
+    {
+      "id": "NenetThaumaturgyLongLoudOne",
+      "topic": "Nenet Thaumaturgy Long Loud One",
+      "en": "My bleakness shall become theirs!",
+      "tr": "Kasvetim onların kasvetine dönüşecek!"
+    },
+    {
+      "id": "NenetThaumaturgyLongLoudTwo",
+      "topic": "Nenet Thaumaturgy Long Loud Two",
+      "en": "Empty heads, easy puppets!",
+      "tr": "Boş kafalar, kolay kuklalar!"
+    },
+    {
+      "id": "NenetThaumaturgyLongLoudThree",
+      "topic": "Nenet Thaumaturgy Long Loud Three",
+      "en": "Peering into their thoughts!",
+      "tr": "Düşüncelerine bakıyorum!"
+    }
+  ]
+}

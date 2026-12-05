@@ -1,0 +1,750 @@
+{
+  "npc": "Tibbs",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "IntroductionTullinaTibbsToExile",
+      "topic": "Introduction Tullina Tibbs To Exile",
+      "en": "I've brought an old mate of mine along for this job. Her name's Tullina.",
+      "tr": "Bu işe eski bir dostumu getirdim. Adı Tullina."
+    },
+    {
+      "id": "IntroductionTullinaTibbsToExileTwo",
+      "topic": "Introduction Tullina Tibbs To Exile Two",
+      "en": "She might not look like much--",
+      "tr": "Pek bir şeye benzemeyebilir--"
+    },
+    {
+      "id": "IntroductionTullinaTibbsToExileThree",
+      "topic": "Introduction Tullina Tibbs To Exile Three",
+      "en": "--but she can get into places no one else can.",
+      "tr": "--ama kimsenin giremediği yerlere girebilir."
+    },
+    {
+      "id": "EntryBanterTullinaTibbsReply",
+      "topic": "Entry Banter Tullina Tibbs Reply",
+      "en": "Not sure I could be a much bigger target...",
+      "tr": "Bundan daha büyük bir hedef olabileceğimi sanmıyorum..."
+    },
+    {
+      "id": "EntryBanterTibbsToTullina",
+      "topic": "Entry Banter Tibbs To Tullina",
+      "en": "Nerves are gettin' to me again.",
+      "tr": "Sinirlerim yine bozuluyor."
+    },
+    {
+      "id": "ExitBanterTullinaTibbsReply",
+      "topic": "Exit Banter Tullina Tibbs Reply",
+      "en": "Agreed. I've seen how bad it can get.",
+      "tr": "Katılıyorum. Ne kadar kötüleşebileceğini gördüm."
+    },
+    {
+      "id": "ExitBanterTullinaTibbsReplyTwo",
+      "topic": "Exit Banter Tullina Tibbs Reply Two",
+      "en": "The burning pond.",
+      "tr": "Yanan gölet."
+    },
+    {
+      "id": "ExitBanterTibbsToTullina",
+      "topic": "Exit Banter Tibbs To Tullina",
+      "en": "A near-unbelievable success!",
+      "tr": "Neredeyse inanılmaz bir başarı!"
+    },
+    {
+      "id": "SelectionBanterTullinaTibbsReply",
+      "topic": "Selection Banter Tullina Tibbs Reply",
+      "en": "Easier than the Belltower gig.",
+      "tr": "Belltower işinden daha kolaydı."
+    },
+    {
+      "id": "SelectionBanterTullinaTibbsReplyTwo",
+      "topic": "Selection Banter Tullina Tibbs Reply Two",
+      "en": "Everything's just a bit higher up for me than most people.",
+      "tr": "Benim için her şey çoğu insandan biraz daha yukarıda."
+    },
+    {
+      "id": "SelectionBanterTullinaTibbsReplyThree",
+      "topic": "Selection Banter Tullina Tibbs Reply Three",
+      "en": "All the eyes and legs! Who needs that many?",
+      "tr": "O kadar çok göz ve bacak! Kime bu kadar lazım?"
+    },
+    {
+      "id": "SelectionBanterTullinaTibbsReplyFour",
+      "topic": "Selection Banter Tullina Tibbs Reply Four",
+      "en": "What're you supposed to do when a ghost attacks! Kill 'em? They're already bloody dead!",
+      "tr": "Bir hayalet saldırınca ne yapacaksın! Öldürecek misin? Zaten lanet olası ölü!"
+    },
+    {
+      "id": "SelectionBanterTibbsToTullina",
+      "topic": "Selection Banter Tibbs To Tullina",
+      "en": "I'm packed and ready.",
+      "tr": "Hazırım, paketlendim."
+    },
+    {
+      "id": "SelectionBanterTibbsToTullinaTwo",
+      "topic": "Selection Banter Tibbs To Tullina Two",
+      "en": "Well, maybe not always, eh?",
+      "tr": "Şey, belki her zaman değil, ha?"
+    },
+    {
+      "id": "SelectionBanterTibbsToTullinaThree",
+      "topic": "Selection Banter Tibbs To Tullina Three",
+      "en": "I still have those nightmares. I wake up feeling like I'm covered in spiders.",
+      "tr": "Hâlâ o kâbusları görüyorum. Örümceklerle kaplı gibi uyanıyorum."
+    },
+    {
+      "id": "SelectionBanterTibbsToTullinaFour",
+      "topic": "Selection Banter Tibbs To Tullina Four",
+      "en": "...Ehh... Thanks, I guess.",
+      "tr": "...Ehh... Sağ ol, sanırım."
+    },
+    {
+      "id": "ExitBanterTibbsToAdiyah",
+      "topic": "Exit Banter Tibbs To Adiyah",
+      "en": "I am absolutely bloody exhausted.",
+      "tr": "Kesinlikle lanet olası bitkinim."
+    },
+    {
+      "id": "ExitBanterTibbsToAdiyahTwo",
+      "topic": "Exit Banter Tibbs To Adiyah Two",
+      "en": "With bubbles?",
+      "tr": "Köpüklü mü?"
+    },
+    {
+      "id": "ExitBanterAdiyahTibbsReply",
+      "topic": "Exit Banter Adiyah Tibbs Reply",
+      "en": "Huge success!",
+      "tr": "Büyük başarı!"
+    },
+    {
+      "id": "TibbsIntro",
+      "topic": "Tibbs Intro",
+      "en": "Round here, people call me Tibbs. Not the quietest little sneak, and I'm not exactly nimble with these big sausage fingers, but if you find yourself on the wrong side of something heavy, you'll wish you thought to hire me.",
+      "tr": "Buralarda bana Tibbs derler. En sessiz küçük sinsi değilim ve bu koca sosis parmaklarla tam çevik de sayılmam, ama ağır bir şeyin yanlış tarafında kalırsan beni tutmayı akıl etmediğin için pişman olursun."
+    },
+    {
+      "id": "TibbsAboutBoss",
+      "topic": "Tibbs About Boss",
+      "en": "Heard the Boss got his start as a stable boy in the Grand Arena. Used to feed and care for the chariot horses. That was his first job, and it led to his first ... err, 'job'. \r\n\r\nApparently, someone asked him to slip something into the feed of the Octavius family's finest stallion, greatly favoured to win the race. Paid him a week's worth of his normal wages. Boss figured it was some sort of poison. So he watched the man place a bet, and poisoned that horse as well. Neither died, but neither won, and the Boss, betting his wages on a horse he knew to be fit as a gladiator, took home a killing. \r\n\r\n'Course, that was also his last day of gainful employment at the arena. The man stalked those stables for months trying to find him.",
+      "tr": "Duyduğuma göre Patron işe Grand Arena'da seyis çocuğu olarak başlamış. Araba atlarını besler, bakarmış. İlk işi buydu ve ilk... şey, 'işine' yol açtı.\r\n\r\nAnlaşılan biri Octavius ailesinin yarışı kazanması en muhtemel en iyi aygırının yemine bir şey katmasını istemiş. Normal ücretinin bir haftalığını ödemiş. Patron bunun bir tür zehir olduğunu sezmiş. Adamın bahis oynayışını izleyip o atı da zehirlemiş. İkisi de ölmemiş ama ikisi de kazanmamış ve Patron, ücretini bir gladyatör gibi formda olduğunu bildiği bir ata yatırıp bir servet kazanmış.\r\n\r\nTabii bu aynı zamanda arenadaki son maaşlı işiymiş. Adam aylarca o ahırları gezip onu bulmaya çalışmış."
+    },
+    {
+      "id": "TibbsContractOne",
+      "topic": "Tibbs Contract One",
+      "en": "Ah, my contract! A man of my build gets a lot of attention. By the time I was thirteen, I was taller than most adults. By my next birthday I was invited to join a little circus of sorts as the strongman. That's where I met Tullina, by the way.\r\n\r\nOne day, someone left a baby girl, named Opal, for the troupe leader. She had bright red eyes, but the most pale skin and whitest hair I'd ever seen. She became a sort of daughter of the whole troupe. We took turns looking after her. \r\n\r\nBy the time she was about seven, I'd grown quite attached to her, and she to me. The hardest part of being exiled is not knowing what has happened to her. So I want to find out. I know the troupe is disbanded, so I just want to make sure she's found a good home.",
+      "tr": "Ah, Contract'ım! Benim gibi bir yapıdaki adam çok dikkat çeker. On üç yaşıma geldiğimde çoğu yetişkinden uzundum. Bir sonraki doğum günümde küçük bir tür sirke güçlü adam olarak katılmaya davet edildim. Tullina ile orada tanıştım, bu arada.\r\n\r\nBir gün biri, Opal adında bir kız bebeği trup şefi için bırakmış. Parlak kırmızı gözleri vardı, ama gördüğüm en soluk cilde ve en beyaz saça sahipti. Tüm trupun bir tür kızı oldu. Sırayla ona baktık.\r\n\r\nYaklaşık yedi yaşına geldiğinde ona epey bağlanmıştım, o da bana. Sürgün olmanın en zor yanı ona ne olduğunu bilmemek. O yüzden öğrenmek istiyorum. Trupun dağıldığını biliyorum, o yüzden sadece iyi bir yuva bulduğundan emin olmak istiyorum."
+    },
+    {
+      "id": "TibbsContractOneEnd",
+      "topic": "Tibbs Contract One End",
+      "en": "Well, it ain't great news. Templar took an interest in her because of her unique traits, but she dropped off the map before they could get her. Good instincts. \r\n\r\nI have a hunch that she might've found some of the old troupe members. I'll see what Whakano can dig up.",
+      "tr": "Pek iyi haber değil. Tapınakçılar onunla benzersiz özellikleri yüzünden ilgilenmiş, ama onu yakalayamadan haritadan kaybolmuş. İyi içgüdü.\r\n\r\nBelki eski trup üyelerinden bazılarını bulmuştur diye bir önsezim var. Whakano'nun ne çıkarabileceğine bakacağım."
+    },
+    {
+      "id": "TibbsContractTwo",
+      "topic": "Tibbs Contract Two",
+      "en": "Got an update on Opal! She's living on the fringes with some of the old troupe, like I thought. Tough people to track down, but at least I know she's safe. \r\n\r\nI want to keep it that way. I want to make sure she doesn't need to put herself at risk to work or eat, so we're going to do what is, essentially, the opposite of a bank robbery. We're breaking in to leave enough wealth for her to live safely out of harm's way in a vault under a pseudonym.",
+      "tr": "Opal hakkında haber var! Düşündüğüm gibi kenar mahallelerde eski trup üyelerinden bazılarıyla yaşıyor. İzini sürmesi zor insanlar, ama en azından güvende olduğunu biliyorum.\r\n\r\nBöyle kalmasını istiyorum. Yemek yemek ya da çalışmak için kendini riske atmasına gerek kalmasın istiyorum, o yüzden aslında banka soygununun tam tersini yapacağız. İçeri girip, takma isimle bir kasada tehlikeden uzak güvenle yaşamasına yetecek kadar servet bırakacağız."
+    },
+    {
+      "id": "TibbsContractTwoEnd",
+      "topic": "Tibbs Contract Two End",
+      "en": "I know I'm a lot poorer than I was a few days ago, but I feel like I've done some real good. Opal's a smart kid. She'll put that money to good use. Better than I would've anyway.\r\n\r\nThanks, exile. Really.",
+      "tr": "Birkaç gün öncesinden çok daha yoksul olduğumu biliyorum, ama gerçekten iyi bir şey yapmış gibi hissediyorum. Opal akıllı bir çocuk. O parayı iyi kullanacak. Benden daha iyi kullanır zaten.\r\n\r\nTeşekkürler, sürgün. Gerçekten."
+    },
+    {
+      "id": "TibbsSelectedContractOne",
+      "topic": "Tibbs Selected Contract One",
+      "en": "Just don't ask me to help you move.",
+      "tr": "Sadece taşınmana yardım etmemi isteme."
+    },
+    {
+      "id": "TibbsSelectedContractTwo",
+      "topic": "Tibbs Selected Contract Two",
+      "en": "As long as you're paying.",
+      "tr": "Sen ödedikçe."
+    },
+    {
+      "id": "TibbsSelectedContractThree",
+      "topic": "Tibbs Selected Contract Three",
+      "en": "Right, what's the job?",
+      "tr": "Peki, iş ne?"
+    },
+    {
+      "id": "TibbsSelectedBlueprintOne",
+      "topic": "Tibbs Selected Blueprint One",
+      "en": "You need muscle?",
+      "tr": "Kasa mı lazım?"
+    },
+    {
+      "id": "TibbsSelectedBlueprintTwo",
+      "topic": "Tibbs Selected Blueprint Two",
+      "en": "Nothing's getting in our way.",
+      "tr": "Hiçbir şey yolumuza çıkmayacak."
+    },
+    {
+      "id": "TibbsSelectedBlueprintThree",
+      "topic": "Tibbs Selected Blueprint Three",
+      "en": "Hey, as long as I don't have to do any of the planning...",
+      "tr": "Hey, planlama yapmak zorunda olmadığım sürece..."
+    },
+    {
+      "id": "EntryBanterTibbsToKarst",
+      "topic": "Entry Banter Tibbs To Karst",
+      "en": "Good luck everyone.",
+      "tr": "Herkese bol şans."
+    },
+    {
+      "id": "EntryBanterTibbsToIsla",
+      "topic": "Entry Banter Tibbs To Isla",
+      "en": "Stick to the plan and this'll be quick and easy.",
+      "tr": "Plana sadık kal, bu çabuk ve kolay olacak."
+    },
+    {
+      "id": "EntryBanterTibbsToVinderi",
+      "topic": "Entry Banter Tibbs To Vinderi",
+      "en": "Right, I'm ready.",
+      "tr": "Tamam, hazırım."
+    },
+    {
+      "id": "EntryBanterTibbsToNenet",
+      "topic": "Entry Banter Tibbs To Nenet",
+      "en": "It never goes as bad as you expect. Remember that.",
+      "tr": "Hiçbir zaman beklediğin kadar kötü gitmez. Bunu unutma."
+    },
+    {
+      "id": "EntryBanterTibbsToNiles",
+      "topic": "Entry Banter Tibbs To Niles",
+      "en": "Check your gear, say a prayer, whatever you need to do before we go in.",
+      "tr": "Teçhizatını kontrol et, bir dua et, içeri girmeden önce ne gerekiyorsa."
+    },
+    {
+      "id": "EntryBanterTibbsToHuck",
+      "topic": "Entry Banter Tibbs To Huck",
+      "en": "Remember the target. Don't get too sidetracked.",
+      "tr": "Hedefi unutma. Çok yoldan çıkma."
+    },
+    {
+      "id": "EntryBanterTibbsToGianna",
+      "topic": "Entry Banter Tibbs To Gianna",
+      "en": "Safety first. If it gets too dangerous, leave.",
+      "tr": "Önce güvenlik. Çok tehlikeli olursa çık."
+    },
+    {
+      "id": "EntryBanterKarstTibbsReply",
+      "topic": "Entry Banter Karst Tibbs Reply",
+      "en": "Thanks for the... heads up! ... Nothing?",
+      "tr": "Uyardığın için... sağ ol! ... Hiçbir şey mi?"
+    },
+    {
+      "id": "EntryBanterIslaTibbsReply",
+      "topic": "Entry Banter Isla Tibbs Reply",
+      "en": "Uhh... Yes.",
+      "tr": "Şey... Evet."
+    },
+    {
+      "id": "EntryBanterIslaTibbsReplyTwo",
+      "topic": "Entry Banter Isla Tibbs Reply Two",
+      "en": "I guess it does!",
+      "tr": "Sanırım öyle!"
+    },
+    {
+      "id": "EntryBanterVinderiTibbsReply",
+      "topic": "Entry Banter Vinderi Tibbs Reply",
+      "en": "... But...?",
+      "tr": "... Ama...?"
+    },
+    {
+      "id": "EntryBanterNenetTibbsReply",
+      "topic": "Entry Banter Nenet Tibbs Reply",
+      "en": "Not the sort of thing I like hearing before a job.",
+      "tr": "Bir işten önce duymak istediğim türden bir şey değil."
+    },
+    {
+      "id": "EntryBanterNilesTibbsReply",
+      "topic": "Entry Banter Niles Tibbs Reply",
+      "en": "Maybe you shouldn't be snooping around in there.",
+      "tr": "Belki orada kurcalamamalısın."
+    },
+    {
+      "id": "EntryBanterHuckTibbsReply",
+      "topic": "Entry Banter Huck Tibbs Reply",
+      "en": "... Hungry?--",
+      "tr": "... Aç mısın?--"
+    },
+    {
+      "id": "EntryBanterHuckTibbsReplyTwo",
+      "topic": "Entry Banter Huck Tibbs Reply Two",
+      "en": "Close.",
+      "tr": "Yakındı."
+    },
+    {
+      "id": "EntryBanterGiannaTibbsReply",
+      "topic": "Entry Banter Gianna Tibbs Reply",
+      "en": "Ehh... Sorry Gianna. Maybe practice that one more.",
+      "tr": "Ehh... Üzgünüm Gianna. Belki bunu biraz daha çalış."
+    },
+    {
+      "id": "ExitBanterTibbsToKarst",
+      "topic": "Exit Banter Tibbs To Karst",
+      "en": "Can't believe we pulled that off. Even Karst did good!",
+      "tr": "Bunu başardığımıza inanamıyorum. Karst bile iyi iş çıkardı!"
+    },
+    {
+      "id": "ExitBanterTibbsToIsla",
+      "topic": "Exit Banter Tibbs To Isla",
+      "en": "Everyone safely out? Good.",
+      "tr": "Herkes sağ salim çıktı mı? İyi."
+    },
+    {
+      "id": "ExitBanterTibbsToIslaTwo",
+      "topic": "Exit Banter Tibbs To Isla Two",
+      "en": "Right... Why?",
+      "tr": "Tamam... Neden?"
+    },
+    {
+      "id": "ExitBanterTibbsToIslaThree",
+      "topic": "Exit Banter Tibbs To Isla Three",
+      "en": "The--... wait, what?",
+      "tr": "Şu--... dur, ne?"
+    },
+    {
+      "id": "ExitBanterTibbsToVinderi",
+      "topic": "Exit Banter Tibbs To Vinderi",
+      "en": "I think we've all earned an evening off.",
+      "tr": "Sanırım hepimiz bir akşam izni hak ettik."
+    },
+    {
+      "id": "ExitBanterTibbsToNenet",
+      "topic": "Exit Banter Tibbs To Nenet",
+      "en": "I had a terrible feeling about this earlier. So glad I was wrong.",
+      "tr": "Daha önce bu konuda kötü bir his vardı. Yanıldığıma çok sevindim."
+    },
+    {
+      "id": "ExitBanterTibbsToNiles",
+      "topic": "Exit Banter Tibbs To Niles",
+      "en": "That could've gone a lot worse!",
+      "tr": "Çok daha kötü gidebilirdi!"
+    },
+    {
+      "id": "ExitBanterTibbsToNilesTwo",
+      "topic": "Exit Banter Tibbs To Niles Two",
+      "en": "...what did I even say to warrant that? Honestly.",
+      "tr": "...Bunu hak edecek ne dedim ki? Dürüst olayım."
+    },
+    {
+      "id": "ExitBanterTibbsToHuck",
+      "topic": "Exit Banter Tibbs To Huck",
+      "en": "Nearly more loot than I can carry!",
+      "tr": "Neredeyse taşıyabileceğimden fazla ganimet!"
+    },
+    {
+      "id": "ExitBanterTibbsToHuckTwo",
+      "topic": "Exit Banter Tibbs To Huck Two",
+      "en": "Nah mate, you're strong.",
+      "tr": "Yok ahbap, sen güçlüsün."
+    },
+    {
+      "id": "ExitBanterTibbsToHuckThree",
+      "topic": "Exit Banter Tibbs To Huck Three",
+      "en": "No, Huck. You're strong.",
+      "tr": "Hayır, Huck. Sen güçlüsün."
+    },
+    {
+      "id": "ExitBanterTibbsToGianna",
+      "topic": "Exit Banter Tibbs To Gianna",
+      "en": "Good job everyone, let's head back.",
+      "tr": "İyi iş çıkardınız millet, geri dönelim."
+    },
+    {
+      "id": "ExitBanterKarstTibbsReply",
+      "topic": "Exit Banter Karst Tibbs Reply",
+      "en": "Fine, but you're only getting pondwater, Karst.",
+      "tr": "Peki, ama sana sadece gölet suyu vereceğim, Karst."
+    },
+    {
+      "id": "ExitBanterIslaTibbsReply",
+      "topic": "Exit Banter Isla Tibbs Reply",
+      "en": "...and loot?",
+      "tr": "...ya ganimet?"
+    },
+    {
+      "id": "ExitBanterVinderiTibbsReply",
+      "topic": "Exit Banter Vinderi Tibbs Reply",
+      "en": "No way, mate.",
+      "tr": "Olmaz, ahbap."
+    },
+    {
+      "id": "ExitBanterVinderiTibbsReplyTwo",
+      "topic": "Exit Banter Vinderi Tibbs Reply Two",
+      "en": "Absolutely not.",
+      "tr": "Kesinlikle hayır."
+    },
+    {
+      "id": "ExitBanterNenetTibbsReply",
+      "topic": "Exit Banter Nenet Tibbs Reply",
+      "en": "Wait... You thought we were going to die?",
+      "tr": "Dur... Öleceğimizi mi sandın?"
+    },
+    {
+      "id": "ExitBanterNenetTibbsReplyTwo",
+      "topic": "Exit Banter Nenet Tibbs Reply Two",
+      "en": "And you didn't want to tell us?",
+      "tr": "Ve bize söylemek istemedin mi?"
+    },
+    {
+      "id": "ExitBanterNilesTibbsReply",
+      "topic": "Exit Banter Niles Tibbs Reply",
+      "en": "What do you mean?",
+      "tr": "Ne demek istiyorsun?"
+    },
+    {
+      "id": "ExitBanterHuckTibbsReply",
+      "topic": "Exit Banter Huck Tibbs Reply",
+      "en": "You've set the bar pretty low, mate.",
+      "tr": "Çıtayı epey düşük koymuşsun, ahbap."
+    },
+    {
+      "id": "ExitBanterGiannaTibbsReply",
+      "topic": "Exit Banter Gianna Tibbs Reply",
+      "en": "Hoora--...aw.",
+      "tr": "Yaşa--...ah."
+    },
+    {
+      "id": "SelectionBanterTibbsToKurai",
+      "topic": "Selection Banter Tibbs To Kurai",
+      "en": "Heard you could use a bit of muscle!",
+      "tr": "Biraz kas gücüne ihtiyacınız olduğunu duydum!"
+    },
+    {
+      "id": "SelectionBanterTibbsToKuraiTwo",
+      "topic": "Selection Banter Tibbs To Kurai Two",
+      "en": "Every time, I think I might get used to the stress, but...",
+      "tr": "Her seferinde strese alışabileceğimi düşünüyorum, ama..."
+    },
+    {
+      "id": "SelectionBanterTibbsToKuraiThree",
+      "topic": "Selection Banter Tibbs To Kurai Three",
+      "en": "Of course, lady Kurai.",
+      "tr": "Elbette, leydi Kurai."
+    },
+    {
+      "id": "SelectionBanterTibbsToKuraiFour",
+      "topic": "Selection Banter Tibbs To Kurai Four",
+      "en": "Understood.",
+      "tr": "Anlaşıldı."
+    },
+    {
+      "id": "SelectionBanterTibbsToKarst",
+      "topic": "Selection Banter Tibbs To Karst",
+      "en": "G'day",
+      "tr": "Günaydın"
+    },
+    {
+      "id": "SelectionBanterTibbsToKarstTwo",
+      "topic": "Selection Banter Tibbs To Karst Two",
+      "en": "Do we have to do this every time?",
+      "tr": "Bunu her seferinde yapmak zorunda mıyız?"
+    },
+    {
+      "id": "SelectionBanterTibbsToKarstThree",
+      "topic": "Selection Banter Tibbs To Karst Three",
+      "en": "Fine, get it over with.",
+      "tr": "Peki, bitir şunu."
+    },
+    {
+      "id": "SelectionBanterTibbsToKarstFour",
+      "topic": "Selection Banter Tibbs To Karst Four",
+      "en": "Uh huh?",
+      "tr": "Hı hı?"
+    },
+    {
+      "id": "SelectionBanterTibbsToKarstFive",
+      "topic": "Selection Banter Tibbs To Karst Five",
+      "en": "Good try, champ. Now we grownups can focus on the job.",
+      "tr": "İyi denemeydi, şampiyon. Şimdi biz büyükler işe odaklanabiliriz."
+    },
+    {
+      "id": "SelectionBanterTibbsToIsla",
+      "topic": "Selection Banter Tibbs To Isla",
+      "en": "What's the job?",
+      "tr": "İş ne?"
+    },
+    {
+      "id": "SelectionBanterTibbsToIslaTwo",
+      "topic": "Selection Banter Tibbs To Isla Two",
+      "en": "My favourite kind. You bringing any new gadgets with us?",
+      "tr": "En sevdiğim türden. Yanında yeni aletler getiriyor musun?"
+    },
+    {
+      "id": "SelectionBanterTibbsToIslaThree",
+      "topic": "Selection Banter Tibbs To Isla Three",
+      "en": "Maybe for the best, eh?",
+      "tr": "Belki de en iyisi, ha?"
+    },
+    {
+      "id": "SelectionBanterTibbsToIslaFour",
+      "topic": "Selection Banter Tibbs To Isla Four",
+      "en": "... Can't. Got plans. Very busy.",
+      "tr": "... Yapamam. Planlarım var. Çok meşgulüm."
+    },
+    {
+      "id": "SelectionBanterTibbsToVinderi",
+      "topic": "Selection Banter Tibbs To Vinderi",
+      "en": "Hello everyone.",
+      "tr": "Herkese merhaba."
+    },
+    {
+      "id": "SelectionBanterTibbsToVinderiTwo",
+      "topic": "Selection Banter Tibbs To Vinderi Two",
+      "en": "Tibbs.",
+      "tr": "Tibbs."
+    },
+    {
+      "id": "SelectionBanterTibbsToVinderiThree",
+      "topic": "Selection Banter Tibbs To Vinderi Three",
+      "en": "Oh yeah?",
+      "tr": "Öyle mi?"
+    },
+    {
+      "id": "SelectionBanterTibbsToVinderiFour",
+      "topic": "Selection Banter Tibbs To Vinderi Four",
+      "en": "Sounds promising.",
+      "tr": "Umut verici geliyor."
+    },
+    {
+      "id": "SelectionBanterTibbsToVinderiFive",
+      "topic": "Selection Banter Tibbs To Vinderi Five",
+      "en": "Good. I won't. Thank you for the warning.",
+      "tr": "İyi. Yapmam. Uyarı için teşekkürler."
+    },
+    {
+      "id": "SelectionBanterTibbsToNenet",
+      "topic": "Selection Banter Tibbs To Nenet",
+      "en": "Am I late?",
+      "tr": "Geç mi kaldım?"
+    },
+    {
+      "id": "SelectionBanterTibbsToNenetTwo",
+      "topic": "Selection Banter Tibbs To Nenet Two",
+      "en": "I always worry I'm late, even when I'm early.",
+      "tr": "Erken olsam bile hep geç kaldığımdan endişelenirim."
+    },
+    {
+      "id": "SelectionBanterTibbsToNenetThree",
+      "topic": "Selection Banter Tibbs To Nenet Three",
+      "en": "That... is a really tough question to answer.",
+      "tr": "Bu... cevaplaması gerçekten zor bir soru."
+    },
+    {
+      "id": "SelectionBanterTibbsToNenetFour",
+      "topic": "Selection Banter Tibbs To Nenet Four",
+      "en": "Wow, Nenet, you're really quite profound. Anyone ever told you that?",
+      "tr": "Vay, Nenet, gerçekten çok derinsin. Hiç sana bunu söyleyen oldu mu?"
+    },
+    {
+      "id": "SelectionBanterTibbsToNiles",
+      "topic": "Selection Banter Tibbs To Niles",
+      "en": "I'm up to speed.",
+      "tr": "Durumdan haberdarım."
+    },
+    {
+      "id": "SelectionBanterTibbsToNilesTwo",
+      "topic": "Selection Banter Tibbs To Niles Two",
+      "en": "Niles, do you think I'm stupid because I'm strong?",
+      "tr": "Niles, güçlü olduğum için aptal olduğumu mu düşünüyorsun?"
+    },
+    {
+      "id": "SelectionBanterTibbsToNilesThree",
+      "topic": "Selection Banter Tibbs To Niles Three",
+      "en": "You think that a strong man cannot be a smart man, eh? The two are somehow mutually exclusive?",
+      "tr": "Güçlü bir adamın akıllı olamayacağını mı sanıyorsun, ha? İkisi birbirini dışlıyor gibi mi?"
+    },
+    {
+      "id": "SelectionBanterTibbsToNilesFour",
+      "topic": "Selection Banter Tibbs To Niles Four",
+      "en": "You're a mindreader, right? How about you jump on in here and have a look around.",
+      "tr": "Sen zihin okuyucusun, değil mi? Atla da şöyle bir etrafa bak."
+    },
+    {
+      "id": "SelectionBanterTibbsToHuck",
+      "topic": "Selection Banter Tibbs To Huck",
+      "en": "Hey mates.",
+      "tr": "Hey ahbaplar."
+    },
+    {
+      "id": "SelectionBanterTibbsToHuckTwo",
+      "topic": "Selection Banter Tibbs To Huck Two",
+      "en": "Seems that way.",
+      "tr": "Öyle görünüyor."
+    },
+    {
+      "id": "SelectionBanterTibbsToHuckThree",
+      "topic": "Selection Banter Tibbs To Huck Three",
+      "en": "Ha! You're still a plenty big target.",
+      "tr": "Ha! Hâlâ yeterince büyük bir hedefsin."
+    },
+    {
+      "id": "SelectionBanterTibbsToKuraiFive",
+      "topic": "Selection Banter Tibbs To Kurai Five",
+      "en": "Sorry.",
+      "tr": "Pardon."
+    },
+    {
+      "id": "SelectionBanterTibbsToGianna",
+      "topic": "Selection Banter Tibbs To Gianna",
+      "en": "Glad to be here.",
+      "tr": "Burada olmaktan memnunum."
+    },
+    {
+      "id": "SelectionBanterTibbsToGiannaTwo",
+      "topic": "Selection Banter Tibbs To Gianna Two",
+      "en": "Thanks Gi. How was your date with--",
+      "tr": "Sağ ol Gi. Randevun nasıl geçti--"
+    },
+    {
+      "id": "SelectionBanterTibbsToGiannaThree",
+      "topic": "Selection Banter Tibbs To Gianna Three",
+      "en": "Oh, no! What happened?",
+      "tr": "Ah, hayır! Ne oldu?"
+    },
+    {
+      "id": "SelectionBanterTibbsToGiannaFour",
+      "topic": "Selection Banter Tibbs To Gianna Four",
+      "en": "Ah. Well, always more men in the sea.",
+      "tr": "Ah. Neyse, denizde hep daha fazla erkek var."
+    },
+    {
+      "id": "SelectionBanterKuraiTibbsReply",
+      "topic": "Selection Banter Kurai Tibbs Reply",
+      "en": "Thanks, Ku. How's the Boss doing?",
+      "tr": "Sağ ol, Ku. Patron nasıl?"
+    },
+    {
+      "id": "SelectionBanterKuraiTibbsReplyTwo",
+      "topic": "Selection Banter Kurai Tibbs Reply Two",
+      "en": "He's a good man.",
+      "tr": "İyi bir adam."
+    },
+    {
+      "id": "SelectionBanterKarstTibbsReply",
+      "topic": "Selection Banter Karst Tibbs Reply",
+      "en": "G'day Karst.",
+      "tr": "Günaydın Karst."
+    },
+    {
+      "id": "SelectionBanterKarstTibbsReplyTwo",
+      "topic": "Selection Banter Karst Tibbs Reply Two",
+      "en": "Yeah? Wait, what did you--... No, you know what, nevermind.",
+      "tr": "Evet mi? Dur, ne dedin--... Yok, biliyor musun, boş ver."
+    },
+    {
+      "id": "SelectionBanterIslaTibbsReply",
+      "topic": "Selection Banter Isla Tibbs Reply",
+      "en": "Something you're working on?",
+      "tr": "Üzerinde çalıştığın bir şey mi var?"
+    },
+    {
+      "id": "SelectionBanterIslaTibbsReplyTwo",
+      "topic": "Selection Banter Isla Tibbs Reply Two",
+      "en": "Did you say heat-powered?",
+      "tr": "Isıyla çalışan mı dedin?"
+    },
+    {
+      "id": "SelectionBanterVinderiTibbsReply",
+      "topic": "Selection Banter Vinderi Tibbs Reply",
+      "en": "How you doing, Vinderi?",
+      "tr": "Nasılsın, Vinderi?"
+    },
+    {
+      "id": "SelectionBanterVinderiTibbsReplyTwo",
+      "topic": "Selection Banter Vinderi Tibbs Reply Two",
+      "en": "It's a blueprint, mate.",
+      "tr": "Bu bir Blueprint, ahbap."
+    },
+    {
+      "id": "SelectionBanterVinderiTibbsReplyThree",
+      "topic": "Selection Banter Vinderi Tibbs Reply Three",
+      "en": "Plans, Vin. A job.",
+      "tr": "Planlar, Vin. Bir iş."
+    },
+    {
+      "id": "SelectionBanterNenetTibbsReply",
+      "topic": "Selection Banter Nenet Tibbs Reply",
+      "en": "Nenet, nice to see you.",
+      "tr": "Nenet, seni görmek güzel."
+    },
+    {
+      "id": "SelectionBanterNenetTibbsReplyFour",
+      "topic": "Selection Banter Nenet Tibbs Reply Four",
+      "en": "Forget it.",
+      "tr": "Boş ver."
+    },
+    {
+      "id": "SelectionBanterNilesTibbsReply",
+      "topic": "Selection Banter Niles Tibbs Reply",
+      "en": "G'day Niles.",
+      "tr": "Günaydın Niles."
+    },
+    {
+      "id": "SelectionBanterNilesTibbsReplyTwo",
+      "topic": "Selection Banter Niles Tibbs Reply Two",
+      "en": "Actually, I make them myself. Started sewing at a young--",
+      "tr": "Aslında kendim dikerim. Küçük yaşta dikişe başladım--"
+    },
+    {
+      "id": "SelectionBanterNilesTibbsReplyThree",
+      "topic": "Selection Banter Niles Tibbs Reply Three",
+      "en": "I mean, I can show y--",
+      "tr": "Yani, gösterebil--"
+    },
+    {
+      "id": "SelectionBanterNilesTibbsToKurai",
+      "topic": "Selection Banter Niles Tibbs To Kurai",
+      "en": "...Ku?",
+      "tr": "...Ku?"
+    },
+    {
+      "id": "SelectionBanterHuckTibbsReply",
+      "topic": "Selection Banter Huck Tibbs Reply",
+      "en": "Hey mate. Hey, how come you're always in your armour, even around here?",
+      "tr": "Hey ahbap. Hey, burada bile neden hep zırhınlasın?"
+    },
+    {
+      "id": "SelectionBanterHuckTibbsReplyTwo",
+      "topic": "Selection Banter Huck Tibbs Reply Two",
+      "en": "You sleep with that armour on too?",
+      "tr": "Zırhınla da mı uyuyorsun?"
+    },
+    {
+      "id": "SelectionBanterGiannaTibbsReply",
+      "topic": "Selection Banter Gianna Tibbs Reply",
+      "en": "I've got a change of clothes laid out just in case.",
+      "tr": "Her ihtimale karşı hazır bir değişim kıyafetim var."
+    },
+    {
+      "id": "SelectionBanterGiannaTibbsReplyTwo",
+      "topic": "Selection Banter Gianna Tibbs Reply Two",
+      "en": "Shh.",
+      "tr": "Şş."
+    },
+    {
+      "id": "SelectionBanterGiannaTibbsReplyThree",
+      "topic": "Selection Banter Gianna Tibbs Reply Three",
+      "en": "SHHH.",
+      "tr": "ŞŞŞ."
+    },
+    {
+      "id": "SelectionBanterGiannaTibbsReplyFour",
+      "topic": "Selection Banter Gianna Tibbs Reply Four",
+      "en": "Gi!",
+      "tr": "Gi!"
+    },
+    {
+      "id": "SelectionBanterGiannaTibbsToKurai",
+      "topic": "Selection Banter Gianna Tibbs To Kurai",
+      "en": "Nothing Ku.",
+      "tr": "Ku değil."
+    }
+  ]
+}

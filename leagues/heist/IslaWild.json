@@ -1,0 +1,624 @@
+{
+  "npc": "IslaWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "IslaEngineeringOne",
+      "topic": "Isla Engineering One",
+      "en": "A simple solution!",
+      "tr": "Basit bir çözüm!"
+    },
+    {
+      "id": "IslaEngineeringTwo",
+      "topic": "Isla Engineering Two",
+      "en": "Just a matter of math!",
+      "tr": "Sadece matematik meselesi!"
+    },
+    {
+      "id": "IslaEngineeringThree",
+      "topic": "Isla Engineering Three",
+      "en": "Hardly a hurdle!",
+      "tr": "Pek engel sayılmaz!"
+    },
+    {
+      "id": "IslaEngineeringFour",
+      "topic": "Isla Engineering Four",
+      "en": "The axles and the gears go 'round and 'round...",
+      "tr": "Akslar ve dişliler dönüp durur..."
+    },
+    {
+      "id": "IslaEngineeringFive",
+      "topic": "Isla Engineering Five",
+      "en": "You put the axle in, you take the ball-bearing out...",
+      "tr": "Aksı içeri sokarsın, bilyeyi dışarı alırsın..."
+    },
+    {
+      "id": "IslaEngineeringSix",
+      "topic": "Isla Engineering Six",
+      "en": "Sometimes there's an elegant solution... sometimes.",
+      "tr": "Bazen zarif bir çözüm vardır... bazen."
+    },
+    {
+      "id": "IslaEngineeringSeven",
+      "topic": "Isla Engineering Seven",
+      "en": "I've got just the contraption for this!",
+      "tr": "Bunun için tam bir düzeneğim var!"
+    },
+    {
+      "id": "IslaEngineeringLoudOne",
+      "topic": "Isla Engineering Loud One",
+      "en": "Alright, alright!",
+      "tr": "Tamam, tamam!"
+    },
+    {
+      "id": "IslaEngineeringLoudTwo",
+      "topic": "Isla Engineering Loud Two",
+      "en": "Carry the seven...",
+      "tr": "Yedi elde var..."
+    },
+    {
+      "id": "IslaEngineeringLoudThree",
+      "topic": "Isla Engineering Loud Three",
+      "en": "Such awful racket!",
+      "tr": "Ne berbat gürültü!"
+    },
+    {
+      "id": "IslaEngineeringLoudFour",
+      "topic": "Isla Engineering Loud Four",
+      "en": "Must go faster, must go faster.",
+      "tr": "Daha hızlı olmalı, daha hızlı olmalı."
+    },
+    {
+      "id": "IslaEngineeringLoudFive",
+      "topic": "Isla Engineering Loud Five",
+      "en": "Can't think with all that racket!",
+      "tr": "Bu gürültüde düşünemiyorum!"
+    },
+    {
+      "id": "IslaEngineeringLoudSix",
+      "topic": "Isla Engineering Loud Six",
+      "en": "You can't rush engineering!",
+      "tr": "Mühendisliğe acele edilmez!"
+    },
+    {
+      "id": "IslaDisarmTrapOne",
+      "topic": "Isla Disarm Trap One",
+      "en": "Time to take it apart!",
+      "tr": "Sökme zamanı!"
+    },
+    {
+      "id": "IslaDisarmTrapTwo",
+      "topic": "Isla Disarm Trap Two",
+      "en": "Let's throw a wrench in the works.",
+      "tr": "Çarka çomak sokalım."
+    },
+    {
+      "id": "IslaDisarmTrapThree",
+      "topic": "Isla Disarm Trap Three",
+      "en": "My turn!",
+      "tr": "Sıra bende!"
+    },
+    {
+      "id": "IslaDisarmTrapFour",
+      "topic": "Isla Disarm Trap Four",
+      "en": "Construction, deconstruction... it's all the same, in the end.",
+      "tr": "İnşa, yıkım... sonunda hepsi aynı."
+    },
+    {
+      "id": "IslaDisarmTrapFive",
+      "topic": "Isla Disarm Trap Five",
+      "en": "A beautiful design. A shame I have to wreck it.",
+      "tr": "Güzel bir tasarım. Bozmak zorunda olmam yazık."
+    },
+    {
+      "id": "IslaDisarmTrapSix",
+      "topic": "Isla Disarm Trap Six",
+      "en": "Traps are the arse end of engineering. No artisanship.",
+      "tr": "Tuzaklar mühendisliğin en berbat tarafı. Hiç ustalık yok."
+    },
+    {
+      "id": "IslaDisarmTrapLoudOne",
+      "topic": "Isla Disarm Trap Loud One",
+      "en": "Thrilling!",
+      "tr": "Heyecan verici!"
+    },
+    {
+      "id": "IslaDisarmTrapLoudTwo",
+      "topic": "Isla Disarm Trap Loud Two",
+      "en": "The fun part!",
+      "tr": "Eğlenceli kısım!"
+    },
+    {
+      "id": "IslaDisarmTrapLoudThree",
+      "topic": "Isla Disarm Trap Loud Three",
+      "en": "Careful and quick!",
+      "tr": "Dikkatli ve hızlı!"
+    },
+    {
+      "id": "IslaDisarmTrapLoudFour",
+      "topic": "Isla Disarm Trap Loud Four",
+      "en": "I'm just going to smack it with a wrench!",
+      "tr": "Sadece bir anahtarla vuracağım!"
+    },
+    {
+      "id": "IslaDisarmTrapLoudFive",
+      "topic": "Isla Disarm Trap Loud Five",
+      "en": "Poor parts, bad craftsmanship!",
+      "tr": "Kötü parçalar, kötü işçilik!"
+    },
+    {
+      "id": "IslaDisarmTrapLoudSix",
+      "topic": "Isla Disarm Trap Loud Six",
+      "en": "I can't even hear myself think!",
+      "tr": "Kendi düşüncemi bile duyamıyorum!"
+    },
+    {
+      "id": "IslaCounterThaumaturgyOne",
+      "topic": "Isla Counter Thaumaturgy One",
+      "en": "Open your mind...",
+      "tr": "Zihnini aç..."
+    },
+    {
+      "id": "IslaCounterThaumaturgyTwo",
+      "topic": "Isla Counter Thaumaturgy Two",
+      "en": "Empty-headed, that one.",
+      "tr": "Boş kafalı, şu."
+    },
+    {
+      "id": "IslaCounterThaumaturgyThree",
+      "topic": "Isla Counter Thaumaturgy Three",
+      "en": "Mind-contraption, activate!",
+      "tr": "Zihin düzeneği, etkinleş!"
+    },
+    {
+      "id": "IslaCounterThaumaturgyFour",
+      "topic": "Isla Counter Thaumaturgy Four",
+      "en": "The mind is just another system of gears.",
+      "tr": "Zihin de bir dişli sistemi sadece."
+    },
+    {
+      "id": "IslaCounterThaumaturgyFive",
+      "topic": "Isla Counter Thaumaturgy Five",
+      "en": "Your mental machinery is mine to mould!",
+      "tr": "Zihinsel makinen benim elimde şekillenecek!"
+    },
+    {
+      "id": "IslaCounterThaumaturgySix",
+      "topic": "Isla Counter Thaumaturgy Six",
+      "en": "Statistically, this should work.",
+      "tr": "İstatistiksel olarak bu çalışmalı."
+    },
+    {
+      "id": "IslaCounterThaumaturgyLoudOne",
+      "topic": "Isla Counter Thaumaturgy Loud One",
+      "en": "Too loud to think!",
+      "tr": "Düşünemeyecek kadar gürültülü!"
+    },
+    {
+      "id": "IslaCounterThaumaturgyLoudTwo",
+      "topic": "Isla Counter Thaumaturgy Loud Two",
+      "en": "Can't rush this!",
+      "tr": "Acele edilemez!"
+    },
+    {
+      "id": "IslaCounterThaumaturgyLoudThree",
+      "topic": "Isla Counter Thaumaturgy Loud Three",
+      "en": "Ack!",
+      "tr": "Ay!"
+    },
+    {
+      "id": "IslaCounterThaumaturgyLoudFour",
+      "topic": "Isla Counter Thaumaturgy Loud Four",
+      "en": "Let's hope this works!",
+      "tr": "Umarım bu işe yarar!"
+    },
+    {
+      "id": "IslaCounterThaumaturgyLoudFive",
+      "topic": "Isla Counter Thaumaturgy Loud Five",
+      "en": "Bloody racket, can't think!",
+      "tr": "Lanet gürültü, düşünemiyorum!"
+    },
+    {
+      "id": "IslaCounterThaumaturgyLoudSix",
+      "topic": "Isla Counter Thaumaturgy Loud Six",
+      "en": "I'll do my best!",
+      "tr": "Elimden geleni yaparım!"
+    },
+    {
+      "id": "IslaBusyOne",
+      "topic": "Isla Busy One",
+      "en": "Just a moment.",
+      "tr": "Bir dakika."
+    },
+    {
+      "id": "IslaBusyTwo",
+      "topic": "Isla Busy Two",
+      "en": "A moment please.",
+      "tr": "Bir dakika lütfen."
+    },
+    {
+      "id": "IslaBusyThree",
+      "topic": "Isla Busy Three",
+      "en": "I'm in the middle of something.",
+      "tr": "Bir şeyin ortasındayım."
+    },
+    {
+      "id": "IslaBusyFour",
+      "topic": "Isla Busy Four",
+      "en": "I'm engaged already.",
+      "tr": "Zaten meşgulüm."
+    },
+    {
+      "id": "IslaBusyFive",
+      "topic": "Isla Busy Five",
+      "en": "One job at a time!",
+      "tr": "Her seferinde tek iş!"
+    },
+    {
+      "id": "IslaBusyLoudOne",
+      "topic": "Isla Busy Loud One",
+      "en": "I'm working!",
+      "tr": "Çalışıyorum!"
+    },
+    {
+      "id": "IslaBusyLoudTwo",
+      "topic": "Isla Busy Loud Two",
+      "en": "I'm on the job already!",
+      "tr": "Zaten işin başındayım!"
+    },
+    {
+      "id": "IslaBusyLoudThree",
+      "topic": "Isla Busy Loud Three",
+      "en": "Don't deviate from the plan!",
+      "tr": "Plandan sapmayın!"
+    },
+    {
+      "id": "IslaBusyLoudFour",
+      "topic": "Isla Busy Loud Four",
+      "en": "Machines have a limit!",
+      "tr": "Makinelerin bir sınırı var!"
+    },
+    {
+      "id": "IslaBusyLoudFive",
+      "topic": "Isla Busy Loud Five",
+      "en": "I can't, I can't!",
+      "tr": "Yapamam, yapamam!"
+    },
+    {
+      "id": "IslaInterruptedOne",
+      "topic": "Isla Interrupted One",
+      "en": "They're touching me!",
+      "tr": "Bana dokunuyorlar!"
+    },
+    {
+      "id": "IslaInterruptedTwo",
+      "topic": "Isla Interrupted Two",
+      "en": "Aren't you supposed to defend your engineer?!",
+      "tr": "Mühendisinizi savunmanız gerekmiyor muydu?!"
+    },
+    {
+      "id": "IslaInterruptedThree",
+      "topic": "Isla Interrupted Three",
+      "en": "They're in my personal space!",
+      "tr": "Kişisel alanımdalar!"
+    },
+    {
+      "id": "IslaInterruptedFour",
+      "topic": "Isla Interrupted Four",
+      "en": "I can't think when I'm under attack!",
+      "tr": "Saldırı altındayken düşünemiyorum!"
+    },
+    {
+      "id": "IslaInterruptedLoudOne",
+      "topic": "Isla Interrupted Loud One",
+      "en": "Get them away from me!",
+      "tr": "Uzaklaştırın onları benden!"
+    },
+    {
+      "id": "IslaInterruptedLoudTwo",
+      "topic": "Isla Interrupted Loud Two",
+      "en": "They're going to deconstruct me!",
+      "tr": "Beni parçalara ayıracaklar!"
+    },
+    {
+      "id": "IslaInterruptedLoudThree",
+      "topic": "Isla Interrupted Loud Three",
+      "en": "Personal space, personal space!",
+      "tr": "Kişisel alan, kişisel alan!"
+    },
+    {
+      "id": "IslaInterruptedLoudFour",
+      "topic": "Isla Interrupted Loud Four",
+      "en": "This plan is crumbling!",
+      "tr": "Bu plan çöküyor!"
+    },
+    {
+      "id": "IslaCombatStartOne",
+      "topic": "Isla Combat Start One",
+      "en": "We've been sighted!",
+      "tr": "Görüldük!"
+    },
+    {
+      "id": "IslaCombatStartTwo",
+      "topic": "Isla Combat Start Two",
+      "en": "Oh my, someone must do the fighting now.",
+      "tr": "Aman Tanrım, şimdi birinin dövüşmesi gerek."
+    },
+    {
+      "id": "IslaCombatStartThree",
+      "topic": "Isla Combat Start Three",
+      "en": "I hope you don't expect me to fight.",
+      "tr": "Umarım dövüşmemi beklemiyorsunuzdur."
+    },
+    {
+      "id": "IslaCombatStartFour",
+      "topic": "Isla Combat Start Four",
+      "en": "A better plan would have avoided this.",
+      "tr": "Daha iyi bir plan bunu önlerdi."
+    },
+    {
+      "id": "IslaCombatStartFive",
+      "topic": "Isla Combat Start Five",
+      "en": "Not good. Not good at all!",
+      "tr": "İyi değil. Hiç iyi değil!"
+    },
+    {
+      "id": "IslaCombatStartLoudOne",
+      "topic": "Isla Combat Start Loud One",
+      "en": "Enemies approaching!",
+      "tr": "Düşmanlar yaklaşıyor!"
+    },
+    {
+      "id": "IslaCombatStartLoudTwo",
+      "topic": "Isla Combat Start Loud Two",
+      "en": "Don't let them touch me!",
+      "tr": "Bana dokunmalarına izin vermeyin!"
+    },
+    {
+      "id": "IslaCombatStartLoudThree",
+      "topic": "Isla Combat Start Loud Three",
+      "en": "The jig's up!",
+      "tr": "Oyun bitti!"
+    },
+    {
+      "id": "IslaCombatStartLoudFour",
+      "topic": "Isla Combat Start Loud Four",
+      "en": "Consarn it, a fight's on!",
+      "tr": "Hay aksi, dövüş başlıyor!"
+    },
+    {
+      "id": "IslaCombatStartLoudFive",
+      "topic": "Isla Combat Start Loud Five",
+      "en": "Zooterkins, here comes a beating!",
+      "tr": "Vay canına, dayak geliyor!"
+    },
+    {
+      "id": "IslaLootingOne",
+      "topic": "Isla Looting One",
+      "en": "That'll fund a few inventions.",
+      "tr": "Bu birkaç icadı finanse eder."
+    },
+    {
+      "id": "IslaLootingTwo",
+      "topic": "Isla Looting Two",
+      "en": "If they cannot prevent us from taking it, it is ours.",
+      "tr": "Almamızı engelleyemiyorlarsa, bizimdir."
+    },
+    {
+      "id": "IslaLootingThree",
+      "topic": "Isla Looting Three",
+      "en": "A good plan reaps its own rewards.",
+      "tr": "İyi bir plan ödülünü kendi getirir."
+    },
+    {
+      "id": "IslaLootingFour",
+      "topic": "Isla Looting Four",
+      "en": "Don't deviate too much.",
+      "tr": "Çok fazla sapmayın."
+    },
+    {
+      "id": "IslaLootingFive",
+      "topic": "Isla Looting Five",
+      "en": "I believe they call that loot.",
+      "tr": "Buna ganimet diyorlar sanırım."
+    },
+    {
+      "id": "IslaLootingLoudOne",
+      "topic": "Isla Looting Loud One",
+      "en": "Treasure. Check. Keep moving.",
+      "tr": "Hazine. Tamam. Devam edin."
+    },
+    {
+      "id": "IslaLootingLoudTwo",
+      "topic": "Isla Looting Loud Two",
+      "en": "The plan was to get treasure before the alarm!",
+      "tr": "Plan, alarmdan önce hazineyi almaktı!"
+    },
+    {
+      "id": "IslaLootingLoudThree",
+      "topic": "Isla Looting Loud Three",
+      "en": "Now's not the time for looting!",
+      "tr": "Şimdi yağma zamanı değil!"
+    },
+    {
+      "id": "IslaLootingLoudFour",
+      "topic": "Isla Looting Loud Four",
+      "en": "We get nothing if the plan fails!",
+      "tr": "Plan başarısız olursa hiçbir şey alamayız!"
+    },
+    {
+      "id": "IslaLootingLoudFive",
+      "topic": "Isla Looting Loud Five",
+      "en": "Why are you doing that now?!",
+      "tr": "Bunu neden şimdi yapıyorsun?!"
+    },
+    {
+      "id": "IslaAlertThresholdOne",
+      "topic": "Isla Alert Threshold One",
+      "en": "We're at the limits of our plan now.",
+      "tr": "Planımızın sınırlarına geldik."
+    },
+    {
+      "id": "IslaAlertThresholdTwo",
+      "topic": "Isla Alert Threshold Two",
+      "en": "This clock is on the verge of chiming...",
+      "tr": "Bu saat çalmak üzere..."
+    },
+    {
+      "id": "IslaAlertThresholdThree",
+      "topic": "Isla Alert Threshold Three",
+      "en": "We can afford no more unanticipated variables.",
+      "tr": "Daha fazla öngörülmemiş değişkeni kaldıramayız."
+    },
+    {
+      "id": "IslaAlertThresholdFour",
+      "topic": "Isla Alert Threshold Four",
+      "en": "We will be detected if we are not careful.",
+      "tr": "Dikkatli olmazsak fark edileceğiz."
+    },
+    {
+      "id": "IslaAlarmOne",
+      "topic": "Isla Alarm One",
+      "en": "The clock chimes at the appointed hour!",
+      "tr": "Saat belirlenen vakitte çalıyor!"
+    },
+    {
+      "id": "IslaAlarmTwo",
+      "topic": "Isla Alarm Two",
+      "en": "According to plan.",
+      "tr": "Plana göre."
+    },
+    {
+      "id": "IslaAlarmThree",
+      "topic": "Isla Alarm Three",
+      "en": "Right on cue.",
+      "tr": "Tam zamanında."
+    },
+    {
+      "id": "IslaEarlyAlarmOne",
+      "topic": "Isla Early Alarm One",
+      "en": "I don't like surprises!",
+      "tr": "Sürprizleri sevmem!"
+    },
+    {
+      "id": "IslaEarlyAlarmTwo",
+      "topic": "Isla Early Alarm Two",
+      "en": "This wasn't the plan!",
+      "tr": "Plan bu değildi!"
+    },
+    {
+      "id": "IslaEarlyAlarmThree",
+      "topic": "Isla Early Alarm Three",
+      "en": "Our design appears to have been flawed!",
+      "tr": "Tasarımımız kusurlu çıkmış gibi!"
+    },
+    {
+      "id": "IslaFinalRoomOne",
+      "topic": "Isla Final Room One",
+      "en": "Flawless execution... so far.",
+      "tr": "Kusursuz uygulama... şimdilik."
+    },
+    {
+      "id": "IslaFinalRoomTwo",
+      "topic": "Isla Final Room Two",
+      "en": "Phase one complete. Acquire the treasure.",
+      "tr": "Birinci aşama tamam. Hazineyi al."
+    },
+    {
+      "id": "IslaFinalRoomThree",
+      "topic": "Isla Final Room Three",
+      "en": "Remember, this is only the midpoint.",
+      "tr": "Unutma, bu sadece yarı yol."
+    },
+    {
+      "id": "IslaFinalRoomFour",
+      "topic": "Isla Final Room Four",
+      "en": "From the blueprints, I thought it'd be bigger.",
+      "tr": "Planlara bakınca daha büyük olacağını sanmıştım."
+    },
+    {
+      "id": "IslaFinalRoomFive",
+      "topic": "Isla Final Room Five",
+      "en": "I haven't even used half my contraptions yet!",
+      "tr": "Düzeneklerimin yarısını bile kullanmadım!"
+    },
+    {
+      "id": "IslaFinalRoomLoudOne",
+      "topic": "Isla Final Room Loud One",
+      "en": "No time!",
+      "tr": "Vakit yok!"
+    },
+    {
+      "id": "IslaFinalRoomLoudTwo",
+      "topic": "Isla Final Room Loud Two",
+      "en": "Accelerate the plan!",
+      "tr": "Planı hızlandırın!"
+    },
+    {
+      "id": "IslaFinalRoomLoudThree",
+      "topic": "Isla Final Room Loud Three",
+      "en": "Timetable's up!",
+      "tr": "Zaman doldu!"
+    },
+    {
+      "id": "IslaFinalRoomLoudFour",
+      "topic": "Isla Final Room Loud Four",
+      "en": "Move quickly!",
+      "tr": "Çabuk hareket edin!"
+    },
+    {
+      "id": "IslaFinalRoomLoudFive",
+      "topic": "Isla Final Room Loud Five",
+      "en": "Hurry!",
+      "tr": "Acele!"
+    },
+    {
+      "id": "IslaObjectiveLootedOne",
+      "topic": "Isla Objective Looted One",
+      "en": "Objective achieved!",
+      "tr": "Hedefe ulaşıldı!"
+    },
+    {
+      "id": "IslaObjectiveLootedTwo",
+      "topic": "Isla Objective Looted Two",
+      "en": "Apex of the plan accomplished. Now, to survive!",
+      "tr": "Planın zirvesi tamam. Şimdi hayatta kalma zamanı!"
+    },
+    {
+      "id": "IslaObjectiveLootedThree",
+      "topic": "Isla Objective Looted Three",
+      "en": "Phase two begins now!",
+      "tr": "İkinci aşama şimdi başlıyor!"
+    },
+    {
+      "id": "IslaObjectiveLootedFour",
+      "topic": "Isla Objective Looted Four",
+      "en": "Oh, that's it? Hmm.",
+      "tr": "Ah, o kadar mı? Hmm."
+    },
+    {
+      "id": "IslaObjectiveLootedLoudOne",
+      "topic": "Isla Objective Looted Loud One",
+      "en": "I recommend flight!",
+      "tr": "Kaçmanızı öneririm!"
+    },
+    {
+      "id": "IslaObjectiveLootedLoudTwo",
+      "topic": "Isla Objective Looted Loud Two",
+      "en": "Time to flee!",
+      "tr": "Kaçma vakti!"
+    },
+    {
+      "id": "IslaObjectiveLootedLoudThree",
+      "topic": "Isla Objective Looted Loud Three",
+      "en": "Let's run!",
+      "tr": "Hadi koşalım!"
+    },
+    {
+      "id": "IslaObjectiveLootedLoudFour",
+      "topic": "Isla Objective Looted Loud Four",
+      "en": "Got it? Let's go!",
+      "tr": "Aldın mı? Gidelim!"
+    }
+  ]
+}

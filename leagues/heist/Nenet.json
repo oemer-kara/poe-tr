@@ -1,0 +1,804 @@
+{
+  "npc": "Nenet",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "IntroductionNenetNenetToExile",
+      "topic": "Introduction Nenet Nenet To Exile",
+      "en": "I am Nenet.",
+      "tr": "Ben Nenet."
+    },
+    {
+      "id": "IntroductionNenetNenetToExileTwo",
+      "topic": "Introduction Nenet Nenet To Exile Two",
+      "en": "I can see a man's heart beat its last from a distance of two thrown stones.",
+      "tr": "Bir adamın kalbinin son atışını iki taş atımı uzaklıktan görebilirim."
+    },
+    {
+      "id": "EntryBanterTullinaNenetReply",
+      "topic": "Entry Banter Tullina Nenet Reply",
+      "en": "The dead own nothing and feel nothing.",
+      "tr": "Ölülerin hiçbir şeyi yoktur, hiçbir şey hissetmezler."
+    },
+    {
+      "id": "EntryBanterNenetToTullina",
+      "topic": "Entry Banter Nenet To Tullina",
+      "en": "Time passes through us like a ghost.",
+      "tr": "Zaman bir hayalet gibi içimizden geçer."
+    },
+    {
+      "id": "EntryBanterNenetToTullinaTwo",
+      "topic": "Entry Banter Nenet To Tullina Two",
+      "en": "There is no speed great enough to escape death.",
+      "tr": "Ölümden kaçacak kadar büyük bir hız yoktur."
+    },
+    {
+      "id": "ExitBanterTullinaNenetReply",
+      "topic": "Exit Banter Tullina Nenet Reply",
+      "en": "By our unity, we escaped with our lives.",
+      "tr": "Birliğimiz sayesinde canımızı kurtardık."
+    },
+    {
+      "id": "ExitBanterNenetToTullina",
+      "topic": "Exit Banter Nenet To Tullina",
+      "en": "The snakes leave the rabbit's nest bare and barren.",
+      "tr": "Yılanlar tavşanın yuvasını çıplak ve kısır bırakır."
+    },
+    {
+      "id": "ExitBanterNenetToTullinaTwo",
+      "topic": "Exit Banter Nenet To Tullina Two",
+      "en": "I do not have a diary, and do not dare look for it!",
+      "tr": "Günlüğüm yok ve arama sakın!"
+    },
+    {
+      "id": "SelectionBanterTullinaNenetReply",
+      "topic": "Selection Banter Tullina Nenet Reply",
+      "en": "We are to gain entry to this location and take everything we can carry.",
+      "tr": "Bu yere girip taşıyabildiğimiz her şeyi alacağız."
+    },
+    {
+      "id": "SelectionBanterTullinaNenetReplyTwo",
+      "topic": "Selection Banter Tullina Nenet Reply Two",
+      "en": "Yes. The usual.",
+      "tr": "Evet. Her zamanki."
+    },
+    {
+      "id": "SelectionBanterNenetToExile",
+      "topic": "Selection Banter Nenet To Exile",
+      "en": "I have answered your call.",
+      "tr": "Çağrına cevap verdim."
+    },
+    {
+      "id": "SelectionBanterNenetToTullinaTwo",
+      "topic": "Selection Banter Nenet To Tullina Two",
+      "en": "What business have we?",
+      "tr": "Ne işimiz var?"
+    },
+    {
+      "id": "SelectionBanterNenetToTullinaThree",
+      "topic": "Selection Banter Nenet To Tullina Three",
+      "en": "And the plans are complete?",
+      "tr": "Ve planlar tamam mı?"
+    },
+    {
+      "id": "SelectionBanterNenetToTullinaFour",
+      "topic": "Selection Banter Nenet To Tullina Four",
+      "en": "Then I will watch in silence. Proceed.",
+      "tr": "O zaman sessizce izleyeceğim. Devam edin."
+    },
+    {
+      "id": "ExitBanterNenetToAdiyah",
+      "topic": "Exit Banter Nenet To Adiyah",
+      "en": "Left any children to die lately, Maraketh?",
+      "tr": "Son zamanlarda ölmeye çocuk bıraktın mı, Maraketh?"
+    },
+    {
+      "id": "ExitBanterNenetToAdiyahTwo",
+      "topic": "Exit Banter Nenet To Adiyah Two",
+      "en": "So you admit you are evil!",
+      "tr": "Demek kötü olduğunu kabul ediyorsun!"
+    },
+    {
+      "id": "ExitBanterNenetToAdiyahThree",
+      "topic": "Exit Banter Nenet To Adiyah Three",
+      "en": "I'm not so certain.",
+      "tr": "Pek emin değilim."
+    },
+    {
+      "id": "ExitBanterAdiyahNenetReply",
+      "topic": "Exit Banter Adiyah Nenet Reply",
+      "en": "That's personal.",
+      "tr": "Bu kişisel."
+    },
+    {
+      "id": "ExitBanterAdiyahNenetReplyTwo",
+      "topic": "Exit Banter Adiyah Nenet Reply Two",
+      "en": "My own mother was willing to abandon me over it.",
+      "tr": "Öz annem bunun yüzünden beni terk etmeye razıydı."
+    },
+    {
+      "id": "EntryBanterTibbsNenetReply",
+      "topic": "Entry Banter Tibbs Nenet Reply",
+      "en": "I expect us all to die. Any better than that is a victory.",
+      "tr": "Hepimizin öleceğini bekliyorum. Bundan iyisi bir zaferdir."
+    },
+    {
+      "id": "EntryBanterNenetToTibbs",
+      "topic": "Entry Banter Nenet To Tibbs",
+      "en": "There is death on the wind. Beware.",
+      "tr": "Rüzgârda ölüm var. Dikkat."
+    },
+    {
+      "id": "ExitBanterTibbsNenetReply",
+      "topic": "Exit Banter Tibbs Nenet Reply",
+      "en": "The day is not done yet. Our 'friends' back home might backstab us to take our spoils.",
+      "tr": "Gün henüz bitmedi. Evdeki 'dostlarımız' ganimetimizi almak için arkamızdan vurabilir."
+    },
+    {
+      "id": "ExitBanterNenetToTibbs",
+      "topic": "Exit Banter Nenet To Tibbs",
+      "en": "I believed we would face our deaths in there. I am glad to have been wrong.",
+      "tr": "İçeride ölümümüzle karşılaşacağımıza inanıyordum. Yanıldığıma sevindim."
+    },
+    {
+      "id": "ExitBanterNenetToTibbsTwo",
+      "topic": "Exit Banter Nenet To Tibbs Two",
+      "en": "Painfully. Yes.",
+      "tr": "Acıyla. Evet."
+    },
+    {
+      "id": "ExitBanterNenetToTibbsThree",
+      "topic": "Exit Banter Nenet To Tibbs Three",
+      "en": "I did not see the need.",
+      "tr": "Gerek görmedim."
+    },
+    {
+      "id": "SelectionBanterTibbsNenetReply",
+      "topic": "Selection Banter Tibbs Nenet Reply",
+      "en": "No. Early.",
+      "tr": "Hayır. Erken."
+    },
+    {
+      "id": "SelectionBanterTibbsNenetReplyTwo",
+      "topic": "Selection Banter Tibbs Nenet Reply Two",
+      "en": "You worry about much. Why is that?",
+      "tr": "Çok şey için endişeleniyorsun. Neden?"
+    },
+    {
+      "id": "SelectionBanterTibbsNenetReplyThree",
+      "topic": "Selection Banter Tibbs Nenet Reply Three",
+      "en": "I never worry, because the worst has already happened to me. This isn't even my life. It's just a shadow. Do you worry about stepping on your shadow?",
+      "tr": "Ben hiç endişelenmem, çünkü benim başıma gelebilecek en kötüsü zaten geldi. Bu benim hayatım bile değil. Sadece bir gölge. Gölgene basmaktan endişe eder misin?"
+    },
+    {
+      "id": "SelectionBanterTibbsNenetReplyFour",
+      "topic": "Selection Banter Tibbs Nenet Reply Four",
+      "en": "Not my mother, that's for certain.",
+      "tr": "Annem değil, bu kesin."
+    },
+    {
+      "id": "SelectionBanterNenetToTibbs",
+      "topic": "Selection Banter Nenet To Tibbs",
+      "en": "Selarim to all.",
+      "tr": "Herkese Selarim."
+    },
+    {
+      "id": "SelectionBanterNenetToTibbsTwo",
+      "topic": "Selection Banter Nenet To Tibbs Two",
+      "en": "I see you also, large man. These plans appear adequate.",
+      "tr": "Seni de görüyorum, koca adam. Bu planlar yeterli görünüyor."
+    },
+    {
+      "id": "SelectionBanterNenetToKuraiThree",
+      "topic": "Selection Banter Nenet To Kurai Three",
+      "en": "Always for you, lady Kurai. It would be a great honour.",
+      "tr": "Hep sizin için, leydi Kurai. Büyük bir onur olur."
+    },
+    {
+      "id": "SelectionBanterNenetToTibbsFour",
+      "topic": "Selection Banter Nenet To Tibbs Four",
+      "en": "Mister Tibbs, do you ache in your large skeleton?",
+      "tr": "Bay Tibbs, koca iskeletin sızlıyor mu?"
+    },
+    {
+      "id": "SelectionBanterNenetToTibbsFive",
+      "topic": "Selection Banter Nenet To Tibbs Five",
+      "en": "I will try.",
+      "tr": "Deneyeceğim."
+    },
+    {
+      "id": "EntryBanterKarstNenetReply",
+      "topic": "Entry Banter Karst Nenet Reply",
+      "en": "That you felt compelled to say this does not fill me with confidence.",
+      "tr": "Bunu söylemek zorunda hissetmen bana güven vermiyor."
+    },
+    {
+      "id": "EntryBanterNenetToKarst",
+      "topic": "Entry Banter Nenet To Karst",
+      "en": "Clear skies. A good omen.",
+      "tr": "Açık gökyüzü. İyi bir alâmet."
+    },
+    {
+      "id": "ExitBanterKarstNenetReply",
+      "topic": "Exit Banter Karst Nenet Reply",
+      "en": "I see everything. Flaws and all.",
+      "tr": "Her şeyi görüyorum. Kusurlarıyla."
+    },
+    {
+      "id": "ExitBanterNenetToKarst",
+      "topic": "Exit Banter Nenet To Karst",
+      "en": "Success, but still room for improvement.",
+      "tr": "Başarı, ama iyileştirme payı hâlâ var."
+    },
+    {
+      "id": "SelectionBanterKarstNenetReply",
+      "topic": "Selection Banter Karst Nenet Reply",
+      "en": "I greet you, thief.",
+      "tr": "Selamlar, hırsız."
+    },
+    {
+      "id": "SelectionBanterKarstNenetReplyTwo",
+      "topic": "Selection Banter Karst Nenet Reply Two",
+      "en": "And your money, if you intend to cheat at cards against me.",
+      "tr": "Ve paran, bana karşı kartta hile yapmayı düşünüyorsan."
+    },
+    {
+      "id": "SelectionBanterKarstNenetReplyThree",
+      "topic": "Selection Banter Karst Nenet Reply Three",
+      "en": "You should have known, with my sharp eyes...",
+      "tr": "Bilmeliydin, keskin gözlerimle..."
+    },
+    {
+      "id": "SelectionBanterNenetToKarst",
+      "topic": "Selection Banter Nenet To Karst",
+      "en": "Warm greetings to all.",
+      "tr": "Herkese sıcak selamlar."
+    },
+    {
+      "id": "SelectionBanterNenetToKurai",
+      "topic": "Selection Banter Nenet To Kurai",
+      "en": "My apologies, Kurai. Karst despises me, but I do not care what he thinks, and that has caused him some emotional distress.",
+      "tr": "Özür dilerim, Kurai. Karst benden nefret ediyor, ama ben onun ne düşündüğünü umursamıyorum ve bu ona biraz duygusal sıkıntı veriyor."
+    },
+    {
+      "id": "SelectionBanterNenetToKuraiTwo",
+      "topic": "Selection Banter Nenet To Kurai Two",
+      "en": "Of course, my lady.",
+      "tr": "Elbette, leydim."
+    },
+    {
+      "id": "SelectionBanterNenetToIsla",
+      "topic": "Selection Banter Nenet To Isla",
+      "en": "I'm here. What is that ticking noise?",
+      "tr": "Buradayım. Bu tıkırtı da ne?"
+    },
+    {
+      "id": "SelectionBanterNenetToIslaTwo",
+      "topic": "Selection Banter Nenet To Isla Two",
+      "en": "The second one.",
+      "tr": "İkincisi."
+    },
+    {
+      "id": "SelectionBanterNenetToIslaThree",
+      "topic": "Selection Banter Nenet To Isla Three",
+      "en": "I have very good ears.",
+      "tr": "Kulaklarım çok iyi."
+    },
+    {
+      "id": "SelectionBanterNenetToIslaFour",
+      "topic": "Selection Banter Nenet To Isla Four",
+      "en": "Are you... going to check on that ticking?",
+      "tr": "O tıkırtıyı... kontrol edecek misin?"
+    },
+    {
+      "id": "SelectionBanterNenetToIslaFive",
+      "topic": "Selection Banter Nenet To Isla Five",
+      "en": "Your confidence is my confidence.",
+      "tr": "Senin güvenin benim güvenim."
+    },
+    {
+      "id": "SelectionBanterIslaNenetReply",
+      "topic": "Selection Banter Isla Nenet Reply",
+      "en": "Why are you bringing that up here?!",
+      "tr": "Bunu neden burada gündeme getiriyorsun?!"
+    },
+    {
+      "id": "SelectionBanterIslaNenetReplyTwo",
+      "topic": "Selection Banter Isla Nenet Reply Two",
+      "en": "Sands swallow me, so that I die right here...",
+      "tr": "Kumlar beni yutsun, tam burada öleyim..."
+    },
+    {
+      "id": "EntryBanterIslaNenetReply",
+      "topic": "Entry Banter Isla Nenet Reply",
+      "en": "Bleak.",
+      "tr": "Kasvetli."
+    },
+    {
+      "id": "ExitBanterNenetToIsla",
+      "topic": "Exit Banter Nenet To Isla",
+      "en": "We made it.",
+      "tr": "Başardık."
+    },
+    {
+      "id": "ExitBanterNenetToIslaTwo",
+      "topic": "Exit Banter Nenet To Isla Two",
+      "en": "Thank you.",
+      "tr": "Teşekkür ederim."
+    },
+    {
+      "id": "ExitBanterIslaNenetReply",
+      "topic": "Exit Banter Isla Nenet Reply",
+      "en": "It is remarkable how we beat the odds when we are together.",
+      "tr": "Birlikteyken şansı nasıl yendiğimiz dikkate değer."
+    },
+    {
+      "id": "EntryBanterGiannaNenetReply",
+      "topic": "Entry Banter Gianna Nenet Reply",
+      "en": "And no one gets a happy ending. Yes?",
+      "tr": "Ve kimse mutlu sona ulaşmaz. Öyle mi?"
+    },
+    {
+      "id": "EntryBanterNenetToGianna",
+      "topic": "Entry Banter Nenet To Gianna",
+      "en": "All mortal endeavour is sand cast to the winds.",
+      "tr": "Tüm ölümlü çabalar rüzgâra savrulan kumdur."
+    },
+    {
+      "id": "EntryBanterNenetToGiannaTwo",
+      "topic": "Entry Banter Nenet To Gianna Two",
+      "en": "...Of course. That is the exception.",
+      "tr": "...Tabii. O istisna."
+    },
+    {
+      "id": "ExitBanterGiannaNenetReply",
+      "topic": "Exit Banter Gianna Nenet Reply",
+      "en": "No. All the battles are very real.",
+      "tr": "Hayır. Tüm savaşlar gerçektir."
+    },
+    {
+      "id": "ExitBanterGiannaNenetReplyTwo",
+      "topic": "Exit Banter Gianna Nenet Reply Two",
+      "en": "By surviving. The dead feel great boredom.",
+      "tr": "Hayatta kalarak. Ölüler büyük bir can sıkıntısı hisseder."
+    },
+    {
+      "id": "ExitBanterNenetToGianna",
+      "topic": "Exit Banter Nenet To Gianna",
+      "en": "That was a... five thumb performance, yes?",
+      "tr": "Bu... beş başparmaklık bir performanstı, evet?"
+    },
+    {
+      "id": "SelectionBanterGiannaNenetReply",
+      "topic": "Selection Banter Gianna Nenet Reply",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "id": "SelectionBanterGiannaNenetReplyTwo",
+      "topic": "Selection Banter Gianna Nenet Reply Two",
+      "en": "I can. We have a job. You have a role to play.",
+      "tr": "Yapabilirim. Bir işimiz var. Oynayacağın bir rol var."
+    },
+    {
+      "id": "SelectionBanterGiannaNenetReplyThree",
+      "topic": "Selection Banter Gianna Nenet Reply Three",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "id": "SelectionBanterNenetToGianna",
+      "topic": "Selection Banter Nenet To Gianna",
+      "en": "I believe I was requested.",
+      "tr": "Sanırım beni istediler."
+    },
+    {
+      "id": "SelectionBanterNenetToGiannaTwo",
+      "topic": "Selection Banter Nenet To Gianna Two",
+      "en": "I suppose not.",
+      "tr": "Sanırım hayır."
+    },
+    {
+      "id": "SelectionBanterNenetToGiannaThree",
+      "topic": "Selection Banter Nenet To Gianna Three",
+      "en": "Actually, I think I do mind.",
+      "tr": "Aslında, sanırım itirazım var."
+    },
+    {
+      "id": "SelectionBanterNenetToGiannaFour",
+      "topic": "Selection Banter Nenet To Gianna Four",
+      "en": "Please stop.",
+      "tr": "Lütfen dur."
+    },
+    {
+      "id": "SelectionBanterNenetToGiannaFive",
+      "topic": "Selection Banter Nenet To Gianna Five",
+      "en": "Now.",
+      "tr": "Şimdi."
+    },
+    {
+      "id": "EntryBanterVinderiNenetReply",
+      "topic": "Entry Banter Vinderi Nenet Reply",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "id": "EntryBanterVinderiNenetReplyTwo",
+      "topic": "Entry Banter Vinderi Nenet Reply Two",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "id": "EntryBanterVinderiNenetReplyThree",
+      "topic": "Entry Banter Vinderi Nenet Reply Three",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "id": "EntryBanterVinderiNenetReplyFour",
+      "topic": "Entry Banter Vinderi Nenet Reply Four",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "id": "EntryBanterVinderiNenetReplyFive",
+      "topic": "Entry Banter Vinderi Nenet Reply Five",
+      "en": "...Fine.",
+      "tr": "...Peki."
+    },
+    {
+      "id": "EntryBanterNenetToVinderi",
+      "topic": "Entry Banter Nenet To Vinderi",
+      "en": "The air is sour. Something is ami--",
+      "tr": "Hava ekşi. Bir şey ters--"
+    },
+    {
+      "id": "ExitBanterVinderiNenetReply",
+      "topic": "Exit Banter Vinderi Nenet Reply",
+      "en": "I saw everything back there.",
+      "tr": "Orada her şeyi gördüm."
+    },
+    {
+      "id": "ExitBanterVinderiNenetReplyTwo",
+      "topic": "Exit Banter Vinderi Nenet Reply Two",
+      "en": "Even that vile act, yes.",
+      "tr": "O iğrenç eylemi bile, evet."
+    },
+    {
+      "id": "ExitBanterNenetToVinderi",
+      "topic": "Exit Banter Nenet To Vinderi",
+      "en": "Victory, and yet the buzzards circle.",
+      "tr": "Zafer, ve yine de akbabalar dönüyor."
+    },
+    {
+      "id": "SelectionBanterVinderiNenetReply",
+      "topic": "Selection Banter Vinderi Nenet Reply",
+      "en": "Yes. You are required.",
+      "tr": "Evet. Gerekiyorsun."
+    },
+    {
+      "id": "SelectionBanterVinderiNenetReplyTwo",
+      "topic": "Selection Banter Vinderi Nenet Reply Two",
+      "en": "It's a building, not a bomb.",
+      "tr": "Bir bina, bomba değil."
+    },
+    {
+      "id": "SelectionBanterNenetToVinderi",
+      "topic": "Selection Banter Nenet To Vinderi",
+      "en": "Hello. Nenet is here.",
+      "tr": "Merhaba. Nenet burada."
+    },
+    {
+      "id": "SelectionBanterNenetToVinderiTwo",
+      "topic": "Selection Banter Nenet To Vinderi Two",
+      "en": "Nenet.",
+      "tr": "Nenet."
+    },
+    {
+      "id": "SelectionBanterNenetToVinderiThree",
+      "topic": "Selection Banter Nenet To Vinderi Three",
+      "en": "Oh look. You found me.",
+      "tr": "Ah bak. Beni buldun."
+    },
+    {
+      "id": "NenetIntroduction",
+      "topic": "Nenet Introduction",
+      "en": "You are an exile? Then you, too, have had your rightful home stolen from you - unless you actually committed the crimes you were accused of.\r\n\r\nBut of course you haven't. We are all innocent here, yes?",
+      "tr": "Sürgün müsün? O halde sen de hak ettiğin evi senden çalınmış gördün. Yoksa suçlandığın suçları gerçekten işlemediysen.\r\n\r\nElbette işlemedin. Hepimiz burada masumuz, öyle değil mi?"
+    },
+    {
+      "id": "NenetAboutBoss",
+      "topic": "Nenet About Boss",
+      "en": "I have been looking for someone to follow my entire life. Someone to inspire me, to give meaning and community to my days. The Boss is... to put it bluntly, not that man. However, he is better than nothing.\r\n\r\nBecause of what he has built here, we unwanted scum have what some could call a society. Here, everyone is welcome regardless of station or ability, provided they are willing to work. The Boss has made it so.",
+      "tr": "Bütün hayatım boyunca takip edecek birini arıyordum. Bana ilham verecek, günlerime anlam ve topluluk katacak birini. Patron... açıkça söylemek gerekirse o adam değil. Ama hiç yoktan iyi.\r\n\r\nBurada kurduğu şey sayesinde biz istenmeyen pislikler, bazılarının toplum diyebileceği bir şeye sahibiz. Burada çalışmaya istekli olduğu sürece herkes, makam ya da yetenek fark etmeksizin, kabul edilir. Patron bunu böyle kurdu."
+    },
+    {
+      "id": "NenetContractOneStart",
+      "topic": "Nenet Contract One Start",
+      "en": "I am honoured, exile, that one of your strength would even speak to me, let alone help me. I am an outcast, and it is that very status which drives me for this mission. I have travelled far, and for many years, to find the resources and allies to do what I intend. Here I am in this place, before you now, ready.\r\n\r\nWhere I am from, the Plains of Vastiri, the Maraketh hold no pity for the weak or the supposedly useless. The other outcasts found me and raised me, and though our lives are harsh, we have a meager culture of our own. We call ourselves the Faridun. The Maraketh believe we are worthless and flawed, but I am convinced I can prove that is not true.\r\n\r\nThere is a legend among my people of a bold warrior who tried to unite the scattered Faridun camps thousands of years ago. His name was Jamanra, and he wished only to unify us so that we might come into our own as a people. If I can prove that he existed by finding the Book of Jamanra, then I may be able to initiate a ritual challenge with the Maraketh to test Faridun warriors for worthiness. If we pass, they will have to accept us back into the lives we should have had! Will you help me win back my home, exile?",
+      "tr": "Senin gibi güçlü birinin benimle konuşması bile bana onur veriyor, sürgün, yardım etmesi şöyle dursun. Ben dışlanmışım ve bu görevi bana yaptıran işte bu durum. Yapmak istediğimi yapacak kaynakları ve müttefikleri bulmak için uzun yıllar boyunca çok yol kat ettim. İşte buradayım, şimdi karşında, hazırım.\r\n\r\nBenim geldiğim yerde, Plains of Vastiri'de, Maraketh zayıfa ya da sözde işe yaramaza acımaz. Diğer dışlananlar beni buldu ve büyüttü, hayatımız sert olsa da, kendimize ait yoksul bir kültürümüz var. Kendimize Faridun diyoruz. Maraketh bizim değersiz ve kusurlu olduğumuzu düşünüyor, ama bunun doğru olmadığını kanıtlayabileceğime ikna oldum.\r\n\r\nHalkım arasında, binlerce yıl önce dağınık Faridun kamplarını birleştirmeye çalışan cesur bir savaşçının efsanesi var. Adı Jamanra'ydı ve tek istediği bizi bir halk olarak kendi ayaklarımız üzerinde duracak şekilde birleştirmekti. Jamanra Kitabı'nı bularak onun var olduğunu kanıtlayabilirsem, Faridun savaşçılarının layık olup olmadığını sınamak için Maraketh ile bir ritüel meydan okuma başlatabilirim. Geçersek, bizi sahip olmamız gereken hayata geri kabul etmek zorunda kalacaklar! Evimi geri kazanmama yardım eder misin, sürgün?"
+    },
+    {
+      "id": "NenetContractOneEnd",
+      "topic": "Nenet Contract One End",
+      "en": "Jamanra did exist, exile... and they killed him. The Sekhemas agreed to meet with him to discuss recognizing the Faridun nation, but it was a trick. They poisoned him. The supposedly honourable high-and-mighty Maraketh poisoned our greatest leader.\r\n\r\nI suppose I should have expected nothing less from this brutal world we live in, exile. You and I know best that hope is an illusion, and that raw force is the only way to take anything for oneself. In any case, I thank you for aiding me.",
+      "tr": "Jamanra gerçekten vardı, sürgün... ve onu öldürdüler. Sekhema'lar Faridun ulusunu tanımayı görüşmek üzere onunla buluşmayı kabul etti, ama bu bir hileydi. Onu zehirlediler. Sözde onurlu, kendini beğenmiş Maraketh en büyük liderimizi zehirledi.\r\n\r\nYaşadığımız bu acımasız dünyadan daha azını beklememeliydim, sürgün. Sen ve ben umudun bir yanılsama olduğunu, kendi payına bir şey almanın tek yolunun çıplak güç olduğunu en iyi biliriz. Her halükârda, bana yardım ettiğin için teşekkür ederim."
+    },
+    {
+      "id": "NenetContractTwoStart",
+      "topic": "Nenet Contract Two Start",
+      "en": "I have come to a decision, exile. I do not believe the Maraketh will ever willingly give us a home, or let us make our own. The Book you helped me retrieve tells Jamanra's tale, but it goes a bit further than that. It also tells of his final resting place. You can already guess what I intend, yes? In this land of madness where the dead rise and legendary figures return, I have a reasonable suspicion Jamanra can be found and released from his tomb.\r\n\r\nIf the Maraketh will not listen to our peaceful pleas, then perhaps we Faridun will carve a home for ourselves on the Plains of Vastiri with the sharp edge of a sword. Jamanra can finish what he began thousands of years ago, and if he is empowered by Corruption this time around, then no cowardly poison will be able to stop him.\r\n\r\nHelp me find Jamanra in his tomb and convince him to lead our cause, exile!",
+      "tr": "Bir karara vardım, sürgün. Maraketh'in bize isteyerek bir yuva vereceğine ya da kendi yuvamızı kurmamıza izin vereceğine inanmıyorum. Almama yardım ettiğin Kitap Jamanra'nın hikâyesini anlatıyor, ama bundan biraz daha ileri gidiyor. Son yatış yerini de anlatıyor. Ne yapmayı düşündüğümü şimdiden tahmin edebilirsin, değil mi? Ölülerin dirildiği, efsanevi kişilerin geri döndüğü bu çılgınlık diyarında, Jamanra'nın bulunup mezarından salıverilebileceğinden makul bir şüphem var.\r\n\r\nMaraketh barışçıl yakarışlarımıza kulak vermezse, belki biz Faridun, Plains of Vastiri'de bir kılıcın keskin ucuyla kendimize yuva oyarız. Jamanra binlerce yıl önce başladığını bitirebilir ve bu sefer Corruption ile güçlenmişse, hiçbir korkak zehir onu durduramaz.\r\n\r\nJamanra'yı mezarında bulup davamıza önderlik etmesi için ikna etmeme yardım et, sürgün!"
+    },
+    {
+      "id": "NenetContractTwoEnd",
+      "topic": "Nenet Contract Two End",
+      "en": "Jamanra was a raving mad monster... there is no hope, exile. I appreciate your aid, but I no longer see a way forward. Who was I to think that I could change thousands of years of brutal tradition? This life of thievery and villainy is all that there is for me.\r\n\r\nI think I'm going to take refuge in mead from now on.",
+      "tr": "Jamanra çılgın bir canavardı... umut yok, sürgün. Yardımını takdir ediyorum, ama artık ileriye giden bir yol görmüyorum. Binlerce yıllık acımasız geleneği değiştirebileceğimi sanan ben kimdim? Bu hırsızlık ve alçaklık hayatı benim için tek olan.\r\n\r\nGaliba bundan sonra bal şarabına sığınacağım."
+    },
+    {
+      "id": "NenetAboutIsla",
+      "topic": "Nenet About Isla",
+      "en": "Although Isla is often distracted, she is quite kind. She has a strength I have never seen before, one born of machines and intellect rather than fighting skill. I would never admit this to anyone, of course, but her steadfast support makes this place almost feel like a home. That is, when her mechanical spider isn't chewing my belongings.",
+      "tr": "Isla sık sık dalgın olsa da çok naziktir. Daha önce hiç görmediğim bir gücü var, dövüş becerisinden çok makinelerden ve zekâdan doğan bir güç. Bunu tabii ki kimseye itiraf etmem, ama onun sarsılmaz desteği burayı neredeyse bir yuva gibi hissettiriyor. Yani mekanik örümceği eşyalarımı çiğnemediği zamanlarda."
+    },
+    {
+      "id": "NenetAboutPlainsOfVastiri",
+      "topic": "Nenet About Plains Of Vastiri",
+      "en": "It is an elegant lie, that name: the 'Plains' of Vastiri. I know it only as a harsh desert, a blasted wasteland of broken rock, crimson sands, and salted earth. Those who call it the 'Plains' see it as it was thousands of years ago. They are deluded.\r\n\r\nBut who am I to judge? I still believe I'll find a home someday, even with a face like mine. Perhaps we all need a few delusions to keep us sane. What's your flavour of madness, exile?",
+      "tr": "Zarif bir yalan bu isim: Vastiri'nin 'Plains'i. Ben onu sadece sert bir çöl olarak bilirim; kırık kayalar, kızıl kumlar ve tuzlu toprak çorak bir arazi. Ona 'Plains' diyenler, onu binlerce yıl önceki haliyle görüyor. Yanılgı içindeler.\r\n\r\nAma ben kimim ki yargılayayım? Böyle bir yüzle bile bir gün bir yuva bulacağıma hâlâ inanıyorum. Belki hepimizin aklını korumak için birkaç yanılsamaya ihtiyacı var. Senin deliliğin hangi türden, sürgün?"
+    },
+    {
+      "id": "NenetAboutStrangeVoice",
+      "topic": "Nenet About Strange Voice",
+      "en": "Sometimes, when you are near, I hear whispers. Even though I have the best ears among all these thieves, I cannot make out the words... but they sound like my constant companions - my depression, paranoia, and hatred - when I am at my worst. Be careful, exile.",
+      "tr": "Bazen yakınında olduğunda fısıltılar duyuyorum. Bu hırsızlar arasında en iyi kulaklara sahip olsam da sözcükleri çıkaramıyorum... ama en kötü hâlimdeyken sürekli yoldaşlarım olan depresyonum, paranoyam ve nefretim gibi geliyorlar. Dikkatli ol, sürgün."
+    },
+    {
+      "id": "NenetContractSelectedOne",
+      "topic": "Nenet Contract Selected One",
+      "en": "I will not fail you.",
+      "tr": "Seni yarı yolda bırakmayacağım."
+    },
+    {
+      "id": "NenetContractSelectedTwo",
+      "topic": "Nenet Contract Selected Two",
+      "en": "Lead, and I shall follow.",
+      "tr": "Öncülük et, ben izlerim."
+    },
+    {
+      "id": "NenetContractSelectedThree",
+      "topic": "Nenet Contract Selected Three",
+      "en": "Your orders shall be my law.",
+      "tr": "Emirlerin yasam olacak."
+    },
+    {
+      "id": "NenetBlueprintSelectedOne",
+      "topic": "Nenet Blueprint Selected One",
+      "en": "I will not fail the group.",
+      "tr": "Gruba ihanet etmeyeceğim."
+    },
+    {
+      "id": "NenetBlueprintSelectedTwo",
+      "topic": "Nenet Blueprint Selected Two",
+      "en": "I will do my part.",
+      "tr": "Üzerime düşeni yapacağım."
+    },
+    {
+      "id": "NenetBlueprintSelectedThree",
+      "topic": "Nenet Blueprint Selected Three",
+      "en": "You will not regret including me.",
+      "tr": "Beni dahil ettiğine pişman olmayacaksın."
+    },
+    {
+      "id": "SelectionBanterKuraiNenetReply",
+      "topic": "Selection Banter Kurai Nenet Reply",
+      "en": "Truly?",
+      "tr": "Gerçekten mi?"
+    },
+    {
+      "id": "SelectionBanterKuraiNenetReplyTwo",
+      "topic": "Selection Banter Kurai Nenet Reply Two",
+      "en": "Then I will do my best to serve!",
+      "tr": "O zaman hizmet etmek için elimden geleni yapacağım!"
+    },
+    {
+      "id": "SelectionBanterKuraiToNenetThree",
+      "topic": "Selection Banter Kurai To Nenet Three",
+      "en": "I have been requested, Kurai?",
+      "tr": "Beni mi istediler, Kurai?"
+    },
+    {
+      "id": "SelectionBanterKuraiToNenetFour",
+      "topic": "Selection Banter Kurai To Nenet Four",
+      "en": "I will not let you down.",
+      "tr": "Seni yüzüstü bırakmayacağım."
+    },
+    {
+      "id": "SelectionBanterHuckNenetReply",
+      "topic": "Selection Banter Huck Nenet Reply",
+      "en": "Reporting for duty, Captain Huck!",
+      "tr": "Göreve hazırım, Yüzbaşı Huck!"
+    },
+    {
+      "id": "SelectionBanterHuckNenetReplyTwo",
+      "topic": "Selection Banter Huck Nenet Reply Two",
+      "en": "Maybe someday, sir.",
+      "tr": "Belki bir gün, efendim."
+    },
+    {
+      "id": "SelectionBanterNenetToHuck",
+      "topic": "Selection Banter Nenet To Huck",
+      "en": "I'm ready!",
+      "tr": "Hazırım!"
+    },
+    {
+      "id": "SelectionBanterNenetToHuckTwo",
+      "topic": "Selection Banter Nenet To Huck Two",
+      "en": "Just tell me what to do!",
+      "tr": "Ne yapacağımı söyle yeter!"
+    },
+    {
+      "id": "SelectionBanterNilesNenetReply",
+      "topic": "Selection Banter Niles Nenet Reply",
+      "en": "Ah, the Templar.",
+      "tr": "Ah, Tapınakçı."
+    },
+    {
+      "id": "SelectionBanterNilesNenetReplyTwo",
+      "topic": "Selection Banter Niles Nenet Reply Two",
+      "en": "What's a god?",
+      "tr": "Tanrı nedir?"
+    },
+    {
+      "id": "SelectionBanterNenetToNiles",
+      "topic": "Selection Banter Nenet To Niles",
+      "en": "Hello. What is the plan?",
+      "tr": "Merhaba. Plan ne?"
+    },
+    {
+      "id": "SelectionBanterNenetToNilesTwo",
+      "topic": "Selection Banter Nenet To Niles Two",
+      "en": "Niles, I can feel you trying to read my thoughts.",
+      "tr": "Niles, düşüncelerimi okumaya çalıştığını hissedebiliyorum."
+    },
+    {
+      "id": "SelectionBanterNenetToNilesThree",
+      "topic": "Selection Banter Nenet To Niles Three",
+      "en": "I do not mind.",
+      "tr": "Aldırmıyorum."
+    },
+    {
+      "id": "EntryBanterNilesNenetReply",
+      "topic": "Entry Banter Niles Nenet Reply",
+      "en": "Good thing for you that I am not a man.",
+      "tr": "Senin için iyi ki erkek değilim."
+    },
+    {
+      "id": "EntryBanterNenetToNiles",
+      "topic": "Entry Banter Nenet To Niles",
+      "en": "Perhaps this is the day that we shall die.",
+      "tr": "Belki bugün öleceğimiz gündür."
+    },
+    {
+      "id": "EntryBanterNenetToNilesTwo",
+      "topic": "Entry Banter Nenet To Niles Two",
+      "en": "I shall likely let you know soon.",
+      "tr": "Muhtemelen yakında sana bildiririm."
+    },
+    {
+      "id": "EntryBanterHuckNenetReply",
+      "topic": "Entry Banter Huck Nenet Reply",
+      "en": "Like the ribcage of a dunewalker as the buzzards pick out his organs.",
+      "tr": "Akbabalar organlarını yerken bir kum yürüyücüsünün kaburga kafesi gibi."
+    },
+    {
+      "id": "EntryBanterNenetToHuck",
+      "topic": "Entry Banter Nenet To Huck",
+      "en": "Where we go, death follows swiftly.",
+      "tr": "Gittiğimiz yere ölüm hızla gelir."
+    },
+    {
+      "id": "EntryBanterNenetToHuckTwo",
+      "topic": "Entry Banter Nenet To Huck Two",
+      "en": "If you insist.",
+      "tr": "Israr edersen."
+    },
+    {
+      "id": "ExitBanterNilesNenetReply",
+      "topic": "Exit Banter Niles Nenet Reply",
+      "en": "You never asked.",
+      "tr": "Hiç sormadın."
+    },
+    {
+      "id": "ExitBanterNilesNenetReplyTwo",
+      "topic": "Exit Banter Niles Nenet Reply Two",
+      "en": "That's my favourite.",
+      "tr": "En sevdiğim bu."
+    },
+    {
+      "id": "ExitBanterNenetToNiles",
+      "topic": "Exit Banter Nenet To Niles",
+      "en": "This was a doomed run, yet we cheated fate.",
+      "tr": "Bu mahkûm bir koşuydu, yine de kaderi kandırdık."
+    },
+    {
+      "id": "ExitBanterNenetToNilesTwo",
+      "topic": "Exit Banter Nenet To Niles Two",
+      "en": "I certainly hope so.",
+      "tr": "Umarım öyledir."
+    },
+    {
+      "id": "ExitBanterHuckNenetReply",
+      "topic": "Exit Banter Huck Nenet Reply",
+      "en": "Be glad that you are not. Immortality dulls the senses. To be mortal is to feel all life has to offer.",
+      "tr": "Değilsen sevin. Ölümsüzlük duyuları köreltir. Ölümlü olmak, hayatın sunduğu her şeyi hissetmektir."
+    },
+    {
+      "id": "ExitBanterNenetToHuck",
+      "topic": "Exit Banter Nenet To Huck",
+      "en": "Death's pursuit is inescapable, but we have delayed it this day.",
+      "tr": "Ölümün takibinden kaçış yok, ama bugün onu erteledik."
+    },
+    {
+      "id": "NenetEntryBanterOne",
+      "topic": "Nenet Entry Banter One",
+      "en": "Thank you for letting me participate.",
+      "tr": "Katılmama izin verdiğin için teşekkürler."
+    },
+    {
+      "id": "NenetEntryBanterTwo",
+      "topic": "Nenet Entry Banter Two",
+      "en": "I will not let you down.",
+      "tr": "Seni yüzüstü bırakmayacağım."
+    },
+    {
+      "id": "NenetEntryBanterThree",
+      "topic": "Nenet Entry Banter Three",
+      "en": "I just want to be useful.",
+      "tr": "Sadece faydalı olmak istiyorum."
+    },
+    {
+      "id": "NenetEntryBanterFour",
+      "topic": "Nenet Entry Banter Four",
+      "en": "We will survive this. I trust.",
+      "tr": "Bunu atlatacağız. Güveniyorum."
+    },
+    {
+      "id": "NenetEntryBanterFive",
+      "topic": "Nenet Entry Banter Five",
+      "en": "We will succeed.",
+      "tr": "Başaracağız."
+    },
+    {
+      "id": "NenetExitBanterOne",
+      "topic": "Nenet Exit Banter One",
+      "en": "I knew we would make it.",
+      "tr": "Başaracağımızı biliyordum."
+    },
+    {
+      "id": "NenetExitBanterTwo",
+      "topic": "Nenet Exit Banter Two",
+      "en": "That was harrowing.",
+      "tr": "Yürek parçalayıcıydı."
+    },
+    {
+      "id": "NenetExitBanterThree",
+      "topic": "Nenet Exit Banter Three",
+      "en": "Let's return to that rat-ridden place we call home.",
+      "tr": "Yuva dediğimiz o fare dolu yere dönelim."
+    },
+    {
+      "id": "NenetExitBanterFour",
+      "topic": "Nenet Exit Banter Four",
+      "en": "I hope the Boss approves of my performance.",
+      "tr": "Umarım Patron performansımı onaylar."
+    },
+    {
+      "id": "NenetExitBanterFive",
+      "topic": "Nenet Exit Banter Five",
+      "en": "My prediction of our deaths appears to have been wrong.",
+      "tr": "Ölümümüz hakkındaki tahminim yanlış çıkmış gibi."
+    }
+  ]
+}

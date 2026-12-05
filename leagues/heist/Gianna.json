@@ -1,0 +1,762 @@
+{
+  "npc": "Gianna",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "EntryBanterTullinaGiannaReply",
+      "topic": "Entry Banter Tullina Gianna Reply",
+      "en": "Uh, yeah, but make sure it isn't actually me.",
+      "tr": "Ee, evet, ama gerçekten ben olmadığından emin ol."
+    },
+    {
+      "id": "EntryBanterGiannaToTullina",
+      "topic": "Entry Banter Gianna To Tullina",
+      "en": "Tullina...?",
+      "tr": "Tullina...?"
+    },
+    {
+      "id": "EntryBanterGiannaToTullinaTwo",
+      "topic": "Entry Banter Gianna To Tullina Two",
+      "en": "Are we... are we friends?",
+      "tr": "Biz... biz arkadaş mıyız?"
+    },
+    {
+      "id": "ExitBanterTullinaGiannaReply",
+      "topic": "Exit Banter Tullina Gianna Reply",
+      "en": "That reminds me! Tullina, I simply must know your workout regiment. Your core is to die for.",
+      "tr": "Aklıma geldi! Tullina, antrenman programını mutlaka öğrenmem lazım. Karın kasların harika."
+    },
+    {
+      "id": "ExitBanterGiannaToTullina",
+      "topic": "Exit Banter Gianna To Tullina",
+      "en": "A stellar performance! Five stars! Two thumbs up!",
+      "tr": "Muhteşem bir performans! Beş yıldız! İki başparmak yukarı!"
+    },
+    {
+      "id": "SelectionBanterTullinaGiannaReply",
+      "topic": "Selection Banter Tullina Gianna Reply",
+      "en": "Somewhere to be?",
+      "tr": "Bir yere mi yetişmen lazım?"
+    },
+    {
+      "id": "SelectionBanterTullinaGiannaReplyTwo",
+      "topic": "Selection Banter Tullina Gianna Reply Two",
+      "en": "I've always kind of enjoyed them. Feels like I only really get to talk to you during these meetings.",
+      "tr": "Hep biraz hoşuma gitti açıkçası. Seninle ancak bu toplantılarda konuşabiliyorum gibi geliyor."
+    },
+    {
+      "id": "SelectionBanterTullinaGiannaReplyThree",
+      "topic": "Selection Banter Tullina Gianna Reply Three",
+      "en": "... about...",
+      "tr": "... hakkında..."
+    },
+    {
+      "id": "SelectionBanterGiannaToTullina",
+      "topic": "Selection Banter Gianna To Tullina",
+      "en": "Hello everyone!",
+      "tr": "Herkese merhaba!"
+    },
+    {
+      "id": "SelectionBanterGiannaToKurai",
+      "topic": "Selection Banter Gianna To Kurai",
+      "en": "Plans look to be progressing nicely. Lady Kurai, while I'm here, has the Boss' schedule opened up at all?",
+      "tr": "Planlar güzel ilerliyor gibi. Leydi Kurai, madem buradayım, Patron'un programında boşluk açıldı mı?"
+    },
+    {
+      "id": "SelectionBanterGiannaToTullinaTwo",
+      "topic": "Selection Banter Gianna To Tullina Two",
+      "en": "Shame... Tullina, would you mind running lines with me later?",
+      "tr": "Yazık... Tullina, sonra benimle replik çalışır mısın?"
+    },
+    {
+      "id": "SelectionBanterGiannaToTullinaThree",
+      "topic": "Selection Banter Gianna To Tullina Three",
+      "en": "Oh...",
+      "tr": "Ah..."
+    },
+    {
+      "id": "SelectionBanterGiannaToTullinaFour",
+      "topic": "Selection Banter Gianna To Tullina Four",
+      "en": "Hooray! Best friends!",
+      "tr": "Yaşasın! En iyi arkadaşlar!"
+    },
+    {
+      "id": "ExitBanterGiannaToAdiyah",
+      "topic": "Exit Banter Gianna To Adiyah",
+      "en": "You've got quite the stature, Adiyah. Have you ever considered acting?",
+      "tr": "Boy posun yerinde, Adiyah. Hiç oyunculuk düşündün mü?"
+    },
+    {
+      "id": "ExitBanterGiannaToAdiyahTwo",
+      "topic": "Exit Banter Gianna To Adiyah Two",
+      "en": "Would you?",
+      "tr": "Yapar mıydın?"
+    },
+    {
+      "id": "ExitBanterGiannaToAdiyahThree",
+      "topic": "Exit Banter Gianna To Adiyah Three",
+      "en": "Oh... okay then...",
+      "tr": "Ah... peki o zaman..."
+    },
+    {
+      "id": "ExitBanterAdiyahGiannaReply",
+      "topic": "Exit Banter Adiyah Gianna Reply",
+      "en": "A star, as always.",
+      "tr": "Her zamanki gibi bir yıldız."
+    },
+    {
+      "id": "EntryBanterTibbsGiannaReply",
+      "topic": "Entry Banter Tibbs Gianna Reply",
+      "en": "Helps to know you're looking out for us, Tibbs.",
+      "tr": "Bizi kolladığını bilmek iyi geliyor, Tibbs."
+    },
+    {
+      "id": "EntryBanterGiannaToTibbs",
+      "topic": "Entry Banter Gianna To Tibbs",
+      "en": "How's my scary voice? You there! I'll break you in half!",
+      "tr": "Korkunç sesim nasıl? Sen orada! Seni ikiye böleceğim!"
+    },
+    {
+      "id": "ExitBanterTibbsGiannaReply",
+      "topic": "Exit Banter Tibbs Gianna Reply",
+      "en": "Thanks for keeping us all safe, big guy.",
+      "tr": "Hepimizi güvende tuttuğun için sağ ol, koca adam."
+    },
+    {
+      "id": "ExitBanterGiannaToTibbs",
+      "topic": "Exit Banter Gianna To Tibbs",
+      "en": "We did it! Three cheers! Hip-hip?",
+      "tr": "Başardık! Üç kere yaşasın! Hip-hip?"
+    },
+    {
+      "id": "ExitBanterGiannaToTibbsTwo",
+      "topic": "Exit Banter Gianna To Tibbs Two",
+      "en": "Thanks anyway.",
+      "tr": "Yine de sağ ol."
+    },
+    {
+      "id": "SelectionBanterTibbsGiannaReply",
+      "topic": "Selection Banter Tibbs Gianna Reply",
+      "en": "Tibbie! Always love a job with you.",
+      "tr": "Tibbie! Seninle iş yapmaya bayılıyorum."
+    },
+    {
+      "id": "SelectionBanterTibbsGiannaReplyTwo",
+      "topic": "Selection Banter Tibbs Gianna Reply Two",
+      "en": "Uhh, yeah, that was... a mistake.",
+      "tr": "Şey, evet, o... bir hataydı."
+    },
+    {
+      "id": "SelectionBanterTibbsGiannaReplyThree",
+      "topic": "Selection Banter Tibbs Gianna Reply Three",
+      "en": "Well, let's just say he looked a lot more than he listened.",
+      "tr": "Şöyle diyelim, dinlediğinden çok bakıyordu."
+    },
+    {
+      "id": "SelectionBanterTibbsGiannaReplyFour",
+      "topic": "Selection Banter Tibbs Gianna Reply Four",
+      "en": "Aha! Sailors...",
+      "tr": "Aha! Denizciler..."
+    },
+    {
+      "id": "SelectionBanterGiannaToTibbs",
+      "topic": "Selection Banter Gianna To Tibbs",
+      "en": "Fingers crossed this one goes better than our sewer scrape, eh, Tibbie?",
+      "tr": "Umarım bu iş lağım temizliğimizden daha iyi gider, ha Tibbie?"
+    },
+    {
+      "id": "SelectionBanterGiannaToTibbsTwo",
+      "topic": "Selection Banter Gianna To Tibbs Two",
+      "en": "Did you ever find out where those busts were?",
+      "tr": "O büstlerin nerede olduğunu hiç öğrendin mi?"
+    },
+    {
+      "id": "SelectionBanterGiannaToTibbsThree",
+      "topic": "Selection Banter Gianna To Tibbs Three",
+      "en": "That was a lot of platinum!",
+      "tr": "Çok platin vardı!"
+    },
+    {
+      "id": "SelectionBanterGiannaToTibbsFour",
+      "topic": "Selection Banter Gianna To Tibbs Four",
+      "en": "Could've bought an island with that platinum.",
+      "tr": "O platinle bir ada alınırdı."
+    },
+    {
+      "id": "SelectionBanterGiannaToKuraiTwo",
+      "topic": "Selection Banter Gianna To Kurai Two",
+      "en": "Nothing Ku.",
+      "tr": "Ku değil."
+    },
+    {
+      "id": "EntryBanterKarstGiannaReply",
+      "topic": "Entry Banter Karst Gianna Reply",
+      "en": "Improvisation! Lovely.",
+      "tr": "Doğaçlama! Harika."
+    },
+    {
+      "id": "EntryBanterGiannaToKarst",
+      "topic": "Entry Banter Gianna To Karst",
+      "en": "Stick to the script everyone.",
+      "tr": "Herkes metne sadık kalsın."
+    },
+    {
+      "id": "ExitBanterKarstGiannaReply",
+      "topic": "Exit Banter Karst Gianna Reply",
+      "en": "Count me in!",
+      "tr": "Beni de sayın!"
+    },
+    {
+      "id": "ExitBanterGiannaToKarst",
+      "topic": "Exit Banter Gianna To Karst",
+      "en": "Take a bow, everyone!",
+      "tr": "Herkes selam versin!"
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReply",
+      "topic": "Selection Banter Karst Gianna Reply",
+      "en": "Keep it in your tights, Karst.",
+      "tr": "Elini cebinde tut, Karst."
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplyTwo",
+      "topic": "Selection Banter Karst Gianna Reply Two",
+      "en": "That depends... Are you expecting something in return?",
+      "tr": "Duruma göre... Karşılığında bir şey mi bekliyorsun?"
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplyThree",
+      "topic": "Selection Banter Karst Gianna Reply Three",
+      "en": "I don't think Nenet is all that interested.",
+      "tr": "Nenet'in pek ilgilendiğini sanmıyorum."
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplyFour",
+      "topic": "Selection Banter Karst Gianna Reply Four",
+      "en": "Oh Karst, you're such a good thief! You can take anything... but a hint.",
+      "tr": "Ah Karst, ne iyi hırsızsın! Her şeyi çalarsın... bir ima hariç."
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplyFive",
+      "topic": "Selection Banter Karst Gianna Reply Five",
+      "en": "I'm... not sure you used that word ri--",
+      "tr": "Bu kelimeyi doğru kullandığından emin deği--"
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplySix",
+      "topic": "Selection Banter Karst Gianna Reply Six",
+      "en": "Oh! Were the roses from you?",
+      "tr": "Ah! Güller senden miydi?"
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplySeven",
+      "topic": "Selection Banter Karst Gianna Reply Seven",
+      "en": "The toffees?",
+      "tr": "Karamelalar mı?"
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplyEight",
+      "topic": "Selection Banter Karst Gianna Reply Eight",
+      "en": "Aww, did you get me that beautiful gown!?",
+      "tr": "Oo, o güzel elbiseyi bana sen mi aldın!?"
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplyNine",
+      "topic": "Selection Banter Karst Gianna Reply Nine",
+      "en": "Sorry?",
+      "tr": "Pardon?"
+    },
+    {
+      "id": "SelectionBanterKarstGiannaReplyTen",
+      "topic": "Selection Banter Karst Gianna Reply Ten",
+      "en": "...Oh. Yes. ...Thank you.",
+      "tr": "...Ah. Evet. ...Teşekkürler."
+    },
+    {
+      "id": "SelectionBanterGiannaToIsla",
+      "topic": "Selection Banter Gianna To Isla",
+      "en": "I'm here. Isla, will we be seeing some new inventions for this job?",
+      "tr": "Buradayım. Isla, bu iş için yeni icatlar görecek miyiz?"
+    },
+    {
+      "id": "SelectionBanterGiannaToIslaTwo",
+      "topic": "Selection Banter Gianna To Isla Two",
+      "en": "But you've tested them at least, right? ...Right? ...Isla?",
+      "tr": "Ama en azından denedin, değil mi? ...Değil mi? ...Isla?"
+    },
+    {
+      "id": "SelectionBanterIslaGiannaReply",
+      "topic": "Selection Banter Isla Gianna Reply",
+      "en": "The ones that make people sick?",
+      "tr": "İnsanı hasta edenler mi?"
+    },
+    {
+      "id": "SelectionBanterIslaGiannaReplyTwo",
+      "topic": "Selection Banter Isla Gianna Reply Two",
+      "en": "What's the difference?",
+      "tr": "Fark ne?"
+    },
+    {
+      "id": "SelectionBanterIslaGiannaReplyThree",
+      "topic": "Selection Banter Isla Gianna Reply Three",
+      "en": "Just what every man likes to see.",
+      "tr": "Her erkeğin görmek istediği şey."
+    },
+    {
+      "id": "EntryBanterGiannaToIsla",
+      "topic": "Entry Banter Gianna To Isla",
+      "en": "You know what we could really use...?",
+      "tr": "Gerçekten işimize yarayacak olan şeyi biliyor musun...?"
+    },
+    {
+      "id": "EntryBanterGiannaToIslaTwo",
+      "topic": "Entry Banter Gianna To Isla Two",
+      "en": "Yes!",
+      "tr": "Evet!"
+    },
+    {
+      "id": "EntryBanterGiannaToIslaThree",
+      "topic": "Entry Banter Gianna To Isla Three",
+      "en": "Or just a normal mirror! For makeup!",
+      "tr": "Ya da normal bir ayna! Makyaj için!"
+    },
+    {
+      "id": "EntryBanterIslaGiannaReply",
+      "topic": "Entry Banter Isla Gianna Reply",
+      "en": "Ah, but a watched rose never blossoms, my dear.",
+      "tr": "Ah, ama seyredilen gül hiç açmaz, canım."
+    },
+    {
+      "id": "EntryBanterIslaGiannaReplyTwo",
+      "topic": "Entry Banter Isla Gianna Reply Two",
+      "en": "Thank you. But seriously, if you stare at me, we WILL be caught.",
+      "tr": "Sağ ol. Ama ciddiyim, bana bakmaya devam edersen YAKALANACAĞIZ."
+    },
+    {
+      "id": "ExitBanterGiannaToIsla",
+      "topic": "Exit Banter Gianna To Isla",
+      "en": "I have to admit, engineer, you make quite the spectacle yourself sometimes!",
+      "tr": "Kabul etmeliyim ki mühendis, sen de bazen gayet gösterişli oluyorsun!"
+    },
+    {
+      "id": "ExitBanterGiannaToIslaTwo",
+      "topic": "Exit Banter Gianna To Isla Two",
+      "en": "I have so much to learn about science...",
+      "tr": "Bilimden öğreneceğim o kadar çok şey var ki..."
+    },
+    {
+      "id": "ExitBanterIslaGiannaReply",
+      "topic": "Exit Banter Isla Gianna Reply",
+      "en": "You know what? You might.",
+      "tr": "Biliyor musun? Belki de."
+    },
+    {
+      "id": "ExitBanterIslaGiannaReplyTwo",
+      "topic": "Exit Banter Isla Gianna Reply Two",
+      "en": "Normally I'd disapprove, but it's Niles, so...",
+      "tr": "Normalde onaylamazdım, ama Niles bu, o yüzden..."
+    },
+    {
+      "id": "GiannaIntroduction",
+      "topic": "Gianna Introduction",
+      "en": "Hey good lookin'. Huh. Most people recognise me. I'm Gianna. Worked a spell in the Chitus Theatre, back when you could leave your house without being followed by Templar secret police. I was Shavronne in <italic>{An Axiom Tragedy}. I played Dialla, the Gemling Queen, in <italic>{Purity Tales}, and the fair lady Merveil in <italic>{Daresso and Merveil}, for which I was very nearly nominated to receive a 'Tario. \r\n\r\nNo? Not a fan of the theatre, I suppose? That's-... That's fine. That act of my story has drawn to a close anyway, but I'm always looking for the next great role. Nothing's quite so thrilling as immersing oneself among the people, and seeing if you can, in fact, pass for the real deal.",
+      "tr": "Hey, yakışıklı. Ha. Çoğu insan beni tanır. Ben Gianna. Chitus Tiyatrosu'nda çalıştım, Tapınakçı gizli polisi peşinde olmadan evden çıkabildiğin zamanlarda. <italic>{An Axiom Tragedy}'de Shavronne'dum. <italic>{Purity Tales}'te Gemling Kraliçesi Dialla'yı, <italic>{Daresso and Merveil}'de de güzel hanım Merveil'i oynadım; o yüzden bir 'Tario'ya aday gösterilmeme ramak kaldı.\r\n\r\nHayır mı? Tiyatro sevmiyor musun yoksa? Önemli... önemli değil. Hikâyemin o perdesi zaten kapandı, ama hep bir sonraki büyük rolü arıyorum. İnsanların arasına karışıp gerçeğinden ayırt edilip edilemeyeceğini görmek gibi heyecanlı bir şey yok."
+    },
+    {
+      "id": "GiannaAboutBoss",
+      "topic": "Gianna About Boss",
+      "en": "I wasn't exactly planning on a life of crime. Yes, most in my profession do end up begging or stealing, but my career was on the up and up, until I was accused of <italic>{Pecuniary Lust} and exiled.\r\n\r\nIt just so happens that the Boss, cultural elite that he is, saw me in a few shows. He must have noticed my ability to fully embody any role, to become not just the character, but the person. I'm told he was a practitioner of the performing arts himself, in his youth. Obviously, he has a keen eye for talent. \r\n\r\nI'm dying to perform a dialogue with him. Good material is hard to come by 'round here, but I did find a piece by a Bestel floating in the foam. Not particularly engaging, and a frankly unhealthy focus on the female lead's figure in the stage direction, but it's something, at least.\r\n\r\nAlas, Kurai maintains the Boss' schedule, and I'm told he is booked up indefinitely. Imagine having lucrative work for months to come! A performer can only dream...",
+      "tr": "Hayat boyu suç işlemeyi planlamıyordum, doğrusu. Mesleğimdekilerin çoğu dilenmeye ya da çalmaya düşer, evet, ama benim kariyerim yükselişteydi; <italic>{Parasal Şehvet} suçlamasıyla sürgüne gönderilene kadar.\r\n\r\nBir de baktım, Patron, kültürlü seçkin biri olarak, birkaç oyunumu izlemiş. Her rolün içine tamamen girebildiğimi, karakter değil, o kişi olabildiğimi fark etmiş olmalı. Gençliğinde sahne sanatlarıyla uğraştığını söylüyorlar. Yeteneği görmekte gözü keskin, belli ki.\r\n\r\nOnunla bir diyalog oynamaya can atıyorum. Buralarda iyi malzeme bulmak zor, ama köpüklerin arasında yüzen bir Bestel eseri buldum. Pek sürükleyici değil, rejinotlarda başrol kadının vücuduna açıkçası sağlıksız bir takıntı var, ama en azından bir şey.\r\n\r\nHeyhat, Patron'un programını Kurai tutuyor ve bana süresiz dolu olduğunu söylediler. Aylarca sürecek kazançlı bir işin olmasını bir düşünsene! Bir oyuncu ancak hayal edebilir..."
+    },
+    {
+      "id": "GiannaContractOne",
+      "topic": "Gianna Contract One",
+      "en": "Just my luck! Of course you are put on my contract. Do you even know anything about the theatre? The cursed play? The one no performer should ever name, lest they end up consumed by the phantom that haunts it?\r\n\r\nIt's said that the play's author wrote it while high as an eagle on ergot. He didn't know, of course, and died upon penning the final word. \r\n\r\nThe play, whose name I shall not utter, is about a beautiful young lady who finds herself swept into a world beneath the sands of the Vastiri, where the dead have built a city of bones. She marries a statue, becomes the queen of this city, and then her skin peels off and a hundred little versions of her spill out. Completely nutty. \r\n\r\nIt's locked up with the rest of the works deemed distasteful by the Templar, and I simply must have it.",
+      "tr": "Tam benim şansım! Tabii ki benim Contract'ıma sen verilirsin. Tiyatro hakkında bir şey biliyor musun hiç? Lanetli oyunu? Hiçbir oyuncunun adını anmaması gereken, yoksa onu perileyen hayalet tarafından yutulacağı oyunu?\r\n\r\nDerler ki oyunun yazarı onu çavdar mahmuzu yüzünden kafası bulutlarda yazmış. Tabii bilmiyordu; son kelimeyi yazar yazmaz öldü.\r\n\r\nAdını ağzıma almayacağım oyun, Vastiri'nin kumlarının altında ölülerin kemikten bir şehir kurduğu bir dünyaya sürüklenen güzel genç bir hanımla ilgili. Bir heykelle evleniyor, o şehrin kraliçesi oluyor, sonra derisi soyuluyor ve içinden yüzlerce küçük kendisi dökülüyor. Tam bir delilik.\r\n\r\nTapınakçıların uygunsuz bulduğu diğer eserlerle birlikte kilit altında ve onu mutlaka elde etmeliyim."
+    },
+    {
+      "id": "GiannaContractOneEnd",
+      "topic": "Gianna Contract One End",
+      "en": "<italic>{Marilla turns to her beloved's unmoving face and speaks the blessed words:\r\n\r\nMarilla: Two into one, one into many, to churn the world beneath the crashing dunes. \r\n\r\nMarilla's body shatters like porcelain, each fragment becoming Marilla. Each new Marilla shatters again, and again, each fragment becomes whole. The stage is flooded by Marilla. All is Marilla. The statue rises and exits stage right. \r\n\r\nFin.}\r\n\r\nWow. I mean... wow. That was something! Right? That... that was something, right? \r\n\r\nI think I might just stick to the unbanned works for a little while, actually. Thanks, though.",
+      "tr": "<italic>{Marilla sevgilisinin kıpırtısız yüzüne dönüp mübarek sözleri söyler:\r\n\r\nMarilla: İkiden bire, birden çoğa, gürleyen kumulların altındaki dünyayı çalkalamak için.\r\n\r\nMarilla'nın bedeni porselen gibi parçalanır, her parça yine Marilla olur. Her yeni Marilla tekrar tekrar parçalanır, her parça yeniden bütünleşir. Sahneyi Marilla basar. Her şey Marilla'dır. Heykel kalkar ve sahnenin sağından çıkar.\r\n\r\nSon.}\r\n\r\nVay. Yani... vay. Bu bir şeydi! Değil mi? Bu... bu bir şeydi, değil mi?\r\n\r\nGaliba bir süre yasaklanmamış eserlere bağlı kalsam daha iyi olacak. Yine de sağ ol."
+    },
+    {
+      "id": "GiannaContractTwo",
+      "topic": "Gianna Contract Two",
+      "en": "You're handling my contract again? I thought I specifically requested someone with a working understanding of the arts! Fine, fine. It's just a job. Well, I'm sure you've done the necessary reading, but I'm dying to gab a bit. \r\n\r\nWhen I worked with the Theopolis Thespian Society, there was an old, old, <italic>{old} woman. I mean, at <italic>{least} forty. She was our seamstress. She created these costumes that looked just like the real thing. Blackguard uniforms, Templar outfits, you name it. Well, one day she vanished, but the costumes remained. \r\n\r\nI want to get ahold of that old woman's costumes. They were just so... believable! With those, it'll be much easier to slip into a role undetected.",
+      "tr": "Yine benim Contract'ımla mı ilgileniyorsun? Sanatlardan anlayan birini özellikle istemiştim! Neyse, neyse. Sonuçta bu bir iş. Gerekli okumaları yaptığına eminim, ama biraz gevezelik etmeye can atıyorum.\r\n\r\nTheopolis Thespian Society'de çalışırken eski, çok eski, <italic>{eski} bir kadın vardı. Yani en <italic>{az} kırk yaşında. Terzimizdi. Gerçeğinden ayırt edilmeyen kostümler yapardı. Blackguard üniformaları, Tapınakçı kıyafetleri, ne istersen. Bir gün ortadan kayboldu, ama kostümler kaldı.\r\n\r\nO yaşlı kadının kostümlerini ele geçirmek istiyorum. Çok... inandırıcıydılar! Onlarla fark edilmeden bir role girmek çok daha kolay olacak."
+    },
+    {
+      "id": "GiannaContractTwoEnd",
+      "topic": "Gianna Contract Two End",
+      "en": "I don't know how she did it. Each outfit so perfectly matches the original piece. It's almost as if-...what!? <italic>{Property of Templar Logistics Office}!? They're the genuine article! That woman stole real bloody uniforms! Well, I guess that explains why they always looked so genuine. It also explains why we didn't ever see her again. \r\n\r\nOh well, her loss is our gain!",
+      "tr": "Nasıl yaptığını anlamıyorum. Her kıyafet orijinalinin tıpatıp aynısı. Sanki-... ne!? <italic>{Tapınakçı Lojistik Dairesi Malıdır}!? Bunlar gerçek! O kadın gerçek üniformaları çalmış, kahretsin! E, kostümlerin hep neden o kadar gerçek göründüğü de anlaşıldı. Onu bir daha neden görmediğimiz de.\r\n\r\nNeyse, onun kaybı bizim kazancımız!"
+    },
+    {
+      "id": "IntroductionVinderiGiannaReply",
+      "topic": "Introduction Vinderi Gianna Reply",
+      "en": "Gianna.",
+      "tr": "Gianna."
+    },
+    {
+      "id": "IntroductionVinderiGiannaReplyTwo",
+      "topic": "Introduction Vinderi Gianna Reply Two",
+      "en": "Performer. Actress.",
+      "tr": "Oyuncu. Aktris."
+    },
+    {
+      "id": "IntroductionVinderiGiannaReplyThree",
+      "topic": "Introduction Vinderi Gianna Reply Three",
+      "en": "We met when Vinderi was hired to do the pyrotechnics for a production. He set the curtains on fire, but no one died. I'm here to help you with this job. And other jobs, later. If you want.",
+      "tr": "Vinderi bir yapımda piroteknik için tutulduğunda tanıştık. Perdeleri tutuşturdu ama kimse ölmedi. Bu işte sana yardım etmek için buradayım. Sonra da başka işlerde. İstersen."
+    },
+    {
+      "id": "IntroductionVinderiGiannaReplyFour",
+      "topic": "Introduction Vinderi Gianna Reply Four",
+      "en": "I think that covers it. Thanks, Vin.",
+      "tr": "Sanırım hepsi bu. Sağ ol, Vin."
+    },
+    {
+      "id": "EntryBanterGiannaToVinderi",
+      "topic": "Entry Banter Gianna To Vinderi",
+      "en": "Vinderi, ever thought about a keg that makes a lot of smoke but no explosion?",
+      "tr": "Vinderi, hiç çok duman çıkarıp patlamayan bir fıçı düşündün mü?"
+    },
+    {
+      "id": "EntryBanterGiannaToNenet",
+      "topic": "Entry Banter Gianna To Nenet",
+      "en": "They say all the world's a stage...",
+      "tr": "Derler ki bütün dünya bir sahnedir..."
+    },
+    {
+      "id": "EntryBanterGiannaToNiles",
+      "topic": "Entry Banter Gianna To Niles",
+      "en": "Job first, joking around afterwards.",
+      "tr": "Önce iş, şakalar sonra."
+    },
+    {
+      "id": "EntryBanterGiannaToNilesTwo",
+      "topic": "Entry Banter Gianna To Niles Two",
+      "en": "Niles! I said save it for later!",
+      "tr": "Niles! Sonraya sakla dedim!"
+    },
+    {
+      "id": "EntryBanterGiannaToHuck",
+      "topic": "Entry Banter Gianna To Huck",
+      "en": "Break a leg, everyone!",
+      "tr": "Herkese bol şans!"
+    },
+    {
+      "id": "EntryBanterVinderiGiannaReply",
+      "topic": "Entry Banter Vinderi Gianna Reply",
+      "en": "Oh, the Wilted Quill? Yeah, burnt down.",
+      "tr": "Ah, Wilted Quill mi? Evet, yandı."
+    },
+    {
+      "id": "EntryBanterNenetGiannaReply",
+      "topic": "Entry Banter Nenet Gianna Reply",
+      "en": "Yeah, but, acting... that endures. People care about good acting. The universe cares about good acting.",
+      "tr": "Evet ama, oyunculuk... o kalıcı. İnsanlar iyi oyunculuğu önemser. Evren iyi oyunculuğu önemser."
+    },
+    {
+      "id": "EntryBanterNilesGiannaReply",
+      "topic": "Entry Banter Niles Gianna Reply",
+      "en": "Good, I was planning to hold you responsible too.",
+      "tr": "İyi, seni de sorumlu tutmayı planlıyordum."
+    },
+    {
+      "id": "EntryBanterHuckGiannaReply",
+      "topic": "Entry Banter Huck Gianna Reply",
+      "en": "Actually, I auditioned! ... and I got the role.",
+      "tr": "Aslında ben seçmelere girdim! ... ve rolü aldım."
+    },
+    {
+      "id": "ExitBanterGiannaToVinderi",
+      "topic": "Exit Banter Gianna To Vinderi",
+      "en": "Encore! Encore!",
+      "tr": "Bis! Bis!"
+    },
+    {
+      "id": "ExitBanterGiannaToNenet",
+      "topic": "Exit Banter Gianna To Nenet",
+      "en": "A performance worthy of an audience! Do they have plays where you're from Nenet?",
+      "tr": "Seyirciye layık bir performans! Senin oralarda tiyatro var mı, Nenet?"
+    },
+    {
+      "id": "ExitBanterGiannaToNenetTwo",
+      "topic": "Exit Banter Gianna To Nenet Two",
+      "en": "How do you stay entertained?",
+      "tr": "Nasıl eğleniyorsun?"
+    },
+    {
+      "id": "ExitBanterGiannaToNiles",
+      "topic": "Exit Banter Gianna To Niles",
+      "en": "That went so well I could kiss someone!",
+      "tr": "O kadar güzel gitti ki birini öpebilirim!"
+    },
+    {
+      "id": "ExitBanterGiannaToNilesTwo",
+      "topic": "Exit Banter Gianna To Niles Two",
+      "en": "Oh, but Niles, what if I accidentally turn you into a prince? I sure would miss you.",
+      "tr": "Ah, ama Niles, ya yanlışlıkla seni prense çevirirsem? Seni gerçekten özlerdim."
+    },
+    {
+      "id": "ExitBanterGiannaToHuck",
+      "topic": "Exit Banter Gianna To Huck",
+      "en": "Did you see me in there? Damn, I'm good.",
+      "tr": "Orada beni gördün mü? Vay, ne iyiyim."
+    },
+    {
+      "id": "ExitBanterVinderiGiannaReply",
+      "topic": "Exit Banter Vinderi Gianna Reply",
+      "en": "Honestly? That went too smoothly. If one of us had died, that would have been dramatic!",
+      "tr": "Dürüst olayım mı? Fazla pürüzsüz gitti. Birimiz ölseydi çok dramatik olurdu!"
+    },
+    {
+      "id": "ExitBanterNenetGiannaReply",
+      "topic": "Exit Banter Nenet Gianna Reply",
+      "en": "Five stars. The thumbs are a different thing.",
+      "tr": "Beş yıldız. Başparmaklar ayrı mesele."
+    },
+    {
+      "id": "ExitBanterNilesGianaReply",
+      "topic": "Exit Banter Niles Giana Reply",
+      "en": "(<italic>{Laughs}) I can't remember the last time I laughed that hard! Thanks Niles!",
+      "tr": "(<italic>{Güler}) En son ne zaman bu kadar güldüğümü hatırlamıyorum! Sağ ol Niles!"
+    },
+    {
+      "id": "ExitBanterHuckGianaReply",
+      "topic": "Exit Banter Huck Giana Reply",
+      "en": "Huh!? We did great!",
+      "tr": "Ne!? Harika iş çıkardık!"
+    },
+    {
+      "id": "ExitBanterHuckGianaReplyTwo",
+      "topic": "Exit Banter Huck Giana Reply Two",
+      "en": "Okay. Okay.",
+      "tr": "Tamam. Tamam."
+    },
+    {
+      "id": "SelectionBanterKuraiToGianna",
+      "topic": "Selection Banter Kurai To Gianna",
+      "en": "Always nice to be invited!",
+      "tr": "Davet edilmek hep hoş!"
+    },
+    {
+      "id": "SelectionBanterKuraiToGiannaTwo",
+      "topic": "Selection Banter Kurai To Gianna Two",
+      "en": "Say, before we get too deep into this, do you think my role could use an accent?",
+      "tr": "Şey, işin içine bu kadar girmeden önce, rolüm için bir aksan iyi olur mu sence?"
+    },
+    {
+      "id": "SelectionBanterKuraiToGiannaThree",
+      "topic": "Selection Banter Kurai To Gianna Three",
+      "en": "Oh! What about a limp? Or an eyepatch!",
+      "tr": "Ah! Peki ya topallama? Ya da göz bandı!"
+    },
+    {
+      "id": "SelectionBanterKuraiToGiannaFour",
+      "topic": "Selection Banter Kurai To Gianna Four",
+      "en": "I'm Big Toe Gren, Captain of the Salty Hound.",
+      "tr": "Ben Big Toe Gren, Salty Hound'un Kaptanı."
+    },
+    {
+      "id": "SelectionBanterGiannaToVinderi",
+      "topic": "Selection Banter Gianna To Vinderi",
+      "en": "Your star has arrived.",
+      "tr": "Yıldızınız geldi."
+    },
+    {
+      "id": "SelectionBanterGiannaToVinderiTwo",
+      "topic": "Selection Banter Gianna To Vinderi Two",
+      "en": "No, no! Vin! Me! I mean me!",
+      "tr": "Hayır, hayır! Vin! Ben! Yani ben!"
+    },
+    {
+      "id": "SelectionBanterGiannaToVinderiThree",
+      "topic": "Selection Banter Gianna To Vinderi Three",
+      "en": "What did you think was happening?",
+      "tr": "Ne olduğunu sanıyordun?"
+    },
+    {
+      "id": "SelectionBanterGiannaToNenet",
+      "topic": "Selection Banter Gianna To Nenet",
+      "en": "Hello all! Did I miss anything important?",
+      "tr": "Herkese merhaba! Önemli bir şey kaçırdım mı?"
+    },
+    {
+      "id": "SelectionBanterGiannaToNenetTwo",
+      "topic": "Selection Banter Gianna To Nenet Two",
+      "en": "Oh. Can you catch me up?",
+      "tr": "Ah. Bana özetler misin?"
+    },
+    {
+      "id": "SelectionBanterGiannaToNenetThree",
+      "topic": "Selection Banter Gianna To Nenet Three",
+      "en": "... Oh, is that it?",
+      "tr": "... Ah, bu kadar mı?"
+    },
+    {
+      "id": "SelectionBanterGiannaToNenetFour",
+      "topic": "Selection Banter Gianna To Nenet Four",
+      "en": "Well, uh, thank you Nenet. Very concise.",
+      "tr": "Şey, teşekkürler Nenet. Çok kısa ve öz."
+    },
+    {
+      "id": "SelectionBanterNilesGiannaReplyTwo",
+      "topic": "Selection Banter Niles Gianna Reply Two",
+      "en": "How are you?",
+      "tr": "Nasılsın?"
+    },
+    {
+      "id": "SelectionBanterNilesGiannaReplyThree",
+      "topic": "Selection Banter Niles Gianna Reply Three",
+      "en": "Not quite...",
+      "tr": "Pek değil..."
+    },
+    {
+      "id": "SelectionBanterNilesGiannaReplyFour",
+      "topic": "Selection Banter Niles Gianna Reply Four",
+      "en": "Almost there...",
+      "tr": "Neredeyse oldu..."
+    },
+    {
+      "id": "SelectionBanterNilesGiannaReplyFive",
+      "topic": "Selection Banter Niles Gianna Reply Five",
+      "en": "There it is.",
+      "tr": "İşte oldu."
+    },
+    {
+      "id": "SelectionBanterNilesGiannaReplySix",
+      "topic": "Selection Banter Niles Gianna Reply Six",
+      "en": "So wonderful.",
+      "tr": "Çok güzel."
+    },
+    {
+      "id": "SelectionBanterGiannaToHuck",
+      "topic": "Selection Banter Gianna To Huck",
+      "en": "Hello everyone!",
+      "tr": "Herkese merhaba!"
+    },
+    {
+      "id": "SelectionBanterGiannaToHuckTwo",
+      "topic": "Selection Banter Gianna To Huck Two",
+      "en": "Your armour is looking sooo shiny today Huck.",
+      "tr": "Zırhın bugün çooook parlak görünüyor, Huck."
+    },
+    {
+      "id": "SelectionBanterGiannaToHuckThree",
+      "topic": "Selection Banter Gianna To Huck Three",
+      "en": "Can't wait to see what's underneath.",
+      "tr": "Altında ne olduğunu görmek için sabırsızlanıyorum."
+    },
+    {
+      "id": "SelectionBanterKuraiGiannaReplyFive",
+      "topic": "Selection Banter Kurai Gianna Reply Five",
+      "en": "Thanks, lady Kurai. Good role for me today?",
+      "tr": "Sağ ol, leydi Kurai. Bugün bana iyi bir rol var mı?"
+    },
+    {
+      "id": "SelectionBanterKuraiGiannaReplySix",
+      "topic": "Selection Banter Kurai Gianna Reply Six",
+      "en": "Ah, of course.",
+      "tr": "Ah, tabii."
+    },
+    {
+      "id": "SelectionBanterVinderiGiannaReply",
+      "topic": "Selection Banter Vinderi Gianna Reply",
+      "en": "No, wait, you're meant to be here. We're planning a heist!",
+      "tr": "Hayır, dur, burada olman gerekiyor. Heist planlıyoruz!"
+    },
+    {
+      "id": "SelectionBanterVinderiGiannaReplyTwo",
+      "topic": "Selection Banter Vinderi Gianna Reply Two",
+      "en": "What'd you have on?",
+      "tr": "Üstünde ne vardı?"
+    },
+    {
+      "id": "SelectionBanterVinderiGiannaReplyThree",
+      "topic": "Selection Banter Vinderi Gianna Reply Three",
+      "en": "No, I mean, what were you doing later today?",
+      "tr": "Hayır, yani bugün sonra ne yapıyordun demek istedim."
+    },
+    {
+      "id": "SelectionBanterNenetGiannaReply",
+      "topic": "Selection Banter Nenet Gianna Reply",
+      "en": "Nenet! Mind if I practise your accent?",
+      "tr": "Nenet! Aksanını denememin sakıncası var mı?"
+    },
+    {
+      "id": "SelectionBanterNenetGiannaReplyTwo",
+      "topic": "Selection Banter Nenet Gianna Reply Two",
+      "en": "I suppohz noht.",
+      "tr": "Sanmzm."
+    },
+    {
+      "id": "SelectionBanterNenetGiannaReplyThree",
+      "topic": "Selection Banter Nenet Gianna Reply Three",
+      "en": "Eckchully, I tink I do mind.",
+      "tr": "Aslında, galiba var."
+    },
+    {
+      "id": "SelectionBanterNenetGiannaReplyFour",
+      "topic": "Selection Banter Nenet Gianna Reply Four",
+      "en": "Plez st--.",
+      "tr": "Lüt--."
+    },
+    {
+      "id": "SelectionBanterNenetGiannaReplyFive",
+      "topic": "Selection Banter Nenet Gianna Reply Five",
+      "en": "Oh. Apologies.",
+      "tr": "Ah. Özür dilerim."
+    },
+    {
+      "id": "SelectionBanterNilesGiannaReply",
+      "topic": "Selection Banter Niles Gianna Reply",
+      "en": "Niles, please carefully consider--",
+      "tr": "Niles, lütfen iyice düşün--"
+    },
+    {
+      "id": "SelectionBanterHuckGiannaReply",
+      "topic": "Selection Banter Huck Gianna Reply",
+      "en": "To stay handsome!",
+      "tr": "Yakışıklı kalmak için!"
+    },
+    {
+      "id": "SelectionBanterHuckGiannaReplyTwo",
+      "topic": "Selection Banter Huck Gianna Reply Two",
+      "en": "Keep being cute!",
+      "tr": "Sevimli kalmaya devam et!"
+    },
+    {
+      "id": "SelectionBanterHuckGiannaReplyThree",
+      "topic": "Selection Banter Huck Gianna Reply Three",
+      "en": "Focus on that bu--",
+      "tr": "Şuna odaklan, bu--"
+    },
+    {
+      "id": "GiannaSelectedForContract1",
+      "topic": "Gianna Selected For Contract 1",
+      "en": "A star, as always!",
+      "tr": "Her zamanki gibi bir yıldız!"
+    },
+    {
+      "id": "GiannaSelectedForContract2",
+      "topic": "Gianna Selected For Contract 2",
+      "en": "Your star has arrived!",
+      "tr": "Yıldızınız geldi!"
+    },
+    {
+      "id": "GiannaSelectedForContract3",
+      "topic": "Gianna Selected For Contract 3",
+      "en": "I'm here!",
+      "tr": "Buradayım!"
+    },
+    {
+      "id": "GiannaSelectedForContract4",
+      "topic": "Gianna Selected For Contract 4",
+      "en": "Oh, okay then!",
+      "tr": "Ah, peki o zaman!"
+    }
+  ]
+}

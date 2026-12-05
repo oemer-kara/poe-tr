@@ -1,0 +1,666 @@
+{
+  "npc": "TibbsWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "TibbsForcingObstacleOne",
+      "topic": "Tibbs Forcing Obstacle One",
+      "en": "Right.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "TibbsForcingObstacleTwo",
+      "topic": "Tibbs Forcing Obstacle Two",
+      "en": "On it, boss.",
+      "tr": "Üzerindeyim, patron."
+    },
+    {
+      "id": "TibbsForcingObstacleThree",
+      "topic": "Tibbs Forcing Obstacle Three",
+      "en": "Easy.",
+      "tr": "Kolay."
+    },
+    {
+      "id": "TibbsForcingObstacleFour",
+      "topic": "Tibbs Forcing Obstacle Four",
+      "en": "Lemme jus' get this outta the way for ya.",
+      "tr": "Bunu senin için yoldan çekeyim."
+    },
+    {
+      "id": "TibbsForcingObstacleFive",
+      "topic": "Tibbs Forcing Obstacle Five",
+      "en": "Won't be a jiff.",
+      "tr": "Bir dakika sürmez."
+    },
+    {
+      "id": "TibbsForcingObstacleSix",
+      "topic": "Tibbs Forcing Obstacle Six",
+      "en": "Oh, I'm going to be sore tomorrow.",
+      "tr": "Yarın her yerim ağrıyacak."
+    },
+    {
+      "id": "TibbsDemolitionOne",
+      "topic": "Tibbs Demolition One",
+      "en": "Consider it gone.",
+      "tr": "Gitti say."
+    },
+    {
+      "id": "TibbsDemolitionTwo",
+      "topic": "Tibbs Demolition Two",
+      "en": "Oughta be quick.",
+      "tr": "Hızlı olmalı."
+    },
+    {
+      "id": "TibbsDemolitionThree",
+      "topic": "Tibbs Demolition Three",
+      "en": "Looks fragile enough...",
+      "tr": "Yeterince kırılgan görünüyor..."
+    },
+    {
+      "id": "TibbsDemolitionFour",
+      "topic": "Tibbs Demolition Four",
+      "en": "If it ain't broke, it will be...",
+      "tr": "Bozuk değilse bozulacak..."
+    },
+    {
+      "id": "TibbsDemolitionFive",
+      "topic": "Tibbs Demolition Five",
+      "en": "This one might take a bit, but we'll get there.",
+      "tr": "Bu biraz sürebilir, ama hallederiz."
+    },
+    {
+      "id": "TibbsDemolitionSix",
+      "topic": "Tibbs Demolition Six",
+      "en": "I think it'd look better in pieces too.",
+      "tr": "Bence parçalar halinde daha da güzel görünür."
+    },
+    {
+      "id": "TibbsBusyOne",
+      "topic": "Tibbs Busy One",
+      "en": "One sec.",
+      "tr": "Bir saniye."
+    },
+    {
+      "id": "TibbsBusyTwo",
+      "topic": "Tibbs Busy Two",
+      "en": "In the middle of something here.",
+      "tr": "Burada bir şeyin ortasındayım."
+    },
+    {
+      "id": "TibbsBusyThree",
+      "topic": "Tibbs Busy Three",
+      "en": "Can it wait?",
+      "tr": "Bekleyebilir mi?"
+    },
+    {
+      "id": "TibbsBusyFour",
+      "topic": "Tibbs Busy Four",
+      "en": "Mate, I'm busy.",
+      "tr": "Ahbap, meşgulüm."
+    },
+    {
+      "id": "TibbsBusyFive",
+      "topic": "Tibbs Busy Five",
+      "en": "When I'm done with this, yeah?",
+      "tr": "Bununla işim bitince, olur mu?"
+    },
+    {
+      "id": "TibbsInterruptedOne",
+      "topic": "Tibbs Interrupted One",
+      "en": "Ugh! Little help here?",
+      "tr": "Ugh! Biraz yardım?"
+    },
+    {
+      "id": "TibbsInterruptedTwo",
+      "topic": "Tibbs Interrupted Two",
+      "en": "Oi, I'm getting hit!",
+      "tr": "Hey, vuruluyorum!"
+    },
+    {
+      "id": "TibbsInterruptedThree",
+      "topic": "Tibbs Interrupted Three",
+      "en": "Get the bastards off me!",
+      "tr": "Bu piçleri üstümden alın!"
+    },
+    {
+      "id": "TibbsInterruptedFour",
+      "topic": "Tibbs Interrupted Four",
+      "en": "Damn. Help!",
+      "tr": "Lanet. İmdat!"
+    },
+    {
+      "id": "TibbsCombatStartOne",
+      "topic": "Tibbs Combat Start One",
+      "en": "Should've ignored the noise, mate.",
+      "tr": "Gürültüyü görmezden gelmeliydin, ahbap."
+    },
+    {
+      "id": "TibbsCombatStartTwo",
+      "topic": "Tibbs Combat Start Two",
+      "en": "You ain't gonna like this.",
+      "tr": "Bunu sevmeyeceksin."
+    },
+    {
+      "id": "TibbsCombatStartThree",
+      "topic": "Tibbs Combat Start Three",
+      "en": "Heads up, we got trouble!",
+      "tr": "Dikkat, başımız dertte!"
+    },
+    {
+      "id": "TibbsCombatStartFour",
+      "topic": "Tibbs Combat Start Four",
+      "en": "Hate this part of the job.",
+      "tr": "İşin bu kısmından nefret ediyorum."
+    },
+    {
+      "id": "TibbsCombatStartFive",
+      "topic": "Tibbs Combat Start Five",
+      "en": "You're gonna be sorry. Then I'm gonna be sorry.",
+      "tr": "Pişman olacaksın. Sonra ben pişman olacağım."
+    },
+    {
+      "id": "TibssCombatEndOne",
+      "topic": "Tibss Combat End One",
+      "en": "Right, well, carry on I guess.",
+      "tr": "Peki, devam edin sanırım."
+    },
+    {
+      "id": "TibssCombatEndTwo",
+      "topic": "Tibss Combat End Two",
+      "en": "Good stuff.",
+      "tr": "İyi iş."
+    },
+    {
+      "id": "TibssCombatEndThree",
+      "topic": "Tibss Combat End Three",
+      "en": "Least we ain't cleaning up.",
+      "tr": "En azından temizlik yapmıyoruz."
+    },
+    {
+      "id": "TibssCombatEndFour",
+      "topic": "Tibss Combat End Four",
+      "en": "Keep it quick and quiet.",
+      "tr": "Hızlı ve sessiz olun."
+    },
+    {
+      "id": "TibssCombatEndFive",
+      "topic": "Tibss Combat End Five",
+      "en": "...Sorry.",
+      "tr": "...Pardon."
+    },
+    {
+      "id": "TibbsLootingOne",
+      "topic": "Tibbs Looting One",
+      "en": "Not too shabby, mate.",
+      "tr": "Hiç fena değil, ahbap."
+    },
+    {
+      "id": "TibbsLootingTwo",
+      "topic": "Tibbs Looting Two",
+      "en": "Nice piece.",
+      "tr": "Güzel parça."
+    },
+    {
+      "id": "TibbsLootingThree",
+      "topic": "Tibbs Looting Three",
+      "en": "Now who just leaves something like that lying around?",
+      "tr": "Böyle bir şeyi kim ortada bırakır ki?"
+    },
+    {
+      "id": "TibbsLootingFour",
+      "topic": "Tibbs Looting Four",
+      "en": "That is a keeper.",
+      "tr": "Bu saklanır."
+    },
+    {
+      "id": "TibbsLootingFive",
+      "topic": "Tibbs Looting Five",
+      "en": "Oh, know a girl who'd love that.",
+      "tr": "Ah, bunu çok seveceğini bildiğim bir kız var."
+    },
+    {
+      "id": "TibbsAlertThresholdOne",
+      "topic": "Tibbs Alert Threshold One",
+      "en": "We've gotta keep it down.",
+      "tr": "Sessiz olmalıyız."
+    },
+    {
+      "id": "TibbsAlertThresholdTwo",
+      "topic": "Tibbs Alert Threshold Two",
+      "en": "I'm gettin' a bad feeling, mate.",
+      "tr": "İçimde kötü bir his var, ahbap."
+    },
+    {
+      "id": "TibbsAlertThresholdThree",
+      "topic": "Tibbs Alert Threshold Three",
+      "en": "Reckon we're cutting it close now.",
+      "tr": "Sanırım şimdi iyice ince eleyip sık dokuyoruz."
+    },
+    {
+      "id": "TibbsAlertThresholdFour",
+      "topic": "Tibbs Alert Threshold Four",
+      "en": "Right, we gotta make tracks soon.",
+      "tr": "Tamam, yakında yola çıkmamız lazım."
+    },
+    {
+      "id": "TibbsAlarmOne",
+      "topic": "Tibbs Alarm One",
+      "en": "Time to leave!",
+      "tr": "Gitme vakti!"
+    },
+    {
+      "id": "TibbsAlarmTwo",
+      "topic": "Tibbs Alarm Two",
+      "en": "Let's start making tracks.",
+      "tr": "Yola koyulalım."
+    },
+    {
+      "id": "TibbsAlarmThree",
+      "topic": "Tibbs Alarm Three",
+      "en": "There it is. Let's go!",
+      "tr": "İşte orada. Gidelim!"
+    },
+    {
+      "id": "TibbsEarlyAlarmOne",
+      "topic": "Tibbs Early Alarm One",
+      "en": "Woah, mate, we gotta move!",
+      "tr": "Vay, ahbap, hareket etmeliyiz!"
+    },
+    {
+      "id": "TibbsEarlyAlarmTwo",
+      "topic": "Tibbs Early Alarm Two",
+      "en": "Hear that?! Let's head out!",
+      "tr": "Duydun mu?! Çıkalım!"
+    },
+    {
+      "id": "TibbsEarlyAlarmThree",
+      "topic": "Tibbs Early Alarm Three",
+      "en": "Now you've gone and done it.",
+      "tr": "Şimdi işi bozdun."
+    },
+    {
+      "id": "TibbsFinalRoomOne",
+      "topic": "Tibbs Final Room One",
+      "en": "Think this might be what we're after.",
+      "tr": "Sanırım aradığımız bu."
+    },
+    {
+      "id": "TibbsFinalRoomTwo",
+      "topic": "Tibbs Final Room Two",
+      "en": "Ah, here it is.",
+      "tr": "Ah, işte burada."
+    },
+    {
+      "id": "TibbsFinalRoomThree",
+      "topic": "Tibbs Final Room Three",
+      "en": "Right, let's nab it and go.",
+      "tr": "Tamam, kapıp gidelim."
+    },
+    {
+      "id": "TibbsFinalRoomFour",
+      "topic": "Tibbs Final Room Four",
+      "en": "Here we go. Make it quick.",
+      "tr": "İşte başlıyoruz. Çabuk ol."
+    },
+    {
+      "id": "TibbsFinalRoomFive",
+      "topic": "Tibbs Final Room Five",
+      "en": "Gotta be in here somewhere.",
+      "tr": "Burada bir yerde olmalı."
+    },
+    {
+      "id": "TibbsObjectiveLootedOne",
+      "topic": "Tibbs Objective Looted One",
+      "en": "Got it? Good.",
+      "tr": "Aldın mı? İyi."
+    },
+    {
+      "id": "TibbsObjectiveLootedTwo",
+      "topic": "Tibbs Objective Looted Two",
+      "en": "Now let's get it back.",
+      "tr": "Şimdi geri götürelim."
+    },
+    {
+      "id": "TibbsObjectiveLootedThree",
+      "topic": "Tibbs Objective Looted Three",
+      "en": "Now we just gotta make it out alive!",
+      "tr": "Şimdi sadece sağ salim çıkmalıyız!"
+    },
+    {
+      "id": "TibbsObjectiveLootedFour",
+      "topic": "Tibbs Objective Looted Four",
+      "en": "Now for the hard part.",
+      "tr": "Şimdi zor kısım."
+    },
+    {
+      "id": "TibbsEntryBanterOne",
+      "topic": "Tibbs Entry Banter One",
+      "en": "Always get butterflies before a job...",
+      "tr": "İşten önce hep karnımda kelebekler uçuşur..."
+    },
+    {
+      "id": "TibbsEntryBanterTwo",
+      "topic": "Tibbs Entry Banter Two",
+      "en": "Whew, I'm sweating. Just nerves. Just harmless nerves.",
+      "tr": "Vay, terliyorum. Sadece sinir. Zararsız sinir."
+    },
+    {
+      "id": "TibbsEntryBanterThree",
+      "topic": "Tibbs Entry Banter Three",
+      "en": "I always think this time I won't get nervous, and I always do.",
+      "tr": "Hep bu sefer gerilmeyeceğimi düşünürüm ve hep gerilirim."
+    },
+    {
+      "id": "TibbsEntryBanterFour",
+      "topic": "Tibbs Entry Banter Four",
+      "en": "Come on, Gil. You've got this. Easy as. Eeeaaasy as.",
+      "tr": "Hadi Gil. Yaparsın. Çocuk oyuncağı. Çooocuk oyuncağı."
+    },
+    {
+      "id": "TibbsEntryBanterFive",
+      "topic": "Tibbs Entry Banter Five",
+      "en": "You ever get the feeling--... Nah. Nevermind.",
+      "tr": "Hiç şu hissi yaşadın mı--... Yok. Boş ver."
+    },
+    {
+      "id": "TibbsExitBanterOne",
+      "topic": "Tibbs Exit Banter One",
+      "en": "Hooey! That's how it's done!",
+      "tr": "Huuu! İşte böyle yapılır!"
+    },
+    {
+      "id": "TibbsExitBanterTwo",
+      "topic": "Tibbs Exit Banter Two",
+      "en": "We bloody did it mate! We bloody did it!",
+      "tr": "Başardık ahbap! Lanet olsun başardık!"
+    },
+    {
+      "id": "TibbsExitBanterThree",
+      "topic": "Tibbs Exit Banter Three",
+      "en": "Yes! I'm comin' home with the goods!",
+      "tr": "Evet! Mallarla eve dönüyorum!"
+    },
+    {
+      "id": "TibbsExitBanterFour",
+      "topic": "Tibbs Exit Banter Four",
+      "en": "Honestly, for a while there, I thought we were done for.",
+      "tr": "Dürüst olayım, bir ara bittiğimizi sanmıştım."
+    },
+    {
+      "id": "TibbsExitBanterFive",
+      "topic": "Tibbs Exit Banter Five",
+      "en": "I'ma be sore tomorrow for sure! Good sore.",
+      "tr": "Yarın kesin ağrıyacağım! İyi ağrı."
+    },
+    {
+      "id": "TibbsForcingObstacleLoudOne",
+      "topic": "Tibbs Forcing Obstacle Loud One",
+      "en": "Rarhgh!",
+      "tr": "Rarhgh!"
+    },
+    {
+      "id": "TibbsForcingObstacleLoudTwo",
+      "topic": "Tibbs Forcing Obstacle Loud Two",
+      "en": "Outa the way!",
+      "tr": "Çekil yoldan!"
+    },
+    {
+      "id": "TibbsForcingObstacleLoudThree",
+      "topic": "Tibbs Forcing Obstacle Loud Three",
+      "en": "Huuurrrraagh",
+      "tr": "Huuurrrraagh"
+    },
+    {
+      "id": "TibbsForcingObstacleLoudFour",
+      "topic": "Tibbs Forcing Obstacle Loud Four",
+      "en": "I. Am. Stressed!",
+      "tr": "Ben. Gergi-nim!"
+    },
+    {
+      "id": "TibbsForcingObstacleLoudFive",
+      "topic": "Tibbs Forcing Obstacle Loud Five",
+      "en": "I'll do my best, but damn!",
+      "tr": "Elimden geleni yapacağım, ama lanet olsun!"
+    },
+    {
+      "id": "TibbsForcingObstacleLoudSix",
+      "topic": "Tibbs Forcing Obstacle Loud Six",
+      "en": "I'm taking the longest, bubbliest damn bath after this!",
+      "tr": "Bundan sonra en uzun, en köpüklü lanet banyoyu yapacağım!"
+    },
+    {
+      "id": "TibbsDemonlitionLoudOne",
+      "topic": "Tibbs Demonlition Loud One",
+      "en": "Stand back!",
+      "tr": "Geri durun!"
+    },
+    {
+      "id": "TibbsDemonlitionLoudTwo",
+      "topic": "Tibbs Demonlition Loud Two",
+      "en": "Hope this works!",
+      "tr": "Umarım işe yarar!"
+    },
+    {
+      "id": "TibbsDemonlitionLoudThree",
+      "topic": "Tibbs Demonlition Loud Three",
+      "en": "Ere we go!",
+      "tr": "İşte başlıyoruz!"
+    },
+    {
+      "id": "TibbsDemonlitionLoudFour",
+      "topic": "Tibbs Demonlition Loud Four",
+      "en": "This is a bloody ruckus!",
+      "tr": "Bu lanet bir gürültü!"
+    },
+    {
+      "id": "TibbsDemonlitionLoudFive",
+      "topic": "Tibbs Demonlition Loud Five",
+      "en": "This one might hurt.",
+      "tr": "Bu acıtabilir."
+    },
+    {
+      "id": "TibbsDemonlitionLoudSix",
+      "topic": "Tibbs Demonlition Loud Six",
+      "en": "This is gonna leave a mark!",
+      "tr": "Bu iz bırakacak!"
+    },
+    {
+      "id": "TibbsBusyLoudOne",
+      "topic": "Tibbs Busy Loud One",
+      "en": "Bit busy!",
+      "tr": "Biraz meşgulüm!"
+    },
+    {
+      "id": "TibbsBusyLoudTwo",
+      "topic": "Tibbs Busy Loud Two",
+      "en": "Got my hands full!",
+      "tr": "Ellerim dolu!"
+    },
+    {
+      "id": "TibbsBusyLoudThree",
+      "topic": "Tibbs Busy Loud Three",
+      "en": "Now!? WHY NOW!?",
+      "tr": "Şimdi mi!? NEDEN ŞİMDİ!?"
+    },
+    {
+      "id": "TibbsBusyLoudFour",
+      "topic": "Tibbs Busy Loud Four",
+      "en": "NO! LATER!",
+      "tr": "HAYIR! SONRA!"
+    },
+    {
+      "id": "TibbsBusyLoudFive",
+      "topic": "Tibbs Busy Loud Five",
+      "en": "Not. Now!",
+      "tr": "Şimdi. Değil!"
+    },
+    {
+      "id": "TibbsInterruptedLoudOne",
+      "topic": "Tibbs Interrupted Loud One",
+      "en": "I can't work under these conditions!",
+      "tr": "Bu koşullarda çalışamam!"
+    },
+    {
+      "id": "TibbsInterruptedLoudTwo",
+      "topic": "Tibbs Interrupted Loud Two",
+      "en": "Help or we ain't moving!",
+      "tr": "Yardım edin yoksa hareket etmiyoruz!"
+    },
+    {
+      "id": "TibbsInterruptedLoudThree",
+      "topic": "Tibbs Interrupted Loud Three",
+      "en": "Quit hittin' me!",
+      "tr": "Bana vurmayı bırakın!"
+    },
+    {
+      "id": "TibbsInterruptedLoudFour",
+      "topic": "Tibbs Interrupted Loud Four",
+      "en": "Agh! Buzz off mate!",
+      "tr": "Agh! Defol ahbap!"
+    },
+    {
+      "id": "TibbsCombatStartLoudOne",
+      "topic": "Tibbs Combat Start Loud One",
+      "en": "Comin' through!",
+      "tr": "Geliyorum!"
+    },
+    {
+      "id": "TibbsCombatStartLoudTwo",
+      "topic": "Tibbs Combat Start Loud Two",
+      "en": "Guess we're doin' this!",
+      "tr": "Yapıyoruz galiba!"
+    },
+    {
+      "id": "TibbsCombatStartLoudThree",
+      "topic": "Tibbs Combat Start Loud Three",
+      "en": "Ain't gonna be gentle!",
+      "tr": "Nazik olmayacak!"
+    },
+    {
+      "id": "TibbsCombatStartLoudFour",
+      "topic": "Tibbs Combat Start Loud Four",
+      "en": "Hate this part! Hate it!",
+      "tr": "Bu kısımdan nefret ediyorum! Nefret!"
+    },
+    {
+      "id": "TibbsCombatStartLoudFive",
+      "topic": "Tibbs Combat Start Loud Five",
+      "en": "\"Go on Tibbs, you're a big guy!\"",
+      "tr": "\"Hadi Tibbs, büyük adamsın!\""
+    },
+    {
+      "id": "TibbsCombatEndLoudOne",
+      "topic": "Tibbs Combat End Loud One",
+      "en": "Can we go?!",
+      "tr": "Gidebilir miyiz?!"
+    },
+    {
+      "id": "TibbsCombatEndLoudTwo",
+      "topic": "Tibbs Combat End Loud Two",
+      "en": "Part of the job. Part of the job.",
+      "tr": "İşin parçası. İşin parçası."
+    },
+    {
+      "id": "TibbsCombatEndLoudThree",
+      "topic": "Tibbs Combat End Loud Three",
+      "en": "We had to, right!?",
+      "tr": "Yapmak zorundaydık, değil mi!?"
+    },
+    {
+      "id": "TibbsCombatEndLoudFour",
+      "topic": "Tibbs Combat End Loud Four",
+      "en": "Should've just let us leave.",
+      "tr": "Gitmemize izin vermeliydi."
+    },
+    {
+      "id": "TibbsCombatEndLoudFive",
+      "topic": "Tibbs Combat End Loud Five",
+      "en": "Doesn't get any easier.",
+      "tr": "Hiç kolaylaşmıyor."
+    },
+    {
+      "id": "TibbsLootingLoudOne",
+      "topic": "Tibbs Looting Loud One",
+      "en": "Nice, but we gotta move!",
+      "tr": "Güzel, ama hareket etmeliyiz!"
+    },
+    {
+      "id": "TibbsLootingLoudTwo",
+      "topic": "Tibbs Looting Loud Two",
+      "en": "Better be worth the delay, mate!",
+      "tr": "Gecikmeye değse iyi olur, ahbap!"
+    },
+    {
+      "id": "TibbsLootingLoudThree",
+      "topic": "Tibbs Looting Loud Three",
+      "en": "What, you need more?!",
+      "tr": "Ne, daha fazlasına mı ihtiyacın var?!"
+    },
+    {
+      "id": "TibbsLootingLoudFour",
+      "topic": "Tibbs Looting Loud Four",
+      "en": "Your greed better not get us killed!",
+      "tr": "Açgözlülüğün bizi öldürmese iyi olur!"
+    },
+    {
+      "id": "TibbsLootingLoudFive",
+      "topic": "Tibbs Looting Loud Five",
+      "en": "You good now?!",
+      "tr": "Tamam mısın şimdi?!"
+    },
+    {
+      "id": "TibbsFinalRoomLoudOne",
+      "topic": "Tibbs Final Room Loud One",
+      "en": "This is it!",
+      "tr": "İşte bu!"
+    },
+    {
+      "id": "TibbsFinalRoomLoudTwo",
+      "topic": "Tibbs Final Room Loud Two",
+      "en": "We made it! Hurry!",
+      "tr": "Başardık! Acele edin!"
+    },
+    {
+      "id": "TibbsFinalRoomLoudThree",
+      "topic": "Tibbs Final Room Loud Three",
+      "en": "Quick, we don't have long!",
+      "tr": "Çabuk, fazla vaktimiz yok!"
+    },
+    {
+      "id": "TibbsFinalRoomLoudFour",
+      "topic": "Tibbs Final Room Loud Four",
+      "en": "That's our mark! Grab it and go!",
+      "tr": "Hedefimiz o! Kap ve git!"
+    },
+    {
+      "id": "TibbsFinalRoomLoudFive",
+      "topic": "Tibbs Final Room Loud Five",
+      "en": "Wait, that's the target!",
+      "tr": "Dur, hedef o!"
+    },
+    {
+      "id": "TibbsObjectiveLootedLoudOne",
+      "topic": "Tibbs Objective Looted Loud One",
+      "en": "Go! Go!!",
+      "tr": "Git! Git!!"
+    },
+    {
+      "id": "TibbsObjectiveLootedLoudTwo",
+      "topic": "Tibbs Objective Looted Loud Two",
+      "en": "Let's Go!",
+      "tr": "Hadi gidelim!"
+    },
+    {
+      "id": "TibbsObjectiveLootedLoudThree",
+      "topic": "Tibbs Objective Looted Loud Three",
+      "en": "Move, or we're dead!",
+      "tr": "Hareket edin, yoksa ölürüz!"
+    },
+    {
+      "id": "TibbsObjectiveLootedLoudFour",
+      "topic": "Tibbs Objective Looted Loud Four",
+      "en": "Great! We have to move!",
+      "tr": "Harika! Hareket etmeliyiz!"
+    }
+  ]
+}

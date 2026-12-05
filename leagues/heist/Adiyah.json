@@ -1,0 +1,336 @@
+{
+  "npc": "Adiyah",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "ExitBanterTullinaAdiyahReply",
+      "topic": "Exit Banter Tullina Adiyah Reply",
+      "en": "I can get you to a stale mead and several scattered lanterns. Will that suffice?",
+      "tr": "Bayat bir bal şarabıyla dağılmış birkaç fener ayarlayabilirim. Yeter mi?"
+    },
+    {
+      "id": "ExitBanterAdiyahToTullina",
+      "topic": "Exit Banter Adiyah To Tullina",
+      "en": "Another victory for crime.",
+      "tr": "Suç için bir zafer daha."
+    },
+    {
+      "id": "ExitBanterAdiyahToTullinaTwo",
+      "topic": "Exit Banter Adiyah To Tullina Two",
+      "en": "No. That was... That was about something else. Please return now.",
+      "tr": "Hayır. O... O başka bir şeyle ilgiliydi. Lütfen şimdi geri dön."
+    },
+    {
+      "id": "AdiyahIntroForFemale",
+      "topic": "Adiyah Intro For Female",
+      "en": "I am Adiyah. You may rely on me for travel to and from locations of interest.",
+      "tr": "Ben Adiyah. Gideceğin yerlere gidip dönmen için bana güvenebilirsin."
+    },
+    {
+      "id": "AdiyahIntroForMale",
+      "topic": "Adiyah Intro For Male",
+      "en": "I am Adiyah. I will enable your travel to and from locations of interest.",
+      "tr": "Ben Adiyah. Gideceğin yerlere gidip dönmeni ben sağlarım."
+    },
+    {
+      "id": "AdiyahHarbourForFemale",
+      "topic": "Adiyah Harbour For Female",
+      "en": "This place runs foul with thieves, cutthroats, and loudmouths. They cannot be trusted. You and I will have to work together to avoid errant knives.",
+      "tr": "Burası hırsızlarla, kalleşlerle, ağzı bozuklarla kaynıyor. Hiçbirine güvenilmez. Başıboş bıçaklardan kaçınmak için seninle benim el ele vermemiz gerekecek."
+    },
+    {
+      "id": "AdiyahHarbourForMale",
+      "topic": "Adiyah Harbour For Male",
+      "en": "This place runs foul with thieves, cutthroats, and loudmouths. I am likely the only one here that would not betray you for coin.",
+      "tr": "Burası hırsızlarla, kalleşlerle, ağzı bozuklarla kaynıyor. Seni para için satmayacak tek kişi büyük ihtimalle benim."
+    },
+    {
+      "id": "AdiyahAboutBoss",
+      "topic": "Adiyah About Boss",
+      "en": "I once served a worthy Sekhema. The Boss is no Sekhema. He rules through deception, obfuscation, and manipulation. However, if he agrees to do something, he will do it. That in itself is a form of honour which I can respect.\r\n\r\nHe expects the same of us. In exchange for a place here, I have agreed to use my skills to enable the travels of this wretched heap of rhoa dung, and that is what I will do. My word is my bond.",
+      "tr": "Bir zamanlar layık bir Sekhema'ya hizmet ettim. Patron bir Sekhema değil. Yalanla, bulanıklıkla, oyunla hüküm sürüyor. Yine de bir şeyi yapmaya söz verdiyse yapar. Bu da başlı başına saygı duyabileceğim bir onur biçimi.\r\n\r\nBizden de aynısını bekliyor. Buradaki yerime karşılık, becerilerimi bu sefil rhoa tezeği yığınının yolculuklarını sağlamak için kullanmayı kabul ettim ve bunu yapacağım. Sözüm bağlar beni."
+    },
+    {
+      "id": "AdiyahTravelOne",
+      "topic": "Adiyah Travel One",
+      "en": "What is your destination?",
+      "tr": "Varış noktan neresi?"
+    },
+    {
+      "id": "AdiyahTravelTwo",
+      "topic": "Adiyah Travel Two",
+      "en": "Where would you like to go?",
+      "tr": "Nereye gitmek istersin?"
+    },
+    {
+      "id": "AdiyahTravelThree",
+      "topic": "Adiyah Travel Three",
+      "en": "Where is the target?",
+      "tr": "Hedef nerede?"
+    },
+    {
+      "id": "AdiyahTravelFour",
+      "topic": "Adiyah Travel Four",
+      "en": "Preparing the portal...",
+      "tr": "Portal hazırlanıyor..."
+    },
+    {
+      "id": "AdiyahTravelFive",
+      "topic": "Adiyah Travel Five",
+      "en": "I hope everyone knows the plan.",
+      "tr": "Umarım herkes planı biliyordur."
+    },
+    {
+      "id": "AdiyahTravelSix",
+      "topic": "Adiyah Travel Six",
+      "en": "No turning back now.",
+      "tr": "Artık geri dönüş yok."
+    },
+    {
+      "id": "AdiyahContractOneStart",
+      "topic": "Adiyah Contract One Start",
+      "en": "This contract touches upon my very reason for being here. It concerns my sister, Nashta, and a Spear. Growing up, Nashta was unable to follow the traditions of our people. She chafed at the rules. She earned many tattoos of shame for her violations, and each time she was punished, she only grew more rebellious.\r\n\r\nNot long ago, she fled from the Plains of Vastiri entirely, and scores of delinquents went with her. They have since terrorised many with their banditry, but duty required I track her down when she stole Solerai's Spear from a Sarn merchant of ill repute. I live among these thieves and scoundrels because this is her world, and in this place I hear more about her activities in a single moon than I would in a year spent looking for her on my own.\r\n\r\nWe must retrieve the Spear. We cannot allow her to wield a weapon of Maraketh tradition in so disrespectful a manner. This is my duty, as Nashta is my sister. This contract makes it your duty as well.",
+      "tr": "Bu Contract, burada bulunma sebebimin tam kalbine dokunuyor. Konu kız kardeşim Nashta ve bir Mızrak. Nashta büyürken halkımızın geleneklerine uyamadı. Kurallara hep hırçınlaştı. İhlalleri yüzünden pek çok utanç dövmesi edindi ve her cezalandırıldığında daha da asileşti.\r\n\r\nBir süre önce Plains of Vastiri'yi tümden terk edip kaçtı, peşinden de bir sürü suçlu gitti. O zamandan beri haydutluklarıyla epey kişiyi yıldırdılar. Ama Solerai'nin Mızrağı'nı kötü şöhretli bir Sarn tüccarından çaldığında, görev gereği izini sürmem gerekti. Bu hırsızların ve alçakların arasında yaşıyorum, çünkü bu onun dünyası. Burada faaliyetlerini tek bir ayda, onu kendi başıma bir yıl aramaktan fazla duyuyorum.\r\n\r\nMızrağı geri almalıyız. Maraketh geleneğinden bir silahı bu kadar saygısızca kullanmasına izin veremeyiz. Bu benim görevim, çünkü Nashta benim kız kardeşim. Bu Contract artık seni de aynı göreve bağlıyor."
+    },
+    {
+      "id": "AdiyahContractOneEnd",
+      "topic": "Adiyah Contract One End",
+      "en": "This Spear is a tremendous weapon, one fit for a goddess. The merchant Hargan expects its return, but he shall be disappointed. When I bring it home to my <i>{akhara}, our honour will be partially restored in the eyes of our fellow warriors. You did well, exile.",
+      "tr": "Bu Mızrak muazzam bir silah, bir tanrıçaya yakışır. Tüccar Hargan geri dönmesini bekliyor, ama hayal kırıklığına uğrayacak. Onu <i>{akhara}'ma götürdüğümde, savaşçı kardeşlerimin gözünde onurumuz kısmen geri gelmiş olacak. İyi iş çıkardın, sürgün."
+    },
+    {
+      "id": "AdiyahContractTwoStart",
+      "topic": "Adiyah Contract Two Start",
+      "en": "My sister, Nashta, and her bandits have responded to our retrieval of Solerai's Spear by targeting their raids against other Maraketh caravans. That in itself is not shameful, but she is doing so while wearing the colours of my <i>{akhara}. She is trying to start a war among our people, and we can hardly afford conflict when our survival already hangs by a thread.\r\n\r\nYou and I must infiltrate her stronghold and retrieve her war plans. With that proof, we can ensure that the Sekhemas know who is truly to blame.",
+      "tr": "Kız kardeşim Nashta ile haydutları, Solerai'nin Mızrağı'nı geri almamıza karşılık baskınlarını başka Maraketh kervanlarına çevirdi. Bu tek başına utanç verici değil, ama bunu <i>{akhara}'mın renklerini taşıyarak yapıyor. Halkımız arasında savaş çıkarmaya çalışıyor, oysa hayatta kalmamız zaten bir ipe bağlıyken çatışmaya hiç gücümüz yok.\r\n\r\nSeninle ikimizin kalesine sızıp savaş planlarını ele geçirmemiz gerek. Bu kanıt elimizdeyse, Sekhema'lar suçun gerçekte kimde olduğunu bilir."
+    },
+    {
+      "id": "AdiyahContractTwoEnd",
+      "topic": "Adiyah Contract Two End",
+      "en": "This war journal contains exactly what I hoped. This, combined with my word, should be enough for the Sekhemas to believe that Nashta is acting on her own. I thank you, exile.",
+      "tr": "Bu savaş günlüğü tam umduğum şeyi içeriyor. Sözümle birlikte, Sekhema'ların Nashta'nın kendi başına hareket ettiğine inanması için yeter de artar. Sana teşekkür ederim, sürgün."
+    },
+    {
+      "id": "AdiyahContractThreeStart",
+      "topic": "Adiyah Contract Three Start",
+      "en": "I know my sister. Nashta responds to adversity by invigorating her resistance, not backing down. We retrieved Solerai's Spear and thwarted her attempt to spark a civil war among the Maraketh, but that will only cause her to up the scale of her banditry. We must face her before she causes a disaster that our people can ill afford in these dangerous times.\r\n\r\nThis will not be a matter of stealth, exile. Be prepared to fight if she will not listen to words.",
+      "tr": "Kız kardeşimi bilirim. Nashta zorlukla karşılaşınca direncini artırır, geri çekilmez. Solerai'nin Mızrağı'nı aldık ve Maraketh arasında iç savaş çıkarma girişimini boşa çıkardık, ama bu yalnızca haydutluğunu daha da büyütmesine yol açacak. Bu tehlikeli zamanlarda halkımızın kaldıramayacağı bir felaket çıkarmadan onunla yüzleşmeliyiz.\r\n\r\nBu gizlilikle çözülecek bir iş değil, sürgün. Sözle anlamazsa dövüşmeye hazır ol."
+    },
+    {
+      "id": "AdiyahContractThreeToNashta",
+      "topic": "Adiyah Contract Three To Nashta",
+      "en": "Nashta! It is time to come home.",
+      "tr": "Nashta! Eve dönme vakti."
+    },
+    {
+      "id": "AdiyahContractThreeToNashtaTwo",
+      "topic": "Adiyah Contract Three To Nashta Two",
+      "en": "You could <italic>{try}.",
+      "tr": "<italic>{Dene} bakalım."
+    },
+    {
+      "id": "AdiyahContractThreeToNashtaThree",
+      "topic": "Adiyah Contract Three To Nashta Three",
+      "en": "I understand. I will give you the only freedom I can.",
+      "tr": "Anlıyorum. Sana verebileceğim tek özgürlüğü vereceğim."
+    },
+    {
+      "id": "AdiyahContractThreeToNashtaFour",
+      "topic": "Adiyah Contract Three To Nashta Four",
+      "en": "You fought well, Nashta. I am proud of you.",
+      "tr": "İyi dövüştün, Nashta. Seninle gurur duyuyorum."
+    },
+    {
+      "id": "AdiyahContractThreeEnd",
+      "topic": "Adiyah Contract Three End",
+      "en": "This was the best end I could have wished for Nashta. I think it was what she always wanted: not to live under the heavy oppression of a rigid set of rules, but to die fighting, as a true <i>{dekhara}. In death, by standing and fighting, she has cleared her shame. She will be remembered as a woman filled with the irrepressible spirit of the warrior, one with so much aggression that she had no place in this civilised world.\r\n\r\nI will retrieve her body. Leave me now. I have some final things to say to my sister that are not for a <i>{jingakh} to hear. Go well, my friend.",
+      "tr": "Nashta için dileyebileceğim en iyi son buydu. Sanırım hep istediği buydu: katı kurallar silsilesinin ağır baskısı altında yaşamak değil, gerçek bir <i>{dekhara} gibi dövüşerek ölmek. Ölümünde, dimdik durup savaşarak utancını temizledi. Savaşçı ruhunun dizginlenemez coşkusunu taşıyan bir kadın olarak anılacak; öyle öfkeliydi ki bu medeni dünyada kendine yer bulamadı.\r\n\r\nCesedini ben götüreceğim. Şimdi beni yalnız bırak. Kız kardeşime söyleyeceğim son şeyler var ve bir <i>{jingakh}'ın duyacağı şeyler değil. Yolun açık olsun, dostum."
+    },
+    {
+      "id": "AdiyahGossipAboutNenet",
+      "topic": "Adiyah Gossip About Nenet",
+      "en": "Nenet is from a people that currently call themselves the Faridun. They are our rejects. Those we Maraketh left to die in the desert as children for being unworthy or flawed. I do not think ill of Nenet. I do not think of her at all.\r\n\r\nI am not cruel, exile. It is simply that scattered groups of pariahs wandering in the desert have no effect on the world. She will not find the home she yearns for among these scoundrels.",
+      "tr": "Nenet, şu an kendilerine Faridun diyen bir halktan. Onlar bizim artıklarımız. Biz Maraketh'in layık olmadıkları ya da kusurlu oldukları için çocukken çölde ölüme terk ettiği kişiler. Nenet'e kötü gözle bakmıyorum. Hiç bakmıyorum zaten.\r\n\r\nZalim değilim, sürgün. Sadece çölde başıboş dolaşan dışlanmış gruplar dünyaya hiçbir etki etmez. Özlediği yuvayı bu alçakların arasında bulamayacak."
+    },
+    {
+      "id": "AdiyahGossipAboutHome",
+      "topic": "Adiyah Gossip About Home",
+      "en": "I prefer not to name my <i>{akhara} in the presence of these persons of ill repute, but I can say that I am from the northern reaches of the Plains of Vastiri. My home caravan has ninety-two carts, all of which are beautifully set with colourful tapestries and shaped metal. It is a life and land unlike this one. Difficult, duty-bound, but rewarding. I will return there someday, when my duty here is at an end.\r\n\r\nI still owe a debt to the Boss for allowing me a place here. Nashta may be dead, but I will stay here for a few more moons.",
+      "tr": "<i>{Akhara}'mın adını bu kötü şöhretli kişilerin yanında anmamayı tercih ederim, ama Plains of Vastiri'nin kuzey uçlarından olduğumu söyleyebilirim. Kervanımın doksan iki arabası var, hepsi renkli kilimler ve işlenmiş madenlerle güzelce süslenmiş. Buradakine hiç benzemeyen bir hayat, bir diyar. Zor, göreve bağlı, ama ödüllendirici. Görevim burada bittiğinde bir gün oraya döneceğim.\r\n\r\nPatron'a hâlâ borcum var, bana burada yer verdi. Nashta ölmüş olabilir, ama birkaç ay daha kalacağım."
+    },
+    {
+      "id": "ExitBanterTibbsAdiyahReply",
+      "topic": "Exit Banter Tibbs Adiyah Reply",
+      "en": "This way, Mr Tibbs. A warm bath awaits you.",
+      "tr": "Bu taraftan, Bay Tibbs. Sizi sıcak bir banyo bekliyor."
+    },
+    {
+      "id": "ExitBanterTibbsAdiyahReplyTwo",
+      "topic": "Exit Banter Tibbs Adiyah Reply Two",
+      "en": "We are not strangers. Countless bubbles.",
+      "tr": "Yabancı sayılmayız. Sayısız köpük."
+    },
+    {
+      "id": "ExitBanterAdiyahToTibbs",
+      "topic": "Exit Banter Adiyah To Tibbs",
+      "en": "It appears you met great success.",
+      "tr": "Büyük bir başarı yakaladığınız anlaşılıyor."
+    },
+    {
+      "id": "ExitBanterAdiyahToTibbsTwo",
+      "topic": "Exit Banter Adiyah To Tibbs Two",
+      "en": "I am pleased for you, Mr Tibbs.",
+      "tr": "Sizin adınıza sevindim, Bay Tibbs."
+    },
+    {
+      "id": "ExitBanterIslaAdiyahReply",
+      "topic": "Exit Banter Isla Adiyah Reply",
+      "en": "Perfectly?",
+      "tr": "Kusursuz mu?"
+    },
+    {
+      "id": "ExitBanterIslaAdiyahReplyTwo",
+      "topic": "Exit Banter Isla Adiyah Reply Two",
+      "en": "Indeed.",
+      "tr": "Gerçekten."
+    },
+    {
+      "id": "ExitBanterAdiyahToIsla",
+      "topic": "Exit Banter Adiyah To Isla",
+      "en": "I trust all went well?",
+      "tr": "Her şey yolunda gitti, umarım?"
+    },
+    {
+      "id": "ExitBanterAdiyahToIslaTwo",
+      "topic": "Exit Banter Adiyah To Isla Two",
+      "en": "So... yes?",
+      "tr": "Yani... evet mi?"
+    },
+    {
+      "id": "ExitBanterNenetAdiyahReply",
+      "topic": "Exit Banter Nenet Adiyah Reply",
+      "en": "Not personally. I prefer to cook and eat them.",
+      "tr": "Şahsen değil. Onları pişirip yemeyi tercih ederim."
+    },
+    {
+      "id": "ExitBanterNenetAdiyahReplyTwo",
+      "topic": "Exit Banter Nenet Adiyah Reply Two",
+      "en": "I was being facetious.",
+      "tr": "Şaka yapıyordum."
+    },
+    {
+      "id": "ExitBanterAdiyahToNenet",
+      "topic": "Exit Banter Adiyah To Nenet",
+      "en": "Why do you hide your face, Faridun?",
+      "tr": "Yüzünü neden saklıyorsun, Faridun?"
+    },
+    {
+      "id": "ExitBanterAdiyahToNenetTwo",
+      "topic": "Exit Banter Adiyah To Nenet Two",
+      "en": "Certainly it cannot be that bad?",
+      "tr": "O kadar da kötü olamaz, değil mi?"
+    },
+    {
+      "id": "ExitBanterAdiyahToNenetThree",
+      "topic": "Exit Banter Adiyah To Nenet Three",
+      "en": "The desert is a harsh Sekhema.",
+      "tr": "Çöl sert bir Sekhema'dır."
+    },
+    {
+      "id": "ExitBanterNilesAdiyahReply",
+      "topic": "Exit Banter Niles Adiyah Reply",
+      "en": "I believe it's called discipline.",
+      "tr": "Bunun adı disiplin sanırım."
+    },
+    {
+      "id": "ExitBanterNilesAdiyahReplyTwo",
+      "topic": "Exit Banter Niles Adiyah Reply Two",
+      "en": "Templar scum!",
+      "tr": "Tapınakçı pisliği!"
+    },
+    {
+      "id": "ExitBanterAdiyahToNiles",
+      "topic": "Exit Banter Adiyah To Niles",
+      "en": "Niles, do you still reject the gods?",
+      "tr": "Niles, hâlâ tanrıları reddediyor musun?"
+    },
+    {
+      "id": "ExitBanterAdiyahToNilesTwo",
+      "topic": "Exit Banter Adiyah To Niles Two",
+      "en": "But... they do exist...",
+      "tr": "Ama... onlar var..."
+    },
+    {
+      "id": "ExitBanterVinderiAdiyahReply",
+      "topic": "Exit Banter Vinderi Adiyah Reply",
+      "en": "I do. I use it sparingly.",
+      "tr": "Evet. Az kullanırım."
+    },
+    {
+      "id": "ExitBanterVinderiAdiyahReplyTwo",
+      "topic": "Exit Banter Vinderi Adiyah Reply Two",
+      "en": "I prefer not to answer that.",
+      "tr": "Buna cevap vermemeyi tercih ederim."
+    },
+    {
+      "id": "ExitBanterAdiyahToVinderi",
+      "topic": "Exit Banter Adiyah To Vinderi",
+      "en": "How did your explosions fare, Vinderi?",
+      "tr": "Patlamaların nasıl gitti, Vinderi?"
+    },
+    {
+      "id": "ExitBanterGiannaAdiyahReply",
+      "topic": "Exit Banter Gianna Adiyah Reply",
+      "en": "No.",
+      "tr": "Hayır."
+    },
+    {
+      "id": "ExitBanterGiannaAdiyahReplyTwo",
+      "topic": "Exit Banter Gianna Adiyah Reply Two",
+      "en": "Yes... No.",
+      "tr": "Evet... Hayır."
+    },
+    {
+      "id": "ExitBanterAdiyahToGianna",
+      "topic": "Exit Banter Adiyah To Gianna",
+      "en": "Who were you today, Gianna?",
+      "tr": "Bugün kimdin, Gianna?"
+    },
+    {
+      "id": "ExitBanterHuckAdiyahReply",
+      "topic": "Exit Banter Huck Adiyah Reply",
+      "en": "Indeed.",
+      "tr": "Gerçekten."
+    },
+    {
+      "id": "ExitBanterAdiyahToHuck",
+      "topic": "Exit Banter Adiyah To Huck",
+      "en": "Commendable discipline, Mr. Huck.",
+      "tr": "Takdire değer bir disiplin, Bay Huck."
+    },
+    {
+      "id": "ExitBanterAdiyahToHuckTwo",
+      "topic": "Exit Banter Adiyah To Huck Two",
+      "en": "Yes, Mr. Huck.",
+      "tr": "Evet, Bay Huck."
+    },
+    {
+      "id": "ExitBanterKarstAdiyahReply",
+      "topic": "Exit Banter Karst Adiyah Reply",
+      "en": "Of course. It is my duty.",
+      "tr": "Elbette. Görevim bu."
+    },
+    {
+      "id": "ExitBanterAdiyahToKarst",
+      "topic": "Exit Banter Adiyah To Karst",
+      "en": "Did it go as planned? Any injuries? Karst?",
+      "tr": "Planlandığı gibi mi gitti? Yaralanan var mı? Karst?"
+    },
+    {
+      "id": "OtherBanterWhakanoAdiyahReply",
+      "topic": "Other Banter Whakano Adiyah Reply",
+      "en": "I do not have tattoos, Karui, because they are marks of shame or criminality.",
+      "tr": "Dövmem yok, Karui, çünkü onlar utanç ya da suçluluk işaretidir."
+    }
+  ]
+}

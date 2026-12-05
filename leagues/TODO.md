@@ -5,7 +5,6 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 
 | Lig | Çevrilen / Toplam | Konuşmacı dosyası | Durum |
 |---|---|---|---|
-| `heist` | 0 / 2630 | 30 | [ ] |
 | `betrayal` | 11 / 2404 | 2 | [ ] |
 | `maven` | 0 / 2170 | 3 | [ ] |
 | `cosmetic` | 13 / 1990 | 17 | [ ] |
@@ -20,6 +19,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `blight` | 72 / 72 | 2 | [x] |
 | `delirium` | 168 / 168 | 1 | [x] |
 | `harvest` | 104 / 104 | 2 | [x] |
+| `heist` | 2630 / 2630 | 30 | [x] |
 | `unsorted-boss-shouts` | 237 / 237 | 16 | [x] |
 | `ultimatum` | 1015 / 1015 | 3 | [x] |
 | `expedition` | 807 / 807 | 8 | [x] |

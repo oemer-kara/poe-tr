@@ -1,0 +1,978 @@
+{
+  "npc": "Vinderi",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "EntryBanterTullinaVinderiReply",
+      "topic": "Entry Banter Tullina Vinderi Reply",
+      "en": "For the job? Or just generally...? I s'pose the answer to both is no, really.",
+      "tr": "İş için mi? Yoksa genel olarak mı...? Her ikisinin de cevabı hayır sanırım, gerçekten."
+    },
+    {
+      "id": "EntryBanterVinderiToTullina",
+      "topic": "Entry Banter Vinderi To Tullina",
+      "en": "Who would like to hear my bordello story?",
+      "tr": "Kim genelev hikâyemi duymak ister?"
+    },
+    {
+      "id": "EntryBanterVinderiToTullinaTwo",
+      "topic": "Entry Banter Vinderi To Tullina Two",
+      "en": "I promise it is very, very graphic.",
+      "tr": "Çok, çok müstehcen olduğuna söz veririm."
+    },
+    {
+      "id": "ExitBanterTullinaVinderiReply",
+      "topic": "Exit Banter Tullina Vinderi Reply",
+      "en": "No, we're all still quite separate.",
+      "tr": "Hayır, hepimiz hâlâ epey ayrıyız."
+    },
+    {
+      "id": "ExitBanterTullinaVinderiReplyTwo",
+      "topic": "Exit Banter Tullina Vinderi Reply Two",
+      "en": "Not the people down stairs...",
+      "tr": "Aşağıdaki insanlar değil..."
+    },
+    {
+      "id": "ExitBanterVinderiToTullina",
+      "topic": "Exit Banter Vinderi To Tullina",
+      "en": "I always get a little sad when a job like this ends.",
+      "tr": "Böyle bir iş bittiğinde hep biraz hüzünleniyorum."
+    },
+    {
+      "id": "ExitBanterVinderiToTullinaTwo",
+      "topic": "Exit Banter Vinderi To Tullina Two",
+      "en": "I know, I know... But I really enjoyed this one.",
+      "tr": "Biliyorum, biliyorum... Ama bundan gerçekten zevk aldım."
+    },
+    {
+      "id": "SelectionBanterTullinaVinderiReply",
+      "topic": "Selection Banter Tullina Vinderi Reply",
+      "en": "Tullina! I was just talking about you.",
+      "tr": "Tullina! Az önce senden bahsediyordum."
+    },
+    {
+      "id": "SelectionBanterTullinaVinderiReplyTwo",
+      "topic": "Selection Banter Tullina Vinderi Reply Two",
+      "en": "Yes. I was just saying to Tullina that I was talking about her.",
+      "tr": "Evet. Tullina'ya ondan bahsettiğimi söylüyordum."
+    },
+    {
+      "id": "SelectionBanterTullinaVinderiReplyThree",
+      "topic": "Selection Banter Tullina Vinderi Reply Three",
+      "en": "Just now!",
+      "tr": "Hemen az önce!"
+    },
+    {
+      "id": "SelectionBanterTullinaVinderiReplyFour",
+      "topic": "Selection Banter Tullina Vinderi Reply Four",
+      "en": "That reminds me! Did I tell you that I was just talking to Tullina? She says hello.",
+      "tr": "Aklıma geldi! Az önce Tullina ile konuştuğumu söyledim mi? Selam söylüyor."
+    },
+    {
+      "id": "SelectionBanterVinderiToTullina",
+      "topic": "Selection Banter Vinderi To Tullina",
+      "en": "Greetings one and all!",
+      "tr": "Herkese selam!"
+    },
+    {
+      "id": "SelectionBanterVinderiToTullinaTwo",
+      "topic": "Selection Banter Vinderi To Tullina Two",
+      "en": "Ah! Isla, how are your brilliant inventions?",
+      "tr": "Ah! Isla, harika icatların nasıl?"
+    },
+    {
+      "id": "SelectionBanterVinderiToTullinaThree",
+      "topic": "Selection Banter Vinderi To Tullina Three",
+      "en": "Wonderful. Is that some new slang term?",
+      "tr": "Harika. Bu yeni bir argo terim mi?"
+    },
+    {
+      "id": "SelectionBanterVinderiToTullinaFour",
+      "topic": "Selection Banter Vinderi To Tullina Four",
+      "en": "These plans are absolutely, what was it? Tullina? These plans are tullina, pal!",
+      "tr": "Bu planlar kesinlikle, neydi? Tullina? Bu planlar tullina, dostum!"
+    },
+    {
+      "id": "SelectionBanterVinderiToTullinaFive",
+      "topic": "Selection Banter Vinderi To Tullina Five",
+      "en": "Thank you for introducing me to this tullina new word, Isla.",
+      "tr": "Beni bu tullina yeni kelimeyle tanıştırdığın için teşekkürler, Isla."
+    },
+    {
+      "id": "ExitBanterVinderiToAdiyah",
+      "topic": "Exit Banter Vinderi To Adiyah",
+      "en": "You've got fire magic, don't you, Adiyah?",
+      "tr": "Ateş büyün var, değil mi, Adiyah?"
+    },
+    {
+      "id": "ExitBanterVinderiToAdiyahTwo",
+      "topic": "Exit Banter Vinderi To Adiyah Two",
+      "en": "Where do you draw it from? Is it in the palms? The fingers? If your hand were accidentally severed, could it still light a flame?",
+      "tr": "Onu nereden çekiyorsun? Avuç içlerinde mi? Parmaklarında mı? Elin yanlışlıkla kesilirse yine de alev yakabilir mi?"
+    },
+    {
+      "id": "ExitBanterAdiyahVinderiReply",
+      "topic": "Exit Banter Adiyah Vinderi Reply",
+      "en": "They went off with a bang! Which was quite a lot quieter than I'd intended, actually...",
+      "tr": "Gürültüyle patladılar! Ki aslında niyetimden epey daha sessizdi..."
+    },
+    {
+      "id": "EntryBanterTibbsVinderiReply",
+      "topic": "Entry Banter Tibbs Vinderi Reply",
+      "en": "Reddy! I'd always wondered what your first name was. Teddy Ribbs. Got it.",
+      "tr": "Reddy! İlk adının ne olduğunu hep merak etmişimdir. Teddy Ribbs. Anladım."
+    },
+    {
+      "id": "EntryBanterVinderiToTibbs",
+      "topic": "Entry Banter Vinderi To Tibbs",
+      "en": "Sometimes I think about retiring.",
+      "tr": "Bazen emekliliği düşünüyorum."
+    },
+    {
+      "id": "EntryBanterVinderiToTibbsTwo",
+      "topic": "Entry Banter Vinderi To Tibbs Two",
+      "en": "But what?",
+      "tr": "Ama ne?"
+    },
+    {
+      "id": "ExitBanterTibbsVinderiReply",
+      "topic": "Exit Banter Tibbs Vinderi Reply",
+      "en": "And if anyone else gets sad when they're alone with their thoughts, I'll be at the bar!",
+      "tr": "Düşünceleriyle baş başa kalınca hüzünlenen başka biri olursa, ben barda olacağım!"
+    },
+    {
+      "id": "ExitBanterVinderiToTibbs",
+      "topic": "Exit Banter Vinderi To Tibbs",
+      "en": "Gods I feel so young again! Tibbs! Let me lift you up!",
+      "tr": "Tanrılar, yine gençmişim gibi hissediyorum! Tibbs! Seni kaldırayım!"
+    },
+    {
+      "id": "ExitBanterVinderiToTibbsTwo",
+      "topic": "Exit Banter Vinderi To Tibbs Two",
+      "en": "I can do it!",
+      "tr": "Yapabilirim!"
+    },
+    {
+      "id": "SelectionBanterTibbsVinderiReply",
+      "topic": "Selection Banter Tibbs Vinderi Reply",
+      "en": "Ribs!",
+      "tr": "Ribs!"
+    },
+    {
+      "id": "SelectionBanterTibbsVinderiReplyTwo",
+      "topic": "Selection Banter Tibbs Vinderi Reply Two",
+      "en": "Tight! Ribs! Err, right! Tibbs! I've got a new formula for you to try.",
+      "tr": "Tamam! Ribs! Şey, doğru! Tibbs! Denemen için yeni bir formülüm var."
+    },
+    {
+      "id": "SelectionBanterTibbsVinderiReplyThree",
+      "topic": "Selection Banter Tibbs Vinderi Reply Three",
+      "en": "Just like the last one, but I've enriched the quicksilver with Chimeral blood. Really gives it a kick.",
+      "tr": "Ötekinin aynısı, ama cıvayı Chimeral kanıyla zenginleştirdim. Gerçekten tekme gibi vuruyor."
+    },
+    {
+      "id": "SelectionBanterTibbsVinderiReplyFour",
+      "topic": "Selection Banter Tibbs Vinderi Reply Four",
+      "en": "Just don't give it an actual kick.",
+      "tr": "Sadece ona gerçek bir tekme atma."
+    },
+    {
+      "id": "SelectionBanterTibbsVinderiReplyFive",
+      "topic": "Selection Banter Tibbs Vinderi Reply Five",
+      "en": "Anytibbs, Time.",
+      "tr": "Her zaman, Tibbs... Zaman, yani."
+    },
+    {
+      "id": "SelectionBanterVinderiToTibbs",
+      "topic": "Selection Banter Vinderi To Tibbs",
+      "en": "Hello, hello, hello!",
+      "tr": "Merhaba, merhaba, merhaba!"
+    },
+    {
+      "id": "SelectionBanterVinderiToTibbsTwo",
+      "topic": "Selection Banter Vinderi To Tibbs Two",
+      "en": "Never better, never better. Spent the last hour in a very enclosed space with far more voltaxic sulphite than I've ever laid eyes on before, and I must say, I do not see what all the fuss was about. So, what's this we're looking at. Some sort of cuboid creature? Where's the heart?",
+      "tr": "Hiç bu kadar iyi olmamıştım. Son saati, daha önce gözümün gördüğünden çok daha fazla voltaxic sülfitle çok kapalı bir alanda geçirdim ve söylemeliyim ki, bu kadar gürültü neden çıktı anlamıyorum. Peki, şuna ne bakıyoruz. Bir tür küp yaratık mı? Kalbi nerede?"
+    },
+    {
+      "id": "SelectionBanterVinderiToTibbsThree",
+      "topic": "Selection Banter Vinderi To Tibbs Three",
+      "en": "Did it step in paint? Can we just trace the prints back and find its nest?",
+      "tr": "Boyaya mı bastı? İzleri takip edip yuvasını bulamaz mıyız?"
+    },
+    {
+      "id": "SelectionBanterVinderiToTibbsFour",
+      "topic": "Selection Banter Vinderi To Tibbs Four",
+      "en": "Ah! A job! I see it now. Yes. Good. This means I'll need to prepare more sulphite.",
+      "tr": "Ah! Bir iş! Şimdi anlıyorum. Evet. İyi. Bu, daha fazla sülfit hazırlamam gerektiği demek."
+    },
+    {
+      "id": "EntryBanterKarstVinderiReply",
+      "topic": "Entry Banter Karst Vinderi Reply",
+      "en": "Of course. Last time was an anomaly, I swear.",
+      "tr": "Tabii. Geçen seferki bir anomaliydi, yemin ederim."
+    },
+    {
+      "id": "EntryBanterVinderiToKarst",
+      "topic": "Entry Banter Vinderi To Karst",
+      "en": "Which way? Ah. Right.",
+      "tr": "Hangi yöne? Ah. Doğru."
+    },
+    {
+      "id": "EntryBanterVinderiToKarstTwo",
+      "topic": "Entry Banter Vinderi To Karst Two",
+      "en": "Right!",
+      "tr": "Tamam!"
+    },
+    {
+      "id": "EntryBanterVinderiToKarstThree",
+      "topic": "Entry Banter Vinderi To Karst Three",
+      "en": "Right.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "ExitBanterKarstVinderiReply",
+      "topic": "Exit Banter Karst Vinderi Reply",
+      "en": "Celebrate what? What did I miss?",
+      "tr": "Neyi kutlayacağız? Neyi kaçırdım?"
+    },
+    {
+      "id": "ExitBanterVinderiToKarst",
+      "topic": "Exit Banter Vinderi To Karst",
+      "en": "Wait, is this where we came in?",
+      "tr": "Dur, buraya girdiğimiz yer burası mı?"
+    },
+    {
+      "id": "SelectionBanterKarstVinderiReply",
+      "topic": "Selection Banter Karst Vinderi Reply",
+      "en": "Ah! Yes! What you're smelling is actually a new powder blend I'm trialling. Eggs and decaying meat, yes?",
+      "tr": "Ah! Evet! Kokladığınız şey aslında denediğim yeni bir barut karışımı. Yumurta ve çürüyen et, evet?"
+    },
+    {
+      "id": "SelectionBanterKarstVinderiReplyTwo",
+      "topic": "Selection Banter Karst Vinderi Reply Two",
+      "en": "Fish!? ...Fish. Ah! Right! I've also brought a fish.",
+      "tr": "Balık!? ...Balık. Ah! Doğru! Ben de bir balık getirdim."
+    },
+    {
+      "id": "SelectionBanterKarstVinderiReplyThree",
+      "topic": "Selection Banter Karst Vinderi Reply Three",
+      "en": "What powder?",
+      "tr": "Hangi barut?"
+    },
+    {
+      "id": "SelectionBanterKarstVinderiReplyFour",
+      "topic": "Selection Banter Karst Vinderi Reply Four",
+      "en": "What fish?",
+      "tr": "Hangi balık?"
+    },
+    {
+      "id": "SelectionBanterVinderiToKarst",
+      "topic": "Selection Banter Vinderi To Karst",
+      "en": "You needed me?",
+      "tr": "Bana mı ihtiyacınız vardı?"
+    },
+    {
+      "id": "SelectionBanterVinderiToKarstTwo",
+      "topic": "Selection Banter Vinderi To Karst Two",
+      "en": "Oh, you know, has its downs and ups. Still tack as a sharp though!",
+      "tr": "Ah, bilirsin, inişi var çıkışı var. Yine de iğneden keskin... şey, keskinden iğne!"
+    },
+    {
+      "id": "SelectionBanterVinderiToIsla",
+      "topic": "Selection Banter Vinderi To Isla",
+      "en": "Hello, Isla.",
+      "tr": "Merhaba, Isla."
+    },
+    {
+      "id": "SelectionBanterVinderiToIslaTwo",
+      "topic": "Selection Banter Vinderi To Isla Two",
+      "en": "The new moon approaches. Shall we have that competition of explosions we spoke about?",
+      "tr": "Yeni ay yaklaşıyor. Konuştuğumuz patlama yarışmasını yapalım mı?"
+    },
+    {
+      "id": "SelectionBanterVinderiToIslaThree",
+      "topic": "Selection Banter Vinderi To Isla Three",
+      "en": "And yet they do...",
+      "tr": "Ve yine de yapıyorlar..."
+    },
+    {
+      "id": "SelectionBanterIslaVinderiReply",
+      "topic": "Selection Banter Isla Vinderi Reply",
+      "en": "I... I don't remember. Do you?",
+      "tr": "Ben... hatırlamıyorum. Sen hatırlıyor musun?"
+    },
+    {
+      "id": "SelectionBanterIslaVinderiReplyTwo",
+      "topic": "Selection Banter Isla Vinderi Reply Two",
+      "en": "Badwyth Nems? Is that Ezomyte? I'll write it down so I don't forget. Right under Vinderi. I think that's the tall lad.",
+      "tr": "Badwyth Nems mi? Ezomyte mi bu? Unutmayayım diye yazayım. Tam Vinderi'nin altına. Sanırım uzun boylu delikanlı bu."
+    },
+    {
+      "id": "EntryBanterVinderiToIsla",
+      "topic": "Entry Banter Vinderi To Isla",
+      "en": "Do we really need to infiltrate anything? Between you and me, Isla, we could just blow the whole thing up.",
+      "tr": "Gerçekten bir şeye sızmamız gerekiyor mu? Aramızda kalsın Isla, her şeyi havaya uçurabiliriz."
+    },
+    {
+      "id": "EntryBanterIslaVinderiReply",
+      "topic": "Entry Banter Isla Vinderi Reply",
+      "en": "Never met the lad. Knew a concubine, though. Loads of children.",
+      "tr": "Delikanlıyla tanışmadım. Ama bir cariye tanırdım. Bir sürü çocuğu vardı."
+    },
+    {
+      "id": "ExitBanterVinderiToIsla",
+      "topic": "Exit Banter Vinderi To Isla",
+      "en": "This mission is going to be spectacular. I've got all sorts of explosives to set, and they'll never even see it coming.",
+      "tr": "Bu görev muhteşem olacak. Kuracağım türlü patlayıcılar var ve ne olduğunu bile görmeyecekler."
+    },
+    {
+      "id": "ExitBanterVinderiToIslaTwo",
+      "topic": "Exit Banter Vinderi To Isla Two",
+      "en": "You'll have to excuse me for a moment once we're back home, then.",
+      "tr": "O halde eve döndüğümüzde bir an için beni mazur gör."
+    },
+    {
+      "id": "ExitBanterIslaVinderiReply",
+      "topic": "Exit Banter Isla Vinderi Reply",
+      "en": "Try out new powders, of course!",
+      "tr": "Yeni baruları denemek, tabii ki!"
+    },
+    {
+      "id": "ExitBanterIslaVinderiReplyTwo",
+      "topic": "Exit Banter Isla Vinderi Reply Two",
+      "en": "No! It's MY share, and that includes any notes in it!",
+      "tr": "Hayır! BENİM payım ve içindeki her not da dahil!"
+    },
+    {
+      "id": "IntroductionVinderiForGianna",
+      "topic": "Introduction Vinderi For Gianna",
+      "en": "Exile, this is... this is...",
+      "tr": "Sürgün, bu... bu..."
+    },
+    {
+      "id": "IntroductionVinderiForGiannaTwo",
+      "topic": "Introduction Vinderi For Gianna Two",
+      "en": "Gianna! Yes! And she's a... erm...",
+      "tr": "Gianna! Evet! Ve o bir... şey..."
+    },
+    {
+      "id": "IntroductionVinderiForGiannaThree",
+      "topic": "Introduction Vinderi For Gianna Three",
+      "en": "A performer actress! Right! And... ehhh...",
+      "tr": "Bir oyuncu aktris! Doğru! Ve... ehhh..."
+    },
+    {
+      "id": "IntroductionVinderiForGiannaFour",
+      "topic": "Introduction Vinderi For Gianna Four",
+      "en": "Exactly! Anything you'd like to add Gianna?",
+      "tr": "Kesinlikle! Eklemek istediğin bir şey var mı Gianna?"
+    },
+    {
+      "id": "EntryBanterGiannaVinderiReply",
+      "topic": "Entry Banter Gianna Vinderi Reply",
+      "en": "Lass, that might be the stupidest idea I've ever heard.",
+      "tr": "Kızım, bu duyduğum en aptalca fikir olabilir."
+    },
+    {
+      "id": "EntryBanterVinderiToGianna",
+      "topic": "Entry Banter Vinderi To Gianna",
+      "en": "What happened to that little basement theatre where we first met, Gianna?",
+      "tr": "İlk tanıştığımız o küçük bodrum tiyatrosuna ne oldu, Gianna?"
+    },
+    {
+      "id": "EntryBanterVinderiToGiannaTwo",
+      "topic": "Entry Banter Vinderi To Gianna Two",
+      "en": "Hah! That's right. Good memories.",
+      "tr": "Hah! Doğru. Güzel anılar."
+    },
+    {
+      "id": "ExitBanterGiannaVinderiReply",
+      "topic": "Exit Banter Gianna Vinderi Reply",
+      "en": "Please no, my bloody knees are giving me trouble.",
+      "tr": "Lütfen hayır, lanet dizlerim sorun çıkarıyor."
+    },
+    {
+      "id": "ExitBanterVinderiToGianna",
+      "topic": "Exit Banter Vinderi To Gianna",
+      "en": "Worthy of a grand play, eh Gianna?",
+      "tr": "Büyük bir oyuna layık, ha Gianna?"
+    },
+    {
+      "id": "SelectionBanterGiannaVinderiReply",
+      "topic": "Selection Banter Gianna Vinderi Reply",
+      "en": "Already? I thought we had at least a few weeks! What do we do?! WHAT DO WE DO!?",
+      "tr": "Şimdiden mi? En az birkaç hafta var sanıyordum! Ne yapacağız?! NE YAPACAĞIZ!?"
+    },
+    {
+      "id": "SelectionBanterGiannaVinderiReplyTwo",
+      "topic": "Selection Banter Gianna Vinderi Reply Two",
+      "en": "What!? Oh, thank the gods.",
+      "tr": "Ne!? Ah, tanrılara şükür."
+    },
+    {
+      "id": "SelectionBanterGiannaVinderiReplyThree",
+      "topic": "Selection Banter Gianna Vinderi Reply Three",
+      "en": "Nothing! Nothing! Just... if a living flame asks after me, I'm not here.",
+      "tr": "Hiçbir şey! Hiçbir şey! Sadece... yaşayan bir alev beni sorarsa, ben burada değilim."
+    },
+    {
+      "id": "SelectionBanterVinderiToGianna",
+      "topic": "Selection Banter Vinderi To Gianna",
+      "en": "Whoops, must've taken a wrong turn.",
+      "tr": "Eyvah, yanlış dönmüş olmalıyım."
+    },
+    {
+      "id": "SelectionBanterVinderiToGiannaTwo",
+      "topic": "Selection Banter Vinderi To Gianna Two",
+      "en": "Well that's lucky! I'd just cancelled my plans for the rest of the day.",
+      "tr": "Ne şans! Günün geri kalanı için planlarımı iptal etmiştim."
+    },
+    {
+      "id": "SelectionBanterVinderiToGiannaThree",
+      "topic": "Selection Banter Vinderi To Gianna Three",
+      "en": "Oh, just the usual armour. Helps protect the ol' bones.",
+      "tr": "Ah, sadece her zamanki zırh. Yaşlı kemikleri korumaya yardım ediyor."
+    },
+    {
+      "id": "SelectionBanterVinderiToGiannaFour",
+      "topic": "Selection Banter Vinderi To Gianna Four",
+      "en": "I'm afraid I'm busy, dear. Got a heist to plan. Very flattered though.",
+      "tr": "Korkarım meşgulüm, canım. Planlayacak bir Heist var. Yine de çok gururlandım."
+    },
+    {
+      "id": "VinderiIntro",
+      "topic": "Vinderi Intro",
+      "en": "Hm? Ah! Right, Ahem. Vinderi. Pleasure to meet your acquaintance. Err, pleased to make you. Hello. \r\n\r\nName's Vinderi. Did I mention that already? No one alive knows as much about the explosive arts as me. If you want something or someone, or several someones, turned into an unrecognisable, smouldering mess, I'm more than happy to oblige.",
+      "tr": "Hm? Ah! Doğru, Ehem. Vinderi. Tanıştığıma memnun oldum. Şey, sizi memnun ettim. Merhaba.\r\n\r\nAdım Vinderi. Bunu söyledim mi? Hayatta patlayıcı sanatları benim kadar bilen yok. Bir şeyi ya da birini, ya da birkaç kişiyi, tanınmaz, için için yanan bir hâle getirmek istiyorsan, seve seve yaparım."
+    },
+    {
+      "id": "VinderiAboutBoss",
+      "topic": "Vinderi About Boss",
+      "en": "I was walking around the catacombs beneath the square, trying to find my way to the sewers under the courts. Had a huge sack of the blue stuff on my back. Leaving a little trail as I go so I can find my way out. Little azurite fuse trail winding its way back to the storehouse. Cost me an arm and a leg, that powder. Anyway, I'm right under where I thought the High Templar's office was. Start piling the powder up right under his fat arse. Planning to blow him back to Innocence. \r\n\r\nWell, I start hearing a hissing noise. And I start seeing the blue light down the end of the tunnel turning an angry red. It's moving towards me quick. And I'm thinking, this is it. This is where it ends for me, but at least I'll blow that high pain in the arse skyward. Then it stops. No hissing. No light. Just a silhouette. Tall as a man ever was. Taller than Tibbs. Don't know how he even got through the storehouse hole. This man... this glorious man! \r\n\r\nPut it down! He shouts. It's not worth the trouble. Come. It's time to go! So I put the bag down, and I start walking over to him. Running even. This man saved my life. I swear to myself I'll follow this Eternal Ideal of a man, this statue, this perfect specimen, as far as he will have me. And as I get close, my eyes adjust. This beautiful man comes into focus. His hand is extended to meet me. I reach out mine. There's an electricity between us. And as my fingers lock into his, he slaps a manacle around my wrist. I'm under arrest for attempted deicide and possession of a dangerous substance. Got me exiled, the pig. Once I got here I just started working for the boss.\r\n\r\nWhat was your question?",
+      "tr": "Meydanın altındaki yeraltı mezarlarında dolaşıyordum, mahkemelerin altındaki lağımlara yolumu bulmaya çalışıyordum. Sırtımda mavi şeyden kocaman bir çuval vardı. Gittikçe küçük bir iz bırakıyordum, çıkış yolunu bulmak için. Depoya doğru kıvrılan küçük bir azurit fitil izi. O barut bana kol ve bacağa mal oldu. Neyse, Yüce Tapınakçı'nın ofisinin tam altında olduğunu sandığım yerdeyim. Barutu tam kalın kıçının altına yığmaya başlıyorum. Onu Innocence'a geri uçurmayı planlıyorum.\r\n\r\nSonra bir tıslama sesi duymaya başlıyorum. Tünelin sonundaki mavi ışığın öfkeli bir kırmızıya döndüğünü görüyorum. Hızla bana doğru geliyor. Ve düşünüyorum, işte bu. Benim için son burası, ama en azından o yüksek baş belasını göğe uçuracağım. Sonra duruyor. Tıslama yok. Işık yok. Sadece bir siluet. Bir adamın olabileceği kadar uzun. Tibbs'ten uzun. Depo deliğinden nasıl geçtiğini bile bilmiyorum. Bu adam... bu muhteşem adam!\r\n\r\nBırak onu! diye bağırıyor. Zahmete değmez. Gel. Gitme vakti! Ben de çuvalı bırakıp ona doğru yürümeye başlıyorum. Hatta koşuyorum. Bu adam hayatımı kurtardı. Bu Eternal ideali adamı, bu heykeli, bu mükemmel örneği, beni kabul edeceği yere kadar takip edeceğime yemin ediyorum. Yaklaştıkça gözlerim alışıyor. Bu güzel adam netleşiyor. Eli beni karşılamak için uzanıyor. Ben de elimi uzatıyorum. Aramızda bir elektrik var. Ve parmaklarım onunkine kilitlenirken bileğime bir kelepçe geçiriyor. Tanrı katli girişimi ve tehlikeli madde bulundurmaktan tutuklandım. Beni sürgüne gönderdi, domuz. Buraya gelince Patron için çalışmaya başladım.\r\n\r\nSorun neydi?"
+    },
+    {
+      "id": "VinderiOnNikoOne",
+      "topic": "Vinderi On Niko One",
+      "en": "Niko? Niko... Was he the lad with the club foot? No, wait, Niko was the haberdasher. The bordello owner? No?",
+      "tr": "Niko mu? Niko... Çarpık ayaklı delikanlı mıydı? Yok, dur, Niko şapkacıydı. Genelev sahibi? Hayır mı?"
+    },
+    {
+      "id": "VinderiOnNikoTwo",
+      "topic": "Vinderi On Niko Two",
+      "en": "Niko... ah! Of course! The miner boy. That's miner, not, er, minor. I do believe he was of age when last I saw him. Strange lad. Always felt like he was talking at me, not to me, if you follow. Had an awful lot of yellow powder for sale. Wonder what ever happened to him? Lost track of many in that line of work. A shame, but not a surprise.",
+      "tr": "Niko... ah! Tabii ya! Madenci çocuk. Yani madenci, reşit olmayan değil. Onu son gördüğümde yaşı tutuyordu sanırım. Garip delikanlı. Hep benimle değil bana konuşuyormuş gibi gelirdi, anlarsın. Satmak için çok sayıda sarı barutu vardı. Ona ne oldu acaba? O işte çok kişiyi gözden kaybettim. Yazık, ama şaşırtıcı değil."
+    },
+    {
+      "id": "VinderiContractOne",
+      "topic": "Vinderi Contract One",
+      "en": "You've got a contract you want me to take a look at? Alright, why not.\r\n\r\nMmhm. Mmm. Yes. Well, everything seems to be in order. \r\n\r\n...\r\n\r\n...Oh! This was mine! Well, the designs have changed a bit, but the fundamentals are the same. It's a grocery list, except instead of the markets, we're going to an alchemy storehouse I'm not supposed to know exists. And instead of groceries, we're going to collect a number of powders, ichors and minerals I'm running low on. And instead of paying for them, we are going to steal them. So in that sense, it is very unlike a grocery list. Straightforward enough. Ready to go?",
+      "tr": "İncelememi istediğin bir Contract var mı? Peki, neden olmasın.\r\n\r\nMmhm. Mmm. Evet. Her şey yolunda görünüyor.\r\n\r\n...\r\n\r\n...Ah! Bu benimdi! Tasarımlar biraz değişmiş, ama temeller aynı. Bir market listesi, sadece pazara değil, varlığını bilmemem gereken bir simya deposuna gidiyoruz. Ve yiyecek yerine, azalan bir sürü barut, ichor ve mineral toplayacağız. Ve bunlar için ödeme yapmak yerine, çalacağız. Yani bu anlamda bir market listesine hiç benzemiyor. Yeterince basit. Gitmeye hazır mısın?"
+    },
+    {
+      "id": "VinderiContractOneEnd",
+      "topic": "Vinderi Contract One End",
+      "en": "...Thirty three cubits of cerulean alloy thread, half an ounce of vitriolic talc, two quarts of bishop-blessed cleansing alcohol -- that's for me -- and enough barrel hoops to sink a bloated bonechewer. Perfect. \r\n\r\n...Wait. Hold on. Hold on one dang minute. Where the--... Where is the fumarole tar? Don't tell me I forgot the fumarole tar! Without the tar I might as well be baking a tray of Keth flatbread.\r\n\r\nOh dear. I didn't even have it on the list. Sorry, exile, the error is mine. You've earned your markers. Hopefully I'll have enough left to take out another contract.",
+      "tr": "...Otuz üç arşın gök mavisi alaşım iplik, yarım ons vitriyolik talk, iki litre piskopos-kutsamalı temizleme alkolü -- o benim için -- ve şişmiş bir bonechewer'ı batıracak kadar fıçı çemberi. Mükemmel.\r\n\r\n...Dur. Bir dakika. Bir dakika, kahretsin. Nerede--... Fumarole katranı nerede? Fumarole katranını unuttum deme! Katransız Keth ekmeği pişiriyor olabilirim.\r\n\r\nAman. Listede bile yoktu. Pardon, sürgün, hata benim. Marker'larını hak ettin. Umarım bir Contract daha almaya yetecek kadar kalmıştır."
+    },
+    {
+      "id": "VinderiContractTwo",
+      "topic": "Vinderi Contract Two",
+      "en": "Hmm? Oh! At last! The Fumarole Tar job! Gods, I've been chomping at the bit for this contract. \r\n\r\nI've drawn up plans for a bomb that, well, let's just say it'll put The Ring on the map. Or take it off the map. It might take quite a large area off the map, actually. \r\n\r\nI tend to deal with controlled explosions, but who doesn't love an uncontrolled explosion? Whoever's nearby, that's who! But other than them, they're great! And this is going to be really, really great.\r\n\r\nThere's only one place I know of that houses enough Fumarole Tar for the job, and it has all sorts of other experimental goodies that I'd like to get my hands on, too. \r\n\r\nExile, this thing is really going to set your world on fire. I feel like a child again!",
+      "tr": "Hmm? Ah! Sonunda! Fumarole Tar işi! Tanrılar, bu Contract için sabırsızlanıyordum.\r\n\r\nBir bomba için plan çizdim, şey, diyelim ki Ring'i haritaya sokacak. Ya da haritadan silecek. Aslında oldukça büyük bir alanı haritadan silebilir.\r\n\r\nGenelde kontrollü patlamalarla uğraşırım, ama kim kontrolsüz patlamayı sevmez ki? Yakındaki herkes, işte kim! Ama onlar dışında harikadırlar! Ve bu gerçekten, gerçekten harika olacak.\r\n\r\nBu iş için yeterli Fumarole Tar barındıran tek bir yer biliyorum, orada ele geçirmek istediğim her türlü deneysel güzellik de var.\r\n\r\nSürgün, bu şey dünyanı gerçekten ateşe verecek. Yine çocuk gibi hissediyorum!"
+    },
+    {
+      "id": "VinderiContractTwoEnd",
+      "topic": "Vinderi Contract Two End",
+      "en": "I've finished it, exile. It's all done! The Vinderi Bomb is complete at last! I've named it after myself. It's my legacy. Or, the ruins it will leave in its wake will be my legacy. I wonder if it works... Shall we try it out?\r\n\r\n We only get one attempt! Let's do it!",
+      "tr": "Bitirdim, sürgün. Hepsi bitti! Vinderi Bombası sonunda tamam! Adını kendimden verdim. Bu benim mirasım. Ya da bırakacağı harabeler benim mirasım olacak. Çalışıyor mu merak ediyorum... Deneyelim mi?\r\n\r\nSadece bir denemeliğimiz var! Yapalım!"
+    },
+    {
+      "id": "VinderiContractTwoFireworks",
+      "topic": "Vinderi Contract Two Fireworks",
+      "en": "Bwaaahahaha! Had you going there for a bit, didn't I? I may be old, but I've still got a little pop left in my powderkeg. Did you really think I was about to blow us all to Innocence? Give this old man a little credit!\r\n\r\nI just wanted to give the good folk here a little show. I call these beauties \"Explodey-make-good-lookers\". Catchy, eh? Reckon there might be a business in it!\r\n\r\nWell, I hope you enjoyed it. Consider it a show of gratitude.",
+      "tr": "Bwaaahahaha! Bir ara kandırdım, değil mi? Yaşlı olabilirim, ama barut fıçımda hâlâ biraz patlama var. Gerçekten hepimizi Innocence'a uçuracağımı mı sandın? Bu yaşlı adama biraz güven!\r\n\r\nSadece buradaki iyi insanlara küçük bir gösteri yapmak istedim. Bu güzelliklere \"Patlar-yakışıklı-yapar\" diyorum. Akılda kalıcı, ha? Sanırım bunda bir iş var!\r\n\r\nUmarım beğenmişsindir. Bir minnet gösterisi say."
+    },
+    {
+      "id": "VinderiSelectedContractOne",
+      "topic": "Vinderi Selected Contract One",
+      "en": "Let me go get my things.",
+      "tr": "Gidip eşyalarımı alayım."
+    },
+    {
+      "id": "VinderiSelectedContractTwo",
+      "topic": "Vinderi Selected Contract Two",
+      "en": "Ready, more or less.",
+      "tr": "Aşağı yukarı hazır."
+    },
+    {
+      "id": "VinderiSelectedContractThree",
+      "topic": "Vinderi Selected Contract Three",
+      "en": "Good timing. I've been looking for something to do.",
+      "tr": "İyi zamanlama. Yapacak bir şey arıyordum."
+    },
+    {
+      "id": "VinderiSelectedBlueprintOne",
+      "topic": "Vinderi Selected Blueprint One",
+      "en": "Needed a reason to stretch these old legs.",
+      "tr": "Bu yaşlı bacakları esnetmek için bir sebebe ihtiyacım vardı."
+    },
+    {
+      "id": "VinderiSelectedBlueprintTwo",
+      "topic": "Vinderi Selected Blueprint Two",
+      "en": "Mmhm? Seems straightforward enough.",
+      "tr": "Mmhm? Yeterince basit görünüyor."
+    },
+    {
+      "id": "VinderiSelectedBlueprintThree",
+      "topic": "Vinderi Selected Blueprint Three",
+      "en": "Got the perfect powder for this job.",
+      "tr": "Bu iş için mükemmel barut var."
+    },
+    {
+      "id": "VinderiEntryBanterOne",
+      "topic": "Vinderi Entry Banter One",
+      "en": "Wait. Powder, sparks, probe aaaand... Yep. We're good.",
+      "tr": "Dur. Barut, kıvılcım, sonda veeee... Evet. Hazırız."
+    },
+    {
+      "id": "VinderiEntryBanterTwo",
+      "topic": "Vinderi Entry Banter Two",
+      "en": "Even at my age, the quiet before a job gives me goosebumps.",
+      "tr": "Bu yaşımda bile işten önceki sessizlik tüylerimi diken diken ediyor."
+    },
+    {
+      "id": "VinderiEntryBanterThree",
+      "topic": "Vinderi Entry Banter Three",
+      "en": "Remember to breathe when we get in. Can't tell you how many good men and women I've lost to forgetting to breathe.",
+      "tr": "İçeri girince nefes almayı unutma. Nefes almayı unuttuğu için kaç iyi erkek ve kadın kaybettim, söyleyemem."
+    },
+    {
+      "id": "VinderiEntryBanterFourA",
+      "topic": "Vinderi Entry Banter Four A",
+      "en": "Bit of advice from an old hand: Whatever you do, and this is really, really important,",
+      "tr": "Eski bir elden bir öğüt: Ne yaparsan yap, ve bu gerçekten, gerçekten önemli,"
+    },
+    {
+      "id": "VinderiEntryBanterFourB",
+      "topic": "Vinderi Entry Banter Four B",
+      "en": "so listen carefully. Don't, and I repeat, don't, DO NOT, forget to follow this advice. Here it is:",
+      "tr": "dikkatle dinle. Bu öğüdü uymayı unutma, ve tekrar ediyorum, UNUTMA. İşte öğüt:"
+    },
+    {
+      "id": "VinderiEntryBanterFourC",
+      "topic": "Vinderi Entry Banter Four C",
+      "en": "I suggest you listen, because if you listen, you'll really take it on board.",
+      "tr": "Dinlemeni öneririm, çünkü dinlersen gerçekten içine alırsın."
+    },
+    {
+      "id": "VinderiEntryBanterFourD",
+      "topic": "Vinderi Entry Banter Four D",
+      "en": "Too many of your generation forget to listen, especially when good advice is being given.",
+      "tr": "Senin neslinden çok kişi dinlemeyi unutuyor, özellikle iyi öğüt verilirken."
+    },
+    {
+      "id": "VinderiEntryBanterFourE",
+      "topic": "Vinderi Entry Banter Four E",
+      "en": "Are you listening? Don't get distracted.",
+      "tr": "Dinliyor musun? Dikkatin dağılmasın."
+    },
+    {
+      "id": "VinderiEntryBanterFourF",
+      "topic": "Vinderi Entry Banter Four F",
+      "en": "It's easy to hear someone, but listening and hearing are two totally different things. So don't just hear; listen.",
+      "tr": "Birini duymak kolaydır, ama dinlemek ile duymak tamamen farklı şeylerdir. O yüzden sadece duyma; dinle."
+    },
+    {
+      "id": "VinderiEntryBanterFourG",
+      "topic": "Vinderi Entry Banter Four G",
+      "en": "Here. Where? What?",
+      "tr": "İşte. Nerede? Ne?"
+    },
+    {
+      "id": "VinderiEntryBanterFourH",
+      "topic": "Vinderi Entry Banter Four H",
+      "en": "What are you looking at me for?",
+      "tr": "Neden bana bakıyorsun?"
+    },
+    {
+      "id": "VinderiEntryBanterFourI",
+      "topic": "Vinderi Entry Banter Four I",
+      "en": "We're on a job. Don't just stare at me. Focus!",
+      "tr": "Bir işteyiz. Bana bakıp durma. Odaklan!"
+    },
+    {
+      "id": "VinderiEntryBanterFourJ",
+      "topic": "Vinderi Entry Banter Four J",
+      "en": "Ridiculous.",
+      "tr": "Saçmalık."
+    },
+    {
+      "id": "VinderiEntryBanterFourK",
+      "topic": "Vinderi Entry Banter Four K",
+      "en": "Why do they keep taking on these glassy-eyed dimwits.",
+      "tr": "Neden bu camsı gözlü aptalları işe almaya devam ediyorlar."
+    },
+    {
+      "id": "VinderiEntryBanterFive",
+      "topic": "Vinderi Entry Banter Five",
+      "en": "People ask me why I do this at my age. People are rude.",
+      "tr": "İnsanlar bana bu yaşta bunu neden yaptığımı soruyor. İnsanlar kaba."
+    },
+    {
+      "id": "VinderiExitBanterOne",
+      "topic": "Vinderi Exit Banter One",
+      "en": "Oh, me heart! I auugh-- ...Oh, thank the gods. False alarm.",
+      "tr": "Ah, kalbim! Ben auugh-- ...Ah, tanrılara şükür. Yanlış alarm."
+    },
+    {
+      "id": "VinderiExitBanterTwo",
+      "topic": "Vinderi Exit Banter Two",
+      "en": "Glad I didn't tell you I nearly blew my arms off during prep!",
+      "tr": "Hazırlık sırasında kollarımı neredeyse uçurduğumu söylemediğime sevindim!"
+    },
+    {
+      "id": "VinderiExitBanterThree",
+      "topic": "Vinderi Exit Banter Three",
+      "en": "You are mad, exile. Mad! And I love it!",
+      "tr": "Delisin, sürgün. Deli! Ve bayılıyorum!"
+    },
+    {
+      "id": "VinderiExitBanterFour",
+      "topic": "Vinderi Exit Banter Four",
+      "en": "What a rush! Can't pay for that kind of experience. Even crazier that we're getting paid to do it!",
+      "tr": "Ne heyecan! Böyle bir deneyim için para ödenmez. Bunu yaptığımız için para almamız daha da çılgınca!"
+    },
+    {
+      "id": "VinderiExitBanterFive",
+      "topic": "Vinderi Exit Banter Five",
+      "en": "Hahaha! I'd never've told my kids this, but gods, I love crime. I just love doing a good crime!",
+      "tr": "Hahaha! Çocuklarıma bunu asla söylemezdim, ama tanrılar, suça bayılıyorum. İyi bir suç işlemeyi seviyorum!"
+    },
+    {
+      "id": "EntryBanterVinderiToNenet",
+      "topic": "Entry Banter Vinderi To Nenet",
+      "en": "Found a weird mole this morning. Nenet?",
+      "tr": "Bu sabah garip bir ben buldum. Nenet?"
+    },
+    {
+      "id": "EntryBanterVinderiToNenetTwo",
+      "topic": "Entry Banter Vinderi To Nenet Two",
+      "en": "Will you--",
+      "tr": "Yapar mısın--"
+    },
+    {
+      "id": "EntryBanterVinderiToNenetThree",
+      "topic": "Entry Banter Vinderi To Nenet Three",
+      "en": "--take a look--",
+      "tr": "--bir bakar mısın--"
+    },
+    {
+      "id": "EntryBanterVinderiToNenetFour",
+      "topic": "Entry Banter Vinderi To Nenet Four",
+      "en": "--at this mole later?",
+      "tr": "--şu bene sonra?"
+    },
+    {
+      "id": "EntryBanterVinderiToNiles",
+      "topic": "Entry Banter Vinderi To Niles",
+      "en": "You all know what we're doing, right?",
+      "tr": "Ne yaptığımızı hepiniz biliyorsunuz, değil mi?"
+    },
+    {
+      "id": "EntryBanterVinderiToNilesTwo",
+      "topic": "Entry Banter Vinderi To Niles Two",
+      "en": "Of course I do you freaky bastard. ...But I'll follow your lead. For safety's sake.",
+      "tr": "Tabii ki biliyorum, seni acayip piç. ...Ama güvenlik için senin yönlendirmeni izleyeceğim."
+    },
+    {
+      "id": "EntryBanterVinderiToHuck",
+      "topic": "Entry Banter Vinderi To Huck",
+      "en": "Call out if you need a powderkeg.",
+      "tr": "Barut fıçısı lazım olursa seslen."
+    },
+    {
+      "id": "EntryBanterVinderiToHuckTwo",
+      "topic": "Entry Banter Vinderi To Huck Two",
+      "en": "Now? Righto, catch!",
+      "tr": "Şimdi mi? Tamamdır, yakala!"
+    },
+    {
+      "id": "EntryBanterVinderiToHuckThree",
+      "topic": "Entry Banter Vinderi To Huck Three",
+      "en": "Bwaaahahaha! Still funny! So many times, and it's still very, very funny.",
+      "tr": "Bwaaahahaha! Hâlâ komik! Bunca kez ve hâlâ çok, çok komik."
+    },
+    {
+      "id": "EntryBanterNenetVinderiReply",
+      "topic": "Entry Banter Nenet Vinderi Reply",
+      "en": "Gods, that stew was too old, wasn't it. Sorry, everyone.",
+      "tr": "Tanrılar, o yahni çok eskiydi, değil mi. Pardon, herkes."
+    },
+    {
+      "id": "EntryBanterNilesVinderiReply",
+      "topic": "Entry Banter Niles Vinderi Reply",
+      "en": "Why, you looking for a little time off? Ha!",
+      "tr": "Ne, biraz izin mi arıyorsun? Ha!"
+    },
+    {
+      "id": "EntryBanterHuckVinderiReply",
+      "topic": "Entry Banter Huck Vinderi Reply",
+      "en": "Gods, you almost make it sound tempting. A nice, long nap.",
+      "tr": "Tanrılar, neredeyse cazip gösteriyorsun. Güzel, uzun bir şekerleme."
+    },
+    {
+      "id": "ExitBanterVinderiToNenet",
+      "topic": "Exit Banter Vinderi To Nenet",
+      "en": "Did you see that back there?",
+      "tr": "Orada gördün mü?"
+    },
+    {
+      "id": "ExitBanterVinderiToNenetTwo",
+      "topic": "Exit Banter Vinderi To Nenet Two",
+      "en": "Oh... Even when I, err...",
+      "tr": "Ah... Ben bile, şey..."
+    },
+    {
+      "id": "ExitBanterVinderiToNiles",
+      "topic": "Exit Banter Vinderi To Niles",
+      "en": "Gods, that was exhilarating.",
+      "tr": "Tanrılar, heyecan vericiydi."
+    },
+    {
+      "id": "ExitBanterVinderiToNilesTwo",
+      "topic": "Exit Banter Vinderi To Niles Two",
+      "en": "Best watch your mouth, interrogator. Got a powderkeg that fits right in it.",
+      "tr": "Ağzına dikkat et, sorgucu. Tam ağzına uyan bir barut fıçım var."
+    },
+    {
+      "id": "ExitBanterVinderiToHuck",
+      "topic": "Exit Banter Vinderi To Huck",
+      "en": "Got enough loot in there to choke an ex-blackguard in his sleep!",
+      "tr": "İçeride bir eski blackguard'ı uykusunda boğacak kadar ganimet var!"
+    },
+    {
+      "id": "ExitBanterVinderiToHuckTwo",
+      "topic": "Exit Banter Vinderi To Huck Two",
+      "en": "Err, not you. Different guy. Goes by, uh, Buck.",
+      "tr": "Şey, sen değil. Başka biri. Adı, şey, Buck."
+    },
+    {
+      "id": "ExitBanterNenetVinderiReply",
+      "topic": "Exit Banter Nenet Vinderi Reply",
+      "en": "Oh, they're here for me. Buzz off! Blasted birds. I'm not dead yet!",
+      "tr": "Ah, onlar benim için burada. Defolun! Lanet kuşlar. Henüz ölmedim!"
+    },
+    {
+      "id": "ExitBanterNilesVinderiReply",
+      "topic": "Exit Banter Niles Vinderi Reply",
+      "en": "Your bedroom?",
+      "tr": "Yatak odan mı?"
+    },
+    {
+      "id": "ExitBanterNilesVinderiReplyTwo",
+      "topic": "Exit Banter Niles Vinderi Reply Two",
+      "en": "Wait... Damn!",
+      "tr": "Dur... Kahretsin!"
+    },
+    {
+      "id": "ExitBanterHuckVinderiReply",
+      "topic": "Exit Banter Huck Vinderi Reply",
+      "en": "What'd you expect?",
+      "tr": "Ne bekliyordun?"
+    },
+    {
+      "id": "SelectionBanterVinderiToKurai",
+      "topic": "Selection Banter Vinderi To Kurai",
+      "en": "Kurai! Just the lady I was looking for.",
+      "tr": "Kurai! Tam aradığım hanım."
+    },
+    {
+      "id": "SelectionBanterVinderiToKuraiTwo",
+      "topic": "Selection Banter Vinderi To Kurai Two",
+      "en": "Looking for a reason to destroy Niles?",
+      "tr": "Niles'ı yok etmek için sebep mi arıyorsun?"
+    },
+    {
+      "id": "SelectionBanterVinderiToKuraiThree",
+      "topic": "Selection Banter Vinderi To Kurai Three",
+      "en": "Not at all, no, nothing of the sort. Got plenty of reasons! Just looking for permission.",
+      "tr": "Hiç de değil, hayır, öyle bir şey yok. Bir sürü sebebim var! Sadece izin arıyorum."
+    },
+    {
+      "id": "SelectionBanterVinderiToKuraiFour",
+      "topic": "Selection Banter Vinderi To Kurai Four",
+      "en": "Well, can I ask the Boss?",
+      "tr": "Peki, Patron'a sorabilir miyim?"
+    },
+    {
+      "id": "SelectionBanterVinderiToNenet",
+      "topic": "Selection Banter Vinderi To Nenet",
+      "en": "Hello, everyone. Ah, plans!",
+      "tr": "Merhaba, herkes. Ah, planlar!"
+    },
+    {
+      "id": "SelectionBanterVinderiToNenetTwo",
+      "topic": "Selection Banter Vinderi To Nenet Two",
+      "en": "The scale of the bomb... where are we supposed to get all the powder?",
+      "tr": "Bombanın ölçeği... bunca barutu nereden bulacağız?"
+    },
+    {
+      "id": "SelectionBanterVinderiToNenetThree",
+      "topic": "Selection Banter Vinderi To Nenet Three",
+      "en": "Oh! Oh. ...Oh.",
+      "tr": "Ah! Ah. ...Ah."
+    },
+    {
+      "id": "SelectionBanterVinderiToNiles",
+      "topic": "Selection Banter Vinderi To Niles",
+      "en": "Happy to be ab--... Niles.",
+      "tr": "Burada olmaktan mem--... Niles."
+    },
+    {
+      "id": "SelectionBanterVinderiToNilesTwo",
+      "topic": "Selection Banter Vinderi To Niles Two",
+      "en": "Unfortunately.",
+      "tr": "Ne yazık ki."
+    },
+    {
+      "id": "SelectionBanterVinderiToNilesThree",
+      "topic": "Selection Banter Vinderi To Niles Three",
+      "en": "I know, I'm a professional.",
+      "tr": "Biliyorum, ben bir profesyonelim."
+    },
+    {
+      "id": "SelectionBanterVinderiToNilesFour",
+      "topic": "Selection Banter Vinderi To Niles Four",
+      "en": "You are a jackass.",
+      "tr": "Sen bir eşeksin."
+    },
+    {
+      "id": "SelectionBanterVinderiToHuck",
+      "topic": "Selection Banter Vinderi To Huck",
+      "en": "Nice to see you all.",
+      "tr": "Hepinizi görmek güzel."
+    },
+    {
+      "id": "SelectionBanterVinderiToHuckTwo",
+      "topic": "Selection Banter Vinderi To Huck Two",
+      "en": "Trying to make me obsolete, are ya?",
+      "tr": "Beni demode yapmaya mı çalışıyorsun, ha?"
+    },
+    {
+      "id": "SelectionBanterVinderiToHuckThree",
+      "topic": "Selection Banter Vinderi To Huck Three",
+      "en": "Gonna run back to Dominus with my precious formulas!? I know your game.",
+      "tr": "Değerli formüllerimle Dominus'a mı koşacaksın!? Oyununu biliyorum."
+    },
+    {
+      "id": "SelectionBanterVinderiToHuckFour",
+      "topic": "Selection Banter Vinderi To Huck Four",
+      "en": "Forget what?",
+      "tr": "Neyi unutayım?"
+    },
+    {
+      "id": "SelectionBanterVinderiToHuckFive",
+      "topic": "Selection Banter Vinderi To Huck Five",
+      "en": "Thanks for what?",
+      "tr": "Ne için teşekkürler?"
+    },
+    {
+      "id": "SelectionBanterKuraiVinderiReply",
+      "topic": "Selection Banter Kurai Vinderi Reply",
+      "en": "Not a problem. What do you need from me?",
+      "tr": "Sorun değil. Benden ne lazım?"
+    },
+    {
+      "id": "SelectionBanterKuraiVinderiReplyTwo",
+      "topic": "Selection Banter Kurai Vinderi Reply Two",
+      "en": "Just me? Or...",
+      "tr": "Sadece ben mi? Yoksa..."
+    },
+    {
+      "id": "SelectionBanterKuraiVinderiReplyThree",
+      "topic": "Selection Banter Kurai Vinderi Reply Three",
+      "en": "Good, good. I'm in.",
+      "tr": "İyi, iyi. Varım."
+    },
+    {
+      "id": "SelectionBanterKuraiVinderiReplyFour",
+      "topic": "Selection Banter Kurai Vinderi Reply Four",
+      "en": "That easy.",
+      "tr": "O kadar kolay."
+    },
+    {
+      "id": "SelectionBanterNenetVinderiReply",
+      "topic": "Selection Banter Nenet Vinderi Reply",
+      "en": "Is she? Where's she hiding? Help me look... erm...",
+      "tr": "Öyle mi? Nerede saklanıyor? Bana bakmama yardım et... şey..."
+    },
+    {
+      "id": "SelectionBanterNenetVinderiReplyTwo",
+      "topic": "Selection Banter Nenet Vinderi Reply Two",
+      "en": "Yes, help me look for Nenet, erm... uhh...",
+      "tr": "Evet, Nenet'i aramama yardım et, şey... uhh..."
+    },
+    {
+      "id": "SelectionBanterNenetVinderiReplyThree",
+      "topic": "Selection Banter Nenet Vinderi Reply Three",
+      "en": "Ah! There she is. Thank you, uh, you.",
+      "tr": "Ah! İşte orada. Sağ ol, şey, sen."
+    },
+    {
+      "id": "SelectionBanterNilesVinderiReply",
+      "topic": "Selection Banter Niles Vinderi Reply",
+      "en": "Was that directed at me?",
+      "tr": "Bu bana mı söylendi?"
+    },
+    {
+      "id": "SelectionBanterNilesVinderiReplyTwo",
+      "topic": "Selection Banter Niles Vinderi Reply Two",
+      "en": "Keep your greasy little head out of mine, or else.",
+      "tr": "Yağlı küçük kafanı benimkinden uzak tut, yoksa."
+    },
+    {
+      "id": "SelectionBanterNilesVinderiReplyFour",
+      "topic": "Selection Banter Niles Vinderi Reply Four",
+      "en": "I did warn y--",
+      "tr": "Sana söylemiş--"
+    },
+    {
+      "id": "SelectionBanterNilesVinderiReplyFive",
+      "topic": "Selection Banter Niles Vinderi Reply Five",
+      "en": "I did warn you. I did warn him.",
+      "tr": "Sana söylemiştim. Ona da söylemiştim."
+    },
+    {
+      "id": "SelectionBanterHuckVinderiReply",
+      "topic": "Selection Banter Huck Vinderi Reply",
+      "en": "A bloody big stupid head! Boom!",
+      "tr": "Koca aptal bir kafa! Bum!"
+    },
+    {
+      "id": "SelectionBanterHuckVinderiReplyTwo",
+      "topic": "Selection Banter Huck Vinderi Reply Two",
+      "en": "Oh, come on. He was asking for it.",
+      "tr": "Ya hadi. Kendi istedi."
+    },
+    {
+      "id": "SelectionBanterHuckVinderiReplyThree",
+      "topic": "Selection Banter Huck Vinderi Reply Three",
+      "en": "Sorry, Huck.",
+      "tr": "Pardon, Huck."
+    },
+    {
+      "id": "IntroductionVinderiVinderiToExile",
+      "topic": "Introduction Vinderi Vinderi To Exile",
+      "en": "Nice to meet you, Vinderi. My name's Vinderi too! Isn't that funny?",
+      "tr": "Tanıştığıma memnun oldum, Vinderi. Benim adım da Vinderi! Komik değil mi?"
+    },
+    {
+      "id": "IntroductionVinderiVinderiToExileTwo",
+      "topic": "Introduction Vinderi Vinderi To Exile Two",
+      "en": "Sorry to hear that. Luckily I'm fiddle as a fit!",
+      "tr": "Bunu duyduğuma üzüldüm. Neyse ki ben keman gibi sağlam... yani sağlam gibi keman!"
+    }
+  ]
+}

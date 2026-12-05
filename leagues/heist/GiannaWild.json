@@ -1,0 +1,882 @@
+{
+  "npc": "GiannaWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "GiannaPerceptionOne",
+      "topic": "Gianna Perception One",
+      "en": "I know set dressing when I see it.",
+      "tr": "Dekor gördüğümde tanırım."
+    },
+    {
+      "id": "GiannaPerceptionTwo",
+      "topic": "Gianna Perception Two",
+      "en": "They're hiding something. Look.",
+      "tr": "Bir şey saklıyorlar. Bak."
+    },
+    {
+      "id": "GiannaPerceptionThree",
+      "topic": "Gianna Perception Three",
+      "en": "Those are props. Something's amiss.",
+      "tr": "Bunlar sahne malzemesi. Bir terslik var."
+    },
+    {
+      "id": "GiannaPerceptionFour",
+      "topic": "Gianna Perception Four",
+      "en": "Something about this doesn't ring true... Hmm.",
+      "tr": "Bunda bir şey doğru gelmiyor... Hmm."
+    },
+    {
+      "id": "GiannaPerceptionFive",
+      "topic": "Gianna Perception Five",
+      "en": "It'd be easier to see with proper stage lighting...",
+      "tr": "Doğru sahne ışığıyla görmek daha kolay olurdu..."
+    },
+    {
+      "id": "GiannaPerceptionSix",
+      "topic": "Gianna Perception Six",
+      "en": "All that time squinting at cue cards has trained me for this.",
+      "tr": "Replik kartlarına gözlerimi kısarak geçirdiğim onca zaman beni buna hazırladı."
+    },
+    {
+      "id": "GiannaDeceptionOne",
+      "topic": "Gianna Deception One",
+      "en": "Back in line, soldier! I will inspect!",
+      "tr": "Sıraya, asker! Teftiş yapacağım!"
+    },
+    {
+      "id": "GiannaDeceptionTwo",
+      "topic": "Gianna Deception Two",
+      "en": "Did I say you could speak? Let me do this.",
+      "tr": "Konuşmana izin verdim mi? Bırak ben yapayım."
+    },
+    {
+      "id": "GiannaDeceptionThree",
+      "topic": "Gianna Deception Three",
+      "en": "Quiet. ... See? Nothing. I'll show you.",
+      "tr": "Sessiz. ... Gördün mü? Hiçbir şey yok. Göstereyim."
+    },
+    {
+      "id": "GiannaDeceptionFour",
+      "topic": "Gianna Deception Four",
+      "en": "Are you drunk, soldier?! There's nothing on the other side.",
+      "tr": "Sarhoş musun, asker?! Öbür tarafta hiçbir şey yok."
+    },
+    {
+      "id": "GiannaDeceptionFive",
+      "topic": "Gianna Deception Five",
+      "en": "Stay in formation! This is a drill!",
+      "tr": "Düzeni bozma! Bu bir tatbikat!"
+    },
+    {
+      "id": "GiannaDeceptionSix",
+      "topic": "Gianna Deception Six",
+      "en": "Obey your orders! I'll take point!",
+      "tr": "Emirlere uy! Öne ben geçerim!"
+    },
+    {
+      "id": "GiannaSmugglerOne",
+      "topic": "Gianna Smuggler One",
+      "en": "I didn't hear nothin', but let's see.",
+      "tr": "Ben bir şey duymadım ama bakalım."
+    },
+    {
+      "id": "GiannaSmugglerTwo",
+      "topic": "Gianna Smuggler Two",
+      "en": "Oi, keep it down. Gettin' each other spooked. Here, I'll prove it.",
+      "tr": "Hey, sesinizi kısın. Birbirinizi korkutuyorsunuz. Dur, ispatlayayım."
+    },
+    {
+      "id": "GiannaSmugglerThree",
+      "topic": "Gianna Smuggler Three",
+      "en": "Don't be so paranoid. Look, nothing's here...",
+      "tr": "O kadar paranoyak olma. Bak, burada hiçbir şey yok..."
+    },
+    {
+      "id": "GiannaSmugglerFour",
+      "topic": "Gianna Smuggler Four",
+      "en": "You're just drunk, mate. Watch, it'll be empty.",
+      "tr": "Sarhoşsun sen, ahbap. Bak, boş çıkacak."
+    },
+    {
+      "id": "GiannaSmugglerFive",
+      "topic": "Gianna Smuggler Five",
+      "en": "Probably just the rats. Afraid of rats? Let's find out!",
+      "tr": "Muhtemelen fareler. Farelerden mi korkuyorsun? Hadi görelim!"
+    },
+    {
+      "id": "GiannaSmugglerSix",
+      "topic": "Gianna Smuggler Six",
+      "en": "Nah, you're just losin' it. How could anything be here?",
+      "tr": "Yok, sen kafayı yiyorsun. Burada ne olabilir ki?"
+    },
+    {
+      "id": "GiannaCultistOne",
+      "topic": "Gianna Cultist One",
+      "en": "Ease off the elixir. Nothing is here. Observe.",
+      "tr": "İksiri bırak. Burada hiçbir şey yok. Gözlemle."
+    },
+    {
+      "id": "GiannaCultistTwo",
+      "topic": "Gianna Cultist Two",
+      "en": "The fumes are affecting your judgement. I shall prove it.",
+      "tr": "Dumanlar muhakemeni etkiliyor. Ben ispatlayacağım."
+    },
+    {
+      "id": "GiannaCultistThree",
+      "topic": "Gianna Cultist Three",
+      "en": "Likely a mere apparition, but I'll make sure.",
+      "tr": "Büyük ihtimalle sadece bir hayalet, ama emin olayım."
+    },
+    {
+      "id": "GiannaCultistFour",
+      "topic": "Gianna Cultist Four",
+      "en": "Perhaps you should rest. I'll check for you.",
+      "tr": "Belki biraz dinlenmelisin. Senin için ben bakarım."
+    },
+    {
+      "id": "GiannaCultistFive",
+      "topic": "Gianna Cultist Five",
+      "en": "A hallucinatory phenomena. Anything you see is, as well.",
+      "tr": "Bir halüsinasyon olayı. Gördüğün her şey de öyle."
+    },
+    {
+      "id": "GiannaCultistSix",
+      "topic": "Gianna Cultist Six",
+      "en": "Hearing things is a known side effect, but just to be sure...",
+      "tr": "Bir şeyler duymak bilinen bir yan etki, ama yine de emin olmak için..."
+    },
+    {
+      "id": "EngineeringGiannaOne",
+      "topic": "Engineering Gianna One",
+      "en": "Just like the stagehands taught me.",
+      "tr": "Tıpkı sahne işçilerinin öğrettiği gibi."
+    },
+    {
+      "id": "EngineeringGiannaTwo",
+      "topic": "Engineering Gianna Two",
+      "en": "Let's hope this thing holds.",
+      "tr": "Umarım bu şey dayanır."
+    },
+    {
+      "id": "EngineeringGiannaThree",
+      "topic": "Engineering Gianna Three",
+      "en": "Should be sturdy... enough.",
+      "tr": "Yeterince... sağlam olmalı."
+    },
+    {
+      "id": "EngineeringGiannaFour",
+      "topic": "Engineering Gianna Four",
+      "en": "Not the sort of catwalk I thought I'd be walking...",
+      "tr": "Yürüyeceğimi sanmadığım türden bir köprü..."
+    },
+    {
+      "id": "EngineeringGiannaFive",
+      "topic": "Engineering Gianna Five",
+      "en": "We used one of these backstage, 'til it took a lad's head off.",
+      "tr": "Kulislerde bunlardan birini kullanırdık, bir delikanlının kafasını koparana kadar."
+    },
+    {
+      "id": "EngineeringGiannaSix",
+      "topic": "Engineering Gianna Six",
+      "en": "Drumroll please... But quietly.",
+      "tr": "Davul sesi lütfen... Ama sessizce."
+    },
+    {
+      "id": "GiannaBusyOne",
+      "topic": "Gianna Busy One",
+      "en": "My focus is elsewhere.",
+      "tr": "Dikkatim başka yerde."
+    },
+    {
+      "id": "GiannaBusyTwo",
+      "topic": "Gianna Busy Two",
+      "en": "I need to finish this first.",
+      "tr": "Önce bunu bitirmem lazım."
+    },
+    {
+      "id": "GiannaBusyThree",
+      "topic": "Gianna Busy Three",
+      "en": "You can't rush a good performance.",
+      "tr": "İyi bir performans aceleye gelmez."
+    },
+    {
+      "id": "GiannaBusyFour",
+      "topic": "Gianna Busy Four",
+      "en": "Good work takes time.",
+      "tr": "İyi iş zaman alır."
+    },
+    {
+      "id": "GiannaBusyFive",
+      "topic": "Gianna Busy Five",
+      "en": "Please try to be patient.",
+      "tr": "Lütfen sabırlı olmaya çalış."
+    },
+    {
+      "id": "GiannaInterruptedOne",
+      "topic": "Gianna Interrupted One",
+      "en": "Protect your female lead.",
+      "tr": "Kadın başrolünü koru."
+    },
+    {
+      "id": "GiannaInterruptedTwo",
+      "topic": "Gianna Interrupted Two",
+      "en": "Hey, you're hindering a great performance.",
+      "tr": "Hey, harika bir performansa engel oluyorsun."
+    },
+    {
+      "id": "GiannaInterruptedThree",
+      "topic": "Gianna Interrupted Three",
+      "en": "So distracting and awful.",
+      "tr": "Çok dikkat dağıtıcı ve berbat."
+    },
+    {
+      "id": "GiannaInterruptedFour",
+      "topic": "Gianna Interrupted Four",
+      "en": "Mean. Mean mean mean.",
+      "tr": "Kötü. Kötü kötü kötü."
+    },
+    {
+      "id": "GiannaCombatStartOne",
+      "topic": "Gianna Combat Start One",
+      "en": "We've got trouble.",
+      "tr": "Başımız dertte."
+    },
+    {
+      "id": "GiannaCombatStartTwo",
+      "topic": "Gianna Combat Start Two",
+      "en": "We're just looking around, I swear!",
+      "tr": "Sadece etrafa bakıyoruz, yemin ederim!"
+    },
+    {
+      "id": "GiannaCombatStartThree",
+      "topic": "Gianna Combat Start Three",
+      "en": "Exile? Need you for this!",
+      "tr": "Sürgün? Bunun için sana ihtiyacım var!"
+    },
+    {
+      "id": "GiannaCombatStartFour",
+      "topic": "Gianna Combat Start Four",
+      "en": "Guards! Weapons up!",
+      "tr": "Muhafızlar! Silahlar hazır!"
+    },
+    {
+      "id": "GiannaCombatStartFive",
+      "topic": "Gianna Combat Start Five",
+      "en": "Enemies heading our way!",
+      "tr": "Düşmanlar bize geliyor!"
+    },
+    {
+      "id": "GiannaCombatEndOne",
+      "topic": "Gianna Combat End One",
+      "en": "What an anticlimax.",
+      "tr": "Ne hayal kırıklığı."
+    },
+    {
+      "id": "GiannaCombatEndTwo",
+      "topic": "Gianna Combat End Two",
+      "en": "Should've rehearsed more.",
+      "tr": "Daha fazla prova yapmalıydık."
+    },
+    {
+      "id": "GiannaCombatEndThree",
+      "topic": "Gianna Combat End Three",
+      "en": "Saw that ending coming a mile away.",
+      "tr": "O sonu bir mil öteden görmüştüm."
+    },
+    {
+      "id": "GiannaCombatEndFour",
+      "topic": "Gianna Combat End Four",
+      "en": "What, no plot twist?",
+      "tr": "Ne, olay örgüsü dönüşü yok mu?"
+    },
+    {
+      "id": "GiannaCombatEndFive",
+      "topic": "Gianna Combat End Five",
+      "en": "Always knew I'd knock 'em dead.",
+      "tr": "Hepsini yere seririm demiştim."
+    },
+    {
+      "id": "GiannaLootOne",
+      "topic": "Gianna Loot One",
+      "en": "Oooh, that's soooo pretty.",
+      "tr": "Oooh, bu çooook güzel."
+    },
+    {
+      "id": "GiannaLootTwo",
+      "topic": "Gianna Loot Two",
+      "en": "That gives me an idea for a character.",
+      "tr": "Bu bana bir karakter için fikir verdi."
+    },
+    {
+      "id": "GiannaLootThree",
+      "topic": "Gianna Loot Three",
+      "en": "Really good find.",
+      "tr": "Gerçekten güzel bir buluntu."
+    },
+    {
+      "id": "GiannaLootFour",
+      "topic": "Gianna Loot Four",
+      "en": "Finders keepers, eh?",
+      "tr": "Bulan alır, ha?"
+    },
+    {
+      "id": "GiannaLootFive",
+      "topic": "Gianna Loot Five",
+      "en": "You've a keen eye for pretty little things, don't you?",
+      "tr": "Güzel küçük şeylere keskin bir gözün var, değil mi?"
+    },
+    {
+      "id": "GiannaAlertOne",
+      "topic": "Gianna Alert One",
+      "en": "Shh. We don't want an audience.",
+      "tr": "Şş. Seyirci istemiyoruz."
+    },
+    {
+      "id": "GiannaAlertTwo",
+      "topic": "Gianna Alert Two",
+      "en": "Keep it down. There's a lot left to do.",
+      "tr": "Sessiz ol. Yapılacak çok şey var."
+    },
+    {
+      "id": "GiannaAlertThree",
+      "topic": "Gianna Alert Three",
+      "en": "Quiet, or we'll have to end early.",
+      "tr": "Sessiz ol, yoksa erken bitirmemiz gerekecek."
+    },
+    {
+      "id": "GiannaAlertFour",
+      "topic": "Gianna Alert Four",
+      "en": "This is far more tense than I like.",
+      "tr": "Bu hoşlandığımdan çok daha gergin."
+    },
+    {
+      "id": "GiannaAlarmOne",
+      "topic": "Gianna Alarm One",
+      "en": "That's our cue to leave!",
+      "tr": "Çıkış işareti bu!"
+    },
+    {
+      "id": "GiannaAlarmTwo",
+      "topic": "Gianna Alarm Two",
+      "en": "Head for the exit!",
+      "tr": "Çıkışa doğru!"
+    },
+    {
+      "id": "GiannaAlarmThree",
+      "topic": "Gianna Alarm Three",
+      "en": "Make a run for it!",
+      "tr": "Kaçın!"
+    },
+    {
+      "id": "GiannaSurpriseAlarmOne",
+      "topic": "Gianna Surprise Alarm One",
+      "en": "Well, now we improvise!",
+      "tr": "Şimdi doğaçlama yapıyoruz!"
+    },
+    {
+      "id": "GiannaSurpriseAlarmTwo",
+      "topic": "Gianna Surprise Alarm Two",
+      "en": "So much for the plan! Run!",
+      "tr": "Planın sonu! Koşun!"
+    },
+    {
+      "id": "GiannaSurpriseAlarmThree",
+      "topic": "Gianna Surprise Alarm Three",
+      "en": "That's not good! We need to rush!",
+      "tr": "Bu hiç iyi değil! Acele etmeliyiz!"
+    },
+    {
+      "id": "GiannaFinalRoomOne",
+      "topic": "Gianna Final Room One",
+      "en": "And there, before her, was everything she wanted...",
+      "tr": "Ve orada, önünde, istediği her şey duruyordu..."
+    },
+    {
+      "id": "GiannaFinalRoomTwo",
+      "topic": "Gianna Final Room Two",
+      "en": "They were so close, they could almost taste it.",
+      "tr": "O kadar yakındılar ki neredeyse tadını alabiliyorlardı."
+    },
+    {
+      "id": "GiannaFinalRoomThree",
+      "topic": "Gianna Final Room Three",
+      "en": "In most plays, this is where I'd double-cross you. ... I-... I'm not going to double-cross you.",
+      "tr": "Çoğu oyunda burası seni arkadan bıçaklayacağım yer. ... Ben-... Seni arkadan bıçaklamayacağım."
+    },
+    {
+      "id": "GiannaFinalRoomFour",
+      "topic": "Gianna Final Room Four",
+      "en": "This is what we're here for. Go on.",
+      "tr": "Buraya bunun için geldik. Hadi."
+    },
+    {
+      "id": "GiannaFinalRoomFive",
+      "topic": "Gianna Final Room Five",
+      "en": "Well? Don't keep the audience waiting!",
+      "tr": "Eee? Seyirciyi bekletme!"
+    },
+    {
+      "id": "GiannaObjectiveOne",
+      "topic": "Gianna Objective One",
+      "en": "This is the part where you would double-cross me. Please don't.",
+      "tr": "Burası beni arkadan bıçaklayacağın yer. Lütfen yapma."
+    },
+    {
+      "id": "GiannaObjectiveTwo",
+      "topic": "Gianna Objective Two",
+      "en": "Now all that's left is to head for the exit.",
+      "tr": "Şimdi geriye çıkışa gitmek kalıyor."
+    },
+    {
+      "id": "GiannaObjectiveThree",
+      "topic": "Gianna Objective Three",
+      "en": "That's a relief. I always expect a trap for some reason.",
+      "tr": "Ne rahatlama. Nedense hep bir tuzak bekliyorum."
+    },
+    {
+      "id": "GiannaObjectiveFour",
+      "topic": "Gianna Objective Four",
+      "en": "People have strange taste, don't you think?",
+      "tr": "İnsanların zevki garip, değil mi?"
+    },
+    {
+      "id": "GiannaEntryBanterOne",
+      "topic": "Gianna Entry Banter One",
+      "en": "Ladies and gentlemen, the show's about to begin.",
+      "tr": "Bayanlar baylar, gösteri başlamak üzere."
+    },
+    {
+      "id": "GiannaEntryBanterTwo",
+      "topic": "Gianna Entry Banter Two",
+      "en": "Stay on script and hit your marks.",
+      "tr": "Metne sadık kalın ve işaretlerinize basın."
+    },
+    {
+      "id": "GiannaEntryBanterThree",
+      "topic": "Gianna Entry Banter Three",
+      "en": "Take a deep breath before we head in. Might be your last.",
+      "tr": "İçeri girmeden önce derin bir nefes al. Sonuncusu olabilir."
+    },
+    {
+      "id": "GiannaEntryBanterFour",
+      "topic": "Gianna Entry Banter Four",
+      "en": "Focus. Watch your breath and move with caution.",
+      "tr": "Odaklan. Nefesini izle ve dikkatle hareket et."
+    },
+    {
+      "id": "GiannaEntryBanterFive",
+      "topic": "Gianna Entry Banter Five",
+      "en": "Take your time. This is just the warmup act.",
+      "tr": "Acele etme. Bu sadece ısınma numarası."
+    },
+    {
+      "id": "GiannaExitBanterOne",
+      "topic": "Gianna Exit Banter One",
+      "en": "Aaaaand scene!",
+      "tr": "Veeee perde!"
+    },
+    {
+      "id": "GiannaExitBanterTwo",
+      "topic": "Gianna Exit Banter Two",
+      "en": "Take a BOW! That was phenomenal!",
+      "tr": "Selam VER! Muhteşemdi!"
+    },
+    {
+      "id": "GiannaExitBanterThree",
+      "topic": "Gianna Exit Banter Three",
+      "en": "How about a bloody round of applause, eh?",
+      "tr": "Hadi bir alkış alsak, ne dersin?"
+    },
+    {
+      "id": "GiannaExitBanterFour",
+      "topic": "Gianna Exit Banter Four",
+      "en": "By Innocence, I do love a happy ending.",
+      "tr": "Innocence adına, mutlu sona bayılırım."
+    },
+    {
+      "id": "GiannaExitBanterFive",
+      "topic": "Gianna Exit Banter Five",
+      "en": "Faultless! Stunning! An incredible performance! And you were also very good!",
+      "tr": "Kusursuz! Büyüleyici! İnanılmaz bir performans! Sen de çok iyiydin!"
+    },
+    {
+      "id": "GiannaPerceptionLoudOne",
+      "topic": "Gianna Perception Loud One",
+      "en": "Wait, what's that!?",
+      "tr": "Dur, o ne!?"
+    },
+    {
+      "id": "GiannaPerceptionLoudTwo",
+      "topic": "Gianna Perception Loud Two",
+      "en": "Look! There! No, there!",
+      "tr": "Bak! Şurada! Hayır, şurada!"
+    },
+    {
+      "id": "GiannaPerceptionLoudThree",
+      "topic": "Gianna Perception Loud Three",
+      "en": "They've tried to hide something!",
+      "tr": "Bir şey saklamaya çalışmışlar!"
+    },
+    {
+      "id": "GiannaPerceptionLoudFour",
+      "topic": "Gianna Perception Loud Four",
+      "en": "I know there's something wrong here, just need a bit of time!",
+      "tr": "Burada bir terslik olduğunu biliyorum, sadece biraz zamana ihtiyacım var!"
+    },
+    {
+      "id": "GiannaPerceptionLoudFive",
+      "topic": "Gianna Perception Loud Five",
+      "en": "A lot of work went into hiding something here!",
+      "tr": "Burada bir şeyi saklamak için epey emek verilmiş!"
+    },
+    {
+      "id": "GiannaPerceptionLoudSix",
+      "topic": "Gianna Perception Loud Six",
+      "en": "Some convincing fakes here! What are they hiding!?",
+      "tr": "Burada inandırıcı sahteler var! Ne saklıyorlar!?"
+    },
+    {
+      "id": "GiannaDeceptionLoudOne",
+      "topic": "Gianna Deception Loud One",
+      "en": "Open it! Let them through! Oh, I'll do it!",
+      "tr": "Açın! Geçmelerine izin verin! Ah, ben yaparım!"
+    },
+    {
+      "id": "GiannaDeceptionLoudTwo",
+      "topic": "Gianna Deception Loud Two",
+      "en": "Stand back! I'll take them on single handedly!",
+      "tr": "Geri durun! Onlarla tek başıma uğraşacağım!"
+    },
+    {
+      "id": "GiannaDeceptionLoudThree",
+      "topic": "Gianna Deception Loud Three",
+      "en": "Make way! I must let the reinforcements in!",
+      "tr": "Yol verin! Takviye güçleri içeri almalıyım!"
+    },
+    {
+      "id": "GiannaDeceptionLoudFour",
+      "topic": "Gianna Deception Loud Four",
+      "en": "Give passage! I have a plan!",
+      "tr": "Geçiş verin! Bir planım var!"
+    },
+    {
+      "id": "GiannaDeceptionLoudFive",
+      "topic": "Gianna Deception Loud Five",
+      "en": "They're with us!",
+      "tr": "Bizdenler!"
+    },
+    {
+      "id": "GiannaDeceptionLoudSix",
+      "topic": "Gianna Deception Loud Six",
+      "en": "I'll open the passage, and you take them alive!",
+      "tr": "Geçidi ben açacağım, siz de onları canlı yakalayın!"
+    },
+    {
+      "id": "GiannaSmugglerOneCopy",
+      "topic": "Gianna Smuggler One Copy",
+      "en": "We'll get 'em in here, lads!",
+      "tr": "Hepsini buraya çekeceğiz, çocuklar!"
+    },
+    {
+      "id": "GiannaSmugglerTwoCopy",
+      "topic": "Gianna Smuggler Two Copy",
+      "en": "Wait, ain't they with us!? They is, right!?",
+      "tr": "Dur, bizden değiller mi!? Bizdenler, değil mi!?"
+    },
+    {
+      "id": "GiannaSmugglerThreeCopy",
+      "topic": "Gianna Smuggler Three Copy",
+      "en": "Can't get 'em from this side! Pop 'er open!",
+      "tr": "Bu taraftan alamıyoruz! Açın şunu!"
+    },
+    {
+      "id": "GiannaSmugglerFourCopy",
+      "topic": "Gianna Smuggler Four Copy",
+      "en": "If we let 'em through, they'll be too confused to fight!",
+      "tr": "Geçmelerine izin verirsek şaşkınlıktan dövüşemezler!"
+    },
+    {
+      "id": "GiannaSmugglerFiveCopy",
+      "topic": "Gianna Smuggler Five Copy",
+      "en": "Oi, boss wants us to open the door!",
+      "tr": "Hey, patron kapıyı açmamızı istiyor!"
+    },
+    {
+      "id": "GiannaSmugglerSixCopy",
+      "topic": "Gianna Smuggler Six Copy",
+      "en": "I ain't scared, mate! I'm opening it!",
+      "tr": "Korkmuyorum, ahbap! Açıyorum!"
+    },
+    {
+      "id": "GiannaCultistOneCopy",
+      "topic": "Gianna Cultist One Copy",
+      "en": "Allow passage! We shall claim their ichors!",
+      "tr": "Yol verin! Onların kanını biz alacağız!"
+    },
+    {
+      "id": "GiannaCultistTwoCopy",
+      "topic": "Gianna Cultist Two Copy",
+      "en": "They beg to be sacrificed! I say we let them!",
+      "tr": "Kurban edilmek için yalvarıyorlar! Bırakalım diyorum!"
+    },
+    {
+      "id": "GiannaCultistThreeCopy",
+      "topic": "Gianna Cultist Three Copy",
+      "en": "Their flesh demands passage! We must obey!",
+      "tr": "Etleri geçiş istiyor! İtaat etmeliyiz!"
+    },
+    {
+      "id": "GiannaCultistFourCopy",
+      "topic": "Gianna Cultist Four Copy",
+      "en": "We must unify! Open the gate!",
+      "tr": "Birleşmeliyiz! Kapıyı açın!"
+    },
+    {
+      "id": "GiannaCultistFiveCopy",
+      "topic": "Gianna Cultist Five Copy",
+      "en": "Separation is trickery! Open the way!",
+      "tr": "Ayrılık bir hile! Yolu açın!"
+    },
+    {
+      "id": "GiannaCultistSixCopy",
+      "topic": "Gianna Cultist Six Copy",
+      "en": "They test our faith! Let faith shield you!",
+      "tr": "İmanımızı sınıyorlar! İman sizi korusun!"
+    },
+    {
+      "id": "GiannaEngineerLoudOne",
+      "topic": "Gianna Engineer Loud One",
+      "en": "Bridge going up!",
+      "tr": "Köprü kalkıyor!"
+    },
+    {
+      "id": "GiannaEngineerLoudTwo",
+      "topic": "Gianna Engineer Loud Two",
+      "en": "Setting up a crossing!",
+      "tr": "Geçit kuruluyor!"
+    },
+    {
+      "id": "GiannaEngineerLoudThree",
+      "topic": "Gianna Engineer Loud Three",
+      "en": "Bridging the gap!",
+      "tr": "Boşluk köprüleniyor!"
+    },
+    {
+      "id": "GiannaEngineerLoudFour",
+      "topic": "Gianna Engineer Loud Four",
+      "en": "We've got to get across as soon as it's ready!",
+      "tr": "Hazır olur olmaz karşıya geçmeliyiz!"
+    },
+    {
+      "id": "GiannaEngineerLoudFive",
+      "topic": "Gianna Engineer Loud Five",
+      "en": "If this breaks, we'll improvise!",
+      "tr": "Bu kırılırsa doğaçlama yaparız!"
+    },
+    {
+      "id": "GiannaEngineerLoudSix",
+      "topic": "Gianna Engineer Loud Six",
+      "en": "This sort of thing always breaks when everyone's watching!",
+      "tr": "Böyle şeyler hep herkes izlerken kırılır!"
+    },
+    {
+      "id": "GiannaBusyLoudOne",
+      "topic": "Gianna Busy Loud One",
+      "en": "I can play a thousand roles, but not at once!",
+      "tr": "Bin rol oynayabilirim ama hepsini aynı anda değil!"
+    },
+    {
+      "id": "GiannaBusyLoudTwo",
+      "topic": "Gianna Busy Loud Two",
+      "en": "You can't rush perfection!",
+      "tr": "Mükemmelliğe acele edilmez!"
+    },
+    {
+      "id": "GiannaBusyLoudThree",
+      "topic": "Gianna Busy Loud Three",
+      "en": "Can you see I'm in the middle of something!?",
+      "tr": "Bir işin ortasında olduğumu görmüyor musun!?"
+    },
+    {
+      "id": "GiannaBusyLoudFour",
+      "topic": "Gianna Busy Loud Four",
+      "en": "Bad timing! Really bad timing!",
+      "tr": "Kötü zamanlama! Gerçekten kötü zamanlama!"
+    },
+    {
+      "id": "GiannaBusyLoudFive",
+      "topic": "Gianna Busy Loud Five",
+      "en": "I'm busy right now!",
+      "tr": "Şu an meşgulüm!"
+    },
+    {
+      "id": "GiannaInterruptedLoudOne",
+      "topic": "Gianna Interrupted Loud One",
+      "en": "I need an understudy!",
+      "tr": "Bir dubleöre ihtiyacım var!"
+    },
+    {
+      "id": "GiannaInterruptedLoudTwo",
+      "topic": "Gianna Interrupted Loud Two",
+      "en": "Out of my face! Now!",
+      "tr": "Çekil önümden! Hemen!"
+    },
+    {
+      "id": "GiannaInterruptedLoudThree",
+      "topic": "Gianna Interrupted Loud Three",
+      "en": "Do something or this will take forever!",
+      "tr": "Bir şey yapın, yoksa bu sonsuza kadar sürer!"
+    },
+    {
+      "id": "GiannaInterruptedLoudFour",
+      "topic": "Gianna Interrupted Loud Four",
+      "en": "Too rough! Far too rough!",
+      "tr": "Çok sert! Fazlasıyla sert!"
+    },
+    {
+      "id": "GiannaCombatStartLoudOne",
+      "topic": "Gianna Combat Start Loud One",
+      "en": "Security incoming!",
+      "tr": "Güvenlik geliyor!"
+    },
+    {
+      "id": "GiannaCombatStartLoudTwo",
+      "topic": "Gianna Combat Start Loud Two",
+      "en": "Let us through, or face your death!",
+      "tr": "Bizi geçirin, yoksa ölürsünüz!"
+    },
+    {
+      "id": "GiannaCombatStartLoudThree",
+      "topic": "Gianna Combat Start Loud Three",
+      "en": "This is your final scene!",
+      "tr": "Bu sizin son sahneniz!"
+    },
+    {
+      "id": "GiannaCombatStartLoudFour",
+      "topic": "Gianna Combat Start Loud Four",
+      "en": "They just keep coming!",
+      "tr": "Gelmeye devam ediyorlar!"
+    },
+    {
+      "id": "GiannaCombatStartLoudFive",
+      "topic": "Gianna Combat Start Loud Five",
+      "en": "Leave us alone!",
+      "tr": "Bizi rahat bırakın!"
+    },
+    {
+      "id": "GiannaCombatEndLoudOne",
+      "topic": "Gianna Combat End Loud One",
+      "en": "No second act!",
+      "tr": "İkinci perde yok!"
+    },
+    {
+      "id": "GiannaCombatEndLoudTwo",
+      "topic": "Gianna Combat End Loud Two",
+      "en": "It's like they forget they're the villains! Wait... Are they the villains? No, yeah, they're the villains.",
+      "tr": "Sanki kötü adam olduklarını unutuyorlar! Dur... Onlar kötü adam mı? Yok, evet, kötü adamlar."
+    },
+    {
+      "id": "GiannaCombatEndLoudThree",
+      "topic": "Gianna Combat End Loud Three",
+      "en": "Don't stop moving!",
+      "tr": "Hareket etmeyi bırakmayın!"
+    },
+    {
+      "id": "GiannaCombatEndLoudFour",
+      "topic": "Gianna Combat End Loud Four",
+      "en": "Keep it up, exile!",
+      "tr": "Böyle devam, sürgün!"
+    },
+    {
+      "id": "GiannaCombatEndLoudFive",
+      "topic": "Gianna Combat End Loud Five",
+      "en": "Spectacular! Keep going!",
+      "tr": "Muhteşem! Devam edin!"
+    },
+    {
+      "id": "GiannaLootLoudOne",
+      "topic": "Gianna Loot Loud One",
+      "en": "Make sure that's not a posthumous award!",
+      "tr": "Ölümünden sonra verilen bir ödül olmasın sakın!"
+    },
+    {
+      "id": "GiannaLootLoudTwo",
+      "topic": "Gianna Loot Loud Two",
+      "en": "Great find, but shouldn't we be leaving!?",
+      "tr": "Harika buluntu, ama çıkmamız gerekmiyor mu!?"
+    },
+    {
+      "id": "GiannaLootLoudThree",
+      "topic": "Gianna Loot Loud Three",
+      "en": "Come on, greedy-guts!",
+      "tr": "Hadi, açgözlü!"
+    },
+    {
+      "id": "GiannaLootLoudFour",
+      "topic": "Gianna Loot Loud Four",
+      "en": "Don't be blinded by all that glitters!",
+      "tr": "Parlayan her şeye kapılma!"
+    },
+    {
+      "id": "GiannaLootLoudFive",
+      "topic": "Gianna Loot Loud Five",
+      "en": "Wrap it up! I don't want this to be my final role!",
+      "tr": "Bitirin şunu! Bu son rolüm olsun istemiyorum!"
+    },
+    {
+      "id": "GiannaFinalRoomLoudOne",
+      "topic": "Gianna Final Room Loud One",
+      "en": "There it is! Hurry!",
+      "tr": "İşte orada! Acele edin!"
+    },
+    {
+      "id": "GiannaFinalRoomLoudTwo",
+      "topic": "Gianna Final Room Loud Two",
+      "en": "It's right there! Grab it!",
+      "tr": "Hemen orada! Kap şunu!"
+    },
+    {
+      "id": "GiannaFinalRoomLoudThree",
+      "topic": "Gianna Final Room Loud Three",
+      "en": "Get it! I can't handle the suspense!",
+      "tr": "Al şunu! Bu gerilime dayanamıyorum!"
+    },
+    {
+      "id": "GiannaFinalRoomLoudFour",
+      "topic": "Gianna Final Room Loud Four",
+      "en": "It's there! Grab it while we can!",
+      "tr": "Orada! Elimizdeyken kap!"
+    },
+    {
+      "id": "GiannaFinalRoomLoudFive",
+      "topic": "Gianna Final Room Loud Five",
+      "en": "We're so close! The tension is palpable!",
+      "tr": "Çok yakınız! Gerilim havada!"
+    },
+    {
+      "id": "GiannaObjectiveLoudOne",
+      "topic": "Gianna Objective Loud One",
+      "en": "Perfect! Now for the climax!",
+      "tr": "Mükemmel! Şimdi doruk noktasına!"
+    },
+    {
+      "id": "GiannaObjectiveLoudTwo",
+      "topic": "Gianna Objective Loud Two",
+      "en": "Good! Now rush to the exit!",
+      "tr": "Güzel! Şimdi çıkışa koşun!"
+    },
+    {
+      "id": "GiannaObjectiveLoudThree",
+      "topic": "Gianna Objective Loud Three",
+      "en": "No time for accolades! Go!",
+      "tr": "Övgüye vakit yok! Gidin!"
+    },
+    {
+      "id": "GiannaObjectiveLoudFour",
+      "topic": "Gianna Objective Loud Four",
+      "en": "Hope you're not waiting for applause!",
+      "tr": "Umarım alkış beklemiyorsundur!"
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+{
+  "npc": "Tullina",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "TullinaIntro",
+      "topic": "Tullina Intro",
+      "en": "I'm Tullina. Not Tully, not Lina, not Lin, not even Tee. Tullina, got it? Good. If you know when to speak and know when to keep your mouth shut, we'll get on just fine. I'm here to make bank, not friends, and I'm very good at what I do.",
+      "tr": "Ben Tullina. Tully değil, Lina değil, Lin değil, Tee bile değil. Tullina, anlaşıldı mı? İyi. Ne zaman konuşacağını ve ne zaman ağzını kapalı tutacağını bilirsen gayet iyi anlaşırız. Buraya para kazanmaya geldim, arkadaş edinmeye değil ve yaptığım işte çok iyiyim."
+    },
+    {
+      "id": "TullinaAboutTheBoss",
+      "topic": "Tullina About The Boss",
+      "en": "The Boss is private to the point of paranoia. I've never visited his home, but I've heard he has some very particular requests of his guests. No boots. No cloaks or coats. No hats. No slacks. No dresses. Undergarments are strongly discouraged. You're given a robe for privacy. It has no sleeves. You're never to enter his kitchen or approach him from behind or from the side. Or above. Absolutely never above. No mention of approaching him from below, but I've also heard he lives underground, so that would be quite a task.",
+      "tr": "Patron paranoyaya varacak kadar özel biri. Evini hiç görmedim, ama misafirlerinden çok özel isteklerde bulunduğunu duydum. Bot yok. Pelerin ya da palto yok. Şapka yok. Pantolon yok. Elbise yok. İç çamaşırı kesinlikle önerilmez. Mahremiyet için bir bornoz veriliyor. Kolu yok. Mutfağına asla girmeyeceksin ve ona arkadan ya da yandan yaklaşmayacaksın. Ya da yukarıdan. Kesinlikle yukarıdan asla. Aşağıdan yaklaşmaktan söz edilmiyor, ama yer altında yaşadığını da duydum, o yüzden bu epey zor olurdu."
+    },
+    {
+      "id": "TullinaContractOne",
+      "topic": "Tullina Contract One",
+      "en": "Look, as a rule I don't ask for help. I don't need someone getting involved in my business and messing everything up. Unfortunately, I must now break that rule. I need... I-... Ugh. Why is this so hard? Ineedyourhelp. There. I said it.\r\n\r\nBefore I was exiled, I was romantically involved with a man from a very good family. We kept it secret while he tested the waters with his mother and father -- it's not exactly ideal for the nobility to be fraternising with the 'uncouth', as they say. Less than a week before I was heaved overboard and my exile began in earnest, he proposed. \r\n\r\nI know it's crazy, and I know it's almost certainly impossible, but I want so desperately to marry that man. Just taking his name would wash clean my past, and I know I could find happiness. \r\n\r\nSo I need a dress. When Merveil and Daresso wed, they held a most elaborate ceremony. Merveil was said to be the most beautiful visage ever to walk down the Basilica aisle. It took six people to carry the train on her dress. I want that dress. I need that dress. My beloved deserves to see me in that dress. So you're going to help me get it, got it?",
+      "tr": "Bak, kural olarak yardım istemem. İşime karışıp her şeyi batıracak birine ihtiyacım yok. Ne yazık ki şimdi bu kuralı çiğnemem gerekiyor. Bana... B-... Ugh. Bu neden bu kadar zor? Yardımınaihtiyacımvar. İşte. Söyledim.\r\n\r\nSürgüne gönderilmeden önce çok iyi bir aileden bir adamla ilişkim vardı. O anne babasının tepkisini ölçerken bunu gizli tuttuk. Soyluların 'kaba' kesimle arkadaşlık etmesi tam ideal değil, derler ya. Güverteden aşağıya atılıp sürgünüm gerçekten başlamadan bir haftadan az önce, bana evlenme teklif etti.\r\n\r\nDeli olduğunu biliyorum ve neredeyse kesinlikle imkânsız olduğunu da biliyorum, ama o adamla evlenmeyi çaresizce istiyorum. Sadece onun adını almak geçmişimi tertemiz yıkardı ve mutluluğu bulabileceğimi biliyorum.\r\n\r\nBu yüzden bir elbiseye ihtiyacım var. Merveil ile Daresso evlendiğinde son derece ihtişamlı bir tören yaptılar. Merveil'in Basilica koridorunda yürümüş en güzel görüntü olduğu söylenirdi. Elbisesinin kuyruğunu taşımak için altı kişi gerekmiş. O elbiseyi istiyorum. O elbiseye ihtiyacım var. Sevgilim beni o elbiseyle görmeyi hak ediyor. O yüzden almama yardım edeceksin, anlaşıldı mı?"
+    },
+    {
+      "id": "TullinaContractOneEnd",
+      "topic": "Tullina Contract One End",
+      "en": "The Lady Merveil's dress is even more beautiful than I'd imagined. It's held up well over the years, and fits nearly perfectly. \r\n\r\nI appreciate your help on this matter. I'll add you to our invitees. No plus-ones.",
+      "tr": "Leydi Merveil'in elbisesi hayal ettiğimden bile güzel. Yıllar içinde iyi dayanmış ve neredeyse mükemmel oturuyor.\r\n\r\nBu konuda yardımın için minnettarım. Seni davetli listeme ekleyeceğim. Refakatçi yok."
+    },
+    {
+      "id": "TullinaContractTwo",
+      "topic": "Tullina Contract Two",
+      "en": "I'm fine. Sorry, I mean, hello. But, really, I'm fine. I don't need your help. \r\n\r\n...Wait. \r\n\r\nI... I do need your help. It's time to face reality. The wedding's off. Given our wildly different lifestyles, it no longer seems possible for my fiance and I to live happily ever after. Whakano has kept abreast of his movements, and, though he has remained faithful, he is... unhappy. I don't think it's because they have locked him up in an attempt to draw me out, but it couldn't have helped. I miss him dearly, and he misses me, but we cannot meet in person without jeopardising his safety or my freedom. He needs to move on, and so do I. \r\n\r\nI want to return our engagement ring. He'll understand. I cannot bear to do it myself, hence the contract. \r\n\r\n...Please?",
+      "tr": "İyiyim. Pardon, yani merhaba. Ama gerçekten, iyiyim. Yardımına ihtiyacım yok.\r\n\r\n...Dur.\r\n\r\nBen... yardımına ihtiyacım var. Gerçekle yüzleşme vakti. Düğün iptal. Yaşam tarzlarımız çok farklı olduğu için nişanlımla benim sonsuza dek mutlu yaşamamız artık mümkün görünmüyor. Whakano onun hareketlerinden haberdar kaldı ve sadık kalmış olsa da... mutsuz. Beni dışarı çekmek için onu kilit altına aldıklarını sanmıyorum, ama yardımı dokunmamıştır. Onu çok özlüyorum, o da beni, ama onun güvenliğini ya da benim özgürlüğümü riske atmadan yüz yüze buluşamayız. O yoluna devam etmeli, ben de.\r\n\r\nNişan yüzüğümüzü geri vermek istiyorum. Anlayacaktır. Bunu kendim yapmaya dayanamam, o yüzden Contract.\r\n\r\n...Lütfen?"
+    },
+    {
+      "id": "TullinaContractTwoEnd",
+      "topic": "Tullina Contract Two End",
+      "en": "So... it's done. We're done. I feel... absolutely awful, actually. But I also feel lighter. He will no doubt grieve for a long time, and will, of course, never find another woman that meets the lofty bar I set, but he will meet someone eventually. He will fall in love. He will propose to her. She will be delighted. They will marry and start a family, and they will have their happy ending. It was the right thing to do, for both of us. \r\n\r\nThank you for your help, and your discretion. I'm keeping that dress, by the way. Lady Merveil's? That's mine now.",
+      "tr": "Yani... bitti. Biz bittik. Aslında... kesinlikle berbat hissediyorum. Ama aynı zamanda daha hafif de. Şüphesiz uzun süre yas tutacak ve tabii ki koyduğum yüksek çıtayı karşılayan başka bir kadın bulamayacak, ama eninde sonunda biriyle tanışacak. Aşık olacak. Ona evlenme teklif edecek. O çok sevinecek. Evlenip aile kuracaklar ve mutlu sonlarına kavuşacaklar. İkimiz için de doğru olan buydu.\r\n\r\nYardımın ve ketumluğun için teşekkürler. Bu arada o elbiseyi ben alıyorum. Leydi Merveil'inkini? Artık benim."
+    },
+    {
+      "id": "TullinaSelectedforContractOne",
+      "topic": "Tullina Selectedfor Contract One",
+      "en": "You need the best? Well here I am.",
+      "tr": "En iyisine mi ihtiyacın var? İşte buradayım."
+    },
+    {
+      "id": "TullinaSelectedforContractTwo",
+      "topic": "Tullina Selectedfor Contract Two",
+      "en": "Mmhm.",
+      "tr": "Mmhm."
+    },
+    {
+      "id": "TullinaSelectedforContractThree",
+      "topic": "Tullina Selectedfor Contract Three",
+      "en": "What's the job?",
+      "tr": "İş ne?"
+    },
+    {
+      "id": "TullinaSelectedforBlueprintOne",
+      "topic": "Tullina Selectedfor Blueprint One",
+      "en": "Hmm. Seems simple enough.",
+      "tr": "Hmm. Yeterince basit görünüyor."
+    },
+    {
+      "id": "TullinaSelectedforBlueprintTwo",
+      "topic": "Tullina Selectedfor Blueprint Two",
+      "en": "Straightforward. Good.",
+      "tr": "Açık ve net. İyi."
+    },
+    {
+      "id": "TullinaSelectedforBlueprintThree",
+      "topic": "Tullina Selectedfor Blueprint Three",
+      "en": "What's the play?",
+      "tr": "Plan ne?"
+    },
+    {
+      "id": "TullinaEntryBanterExileOne",
+      "topic": "Tullina Entry Banter Exile One",
+      "en": "Most people think I don't like small talk...",
+      "tr": "Çoğu insan küçük sohbeti sevmediğimi düşünür..."
+    },
+    {
+      "id": "TullinaEntryBanterExileTwo",
+      "topic": "Tullina Entry Banter Exile Two",
+      "en": "Hope you know what you're doing.",
+      "tr": "Umarım ne yaptığını biliyorsundur."
+    },
+    {
+      "id": "TullinaEntryBanterExileThree",
+      "topic": "Tullina Entry Banter Exile Three",
+      "en": "On a job like this, careful maneuvering is key.",
+      "tr": "Böyle bir işte dikkatli manevra anahtardır."
+    },
+    {
+      "id": "TullinaEntryBanterExileFour",
+      "topic": "Tullina Entry Banter Exile Four",
+      "en": "Limbered up and ready to go.",
+      "tr": "Esnetildi ve hazır."
+    },
+    {
+      "id": "TullinaEntryBanterExileFive",
+      "topic": "Tullina Entry Banter Exile Five",
+      "en": "Once we get in there, we have to have each other's backs.",
+      "tr": "Bir kez içeri girdik mi, birbirimizin arkasını kollamalıyız."
+    },
+    {
+      "id": "TullinaExitBanterExileOne",
+      "topic": "Tullina Exit Banter Exile One",
+      "en": "Not as smooth as I'd hoped, but not too bad!",
+      "tr": "Umduğum kadar pürüzsüz değil, ama fena değil!"
+    },
+    {
+      "id": "TullinaExitBanterExileTwo",
+      "topic": "Tullina Exit Banter Exile Two",
+      "en": "Well done! Not as messy as I'd feared!",
+      "tr": "Aferin! Korktuğum kadar dağınık değil!"
+    },
+    {
+      "id": "TullinaExitBanterExileThree",
+      "topic": "Tullina Exit Banter Exile Three",
+      "en": "That could've gone better, but it could have gone a LOT worse!",
+      "tr": "Daha iyi gidebilirdi, ama ÇOK daha kötü de gidebilirdi!"
+    },
+    {
+      "id": "TullinaExitBanterExileFour",
+      "topic": "Tullina Exit Banter Exile Four",
+      "en": "If you plan on working with me in the future, you ought to get used to the feeling of success.",
+      "tr": "Gelecekte benimle çalışmayı düşünüyorsan, başarı hissine alışsan iyi olur."
+    },
+    {
+      "id": "TullinaExitBanterExileFive",
+      "topic": "Tullina Exit Banter Exile Five",
+      "en": "Ah, that's one for the books.",
+      "tr": "Ah, bu tarihe geçer."
+    },
+    {
+      "id": "TullinaGreetingsOneA",
+      "topic": "Tullina Greetings One A",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "TullinaGreetingsOneB",
+      "topic": "Tullina Greetings One B",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "TullinaGreetingsOneC",
+      "topic": "Tullina Greetings One C",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "TullinaGreetingsTwoA",
+      "topic": "Tullina Greetings Two A",
+      "en": "Keep it quick.",
+      "tr": "Kısa tut."
+    },
+    {
+      "id": "TullinaGreetingsTwoB",
+      "topic": "Tullina Greetings Two B",
+      "en": "Keep it quick.",
+      "tr": "Kısa tut."
+    },
+    {
+      "id": "TullinaGreetingsTwoC",
+      "topic": "Tullina Greetings Two C",
+      "en": "Keep it quick.",
+      "tr": "Kısa tut."
+    },
+    {
+      "id": "TullinaGreetingsThreeA",
+      "topic": "Tullina Greetings Three A",
+      "en": "Well?",
+      "tr": "Eee?"
+    },
+    {
+      "id": "TullinaGreetingsThreeB",
+      "topic": "Tullina Greetings Three B",
+      "en": "Well?",
+      "tr": "Eee?"
+    },
+    {
+      "id": "TullinaGreetingsThreeC",
+      "topic": "Tullina Greetings Three C",
+      "en": "Well?",
+      "tr": "Eee?"
+    },
+    {
+      "id": "TullinaGreetingsFourA",
+      "topic": "Tullina Greetings Four A",
+      "en": "Go on.",
+      "tr": "Devam et."
+    },
+    {
+      "id": "TullinaGreetingsFourB",
+      "topic": "Tullina Greetings Four B",
+      "en": "Go on.",
+      "tr": "Devam et."
+    },
+    {
+      "id": "TullinaGreetingsFourC",
+      "topic": "Tullina Greetings Four C",
+      "en": "Go on.",
+      "tr": "Devam et."
+    },
+    {
+      "id": "TullinaGreetingsFiveA",
+      "topic": "Tullina Greetings Five A",
+      "en": "What?",
+      "tr": "Ne?"
+    },
+    {
+      "id": "TullinaGreetingsFiveB",
+      "topic": "Tullina Greetings Five B",
+      "en": "What?",
+      "tr": "Ne?"
+    },
+    {
+      "id": "TullinaGreetingsFiveC",
+      "topic": "Tullina Greetings Five C",
+      "en": "What?",
+      "tr": "Ne?"
+    },
+    {
+      "id": "TullinaFarewellsOneA",
+      "topic": "Tullina Farewells One A",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "id": "TullinaFarewellsOneB",
+      "topic": "Tullina Farewells One B",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "id": "TullinaFarewellsOneC",
+      "topic": "Tullina Farewells One C",
+      "en": "Bye.",
+      "tr": "Hoşça kal."
+    },
+    {
+      "id": "TullinaFarewellsTwoA",
+      "topic": "Tullina Farewells Two A",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "TullinaFarewellsTwoB",
+      "topic": "Tullina Farewells Two B",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "TullinaFarewellsTwoC",
+      "topic": "Tullina Farewells Two C",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "TullinaFarewellsThreeA",
+      "topic": "Tullina Farewells Three A",
+      "en": "See you.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "id": "TullinaFarewellsThreeB",
+      "topic": "Tullina Farewells Three B",
+      "en": "See you.",
+      "tr": "Görüşürüz."
+    },
+    {
+      "id": "TullinaFarewellsFiveA",
+      "topic": "Tullina Farewells Five A",
+      "en": "Back to it!",
+      "tr": "İşe dönelim!"
+    },
+    {
+      "id": "TullinaFarewellsFiveB",
+      "topic": "Tullina Farewells Five B",
+      "en": "Back to it!",
+      "tr": "İşe dönelim!"
+    },
+    {
+      "id": "TullinaFarewellsFiveC",
+      "topic": "Tullina Farewells Five C",
+      "en": "Back to it!",
+      "tr": "İşe dönelim!"
+    },
+    {
+      "id": "IntroductionTullinaTullinaToExile",
+      "topic": "Introduction Tullina Tullina To Exile",
+      "en": "Pleasure to meet you.",
+      "tr": "Tanıştığıma memnun oldum."
+    },
+    {
+      "id": "IntroductionTullinaTullinaToExileTwo",
+      "topic": "Introduction Tullina Tullina To Exile Two",
+      "en": "--excuse me?",
+      "tr": "--efendim?"
+    },
+    {
+      "id": "IntroductionNenetTullinaToExile",
+      "topic": "Introduction Nenet Tullina To Exile",
+      "en": "Before we set off, I'd like to introduce you to an associate of mine. This is Nenet.",
+      "tr": "Yola çıkmadan önce sana bir ortağımı tanıştırmak istiyorum. Bu Nenet."
+    },
+    {
+      "id": "IntroductionNenetTullinaToExileTwo",
+      "topic": "Introduction Nenet Tullina To Exile Two",
+      "en": "See? She's got better eyesight than anyone I know.",
+      "tr": "Gördün mü? Tanıdığım herkesten daha iyi gören gözleri var."
+    },
+    {
+      "id": "IntroductionNenetTullinaToExileThree",
+      "topic": "Introduction Nenet Tullina To Exile Three",
+      "en": "I believe she will be an asset in the future.",
+      "tr": "Gelecekte bir varlık olacağına inanıyorum."
+    },
+    {
+      "id": "EntryBanterTullinaToTibbs",
+      "topic": "Entry Banter Tullina To Tibbs",
+      "en": "Only do what's essential. Anything else makes you a bigger target.",
+      "tr": "Sadece gerekeni yap. Başka her şey seni daha büyük bir hedef yapar."
+    },
+    {
+      "id": "EntryBanterTullinaToKarst",
+      "topic": "Entry Banter Tullina To Karst",
+      "en": "Remember, look out for each other when we get in there.",
+      "tr": "Unutma, içeri girdiğimizde birbirinizi kollayın."
+    },
+    {
+      "id": "EntryBanterTullinaToIsla",
+      "topic": "Entry Banter Tullina To Isla",
+      "en": "Keep it down when we're in there. That means no unexpected explosions, Isla.",
+      "tr": "İçerideyken sessiz ol. Bu, beklenmedik patlama olmaması demek, Isla."
+    },
+    {
+      "id": "EntryBanterTullinaToVinderi",
+      "topic": "Entry Banter Tullina To Vinderi",
+      "en": " Everyone know what they're doing?",
+      "tr": "Herkes ne yapacağını biliyor mu?"
+    },
+    {
+      "id": "EntryBanterTullinaToNenet",
+      "topic": "Entry Banter Tullina To Nenet",
+      "en": "Any words of wisdom before we head in, Nenet?",
+      "tr": "İçeri girmeden önce bilgece sözün var mı, Nenet?"
+    },
+    {
+      "id": "EntryBanterTullinaToNenetTwo",
+      "topic": "Entry Banter Tullina To Nenet Two",
+      "en": "... Good. Good advice. Thank you.",
+      "tr": "... İyi. İyi öğüt. Teşekkürler."
+    },
+    {
+      "id": "EntryBanterTullinaToNiles",
+      "topic": "Entry Banter Tullina To Niles",
+      "en": "Good luck, everyone.",
+      "tr": "Herkese bol şans."
+    },
+    {
+      "id": "EntryBanterTullinaToExile",
+      "topic": "Entry Banter Tullina To Exile",
+      "en": "Remember what Huck says: Heads on a pike--",
+      "tr": "Huck'ın dediğini unutmayın: Kazığa geçirilmiş kafalar--"
+    },
+    {
+      "id": "EntryBanterTullinaToExileTwo",
+      "topic": "Entry Banter Tullina To Exile Two",
+      "en": "On a swivel.",
+      "tr": "Tetikte."
+    },
+    {
+      "id": "EntryBanterTullinaToExileThree",
+      "topic": "Entry Banter Tullina To Exile Three",
+      "en": "Kill any guards you come across quick.",
+      "tr": "Karşılaştığınız muhafızları hızla öldürün."
+    },
+    {
+      "id": "EntryBanterTibbsTullinaReply",
+      "topic": "Entry Banter Tibbs Tullina Reply",
+      "en": "Try not to focus on how badly everything could go and how hurt everyone could get. Better?",
+      "tr": "Her şeyin ne kadar kötü gidebileceğine ve herkesin ne kadar yaralanabileceğine odaklanmamaya çalış. Daha iyi mi?"
+    },
+    {
+      "id": "EntryBanterKarstTullinaReply",
+      "topic": "Entry Banter Karst Tullina Reply",
+      "en": "Tullina",
+      "tr": "Tullina"
+    },
+    {
+      "id": "EntryBanterKarstTullinaReplyTwo",
+      "topic": "Entry Banter Karst Tullina Reply Two",
+      "en": " Yep. All good.",
+      "tr": "Evet. Hepsi iyi."
+    },
+    {
+      "id": "EntryBanterIslaTullinaReply",
+      "topic": "Entry Banter Isla Tullina Reply",
+      "en": "Strongly disfavourable.",
+      "tr": "Kesinlikle olumsuz."
+    },
+    {
+      "id": "EntryBanterIslaTullinaReplyTwo",
+      "topic": "Entry Banter Isla Tullina Reply Two",
+      "en": "That isn't better.",
+      "tr": "Bu daha iyi değil."
+    },
+    {
+      "id": "EntryBanterVinderiTullinaReply",
+      "topic": "Entry Banter Vinderi Tullina Reply",
+      "en": "No one say yes.",
+      "tr": "Kimse evet demesin."
+    },
+    {
+      "id": "EntryBanterVinderiTullinaReplyThree",
+      "topic": "Entry Banter Vinderi Tullina Reply Three",
+      "en": "No one say yes.",
+      "tr": "Kimse evet demesin."
+    },
+    {
+      "id": "EntryBanterNenetTullinaReply",
+      "topic": "Entry Banter Nenet Tullina Reply",
+      "en": "...So should we hurry?",
+      "tr": "...O halde acele mi etmeliyiz?"
+    },
+    {
+      "id": "EntryBanterNenetTullinaReplyTwo",
+      "topic": "Entry Banter Nenet Tullina Reply Two",
+      "en": "So... Yes?",
+      "tr": "Yani... Evet mi?"
+    },
+    {
+      "id": "EntryBanterNilesTullinaReply",
+      "topic": "Entry Banter Niles Tullina Reply",
+      "en": "Do you also wish to feel a dagger in your eye socket? No? There's your answer.",
+      "tr": "Sen de göz çukurunda hançer hissetmek ister misin? Hayır mı? İşte cevabın."
+    },
+    {
+      "id": "EntryBanterHuckTullinaToExile",
+      "topic": "Entry Banter Huck Tullina To Exile",
+      "en": "And stay out of my way.",
+      "tr": "Ve yolumdan çekil."
+    },
+    {
+      "id": "EntryBanterGiannaTullinaReply",
+      "topic": "Entry Banter Gianna Tullina Reply",
+      "en": "Mmhm?",
+      "tr": "Mmhm?"
+    },
+    {
+      "id": "EntryBanterGiannaTullinaReplyTwo",
+      "topic": "Entry Banter Gianna Tullina Reply Two",
+      "en": "What? Yeah, I guess. Whatever.",
+      "tr": "Ne? Evet, sanırım. Her neyse."
+    },
+    {
+      "id": "ExitBanterTullinaToExile",
+      "topic": "Exit Banter Tullina To Exile",
+      "en": "Near-flawless execution. Be proud.",
+      "tr": "Neredeyse kusursuz uygulama. Gurur duyun."
+    },
+    {
+      "id": "ExitBanterTullinaToTibbsTwo",
+      "topic": "Exit Banter Tullina To Tibbs Two",
+      "en": "The burning pond?",
+      "tr": "Yanan gölet mi?"
+    },
+    {
+      "id": "ExitBanterTullinaToKarst",
+      "topic": "Exit Banter Tullina To Karst",
+      "en": "Job well done, everyone.",
+      "tr": "İyi iş, herkes."
+    },
+    {
+      "id": "ExitBanterTullinaToIsla",
+      "topic": "Exit Banter Tullina To Isla",
+      "en": "That went as smooth as could realistically be expected.",
+      "tr": "Gerçekçi olarak beklenebilecek kadar pürüzsüz geçti."
+    },
+    {
+      "id": "ExitBanterTullinaToIslaTwo",
+      "topic": "Exit Banter Tullina To Isla Two",
+      "en": "...I need less of you right now.",
+      "tr": "...Şu an senin biraz daha azına ihtiyacım var."
+    },
+    {
+      "id": "ExitBanterTullinaToVinderi",
+      "topic": "Exit Banter Tullina To Vinderi",
+      "en": "Everyone in one piece?",
+      "tr": "Herkes bütün mü?"
+    },
+    {
+      "id": "ExitBanterTullinaToVinderiTwo",
+      "topic": "Exit Banter Tullina To Vinderi Two",
+      "en": "I mean, is everyone healthy?",
+      "tr": "Yani herkes sağlıklı mı?"
+    },
+    {
+      "id": "ExitBanterTullinaToNenet",
+      "topic": "Exit Banter Tullina To Nenet",
+      "en": "Excellent teamwork, everyone.",
+      "tr": "Mükemmel ekip çalışması, herkes."
+    },
+    {
+      "id": "ExitBanterTullinaToNenetTwo",
+      "topic": "Exit Banter Tullina To Nenet Two",
+      "en": "... Yeah. Great work all round.",
+      "tr": "... Evet. Her bakımdan harika iş."
+    },
+    {
+      "id": "ExitBanterTullinaToNiles",
+      "topic": "Exit Banter Tullina To Niles",
+      "en": "Let's get back and enjoy the fruits of our labour.",
+      "tr": "Dönüp emeğimizin meyvesini yiyelim."
+    },
+    {
+      "id": "ExitBanterTullinaToHuck",
+      "topic": "Exit Banter Tullina To Huck",
+      "en": "That was one I'll be telling my kids about.",
+      "tr": "Bu çocuklarıma anlatacağım bir iş olacak."
+    },
+    {
+      "id": "ExitBanterTullinaHuckTwo",
+      "topic": "Exit Banter Tullina Huck Two",
+      "en": "Hmm. You're right. That was one I'll never tell my kids about.",
+      "tr": "Hmm. Haklısın. Bu çocuklarıma asla anlatmayacağım bir iş oldu."
+    },
+    {
+      "id": "ExitBanterTullinaToGianna",
+      "topic": "Exit Banter Tullina To Gianna",
+      "en": "I can already tell I'll be sore tomorrow.",
+      "tr": "Yarın ağrıyacağımı şimdiden anlayabiliyorum."
+    },
+    {
+      "id": "ExitBanterTullinaToAdiyah",
+      "topic": "Exit Banter Tullina To Adiyah",
+      "en": "Adiyah, get us home to a cold drink and a warm fire.",
+      "tr": "Adiyah, bizi soğuk bir içeceğe ve sıcak bir ateşe götür."
+    },
+    {
+      "id": "ExitBanterTullinaToAdiyahTwo",
+      "topic": "Exit Banter Tullina To Adiyah Two",
+      "en": "It will.",
+      "tr": "Olacak."
+    },
+    {
+      "id": "ExitBanterTibbsTullinaReply",
+      "topic": "Exit Banter Tibbs Tullina Reply",
+      "en": "And barely any spiders are on you this time!",
+      "tr": "Ve bu sefer üzerinde neredeyse hiç örümcek yok!"
+    },
+    {
+      "id": "ExitBanterKarstTullinaReply",
+      "topic": "Exit Banter Karst Tullina Reply",
+      "en": "Couldn't agree more.",
+      "tr": "Daha fazla katılamazdım."
+    },
+    {
+      "id": "ExitBanterIslaTullinaReply",
+      "topic": "Exit Banter Isla Tullina Reply",
+      "en": "Dare I ask why not?",
+      "tr": "Neden olmadığını sormaya cesaret edebilir miyim?"
+    },
+    {
+      "id": "ExitBanterIslaTullinaReplyTwo",
+      "topic": "Exit Banter Isla Tullina Reply Two",
+      "en": "Oh no.",
+      "tr": "Ah hayır."
+    },
+    {
+      "id": "ExitBanterVinderiTullinaReply",
+      "topic": "Exit Banter Vinderi Tullina Reply",
+      "en": "It's alright, Vinderi. There will be more.",
+      "tr": "Önemli değil, Vinderi. Daha olacak."
+    },
+    {
+      "id": "ExitBanterNenetTullinaReply",
+      "topic": "Exit Banter Nenet Tullina Reply",
+      "en": "You should write that down, Nenet. That was beautiful.",
+      "tr": "Bunu yazmalısın, Nenet. Çok güzeldi."
+    },
+    {
+      "id": "ExitBanterNilesTullinaReply",
+      "topic": "Exit Banter Niles Tullina Reply",
+      "en": "What... vivid imagery.",
+      "tr": "Ne... canlı bir imge."
+    },
+    {
+      "id": "ExitBanterNilesTullinaReplyTwo",
+      "topic": "Exit Banter Niles Tullina Reply Two",
+      "en": "Please don't.",
+      "tr": "Lütfen yapma."
+    },
+    {
+      "id": "ExitBanterHuckTullinaReply",
+      "topic": "Exit Banter Huck Tullina Reply",
+      "en": "Savour it. It doesn't happen all that often!",
+      "tr": "Tadını çıkar. Bu pek sık olmuyor!"
+    },
+    {
+      "id": "ExitBanterGiannaTullinaReply",
+      "topic": "Exit Banter Gianna Tullina Reply",
+      "en": "Worth the price of entry, that's for sure!",
+      "tr": "Giriş ücretine değdi, o kesin!"
+    },
+    {
+      "id": "ExitBanterAdiyahTullinaReply",
+      "topic": "Exit Banter Adiyah Tullina Reply",
+      "en": "Oh, come on Adiyah. I can see you holding back a smile.",
+      "tr": "Hadi Adiyah. Gülümsemeni tuttuğunu görebiliyorum."
+    },
+    {
+      "id": "SelectionBanterTullinaToKurai",
+      "topic": "Selection Banter Tullina To Kurai",
+      "en": "I'm here. Plans all drawn up?",
+      "tr": "Buradayım. Planlar hazır mı?"
+    },
+    {
+      "id": "SelectionBanterTullinaToKuraiTwo",
+      "topic": "Selection Banter Tullina To Kurai Two",
+      "en": "If you're overseeing them, I'm not too worried. Any word from the Boss?",
+      "tr": "Sen denetliyorsan pek endişelenmiyorum. Patron'dan haber var mı?"
+    },
+    {
+      "id": "SelectionBanterTullinaToKuraiThree",
+      "topic": "Selection Banter Tullina To Kurai Three",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "SelectionBanterTullinaToTibbs",
+      "topic": "Selection Banter Tullina To Tibbs",
+      "en": "Job looks straightforward enough.",
+      "tr": "İş yeterince basit görünüyor."
+    },
+    {
+      "id": "SelectionBanterTullinaToTibbsTwo",
+      "topic": "Selection Banter Tullina To Tibbs Two",
+      "en": "You never were fond of heights.",
+      "tr": "Yükseklikten hiç hoşlanmazdın."
+    },
+    {
+      "id": "SelectionBanterTullinaToTibbsThree",
+      "topic": "Selection Banter Tullina To Tibbs Three",
+      "en": "Or spiders.",
+      "tr": "Ya da örümceklerden."
+    },
+    {
+      "id": "SelectionBanterTullinaToTibbsFour",
+      "topic": "Selection Banter Tullina To Tibbs Four",
+      "en": "Or ghosts.",
+      "tr": "Ya da hayaletlerden."
+    },
+    {
+      "id": "SelectionBanterTullinaToKarst",
+      "topic": "Selection Banter Tullina To Karst",
+      "en": "Need me?",
+      "tr": "Bana ihtiyacın var mı?"
+    },
+    {
+      "id": "SelectionBanterTullinaToKarstTwo",
+      "topic": "Selection Banter Tullina To Karst Two",
+      "en": "Tullina.",
+      "tr": "Tullina."
+    },
+    {
+      "id": "SelectionBanterTullinaToKarstThree",
+      "topic": "Selection Banter Tullina To Karst Three",
+      "en": "It's... complicated. I'd rather we just focus on the job, if you don't mind.",
+      "tr": "Karmaşık. İşe odaklansak daha iyi olur, sakıncası yoksa."
+    },
+    {
+      "id": "SelectionBanterTullinaToKarstFour",
+      "topic": "Selection Banter Tullina To Karst Four",
+      "en": "Tullina.",
+      "tr": "Tullina."
+    },
+    {
+      "id": "SelectionBanterTullinaToKarstFive",
+      "topic": "Selection Banter Tullina To Karst Five",
+      "en": "I'd like that. Thank you.",
+      "tr": "Bunu isterim. Teşekkür ederim."
+    },
+    {
+      "id": "SelectionBanterTullinaToIsla",
+      "topic": "Selection Banter Tullina To Isla",
+      "en": "Heard you might need me for a job?",
+      "tr": "Bir iş için bana ihtiyacınız olabileceğini duydum?"
+    },
+    {
+      "id": "SelectionBanterTullinaToIslaTwo",
+      "topic": "Selection Banter Tullina To Isla Two",
+      "en": "That sounds like some sort of horrifying mechanical spider.",
+      "tr": "Bu korkunç bir mekanik örümcek gibi geliyor."
+    },
+    {
+      "id": "SelectionBanterTullinaToIslaThree",
+      "topic": "Selection Banter Tullina To Isla Three",
+      "en": "...and you've tested it?",
+      "tr": "...ve test ettin mi?"
+    },
+    {
+      "id": "SelectionBanterTullinaToKuraiFour",
+      "topic": "Selection Banter Tullina To Kurai Four",
+      "en": "Thank you.",
+      "tr": "Teşekkür ederim."
+    },
+    {
+      "id": "SelectionBanterTullinaToVinderi",
+      "topic": "Selection Banter Tullina To Vinderi",
+      "en": "Hello, all.",
+      "tr": "Merhaba herkese."
+    },
+    {
+      "id": "SelectionBanterTullinaToVinderiTwo",
+      "topic": "Selection Banter Tullina To Vinderi Two",
+      "en": "You were?",
+      "tr": "Öyle miydin?"
+    },
+    {
+      "id": "SelectionBanterTullinaToVinderiThree",
+      "topic": "Selection Banter Tullina To Vinderi Three",
+      "en": "...Huh?",
+      "tr": "...Ha?"
+    },
+    {
+      "id": "SelectionBanterTullinaToVinderiFour",
+      "topic": "Selection Banter Tullina To Vinderi Four",
+      "en": "I don't--",
+      "tr": "Ben--"
+    },
+    {
+      "id": "SelectionBanterTullinaToNenet",
+      "topic": "Selection Banter Tullina To Nenet",
+      "en": "So what's the play?",
+      "tr": "Peki plan ne?"
+    },
+    {
+      "id": "SelectionBanterTullinaToNenetTwo",
+      "topic": "Selection Banter Tullina To Nenet Two",
+      "en": "So, the usual.",
+      "tr": "Yani, her zamanki."
+    },
+    {
+      "id": "SelectionBanterTullinaToNiles",
+      "topic": "Selection Banter Tullina To Niles",
+      "en": "Hope I didn't keep you waiting.",
+      "tr": "Umarım seni bekletmedim."
+    },
+    {
+      "id": "SelectionBanterTullinaToNilesTwo",
+      "topic": "Selection Banter Tullina To Niles Two",
+      "en": "Niles, do we really need to do this every time?",
+      "tr": "Niles, bunu gerçekten her seferinde yapmamız gerekiyor mu?"
+    },
+    {
+      "id": "SelectionBanterTullinaToNilesThree",
+      "topic": "Selection Banter Tullina To Niles Three",
+      "en": "Or, I suppose, until I slit your throat?",
+      "tr": "Ya da sanırım gırtlağını kesene kadar?"
+    },
+    {
+      "id": "SelectionBanterTullinaAndKuraiToNiles",
+      "topic": "Selection Banter Tullina And Kurai To Niles",
+      "en": "You are.",
+      "tr": "Öylesin."
+    },
+    {
+      "id": "SelectionBanterTullinaToHuck",
+      "topic": "Selection Banter Tullina To Huck",
+      "en": "Plans drawn up?",
+      "tr": "Planlar hazır mı?"
+    },
+    {
+      "id": "SelectionBanterTullinaToHuckTwo",
+      "topic": "Selection Banter Tullina To Huck Two",
+      "en": "The Sin is in the details.",
+      "tr": "Sin ayrıntılarda gizli."
+    },
+    {
+      "id": "SelectionBanterTullinaToHuckThree",
+      "topic": "Selection Banter Tullina To Huck Three",
+      "en": "Or no door.",
+      "tr": "Ya da kapı yok."
+    },
+    {
+      "id": "SelectionBanterTullinaToHuckFour",
+      "topic": "Selection Banter Tullina To Huck Four",
+      "en": "Well, I'm glad we can discuss doors in such detail.",
+      "tr": "Kapıları bu kadar ayrıntılı tartışabildiğimize sevindim."
+    },
+    {
+      "id": "SelectionBanterTullinaToGianna",
+      "topic": "Selection Banter Tullina To Gianna",
+      "en": "Can we keep this short?",
+      "tr": "Kısa tutabilir miyiz?"
+    },
+    {
+      "id": "SelectionBanterTullinaToGiannaTwo",
+      "topic": "Selection Banter Tullina To Gianna Two",
+      "en": "Anywhere but here. Meetings make me fidgety.",
+      "tr": "Burası hariç her yer. Toplantılar beni huzursuz ediyor."
+    },
+    {
+      "id": "SelectionBanterTullinaToGiannaThree",
+      "topic": "Selection Banter Tullina To Gianna Three",
+      "en": "That can't be true. What about...",
+      "tr": "Bu doğru olamaz. Peki ya..."
+    },
+    {
+      "id": "SelectionBanterTullinaToGiannaFour",
+      "topic": "Selection Banter Tullina To Gianna Four",
+      "en": "... Huh. Sorry... If it helps, it's nothing to do with you. I guess I'm not much of a people-person.",
+      "tr": "... Ha. Pardon... İşe yarayacaksa, seninle ilgisi yok. Sanırım pek insan insanı değilim."
+    },
+    {
+      "id": "SelectionBanterKuraiTullinaReply",
+      "topic": "Selection Banter Kurai Tullina Reply",
+      "en": "Thanks, Ku. What's the latest?",
+      "tr": "Sağ ol, Ku. Son durum ne?"
+    },
+    {
+      "id": "SelectionBanterKuraiTullinaReplyTwo",
+      "topic": "Selection Banter Kurai Tullina Reply Two",
+      "en": "A blueprint.",
+      "tr": "Bir Blueprint."
+    },
+    {
+      "id": "SelectionBanterKuraiTullinaReplyThree",
+      "topic": "Selection Banter Kurai Tullina Reply Three",
+      "en": "Well, I'm keen. If you'll have me, that is.",
+      "tr": "Ben hevesliyim. Beni kabul edersen tabii."
+    },
+    {
+      "id": "SelectionBanterTibbsTullinaReply",
+      "topic": "Selection Banter Tibbs Tullina Reply",
+      "en": "Gil, always a pleasure.",
+      "tr": "Gil, her zaman keyifli."
+    },
+    {
+      "id": "SelectionBanterTibbsTullinaReplyTwo",
+      "topic": "Selection Banter Tibbs Tullina Reply Two",
+      "en": "The Bleakworth Alley job?",
+      "tr": "Bleakworth Alley işi mi?"
+    },
+    {
+      "id": "SelectionBanterTibbsTullinaReplyThree",
+      "topic": "Selection Banter Tibbs Tullina Reply Three",
+      "en": "Well now we know to look for webs. And eggs. And legs. And, if it happens again, I'll put you out of your misery. Sound good?",
+      "tr": "Artık ağlara bakmamız gerektiğini biliyoruz. Ve yumurtalara. Ve bacaklara. Ve tekrar olursa seni ıstırabından kurtaracağım. Uygun mu?"
+    },
+    {
+      "id": "SelectionBanterKarstTullinaReply",
+      "topic": "Selection Banter Karst Tullina Reply",
+      "en": "A little anxious, but, you know...",
+      "tr": "Biraz endişeli, ama bilirsin..."
+    },
+    {
+      "id": "SelectionBanterKarstTullinaReplyTwo",
+      "topic": "Selection Banter Karst Tullina Reply Two",
+      "en": "Exactly.",
+      "tr": "Tam olarak."
+    },
+    {
+      "id": "SelectionBanterIslaTullinaReply",
+      "topic": "Selection Banter Isla Tullina Reply",
+      "en": "We're actually in the middle of--",
+      "tr": "Aslında şu an tam ortasındayız--"
+    },
+    {
+      "id": "SelectionBanterIslaTullinaReplyTwo",
+      "topic": "Selection Banter Isla Tullina Reply Two",
+      "en": "A window.",
+      "tr": "Bir pencere."
+    },
+    {
+      "id": "SelectionBanterIslaTullinaReplyThree",
+      "topic": "Selection Banter Isla Tullina Reply Three",
+      "en": "The heist we're planning?",
+      "tr": "Planladığımız Heist mi?"
+    },
+    {
+      "id": "SelectionBanterVinderiTullinaReply",
+      "topic": "Selection Banter Vinderi Tullina Reply",
+      "en": "Nice to see you, Vinderi.",
+      "tr": "Seni görmek güzel, Vinderi."
+    },
+    {
+      "id": "SelectionBanterVinderiTullinaReplyTwo",
+      "topic": "Selection Banter Vinderi Tullina Reply Two",
+      "en": "Tullina.",
+      "tr": "Tullina."
+    },
+    {
+      "id": "SelectionBanterVinderiTullinaReplyThree",
+      "topic": "Selection Banter Vinderi Tullina Reply Three",
+      "en": "No, I'm Tul--",
+      "tr": "Hayır, ben Tul--"
+    },
+    {
+      "id": "SelectionBanterVinderiTullinaReplyFour",
+      "topic": "Selection Banter Vinderi Tullina Reply Four",
+      "en": "It's my na--",
+      "tr": "Benim adım--"
+    },
+    {
+      "id": "SelectionBanterNenetTullinaReply",
+      "topic": "Selection Banter Nenet Tullina Reply",
+      "en": "Hello, Nenet.",
+      "tr": "Merhaba, Nenet."
+    },
+    {
+      "id": "SelectionBanterNenetTullinaReplyTwo",
+      "topic": "Selection Banter Nenet Tullina Reply Two",
+      "en": "Another job is in the works.",
+      "tr": "Hazırlıkta başka bir iş var."
+    },
+    {
+      "id": "SelectionBanterNenetTullinaReplyThree",
+      "topic": "Selection Banter Nenet Tullina Reply Three",
+      "en": "Not quite, but nearly.",
+      "tr": "Tam değil, ama yakın."
+    },
+    {
+      "id": "SelectionBanterNilesTullinaReply",
+      "topic": "Selection Banter Niles Tullina Reply",
+      "en": "Hi Niles.",
+      "tr": "Merhaba Niles."
+    },
+    {
+      "id": "SelectionBanterNilesTullinaReplyTwo",
+      "topic": "Selection Banter Niles Tullina Reply Two",
+      "en": "It wasn't my decision.",
+      "tr": "Benim kararım değildi."
+    },
+    {
+      "id": "SelectionBanterHuckTullinaReply",
+      "topic": "Selection Banter Huck Tullina Reply",
+      "en": "Huck.",
+      "tr": "Huck."
+    },
+    {
+      "id": "SelectionBanterHuckTullinaInteruptOneB",
+      "topic": "Selection Banter Huck Tullina Interupt One B",
+      "en": "What's ne--",
+      "tr": "Yeni ne--"
+    },
+    {
+      "id": "SelectionBanterHuckTullinaInteruptTwoA",
+      "topic": "Selection Banter Huck Tullina Interupt Two A",
+      "en": "You go--",
+      "tr": "Sen git--"
+    },
+    {
+      "id": "SelectionBanterHuckTullinaInteruptThreeA",
+      "topic": "Selection Banter Huck Tullina Interupt Three A",
+      "en": "I was just going to ask--",
+      "tr": "Tam sormak üzereydim--"
+    },
+    {
+      "id": "SelectionBanterHuckTullinaInteruptFourA",
+      "topic": "Selection Banter Huck Tullina Interupt Four A",
+      "en": "I--",
+      "tr": "Ben--"
+    },
+    {
+      "id": "SelectionBanterHuckTullinaToKuraiB",
+      "topic": "Selection Banter Huck Tullina To Kurai B",
+      "en": "...Thanks Kurai, yeah, thank you.",
+      "tr": "...Sağ ol Kurai, evet, teşekkürler."
+    },
+    {
+      "id": "SelectionBanterGiannaTullinaReply",
+      "topic": "Selection Banter Gianna Tullina Reply",
+      "en": "Welcome aboard, Gi.",
+      "tr": "Aramıza hoş geldin, Gi."
+    },
+    {
+      "id": "SelectionBanterGiannaTullinaReplyTwo",
+      "topic": "Selection Banter Gianna Tullina Reply Two",
+      "en": "I was planning to take a nap...",
+      "tr": "Şekerleme yapmayı planlıyordum..."
+    },
+    {
+      "id": "SelectionBanterGiannaTullinaReplyThree",
+      "topic": "Selection Banter Gianna Tullina Reply Three",
+      "en": "..but I suppose I can squeeze you in beforehand?",
+      "tr": "..ama öncesinde sana yer açabilirim sanırım?"
+    }
+  ]
+}

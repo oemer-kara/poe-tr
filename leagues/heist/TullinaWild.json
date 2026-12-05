@@ -1,0 +1,678 @@
+{
+  "npc": "TullinaWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "TullinaAgilityOne",
+      "topic": "Tullina Agility One",
+      "en": "Nice and easy...",
+      "tr": "Güzel ve kolay..."
+    },
+    {
+      "id": "TullinaAgilityTwo",
+      "topic": "Tullina Agility Two",
+      "en": "Not too challenging...",
+      "tr": "Çok zorlayıcı değil..."
+    },
+    {
+      "id": "TullinaAgilityThree",
+      "topic": "Tullina Agility Three",
+      "en": "I'll handle it.",
+      "tr": "Ben hallederim."
+    },
+    {
+      "id": "TullinaAgilityFour",
+      "topic": "Tullina Agility Four",
+      "en": "I'm not charging you enough.",
+      "tr": "Sana yeterince fatura kesmiyorum."
+    },
+    {
+      "id": "TullinaAgilityFive",
+      "topic": "Tullina Agility Five",
+      "en": "Okay, Tullina, just like you practised.",
+      "tr": "Tamam, Tullina, tam çalıştığın gibi."
+    },
+    {
+      "id": "TullinaAgilitySix",
+      "topic": "Tullina Agility Six",
+      "en": "Careful... Careful...",
+      "tr": "Dikkatli... Dikkatli..."
+    },
+    {
+      "id": "TullinaDisarmTrapOne",
+      "topic": "Tullina Disarm Trap One",
+      "en": "I see what they've done here...",
+      "tr": "Burada ne yaptıklarını görüyorum..."
+    },
+    {
+      "id": "TullinaDisarmTrapTwo",
+      "topic": "Tullina Disarm Trap Two",
+      "en": "Hmph. Who falls for this?",
+      "tr": "Hmph. Buna kim kanar?"
+    },
+    {
+      "id": "TullinaDisarmTrapThree",
+      "topic": "Tullina Disarm Trap Three",
+      "en": "Huh. Ah. I see.",
+      "tr": "Ha. Ah. Anlıyorum."
+    },
+    {
+      "id": "TullinaDisarmTrapFour",
+      "topic": "Tullina Disarm Trap Four",
+      "en": "Hmm. Yes. Devious. Very devious.",
+      "tr": "Hmm. Evet. Kurnaz. Çok kurnaz."
+    },
+    {
+      "id": "TullinaDisarmTrapFive",
+      "topic": "Tullina Disarm Trap Five",
+      "en": "What an ingenious little ploy.",
+      "tr": "Ne dâhice küçük bir numara."
+    },
+    {
+      "id": "TullinaDisarmTrapSix",
+      "topic": "Tullina Disarm Trap Six",
+      "en": "Clever. Almost... too clever. Almost.",
+      "tr": "Zekice. Neredeyse... fazla zekice. Neredeyse."
+    },
+    {
+      "id": "TullinaLockpickOne",
+      "topic": "Tullina Lockpick One",
+      "en": "I'll get us in there.",
+      "tr": "Bizi oraya sokarım."
+    },
+    {
+      "id": "TullinaLockpickTwo",
+      "topic": "Tullina Lockpick Two",
+      "en": "Let's see what you're hiding.",
+      "tr": "Bakalım ne saklıyorsun."
+    },
+    {
+      "id": "TullinaLockpickThree",
+      "topic": "Tullina Lockpick Three",
+      "en": "I can unlock this.",
+      "tr": "Bunu açabilirim."
+    },
+    {
+      "id": "TullinaLockpickFour",
+      "topic": "Tullina Lockpick Four",
+      "en": "This might take some time, okay?",
+      "tr": "Bu biraz zaman alabilir, tamam mı?"
+    },
+    {
+      "id": "TullinaLockpickFive",
+      "topic": "Tullina Lockpick Five",
+      "en": "I can do it, but it won't be quick.",
+      "tr": "Yapabilirim, ama hızlı olmaz."
+    },
+    {
+      "id": "TullinaLockpickSix",
+      "topic": "Tullina Lockpick Six",
+      "en": "Sure. Just be patient.",
+      "tr": "Tabii. Sadece sabırlı ol."
+    },
+    {
+      "id": "TullinaBusyOne",
+      "topic": "Tullina Busy One",
+      "en": "Don't be impatient.",
+      "tr": "Sabırsızlanma."
+    },
+    {
+      "id": "TullinaBusyTwo",
+      "topic": "Tullina Busy Two",
+      "en": "I'm somewhat preoccupied.",
+      "tr": "Biraz meşgulüm."
+    },
+    {
+      "id": "TullinaBusyThree",
+      "topic": "Tullina Busy Three",
+      "en": "Perhaps you should've planned this better.",
+      "tr": "Belki bunu daha iyi planlamalıydın."
+    },
+    {
+      "id": "TullinaBusyFour",
+      "topic": "Tullina Busy Four",
+      "en": "I can't be in two places at once.",
+      "tr": "Aynı anda iki yerde olamam."
+    },
+    {
+      "id": "TullinaBusyFive",
+      "topic": "Tullina Busy Five",
+      "en": "Wait. I'm busy.",
+      "tr": "Bekle. Meşgulüm."
+    },
+    {
+      "id": "TullinaInterruptedOne",
+      "topic": "Tullina Interrupted One",
+      "en": "If I wasn't busy you'd be dead.",
+      "tr": "Meşgul olmasam ölmüştün."
+    },
+    {
+      "id": "TullinaInterruptedTwo",
+      "topic": "Tullina Interrupted Two",
+      "en": "Get them off me. Now.",
+      "tr": "Bunları üstümden al. Şimdi."
+    },
+    {
+      "id": "TullinaInterruptedThree",
+      "topic": "Tullina Interrupted Three",
+      "en": "I can't work while I'm being attacked.",
+      "tr": "Saldırı altındayken çalışamam."
+    },
+    {
+      "id": "TullinaInterruptedFour",
+      "topic": "Tullina Interrupted Four",
+      "en": "You will regret this.",
+      "tr": "Buna pişman olacaksın."
+    },
+    {
+      "id": "TullinaCombatStartOne",
+      "topic": "Tullina Combat Start One",
+      "en": "Security has spotted us.",
+      "tr": "Güvenlik bizi fark etti."
+    },
+    {
+      "id": "TullinaCombatStartTwo",
+      "topic": "Tullina Combat Start Two",
+      "en": "We've got a fight on our hands.",
+      "tr": "Elimizde bir dövüş var."
+    },
+    {
+      "id": "TullinaCombatStartThree",
+      "topic": "Tullina Combat Start Three",
+      "en": "You want to dance? Let's dance.",
+      "tr": "Dans etmek mi istiyorsun? Dans edelim."
+    },
+    {
+      "id": "TullinaCombatStartFour",
+      "topic": "Tullina Combat Start Four",
+      "en": "No witnesses.",
+      "tr": "Tanık yok."
+    },
+    {
+      "id": "TullinaCombatStartFive",
+      "topic": "Tullina Combat Start Five",
+      "en": "Let's take them out.",
+      "tr": "Onları halledelim."
+    },
+    {
+      "id": "TullinaCombatEndOne",
+      "topic": "Tullina Combat End One",
+      "en": "Back to work.",
+      "tr": "İşe dönelim."
+    },
+    {
+      "id": "TullinaCombatEndTwo",
+      "topic": "Tullina Combat End Two",
+      "en": "No. Witnesses.",
+      "tr": "Hayır. Tanık."
+    },
+    {
+      "id": "TullinaCombatEndThree",
+      "topic": "Tullina Combat End Three",
+      "en": "Good. Now, focus.",
+      "tr": "İyi. Şimdi odaklan."
+    },
+    {
+      "id": "TullinaCombatEndFour",
+      "topic": "Tullina Combat End Four",
+      "en": "We have a job to do.",
+      "tr": "Yapacak bir işimiz var."
+    },
+    {
+      "id": "TullinaCombatEndFive",
+      "topic": "Tullina Combat End Five",
+      "en": "No more distractions.",
+      "tr": "Artık dikkat dağıtıcı yok."
+    },
+    {
+      "id": "TullinaLootOne",
+      "topic": "Tullina Loot One",
+      "en": "A worthy prize.",
+      "tr": "Layık bir ödül."
+    },
+    {
+      "id": "TullinaLootTwo",
+      "topic": "Tullina Loot Two",
+      "en": "That's why we do this.",
+      "tr": "Bunu bunun için yapıyoruz."
+    },
+    {
+      "id": "TullinaLootThree",
+      "topic": "Tullina Loot Three",
+      "en": "Good find, but don't lose focus.",
+      "tr": "Güzel buluntu, ama odağını kaybetme."
+    },
+    {
+      "id": "TullinaLootFour",
+      "topic": "Tullina Loot Four",
+      "en": "Well, I've taken worse!",
+      "tr": "Peki, daha kötüsünü yaşadım!"
+    },
+    {
+      "id": "TullinaLootFive",
+      "topic": "Tullina Loot Five",
+      "en": "Not bad. Not bad at all.",
+      "tr": "Fena değil. Hiç fena değil."
+    },
+    {
+      "id": "TullinaAlertThresholdOne",
+      "topic": "Tullina Alert Threshold One",
+      "en": "We need to be careful.",
+      "tr": "Dikkatli olmalıyız."
+    },
+    {
+      "id": "TullinaAlertThresholdTwo",
+      "topic": "Tullina Alert Threshold Two",
+      "en": "We're pushing our luck now.",
+      "tr": "Şansımızı zorluyoruz artık."
+    },
+    {
+      "id": "TullinaAlertThresholdThree",
+      "topic": "Tullina Alert Threshold Three",
+      "en": "Clumsy work is going to get us caught.",
+      "tr": "Beceriksiz iş bizi yakalatacak."
+    },
+    {
+      "id": "TullinaAlertThresholdFour",
+      "topic": "Tullina Alert Threshold Four",
+      "en": "Messy. I don't like where this is headed.",
+      "tr": "Dağınık. Gidişatı hoşuma gitmiyor."
+    },
+    {
+      "id": "TullinaAlarmOne",
+      "topic": "Tullina Alarm One",
+      "en": "Head for the exit. Quick as possible!",
+      "tr": "Çıkışa git. Olabildiğince çabuk!"
+    },
+    {
+      "id": "TullinaAlarmTwo",
+      "topic": "Tullina Alarm Two",
+      "en": "Time to leave! Come on!",
+      "tr": "Gitme vakti! Hadi!"
+    },
+    {
+      "id": "TullinaAlarmThree",
+      "topic": "Tullina Alarm Three",
+      "en": "Now? Now we run!",
+      "tr": "Şimdi mi? Şimdi kaçıyoruz!"
+    },
+    {
+      "id": "TullinaEarlyAlarmOne",
+      "topic": "Tullina Early Alarm One",
+      "en": "Damn. Should've been more careful.",
+      "tr": "Lanet. Daha dikkatli olmalıydık."
+    },
+    {
+      "id": "TullinaEarlyAlarmTwo",
+      "topic": "Tullina Early Alarm Two",
+      "en": "We've screwed this up. Time to leave!",
+      "tr": "Bunu berbat ettik. Gitme vakti!"
+    },
+    {
+      "id": "TullinaEarlyAlarmThree",
+      "topic": "Tullina Early Alarm Three",
+      "en": "Ugh, what a mess. What an absolute mess.",
+      "tr": "Ugh, ne karmaşa. Tam bir karmaşa."
+    },
+    {
+      "id": "TullinaFinalRoomOne",
+      "topic": "Tullina Final Room One",
+      "en": "We're here, but it isn't over yet.",
+      "tr": "Buradayız, ama henüz bitmedi."
+    },
+    {
+      "id": "TullinaFinalRoomTwo",
+      "topic": "Tullina Final Room Two",
+      "en": "Good. Now, take it and get ready to run.",
+      "tr": "İyi. Şimdi al ve kaçmaya hazırlan."
+    },
+    {
+      "id": "TullinaFinalRoomThree",
+      "topic": "Tullina Final Room Three",
+      "en": "Ready? This is where it gets hairy.",
+      "tr": "Hazır mı? Burası işlerin çetrefilleştiği yer."
+    },
+    {
+      "id": "TullinaFinalRoomFour",
+      "topic": "Tullina Final Room Four",
+      "en": "Fun part's almost over.",
+      "tr": "Eğlenceli kısım neredeyse bitti."
+    },
+    {
+      "id": "TullinaFinalRoomFive",
+      "topic": "Tullina Final Room Five",
+      "en": "That's the mark. You got it?",
+      "tr": "Hedef o. Aldın mı?"
+    },
+    {
+      "id": "TullinaObjectiveLootedOne",
+      "topic": "Tullina Objective Looted One",
+      "en": "Good. Very good.",
+      "tr": "İyi. Çok iyi."
+    },
+    {
+      "id": "TullinaObjectiveLootedTwo",
+      "topic": "Tullina Objective Looted Two",
+      "en": "Safely tucked away? Good.",
+      "tr": "Güvenle saklandı mı? İyi."
+    },
+    {
+      "id": "TullinaObjectiveLootedThree",
+      "topic": "Tullina Objective Looted Three",
+      "en": "Don't get overconfident. We're not done yet.",
+      "tr": "Aşırı özgüvenli olma. Henüz bitmedi."
+    },
+    {
+      "id": "TullinaObjectiveLootedFour",
+      "topic": "Tullina Objective Looted Four",
+      "en": "Now we've got their attention.",
+      "tr": "Şimdi dikkatlerini çektik."
+    },
+    {
+      "id": "TullinaAgilityLoudOne",
+      "topic": "Tullina Agility Loud One",
+      "en": "Just get it done.",
+      "tr": "Sadece bitir şunu."
+    },
+    {
+      "id": "TullinaAgilityLoudTwo",
+      "topic": "Tullina Agility Loud Two",
+      "en": "I'm on it!",
+      "tr": "Üzerindeyim!"
+    },
+    {
+      "id": "TullinaAgilityLoudThree",
+      "topic": "Tullina Agility Loud Three",
+      "en": "Power through, Tullina!",
+      "tr": "Dayan, Tullina!"
+    },
+    {
+      "id": "TullinaAgilityLoudFour",
+      "topic": "Tullina Agility Loud Four",
+      "en": "Now? So unprofessional!",
+      "tr": "Şimdi mi? Ne kadar profesyonelce değil!"
+    },
+    {
+      "id": "TullinaAgilityLoudFive",
+      "topic": "Tullina Agility Loud Five",
+      "en": "This is what you've been training for!",
+      "tr": "Bunun için çalıştın!"
+    },
+    {
+      "id": "TullinaAgilityLoudSix",
+      "topic": "Tullina Agility Loud Six",
+      "en": "Fine, but you should know I hold grudges!",
+      "tr": "Peki, ama bil ki kin tutarım!"
+    },
+    {
+      "id": "TullinaTrapDisarmLoudOne",
+      "topic": "Tullina Trap Disarm Loud One",
+      "en": "Right, what's the quickest--... Ah!",
+      "tr": "Tamam, en hızlısı ne--... Ah!"
+    },
+    {
+      "id": "TullinaTrapDisarmLoudTwo",
+      "topic": "Tullina Trap Disarm Loud Two",
+      "en": "Lucky it's straightforward!",
+      "tr": "Neyse ki basit!"
+    },
+    {
+      "id": "TullinaTrapDisarmLoudThree",
+      "topic": "Tullina Trap Disarm Loud Three",
+      "en": "I think I've got this one figured out!",
+      "tr": "Sanırım bunu çözdüm!"
+    },
+    {
+      "id": "TullinaTrapDisarmLoudFour",
+      "topic": "Tullina Trap Disarm Loud Four",
+      "en": "Even without this racket, it'd take me a while...!",
+      "tr": "Bu gürültü olmasa bile bir süre alırdı...!"
+    },
+    {
+      "id": "TullinaTrapDisarmLoudFive",
+      "topic": "Tullina Trap Disarm Loud Five",
+      "en": "I'll be as quick as I can, but that still won't be quick.",
+      "tr": "Elimden geldiğince çabuk olacağım, ama yine de hızlı olmaz."
+    },
+    {
+      "id": "TullinaTrapDisarmLoudSix",
+      "topic": "Tullina Trap Disarm Loud Six",
+      "en": "Wish we'd sorted this before we had to run!",
+      "tr": "Kaçmak zorunda kalmadan önce bunu çözmüş olsaydık keşke!"
+    },
+    {
+      "id": "TullinaLockpickLoudOne",
+      "topic": "Tullina Lockpick Loud One",
+      "en": "Fine. Fine!",
+      "tr": "Peki. Peki!"
+    },
+    {
+      "id": "TullinaLockpickLoudTwo",
+      "topic": "Tullina Lockpick Loud Two",
+      "en": "I've got this one!",
+      "tr": "Bunu hallettim!"
+    },
+    {
+      "id": "TullinaLockpickLoudThree",
+      "topic": "Tullina Lockpick Loud Three",
+      "en": "On it!",
+      "tr": "Üzerindeyim!"
+    },
+    {
+      "id": "TullinaLockpickLoudFour",
+      "topic": "Tullina Lockpick Loud Four",
+      "en": "This is going to take some time!",
+      "tr": "Bu biraz zaman alacak!"
+    },
+    {
+      "id": "TullinaLockpickLoudFive",
+      "topic": "Tullina Lockpick Loud Five",
+      "en": "Just keep us safe while I work!",
+      "tr": "Ben çalışırken bizi güvende tut!"
+    },
+    {
+      "id": "TullinaLockpickLoudSix",
+      "topic": "Tullina Lockpick Loud Six",
+      "en": "You just make sure we're all still alive when I'm done.",
+      "tr": "Sen işim bittiğinde hepimizin hâlâ hayatta olduğundan emin ol."
+    },
+    {
+      "id": "TullinaBusyLoudOne",
+      "topic": "Tullina Busy Loud One",
+      "en": "Testing my patience!",
+      "tr": "Sabrımı deniyorsun!"
+    },
+    {
+      "id": "TullinaBusyLoudTwo",
+      "topic": "Tullina Busy Loud Two",
+      "en": "Make up your mind!",
+      "tr": "Kararını ver!"
+    },
+    {
+      "id": "TullinaBusyLoudThree",
+      "topic": "Tullina Busy Loud Three",
+      "en": "Not now, you--... Not now!",
+      "tr": "Şimdi değil, seni--... Şimdi değil!"
+    },
+    {
+      "id": "TullinaBusyLoudFour",
+      "topic": "Tullina Busy Loud Four",
+      "en": "Really?! Don't test me!",
+      "tr": "Gerçekten mi?! Beni sınama!"
+    },
+    {
+      "id": "TullinaBusyLoudFive",
+      "topic": "Tullina Busy Loud Five",
+      "en": "Not now! This mess is on you!",
+      "tr": "Şimdi değil! Bu karmaşa senin işin!"
+    },
+    {
+      "id": "TullinaInterruptedLoudOne",
+      "topic": "Tullina Interrupted Loud One",
+      "en": "I'm under attack!",
+      "tr": "Saldırı altındayım!"
+    },
+    {
+      "id": "TullinaInterruptedLoudTwo",
+      "topic": "Tullina Interrupted Loud Two",
+      "en": "Can't work with this harassment!",
+      "tr": "Bu tacizle çalışamam!"
+    },
+    {
+      "id": "TullinaInterruptedLoudThree",
+      "topic": "Tullina Interrupted Loud Three",
+      "en": "Where's my protection!?",
+      "tr": "Korumam nerede!?"
+    },
+    {
+      "id": "TullinaInterruptedLoudFour",
+      "topic": "Tullina Interrupted Loud Four",
+      "en": "Hey! I need assistance!",
+      "tr": "Hey! Yardıma ihtiyacım var!"
+    },
+    {
+      "id": "TullinaCombatStartLoudOne",
+      "topic": "Tullina Combat Start Loud One",
+      "en": "Out of our way!",
+      "tr": "Yolumuzdan çekilin!"
+    },
+    {
+      "id": "TullinaCombatStartLoudTwo",
+      "topic": "Tullina Combat Start Loud Two",
+      "en": "Let us through or die!",
+      "tr": "Geçmemize izin verin ya da ölün!"
+    },
+    {
+      "id": "TullinaCombatStartLoudThree",
+      "topic": "Tullina Combat Start Loud Three",
+      "en": "No witnesses!",
+      "tr": "Tanık yok!"
+    },
+    {
+      "id": "TullinaCombatStartLoudFour",
+      "topic": "Tullina Combat Start Loud Four",
+      "en": "You must not value your lives!",
+      "tr": "Hayatlarınıza değer vermiyor olmalısınız!"
+    },
+    {
+      "id": "TullinaCombatStartLoudFive",
+      "topic": "Tullina Combat Start Loud Five",
+      "en": "Guards incoming!",
+      "tr": "Muhafızlar geliyor!"
+    },
+    {
+      "id": "TullinaCombatEndLoudOne",
+      "topic": "Tullina Combat End Loud One",
+      "en": "Move! Move!",
+      "tr": "Hareket! Hareket!"
+    },
+    {
+      "id": "TullinaCombatEndLoudTwo",
+      "topic": "Tullina Combat End Loud Two",
+      "en": "Good! Keep up the momentum!",
+      "tr": "İyi! Ivmeyi koruyun!"
+    },
+    {
+      "id": "TullinaCombatEndLoudThree",
+      "topic": "Tullina Combat End Loud Three",
+      "en": "Very good! Stay focused!",
+      "tr": "Çok iyi! Odakta kalın!"
+    },
+    {
+      "id": "TullinaCombatEndLoudFour",
+      "topic": "Tullina Combat End Loud Four",
+      "en": "Guards down! Let's go!",
+      "tr": "Muhafızlar yere indi! Gidelim!"
+    },
+    {
+      "id": "TullinaCombatEndLoudFive",
+      "topic": "Tullina Combat End Loud Five",
+      "en": "All clear!",
+      "tr": "Temiz!"
+    },
+    {
+      "id": "TullinaLootLoudOne",
+      "topic": "Tullina Loot Loud One",
+      "en": "If we die because you slowed us down, I'll kill you!",
+      "tr": "Bizi yavaşlattığın için ölürsek seni öldürürüm!"
+    },
+    {
+      "id": "TullinaLootLoudTwo",
+      "topic": "Tullina Loot Loud Two",
+      "en": "Don't get too greedy!",
+      "tr": "Çok açgözlü olma!"
+    },
+    {
+      "id": "TullinaLootLoudThree",
+      "topic": "Tullina Loot Loud Three",
+      "en": "Fine, but we have to keep moving!",
+      "tr": "Peki, ama hareket etmeye devam etmeliyiz!"
+    },
+    {
+      "id": "TullinaLootLoudFour",
+      "topic": "Tullina Loot Loud Four",
+      "en": "You're pushing it! Not in a good way!",
+      "tr": "Çok zorluyorsun! İyi anlamda değil!"
+    },
+    {
+      "id": "TullinaLootLoudFive",
+      "topic": "Tullina Loot Loud Five",
+      "en": "The stealing was meant to happen earlier!",
+      "tr": "Hırsızlığın daha erken olması gerekiyordu!"
+    },
+    {
+      "id": "TullinaFinalRoomLoudOne",
+      "topic": "Tullina Final Room Loud One",
+      "en": "Made it in! Quick!",
+      "tr": "İçeri girdik! Çabuk!"
+    },
+    {
+      "id": "TullinaFinalRoomLoudTwo",
+      "topic": "Tullina Final Room Loud Two",
+      "en": "Grab it and let's go!",
+      "tr": "Kap ve gidelim!"
+    },
+    {
+      "id": "TullinaFinalRoomLoudThree",
+      "topic": "Tullina Final Room Loud Three",
+      "en": "There's our target! Hurry!",
+      "tr": "Hedefimiz orada! Acele et!"
+    },
+    {
+      "id": "TullinaFinalRoomLoudFour",
+      "topic": "Tullina Final Room Loud Four",
+      "en": "We're not done yet! Grab it!",
+      "tr": "Henüz bitmedik! Kap!"
+    },
+    {
+      "id": "TullinaFinalRoomLoudFive",
+      "topic": "Tullina Final Room Loud Five",
+      "en": "Get it! Now! What a mess...",
+      "tr": "Al! Şimdi! Ne karmaşa..."
+    },
+    {
+      "id": "TullinaObjectiveLootedLoudOne",
+      "topic": "Tullina Objective Looted Loud One",
+      "en": "Great! Let's go!",
+      "tr": "Harika! Gidelim!"
+    },
+    {
+      "id": "TullinaObjectiveLootedLoudTwo",
+      "topic": "Tullina Objective Looted Loud Two",
+      "en": "Go! Go! Go!",
+      "tr": "Gidin! Gidin! Gidin!"
+    },
+    {
+      "id": "TullinaObjectiveLootedLoudThree",
+      "topic": "Tullina Objective Looted Loud Three",
+      "en": "Back out! Just gotta survive...",
+      "tr": "Geri çıkıyoruz! Sadece hayatta kalmak lazım..."
+    },
+    {
+      "id": "TullinaObjectiveLootedLoudFour",
+      "topic": "Tullina Objective Looted Loud Four",
+      "en": "Good! Time to leave!",
+      "tr": "İyi! Gitme vakti!"
+    }
+  ]
+}

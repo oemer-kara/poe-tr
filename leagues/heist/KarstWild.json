@@ -1,0 +1,684 @@
+{
+  "npc": "KarstWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "KarstLockPickOne",
+      "topic": "Karst Lock Pick One",
+      "en": "Easy.",
+      "tr": "Kolay."
+    },
+    {
+      "id": "KarstLockPickTwo",
+      "topic": "Karst Lock Pick Two",
+      "en": "Blink and you'll miss it.",
+      "tr": "Göz kırparsan kaçırırsın."
+    },
+    {
+      "id": "KarstLockPickThree",
+      "topic": "Karst Lock Pick Three",
+      "en": "This'll be quick.",
+      "tr": "Bu çabuk olacak."
+    },
+    {
+      "id": "KarstLockPickFour",
+      "topic": "Karst Lock Pick Four",
+      "en": "Not quick, but not hard.",
+      "tr": "Çabuk değil, ama zor da değil."
+    },
+    {
+      "id": "KarstLockPickFive",
+      "topic": "Karst Lock Pick Five",
+      "en": "That's what I'm here for.",
+      "tr": "Bunun için buradayım."
+    },
+    {
+      "id": "KarstLockPickSix",
+      "topic": "Karst Lock Pick Six",
+      "en": "Shouldn't be a problem.",
+      "tr": "Sorun olmamalı."
+    },
+    {
+      "id": "KarstPerceptionOne",
+      "topic": "Karst Perception One",
+      "en": "I'll take a look.",
+      "tr": "Bir bakayım."
+    },
+    {
+      "id": "KarstPerceptionTwo",
+      "topic": "Karst Perception Two",
+      "en": "What are you hiding...",
+      "tr": "Ne saklıyorsunuz..."
+    },
+    {
+      "id": "KarstPerceptionThree",
+      "topic": "Karst Perception Three",
+      "en": "Something's not right...",
+      "tr": "Bir şey yolunda değil..."
+    },
+    {
+      "id": "KarstPerceptionFour",
+      "topic": "Karst Perception Four",
+      "en": "Let's see... anything standing out?",
+      "tr": "Bakalım... göze çarpan bir şey var mı?"
+    },
+    {
+      "id": "KarstPerceptionFive",
+      "topic": "Karst Perception Five",
+      "en": "What do we have here?",
+      "tr": "Burada ne var?"
+    },
+    {
+      "id": "KarstPerceptionSix",
+      "topic": "Karst Perception Six",
+      "en": "They're hiding something. I know it.",
+      "tr": "Bir şey saklıyorlar. Biliyorum."
+    },
+    {
+      "id": "KarstVaultcrackingOne",
+      "topic": "Karst Vaultcracking One",
+      "en": "I'll crack it open.",
+      "tr": "Açacağım şunu."
+    },
+    {
+      "id": "KarstVaultcrackingTwo",
+      "topic": "Karst Vaultcracking Two",
+      "en": "What are you hiding, eh?",
+      "tr": "Ne saklıyorsun, ha?"
+    },
+    {
+      "id": "KarstVaultcrackingThree",
+      "topic": "Karst Vaultcracking Three",
+      "en": "I'll get us in there.",
+      "tr": "Bizi oraya sokarım."
+    },
+    {
+      "id": "KarstVaultcrackingFour",
+      "topic": "Karst Vaultcracking Four",
+      "en": "Curiosity always gets the better of me...",
+      "tr": "Merak hep beni yeniyor..."
+    },
+    {
+      "id": "KarstVaultcrackingFive",
+      "topic": "Karst Vaultcracking Five",
+      "en": "Love the smell of hot metal.",
+      "tr": "Sıcak metal kokusuna bayılıyorum."
+    },
+    {
+      "id": "KarstVaultcrackingSix",
+      "topic": "Karst Vaultcracking Six",
+      "en": "The more they try to keep me out, the more I want to get in.",
+      "tr": "Beni dışarıda tutmaya çalıştıkça içeri girmek istiyorum."
+    },
+    {
+      "id": "KarstBusyOne",
+      "topic": "Karst Busy One",
+      "en": "Bit preoccupied.",
+      "tr": "Biraz meşgulüm."
+    },
+    {
+      "id": "KarstBusyTwo",
+      "topic": "Karst Busy Two",
+      "en": "You'll have to wait.",
+      "tr": "Beklemen gerekecek."
+    },
+    {
+      "id": "KarstBusyThree",
+      "topic": "Karst Busy Three",
+      "en": "Got my hands full here.",
+      "tr": "Ellerim dolu."
+    },
+    {
+      "id": "KarstBusyFour",
+      "topic": "Karst Busy Four",
+      "en": "You blind? I'm busy.",
+      "tr": "Kör müsün? Meşgulüm."
+    },
+    {
+      "id": "KarstBusyFive",
+      "topic": "Karst Busy Five",
+      "en": "Trying to concentrate on something else.",
+      "tr": "Başka bir şeye odaklanmaya çalışıyorum."
+    },
+    {
+      "id": "KarstInterruptedOne",
+      "topic": "Karst Interrupted One",
+      "en": "Oi, watch the hands!",
+      "tr": "Hey, ellerine dikkat!"
+    },
+    {
+      "id": "KarstInterruptedTwo",
+      "topic": "Karst Interrupted Two",
+      "en": "Can't work while I'm gettin' hit.",
+      "tr": "Vurulurken çalışamam."
+    },
+    {
+      "id": "KarstInterruptedThree",
+      "topic": "Karst Interrupted Three",
+      "en": "Any chance you could stop hitting me?",
+      "tr": "Bana vurmayı bırakma şansın var mı?"
+    },
+    {
+      "id": "KarstInterruptedFour",
+      "topic": "Karst Interrupted Four",
+      "en": "Piss off, ya shite.",
+      "tr": "Siktir git, pislik."
+    },
+    {
+      "id": "KarstCombatStartOne",
+      "topic": "Karst Combat Start One",
+      "en": "Let you get this one, yeah?",
+      "tr": "Bunu sana bırakayım, olur mu?"
+    },
+    {
+      "id": "KarstCombatStartTwo",
+      "topic": "Karst Combat Start Two",
+      "en": "Who put you in a bad mood?",
+      "tr": "Kim seni böyle kötü modda bıraktı?"
+    },
+    {
+      "id": "KarstCombatStartThree",
+      "topic": "Karst Combat Start Three",
+      "en": "Nah, go on, you got 'em.",
+      "tr": "Yok, devam et, sende."
+    },
+    {
+      "id": "KarstCombatStartFour",
+      "topic": "Karst Combat Start Four",
+      "en": "Quick, before they make too much noise.",
+      "tr": "Çabuk, fazla gürültü çıkarmadan önce."
+    },
+    {
+      "id": "KarstCombatStartFive",
+      "topic": "Karst Combat Start Five",
+      "en": "We got company.",
+      "tr": "Misafir geldi."
+    },
+    {
+      "id": "KarstCombatStartSix",
+      "topic": "Karst Combat Start Six",
+      "en": "Incoming.",
+      "tr": "Geliyorlar."
+    },
+    {
+      "id": "KarstCombatEndOne",
+      "topic": "Karst Combat End One",
+      "en": "Too easy.",
+      "tr": "Çok kolay."
+    },
+    {
+      "id": "KarstCombatEndTwo",
+      "topic": "Karst Combat End Two",
+      "en": "Yeah. Yeeaaaah!",
+      "tr": "Evet. Eveeeet!"
+    },
+    {
+      "id": "KarstCombatEndThree",
+      "topic": "Karst Combat End Three",
+      "en": "Wasn't worth it, was it?",
+      "tr": "Değmedi, değil mi?"
+    },
+    {
+      "id": "KarstCombatEndFour",
+      "topic": "Karst Combat End Four",
+      "en": "Should've stayed out of it.",
+      "tr": "Karışmasaydın."
+    },
+    {
+      "id": "KarstCombatEndFive",
+      "topic": "Karst Combat End Five",
+      "en": "I got the best of ya.",
+      "tr": "Seni alt ettim."
+    },
+    {
+      "id": "KarstLootOne",
+      "topic": "Karst Loot One",
+      "en": "If you don't want it, I'll take it.",
+      "tr": "İstemiyorsan ben alırım."
+    },
+    {
+      "id": "KarstLootTwo",
+      "topic": "Karst Loot Two",
+      "en": "You sure you want that?",
+      "tr": "Bunu istediğine emin misin?"
+    },
+    {
+      "id": "KarstLootThree",
+      "topic": "Karst Loot Three",
+      "en": "Ehh, reckon I'll find something better.",
+      "tr": "Ehh, daha iyisini bulurum herhalde."
+    },
+    {
+      "id": "KarstLootFour",
+      "topic": "Karst Loot Four",
+      "en": "Good. You take that.",
+      "tr": "Güzel. Sen al onu."
+    },
+    {
+      "id": "KarstLootFive",
+      "topic": "Karst Loot Five",
+      "en": "Plenty more where that came from, I reckon.",
+      "tr": "Bundan bir sürü daha vardır, bence."
+    },
+    {
+      "id": "KarstAlertLevelOne",
+      "topic": "Karst Alert Level One",
+      "en": "Shh! Shut it.",
+      "tr": "Şş! Kapa çeneni."
+    },
+    {
+      "id": "KarstAlertLevelTwo",
+      "topic": "Karst Alert Level Two",
+      "en": "Keep it down, or else.",
+      "tr": "Sessiz ol, yoksa fena olur."
+    },
+    {
+      "id": "KarstAlertLevelThree",
+      "topic": "Karst Alert Level Three",
+      "en": "You trying to get us caught?",
+      "tr": "Yakalanmamızı mı istiyorsun?"
+    },
+    {
+      "id": "KarstAlertLevelFour",
+      "topic": "Karst Alert Level Four",
+      "en": "Might need to bail soon.",
+      "tr": "Yakında kaçmamız gerekebilir."
+    },
+    {
+      "id": "KarstAlarmOne",
+      "topic": "Karst Alarm One",
+      "en": "Oh boy, this is gonna get messy.",
+      "tr": "Vay canına, bu karışacak."
+    },
+    {
+      "id": "KarstAlarmTwo",
+      "topic": "Karst Alarm Two",
+      "en": "Don't fail me now, rookie.",
+      "tr": "Şimdi beni yarı yolda bırakma, çaylak."
+    },
+    {
+      "id": "KarstAlarmThree",
+      "topic": "Karst Alarm Three",
+      "en": "Let's make our escape.",
+      "tr": "Kaçalım."
+    },
+    {
+      "id": "KarstSurpriseAlarmOne",
+      "topic": "Karst Surprise Alarm One",
+      "en": "Eh?! We gotta move! Now!",
+      "tr": "Ha?! Hareket etmemiz lazım! Hemen!"
+    },
+    {
+      "id": "KarstSurpriseAlarmTwo",
+      "topic": "Karst Surprise Alarm Two",
+      "en": "You hear that? That's your fault.",
+      "tr": "Duydun mu? Senin suçun."
+    },
+    {
+      "id": "KarstSurpriseAlarmThree",
+      "topic": "Karst Surprise Alarm Three",
+      "en": "Great, now the whole bloody world's coming after us.",
+      "tr": "Harika, şimdi bütün lanet dünya peşimizde."
+    },
+    {
+      "id": "KarstFinalRoomOne",
+      "topic": "Karst Final Room One",
+      "en": "Got us here safe 'n' sound, didn't I?",
+      "tr": "Bizi buraya sağ salim getirdim, değil mi?"
+    },
+    {
+      "id": "KarstFinalRoomTwo",
+      "topic": "Karst Final Room Two",
+      "en": "Got eyes on the prize.",
+      "tr": "Ödül gözümün önünde."
+    },
+    {
+      "id": "KarstFinalRoomThree",
+      "topic": "Karst Final Room Three",
+      "en": "Real close now. Real close.",
+      "tr": "Çok yakın artık. Çok yakın."
+    },
+    {
+      "id": "KarstFinalRoomFour",
+      "topic": "Karst Final Room Four",
+      "en": "Almost there. Don't screw it up.",
+      "tr": "Neredeyse geldik. Berbat etme."
+    },
+    {
+      "id": "KarstFinalRoomFive",
+      "topic": "Karst Final Room Five",
+      "en": "I think this is what we're here for.",
+      "tr": "Sanırım buraya bunun için geldik."
+    },
+    {
+      "id": "KarstObjectiveOne",
+      "topic": "Karst Objective One",
+      "en": "Tuck it away somewhere safe. We gotta move quick.",
+      "tr": "Güvenli bir yere sakla. Hızlı hareket etmeliyiz."
+    },
+    {
+      "id": "KarstObjectiveTwo",
+      "topic": "Karst Objective Two",
+      "en": "Aw, I wanted to hold it. Fine. Whatever. Let's just go.",
+      "tr": "Ah, ben tutmak istemiştim. Tamam. Her neyse. Hadi gidelim."
+    },
+    {
+      "id": "KarstObjectiveThree",
+      "topic": "Karst Objective Three",
+      "en": "Is it just me or is this as good as it gets?",
+      "tr": "Sadece bana mı öyle geliyor, yoksa bundan iyisi yok mu?"
+    },
+    {
+      "id": "KarstObjectiveFour",
+      "topic": "Karst Objective Four",
+      "en": "Job done, right? Out we go.",
+      "tr": "İş bitti, değil mi? Çıkıyoruz."
+    },
+    {
+      "id": "KarstLockPickLoudOne",
+      "topic": "Karst Lock Pick Loud One",
+      "en": "On it!",
+      "tr": "Üzerindeyim!"
+    },
+    {
+      "id": "KarstLockPickLoudTwo",
+      "topic": "Karst Lock Pick Loud Two",
+      "en": "Yeah, I know!",
+      "tr": "Evet, biliyorum!"
+    },
+    {
+      "id": "KarstLockPickLoudThree",
+      "topic": "Karst Lock Pick Loud Three",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "KarstLockPickLoudFour",
+      "topic": "Karst Lock Pick Loud Four",
+      "en": "Just keep 'em off me!",
+      "tr": "Sadece onları benden uzak tut!"
+    },
+    {
+      "id": "KarstLockPickLoudFive",
+      "topic": "Karst Lock Pick Loud Five",
+      "en": "I'll try to make it quick!",
+      "tr": "Çabuk yapmaya çalışacağım!"
+    },
+    {
+      "id": "KarstLockPickLoudSix",
+      "topic": "Karst Lock Pick Loud Six",
+      "en": "You do your job, I'll do mine!",
+      "tr": "Sen işini yap, ben benimkini yapayım!"
+    },
+    {
+      "id": "KarstPerceptionLoudOne",
+      "topic": "Karst Perception Loud One",
+      "en": "Focus, Karst! Focus!",
+      "tr": "Odaklan, Karst! Odaklan!"
+    },
+    {
+      "id": "KarstPerceptionLoudTwo",
+      "topic": "Karst Perception Loud Two",
+      "en": "Nothing's--... There!",
+      "tr": "Hiçbir şey--... İşte!"
+    },
+    {
+      "id": "KarstPerceptionLoudThree",
+      "topic": "Karst Perception Loud Three",
+      "en": "Ehh... Errrr... Eh?!",
+      "tr": "Ehh... Errrr... Ha?!"
+    },
+    {
+      "id": "KarstPerceptionLoudFour",
+      "topic": "Karst Perception Loud Four",
+      "en": "I can't see--... wait, what's that!?",
+      "tr": "Göremiyorum--... dur, o ne!?"
+    },
+    {
+      "id": "KarstPerceptionLoudFive",
+      "topic": "Karst Perception Loud Five",
+      "en": "Horrible time to just be standing 'round!",
+      "tr": "Ortada dikilmek için berbat bir zaman!"
+    },
+    {
+      "id": "KarstPerceptionLoudSix",
+      "topic": "Karst Perception Loud Six",
+      "en": "Something... Something... Gotta be something.",
+      "tr": "Bir şey... Bir şey... Bir şey olmalı."
+    },
+    {
+      "id": "KarstVaultcrackingLoudOne",
+      "topic": "Karst Vaultcracking Loud One",
+      "en": "Easy does it!",
+      "tr": "Yavaş yavaş!"
+    },
+    {
+      "id": "KarstVaultcrackingLoudTwo",
+      "topic": "Karst Vaultcracking Loud Two",
+      "en": "Nothing motivates like a little pressure!",
+      "tr": "Biraz baskı gibisi yok!"
+    },
+    {
+      "id": "KarstVaultcrackingLoudThree",
+      "topic": "Karst Vaultcracking Loud Three",
+      "en": "Trying to get us killed!?",
+      "tr": "Bizi öldürtmeye mi çalışıyorsun!?"
+    },
+    {
+      "id": "KarstVaultcrackingLoudFour",
+      "topic": "Karst Vaultcracking Loud Four",
+      "en": "Better lead to an escape hatch!",
+      "tr": "Kaçış kapağına çıksa iyi olur!"
+    },
+    {
+      "id": "KarstVaultcrackingLoudFive",
+      "topic": "Karst Vaultcracking Loud Five",
+      "en": "Easier without guards after us!",
+      "tr": "Peşimizde muhafız olmayınca daha kolay!"
+    },
+    {
+      "id": "KarstVaultcrackingLoudSix",
+      "topic": "Karst Vaultcracking Loud Six",
+      "en": "Normally enjoy this process!",
+      "tr": "Normalde bu süreçten zevk alırım!"
+    },
+    {
+      "id": "KarstBusyLoudOne",
+      "topic": "Karst Busy Loud One",
+      "en": "Stop ordering me around!",
+      "tr": "Bana emir vermeyi bırak!"
+    },
+    {
+      "id": "KarstBusyLoudTwo",
+      "topic": "Karst Busy Loud Two",
+      "en": "One thing at a time!",
+      "tr": "Her seferinde tek şey!"
+    },
+    {
+      "id": "KarstBusyLoudThree",
+      "topic": "Karst Busy Loud Three",
+      "en": "Can't do it all at once!",
+      "tr": "Hepsini aynı anda yapamam!"
+    },
+    {
+      "id": "KarstBusyLoudFour",
+      "topic": "Karst Busy Loud Four",
+      "en": "Make up your mind!",
+      "tr": "Kararını ver!"
+    },
+    {
+      "id": "KarstBusyLoudFive",
+      "topic": "Karst Busy Loud Five",
+      "en": "You get hit in the head?! I'm busy!",
+      "tr": "Kafana mı vuruldun?! Meşgulüm!"
+    },
+    {
+      "id": "KarstInterruptedLoudOne",
+      "topic": "Karst Interrupted Loud One",
+      "en": "Lend a hand, rookie!",
+      "tr": "El ver, çaylak!"
+    },
+    {
+      "id": "KarstInterruptedLoudTwo",
+      "topic": "Karst Interrupted Loud Two",
+      "en": "Piss! Off!",
+      "tr": "Siktir! Git!"
+    },
+    {
+      "id": "KarstInterruptedLoudThree",
+      "topic": "Karst Interrupted Loud Three",
+      "en": "Oi! Get!",
+      "tr": "Hey! Defol!"
+    },
+    {
+      "id": "KarstInterruptedLoudFour",
+      "topic": "Karst Interrupted Loud Four",
+      "en": "What'd I do to you!?",
+      "tr": "Ben sana ne yaptım!?"
+    },
+    {
+      "id": "KarstCombatStartLoudOne",
+      "topic": "Karst Combat Start Loud One",
+      "en": "This lot don't look friendly!",
+      "tr": "Bunlar dost görünmüyor!"
+    },
+    {
+      "id": "KarstCombatStartLoudTwo",
+      "topic": "Karst Combat Start Loud Two",
+      "en": "Oh, no no no no!",
+      "tr": "Ah, hayır hayır hayır hayır!"
+    },
+    {
+      "id": "KarstCombatStartLoudThree",
+      "topic": "Karst Combat Start Loud Three",
+      "en": "Rookie!? ROOK!?",
+      "tr": "Çaylak!? ÇAYLAK!?"
+    },
+    {
+      "id": "KarstCombatStartLoudFour",
+      "topic": "Karst Combat Start Loud Four",
+      "en": "Don't make me hurt you!",
+      "tr": "Canını yaktırma bana!"
+    },
+    {
+      "id": "KarstCombatStartLoudFive",
+      "topic": "Karst Combat Start Loud Five",
+      "en": "I'll fight you! I'll bloody do it, mate!",
+      "tr": "Seninle dövüşürüm! Lanet olsun, yaparım ahbap!"
+    },
+    {
+      "id": "KarstCombatEndLoudOne",
+      "topic": "Karst Combat End Loud One",
+      "en": "Keep moving!",
+      "tr": "Hareket etmeye devam!"
+    },
+    {
+      "id": "KarstCombatEndLoudTwo",
+      "topic": "Karst Combat End Loud Two",
+      "en": "Yeah! Yeaaaaaah!",
+      "tr": "Evet! Eveeeeet!"
+    },
+    {
+      "id": "KarstCombatEndLoudThree",
+      "topic": "Karst Combat End Loud Three",
+      "en": "Good! Don't slow down!",
+      "tr": "Güzel! Yavaşlama!"
+    },
+    {
+      "id": "KarstCombatEndLoudFour",
+      "topic": "Karst Combat End Loud Four",
+      "en": "Dead now, ain't ya!",
+      "tr": "Öldün artık, değil mi!"
+    },
+    {
+      "id": "KarstCombatEndLoudFive",
+      "topic": "Karst Combat End Loud Five",
+      "en": "Not even close, mate!",
+      "tr": "Yaklaşamadın bile, ahbap!"
+    },
+    {
+      "id": "KarstLootLoudOne",
+      "topic": "Karst Loot Loud One",
+      "en": "Is lootin' still a priority!?",
+      "tr": "Yağma hâlâ öncelik mi!?"
+    },
+    {
+      "id": "KarstLootLoudTwo",
+      "topic": "Karst Loot Loud Two",
+      "en": "I get it, but is now the best time!?",
+      "tr": "Anlıyorum, ama şimdi tam zamanı mı!?"
+    },
+    {
+      "id": "KarstLootLoudThree",
+      "topic": "Karst Loot Loud Three",
+      "en": "Yeah, okay, I wouldn't have let that one go either!",
+      "tr": "Evet, tamam, ben de onu bırakmazdım!"
+    },
+    {
+      "id": "KarstLootLoudFour",
+      "topic": "Karst Loot Loud Four",
+      "en": "Good nab, but let's go!",
+      "tr": "Güzel kapma, ama gidelim!"
+    },
+    {
+      "id": "KarstLootLoudFive",
+      "topic": "Karst Loot Loud Five",
+      "en": "I better not die because you needed that!",
+      "tr": "Buna ihtiyacın olduğu için ölmesem iyi olur!"
+    },
+    {
+      "id": "KarstFinalRoomLoudOne",
+      "topic": "Karst Final Room Loud One",
+      "en": "Not done yet! Grab it!",
+      "tr": "Daha bitmedi! Kap onu!"
+    },
+    {
+      "id": "KarstFinalRoomLoudTwo",
+      "topic": "Karst Final Room Loud Two",
+      "en": "Get the bloody thing and let's move!",
+      "tr": "Şu lanet şeyi al da hareket edelim!"
+    },
+    {
+      "id": "KarstFinalRoomLoudThree",
+      "topic": "Karst Final Room Loud Three",
+      "en": "Go get it, Rookie!",
+      "tr": "Git al, Çaylak!"
+    },
+    {
+      "id": "KarstFinalRoomLoudFour",
+      "topic": "Karst Final Room Loud Four",
+      "en": "Pocket the goods! We gotta go!",
+      "tr": "Malları cebe at! Gitmemiz lazım!"
+    },
+    {
+      "id": "KarstFinalRoomLoudFive",
+      "topic": "Karst Final Room Loud Five",
+      "en": "Time's running out Rook!",
+      "tr": "Zaman daralıyor, Çaylak!"
+    },
+    {
+      "id": "KarstObjectiveLoudOne",
+      "topic": "Karst Objective Loud One",
+      "en": "Good! Go!",
+      "tr": "Güzel! Git!"
+    },
+    {
+      "id": "KarstObjectiveLoudTwo",
+      "topic": "Karst Objective Loud Two",
+      "en": "Mooooove!",
+      "tr": "Hareeeket!"
+    },
+    {
+      "id": "KarstObjectiveLoudThree",
+      "topic": "Karst Objective Loud Three",
+      "en": "Run, rook! Run!",
+      "tr": "Koş, çaylak! Koş!"
+    },
+    {
+      "id": "KarstObjectiveLoudFour",
+      "topic": "Karst Objective Loud Four",
+      "en": "Let's scarper!",
+      "tr": "Sıvışalım!"
+    }
+  ]
+}

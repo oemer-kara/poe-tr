@@ -1,0 +1,858 @@
+{
+  "npc": "Isla",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "EntryBanterTullinaIslaReply",
+      "topic": "Entry Banter Tullina Isla Reply",
+      "en": "Pfft. It was hardly unexpected. Just early!",
+      "tr": "Pfft. Hiç de beklenmedik değildi. Sadece erkendi!"
+    },
+    {
+      "id": "EntryBanterIslaToTullina",
+      "topic": "Entry Banter Isla To Tullina",
+      "en": "Tullina, how do you feel about having large, electrified metal rods jutting from your spine?",
+      "tr": "Tullina, omurgandan dışarı çıkan büyük, elektrikli metal çubuklar fikrine ne dersin?"
+    },
+    {
+      "id": "EntryBanterIslaToTullinaTwo",
+      "topic": "Entry Banter Isla To Tullina Two",
+      "en": "What about your skull?",
+      "tr": "Peki ya kafatasından?"
+    },
+    {
+      "id": "EntryBanterIslaToTullinaThree",
+      "topic": "Entry Banter Isla To Tullina Three",
+      "en": "Got it. Legs it is.",
+      "tr": "Anlaşıldı. Bacaklar olsun."
+    },
+    {
+      "id": "ExitBanterTullinaIslaReply",
+      "topic": "Exit Banter Tullina Isla Reply",
+      "en": "Smooth... Smooth... Hey, Tullina, what about a helmet that dissolves your hair while you wear it?",
+      "tr": "Pürüzsüz... Pürüzsüz... Hey Tullina, takarken saçını eriten bir kask nasıl olur?"
+    },
+    {
+      "id": "ExitBanterIslaToTullina",
+      "topic": "Exit Banter Isla To Tullina",
+      "en": "We probably shouldn't dilly-dally.",
+      "tr": "Muhtemelen oyalanmamalıyız."
+    },
+    {
+      "id": "ExitBanterIslaToTullinaTwo",
+      "topic": "Exit Banter Isla To Tullina Two",
+      "en": "No reason. Totally unrelated, how upset would you be if everything you owned was shredded by a rogue mechanical spider?",
+      "tr": "Sebebi yok. Tamamen alakasız, sahip olduğun her şey başıboş bir mekanik örümcek tarafından parçalansa ne kadar üzülürdün?"
+    },
+    {
+      "id": "SelectionBanterTullinaIslaReply",
+      "topic": "Selection Banter Tullina Isla Reply",
+      "en": "Only if I can't get my wall-crawler up and running in time.",
+      "tr": "Duvar tırmanıcımı zamanında çalıştıramazsam ancak."
+    },
+    {
+      "id": "SelectionBanterTullinaIslaReplyTwo",
+      "topic": "Selection Banter Tullina Isla Reply Two",
+      "en": "Couldn't be more wrong. It's a brilliant, beautiful mechanical spider.",
+      "tr": "Bundan daha yanlış olamaz. Parlak, güzel bir mekanik örümcek."
+    },
+    {
+      "id": "SelectionBanterTullinaIslaReplyThree",
+      "topic": "Selection Banter Tullina Isla Reply Three",
+      "en": "No, but that's what this is for, right lady Kurai?",
+      "tr": "Hayır, ama bunun için var, değil mi leydi Kurai?"
+    },
+    {
+      "id": "SelectionBanterTullinaIslaReplyKurai",
+      "topic": "Selection Banter Tullina Isla Reply Kurai",
+      "en": "Oh... Fine.",
+      "tr": "Ah... Peki."
+    },
+    {
+      "id": "SelectionBanterIslaToTullina",
+      "topic": "Selection Banter Isla To Tullina",
+      "en": "I've just had the best idea.",
+      "tr": "Az önce en iyi fikri buldum."
+    },
+    {
+      "id": "SelectionBanterIslaToTullinaTwo",
+      "topic": "Selection Banter Isla To Tullina Two",
+      "en": "Picture a wall, but completely transparent. You can stand on one side and see everything on the other side, but you can't touch it.",
+      "tr": "Bir duvar düşün, ama tamamen şeffaf. Bir tarafında durup öbür taraftaki her şeyi görebilirsin ama dokunamazsın."
+    },
+    {
+      "id": "SelectionBanterIslaToTullinaThree",
+      "topic": "Selection Banter Isla To Tullina Three",
+      "en": "That's--, no, that's different. Windows are different. This is larger and more transparent. You're just not getting it. Just forget about it. What's your thing?",
+      "tr": "Bu--, hayır, bu farklı. Pencereler farklı. Bu daha büyük ve daha şeffaf. Anlamıyorsun işte. Boş ver. Senin işin ne?"
+    },
+    {
+      "id": "SelectionBanterIslaToTullinaFour",
+      "topic": "Selection Banter Isla To Tullina Four",
+      "en": "Yeah, let's do your thing.",
+      "tr": "Evet, senin işine bakalım."
+    },
+    {
+      "id": "ExitBanterIslaToAdiyah",
+      "topic": "Exit Banter Isla To Adiyah",
+      "en": "My contraptions worked perfectly!",
+      "tr": "Düzeneklerim kusursuz çalıştı!"
+    },
+    {
+      "id": "ExitBanterIslaToAdiyahTwo",
+      "topic": "Exit Banter Isla To Adiyah Two",
+      "en": "Decently.",
+      "tr": "Fena değil."
+    },
+    {
+      "id": "ExitBanterAdiyahIslaReply",
+      "topic": "Exit Banter Adiyah Isla Reply",
+      "en": "Parameters fell within the plan.",
+      "tr": "Parametreler planın içinde kaldı."
+    },
+    {
+      "id": "EntryBanterTibbsIslaReply",
+      "topic": "Entry Banter Tibbs Isla Reply",
+      "en": "That's genius! If we make the plan sticky, we're less likely to drop it. I'll jot that down!",
+      "tr": "Dâhice! Planı yapışkan yaparsak bırakma ihtimalimiz azalır. Not edeyim!"
+    },
+    {
+      "id": "EntryBanterIslaToTibbs",
+      "topic": "Entry Banter Isla To Tibbs",
+      "en": "Tibbs, can you see me?",
+      "tr": "Tibbs, beni görüyor musun?"
+    },
+    {
+      "id": "EntryBanterIslaToTibbsTwo",
+      "topic": "Entry Banter Isla To Tibbs Two",
+      "en": "Fantastic. My visibility oil works!",
+      "tr": "Harika. Görünürlük yağım işe yarıyor!"
+    },
+    {
+      "id": "ExitBanterTibbsIslaReply",
+      "topic": "Exit Banter Tibbs Isla Reply",
+      "en": "Tibbs, are you left or right handed?",
+      "tr": "Tibbs, solak mısın sağlak mı?"
+    },
+    {
+      "id": "ExitBanterTibbsIslaReplyTwo",
+      "topic": "Exit Banter Tibbs Isla Reply Two",
+      "en": "So the evil reflection is still at large...",
+      "tr": "Demek kötü yansıma hâlâ ortalarda..."
+    },
+    {
+      "id": "ExitBanterIslaToTibbs",
+      "topic": "Exit Banter Isla To Tibbs",
+      "en": "Barely any malfunctions and plenty of data.",
+      "tr": "Neredeyse hiç arıza yok ve bol veri."
+    },
+    {
+      "id": "ExitBanterIslaToTibbsTwo",
+      "topic": "Exit Banter Isla To Tibbs Two",
+      "en": "That's a funny word! <italic>{Loot}.",
+      "tr": "Ne komik bir kelime! <italic>{Ganimet}."
+    },
+    {
+      "id": "SelectionBanterTibbsIslaReply",
+      "topic": "Selection Banter Tibbs Isla Reply",
+      "en": "The usual. Steal ALL of the THINGS!",
+      "tr": "Her zamanki. HER ŞEYİ çal!"
+    },
+    {
+      "id": "SelectionBanterTibbsReplyTwo",
+      "topic": "Selection Banter Tibbs Reply Two",
+      "en": "Afraid not. The bone decoupler decoupled itself. The test bone is fine, though there are now several thin metal strips deeply embedded in it.",
+      "tr": "Korkarım hayır. Kemik ayırıcı kendi kendini ayırdı. Deneme kemiği iyi, ama içine saplanmış birkaç ince metal şerit var şimdi."
+    },
+    {
+      "id": "SelectionBanterTibbsIslaReplyThree",
+      "topic": "Selection Banter Tibbs Isla Reply Three",
+      "en": "Gave me an idea for intra-muscular springs. Tibbs, would you like to test something with me after this job?",
+      "tr": "Kas içi yaylar için bir fikir verdi. Tibbs, bu işten sonra benimle bir şey denemek ister misin?"
+    },
+    {
+      "id": "SelectionBanterIslaToTibbs",
+      "topic": "Selection Banter Isla To Tibbs",
+      "en": "Made it! Had to put out a small fire, but I made it.",
+      "tr": "Yetiştim! Küçük bir yangın söndürmem gerekti, ama yetiştim."
+    },
+    {
+      "id": "SelectionBanterIslaToTibbsTwo",
+      "topic": "Selection Banter Isla To Tibbs Two",
+      "en": "No, sadly someone beat me to that invention a long while ago. And this particular fire completely engulfed my heat-powered-exo-strider.",
+      "tr": "Hayır, ne yazık ki bu icadı biri çok önce bulmuş. Bu özel yangın da ısıyla çalışan ekzo-yürüyücümü tamamen sardı."
+    },
+    {
+      "id": "SelectionBanterIslaToTibbsThree",
+      "topic": "Selection Banter Isla To Tibbs Three",
+      "en": "Exo-strider. Yes. Put a few burning embers in the converter and off you stride! Just a prototype made of cheap materials, scrap metal, wood, oil-soaked rags--oh, dammit, Isla! You're better than this.",
+      "tr": "Ekzo-yürüyücü. Evet. Dönüştürücüye birkaç kor at, yürüyüp git! Sadece ucuz malzemelerden, hurda metalden, tahtadan, yağa batırılmış bezlerden yapılmış bir prototip--ah, kahretsin, Isla! Bundan daha iyisisin."
+    },
+    {
+      "id": "EntryBanterKarstIslaReply",
+      "topic": "Entry Banter Karst Isla Reply",
+      "en": "Clandestine.",
+      "tr": "Gizli saklı."
+    },
+    {
+      "id": "EntryBanterKarstIslaReplyTwo",
+      "topic": "Entry Banter Karst Isla Reply Two",
+      "en": "Even better!",
+      "tr": "Daha da iyi!"
+    },
+    {
+      "id": "EntryBanterIslaToKarst",
+      "topic": "Entry Banter Isla To Karst",
+      "en": "Got a new word for you, Karst. Taciturn. It means silent.",
+      "tr": "Sana yeni bir kelime, Karst. Suskun. Sessiz demek."
+    },
+    {
+      "id": "ExitBanterKarstIslaReply",
+      "topic": "Exit Banter Karst Isla Reply",
+      "en": "New materials to experiment with! I'll turn gold into lead!",
+      "tr": "Deney yapacak yeni malzemeler! Altını kurşuna çevireceğim!"
+    },
+    {
+      "id": "ExitBanterIslaToKarst",
+      "topic": "Exit Banter Isla To Karst",
+      "en": "Anyone got a quill? Had an idea on the run out of here.",
+      "tr": "Kimsede tüy kalem var mı? Buradan çıkarken bir fikir geldi."
+    },
+    {
+      "id": "SelectionBanterKarstIslaReply",
+      "topic": "Selection Banter Karst Isla Reply",
+      "en": "Karst! Did you finish it?",
+      "tr": "Karst! Bitirdin mi?"
+    },
+    {
+      "id": "SelectionBanterKarstIslaReplyTwo",
+      "topic": "Selection Banter Karst Isla Reply Two",
+      "en": "The book! Did you get to the end?",
+      "tr": "Kitap! Sonuna geldin mi?"
+    },
+    {
+      "id": "SelectionBanterKarstIslaReplyThree",
+      "topic": "Selection Banter Karst Isla Reply Three",
+      "en": "Yeah, but it's a great start!",
+      "tr": "Evet, ama harika bir başlangıç!"
+    },
+    {
+      "id": "SelectionBanterIslaToKarst",
+      "topic": "Selection Banter Isla To Karst",
+      "en": "Here I am!",
+      "tr": "İşte buradayım!"
+    },
+    {
+      "id": "SelectionBanterIslaToKarstTwo",
+      "topic": "Selection Banter Isla To Karst Two",
+      "en": "No, the brain-bore still requires a few small optimisations.",
+      "tr": "Hayır, beyin matkabının hâlâ birkaç küçük iyileştirmeye ihtiyacı var."
+    },
+    {
+      "id": "SelectionBanterIslaToKarstThree",
+      "topic": "Selection Banter Isla To Karst Three",
+      "en": "Oh! Sorry! You were making a joke! Ha-ha-ha-ha-ha-ha-ha!",
+      "tr": "Ah! Pardon! Şaka yapıyordun! Ha-ha-ha-ha-ha-ha-ha!"
+    },
+    {
+      "id": "SelectionBanterIslaToKarstFour",
+      "topic": "Selection Banter Isla To Karst Four",
+      "en": "What? No! It's already made. I'm just tweaking it a little.",
+      "tr": "Ne? Hayır! Zaten yapıldı. Sadece biraz ayar yapıyorum."
+    },
+    {
+      "id": "IslaIntro",
+      "topic": "Isla Intro",
+      "en": "Got somethin' needs made? Or unmade? I can take 'em apart as fast as I put them together, sometimes faster. Or is it the other way 'round? I've had an idea just now for a spinning device that - oh, yes, my name is Isla. I'm an engineer. Welcome.\r\n",
+      "tr": "Yapılacak ya da bozulacak bir şeyin mi var? Parçalarını birleştirdiğim kadar hızlı sökebilirim, bazen daha hızlı. Ya da tersi miydi? Az önce dönen bir alet için bir fikir geldi aklıma, şöyle ki - ah, evet, adım Isla. Mühendisim. Hoş geldin.\r\n"
+    },
+    {
+      "id": "IslaAboutBoss",
+      "topic": "Isla About Boss",
+      "en": "The Boss? Oof, it's inefficient to ask about the Boss. Believe me. You'll go round and round, a spinning gear 'na machine made of secret parts. The one thing you should never rely on is a mechanism you don't understand. It's liable to implode, or <i>{ex}plode. Neither is pretty when your arse is sittin' upon it hopin' to fly somewhere. The Boss put in an order for an air-sail once, for a job. Impossible, I told Kurai. Turned out it worked! It just didn't go with the poor sod we hired. It stayed with us in flames while he took to the skies. He achieved a perfect parabolic arc right onto the tower we were aiming for. Survived the trip, too, judgin' by the screaming. But getting back down? Oof, the Boss never ordered a falling machine. That's on him. Gotta think things through, mind you!",
+      "tr": "Patron mu? Oof, Patron'u sormak verimsiz. İnan bana. Dönüp dolaşırsın, gizli parçalardan yapılmış bir makinede dönen bir dişli gibi. Anlamadığın bir mekanizmaya asla güvenmemelisin. İçine çökebilir ya da <i>{pat}layabilir. İkisi de, bir yere uçacağını umarak üstüne oturduğunda hiç hoş değil. Patron bir iş için bir keresinde hava yelkeni siparişi verdi. İmkânsız, dedim Kurai'ye. Meğer çalışıyormuş! Sadece tuttuğumuz zavallıyla uyuşmadı. Biz alevler içinde kaldık, o göğe yükseldi. Hedeflediğimiz kuleye tam bir parabolik yay çizdi. Yolculuğu atlattı da, çığlıklarına bakılırsa. Ama yere inmek? Oof, Patron hiç düşme makinesi sipariş etmedi. Bu da onun suçu. İşi baştan sona düşünmek lazım!"
+    },
+    {
+      "id": "IslaContractOne",
+      "topic": "Isla Contract One",
+      "en": "<i>{You} want to work with <i>{me}? I didn't realise we were that close. This is fantastic! I'll need a partner to retrieve my early prototypes from the hands of the Templars. I made a series of precursor contraptions before I was exiled that would have led to some of my greatest achievements. If you can imagine it, my inventions could have done it... eventually.\r\n\r\nI didn't realise who I was working for until it was too late. They seized my prototypes and exiled me for the damage I caused in the process of building them. What's a few implosions in the pursuit of progress? Or maybe it was the sea tide of acid... or the glowing rock that made people sick... oh, yes.\r\n\r\nCare to help me steal those prototypes back?",
+      "tr": "<i>{Sen} benimle <i>{çalışmak} mı istiyorsun? Bu kadar yakın olduğumuzu bilmiyordum. Bu harika! İlk prototiplerimi Tapınakçıların elinden geri almak için bir ortağa ihtiyacım var. Sürgüne gönderilmeden önce bir dizi öncül düzenek yapmıştım, en büyük başarılarımdan bazılarına yol açacaklardı. Hayal edebildiğin her şeyi, icatlarım yapabilirdi... eninde sonunda.\r\n\r\nKimin için çalıştığımı çok geç fark ettim. Prototiplerime el koydular ve onları yaparken verdiğim zarar yüzünden beni sürgüne gönderdiler. İlerleme uğruna birkaç çökme ne ki? Ya da belki asit gelgitiydi... ya da insanları hasta eden parlayan taş... ah, evet.\r\n\r\nO prototipleri geri çalmama yardım eder misin?"
+    },
+    {
+      "id": "IslaContractOneEnd",
+      "topic": "Isla Contract One End",
+      "en": "My inventions! My babies! I missed them so much. I would never have found the proper materials to recreate them here on Wraeclast, not with all the horrific creatures roaming about. Thank you, exile!",
+      "tr": "İcatlarım! Bebeklerim! Onları çok özlemiştim. Wraeclast'ta dolaşan bunca korkunç yaratıkla, onları yeniden yapmak için doğru malzemeleri asla bulamazdım. Teşekkürler, sürgün!"
+    },
+    {
+      "id": "IslaContractTwo",
+      "topic": "Isla Contract Two",
+      "en": "As I studied the prototypes you helped me retrieve, I realised that they'd already been examined... by someone else. The Templars must have lied about declaring my work heretical. They're trying to build them for their own gain! I cannot imagine what disaster they'll bring upon us if they manage to do so.\r\n\r\nWe already have the prototypes, so now we must steal the designs they created based on them. We'll need to steal the blueprints for my Extreme Warmth Beam, my Storm Wooing Rod... hmm, the Mind Sublimator... and the Unbreakable, of course! I don't claim to be the most imaginative namer, but it is what it is. They're all related, eventually intended to be part of one single superweapon, so the designs should all be in one place.\r\n\r\nLet's go retrieve those blueprints!\r\n",
+      "tr": "Geri almama yardım ettiğin prototipleri incelerken, onların zaten başkası tarafından incelenmiş olduğunu fark ettim. Tapınakçılar çalışmamı sapkın ilan etmekle yalan söylemiş olmalı. Kendi çıkarları için yapmaya çalışıyorlar! Başarırlarsa başımıza ne felaket getirirler, hayal bile edemiyorum.\r\n\r\nPrototipler zaten elimizde, şimdi de onlara dayanarak hazırladıkları tasarımları çalmalıyız. Aşırı Isı Işınım, Fırtına Baştan Çıkarıcı Çubuğum... hmm, Zihin Süblimatörü... ve tabii Kırılmaz'ın planlarını çalmamız gerek! En yaratıcı isim veren olduğumu iddia etmiyorum, ama öyle işte. Hepsi birbiriyle bağlantılı, eninde sonunda tek bir süper silahın parçası olacaklar, yani tasarımların hepsi tek bir yerde olmalı.\r\n\r\nHadi o planları alalım!\r\n"
+    },
+    {
+      "id": "IslaContractTwoEnd",
+      "topic": "Isla Contract Two End",
+      "en": "We did it, exile, at least in part. The designs for the Unbreakable were missing... I fear that they may have begun construction on it. If they complete the Unbreakable, we'll never be able to... break it. Science deserves better masters than the Templars!",
+      "tr": "Başardık, sürgün, en azından kısmen. Kırılmaz'ın tasarımları eksikti... İnşasına başlamış olabilirler diye korkuyorum. Kırılmaz'ı tamamlarlarsa onu asla... kıramayız. Bilim, Tapınakçılardan daha iyi efendileri hak ediyor!"
+    },
+    {
+      "id": "IslaContractThree",
+      "topic": "Isla Contract Three",
+      "en": "My instruments have started going haywire. I believe the Templar have managed to build the Unbreakable, <i>{my} greatest achievement. Normally, I would be thrilled at seeing my work given life, but I have a feeling the Unbreakable will be used against us, not for us.\r\n\r\nIt's time to do some deconstruction. You're good at smashing things, yes? Then perhaps you can break the Unbreakable.",
+      "tr": "Aletlerim çıldırmaya başladı. Sanırım Tapınakçılar Kırılmaz'ı inşa etmeyi başarmış, <i>{benim} en büyük başarımı. Normalde eserimin hayata geçtiğini görünce çok heyecanlanırdım, ama Kırılmaz'ın bizim için değil, bize karşı kullanılacağını hissediyorum.\r\n\r\nYıkım zamanı. Bir şeyleri paramparça etmekte iyisin, değil mi? O zaman belki Kırılmaz'ı kırabilirsin."
+    },
+    {
+      "id": "IslaContractThreeEncounterStart",
+      "topic": "Isla Contract Three Encounter Start",
+      "en": "Stop, in the name of science!",
+      "tr": "Dur, bilim adına!"
+    },
+    {
+      "id": "IslaContractThreeEncounterEnd",
+      "topic": "Isla Contract Three Encounter End",
+      "en": "My baby... my proudest work... Wait! I still have the blueprints! Let's go, exile!",
+      "tr": "Bebeğim... en gurur duyduğum eserim... Dur! Planlar hâlâ bende! Gidelim, sürgün!"
+    },
+    {
+      "id": "IslaContractThreeEnd",
+      "topic": "Isla Contract Three End",
+      "en": "The Unbreakable has been broken. You know what that means, don't you?\r\n\r\nThe Templar didn't build it right. I'll have to continue my work to prove it can be done!",
+      "tr": "Kırılmaz kırıldı. Bunun ne demek olduğunu biliyorsun, değil mi?\r\n\r\nTapınakçılar doğru yapmamış. Yapılabileceğini kanıtlamak için çalışmama devam etmem gerek!"
+    },
+    {
+      "id": "IslaSelectedContractOne",
+      "topic": "Isla Selected Contract One",
+      "en": "My mental gears are already turning!",
+      "tr": "Zihnimdeki dişliler zaten dönüyor!"
+    },
+    {
+      "id": "IslaSelectedContractTwo",
+      "topic": "Isla Selected Contract Two",
+      "en": "Creative solutions on the fly!",
+      "tr": "Anında yaratıcı çözümler!"
+    },
+    {
+      "id": "IslaSelectedContractThree",
+      "topic": "Isla Selected Contract Three",
+      "en": "Long as I can bring my gadgets.",
+      "tr": "Aletlerimi getirebildiğim sürece."
+    },
+    {
+      "id": "IslaSelectedBlueprintOne",
+      "topic": "Isla Selected Blueprint One",
+      "en": "Did someone say my name?",
+      "tr": "Biri adımı mı andı?"
+    },
+    {
+      "id": "IslaSelectedBlueprintTwo",
+      "topic": "Isla Selected Blueprint Two",
+      "en": "Engineer, reporting!",
+      "tr": "Mühendis, emrinize hazır!"
+    },
+    {
+      "id": "IslaSelectedBlueprintThree",
+      "topic": "Isla Selected Blueprint Three",
+      "en": "Just tell me where to build!",
+      "tr": "Nerede inşa edeceğimi söylemen yeter!"
+    },
+    {
+      "id": "IslaEngineeringEight",
+      "topic": "Isla Engineering Eight",
+      "en": "Leave it to your engineer.",
+      "tr": "Mühendisine bırak."
+    },
+    {
+      "id": "IslaEngineeringLoudSeven",
+      "topic": "Isla Engineering Loud Seven",
+      "en": "I'll do what I can!",
+      "tr": "Elimden geleni yapacağım!"
+    },
+    {
+      "id": "IslaCombatEndOne",
+      "topic": "Isla Combat End One",
+      "en": "We... survived?",
+      "tr": "Biz... hayatta mıyız?"
+    },
+    {
+      "id": "IslaCombatEndTwo",
+      "topic": "Isla Combat End Two",
+      "en": "Interesting tactics.",
+      "tr": "İlginç taktikler."
+    },
+    {
+      "id": "IslaCombatEndThree",
+      "topic": "Isla Combat End Three",
+      "en": "Their strategy was incorrect.",
+      "tr": "Stratejileri yanlıştı."
+    },
+    {
+      "id": "IslaCombatEndFour",
+      "topic": "Isla Combat End Four",
+      "en": "They made a tactical error.",
+      "tr": "Taktik bir hata yaptılar."
+    },
+    {
+      "id": "IslaCombatEndFive",
+      "topic": "Isla Combat End Five",
+      "en": "They should have thought this through.",
+      "tr": "Bunu iyi düşünmeleri gerekirdi."
+    },
+    {
+      "id": "IslaCombatEndLoudOne",
+      "topic": "Isla Combat End Loud One",
+      "en": "Violence complete!",
+      "tr": "Şiddet tamamlandı!"
+    },
+    {
+      "id": "IslaCombatEndLoudTwo",
+      "topic": "Isla Combat End Loud Two",
+      "en": "Continue with the plan!",
+      "tr": "Plana devam!"
+    },
+    {
+      "id": "IslaCombatEndLoudThree",
+      "topic": "Isla Combat End Loud Three",
+      "en": "No time to waste!",
+      "tr": "Kaybedecek vakit yok!"
+    },
+    {
+      "id": "IslaCombatEndLoudFour",
+      "topic": "Isla Combat End Loud Four",
+      "en": "Like clockwork!",
+      "tr": "Saat gibi!"
+    },
+    {
+      "id": "IslaCombatEndLoudFive",
+      "topic": "Isla Combat End Loud Five",
+      "en": "Must get back on schedule!",
+      "tr": "Programa dönmeliyiz!"
+    },
+    {
+      "id": "IslaEntryBanterOne",
+      "topic": "Isla Entry Banter One",
+      "en": "A strong plan is the best path to success.",
+      "tr": "Sağlam bir plan, başarıya giden en iyi yoldur."
+    },
+    {
+      "id": "IslaEntryBanterTwo",
+      "topic": "Isla Entry Banter Two",
+      "en": "We can account for all the variables. No deviating!",
+      "tr": "Tüm değişkenleri hesaba katabiliriz. Sapma yok!"
+    },
+    {
+      "id": "IslaEntryBanterThree",
+      "topic": "Isla Entry Banter Three",
+      "en": "I hope I get to use my contraptions.",
+      "tr": "Umarım düzeneklerimi kullanma fırsatım olur."
+    },
+    {
+      "id": "IslaEntryBanterFour",
+      "topic": "Isla Entry Banter Four",
+      "en": "Is this the part where we make nervous small talk?",
+      "tr": "Burası gergin bir sohbet etme kısmı mı?"
+    },
+    {
+      "id": "IslaEntryBanterFive",
+      "topic": "Isla Entry Banter Five",
+      "en": "You do know what you're doing, yes?",
+      "tr": "Ne yaptığını biliyorsun, değil mi?"
+    },
+    {
+      "id": "IslaExitBanterOne",
+      "topic": "Isla Exit Banter One",
+      "en": "The real treasure is the knowledge we gleaned along the way!",
+      "tr": "Asıl hazine yol boyunca edindiğimiz bilgi!"
+    },
+    {
+      "id": "IslaExitBanterTwo",
+      "topic": "Isla Exit Banter Two",
+      "en": "Does this mean we're friends now?",
+      "tr": "Bu artık arkadaş olduğumuz anlamına mı geliyor?"
+    },
+    {
+      "id": "IslaExitBanterThree",
+      "topic": "Isla Exit Banter Three",
+      "en": "Is this the part where we make relieved small talk?",
+      "tr": "Burası rahatlamış bir sohbet etme kısmı mı?"
+    },
+    {
+      "id": "IslaExitBanterFour",
+      "topic": "Isla Exit Banter Four",
+      "en": "Plan, execute, success! I love logic!",
+      "tr": "Planla, uygula, başar! Mantığa bayılıyorum!"
+    },
+    {
+      "id": "IslaExitBanterFive",
+      "topic": "Isla Exit Banter Five",
+      "en": "This has inspired an idea for a new invention!",
+      "tr": "Bu bana yeni bir icat fikri verdi!"
+    },
+    {
+      "id": "SelectionBanterKuraiIslaReply",
+      "topic": "Selection Banter Kurai Isla Reply",
+      "en": "...Of course.",
+      "tr": "...Tabii ki."
+    },
+    {
+      "id": "SelectionBanterKuraiIslaReplyTwo",
+      "topic": "Selection Banter Kurai Isla Reply Two",
+      "en": "I'm always thinking about my inventions.",
+      "tr": "Hep icatlarımı düşünüyorum."
+    },
+    {
+      "id": "SelectionBanterIslaToKurai",
+      "topic": "Selection Banter Isla To Kurai",
+      "en": "Let's get to it!",
+      "tr": "Hadi başlayalım!"
+    },
+    {
+      "id": "SelectionBanterIslaToKuraiTwo",
+      "topic": "Selection Banter Isla To Kurai Two",
+      "en": "I better be! We've only got a few hours!",
+      "tr": "Olsam iyi olur! Sadece birkaç saatimiz var!"
+    },
+    {
+      "id": "SelectionBanterIslaToKuraiThree",
+      "topic": "Selection Banter Isla To Kurai Three",
+      "en": "It's not a major concern. The spores are currently harmless. Just have to be back to my devices before my vivarium germinates.",
+      "tr": "Büyük bir sorun değil. Sporlar şu an zararsız. Sadece vivaryumum filizlenmeden cihazlarımın başına dönmem gerek."
+    },
+    {
+      "id": "SelectionBanterIslaToKuraiFour",
+      "topic": "Selection Banter Isla To Kurai Four",
+      "en": "Hurry now, let's get the job done!",
+      "tr": "Acele edin, işi bitirelim!"
+    },
+    {
+      "id": "SelectionBanterNenetIslaReply",
+      "topic": "Selection Banter Nenet Isla Reply",
+      "en": "Is it a tunk... tunk... tunk, or more of a tick, tick, tick?",
+      "tr": "Tonk... tonk... tonk mu, yoksa tik, tik, tik gibi mi?"
+    },
+    {
+      "id": "SelectionBanterNenetIslaReplyTwo",
+      "topic": "Selection Banter Nenet Isla Reply Two",
+      "en": "You can hear that?",
+      "tr": "Bunu duyabiliyor musun?"
+    },
+    {
+      "id": "SelectionBanterNenetIslaReplyThree",
+      "topic": "Selection Banter Nenet Isla Reply Three",
+      "en": "Indeed!",
+      "tr": "Gerçekten!"
+    },
+    {
+      "id": "SelectionBanterNenetIslaReplyFour",
+      "topic": "Selection Banter Nenet Isla Reply Four",
+      "en": "Oh no, that won't go off for several hours, probably.",
+      "tr": "Ah hayır, o birkaç saat patlamaz, büyük ihtimalle."
+    },
+    {
+      "id": "SelectionBanterIslaToNenet",
+      "topic": "Selection Banter Isla To Nenet",
+      "en": "Oh, Nenet, there you are. I had a minor breakthrough on that humanoid golem you asked for.",
+      "tr": "Ah Nenet, buradasın. İstediğin insansı golem için küçük bir atılım yaptım."
+    },
+    {
+      "id": "SelectionBanterIslaToNenetTwo",
+      "topic": "Selection Banter Isla To Nenet Two",
+      "en": "The thing is, I can't get his movement right. He's as stiff as granite, which is to be expected. Also, he doesn't cook very well.",
+      "tr": "Sorun şu ki hareketini düzgün yaptıramıyorum. Granit kadar sert, ki beklenen bir şey. Ayrıca yemek de pek iyi yapmıyor."
+    },
+    {
+      "id": "SelectionBanterNilesIslaReply",
+      "topic": "Selection Banter Niles Isla Reply",
+      "en": "About what?",
+      "tr": "Ne hakkında?"
+    },
+    {
+      "id": "SelectionBanterNilesIslaReplyTwo",
+      "topic": "Selection Banter Niles Isla Reply Two",
+      "en": "One of my machines detects divine energies. Divinity is real.",
+      "tr": "Makinelerimden biri ilahi enerjileri algılıyor. İlahilik gerçek."
+    },
+    {
+      "id": "SelectionBanterIslaToNiles",
+      "topic": "Selection Banter Isla To Niles",
+      "en": "If I use two parts Voltaxic Sulphite with three parts Trarthan... oh my, who are you?",
+      "tr": "İki ölçü Voltaxic Sülfit ile üç ölçü Trarthan kullanırsam... aman Tanrım, sen kimsin?"
+    },
+    {
+      "id": "SelectionBanterIslaToNilesTwo",
+      "topic": "Selection Banter Isla To Niles Two",
+      "en": "Oh yes, yes, I have trouble with faces. Especially handsome faces.",
+      "tr": "Ah evet, evet, yüzlerle sorunum var. Özellikle yakışıklı yüzlerle."
+    },
+    {
+      "id": "SelectionBanterIslaToNilesThree",
+      "topic": "Selection Banter Isla To Niles Three",
+      "en": "The human body is just another machine, my dear... joints... pistons...",
+      "tr": "İnsan vücudu da bir makine canım... eklemler... pistonlar..."
+    },
+    {
+      "id": "SelectionBanterVinderiIslaReply",
+      "topic": "Selection Banter Vinderi Isla Reply",
+      "en": "Oh, hello!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "SelectionBanterVinderiIslaReplyTwo",
+      "topic": "Selection Banter Vinderi Isla Reply Two",
+      "en": "My inventions aren't supposed to explode.",
+      "tr": "İcatlarım patlamamalı."
+    },
+    {
+      "id": "SelectionBanterVinderiIslaReplyThree",
+      "topic": "Selection Banter Vinderi Isla Reply Three",
+      "en": "Then compete we shall!",
+      "tr": "O zaman yarışırız!"
+    },
+    {
+      "id": "SelectionBanterIslaToVinderi",
+      "topic": "Selection Banter Isla To Vinderi",
+      "en": "Hello. What's your name again?",
+      "tr": "Merhaba. Adın neydi?"
+    },
+    {
+      "id": "SelectionBanterIslaToVinderiTwo",
+      "topic": "Selection Banter Isla To Vinderi Two",
+      "en": "I'm bad with names.",
+      "tr": "İsimlerde kötüyüm."
+    },
+    {
+      "id": "SelectionBanterHuckIslaReply",
+      "topic": "Selection Banter Huck Isla Reply",
+      "en": "Oh my.",
+      "tr": "Aman Tanrım."
+    },
+    {
+      "id": "SelectionBanterHuckIslaReplyTwo",
+      "topic": "Selection Banter Huck Isla Reply Two",
+      "en": "Of course.",
+      "tr": "Tabii ki."
+    },
+    {
+      "id": "SelectionBanterIslaToHuck",
+      "topic": "Selection Banter Isla To Huck",
+      "en": "You wanted to see me, Huck?",
+      "tr": "Beni görmek mi istedin, Huck?"
+    },
+    {
+      "id": "SelectionBanterIslaToHuckTwo",
+      "topic": "Selection Banter Isla To Huck Two",
+      "en": "Oh, there's a job on.",
+      "tr": "Ah, bir iş var."
+    },
+    {
+      "id": "SelectionBanterGiannaIslaReply",
+      "topic": "Selection Banter Gianna Isla Reply",
+      "en": "Inventions are, by definition, new!",
+      "tr": "İcatlar, tanım gereği, yenidir!"
+    },
+    {
+      "id": "SelectionBanterIslaToGianna",
+      "topic": "Selection Banter Isla To Gianna",
+      "en": "Can I bring my glowing red rocks along on this mission?",
+      "tr": "Parlayan kırmızı taşlarımı bu göreve getirebilir miyim?"
+    },
+    {
+      "id": "SelectionBanterIslaToGiannaTwo",
+      "topic": "Selection Banter Isla To Gianna Two",
+      "en": "The rocks don't make people sick. It's the Corruption they leak that does that.",
+      "tr": "Taşlar insanı hasta etmez. Sızdırdıkları Corruption ediyor."
+    },
+    {
+      "id": "SelectionBanterIslaToGiannaThree",
+      "topic": "Selection Banter Isla To Gianna Three",
+      "en": "Wear a dress lined with six-inch-thick armour and you'll be fine.",
+      "tr": "Altı inç kalınlığında zırh kaplı bir elbise giy, iyi olursun."
+    },
+    {
+      "id": "EntryBanterIslaToNenet",
+      "topic": "Entry Banter Isla To Nenet",
+      "en": "How are you today, Nenet?",
+      "tr": "Bugün nasılsın, Nenet?"
+    },
+    {
+      "id": "EntryBanterIslaToNenetTwo",
+      "topic": "Entry Banter Isla To Nenet Two",
+      "en": "That's my girl!",
+      "tr": "İşte benim kızım!"
+    },
+    {
+      "id": "EntryBanterNilesIslaReply",
+      "topic": "Entry Banter Niles Isla Reply",
+      "en": "As you should!",
+      "tr": "Öyle olmalısın!"
+    },
+    {
+      "id": "EntryBanterIslaToNiles",
+      "topic": "Entry Banter Isla To Niles",
+      "en": "Niles, have you thought about those interrogation devices I suggested?",
+      "tr": "Niles, önerdiğim sorgu aletlerini düşündün mü?"
+    },
+    {
+      "id": "EntryBanterIslaToNilesTwo",
+      "topic": "Entry Banter Isla To Niles Two",
+      "en": "You think I've got a pleasant smile?",
+      "tr": "Hoş bir gülüşüm olduğunu mu düşünüyorsun?"
+    },
+    {
+      "id": "EntryBanterHuckIslaReply",
+      "topic": "Entry Banter Huck Isla Reply",
+      "en": "How about you go in front instead of behind us?",
+      "tr": "Arkamızda değil de önümüzde gitsene?"
+    },
+    {
+      "id": "EntryBanterIslaToHuck",
+      "topic": "Entry Banter Isla To Huck",
+      "en": "You can rely on my contraptions, Huck! Have no fear!",
+      "tr": "Düzeneklerime güvenebilirsin, Huck! Korkma!"
+    },
+    {
+      "id": "EntryBanterIslaToHuckTwo",
+      "topic": "Entry Banter Isla To Huck Two",
+      "en": "So does Voltaxic-powered battle armour!",
+      "tr": "Voltaxic ile çalışan savaş zırhı da öyle!"
+    },
+    {
+      "id": "EntryBanterIslaToHuckThree",
+      "topic": "Entry Banter Isla To Huck Three",
+      "en": "That's what they all say...",
+      "tr": "Hepsi böyle diyor..."
+    },
+    {
+      "id": "EntryBanterVinderiIslaReply",
+      "topic": "Entry Banter Vinderi Isla Reply",
+      "en": "But then what would we take? Oh, the scrap! Of course!",
+      "tr": "Ama o zaman ne alırdık? Ah, hurda! Tabii ya!"
+    },
+    {
+      "id": "EntryBanterIslaToVinderi",
+      "topic": "Entry Banter Isla To Vinderi",
+      "en": "Just remember when we're in there, combustion is the mother of invention!",
+      "tr": "İçerideyken unutma, yanma icadın anasıdır!"
+    },
+    {
+      "id": "EntryBanterGiannaIslaReply",
+      "topic": "Entry Banter Gianna Isla Reply",
+      "en": "An enormous mirror--",
+      "tr": "Devasa bir ayna--"
+    },
+    {
+      "id": "EntryBanterGiannaIslaReplyTwo",
+      "topic": "Entry Banter Gianna Isla Reply Two",
+      "en": "--that focuses all the light to a white-hot point, and sets everything it touches on fire!",
+      "tr": "--tüm ışığı beyaz-kızgın bir noktada toplayıp dokunduğu her şeyi tutuşturan!"
+    },
+    {
+      "id": "EntryBanterIslaToGianna",
+      "topic": "Entry Banter Isla To Gianna",
+      "en": "I'll be watching your art. I'm not great with people.",
+      "tr": "Sanatını izliyor olacağım. İnsanlarla aram pek iyi değil."
+    },
+    {
+      "id": "EntryBanterIslaToGiannaTwo",
+      "topic": "Entry Banter Isla To Gianna Two",
+      "en": "You're so eloquent!",
+      "tr": "Ne kadar belagatlisin!"
+    },
+    {
+      "id": "ExitBanterNenetIslaReply",
+      "topic": "Exit Banter Nenet Isla Reply",
+      "en": "Told you I'd never let anything happen to you.",
+      "tr": "Sana hiçbir şey olmasına izin vermeyeceğimi söylemiştim."
+    },
+    {
+      "id": "ExitBanterIslaToNenet",
+      "topic": "Exit Banter Isla To Nenet",
+      "en": "Your skills and my inventions carried the day!",
+      "tr": "Senin becerilerin ve benim icatlarım günü kurtardı!"
+    },
+    {
+      "id": "ExitBanterIslaToNenetTwo",
+      "topic": "Exit Banter Isla To Nenet Two",
+      "en": "That's what science is for!",
+      "tr": "Bilim bunun için var!"
+    },
+    {
+      "id": "ExitBanterNilesIslaReply",
+      "topic": "Exit Banter Niles Isla Reply",
+      "en": "Nonsense. A good plan always succeeds.",
+      "tr": "Saçmalık. İyi bir plan her zaman başarır."
+    },
+    {
+      "id": "ExitBanterNilesIslaReplyTwo",
+      "topic": "Exit Banter Niles Isla Reply Two",
+      "en": "Oops, did I not tell you the contingencies? No wonder you were terrified!",
+      "tr": "Ups, yedek planları söylemedim mi? Korkmana şaşmamalı!"
+    },
+    {
+      "id": "ExitBanterIslaToNiles",
+      "topic": "Exit Banter Isla To Niles",
+      "en": "That was impressive. I should study your brain.",
+      "tr": "Etkileyiciydi. Beynini incelemeliyim."
+    },
+    {
+      "id": "ExitBanterIslaToNilesTwo",
+      "topic": "Exit Banter Isla To Niles Two",
+      "en": "No drills, I promise. I could do it with a trepan.",
+      "tr": "Matkap yok, söz. Trepanla halledebilirim."
+    },
+    {
+      "id": "ExitBanterHuckIslaReply",
+      "topic": "Exit Banter Huck Isla Reply",
+      "en": "I could replace your muscles with pistons if you like.",
+      "tr": "İstersen kaslarını pistonlarla değiştirebilirim."
+    },
+    {
+      "id": "ExitBanterIslaToHuck",
+      "topic": "Exit Banter Isla To Huck",
+      "en": "Your chances for survival would have been much better with my Voltaxic-powered battle armour.",
+      "tr": "Voltaxic ile çalışan savaş zırhımla hayatta kalma şansın çok daha iyi olurdu."
+    },
+    {
+      "id": "ExitBanterIslaToHuckTwo",
+      "topic": "Exit Banter Isla To Huck Two",
+      "en": "I thought you were STRONGER than a mannequin...",
+      "tr": "Bir mankenden DAHA güçlü olduğunu sanıyordum..."
+    },
+    {
+      "id": "ExitBanterVinderiIslaReply",
+      "topic": "Exit Banter Vinderi Isla Reply",
+      "en": "We just did the mission. We're going home now.",
+      "tr": "Az önce görevi yaptık. Şimdi eve gidiyoruz."
+    },
+    {
+      "id": "ExitBanterIslaToVinderi",
+      "topic": "Exit Banter Isla To Vinderi",
+      "en": "What are you going to do with your share, Vinderi?",
+      "tr": "Payınla ne yapacaksın, Vinderi?"
+    },
+    {
+      "id": "ExitBanterIslaToVinderiTwo",
+      "topic": "Exit Banter Isla To Vinderi Two",
+      "en": "Can I come take notes?",
+      "tr": "Gelip not alabilir miyim?"
+    },
+    {
+      "id": "ExitBanterGiannaIslaReply",
+      "topic": "Exit Banter Gianna Isla Reply",
+      "en": "If I'm not making people cower in terror from the inexplicability of my inventions, then I'm not really doing science right!",
+      "tr": "İcatlarımın açıklanamazlığı karşısında insanları korkudan titretmiyorsam, bilimi gerçekten doğru yapmıyorum demektir!"
+    },
+    {
+      "id": "ExitBanterIslaToGianna",
+      "topic": "Exit Banter Isla To Gianna",
+      "en": "If I copy what you did with your art, will I have the same effect on men?",
+      "tr": "Senin sanatında yaptığını kopyalarsam, erkekler üzerinde aynı etkiyi yapar mıyım?"
+    },
+    {
+      "id": "ExitBanterIslaToGiannaTwo",
+      "topic": "Exit Banter Isla To Gianna Two",
+      "en": "First thing I'm going to do is go terrorise Niles some more.",
+      "tr": "İlk işim gidip Niles'ı biraz daha terörize etmek olacak."
+    }
+  ]
+}

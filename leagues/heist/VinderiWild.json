@@ -1,0 +1,744 @@
+{
+  "npc": "VinderiWild",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "VinderiVaultBreakingOne",
+      "topic": "Vinderi Vault Breaking One",
+      "en": "Huh. Not too hard.",
+      "tr": "Ha. Çok zor değil."
+    },
+    {
+      "id": "VinderiVaultBreakingTwo",
+      "topic": "Vinderi Vault Breaking Two",
+      "en": "Cheap piece of junk anyway.",
+      "tr": "Zaten ucuz bir hurda."
+    },
+    {
+      "id": "VinderiVaultBreakingThree",
+      "topic": "Vinderi Vault Breaking Three",
+      "en": "Let's pop this little sucker open.",
+      "tr": "Şu küçük emiciyi açalım."
+    },
+    {
+      "id": "VinderiVaultBreakingFour",
+      "topic": "Vinderi Vault Breaking Four",
+      "en": "Hmm, tricky, but not impossible.",
+      "tr": "Hmm, zor, ama imkânsız değil."
+    },
+    {
+      "id": "VinderiVaultBreakingFive",
+      "topic": "Vinderi Vault Breaking Five",
+      "en": "Haven't come across this make before. Well, let's give it a go.",
+      "tr": "Bu markaya daha önce rastlamadım. Peki, bir deneyelim."
+    },
+    {
+      "id": "VinderiVaultBreakingSix",
+      "topic": "Vinderi Vault Breaking Six",
+      "en": "Ooh. Solidly built. Open up to me. It's okay, be vulnerable.",
+      "tr": "Ooh. Sağlam yapılmış. Bana açıl. Sorun yok, kırılgan ol."
+    },
+    {
+      "id": "VinderiEngineeringOne",
+      "topic": "Vinderi Engineering One",
+      "en": "Now, how do I work this thing again?",
+      "tr": "Şimdi, bu şey nasıl çalışıyordu yine?"
+    },
+    {
+      "id": "VinderiEngineeringTwo",
+      "topic": "Vinderi Engineering Two",
+      "en": "Con-fangled dang contraptions.",
+      "tr": "Yeni moda lanet düzenekler."
+    },
+    {
+      "id": "VinderiEngineeringThree",
+      "topic": "Vinderi Engineering Three",
+      "en": "You don't expect me to jump, do you?",
+      "tr": "Zıplamamı beklemiyorsun, değil mi?"
+    },
+    {
+      "id": "VinderiEngineeringFour",
+      "topic": "Vinderi Engineering Four",
+      "en": "I have the thing for this somewhere...",
+      "tr": "Bunun için bir yerde bir şeyim var..."
+    },
+    {
+      "id": "VinderiEngineeringFive",
+      "topic": "Vinderi Engineering Five",
+      "en": "I did bring the thing. Did I? Thought I did...",
+      "tr": "Şeyi getirdim. Getirdim mi? Getirdiğimi sanıyordum..."
+    },
+    {
+      "id": "VinderiEngineeringSix",
+      "topic": "Vinderi Engineering Six",
+      "en": "I was hoping I wouldn't have to remember how to use this blasted thing",
+      "tr": "Bu lanet şeyi nasıl kullanacağımı hatırlamak zorunda kalmamayı umuyordum"
+    },
+    {
+      "id": "VinderiDismantleTrapOne",
+      "topic": "Vinderi Dismantle Trap One",
+      "en": "Ah, clever. Not clever enough, but still.",
+      "tr": "Ah, zekice. Yeterince zekice değil, ama yine de."
+    },
+    {
+      "id": "VinderiDismantleTrapTwo",
+      "topic": "Vinderi Dismantle Trap Two",
+      "en": "Not the worst trap. Not the best, but not the worst.",
+      "tr": "En kötü tuzak değil. En iyisi de değil, ama en kötüsü de değil."
+    },
+    {
+      "id": "VinderiDismantleTrapThree",
+      "topic": "Vinderi Dismantle Trap Three",
+      "en": "Just pop this spring and...",
+      "tr": "Sadece şu yayı kopar ve..."
+    },
+    {
+      "id": "VinderiDismantleTrapFour",
+      "topic": "Vinderi Dismantle Trap Four",
+      "en": "Oh, those clever bastards. Hmm. Hmmmmmm.",
+      "tr": "Ah, şu zeki piçler. Hmm. Hmmmmmm."
+    },
+    {
+      "id": "VinderiDismantleTrapFive",
+      "topic": "Vinderi Dismantle Trap Five",
+      "en": "Easy pe--...oh. Oh no. Oh? Oh.",
+      "tr": "Kolay ola--...ah. Ah hayır. Ah? Ah."
+    },
+    {
+      "id": "VinderiDismantleTrapSix",
+      "topic": "Vinderi Dismantle Trap Six",
+      "en": "Huh. Looks like a twist on a Maloney design.",
+      "tr": "Ha. Maloney tasarımının bir çeşidine benziyor."
+    },
+    {
+      "id": "VinderiDemolitionOne",
+      "topic": "Vinderi Demolition One",
+      "en": "Hee hee hee hee hee!'",
+      "tr": "He he he he he!"
+    },
+    {
+      "id": "VinderiDemolitionTwo",
+      "topic": "Vinderi Demolition Two",
+      "en": "Fun fun fun!",
+      "tr": "Eğlence eğlence eğlence!"
+    },
+    {
+      "id": "VinderiDemolitionThree",
+      "topic": "Vinderi Demolition Three",
+      "en": "Hold onto your butts!",
+      "tr": "Kıçınıza tutunun!"
+    },
+    {
+      "id": "VinderiDemolitionFour",
+      "topic": "Vinderi Demolition Four",
+      "en": "This needs a BIG one.",
+      "tr": "Buna BÜYÜK biri lazım."
+    },
+    {
+      "id": "VinderiDemolitionFive",
+      "topic": "Vinderi Demolition Five",
+      "en": "Yes, yes... I have just the thing!",
+      "tr": "Evet, evet... Tam elimde olan şey!"
+    },
+    {
+      "id": "VinderiDemolitionSix",
+      "topic": "Vinderi Demolition Six",
+      "en": "I've been saving this one just for you.",
+      "tr": "Bunu sadece senin için saklıyordum."
+    },
+    {
+      "id": "VinderiBusyOne",
+      "topic": "Vinderi Busy One",
+      "en": "Eh? It can wait.",
+      "tr": "Ha? Bekleyebilir."
+    },
+    {
+      "id": "VinderiBusyTwo",
+      "topic": "Vinderi Busy Two",
+      "en": "You blind? Or just daft?",
+      "tr": "Kör müsün? Yoksa sadece aptal mı?"
+    },
+    {
+      "id": "VinderiBusyThree",
+      "topic": "Vinderi Busy Three",
+      "en": "Don't rush me.",
+      "tr": "Beni acele ettirme."
+    },
+    {
+      "id": "VinderiBusyFour",
+      "topic": "Vinderi Busy Four",
+      "en": "Oh, sure, rush the guy with the bombs.",
+      "tr": "Ah, tabii, bombalı adamı acele ettir."
+    },
+    {
+      "id": "VinderiBusyFive",
+      "topic": "Vinderi Busy Five",
+      "en": "\"It was all going so well, then Vinderi blew us all up because I got impatient.\"",
+      "tr": "\"Her şey çok iyi gidiyordu, sonra ben sabırsızlandığım için Vinderi hepimizi havaya uçurdu.\""
+    },
+    {
+      "id": "VinderiInterruptedOne",
+      "topic": "Vinderi Interrupted One",
+      "en": "Pick on someone your own age.",
+      "tr": "Kendi yaşındakilere sataş."
+    },
+    {
+      "id": "VinderiInterruptedTwo",
+      "topic": "Vinderi Interrupted Two",
+      "en": "Moron. Moronic moron.",
+      "tr": "Moron. Moronik moron."
+    },
+    {
+      "id": "VinderiInterruptedThree",
+      "topic": "Vinderi Interrupted Three",
+      "en": "Stop hitting me, you nitwit. I have BOMBS.",
+      "tr": "Bana vurmayı bırak, salak. Elimde BOMBALAR var."
+    },
+    {
+      "id": "VinderiInterruptedFour",
+      "topic": "Vinderi Interrupted Four",
+      "en": "Idiot's trying to blow us both up!",
+      "tr": "Aptal ikimizi de havaya uçurmaya çalışıyor!"
+    },
+    {
+      "id": "VinderiCombatStartOne",
+      "topic": "Vinderi Combat Start One",
+      "en": "I'm old, but you'll still die sooner!",
+      "tr": "Yaşlıyım, ama yine de sen önce ölürsün!"
+    },
+    {
+      "id": "VinderiCombatStartTwo",
+      "topic": "Vinderi Combat Start Two",
+      "en": "Quick, get 'em.",
+      "tr": "Çabuk, onları al."
+    },
+    {
+      "id": "VinderiCombatStartThree",
+      "topic": "Vinderi Combat Start Three",
+      "en": "We've been spotted!",
+      "tr": "Fark edildik!"
+    },
+    {
+      "id": "VinderiCombatStartFour",
+      "topic": "Vinderi Combat Start Four",
+      "en": "We have company!",
+      "tr": "Misafirlerimiz var!"
+    },
+    {
+      "id": "VinderiCombatStartFive",
+      "topic": "Vinderi Combat Start Five",
+      "en": "Oi, incoming.",
+      "tr": "Hey, geliyorlar."
+    },
+    {
+      "id": "VinderiCombatEndOne",
+      "topic": "Vinderi Combat End One",
+      "en": "Feel so young again.",
+      "tr": "Yine gençmişim gibi hissediyorum."
+    },
+    {
+      "id": "VinderiCombatEndTwo",
+      "topic": "Vinderi Combat End Two",
+      "en": "Whew, that gets the ol' heart racing.",
+      "tr": "Vay, bu eski kalbi hızlandırıyor."
+    },
+    {
+      "id": "VinderiCombatEndThree",
+      "topic": "Vinderi Combat End Three",
+      "en": "Tougher than I look, eh?",
+      "tr": "Göründüğümden daha sertim, ha?"
+    },
+    {
+      "id": "VinderiCombatEndFour",
+      "topic": "Vinderi Combat End Four",
+      "en": "Experience wins.",
+      "tr": "Tecrübe kazanır."
+    },
+    {
+      "id": "VinderiCombatEndFive",
+      "topic": "Vinderi Combat End Five",
+      "en": "Don't underestimate me.",
+      "tr": "Beni hafife alma."
+    },
+    {
+      "id": "VinderiLootingOne",
+      "topic": "Vinderi Looting One",
+      "en": "Well, well!",
+      "tr": "Vay vay!"
+    },
+    {
+      "id": "VinderiLootingTwo",
+      "topic": "Vinderi Looting Two",
+      "en": "That, my friend, is very expensive looking.",
+      "tr": "Bu, dostum, çok pahalı görünüyor."
+    },
+    {
+      "id": "VinderiLootingThree",
+      "topic": "Vinderi Looting Three",
+      "en": "She's a beaut.",
+      "tr": "Güzellik bu."
+    },
+    {
+      "id": "VinderiLootingFour",
+      "topic": "Vinderi Looting Four",
+      "en": "In my younger days I'd fight you for that.",
+      "tr": "Gençliğimde bunun için seninle dövüşürdüm."
+    },
+    {
+      "id": "VinderiLootingFive",
+      "topic": "Vinderi Looting Five",
+      "en": "Bit of advice: keep that little find to yourself.",
+      "tr": "Bir öğüt: o küçük buluntuyu kendine sakla."
+    },
+    {
+      "id": "VinderiAlertThresholdOne",
+      "topic": "Vinderi Alert Threshold One",
+      "en": "I think we're pushing it.",
+      "tr": "Sanırım ipi geriyoruz."
+    },
+    {
+      "id": "VinderiAlertThresholdTwo",
+      "topic": "Vinderi Alert Threshold Two",
+      "en": "We're going to get found out if we're not careful.",
+      "tr": "Dikkatli olmazsak yakalanacağız."
+    },
+    {
+      "id": "VinderiAlertThresholdThree",
+      "topic": "Vinderi Alert Threshold Three",
+      "en": "When even I think we're too loud, that's a problem.",
+      "tr": "Ben bile çok gürültülü olduğumuzu düşünüyorsam, bu bir sorun."
+    },
+    {
+      "id": "VinderiAlertThresholdFour",
+      "topic": "Vinderi Alert Threshold Four",
+      "en": "Cutting it close.",
+      "tr": "Ucu ucuna."
+    },
+    {
+      "id": "VinderiAlarmOne",
+      "topic": "Vinderi Alarm One",
+      "en": "We have to leave!",
+      "tr": "Gitmeliyiz!"
+    },
+    {
+      "id": "VinderiAlarmTwo",
+      "topic": "Vinderi Alarm Two",
+      "en": "Let's go! Let's go!",
+      "tr": "Gidelim! Gidelim!"
+    },
+    {
+      "id": "VinderiAlarmThree",
+      "topic": "Vinderi Alarm Three",
+      "en": "Storm the exit!",
+      "tr": "Çıkışa hücum!"
+    },
+    {
+      "id": "VinderiEarlyAlarmOne",
+      "topic": "Vinderi Early Alarm One",
+      "en": "Oh no, OH NO!",
+      "tr": "Ah hayır, AH HAYIR!"
+    },
+    {
+      "id": "VinderiEarlyAlarmTwo",
+      "topic": "Vinderi Early Alarm Two",
+      "en": "That noise? That is not a good noise.",
+      "tr": "O ses? O iyi bir ses değil."
+    },
+    {
+      "id": "VinderiEarlyAlarmThree",
+      "topic": "Vinderi Early Alarm Three",
+      "en": "I know that sound. That's a bad sound.",
+      "tr": "O sesi biliyorum. Kötü bir ses."
+    },
+    {
+      "id": "VinderiFinalRoomOne",
+      "topic": "Vinderi Final Room One",
+      "en": "There she is.",
+      "tr": "İşte orada."
+    },
+    {
+      "id": "VinderiFinalRoomTwo",
+      "topic": "Vinderi Final Room Two",
+      "en": "Well, go on then. That's what we're here for.",
+      "tr": "Hadi o zaman. Buraya bunun için geldik."
+    },
+    {
+      "id": "VinderiFinalRoomThree",
+      "topic": "Vinderi Final Room Three",
+      "en": "That's what we're after, right?",
+      "tr": "Peşinde olduğumuz bu, değil mi?"
+    },
+    {
+      "id": "VinderiFinalRoomFour",
+      "topic": "Vinderi Final Room Four",
+      "en": "We've made it this far. Why stop now?",
+      "tr": "Buraya kadar geldik. Neden şimdi duralım?"
+    },
+    {
+      "id": "VinderiFinalRoomFive",
+      "topic": "Vinderi Final Room Five",
+      "en": "Pride cometh before the alarm.",
+      "tr": "Gurur alarmdan önce gelir."
+    },
+    {
+      "id": "VinderiObjectiveLootedOne",
+      "topic": "Vinderi Objective Looted One",
+      "en": "And now we run.",
+      "tr": "Ve şimdi kaçıyoruz."
+    },
+    {
+      "id": "VinderiObjectiveLootedTwo",
+      "topic": "Vinderi Objective Looted Two",
+      "en": "Come on, legs, don't fail me now.",
+      "tr": "Hadi bacaklar, şimdi beni yarı yolda bırakmayın."
+    },
+    {
+      "id": "VinderiObjectiveLootedThree",
+      "topic": "Vinderi Objective Looted Three",
+      "en": "Great! ...How do we get out of here again?",
+      "tr": "Harika! ...Buradan nasıl çıkıyorduk yine?"
+    },
+    {
+      "id": "VinderiObjectiveLootedFour",
+      "topic": "Vinderi Objective Looted Four",
+      "en": "How about you get us out of here, huh?",
+      "tr": "Sen bizi buradan çıkarsana, ha?"
+    },
+    {
+      "id": "VinderiVaultBreakingLoudOne",
+      "topic": "Vinderi Vault Breaking Loud One",
+      "en": "You sure?! Okay...!",
+      "tr": "Emin misin?! Tamam...!"
+    },
+    {
+      "id": "VinderiVaultBreakingLoudTwo",
+      "topic": "Vinderi Vault Breaking Loud Two",
+      "en": "Really? Now?!",
+      "tr": "Gerçekten mi? Şimdi mi?!"
+    },
+    {
+      "id": "VinderiVaultBreakingLoudThree",
+      "topic": "Vinderi Vault Breaking Loud Three",
+      "en": "Gods, you're serious...!",
+      "tr": "Tanrılar, ciddisin...!"
+    },
+    {
+      "id": "VinderiVaultBreakingLoudFour",
+      "topic": "Vinderi Vault Breaking Loud Four",
+      "en": "\"Vinderi, you're not busy running for your life are you?!\"",
+      "tr": "\"Vinderi, canın için kaçmakla meşgul değilsin, değil mi?!\""
+    },
+    {
+      "id": "VinderiVaultBreakingLoudFive",
+      "topic": "Vinderi Vault Breaking Loud Five",
+      "en": "You're insane, you know that, right?!",
+      "tr": "Delisin, biliyorsun, değil mi?!"
+    },
+    {
+      "id": "VinderiVaultBreakingLoudSix",
+      "topic": "Vinderi Vault Breaking Loud Six",
+      "en": "I don't work well under pressure!",
+      "tr": "Baskı altında iyi çalışmam!"
+    },
+    {
+      "id": "VinderiEngineeringLoudOne",
+      "topic": "Vinderi Engineering Loud One",
+      "en": "Where's the blasted thing!?",
+      "tr": "Lanet şey nerede!?"
+    },
+    {
+      "id": "VinderiEngineeringLoudTwo",
+      "topic": "Vinderi Engineering Loud Two",
+      "en": "How in the--... oh! Found it!",
+      "tr": "Nasıl olu--... ah! Buldum!"
+    },
+    {
+      "id": "VinderiEngineeringLoudThree",
+      "topic": "Vinderi Engineering Loud Three",
+      "en": "Go, go you stupid-...!",
+      "tr": "Hadi, hadi seni aptal-...!"
+    },
+    {
+      "id": "VinderiEngineeringLoudFour",
+      "topic": "Vinderi Engineering Loud Four",
+      "en": "You have the thing!? Wait, I have the thing!",
+      "tr": "Şeyin sende mi!? Dur, şey bende!"
+    },
+    {
+      "id": "VinderiEngineeringLoudFive",
+      "topic": "Vinderi Engineering Loud Five",
+      "en": "Ah! I've got the thing for this! Here we go--no, that's not it. AH! Here we go!",
+      "tr": "Ah! Bunun için şeyim var! İşte başlıyoruz--yok, bu değil. AH! İşte!"
+    },
+    {
+      "id": "VinderiEngineeringLoudSix",
+      "topic": "Vinderi Engineering Loud Six",
+      "en": "A gap! I have just the tool for this. Somewhere. Did I drop it? Ha! I was holding it! Don't you just hate that?!",
+      "tr": "Bir boşluk! Bunun için tam aletim var. Bir yerde. Düşürdüm mü? Ha! Elimde tutuyormuşum! Sinir olmuyor mu insan!?"
+    },
+    {
+      "id": "VinderiDismantleTrapLoudOne",
+      "topic": "Vinderi Dismantle Trap Loud One",
+      "en": "This is meant to be DELICATE work!",
+      "tr": "Bu İNCE iş olacaktı!"
+    },
+    {
+      "id": "VinderiDismantleTrapLoudTwo",
+      "topic": "Vinderi Dismantle Trap Loud Two",
+      "en": "The whole place is a damnable death trap!",
+      "tr": "Burası baştan aşağı lanet bir ölüm tuzağı!"
+    },
+    {
+      "id": "VinderiDismantleTrapLoudThree",
+      "topic": "Vinderi Dismantle Trap Loud Three",
+      "en": "Wait! This thing's rigged to kill us!",
+      "tr": "Dur! Bu şey bizi öldürmek için kurulmuş!"
+    },
+    {
+      "id": "VinderiDismantleTrapLoudFour",
+      "topic": "Vinderi Dismantle Trap Loud Four",
+      "en": "Gods! You were planning to blunder into this thing!",
+      "tr": "Tanrılar! Bu şeye dalmayı planlıyordun!"
+    },
+    {
+      "id": "VinderiDismantleTrapLoudFive",
+      "topic": "Vinderi Dismantle Trap Loud Five",
+      "en": "Trap! Trap! Stop! There's a trap! A trap!",
+      "tr": "Tuzak! Tuzak! Dur! Tuzak var! Tuzak!"
+    },
+    {
+      "id": "VinderiDismantleTrapLoudSix",
+      "topic": "Vinderi Dismantle Trap Loud Six",
+      "en": "This is exactly the sort of thing we should have handled earlier!",
+      "tr": "Bu tam daha önce halletmemiz gereken türden bir şey!"
+    },
+    {
+      "id": "VinderiDemolitionLoudTwo",
+      "topic": "Vinderi Demolition Loud Two",
+      "en": "Can't even take the time to enjoy this!",
+      "tr": "Bunun tadını çıkarmaya bile vakit yok!"
+    },
+    {
+      "id": "VinderiDemolitionLoudThree",
+      "topic": "Vinderi Demolition Loud Three",
+      "en": "I hate everything about this!",
+      "tr": "Bununla ilgili her şeyden nefret ediyorum!"
+    },
+    {
+      "id": "VinderiDemolitionLoudFour",
+      "topic": "Vinderi Demolition Loud Four",
+      "en": "If I die, I hope this blows you up too!",
+      "tr": "Ölürsem umarım bu seni de havaya uçurur!"
+    },
+    {
+      "id": "VinderiDemolitionLoudFive",
+      "topic": "Vinderi Demolition Loud Five",
+      "en": "Gods, these are NOT ideal conditions for handling explosive materials!",
+      "tr": "Tanrılar, bunlar patlayıcı malzeme işlemek için İDEAL koşullar DEĞİL!"
+    },
+    {
+      "id": "VinderiDemolitionLoudSix",
+      "topic": "Vinderi Demolition Loud Six",
+      "en": "I wanted to save this one for a special occasion. You owe me a new bomb!",
+      "tr": "Bunu özel bir gün için saklamak istemiştim. Bana yeni bir bomba borçlusun!"
+    },
+    {
+      "id": "VinderiBusyLoudOne",
+      "topic": "Vinderi Busy Loud One",
+      "en": "You've lost the plot!",
+      "tr": "Konuyu kaybettin!"
+    },
+    {
+      "id": "VinderiBusyLoudTwo",
+      "topic": "Vinderi Busy Loud Two",
+      "en": "I don't have a twin you know! He's long dead!!",
+      "tr": "İkizim yok, bilirsin! Çoktan öldü!!"
+    },
+    {
+      "id": "VinderiBusyLoudThree",
+      "topic": "Vinderi Busy Loud Three",
+      "en": "What!? Now!?",
+      "tr": "Ne!? Şimdi mi!?"
+    },
+    {
+      "id": "VinderiBusyLoudFour",
+      "topic": "Vinderi Busy Loud Four",
+      "en": "I. Am. Busy!",
+      "tr": "Ben. Meşgulüm!"
+    },
+    {
+      "id": "VinderiBusyLoudFive",
+      "topic": "Vinderi Busy Loud Five",
+      "en": "I'm too old for this!",
+      "tr": "Buna çok yaşlıyım!"
+    },
+    {
+      "id": "VinderiInterruptedLoudOne",
+      "topic": "Vinderi Interrupted Loud One",
+      "en": "Old man under attack!",
+      "tr": "Yaşlı adama saldırı!"
+    },
+    {
+      "id": "VinderiInterruptedLoudTwo",
+      "topic": "Vinderi Interrupted Loud Two",
+      "en": "Elder abuse!",
+      "tr": "Yaşlı istismarı!"
+    },
+    {
+      "id": "VinderiInterruptedLoudThree",
+      "topic": "Vinderi Interrupted Loud Three",
+      "en": "Not like this! Not like this!",
+      "tr": "Böyle değil! Böyle değil!"
+    },
+    {
+      "id": "VinderiInterruptedLoudFour",
+      "topic": "Vinderi Interrupted Loud Four",
+      "en": "Help! I'm too young to die!",
+      "tr": "İmdat! Ölmek için çok gencim!"
+    },
+    {
+      "id": "VinderiCombatStartLoudOne",
+      "topic": "Vinderi Combat Start Loud One",
+      "en": "They just keep coming!",
+      "tr": "Gelmeye devam ediyorlar!"
+    },
+    {
+      "id": "VinderiCombatStartLoudTwo",
+      "topic": "Vinderi Combat Start Loud Two",
+      "en": "To arms!",
+      "tr": "Silaha!"
+    },
+    {
+      "id": "VinderiCombatStartLoudThree",
+      "topic": "Vinderi Combat Start Loud Three",
+      "en": "Ready yourselves!",
+      "tr": "Hazırlanın!"
+    },
+    {
+      "id": "VinderiCombatStartLoudFour",
+      "topic": "Vinderi Combat Start Loud Four",
+      "en": "Fight your way out!",
+      "tr": "Dövüşerek çıkın!"
+    },
+    {
+      "id": "VinderiCombatStartLoudFive",
+      "topic": "Vinderi Combat Start Loud Five",
+      "en": "Out of the way!",
+      "tr": "Yoldan çekilin!"
+    },
+    {
+      "id": "VinderiCombatEndLoudOne",
+      "topic": "Vinderi Combat End Loud One",
+      "en": "Gods that was satisfying!",
+      "tr": "Tanrılar, ne tatmin ediciydi!"
+    },
+    {
+      "id": "VinderiCombatEndLoudTwo",
+      "topic": "Vinderi Combat End Loud Two",
+      "en": "Can't celebrate yet!",
+      "tr": "Henüz kutlayamayız!"
+    },
+    {
+      "id": "VinderiCombatEndLoudThree",
+      "topic": "Vinderi Combat End Loud Three",
+      "en": "Just keep moving!",
+      "tr": "Hareket etmeye devam!"
+    },
+    {
+      "id": "VinderiCombatEndLoudFour",
+      "topic": "Vinderi Combat End Loud Four",
+      "en": "Any more? Huh!?",
+      "tr": "Daha var mı? Ha!?"
+    },
+    {
+      "id": "VinderiCombatEndLoudFive",
+      "topic": "Vinderi Combat End Loud Five",
+      "en": "Old, but strong!",
+      "tr": "Yaşlı, ama güçlü!"
+    },
+    {
+      "id": "VinderiLootingLoudOne",
+      "topic": "Vinderi Looting Loud One",
+      "en": "Why are you still grabbing things!?",
+      "tr": "Neden hâlâ bir şeyler kapıyorsun!?"
+    },
+    {
+      "id": "VinderiLootingLoudTwo",
+      "topic": "Vinderi Looting Loud Two",
+      "en": "Can't use it if you're dead!",
+      "tr": "Ölüysen kullanamazsın!"
+    },
+    {
+      "id": "VinderiLootingLoudThree",
+      "topic": "Vinderi Looting Loud Three",
+      "en": "Focus on escaping!",
+      "tr": "Kaçmaya odaklan!"
+    },
+    {
+      "id": "VinderiLootingLoudFour",
+      "topic": "Vinderi Looting Loud Four",
+      "en": "Attention span of a toddler!",
+      "tr": "Bir bebek kadar dikkat süresi!"
+    },
+    {
+      "id": "VinderiLootingLoudFive",
+      "topic": "Vinderi Looting Loud Five",
+      "en": "Great, now you got more loot than brains!",
+      "tr": "Harika, şimdi beyninden çok ganimetin var!"
+    },
+    {
+      "id": "VinderiFinalRoomLoudOne",
+      "topic": "Vinderi Final Room Loud One",
+      "en": "Can't believe it, that's it!",
+      "tr": "İnanamıyorum, işte bu!"
+    },
+    {
+      "id": "VinderiFinalRoomLoudTwo",
+      "topic": "Vinderi Final Room Loud Two",
+      "en": "That's what we're after!",
+      "tr": "Peşinde olduğumuz bu!"
+    },
+    {
+      "id": "VinderiFinalRoomLoudThree",
+      "topic": "Vinderi Final Room Loud Three",
+      "en": "There it is! What are you waiting for?!",
+      "tr": "İşte orada! Neyi bekliyorsun?!"
+    },
+    {
+      "id": "VinderiFinalRoomLoudFour",
+      "topic": "Vinderi Final Room Loud Four",
+      "en": "Get it! Get it now!",
+      "tr": "Al! Şimdi al!"
+    },
+    {
+      "id": "VinderiFinalRoomLoudFive",
+      "topic": "Vinderi Final Room Loud Five",
+      "en": "If you don't get it now, you don't get it at all!",
+      "tr": "Şimdi almazsan hiç alamazsın!"
+    },
+    {
+      "id": "VinderiObjectiveLootedLoudOne",
+      "topic": "Vinderi Objective Looted Loud One",
+      "en": "Get a move on!",
+      "tr": "Acele et!"
+    },
+    {
+      "id": "VinderiObjectiveLootedLoudTwo",
+      "topic": "Vinderi Objective Looted Loud Two",
+      "en": "That's it! Now out! Out!",
+      "tr": "İşte bu! Şimdi dışarı! Dışarı!"
+    },
+    {
+      "id": "VinderiObjectiveLootedLoudThree",
+      "topic": "Vinderi Objective Looted Loud Three",
+      "en": "Got it? Then move!",
+      "tr": "Aldın mı? O zaman hareket!"
+    },
+    {
+      "id": "VinderiObjectiveLootedLoudFour",
+      "topic": "Vinderi Objective Looted Loud Four",
+      "en": "Go on then! Make a path!",
+      "tr": "Hadi o zaman! Yol aç!"
+    }
+  ]
+}

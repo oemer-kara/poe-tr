@@ -165,7 +165,6 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
 |-----|---------|-------|
-| `heist` | 0 / 2630 | ⏳ Bekliyor |
 | `betrayal` | 11 / 2404 | 🚧 Devam ediyor |
 | `maven` | 0 / 2170 | ⏳ Bekliyor |
 | `cosmetic` | 13 / 1990 | 🚧 Devam ediyor |
@@ -180,6 +179,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `blight` | 72 / 72 | ✅ Tamamlandı |
 | `delirium` | 168 / 168 | ✅ Tamamlandı |
 | `harvest` | 104 / 104 | ✅ Tamamlandı |
+| `heist` | 2630 / 2630 | ✅ Tamamlandı |
 | `unsorted-boss-shouts` | 237 / 237 | ✅ Tamamlandı |
 | `ultimatum` | 1015 / 1015 | ✅ Tamamlandı |
 | `expedition` | 807 / 807 | ✅ Tamamlandı |

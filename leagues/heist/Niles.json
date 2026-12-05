@@ -1,0 +1,834 @@
+{
+  "npc": "Niles",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "EntryBanterTullinaNilesReply",
+      "topic": "Entry Banter Tullina Niles Reply",
+      "en": "Luck is just another word for faith, which we all know is meaningless. You're telling everyone good nothing right now.",
+      "tr": "Şans, hepimizin bildiği gibi anlamsız olan inancın başka bir adıdır. Şu an herkese boş boş şeyler söylüyorsun."
+    },
+    {
+      "id": "EntryBanterNilesToTullina",
+      "topic": "Entry Banter Niles To Tullina",
+      "en": "Tullina, might I slip into that brain of yours for just a moment? I wish to feel lithe. Provocative.",
+      "tr": "Tullina, bir an için o beynine girebilir miyim? Çevik hissetmek istiyorum. Tahrik edici."
+    },
+    {
+      "id": "ExitBanterTullinaNilesReply",
+      "topic": "Exit Banter Tullina Niles Reply",
+      "en": "Oh, how one quivers with anticipation at the thought of such sweet fruits.",
+      "tr": "Ah, o tatlı meyveleri düşününce insan nasıl da heyecandan titriyor."
+    },
+    {
+      "id": "ExitBanterNilesToTullina",
+      "topic": "Exit Banter Niles To Tullina",
+      "en": "Glorious, glorious, glorious. I sup the wine of victory from fate's breast.",
+      "tr": "Muhteşem, muhteşem, muhteşem. Zafer şarabını kaderin göğsünden yudumluyorum."
+    },
+    {
+      "id": "ExitBanterNilesToTullinaTwo",
+      "topic": "Exit Banter Niles To Tullina Two",
+      "en": "When we return, I shall paint it for you. A gift.",
+      "tr": "Döndüğümüzde bunu senin için resmedeceğim. Bir hediye."
+    },
+    {
+      "id": "SelectionBanterTullinaNilesReply",
+      "topic": "Selection Banter Tullina Niles Reply",
+      "en": "What exquisite torture it is to wait for one as beautiful as yourself.",
+      "tr": "Senin kadar güzel birini beklemek ne enfes bir işkence."
+    },
+    {
+      "id": "SelectionBanterTullinaNilesReplyTwo",
+      "topic": "Selection Banter Tullina Niles Reply Two",
+      "en": "Until I wear you down.",
+      "tr": "Seni yıpratana kadar."
+    },
+    {
+      "id": "SelectionBanterTullinaNilesReplyThree",
+      "topic": "Selection Banter Tullina Niles Reply Three",
+      "en": "Ha! I doubt I'm making everyone--",
+      "tr": "Ha! Herkesi rahatsız ettiğimi sanmıyorum--"
+    },
+    {
+      "id": "SelectionBanterNilesToTullina",
+      "topic": "Selection Banter Niles To Tullina",
+      "en": "Hello, hello... Ah, Tullina!",
+      "tr": "Merhaba, merhaba... Ah, Tullina!"
+    },
+    {
+      "id": "SelectionBanterNilesToTullinaTwo",
+      "topic": "Selection Banter Niles To Tullina Two",
+      "en": "What a pleasure to be called into service by your side.",
+      "tr": "Yanında göreve çağrılmak ne büyük bir zevk."
+    },
+    {
+      "id": "SelectionBanterNilesToTullinaThree",
+      "topic": "Selection Banter Niles To Tullina Three",
+      "en": "But it remains my pleasure, and for that, I simply must thank you.",
+      "tr": "Ama zevk yine bana ait ve bunun için sana teşekkür etmeliyim."
+    },
+    {
+      "id": "SelectionBanterNilesToTullinaFour",
+      "topic": "Selection Banter Niles To Tullina Four",
+      "en": "Thank you.",
+      "tr": "Teşekkür ederim."
+    },
+    {
+      "id": "ExitBanterNilesToAdiyah",
+      "topic": "Exit Banter Niles To Adiyah",
+      "en": "Have I ever told you that your mind is incredibly ordered?",
+      "tr": "Zihninin inanılmaz derecede düzenli olduğunu sana hiç söyledim mi?"
+    },
+    {
+      "id": "ExitBanterNilesToAdiyahTwo",
+      "topic": "Exit Banter Niles To Adiyah Two",
+      "en": "Or oppression. I know a little about that.",
+      "tr": "Ya da baskı. Bu konuda biraz bilgim var."
+    },
+    {
+      "id": "ExitBanterNilesToAdiyahThree",
+      "topic": "Exit Banter Niles To Adiyah Three",
+      "en": "Maraketh witch!",
+      "tr": "Maraketh cadısı!"
+    },
+    {
+      "id": "ExitBanterAdiyahNilesReply",
+      "topic": "Exit Banter Adiyah Niles Reply",
+      "en": "You cannot reject that which does not exist!",
+      "tr": "Var olmayanı reddedemezsin!"
+    },
+    {
+      "id": "ExitBanterAdiyahNilesReplyTwo",
+      "topic": "Exit Banter Adiyah Niles Reply Two",
+      "en": "You go on believing that.",
+      "tr": "Sen buna inanmaya devam et."
+    },
+    {
+      "id": "EntryBanterTibbsNilesReply",
+      "topic": "Entry Banter Tibbs Niles Reply",
+      "en": "A prayer? I might as well ask the Solstice Rhoa for an albino egg! Equally absurd!",
+      "tr": "Dua mı? Solstice Rhoa'dan albino yumurta istesem daha iyi! Aynı derecede saçma!"
+    },
+    {
+      "id": "EntryBanterNilesToTibbs",
+      "topic": "Entry Banter Niles To Tibbs",
+      "en": "Tibbs, could you please lower your anxiety? It's seeping into my brain.",
+      "tr": "Tibbs, endişeni biraz düşürür müsün? Beynime sızıyor."
+    },
+    {
+      "id": "ExitBanterTibbsNilesReply",
+      "topic": "Exit Banter Tibbs Niles Reply",
+      "en": "And of course it was because of some god's intervention, right? So predictable.",
+      "tr": "Ve tabii ki bir tanrının müdahalesi yüzündendi, değil mi? Ne kadar tahmin edilebilir."
+    },
+    {
+      "id": "ExitBanterNilesToTibbs",
+      "topic": "Exit Banter Niles To Tibbs",
+      "en": "This was a wondrous return to the glory days of the Templars.",
+      "tr": "Bu, Tapınakçıların görkemli günlerine harika bir dönüş oldu."
+    },
+    {
+      "id": "ExitBanterNilesToTibbsTwo",
+      "topic": "Exit Banter Niles To Tibbs Two",
+      "en": "Well, all the killing and mind-crushing. It was... nostalgic.",
+      "tr": "Şey, bütün o öldürme ve zihin ezme. Nostaljikti."
+    },
+    {
+      "id": "SelectionBanterTibbsNilesReply",
+      "topic": "Selection Banter Tibbs Niles Reply",
+      "en": "Are you sure? Are there no... large words I should explain to you?",
+      "tr": "Emin misin? Sana açıklamam gereken... büyük sözcükler yok mu?"
+    },
+    {
+      "id": "SelectionBanterTibbsNilesReplyTwo",
+      "topic": "Selection Banter Tibbs Niles Reply Two",
+      "en": "Well... Not exactly...",
+      "tr": "Şey... Tam olarak değil..."
+    },
+    {
+      "id": "SelectionBanterTibbsNilesReplyThree",
+      "topic": "Selection Banter Tibbs Niles Reply Three",
+      "en": "Well--",
+      "tr": "Şey--"
+    },
+    {
+      "id": "SelectionBanterTibbsNilesReplyFour",
+      "topic": "Selection Banter Tibbs Niles Reply Four",
+      "en": "I-... I rescind my statement. I apologise for my preconceived notions.",
+      "tr": "B-... İfademi geri çekiyorum. Önyargılarım için özür dilerim."
+    },
+    {
+      "id": "SelectionBanterNilesToTibbs",
+      "topic": "Selection Banter Niles To Tibbs",
+      "en": "I'm here, no need to make a fuss.",
+      "tr": "Buradayım, telaşa gerek yok."
+    },
+    {
+      "id": "SelectionBanterNilesToTibbsTwo",
+      "topic": "Selection Banter Niles To Tibbs Two",
+      "en": "And to you. You know, I've always wondered, where do you get your clothes?",
+      "tr": "Sana da. Biliyor musun, hep merak ettim, kıyafetlerini nereden alıyorsun?"
+    },
+    {
+      "id": "SelectionBanterNilesToTibbsThree",
+      "topic": "Selection Banter Niles To Tibbs Three",
+      "en": "Fascinating. To see a man of your stature wield a sewing needle must truly be something to behold.",
+      "tr": "Büyüleyici. Senin cüsseni bir adamın dikiş iğnesi tuttuğunu görmek gerçekten görülmeye değer olmalı."
+    },
+    {
+      "id": "SelectionBanterNilesToTibbsFour",
+      "topic": "Selection Banter Niles To Tibbs Four",
+      "en": "The contrast, Most humourous.",
+      "tr": "Tezat. Çok komik."
+    },
+    {
+      "id": "EntryBanterKarstNilesReply",
+      "topic": "Entry Banter Karst Niles Reply",
+      "en": "No gods will ensure success. That's up to us.",
+      "tr": "Tanrılar başarıyı sağlamaz. Bu bize kalmış."
+    },
+    {
+      "id": "EntryBanterNilesToKarst",
+      "topic": "Entry Banter Niles To Karst",
+      "en": "Confidence, not cockiness, will ensure success.",
+      "tr": "Başarıyı özgüven sağlar, kendini beğenmişlik değil."
+    },
+    {
+      "id": "EntryBanterNilesToKarstTwo",
+      "topic": "Entry Banter Niles To Karst Two",
+      "en": "That is always what an interrogator wanted to hear: his own words repeated back to him with desperation.",
+      "tr": "Bir sorgucunun hep duymak istediği şey buydu: kendi sözlerinin çaresizlikle ona geri tekrarlanması."
+    },
+    {
+      "id": "ExitBanterKarstNilesReply",
+      "topic": "Exit Banter Karst Niles Reply",
+      "en": "At last, a belief system I can get behind.",
+      "tr": "Sonunda arkasında durabileceğim bir inanç sistemi."
+    },
+    {
+      "id": "ExitBanterNilesToKarst",
+      "topic": "Exit Banter Niles To Karst",
+      "en": "Our persistence is rewarded. Even the supposed gods couldn't--",
+      "tr": "Israrımız ödüllendirildi. Sözde tanrılar bile--"
+    },
+    {
+      "id": "SelectionBanterKarstNilesReply",
+      "topic": "Selection Banter Karst Niles Reply",
+      "en": "The locksmith. Good, good.",
+      "tr": "Çilingir. İyi, iyi."
+    },
+    {
+      "id": "SelectionBanterKarstNilesReplyTwo",
+      "topic": "Selection Banter Karst Niles Reply Two",
+      "en": "Of course. My apologies. I sense ...animosity.",
+      "tr": "Tabii. Özür dilerim. ...Düşmanlık sezdim."
+    },
+    {
+      "id": "SelectionBanterKarstNilesReplyThree",
+      "topic": "Selection Banter Karst Niles Reply Three",
+      "en": "It is a well-honed talent.",
+      "tr": "İyi bilenmiş bir yetenek."
+    },
+    {
+      "id": "SelectionBanterNilesToKarst",
+      "topic": "Selection Banter Niles To Karst",
+      "en": "A job. Splendid.",
+      "tr": "Bir iş. Harika."
+    },
+    {
+      "id": "SelectionBanterNilesToKarstTwo",
+      "topic": "Selection Banter Niles To Karst Two",
+      "en": "It is me.",
+      "tr": "Benim."
+    },
+    {
+      "id": "SelectionBanterNilesToKarstThree",
+      "topic": "Selection Banter Niles To Karst Three",
+      "en": "I don't believe that decision is yours to make.",
+      "tr": "Bu kararı vermenin sana düştüğünü sanmıyorum."
+    },
+    {
+      "id": "SelectionBanterNilesToKarstFour",
+      "topic": "Selection Banter Niles To Karst Four",
+      "en": "Indeed! Were it up to me, you would be forever at my side, like a loyal and adoring pup.",
+      "tr": "Gerçekten! Bana kalsa sonsuza dek yanımda olurdun, sadık ve hayran bir yavru gibi."
+    },
+    {
+      "id": "SelectionBanterNilesToIsla",
+      "topic": "Selection Banter Niles To Isla",
+      "en": "Ah, Isla, our woman of science! It's the young ones that are wrong, not we.",
+      "tr": "Ah, Isla, bilim kadınımız! Yanılan genç olanlar, biz değil."
+    },
+    {
+      "id": "SelectionBanterNilesToIslaTwo",
+      "topic": "Selection Banter Niles To Isla Two",
+      "en": "The same thing I always rant about, my dear.",
+      "tr": "Hep sövüp saydığım şey, canım."
+    },
+    {
+      "id": "SelectionBanterNilesToIslaThree",
+      "topic": "Selection Banter Niles To Isla Three",
+      "en": "Your machine is broken, and so are you!",
+      "tr": "Makinen bozuk, sen de öylesin!"
+    },
+    {
+      "id": "SelectionBanterIslaNilesReply",
+      "topic": "Selection Banter Isla Niles Reply",
+      "en": "We've met a hundred times. We've gone on heists together.",
+      "tr": "Yüz kez tanıştık. Birlikte Heist'lere gittik."
+    },
+    {
+      "id": "SelectionBanterIslaNilesReplyTwo",
+      "topic": "Selection Banter Isla Niles Reply Two",
+      "en": "Your thoughts... how vile! That is not how it works!",
+      "tr": "Düşüncelerin... ne kadar iğrenç! Öyle çalışmıyor!"
+    },
+    {
+      "id": "SelectionBanterIslaNilesReplyThree",
+      "topic": "Selection Banter Isla Niles Reply Three",
+      "en": "You stay away from me, witch!",
+      "tr": "Benden uzak dur, cadı!"
+    },
+    {
+      "id": "EntryBanterNilesToIsla",
+      "topic": "Entry Banter Niles To Isla",
+      "en": "No useless prayers today. I put my faith in science!",
+      "tr": "Bugün boş dua yok. İnancımı bilime koyuyorum!"
+    },
+    {
+      "id": "EntryBanterNilesToIslaTwo",
+      "topic": "Entry Banter Niles To Isla Two",
+      "en": "Oh. Well that's refreshing.",
+      "tr": "Ah. Bu ferahlatıcı."
+    },
+    {
+      "id": "EntryBanterNilesReply",
+      "topic": "Entry Banter Niles Reply",
+      "en": "There's torture, and then there's nightmare. You are a demon with a pleasant smile.",
+      "tr": "İşkence var, bir de kâbus var. Sen hoş gülümseyen bir iblissin."
+    },
+    {
+      "id": "EntryBanterNilesReplyTwo",
+      "topic": "Entry Banter Niles Reply Two",
+      "en": "That wasn't a compliment!",
+      "tr": "Bu iltifat değildi!"
+    },
+    {
+      "id": "ExitBanterNilesToIsla",
+      "topic": "Exit Banter Niles To Isla",
+      "en": "I... I really thought we were going to cash in our Markers on that one.",
+      "tr": "Ben... gerçekten Marker'larımızı bu işte bozduracağımızı sandım."
+    },
+    {
+      "id": "ExitBanterNilesToIslaTwo",
+      "topic": "Exit Banter Niles To Isla Two",
+      "en": "How was that according to plan?",
+      "tr": "Bu nasıl plana uygundu?"
+    },
+    {
+      "id": "ExitBanterNilesToIslaThree",
+      "topic": "Exit Banter Niles To Isla Three",
+      "en": "Wasn't terrified...",
+      "tr": "Korkmamıştım..."
+    },
+    {
+      "id": "ExitBanterIslaNilesReply",
+      "topic": "Exit Banter Isla Niles Reply",
+      "en": "Can you do that without drills?",
+      "tr": "Bunu matkapsız yapabilir misin?"
+    },
+    {
+      "id": "ExitBanterIslaNilesReplyTwo",
+      "topic": "Exit Banter Isla Niles Reply Two",
+      "en": "That does sound safer.",
+      "tr": "Bu daha güvenli geliyor."
+    },
+    {
+      "id": "EntryBanterGiannaNilesReply",
+      "topic": "Entry Banter Gianna Niles Reply",
+      "en": "Speaking of, would you care to accompany on a date, Gianna?",
+      "tr": "Madem söz açıldı, bir randevuya eşlik eder misin, Gianna?"
+    },
+    {
+      "id": "EntryBanterNilesToGianna",
+      "topic": "Entry Banter Niles To Gianna",
+      "en": "If harm comes to you, Gianna, I will hold myself responsible.",
+      "tr": "Sana zarar gelirse, Gianna, kendimi sorumlu tutarım."
+    },
+    {
+      "id": "ExitBanterGiannaNilesReply",
+      "topic": "Exit Banter Gianna Niles Reply",
+      "en": "Here! Yes, hello Gianna.",
+      "tr": "Buradayım! Evet, merhaba Gianna."
+    },
+    {
+      "id": "ExitBanterNilesToGiana",
+      "topic": "Exit Banter Niles To Giana",
+      "en": "At last. So how about that Date, Gianna?",
+      "tr": "Sonunda. Peki o Randevu ne olacak, Gianna?"
+    },
+    {
+      "id": "SelectionBanterNilesToGiannaThree",
+      "topic": "Selection Banter Niles To Gianna Three",
+      "en": "Ah, the thespian.",
+      "tr": "Ah, tiyatrocu."
+    },
+    {
+      "id": "SelectionBanterNilesToGiannaFour",
+      "topic": "Selection Banter Niles To Gianna Four",
+      "en": "Wonderful. Just wonderful. And yourself? Wait, no, let me try to guess. I see... shoes. Boots. Steel toed. You wish to go hiking.",
+      "tr": "Harika. Çok harika. Peki ya sen? Dur, hayır, tahmin etmeye çalışayım. Görüyorum... ayakkabılar. Botlar. Çelik burunlu. Yürüyüşe çıkmak istiyorsun."
+    },
+    {
+      "id": "SelectionBanterNilesToGiannaFive",
+      "topic": "Selection Banter Niles To Gianna Five",
+      "en": "Well they're moving. Swiftly.",
+      "tr": "Hareket ediyorlar. Hızla."
+    },
+    {
+      "id": "SelectionBanterNilesToGiannaSix",
+      "topic": "Selection Banter Niles To Gianna Six",
+      "en": "They're striking... some trousers. Black. Right in the in-seam. Over and over.",
+      "tr": "Vuruyorlar... bir pantolona. Siyah. Tam dikiş yerine. Tekrar tekrar."
+    },
+    {
+      "id": "SelectionBanterNilesToGiannaSeven",
+      "topic": "Selection Banter Niles To Gianna Seven",
+      "en": "Yes. A vivid imagination. Just wonderful.",
+      "tr": "Evet. Canlı bir hayal gücü. Çok harika."
+    },
+    {
+      "id": "SelectionBanterNilesToGianna",
+      "topic": "Selection Banter Niles To Gianna",
+      "en": "I'm needed? Oh, lady Gianna, what an incomparable pleasure.",
+      "tr": "Bana ihtiyaç var mı? Ah, leydi Gianna, ne eşsiz bir zevk."
+    },
+    {
+      "id": "SelectionBanterNilesToGiannaTwo",
+      "topic": "Selection Banter Niles To Gianna Two",
+      "en": "My Oriathan rose, my shimmering jewel among the rhoa dung.",
+      "tr": "Oriath gülüm, rhoa tezeği arasındaki ışıltılı mücevherim."
+    },
+    {
+      "id": "SelectionBanterNilesToKurai",
+      "topic": "Selection Banter Niles To Kurai",
+      "en": "Not including you, madam.",
+      "tr": "Sen hariç, hanımefendi."
+    },
+    {
+      "id": "SelectionBanterNilesToKuraiTwo",
+      "topic": "Selection Banter Niles To Kurai Two",
+      "en": "So be it.",
+      "tr": "Öyle olsun."
+    },
+    {
+      "id": "EntryBanterVinderiNilesReply",
+      "topic": "Entry Banter Vinderi Niles Reply",
+      "en": "Do you not?",
+      "tr": "Yok mu?"
+    },
+    {
+      "id": "EntryBanterNilesToVinderi",
+      "topic": "Entry Banter Niles To Vinderi",
+      "en": "Perhaps we should take mental fortitude into consideration for future expeditions.",
+      "tr": "Belki gelecek seferlerde zihinsel dayanıklılığı hesaba katmalıyız."
+    },
+    {
+      "id": "EntryBanterNilesToVinderiTwo",
+      "topic": "Entry Banter Niles To Vinderi Two",
+      "en": "Oh, I stand by what I said.",
+      "tr": "Ah, söylediğimin arkasındayım."
+    },
+    {
+      "id": "ExitBanterVinderiNilesReply",
+      "topic": "Exit Banter Vinderi Niles Reply",
+      "en": "Even if the gods did exist, which they don't, do you think they would care to hear your dull opines?",
+      "tr": "Tanrılar var olsa bile, ki yoklar, sence senin sıkıcı fikirlerini duymak ister miydi?"
+    },
+    {
+      "id": "ExitBanterVinderiNilesReplyTwo",
+      "topic": "Exit Banter Vinderi Niles Reply Two",
+      "en": "Oh, I'd love to see you try.",
+      "tr": "Ah, denemeni görmek isterim."
+    },
+    {
+      "id": "ExitBanterNilesToVinderi",
+      "topic": "Exit Banter Niles To Vinderi",
+      "en": "Humanity triumphs where the divine dare not tread.",
+      "tr": "İnsanlık, ilahın adım atmaya cesaret edemediği yerde zafer kazanır."
+    },
+    {
+      "id": "ExitBanterNilesToVinderiTwo",
+      "topic": "Exit Banter Niles To Vinderi Two",
+      "en": "Precisely.",
+      "tr": "Kesinlikle."
+    },
+    {
+      "id": "SelectionBanterVinderiNilesReply",
+      "topic": "Selection Banter Vinderi Niles Reply",
+      "en": "Yes, Vinderi, it is I.",
+      "tr": "Evet, Vinderi, benim."
+    },
+    {
+      "id": "SelectionBanterVinderiNilesReplyTwo",
+      "topic": "Selection Banter Vinderi Niles Reply Two",
+      "en": "Let us put our differences aside. The job comes first.",
+      "tr": "Farklılıklarımızı bir kenara bırakalım. Önce iş."
+    },
+    {
+      "id": "SelectionBanterVinderiNilesReplyThree",
+      "topic": "Selection Banter Vinderi Niles Reply Three",
+      "en": "As am I.",
+      "tr": "Ben de."
+    },
+    {
+      "id": "SelectionBanterVinderiNilesReplyFour",
+      "topic": "Selection Banter Vinderi Niles Reply Four",
+      "en": "A professional jackass.",
+      "tr": "Profesyonel bir eşek."
+    },
+    {
+      "id": "SelectionBanterNilesToVinderi",
+      "topic": "Selection Banter Niles To Vinderi",
+      "en": "Hello, hello. Ah. I see you'll employ absolutely any rabble.",
+      "tr": "Merhaba, merhaba. Ah. Her türlü ayaktakımını işe aldığını görüyorum."
+    },
+    {
+      "id": "SelectionBanterNilesToVinderiTwo",
+      "topic": "Selection Banter Niles To Vinderi Two",
+      "en": "You know it was. I know you know it was.",
+      "tr": "Öyle olduğunu biliyorsun. Öyle olduğunu bildiğini biliyorum."
+    },
+    {
+      "id": "SelectionBanterNilesToVinderiThree",
+      "topic": "Selection Banter Niles To Vinderi Three",
+      "en": "Or else what, old man?",
+      "tr": "Yoksa ne, yaşlı adam?"
+    },
+    {
+      "id": "SelectionBanterNilesToVinderiFour",
+      "topic": "Selection Banter Niles To Vinderi Four",
+      "en": "...good... GOD... What--...No! Vile! What monster pictures such a thing.",
+      "tr": "...aman... TANRIM... Ne-...Hayır! Iğrenç! Hangi canavar böyle bir şeyi hayal eder."
+    },
+    {
+      "id": "SelectionBanterNilesToVinderiFive",
+      "topic": "Selection Banter Niles To Vinderi Five",
+      "en": "I'm going to be ill.",
+      "tr": "Hasta olacağım."
+    },
+    {
+      "id": "IntroductionVinderiNilesToExile",
+      "topic": "Introduction Vinderi Niles To Exile",
+      "en": "Exile, this is Vinderi. Expert demolitionist.",
+      "tr": "Sürgün, bu Vinderi. Uzman yıkıcı."
+    },
+    {
+      "id": "IntroductionVinderiNilesToExileTwo",
+      "topic": "Introduction Vinderi Niles To Exile Two",
+      "en": "Years of exposure to fumes has... affected him.",
+      "tr": "Yıllarca dumana maruz kalmak onu... etkilemiş."
+    },
+    {
+      "id": "SelectionBanterNilesToNenet",
+      "topic": "Selection Banter Niles To Nenet",
+      "en": "Ah, the Faridun.",
+      "tr": "Ah, Faridun."
+    },
+    {
+      "id": "SelectionBanterNilesToNenetTwo",
+      "topic": "Selection Banter Niles To Nenet Two",
+      "en": "Out of curiosity, pariah, do the Faridun worship any gods?",
+      "tr": "Merak ediyorum, dışlanmış, Faridun herhangi bir tanrıya tapar mı?"
+    },
+    {
+      "id": "SelectionBanterNilesToNenetThree",
+      "topic": "Selection Banter Niles To Nenet Three",
+      "en": "You. I like you.",
+      "tr": "Sen. Seni sevdim."
+    },
+    {
+      "id": "SelectionBanterNenetNilesReply",
+      "topic": "Selection Banter Nenet Niles Reply",
+      "en": "Hmmm...",
+      "tr": "Hmmm..."
+    },
+    {
+      "id": "SelectionBanterNenetNilesReplyTwo",
+      "topic": "Selection Banter Nenet Niles Reply Two",
+      "en": "Oh - no - I was just -",
+      "tr": "Ah - hayır - ben sadece -"
+    },
+    {
+      "id": "SelectionBanterNenetNilesReplyThree",
+      "topic": "Selection Banter Nenet Niles Reply Three",
+      "en": "Really? How... <italic>{strange}.",
+      "tr": "Gerçekten mi? Ne... <italic>{tuhaf}."
+    },
+    {
+      "id": "EntryBanterNilesToNenet",
+      "topic": "Entry Banter Niles To Nenet",
+      "en": "Oh bleak one, when a man believes he is doomed, he usually finds a way to make it happen.",
+      "tr": "Ey kasvetli, bir adam mahvolduğuna inandığında genellikle bunu gerçekleştirmenin yolunu bulur."
+    },
+    {
+      "id": "EntryBanterNenetNilesReply",
+      "topic": "Entry Banter Nenet Niles Reply",
+      "en": "In your mythology, what happens to the Faridun after death?",
+      "tr": "Mitolojinde Faridun ölümden sonra ne olur?"
+    },
+    {
+      "id": "ExitBanterNilesToNenet",
+      "topic": "Exit Banter Niles To Nenet",
+      "en": "How come you and I never just talk?",
+      "tr": "Sen ve ben neden hiç sadece sohbet etmiyoruz?"
+    },
+    {
+      "id": "ExitBanterNilesToNenetTwo",
+      "topic": "Exit Banter Niles To Nenet Two",
+      "en": "Oh! Want to exchange bleak tales of oppression after this?",
+      "tr": "Ah! Bu işten sonra kasvetli baskı hikâyeleri takas etmek ister misin?"
+    },
+    {
+      "id": "ExitBanterNenetNilesReply",
+      "topic": "Exit Banter Nenet Niles Reply",
+      "en": "There is no fate but what we make!",
+      "tr": "Kendi yarattığımızdan başka kader yoktur!"
+    },
+    {
+      "id": "IntroductionHuckNilesReply",
+      "topic": "Introduction Huck Niles Reply",
+      "en": "You don't like me, I can tell.",
+      "tr": "Benden hoşlanmıyorsun, anlayabiliyorum."
+    },
+    {
+      "id": "IntroductionHuckNilesReplyTwo",
+      "topic": "Introduction Huck Niles Reply Two",
+      "en": "Now you really don't like me. Why is that, I wonder?",
+      "tr": "Şimdi gerçekten benden hoşlanmıyorsun. Neden acaba?"
+    },
+    {
+      "id": "EntryBanterHuckNilesReply",
+      "topic": "Entry Banter Huck Niles Reply",
+      "en": "That's my job.",
+      "tr": "Benim işim bu."
+    },
+    {
+      "id": "EntryBanterNilesToHuck",
+      "topic": "Entry Banter Niles To Huck",
+      "en": "As we stride headlong into mortal peril, remember: on the other side of death is nothing. You will simply no longer be.",
+      "tr": "Ölümcül tehlikeye kafa kafaya girerken unutma: ölümün ötesinde hiçbir şey yok. Basitçe artık olmazsın."
+    },
+    {
+      "id": "ExitBanterHuckNilesReply",
+      "topic": "Exit Banter Huck Niles Reply",
+      "en": "You minimise our actions. Nothing is blessed or cursed. We just did a good job.",
+      "tr": "Eylemlerimizi küçümsüyorsun. Hiçbir şey kutsanmış ya da lanetlenmiş değil. Sadece iyi iş çıkardık."
+    },
+    {
+      "id": "ExitBanterNilesToHuck",
+      "topic": "Exit Banter Niles To Huck",
+      "en": "I worry I shall grow bored of success.",
+      "tr": "Başarıdan sıkılmaktan endişeleniyorum."
+    },
+    {
+      "id": "SelectionBanterHuckNilesReply",
+      "topic": "Selection Banter Huck Niles Reply",
+      "en": "Oh yes. Violence, robbery... Nothing you're unaccustomed to, blackguard.",
+      "tr": "Ah evet. Şiddet, soygun... Alışık olmadığın bir şey değil, blackguard."
+    },
+    {
+      "id": "SelectionBanterHuckNilesReplyTwo",
+      "topic": "Selection Banter Huck Niles Reply Two",
+      "en": "It is nothing to be ashamed of! Just as being an effective interrogator for the high templar himself is nothing to be ashamed of.",
+      "tr": "Utanılacak bir şey değil! Tıpkı Yüce Tapınakçı'nın kendisi için etkili bir sorgucu olmanın utanılacak bir şey olmadığı gibi."
+    },
+    {
+      "id": "SelectionBanterHuckNilesReplyThree",
+      "topic": "Selection Banter Huck Niles Reply Three",
+      "en": "Far from it. It means we are capable of carrying out orders, no matter how immoral.",
+      "tr": "Hiç de değil. Ne kadar ahlaksız olursa olsun emirleri yerine getirebildiğimiz anlamına geliyor."
+    },
+    {
+      "id": "SelectionBanterNilesToHuck",
+      "topic": "Selection Banter Niles To Huck",
+      "en": "I knew I would be required.",
+      "tr": "Gerekeceğimi biliyordum."
+    },
+    {
+      "id": "SelectionBanterNilesToHuckTwo",
+      "topic": "Selection Banter Niles To Huck Two",
+      "en": "No, my friend. Merely confidence. The idea that one can see events yet to unfold is a flight of fancy akin to that of divine intervention, spontaneous generation, or medicine. We are born, we live, we get a small cut, we die, and we are gone. That is how it has always been, and that is how it will always be.",
+      "tr": "Hayır, dostum. Sadece özgüven. Henüz yaşanmamış olayları görebileceği fikri, ilahi müdahale, kendiliğinden oluşum ya da tıp gibi hayalperestliktir. Doğarız, yaşarız, küçük bir yara alırız, ölürüz ve gideriz. Hep böyle oldu ve hep böyle olacak."
+    },
+    {
+      "id": "NilesIntroduction",
+      "topic": "Niles Introduction",
+      "en": "The name's Niles. I'm the resident thought extractor. Not got much to say to you just yet. Still uncertain whether I interrogated you before the Templars exiled you. Would put us quite at odds, wouldn't it? But I interrogated so many, I hardly remember their faces anymore. If I don't remember you, it probably means you broke easily...",
+      "tr": "Adım Niles. Buranın düşünce çıkarıcısıyım. Sana henüz söyleyecek çok şeyim yok. Seni Tapınakçılar sürgüne göndermeden önce sorguladım mı emin değilim. Bu bizi epey karşı karşıya getirirdi, değil mi? Ama o kadar çok kişiyi sorguladım ki yüzlerini artık hatırlamıyorum. Seni hatırlamıyorsam, muhtemelen kolay kırıldın..."
+    },
+    {
+      "id": "NilesAboutBoss",
+      "topic": "Niles About Boss",
+      "en": "I know a thing or two about figureheads using mystery to evoke faith. It's how they deceive the masses, you see. One can never find fault with a god if one never meets him! Who, then, spreads all these tales? A Karui told me that Tukohama cut Kitava's face with a tooth. I asked him, how do you know about it if you weren't there for it? So, he stabbed me.\r\n\r\nThat's what you'll get if you start asking around about the Boss. A stabbing. Only - unlike Karui - this knife won't come from the front.",
+      "tr": "Figürlerin inancı uyandırmak için gizemi kullanması hakkında bir iki şey bilirim. Halkı bu yüzden aldatırlar, bak. Hiç tanışmadıysan bir tanrıda asla kusur bulamazsın! O halde bu hikâyeleri kim yayar? Bir Karui bana Tukohama'nın Kitava'nın yüzünü bir dişle kestiğini söyledi. Ona sordum, orada değildin, bunu nereden biliyorsun? O da beni bıçakladı.\r\n\r\nPatron hakkında etrafa sormaya başlarsan alacağın şey bu. Bir bıçaklanma. Tek fark - Karui'lerin aksine - bu bıçak önden gelmeyecek."
+    },
+    {
+      "id": "NilesContractOneStart",
+      "topic": "Niles Contract One Start",
+      "en": "Ah yes, exile, I was hoping you would aid me. I have a very simple mission: to prove that gods do not exist. Yes, yes, I know that you believe you have faced them yourself, but I am intent on proving the fraud. You are a victim, like many, of an elaborate facade painted for you by clever con artists. In order to expose them, I shall need a certain piece of equipment, the Thought Extractor. Forced confessions shall save us from mysticism!\r\n\r\nAre you ready to see the light?",
+      "tr": "Ah evet, sürgün, bana yardım edeceğini umuyordum. Çok basit bir görevim var: tanrıların var olmadığını kanıtlamak. Evet, evet, onlarla bizzat karşılaştığına inandığını biliyorum, ama sahtekârlığı kanıtlamaya kararlıyım. Sen, birçokları gibi, zeki dolandırıcıların senin için çizdiği ince bir cephenin kurbanısın. Onları ifşa etmek için belirli bir ekipmana, Thought Extractor'a ihtiyacım olacak. Zorla alınmış itiraflar bizi mistisizmden kurtaracak!\r\n\r\nIşığı görmeye hazır mısın?"
+    },
+    {
+      "id": "NilesContractOneEnd",
+      "topic": "Niles Contract One End",
+      "en": "I immediately performed my tests with the device we stole, of course, but the random people I accosted with the Thought Extractor truly believed divinity is real. I don't know what else I expected. Instead of finding the truth, all we did was dig up the false narrative they hold dear. In order for this plan to work, we would have to force confessions out of the ones responsible for the divine facade, but if we knew who they were, then we wouldn't need their confessions! The Thought Extractor is useless! We shall continue our search for the truth some other way.",
+      "tr": "Çaldığımız cihazla testlerimi tabii hemen yaptım, ama Thought Extractor ile tuttuğum rastgele insanlar ilahiliğin gerçek olduğuna gerçekten inanıyordu. Başka ne beklediğimi bilmiyorum. Gerçeği bulmak yerine, tek yaptığımız sevdikleri sahte anlatıyı kazmak oldu. Bu planın işlemesi için ilahi cepheden sorumlu olanlardan itiraf koparmamız gerekirdi, ama kim olduklarını bilsek itiraflarına ihtiyacımız olmazdı! Thought Extractor işe yaramaz! Gerçeği başka bir yoldan aramaya devam edeceğiz."
+    },
+    {
+      "id": "NilesContractTwoStart",
+      "topic": "Niles Contract Two Start",
+      "en": "Interrogation is a flawed art, as we learned together, but now I know of a better method to prove that divinity is false. I have learned the location of a renowned Azmeri artefact known as Viridi's Finger. It supposedly causes enormous plants to grow from almost any soil. Once it is in our possession, we can prove once and for all that Viridi's Finger is a fake and expose the liars for what they are. Prepare yourself, exile!",
+      "tr": "Sorgu kusurlu bir sanat, birlikte öğrendiğimiz gibi, ama artık ilahiliğin sahte olduğunu kanıtlamanın daha iyi bir yolunu biliyorum. Viridi's Finger olarak bilinen ünlü bir Azmeri eserinin yerini öğrendim. Güya neredeyse her topraktan devasa bitkiler yetiştiriyor. Elimize geçince, Viridi's Finger'ın sahte olduğunu bir kez ve herkes için kanıtlayıp yalancıları ifşa edebiliriz. Hazırlan, sürgün!"
+    },
+    {
+      "id": "NilesContractTwoEnd",
+      "topic": "Niles Contract Two End",
+      "en": "Hmm. Viridi's Finger did indeed cause enormous plants to grow. You know what that means, don't you?\r\n\r\nWe've fallen into one of their traps. Clearly, someone has created this to fool us. I don't know whether it is some unknown species of plant, or some sort of hypnotizer, or perhaps some sort of illusion machine, but Viridi's Finger is too dangerous. I shall destroy it, so that no one else will ever be fooled by it again!",
+      "tr": "Hmm. Viridi's Finger gerçekten devasa bitkiler büyüttü. Bunun ne demek olduğunu biliyorsun, değil mi?\r\n\r\nTuzaklarından birine düştük. Belli ki biri bunu bizi kandırmak için yaratmış. Bilinmeyen bir bitki türü mü, bir tür hipnozcu mu, yoksa bir çeşit illüzyon makinesi mi bilmiyorum, ama Viridi's Finger çok tehlikeli. Onu yok edeceğim ki bir daha kimse onunla kandırılmasın!"
+    },
+    {
+      "id": "NilesTheTruth",
+      "topic": "Niles The Truth",
+      "en": "It seems only I am privy to the truth of this world. Innocence doesn't exist, Sin doesn't exist, and the Templar faith is a lie. You can tell them I said so. I'll go down shouting it! And the Karui and Maraketh gods are probably fake, too. It's all a scam, you see. A convenient belief system to keep the rabble in check. The Karui way, Maraketh tradition, the Templars' militant faith, and the Azmeri—well, they're fine actually. Inoffensive. You won't catch me living in the forest, though.",
+      "tr": "Görünüşe göre dünyanın gerçeğinden yalnızca ben haberdarım. Innocence yok, Sin yok ve Tapınakçı inancı bir yalan. Onlara öyle dediğimi söyleyebilirsin. Bunu bağıra bağıra öleceğim! Ve Karui ile Maraketh tanrıları da muhtemelen sahte. Hepsi bir dolandırıcılık, bak. Ayaktakımını kontrol altında tutmak için kullanışlı bir inanç sistemi. Karui yolu, Maraketh geleneği, Tapınakçıların militan inancı ve Azmeri; şey, onlar aslında iyi. Zararsız. Beni ormanda yaşarken yakalayamazsın yine de."
+    },
+    {
+      "id": "NilesGodslayer",
+      "topic": "Niles Godslayer",
+      "en": "I don't know how you convinced a city full of people that you slew some sort of rampaging god, but I've seen artists' depictions of Kitava's supposed rampage. There is no way that the ground could support a being that large. Did you see the footprints? Clearly fake, carved by Templar artisans to deceive the populace. The river of blood was accomplished with diluted crimson mud from the Plains of Vastiri. It's really quite simple when you think about it.\r\n\r\nAs for your own experience, there are records of gasses seeping from the crypts that once caused a whole village to believe they were fish. They flopped on the ground, gasping for air. They even died! Have you considered you may be a victim of a similar occurrence?",
+      "tr": "Bir şehir dolusu insanı bir tür çılgın tanrıyı öldürdüğüne nasıl ikna ettin bilmiyorum, ama Kitava'nın sözde öfkesinin sanatçı çizimlerini gördüm. Zeminin o kadar büyük bir varlığı taşıması mümkün değil. Ayak izlerini gördün mü? Halkı kandırmak için Tapınakçı zanaatkârlarının yonttuğu belli ki sahte. Kan nehri Plains of Vastiri'den seyreltilmiş kızıl çamurla yapılmış. Düşününce aslında oldukça basit.\r\n\r\nKendi tecrübene gelince, mezarlardan sızan gazların bir zamanlar bütün bir köyü kendini balık sandırdığına dair kayıtlar var. Yerde debelenip nefes nefese kaldılar. Hatta öldüler! Benzer bir olayın kurbanı olabileceğini düşündün mü?"
+    },
+    {
+      "id": "NilesOutThere",
+      "topic": "Niles Out There",
+      "en": "When I was younger, I served next to some very powerful men. I once caught a stray thought from the High Templar Venarius. A simple picture, nothing more, possible to perceive only because of his overwhelming fear at that moment. I have to assume he was insane, because the image he had in mind was that of a single beleaguered jewel adrift on an ocean of madness. If that was how I saw the world, it would almost be a comfort to believe in gods. At least then there would be somebody who could stand against the tide... but even then... against what I saw...\r\nJust an old man's idle fears. Pay no mind.",
+      "tr": "Gençken çok güçlü adamların yanında görev yaptım. Bir keresinde Yüce Tapınakçı Venarius'tan başıboş bir düşünce yakaladım. Basit bir görüntü, fazlası değil, yalnızca o andaki ezici korkusu sayesinde algılanabilecek bir şey. Delirmiş olduğunu varsaymak zorundayım, çünkü aklındaki görüntü, çılgınlık okyanusunda sürüklenen yapayalnız, kuşatılmış bir mücevherdi. Dünyayı öyle görseydim, tanrılara inanmak neredeyse teselli olurdu. En azından gelgite karşı durabilecek biri olurdu... ama yine de... gördüğüm şeye karşı...\r\nSadece yaşlı bir adamın boş korkuları. Aldırma."
+    },
+    {
+      "id": "NilesContractSelectedOne",
+      "topic": "Niles Contract Selected One",
+      "en": "Together we shall seek the truth.",
+      "tr": "Birlikte gerçeği arayacağız."
+    },
+    {
+      "id": "NilesContractSelectedTwo",
+      "topic": "Niles Contract Selected Two",
+      "en": "Time for us mortals to take action.",
+      "tr": "Biz ölümlülerin harekete geçme zamanı."
+    },
+    {
+      "id": "NilesContractSelectedThree",
+      "topic": "Niles Contract Selected Three",
+      "en": "We shall dispel many lies.",
+      "tr": "Birçok yalanı dağıtacağız."
+    },
+    {
+      "id": "NilesBlueprintSelectedOne",
+      "topic": "Niles Blueprint Selected One",
+      "en": "I knew you were going to pick me.",
+      "tr": "Beni seçeceğini biliyordum."
+    },
+    {
+      "id": "NilesBlueprintSelectedTwo",
+      "topic": "Niles Blueprint Selected Two",
+      "en": "I'll make them dance like puppets.",
+      "tr": "Onları kukla gibi oynatacağım."
+    },
+    {
+      "id": "NilesBlueprintSelectedThree",
+      "topic": "Niles Blueprint Selected Three",
+      "en": "Oh, I'm on this team?",
+      "tr": "Ah, ben bu takımda mıyım?"
+    },
+    {
+      "id": "SelectionBanterKuraiNilesReply",
+      "topic": "Selection Banter Kurai Niles Reply",
+      "en": "Another ill-advised plan?",
+      "tr": "Bir akılsız plan daha mı?"
+    },
+    {
+      "id": "SelectionBanterKuraiNilesReplyTwo",
+      "topic": "Selection Banter Kurai Niles Reply Two",
+      "en": "Then I assume I'll get stabbed again.",
+      "tr": "O halde herhalde yine bıçaklanacağım."
+    },
+    {
+      "id": "SelectionBanterKuraiNilesReplyThree",
+      "topic": "Selection Banter Kurai Niles Reply Three",
+      "en": "Yes, yes...",
+      "tr": "Evet, evet..."
+    },
+    {
+      "id": "NilesEntryBanterOne",
+      "topic": "Niles Entry Banter One",
+      "en": "You handle the killing, and we'll do just fine.",
+      "tr": "Sen öldürme işini hallet, biz de gayet iyi gideriz."
+    },
+    {
+      "id": "NilesEntryBanterTwo",
+      "topic": "Niles Entry Banter Two",
+      "en": "Mortal planning is all we have. There is no fate.",
+      "tr": "Elimizdeki tek şey ölümlü planlama. Kader yok."
+    },
+    {
+      "id": "NilesEntryBanterThree",
+      "topic": "Niles Entry Banter Three",
+      "en": "This will go as well as all our other misadventures.",
+      "tr": "Bu, diğer tüm talihsizliklerimiz kadar iyi gidecek."
+    },
+    {
+      "id": "NilesEntryBanterFour",
+      "topic": "Niles Entry Banter Four",
+      "en": "I have a bad feeling about this one.",
+      "tr": "Bu konuda kötü bir his var içimde."
+    },
+    {
+      "id": "NilesEntryBanterFive",
+      "topic": "Niles Entry Banter Five",
+      "en": "I sense a violent intent. Good, very good.",
+      "tr": "Şiddetli bir niyet seziyorum. İyi, çok iyi."
+    },
+    {
+      "id": "NilesExitBanterOne",
+      "topic": "Niles Exit Banter One",
+      "en": "That made me nostalgic for my interrogator days.",
+      "tr": "Bu bana sorgucu günlerimi özletti."
+    },
+    {
+      "id": "NilesExitBanterTwo",
+      "topic": "Niles Exit Banter Two",
+      "en": "Hah! I survived! A great many betting rogues just lost a great many markers.",
+      "tr": "Hah! Hayatta kaldım! Bahse giren bir sürü haydut bir sürü marker kaybetti."
+    },
+    {
+      "id": "NilesExitBanterThree",
+      "topic": "Niles Exit Banter Three",
+      "en": "I'm going to sleep in tomorrow. I've earned it.",
+      "tr": "Yarın geç kalkacağım. Hak ettim."
+    },
+    {
+      "id": "NilesExitBanterFour",
+      "topic": "Niles Exit Banter Four",
+      "en": "Nothing quite like the thrill of avoiding death one more day!",
+      "tr": "Ölümden bir gün daha kaçmanın heyecanı gibisi yok!"
+    },
+    {
+      "id": "NilesExitBanterFive",
+      "topic": "Niles Exit Banter Five",
+      "en": "It's time for some mead.",
+      "tr": "Bal şarabı vakti."
+    }
+  ]
+}

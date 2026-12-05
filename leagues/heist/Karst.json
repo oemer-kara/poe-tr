@@ -1,0 +1,864 @@
+{
+  "npc": "Karst",
+  "league": "heist",
+  "dialogues": [
+    {
+      "id": "EntryBanterTullinaKarstReply",
+      "topic": "Entry Banter Tullina Karst Reply",
+      "en": "Yeah. Unless things get bad, then scramble.",
+      "tr": "Evet. İşler kötüleşmezse. Kötüleşirse kaçışın."
+    },
+    {
+      "id": "EntryBanterKarstToTullina",
+      "topic": "Entry Banter Karst To Tullina",
+      "en": "'Ey Lina --",
+      "tr": "Hey Lina --"
+    },
+    {
+      "id": "EntryBanterKarstToTullinaTwo",
+      "topic": "Entry Banter Karst To Tullina Two",
+      "en": "-- you got spare picks just in case, right?",
+      "tr": "-- yedek maymuncuğun var, değil mi, ne olur ne olmaz?"
+    },
+    {
+      "id": "ExitBanterTullinaKarstReply",
+      "topic": "Exit Banter Tullina Karst Reply",
+      "en": "Yeah, round of applause, then a round of drinks.",
+      "tr": "Evet, önce alkış, sonra bir tur içki."
+    },
+    {
+      "id": "ExitBanterKarstToTullina",
+      "topic": "Exit Banter Karst To Tullina",
+      "en": "Nothin' like a good job well done, eh?",
+      "tr": "İyi yapılmış iş gibisi yok, ha?"
+    },
+    {
+      "id": "SelectionBanterTullinaKarstReply",
+      "topic": "Selection Banter Tullina Karst Reply",
+      "en": "Lin!",
+      "tr": "Lin!"
+    },
+    {
+      "id": "SelectionBanterTullinaKarstReplyTwo",
+      "topic": "Selection Banter Tullina Karst Reply Two",
+      "en": "How's the other half doin'?",
+      "tr": "Öbür yarı nasıl?"
+    },
+    {
+      "id": "SelectionBanterTullinaKarstReplyThree",
+      "topic": "Selection Banter Tullina Karst Reply Three",
+      "en": "Got it, Tulls.",
+      "tr": "Tamam, Tulls."
+    },
+    {
+      "id": "SelectionBanterTullinaKarstReplyFour",
+      "topic": "Selection Banter Tullina Karst Reply Four",
+      "en": "We'll have a catch-up later, ay?",
+      "tr": "Sonra bir toparlanalım, ha?"
+    },
+    {
+      "id": "SelectionBanterKarstToTullina",
+      "topic": "Selection Banter Karst To Tullina",
+      "en": "Tullina and Karst, together again at last! How ya doin' beautiful.",
+      "tr": "Tullina ve Karst, nihayet yine bir arada! Nasılsın güzelim."
+    },
+    {
+      "id": "SelectionBanterKarstToTullinaTwo",
+      "topic": "Selection Banter Karst To Tullina Two",
+      "en": "What else is new, eh?",
+      "tr": "Başka ne var ne yok, ha?"
+    },
+    {
+      "id": "ExitBanterKarstToAdiyah",
+      "topic": "Exit Banter Karst To Adiyah",
+      "en": "Adiyah, you've never looked more lovely. Take us home, yeah?",
+      "tr": "Adiyah, hiç bu kadar güzel görünmemiştin. Bizi eve götür, olur mu?"
+    },
+    {
+      "id": "ExitBanterAdiyahKarstReply",
+      "topic": "Exit Banter Adiyah Karst Reply",
+      "en": "I'm fine, beautiful! Top o' the world!",
+      "tr": "İyiyim, güzelim! Dünyanın tepesindeyim!"
+    },
+    {
+      "id": "EntryBanterTibbsKarstReply",
+      "topic": "Entry Banter Tibbs Karst Reply",
+      "en": "Why would you say that!? Now you've definitely jinxed us.",
+      "tr": "Neden öyle dedin!? Şimdi kesinlikle uğursuzluk getirdin."
+    },
+    {
+      "id": "EntryBanterKarstToTibbs",
+      "topic": "Entry Banter Karst To Tibbs",
+      "en": "Try not to hit your head on the way in, ay big boy?",
+      "tr": "İçeri girerken kafanı çarpmamaya bak, koca adam."
+    },
+    {
+      "id": "ExitBanterTibbsKarstReply",
+      "topic": "Exit Banter Tibbs Karst Reply",
+      "en": "Even Karst-...? Rude.",
+      "tr": "Karst bile mi-...? Terbiyesizlik."
+    },
+    {
+      "id": "ExitBanterKarstToTibbs",
+      "topic": "Exit Banter Karst To Tibbs",
+      "en": "Good stuff! Let's celebrate! First round is on Tibbs!",
+      "tr": "Güzel iş! Kutlayalım! İlk tur Tibbs'ten!"
+    },
+    {
+      "id": "SelectionBanterTibbsKarstReply",
+      "topic": "Selection Banter Tibbs Karst Reply",
+      "en": "There 'e is. Big boy Tibbs.",
+      "tr": "İşte geldi. Koca adam Tibbs."
+    },
+    {
+      "id": "SelectionBanterTibbsKarstReplyTwo",
+      "topic": "Selection Banter Tibbs Karst Reply Two",
+      "en": "Oh c'mon. Just havin' a little fun.",
+      "tr": "Ya hadi. Biraz eğleniyorum sadece."
+    },
+    {
+      "id": "SelectionBanterTibbsKarstReplyThree",
+      "topic": "Selection Banter Tibbs Karst Reply Three",
+      "en": "Tibbs is so tall, that he... uh... He's so tall, that...",
+      "tr": "Tibbs o kadar uzun ki, şey... O kadar uzun ki..."
+    },
+    {
+      "id": "SelectionBanterTibbsKarstReplyFour",
+      "topic": "Selection Banter Tibbs Karst Reply Four",
+      "en": "Just wait. He's so tall... that...",
+      "tr": "Bekle bir. O kadar uzun ki... şey..."
+    },
+    {
+      "id": "SelectionBanterTibbsKarstReplyFive",
+      "topic": "Selection Banter Tibbs Karst Reply Five",
+      "en": "... Look how tall Tibbs is everyone!",
+      "tr": "... Herkes Tibbs'in ne kadar uzun olduğuna baksın!"
+    },
+    {
+      "id": "SelectionBanterKarstToTibbs",
+      "topic": "Selection Banter Karst To Tibbs",
+      "en": "The big man's here!",
+      "tr": "Koca adam geldi!"
+    },
+    {
+      "id": "SelectionBanterKarstToTibbsTwo",
+      "topic": "Selection Banter Karst To Tibbs Two",
+      "en": "Oh! You're workin' this job too?",
+      "tr": "Ah! Sen de mi bu işte çalışıyorsun?"
+    },
+    {
+      "id": "SelectionBanterKarstToTibbsThree",
+      "topic": "Selection Banter Karst To Tibbs Three",
+      "en": "Guess the blood struggles to get all the way up to 'is brain, eh? eh?",
+      "tr": "Kan beynine kadar çıkmakta zorlanıyor herhalde, ha? ha?"
+    },
+    {
+      "id": "KarstFirstMission",
+      "topic": "Karst First Mission",
+      "en": "'Ello rookie! Found a few markers, did ya? Apparently the Boss sees somethin' in you, but we won't know for sure 'til you're on the wrong side of a lance. I'm Karst, and there's not a lock in this world that I can't open. All you have to do is make sure I live long enough to open 'em. Adiyah'll get us to the job, and I'll show ya the ropes. Don't get tangled in 'em, 'cause it ain't my job to cut you free.",
+      "tr": "Selam çaylak! Birkaç marker bulmuşsun, ha? Anlaşılan Patron sende bir şey görüyor, ama bir mızrağın yanlış tarafında kalana kadar emin olamayız. Ben Karst, bu dünyada açamayacağım kilit yok. Tek yapman gereken, onları açacak kadar yaşamamı sağlamak. Adiyah bizi işe götürür, ben de sana ipleri gösteririm. Onlara dolanma, çünkü seni kesip çıkarmak benim işim değil."
+    },
+    {
+      "id": "KarstEnterArea",
+      "topic": "Karst Enter Area",
+      "en": "First things first; Client wants us to find an urn. Reckons the mark has it locked up. Thing is, it's pretty suspicious if that's the only thing that goes missing. Not really our problem, but taking heat off the client makes us look good, and we get to keep whatever else we find. Get where I'm going with this?",
+      "tr": "Önce ilk iş: Müşteri bir urn bulmamızı istiyor. Hedefin onu kilit altında tuttuğunu sanıyor. Mesele şu ki, kaybolan tek şey o olursa bu çok şüpheli. Bizim sorunumuz değil, ama müşteriden sıcağı uzaklaştırmak bize iyi görünür, üstüne bulduğumuz her şeyi de biz alırız. Nereye varmaya çalıştığımı anladın mı?"
+    },
+    {
+      "id": "KarstFirstDoor",
+      "topic": "Karst First Door",
+      "en": "I'll pick any locks that get in our way. You keep me alive, yeah?",
+      "tr": "Yolumuza çıkan kilitleri ben açarım. Sen de beni hayatta tutarsın, tamam mı?"
+    },
+    {
+      "id": "KarstDoorOpen",
+      "topic": "Karst Door Open",
+      "en": "Hear that? We ain't alone. Place is crawling with guards. You're here to make sure they don't kill us both.",
+      "tr": "Duydun mu? Yalnız değiliz. Yer muhafız kaynıyor. Burada ikimizi de öldürmemeleri için varsın."
+    },
+    {
+      "id": "KarstAlertRaised",
+      "topic": "Karst Alert Raised",
+      "en": "Consider your actions, yeah? We don't want too much attention.",
+      "tr": "Hareketlerini düşün, tamam mı? Fazla dikkat çekmek istemiyoruz."
+    },
+    {
+      "id": "KarstNearObjective",
+      "topic": "Karst Near Objective",
+      "en": "Urn's on the other side of this door. Grab it so we can get out of here.",
+      "tr": "Urn bu kapının ötesinde. Kap da çıkalım."
+    },
+    {
+      "id": "KarstObjectiveObtained",
+      "topic": "Karst Objective Obtained",
+      "en": "Perfe--... Wait, hear that? We've been made. Grab what ya can and head out.",
+      "tr": "Mükem--... Dur, duydun mu? Fark edildik. Alabildiğini al ve çık."
+    },
+    {
+      "id": "KarstAfterAlert",
+      "topic": "Karst After Alert",
+      "en": "Back the way we came, rookie!",
+      "tr": "Geldiğimiz yoldan geri, çaylak!"
+    },
+    {
+      "id": "KarstAfterExit",
+      "topic": "Karst After Exit",
+      "en": "We're still breathin, rook, so you ain't done half bad. Take that urn to Faustus, yeah? He'll sort you out.",
+      "tr": "Hâlâ nefes alıyoruz, çaylak, yani hiç fena değildin. O urn'ü Faustus'a götür, tamam mı? O seni halleder."
+    },
+    {
+      "id": "KarstIntroduction",
+      "topic": "Karst Introduction",
+      "en": "I'm Karst. Rather than waste my youth readin', I put that time to better use. Now I can pick just about any lock you're likely to come across.",
+      "tr": "Ben Karst. Gençliğimi okumakla harcamak yerine o zamanı daha iyi kullandım. Artık karşına çıkabilecek hemen her kilidi açabilirim."
+    },
+    {
+      "id": "KarstAboutTheBoss",
+      "topic": "Karst About The Boss",
+      "en": "A man of style, the Boss. A thief of course wants to be rich and live a life of luxury, but once you hit a certain point of wealth, I imagine you might be motivated by other things.\r\n\r\nApparently, the Boss was living very comfortably indeed, but felt the need to challenge himself. He entered the First Bank of Theopolis in the middle of the day, entered the vault, and just started... movin' stuff around. Octavius family fortunes into the Maxius deposit box, Avarius riches split across every small safe, each of which he popped open as if there weren't even a lock on 'em. Mixing all the money up like it were caught in the tides. Then he goes and finds the records of deposits and withdrawals, and sets 'em on fire. Walks out like nothing happened.\r\n\r\nWell, of course the bank puts the fire out, but the records are gone. So they notify all the big customers, telling them to come in with their copy of the deposit slips... and wouldn't you know it, they're gone too. \r\n\r\nNo bloody idea how he pulled it off. 'Course, the bank and all the clients will deny it ever happened. Be foolish not to.",
+      "tr": "Patron tam bir şık adam. Bir hırsız tabii ki zengin olup lüks içinde yaşamak ister, ama belli bir servete ulaştın mı, başka şeylerin seni harekete geçirebileceğini düşünüyorum.\r\n\r\nAnlaşılan Patron gayet rahat yaşıyormuş, ama kendine meydan okuma ihtiyacı duymuş. Theopolis Birinci Bankası'na öğle vakti girmiş, kasaya girip öylece... eşyaları oradan oraya taşımaya başlamış. Octavius ailesinin serveti Maxius'un mevduat kutusuna, Avarius'un zenginlikleri her küçük kasaya dağıtılmış, hepsini sanki kilit yokmuş gibi açıvermiş. Tüm parayı gelgite kapılmış gibi karıştırmış. Sonra gidip mevduat ve çekim kayıtlarını bulmuş ve yakmış. Hiçbir şey olmamış gibi çıkıp gitmiş.\r\n\r\nTabii banka yangını söndürür, ama kayıtlar yok olmuştur. Bunun üzerine tüm büyük müşterilere haber verir, mevduat makbuzlarının kopyalarıyla gelmelerini söyler... ve bir de bakmışsın, onlar da yok.\r\n\r\nNasıl yaptığına dair hiçbir fikrim yok. Tabii banka da tüm müşteriler de bunun hiç olmadığını inkâr edecek. Etmemek aptallık olur."
+    },
+    {
+      "id": "KarstContractOne",
+      "topic": "Karst Contract One",
+      "en": "Got my contract, do ya? Ran with some low-life criminal scum in the back alleys of Oriath in my younger days. Real good blokes. Loyal to the last, or so I thought. Right before I was exiled, they beat me half to death and took off with my finest lock picks. If I'd had 'em when the Law came for me, I probably wouldn't be here, so in a sense, I 'spose I should be thankful, eh?\r\n\r\nWell I'm not. I want those picks back, and I spent a lot of markers to find out where they went. Now I know, and you're gonna help me get 'em.",
+      "tr": "Contract'ımı mı aldın? Gençliğimde Oriath'ın arka sokaklarında alçak suçlu pisliklerle takılırdım. Gerçekten iyi herifler. Sonuna kadar sadık, ya da ben öyle sanıyordum. Sürgüne gönderilmemden hemen önce beni yarı ölü dövdüler ve en güzel maymuncuklarımı alıp kaçtılar. Kanun beni almaya geldiğinde onlar elimde olsaydı muhtemelen burada olmazdım, yani bir bakıma, galiba minnettar olmam lazım, ha?\r\n\r\nDeğilim. O maymuncukları geri istiyorum ve nereye gittiklerini öğrenmek için bir sürü marker harcadım. Artık biliyorum ve onları geri almama yardım edeceksin."
+    },
+    {
+      "id": "KarstContractOneEnd",
+      "topic": "Karst Contract One End",
+      "en": "Strange. I thought having these picks back would make me feel whole again, but... \r\n\r\nWell, it's not your problem, rookie. Not yet.",
+      "tr": "Garip. Bu maymuncukları geri almak beni yeniden bütün hissettirir sanmıştım ama... \r\n\r\nNeyse, senin sorunun değil, çaylak. Henüz değil."
+    },
+    {
+      "id": "KarstContractTwo",
+      "topic": "Karst Contract Two",
+      "en": "Been good having my old picks back. Real good. Just not good enough. It's like there's a lock inside me, and not even my beautiful antique picks can open it. But I been thinkin' about it long and hard, and I reckon I know what might.\r\n\r\nRevenge.\r\n\r\nOne of me old crew recently got out of the game. Livin' a life of luxury now while everyone around him is suffering and strugglin' just to survive. That should've been my life, but he took it from me when he took my picks. I want to send him, and the rest of my old crew, a message. So, rather than take something, we're going to leave something. Something that'll put the fear of Sin into the lot of 'em.",
+      "tr": "Eski maymuncuklarımı geri almak güzel oldu. Gerçekten güzel. Sadece yeterince değil. İçimde bir kilit var gibi, güzelim antika maymuncuklarım bile açamıyor. Ama bunu uzun uzun düşündüm ve neyin açabileceğini bildiğimi sanıyorum.\r\n\r\nİntikam.\r\n\r\nEski ekibimden biri geçenlerde işi bıraktı. Şimdi etrafındaki herkes acı çeker, hayatta kalmak için mücadele ederken o lüks içinde yaşıyor. O hayat benim olmalıydı, ama maymuncuklarımı alırken onu benden aldı. Ona ve eski ekibimin geri kalanına bir mesaj yollamak istiyorum. Yani bir şey almak yerine, bir şey bırakacağız. Hepsine Sin'in korkusunu salacak bir şey."
+    },
+    {
+      "id": "KarstContractTwoEnd",
+      "topic": "Karst Contract Two End",
+      "en": "Bet you're wondering what happens now, eh? Interesting little toxin we left. Slowly fills the air, then the lungs. Never leaves the body. Just keeps building up. First you start feeling light headed. Then you start hearing things, start seeing things. Start getting paranoid. A day or two later, you feel tingly. The tingling turns to pain, and the pain keeps building until your heart just stops beating.\r\n\r\nI'd wash your hands if I was you.",
+      "tr": "Şimdi ne olacağını merak ediyorsundur, ha? Bıraktığımız ilginç küçük bir toksin. Yavaşça havayı doldurur, sonra ciğerleri. Vücuttan asla çıkmaz. Sadece birikir. Önce başın dönmeye başlar. Sonra bir şeyler duyarsın, bir şeyler görürsün. Paranoyaya kapılırsın. Bir iki gün sonra karıncalanma hissedersin. Karıncalanma ağrıya dönüşür ve ağrı, kalbin durana kadar artar.\r\n\r\nSen olsam ellerimi yıkardım."
+    },
+    {
+      "id": "KarstContractThree",
+      "topic": "Karst Contract Three",
+      "en": "Word of our last job has started gettin' round. Unfortunately, all the credit is goin' to an old rival of ours. That don't sit right with me. It's one thing to steal a man's property, but to steal a man's hard work? No, I ain't gonna let that stand.\r\n\r\nSo we're going to leave a little present at my ol' rival's abode. One of my prized lockpicks, dipped in the very same toxin.",
+      "tr": "Son işimizin haberi dolaşmaya başladı. Ne yazık ki bütün övgü eski bir rakibimize gidiyor. Bu bana yakışmıyor. Bir adamın malını çalmak bir şey, ama bir adamın emeğini çalmak? Hayır, buna izin vermem.\r\n\r\nO yüzden eski rakibimin evine küçük bir hediye bırakacağız. Değerli maymuncuklarımdan biri, aynı toksine batırılmış."
+    },
+    {
+      "id": "KarstContractThreeEnd",
+      "topic": "Karst Contract Three End",
+      "en": "You know what, rookie? I do believe I feel whole again. It's only a matter of time 'til that old rival of mine suffers the same fate as my traitorous crewmate. With both the bastards dead, and my pick the only common thread, the message is crystal clear:\r\n\r\nDon't steal from a thief.",
+      "tr": "Biliyor musun çaylak? Sanırım yeniden bütün hissediyorum. O eski rakibimin de hain ekip arkadaşımla aynı akıbete uğraması an meselesi. İki alçak da ölünce, ortak tek iplik maymuncuğum olunca, mesaj gayet açık:\r\n\r\nHırsızdan çalma."
+    },
+    {
+      "id": "IntroductionKarstToHuck",
+      "topic": "Introduction Karst To Huck",
+      "en": "Forgot to tell ya, bringing this lug with us on this job.",
+      "tr": "Söylemeyi unuttum, bu işe bu serseriyi de getiriyoruz."
+    },
+    {
+      "id": "IntroductionKarstToHuckTwo",
+      "topic": "Introduction Karst To Huck Two",
+      "en": "He's an absolute nutter. Ain't ya Huck?",
+      "tr": "Tam bir deli. Değil mi Huck?"
+    },
+    {
+      "id": "IntroductionKarstToHuckThree",
+      "topic": "Introduction Karst To Huck Three",
+      "en": "Absolute nutter. But useful.",
+      "tr": "Tam bir deli. Ama işe yarar."
+    },
+    {
+      "id": "KarstContractSelectOne",
+      "topic": "Karst Contract Select One",
+      "en": "Just keep me alive. I'll do the rest.",
+      "tr": "Sen beni hayatta tut yeter. Gerisini ben hallederim."
+    },
+    {
+      "id": "KarstContractSelectTwo",
+      "topic": "Karst Contract Select Two",
+      "en": "A job's a job.",
+      "tr": "İş iştir."
+    },
+    {
+      "id": "KarstContractSelectThree",
+      "topic": "Karst Contract Select Three",
+      "en": "Yeah, alright.",
+      "tr": "Evet, tamam."
+    },
+    {
+      "id": "KarstBlueprintSelectOne",
+      "topic": "Karst Blueprint Select One",
+      "en": "Hope this ain't all on me.",
+      "tr": "Umarım hepsi bana kalmaz."
+    },
+    {
+      "id": "KarstBlueprintSelectTwo",
+      "topic": "Karst Blueprint Select Two",
+      "en": "Keep it simple, yeah?",
+      "tr": "Basit tutalım, olur mu?"
+    },
+    {
+      "id": "KarstBlueprintSelectThree",
+      "topic": "Karst Blueprint Select Three",
+      "en": "Just don't get in my way.",
+      "tr": "Yoluma çıkma yeter."
+    },
+    {
+      "id": "KarstEntryBanterOne",
+      "topic": "Karst Entry Banter One",
+      "en": "Always get nostalgic before a job. Almost miss me ol' crew.",
+      "tr": "İşten önce hep nostaljik oluyorum. Eski ekibimi neredeyse özlüyorum."
+    },
+    {
+      "id": "KarstEntryBanterTwo",
+      "topic": "Karst Entry Banter Two",
+      "en": "Reckon I'll have a night out with the lads after this one. Can't remember the last time I blacked out.",
+      "tr": "Bundan sonra çocuklarla bir gece çıkarım herhalde. En son ne zaman kendimden geçtiğimi hatırlamıyorum."
+    },
+    {
+      "id": "KarstEntryBanterThree",
+      "topic": "Karst Entry Banter Three",
+      "en": "You're pretty quiet, eh exile? ... Yeah, you're pretty quiet. Good quality in a thief.",
+      "tr": "Pek sessizsin, ha sürgün? ... Evet, pek sessizsin. Bir hırsız için iyi özellik."
+    },
+    {
+      "id": "KarstEntryBanterFour",
+      "topic": "Karst Entry Banter Four",
+      "en": "If it starts gettin' hairy in there, you can handle yourself, yeah?",
+      "tr": "İçerisi çetrefilleşirse kendini idare edebilirsin, değil mi?"
+    },
+    {
+      "id": "KarstEntryBanterFive",
+      "topic": "Karst Entry Banter Five",
+      "en": "Things start going south in there, don't expect me to save you.",
+      "tr": "İşler yamulursa seni kurtarmamı bekleme."
+    },
+    {
+      "id": "KarstExitBanterOne",
+      "topic": "Karst Exit Banter One",
+      "en": "He does it again! Can anyone stop him! I sure bloody hope not.",
+      "tr": "Yine yaptı! Durduracak biri var mı! Umarım yoktur."
+    },
+    {
+      "id": "KarstExitBanterTwo",
+      "topic": "Karst Exit Banter Two",
+      "en": "And with that, the rookie was forever indebted to the mighty Karst!",
+      "tr": "Ve böylece çaylak, kudretli Karst'a sonsuza dek borçlu kaldı!"
+    },
+    {
+      "id": "KarstExitBanterThree",
+      "topic": "Karst Exit Banter Three",
+      "en": "Hope you didn't leave anything down there rook! We ain't going back!",
+      "tr": "Aşağıda bir şey bırakmadın umarım, çaylak! Geri dönmüyoruz!"
+    },
+    {
+      "id": "KarstExitBanterFour",
+      "topic": "Karst Exit Banter Four",
+      "en": "Ahh, my lovely Adiyah! How about a celebratory drink, on me.",
+      "tr": "Ahh, güzel Adiyah'ım! Bir kutlama içkisi nasıl olur, benden."
+    },
+    {
+      "id": "KarstExitBanterFive",
+      "topic": "Karst Exit Banter Five",
+      "en": "This one may've taken a few weeks off my life, but it was bloody worth it.",
+      "tr": "Bu iş ömrümden birkaç hafta almış olabilir, ama kesinlikle değdi."
+    },
+    {
+      "id": "EntryBanterKarstToIsla",
+      "topic": "Entry Banter Karst To Isla",
+      "en": "Oi Isla, what was that word again?",
+      "tr": "Hey Isla, o kelime neydi?"
+    },
+    {
+      "id": "EntryBanterKarstToIslaTwo",
+      "topic": "Entry Banter Karst To Isla Two",
+      "en": "Yeah. Let's keep it clamdestine, everyone.",
+      "tr": "Evet. Gizli saklı tutalım, herkes."
+    },
+    {
+      "id": "EntryBanterKarstToVinderi",
+      "topic": "Entry Banter Karst To Vinderi",
+      "en": "Vin, make sure you don't blow any powder near me, yeah?",
+      "tr": "Vin, yanımda barut patlatma, tamam mı?"
+    },
+    {
+      "id": "EntryBanterKarstToNenet",
+      "topic": "Entry Banter Karst To Nenet",
+      "en": "No hard feelins, Nenet. Promise.",
+      "tr": "Kırgınlık yok, Nenet. Söz."
+    },
+    {
+      "id": "EntryBanterKarstToNiles",
+      "topic": "Entry Banter Karst To Niles",
+      "en": "Gods I hope this goes smoothly.",
+      "tr": "Tanrılar, umarım sorunsuz geçer."
+    },
+    {
+      "id": "EntryBanterKarstToHuck",
+      "topic": "Entry Banter Karst To Huck",
+      "en": "Things go south in there, it's everyone for themselves.",
+      "tr": "İçerisi yamulursa herkes kendi başının çaresine bakar."
+    },
+    {
+      "id": "EntryBanterKarstToGianna",
+      "topic": "Entry Banter Karst To Gianna",
+      "en": "Stay loose. Think on your toes.",
+      "tr": "Gevşek ol. Anında düşün."
+    },
+    {
+      "id": "EntryBanterIslaKarstReply",
+      "topic": "Entry Banter Isla Karst Reply",
+      "en": "Here goes. ...Hear that? No? Taciturn, but deadly.",
+      "tr": "Başlıyoruz. ...Duydun mu? Hayır mı? Suskun ama ölümcül."
+    },
+    {
+      "id": "EntryBanterVinderiKarstReply",
+      "topic": "Entry Banter Vinderi Karst Reply",
+      "en": "No, follow the rookie.",
+      "tr": "Hayır, çaylağı takip edin."
+    },
+    {
+      "id": "EntryBanterVinderiKarstReplyTwo",
+      "topic": "Entry Banter Vinderi Karst Reply Two",
+      "en": "No, follow the rookie.",
+      "tr": "Hayır, çaylağı takip edin."
+    },
+    {
+      "id": "EntryBanterNenetKarstReply",
+      "topic": "Entry Banter Nenet Karst Reply",
+      "en": "Wish you'd pay that much attention to me.",
+      "tr": "Keşke bana da o kadar dikkat etseydin."
+    },
+    {
+      "id": "EntryBanterNilesKarstMockingReply",
+      "topic": "Entry Banter Niles Karst Mocking Reply",
+      "en": "Confidence, not cockiness, will ensure success.",
+      "tr": "Başarıyı özgüven sağlar, kendini beğenmişlik değil."
+    },
+    {
+      "id": "EntryBanterHuckKarstReply",
+      "topic": "Entry Banter Huck Karst Reply",
+      "en": "Not according to the rumours I heard about you.",
+      "tr": "Senin hakkında duyduğum söylentilere göre değil."
+    },
+    {
+      "id": "EntryBanterGiannaKarstReply",
+      "topic": "Entry Banter Gianna Karst Reply",
+      "en": "Was there a script? I didn't get one.",
+      "tr": "Bir senaryo var mıydı? Bana verilmedi."
+    },
+    {
+      "id": "ExitBanterKarstToIsla",
+      "topic": "Exit Banter Karst To Isla",
+      "en": "Triumph! Riches!",
+      "tr": "Zafer! Zenginlik!"
+    },
+    {
+      "id": "ExitBanterKarstToIslaTwo",
+      "topic": "Exit Banter Karst To Isla Two",
+      "en": "You tryin' to make me angry?",
+      "tr": "Beni kızdırmaya mı çalışıyorsun?"
+    },
+    {
+      "id": "ExitBanterKarstToVinderi",
+      "topic": "Exit Banter Karst To Vinderi",
+      "en": "Dunno 'bout you, but I'm ready to go home and celebrate.",
+      "tr": "Senin için bilmem, ama ben eve gidip kutlamaya hazırım."
+    },
+    {
+      "id": "ExitBanterKarstToNenet",
+      "topic": "Exit Banter Karst To Nenet",
+      "en": "See that, Nenet? See what you're missin' out on?",
+      "tr": "Gördün mü, Nenet? Neleri kaçırdığını gördün mü?"
+    },
+    {
+      "id": "ExitBanterKarstToNiles",
+      "topic": "Exit Banter Karst To Niles",
+      "en": "Make way, Adiyah. Karst needs to pray at the altar of beer.",
+      "tr": "Yol açın, Adiyah. Karst'ın bira sunağında dua etmesi gerek."
+    },
+    {
+      "id": "ExitBanterKarstToHuck",
+      "topic": "Exit Banter Karst To Huck",
+      "en": "Honestly didn't think we'd make it.",
+      "tr": "Dürüst olayım, başaracağımızı sanmamıştım."
+    },
+    {
+      "id": "ExitBanterKarstToGianna",
+      "topic": "Exit Banter Karst To Gianna",
+      "en": "Time to celebrate, yeah?",
+      "tr": "Kutlama vakti, ha?"
+    },
+    {
+      "id": "ExitBanterIslaKarstReply",
+      "topic": "Exit Banter Isla Karst Reply",
+      "en": "Oi, give your big brain a break, yeah? You earned it.",
+      "tr": "Hey, koca beynine biraz dinlenme ver, tamam mı? Hak ettin."
+    },
+    {
+      "id": "ExitBanterVinderiKarstReply",
+      "topic": "Exit Banter Vinderi Karst Reply",
+      "en": "We're done, Vindy-boy! Enjoy it!",
+      "tr": "Bitti, Vindy-oğlan! Tadını çıkar!"
+    },
+    {
+      "id": "ExitBanterNenetKarstReply",
+      "topic": "Exit Banter Nenet Karst Reply",
+      "en": "Nothin's ever good enough for you, eh?",
+      "tr": "Sana hiçbir şey yetmiyor, ha?"
+    },
+    {
+      "id": "ExitBanterNilesKarstReply",
+      "topic": "Exit Banter Niles Karst Reply",
+      "en": "Oh, give it a rest.",
+      "tr": "Ya bırak artık."
+    },
+    {
+      "id": "ExitBanterHuckKarstReply",
+      "topic": "Exit Banter Huck Karst Reply",
+      "en": "Why're you singling me out?",
+      "tr": "Neden beni hedef alıyorsun?"
+    },
+    {
+      "id": "ExitBanterGiannaKarstReply",
+      "topic": "Exit Banter Gianna Karst Reply",
+      "en": "And a drink!",
+      "tr": "Bir de içki!"
+    },
+    {
+      "id": "SelectionBanterKarstToKurai",
+      "topic": "Selection Banter Karst To Kurai",
+      "en": "Lady Kurai...",
+      "tr": "Leydi Kurai..."
+    },
+    {
+      "id": "SelectionBanterKarstToKuraiTwo",
+      "topic": "Selection Banter Karst To Kurai Two",
+      "en": "Will you be gracing us with your presence on this job?",
+      "tr": "Bu işte bizi varlığınızla onurlandıracak mısınız?"
+    },
+    {
+      "id": "SelectionBanterKarstToKuraiThree",
+      "topic": "Selection Banter Karst To Kurai Three",
+      "en": "What a shame.",
+      "tr": "Ne yazık."
+    },
+    {
+      "id": "SelectionBanterKarstToKuraiThreeB",
+      "topic": "Selection Banter Karst To Kurai Three B",
+      "en": "Can you make sure I get an extra cut then?",
+      "tr": "O zaman bana fazladan pay verebilir misin?"
+    },
+    {
+      "id": "SelectionBanterKarstToKuraiFour",
+      "topic": "Selection Banter Karst To Kurai Four",
+      "en": "Will not, or cannot?",
+      "tr": "Vermeyecek misin, veremeyecek misin?"
+    },
+    {
+      "id": "SelectionBanterKarstToIsla",
+      "topic": "Selection Banter Karst To Isla",
+      "en": "'Ello ello!",
+      "tr": "Selamlar selamlar!"
+    },
+    {
+      "id": "SelectionBanterKarstToIslaTwo",
+      "topic": "Selection Banter Karst To Isla Two",
+      "en": "I, uh, dunno what you're on about.",
+      "tr": "Ne, şey, ne dediğini bilmiyorum."
+    },
+    {
+      "id": "SelectionBanterKarstToIslaThree",
+      "topic": "Selection Banter Karst To Isla Three",
+      "en": "Alright, no need to harp on about it. Mosty pictures, anyway.",
+      "tr": "Tamam, bunu uzatmaya gerek yok. Zaten çoğu resim."
+    },
+    {
+      "id": "SelectionBanterKarstToIslaFour",
+      "topic": "Selection Banter Karst To Isla Four",
+      "en": "I said drop it, yeah? Don't need you lot thinkin' I'm the sort of person who reads a book for fun.",
+      "tr": "Bıraksana dedim, tamam mı? Zevk için kitap okuyan biri olduğumu düşünmenizi istemiyorum."
+    },
+    {
+      "id": "SelectionBanterKarstToVinderi",
+      "topic": "Selection Banter Karst To Vinderi",
+      "en": "Oi oi! Knew Vindy'd be on this one. Could smell him from upstairs!",
+      "tr": "Hey hey! Vindy'nin bu işte olacağını biliyordum. Üst kattan bile kokusunu aldım!"
+    },
+    {
+      "id": "SelectionBanterKarstToVinderiTwo",
+      "topic": "Selection Banter Karst To Vinderi Two",
+      "en": "And fish. Mostly fish, actually.",
+      "tr": "Ve balık. Çoğunlukla balık aslında."
+    },
+    {
+      "id": "SelectionBanterKarstToVinderiThree",
+      "topic": "Selection Banter Karst To Vinderi Three",
+      "en": "To hide the powder?",
+      "tr": "Barutu saklamak için mi?"
+    },
+    {
+      "id": "SelectionBanterKarstToVinderiFour",
+      "topic": "Selection Banter Karst To Vinderi Four",
+      "en": "The new blend. You bring a fish to hide the smell?",
+      "tr": "Yeni karışım. Kokuyu gizlemek için balık mı getiriyorsun?"
+    },
+    {
+      "id": "SelectionBanterKarstToVinderiFive",
+      "topic": "Selection Banter Karst To Vinderi Five",
+      "en": "...Maybe best to leave it, yeah?",
+      "tr": "...Belki bırakmak en iyisi, ha?"
+    },
+    {
+      "id": "SelectionBanterKarstToNenet",
+      "topic": "Selection Banter Karst To Nenet",
+      "en": "'Ello everyone.",
+      "tr": "Herkese selam."
+    },
+    {
+      "id": "SelectionBanterKarstToNenetTwo",
+      "topic": "Selection Banter Karst To Nenet Two",
+      "en": "Why're we bringing her along?",
+      "tr": "Onu neden getiriyoruz?"
+    },
+    {
+      "id": "SelectionBanterKarstToNenetThree",
+      "topic": "Selection Banter Karst To Nenet Three",
+      "en": "Shut up, Nenet.",
+      "tr": "Kapa çeneni, Nenet."
+    },
+    {
+      "id": "SelectionBanterKarstToNiles",
+      "topic": "Selection Banter Karst To Niles",
+      "en": "I'm here, I'm here.",
+      "tr": "Buradayım, buradayım."
+    },
+    {
+      "id": "SelectionBanterKarstToNilesTwo",
+      "topic": "Selection Banter Karst To Niles Two",
+      "en": "Lockpick. I don't make 'em, I break 'em.",
+      "tr": "Maymuncuk. Ben yapmam, kırarım onları."
+    },
+    {
+      "id": "SelectionBanterKarstToNilesThree",
+      "topic": "Selection Banter Karst To Niles Three",
+      "en": "Oh, what an incredible power! How ever does he do it?",
+      "tr": "Ah, ne inanılmaz bir güç! Nasıl yapıyor acaba?"
+    },
+    {
+      "id": "SelectionBanterKarstToNilesFour",
+      "topic": "Selection Banter Karst To Niles Four",
+      "en": "I'll show you a well-honed talent.",
+      "tr": "Sana iyi bilenmiş bir yetenek göstereyim."
+    },
+    {
+      "id": "SelectionBanterKarstToKuraiAboutNiles",
+      "topic": "Selection Banter Karst To Kurai About Niles",
+      "en": "Sorry, Ku.",
+      "tr": "Pardon, Ku."
+    },
+    {
+      "id": "SelectionBanterKarstToHuck",
+      "topic": "Selection Banter Karst To Huck",
+      "en": "Ready when you are.",
+      "tr": "Sen hazır olunca hazırım."
+    },
+    {
+      "id": "SelectionBanterKarstToKuraiAboutHuck",
+      "topic": "Selection Banter Karst To Kurai About Huck",
+      "en": "Of course.",
+      "tr": "Tabii ki."
+    },
+    {
+      "id": "SelectionBanterKarstToHuckTwo",
+      "topic": "Selection Banter Karst To Huck Two",
+      "en": "Such a snitch.",
+      "tr": "Tam bir ispiyoncu."
+    },
+    {
+      "id": "SelectionBanterKarstToKuraiAboutHuckTwo",
+      "topic": "Selection Banter Karst To Kurai About Huck Two",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "SelectionBanterKarstToGianna",
+      "topic": "Selection Banter Karst To Gianna",
+      "en": "Ello everyone. Particularly you, Gianna.",
+      "tr": "Herkese selam. Özellikle sana, Gianna."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaTwo",
+      "topic": "Selection Banter Karst To Gianna Two",
+      "en": "How about you an' I get ourselves a refreshing beverage after this job, ay? My treat.",
+      "tr": "Bu işten sonra sen ve ben ferahlatıcı bir içecek içsek, ne dersin? Benden."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaThree",
+      "topic": "Selection Banter Karst To Gianna Three",
+      "en": "Only the company of a beautiful young woman.",
+      "tr": "Sadece güzel bir genç kadının sohbeti."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaFour",
+      "topic": "Selection Banter Karst To Gianna Four",
+      "en": "I, uh, meant you.",
+      "tr": "Şey, seni kastetmiştim."
+    },
+    {
+      "id": "SelectionBanterKuraiKarstReply",
+      "topic": "Selection Banter Kurai Karst Reply",
+      "en": "Eh?",
+      "tr": "Ha?"
+    },
+    {
+      "id": "SelectionBanterKuraiKarstReplyTwo",
+      "topic": "Selection Banter Kurai Karst Reply Two",
+      "en": "Fine, fine. In my defense, the term bust is really misleading.",
+      "tr": "Tamam, tamam. Savunmama göre, büst kelimesi gerçekten yanıltıcı."
+    },
+    {
+      "id": "SelectionBanterKuraiKarstReplyThree",
+      "topic": "Selection Banter Kurai Karst Reply Three",
+      "en": "...Weeeell--",
+      "tr": "...Eeeee--"
+    },
+    {
+      "id": "SelectionBanterKuraiKarstReplyFour",
+      "topic": "Selection Banter Kurai Karst Reply Four",
+      "en": "Fair point, Lady Kurai. Fair point.",
+      "tr": "Haklı bir nokta, Leydi Kurai. Haklı bir nokta."
+    },
+    {
+      "id": "SelectionBanterIslaKarstReply",
+      "topic": "Selection Banter Isla Karst Reply",
+      "en": "'Ere she is! Come to bore all the guards to sleep?",
+      "tr": "İşte geldi! Bütün muhafızları sıkıntıdan uyutmaya mı geldin?"
+    },
+    {
+      "id": "SelectionBanterIslaKarstReplyTwo",
+      "topic": "Selection Banter Isla Karst Reply Two",
+      "en": "The-...",
+      "tr": "Şu-..."
+    },
+    {
+      "id": "SelectionBanterIslaKarstReplyThree",
+      "topic": "Selection Banter Isla Karst Reply Three",
+      "en": "... Isla, you making a drill for people's heads?",
+      "tr": "... Isla, insanların kafaları için matkap mı yapıyorsun?"
+    },
+    {
+      "id": "SelectionBanterVinderiKarstReply",
+      "topic": "Selection Banter Vinderi Karst Reply",
+      "en": "'Ello Vindy. How's old age treatin' you?",
+      "tr": "Selam Vindy. Yaşlılık nasıl gidiyor?"
+    },
+    {
+      "id": "SelectionBanterNenetKarstReply",
+      "topic": "Selection Banter Nenet Karst Reply",
+      "en": "What?! No one mentioned Nenet joining us.",
+      "tr": "Ne?! Kimse Nenet'in bize katılacağını söylemedi."
+    },
+    {
+      "id": "SelectionBanterNenetKarstReplyTwo",
+      "topic": "Selection Banter Nenet Karst Reply Two",
+      "en": "Well, I mean--",
+      "tr": "Yani, şey--"
+    },
+    {
+      "id": "SelectionBanterNenetKarstReplyThree",
+      "topic": "Selection Banter Nenet Karst Reply Three",
+      "en": "You don't need to--",
+      "tr": "Yapmana gerek--"
+    },
+    {
+      "id": "SelectionBanterNenetKarstReplyFour",
+      "topic": "Selection Banter Nenet Karst Reply Four",
+      "en": "Yeah, but--",
+      "tr": "Evet, ama--"
+    },
+    {
+      "id": "SelectionBanterNilesKarstReply",
+      "topic": "Selection Banter Niles Karst Reply",
+      "en": "No. Not him.",
+      "tr": "Hayır. O değil."
+    },
+    {
+      "id": "SelectionBanterNilesKarstReplyTwo",
+      "topic": "Selection Banter Niles Karst Reply Two",
+      "en": "No, I'm saying I don't want you along.",
+      "tr": "Hayır, seni istemediğimi söylüyorum."
+    },
+    {
+      "id": "SelectionBanterNilesKarstReplyThree",
+      "topic": "Selection Banter Niles Karst Reply Three",
+      "en": "Luckily for you.",
+      "tr": "Şansına."
+    },
+    {
+      "id": "SelectionBanterHuckKarstReply",
+      "topic": "Selection Banter Huck Karst Reply",
+      "en": "Blackguard.",
+      "tr": "Blackguard."
+    },
+    {
+      "id": "SelectionBanterHuckKarstReplyTwo",
+      "topic": "Selection Banter Huck Karst Reply Two",
+      "en": "You say that like it's a bad thing.",
+      "tr": "Sanki kötü bir şeymiş gibi söylüyorsun."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaFive",
+      "topic": "Selection Banter Karst To Gianna Five",
+      "en": "Ahh, my beautiful Gianna. It seems you and I shall be reconnoitering once more!",
+      "tr": "Ahh, güzel Gianna'm. Görünüşe göre sen ve ben yine keşfe çıkacağız!"
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaSix",
+      "topic": "Selection Banter Karst To Gianna Six",
+      "en": "Did you get my gift?",
+      "tr": "Hediyemi aldın mı?"
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaSeven",
+      "topic": "Selection Banter Karst To Gianna Seven",
+      "en": "No, the other gift.",
+      "tr": "Hayır, öbür hediyeyi."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaEight",
+      "topic": "Selection Banter Karst To Gianna Eight",
+      "en": "...N-...no, the-...",
+      "tr": "...H-...hayır, şu-..."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaNine",
+      "topic": "Selection Banter Karst To Gianna Nine",
+      "en": "No, the-...the, uh... krrshcrrl.",
+      "tr": "Hayır, şu-...şu, şey... krrşkrrl."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaTen",
+      "topic": "Selection Banter Karst To Gianna Ten",
+      "en": "The CAT SKULL.",
+      "tr": "KEDİ KAFATASI."
+    },
+    {
+      "id": "SelectionBanterKarstToGiannaEleven",
+      "topic": "Selection Banter Karst To Gianna Eleven",
+      "en": "I knew you'd love it.",
+      "tr": "Seveceğini biliyordum."
+    },
+    {
+      "id": "SelectionBanterTibbsKarstReplyFourB",
+      "topic": "Selection Banter Tibbs Karst Reply Four B",
+      "en": "... Look how tall Tibbs is everyone!",
+      "tr": "... Herkes Tibbs'in ne kadar uzun olduğuna baksın!"
+    }
+  ]
+}
