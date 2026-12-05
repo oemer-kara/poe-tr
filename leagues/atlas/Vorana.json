@@ -1,0 +1,366 @@
+{
+  "npc": "Vorana",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "VoranaEmerge",
+      "topic": "Vorana Emerge",
+      "en": "I will not rest until this land is cleansed!",
+      "tr": "Bu topraklar temizlenmeden dinlenmeyeceğim!"
+    },
+    {
+      "id": "VoranaPerishRandom",
+      "topic": "Vorana Perish Random",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "VoranaPerish2",
+      "topic": "Vorana Perish 2",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "VoranaPerish3",
+      "topic": "Vorana Perish 3",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "VoranaDeathWindRandom",
+      "topic": "Vorana Death Wind Random",
+      "en": "Death wind!",
+      "tr": "Ölüm rüzgârı!"
+    },
+    {
+      "id": "VoranaDeathWindRandom2",
+      "topic": "Vorana Death Wind Random 2",
+      "en": "Death wind!",
+      "tr": "Ölüm rüzgârı!"
+    },
+    {
+      "id": "VoranaDeathWindRandom3",
+      "topic": "Vorana Death Wind Random 3",
+      "en": "Death wind!",
+      "tr": "Ölüm rüzgârı!"
+    },
+    {
+      "id": "VoranaFallBeforeMeRandom",
+      "topic": "Vorana Fall Before Me Random",
+      "en": "Fall before me!",
+      "tr": "Önümde diz çök!"
+    },
+    {
+      "id": "VoranaFallBeforeMe2",
+      "topic": "Vorana Fall Before Me 2",
+      "en": "Fall before me!",
+      "tr": "Önümde diz çök!"
+    },
+    {
+      "id": "VoranaFallBeforeMe3",
+      "topic": "Vorana Fall Before Me 3",
+      "en": "Fall before me!",
+      "tr": "Önümde diz çök!"
+    },
+    {
+      "id": "VoranaCutYouDownRandom",
+      "topic": "Vorana Cut You Down Random",
+      "en": "I shall cut you down!",
+      "tr": "Seni biçeceğim!"
+    },
+    {
+      "id": "VoranaCutYouDown2",
+      "topic": "Vorana Cut You Down 2",
+      "en": "I shall cut you down!",
+      "tr": "Seni biçeceğim!"
+    },
+    {
+      "id": "VoranaCutYouDown3",
+      "topic": "Vorana Cut You Down 3",
+      "en": "I shall cut you down!",
+      "tr": "Seni biçeceğim!"
+    },
+    {
+      "id": "VoranaForTheKingRandom",
+      "topic": "Vorana For The King Random",
+      "en": "For the King!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "VoranaForTheKing2",
+      "topic": "Vorana For The King 2",
+      "en": "For the King!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "VoranaForTheKing3",
+      "topic": "Vorana For The King 3",
+      "en": "For the King!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "VoranaToTheDeathRandom",
+      "topic": "Vorana To The Death Random",
+      "en": "To the death!",
+      "tr": "Ölüme kadar!"
+    },
+    {
+      "id": "VoranaToTheDeath2",
+      "topic": "Vorana To The Death 2",
+      "en": "To the death!",
+      "tr": "Ölüme kadar!"
+    },
+    {
+      "id": "VoranaToTheDeath3",
+      "topic": "Vorana To The Death 3",
+      "en": "To the death!",
+      "tr": "Ölüme kadar!"
+    },
+    {
+      "id": "VoranaCullRandom",
+      "topic": "Vorana Cull Random",
+      "en": "Cull!",
+      "tr": "Ayıkla!"
+    },
+    {
+      "id": "VoranaCull2",
+      "topic": "Vorana Cull 2",
+      "en": "Cull!",
+      "tr": "Ayıkla!"
+    },
+    {
+      "id": "VoranaCull3",
+      "topic": "Vorana Cull 3",
+      "en": "Cull!",
+      "tr": "Ayıkla!"
+    },
+    {
+      "id": "VoranaCull4",
+      "topic": "Vorana Cull 4",
+      "en": "Cull!",
+      "tr": "Ayıkla!"
+    },
+    {
+      "id": "VoranaCull5",
+      "topic": "Vorana Cull 5",
+      "en": "Cull!",
+      "tr": "Ayıkla!"
+    },
+    {
+      "id": "VoranaReapRandom",
+      "topic": "Vorana Reap Random",
+      "en": "Reap!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "VoranaReap2",
+      "topic": "Vorana Reap 2",
+      "en": "Reap!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "VoranaReap3",
+      "topic": "Vorana Reap 3",
+      "en": "Reap!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "VoranaReap4",
+      "topic": "Vorana Reap 4",
+      "en": "Reap!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "VoranaReap5",
+      "topic": "Vorana Reap 5",
+      "en": "Reap!",
+      "tr": "Biç!"
+    },
+    {
+      "id": "VoranaReap6",
+      "topic": "Vorana Reap 6",
+      "en": "Rend!",
+      "tr": "Parçala!"
+    },
+    {
+      "id": "VoranaReap7",
+      "topic": "Vorana Reap 7",
+      "en": "Rend!",
+      "tr": "Parçala!"
+    },
+    {
+      "id": "VoranaReap8",
+      "topic": "Vorana Reap 8",
+      "en": "Rend!",
+      "tr": "Parçala!"
+    },
+    {
+      "id": "VoranaReap9",
+      "topic": "Vorana Reap 9",
+      "en": "Rend!",
+      "tr": "Parçala!"
+    },
+    {
+      "id": "VoranaReap10",
+      "topic": "Vorana Reap 10",
+      "en": "Black Scythe!",
+      "tr": "Kara Tırpan!"
+    },
+    {
+      "id": "VoranaReap11",
+      "topic": "Vorana Reap 11",
+      "en": "Black Scythe!",
+      "tr": "Kara Tırpan!"
+    },
+    {
+      "id": "VoranaReap12",
+      "topic": "Vorana Reap 12",
+      "en": "Black Scythe!",
+      "tr": "Kara Tırpan!"
+    },
+    {
+      "id": "VoranaDefeatRandom",
+      "topic": "Vorana Defeat Random",
+      "en": "What have I become... ?",
+      "tr": "Ne olmuşum ben... ?"
+    },
+    {
+      "id": "VoranaDefeat2",
+      "topic": "Vorana Defeat 2",
+      "en": "The stars... bring only doom...",
+      "tr": "Yıldızlar... yalnızca yıkım getirir..."
+    },
+    {
+      "id": "VoranaDefeat3",
+      "topic": "Vorana Defeat 3",
+      "en": "The stars... bring only doom...",
+      "tr": "Yıldızlar... yalnızca yıkım getirir..."
+    },
+    {
+      "id": "VoranaDefeat4",
+      "topic": "Vorana Defeat 4",
+      "en": "Medved...",
+      "tr": "Medved..."
+    },
+    {
+      "id": "VoranaDefeat5",
+      "topic": "Vorana Defeat 5",
+      "en": "Medved...",
+      "tr": "Medved..."
+    },
+    {
+      "id": "VoranaScytheRandom",
+      "topic": "Vorana Scythe Random",
+      "en": "Scythe!",
+      "tr": "Tırpan!"
+    },
+    {
+      "id": "VoranaScythe2",
+      "topic": "Vorana Scythe 2",
+      "en": "Scythe!",
+      "tr": "Tırpan!"
+    },
+    {
+      "id": "VoranaScythe3",
+      "topic": "Vorana Scythe 3",
+      "en": "Scythe!",
+      "tr": "Tırpan!"
+    },
+    {
+      "id": "VoranaScythe4",
+      "topic": "Vorana Scythe 4",
+      "en": "Scythe!",
+      "tr": "Tırpan!"
+    },
+    {
+      "id": "VoranaDarkScytheRandom",
+      "topic": "Vorana Dark Scythe Random",
+      "en": "Dark Scythe!",
+      "tr": "Karanlık Tırpan!"
+    },
+    {
+      "id": "VoranaDarkScythe2",
+      "topic": "Vorana Dark Scythe 2",
+      "en": "Dark Scythe!",
+      "tr": "Karanlık Tırpan!"
+    },
+    {
+      "id": "VoranaDarkScythe3",
+      "topic": "Vorana Dark Scythe 3",
+      "en": "Dark Scythe!",
+      "tr": "Karanlık Tırpan!"
+    },
+    {
+      "id": "VoranaDarkScythe4",
+      "topic": "Vorana Dark Scythe 4",
+      "en": "Dark Scythe!",
+      "tr": "Karanlık Tırpan!"
+    },
+    {
+      "id": "VoranaBloodreapRandom",
+      "topic": "Vorana Bloodreap Random",
+      "en": "Bloodreap!",
+      "tr": "Kan Biçer!"
+    },
+    {
+      "id": "VoranaBloodreap2",
+      "topic": "Vorana Bloodreap 2",
+      "en": "Bloodreap!",
+      "tr": "Kan Biçer!"
+    },
+    {
+      "id": "VoranaBloodreap3",
+      "topic": "Vorana Bloodreap 3",
+      "en": "Bloodreap!",
+      "tr": "Kan Biçer!"
+    },
+    {
+      "id": "VoranaBloodreap4",
+      "topic": "Vorana Bloodreap 4",
+      "en": "Bloodreap!",
+      "tr": "Kan Biçer!"
+    },
+    {
+      "id": "VoranaColdIronRandom",
+      "topic": "Vorana Cold Iron Random",
+      "en": "Cold iron!",
+      "tr": "Soğuk demir!"
+    },
+    {
+      "id": "VoranaColdIron2",
+      "topic": "Vorana Cold Iron 2",
+      "en": "Cold iron!",
+      "tr": "Soğuk demir!"
+    },
+    {
+      "id": "VoranaColdIron3",
+      "topic": "Vorana Cold Iron 3",
+      "en": "Cold iron!",
+      "tr": "Soğuk demir!"
+    },
+    {
+      "id": "VoranaMedvedRandom",
+      "topic": "Vorana Medved Random",
+      "en": "Medved...",
+      "tr": "Medved..."
+    },
+    {
+      "id": "VoranaMedved2",
+      "topic": "Vorana Medved 2",
+      "en": "Medved...",
+      "tr": "Medved..."
+    },
+    {
+      "id": "VoranaTheStarsRandom",
+      "topic": "Vorana The Stars Random",
+      "en": "The stars... bring only doom...",
+      "tr": "Yıldızlar... yalnızca yıkım getirir..."
+    },
+    {
+      "id": "VoranaTheStars2",
+      "topic": "Vorana The Stars 2",
+      "en": "The stars... bring only doom...",
+      "tr": "Yıldızlar... yalnızca yıkım getirir..."
+    }
+  ]
+}

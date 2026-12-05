@@ -1,0 +1,354 @@
+{
+  "npc": "TheInfiniteHunger",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "DoomBossBurrowStartRandom",
+      "topic": "Doom Boss Burrow Start Random",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "DoomBossBurrowStart2",
+      "topic": "Doom Boss Burrow Start 2",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "DoomBossBurrowStart3",
+      "topic": "Doom Boss Burrow Start 3",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "DoomBossBurrowEndRandom",
+      "topic": "Doom Boss Burrow End Random",
+      "en": "Feast!\r\n",
+      "tr": "Şölen!\r\n"
+    },
+    {
+      "id": "DoomBossBurrowEnd2",
+      "topic": "Doom Boss Burrow End 2",
+      "en": "Feast!\r\n",
+      "tr": "Şölen!\r\n"
+    },
+    {
+      "id": "DoomBossBurrowEnd3",
+      "topic": "Doom Boss Burrow End 3",
+      "en": "Feast!\r\n",
+      "tr": "Şölen!\r\n"
+    },
+    {
+      "id": "DoomBossBurrowEnd4",
+      "topic": "Doom Boss Burrow End 4",
+      "en": "Feast!\r\n",
+      "tr": "Şölen!\r\n"
+    },
+    {
+      "id": "DoomBossCrunchRandom",
+      "topic": "Doom Boss Crunch Random",
+      "en": "Crunch!\r\n",
+      "tr": "Çatır çutur!\r\n"
+    },
+    {
+      "id": "DoomBossCrunch2",
+      "topic": "Doom Boss Crunch 2",
+      "en": "Crunch!\r\n",
+      "tr": "Çatır çutur!\r\n"
+    },
+    {
+      "id": "DoomBossCrunch3",
+      "topic": "Doom Boss Crunch 3",
+      "en": "Crunch!\r\n",
+      "tr": "Çatır çutur!\r\n"
+    },
+    {
+      "id": "DoomBossDashStartRandom",
+      "topic": "Doom Boss Dash Start Random",
+      "en": "Cull!\r\n",
+      "tr": "Ayıkla!\r\n"
+    },
+    {
+      "id": "DoomBossDashStart2",
+      "topic": "Doom Boss Dash Start 2",
+      "en": "Cull!\r\n",
+      "tr": "Ayıkla!\r\n"
+    },
+    {
+      "id": "DoomBossDashStart3",
+      "topic": "Doom Boss Dash Start 3",
+      "en": "Slaughter!",
+      "tr": "Katliam!"
+    },
+    {
+      "id": "DoomBossDashStart4",
+      "topic": "Doom Boss Dash Start 4",
+      "en": "Slaughter!",
+      "tr": "Katliam!"
+    },
+    {
+      "id": "DoomBossDashStart5",
+      "topic": "Doom Boss Dash Start 5",
+      "en": "Slaughter!",
+      "tr": "Katliam!"
+    },
+    {
+      "id": "DoomBossDefeatedRandom",
+      "topic": "Doom Boss Defeated Random",
+      "en": "The pain... never ends...",
+      "tr": "Acı... hiç bitmiyor..."
+    },
+    {
+      "id": "DoomBossDefeated2",
+      "topic": "Doom Boss Defeated 2",
+      "en": "The pain... never ends...",
+      "tr": "Acı... hiç bitmiyor..."
+    },
+    {
+      "id": "DoomBossDefeated3",
+      "topic": "Doom Boss Defeated 3",
+      "en": "Death... is meaningless...\r\n",
+      "tr": "Ölüm... anlamsız...\r\n"
+    },
+    {
+      "id": "DoomBossDefeated4",
+      "topic": "Doom Boss Defeated 4",
+      "en": "Death... is meaningless...\r\n",
+      "tr": "Ölüm... anlamsız...\r\n"
+    },
+    {
+      "id": "DoomBossIntroRandom",
+      "topic": "Doom Boss Intro Random",
+      "en": "Foolish Maven, come to feed me her champion!",
+      "tr": "Aptal Maven, şampiyonunu bana yem etmeye gelmiş!"
+    },
+    {
+      "id": "DoomBossIntro2",
+      "topic": "Doom Boss Intro 2",
+      "en": "Foolish Maven, come to feed me her champion!",
+      "tr": "Aptal Maven, şampiyonunu bana yem etmeye gelmiş!"
+    },
+    {
+      "id": "DoomBossIntro3",
+      "topic": "Doom Boss Intro 3",
+      "en": "Your champion looks delicious.\r\n",
+      "tr": "Şampiyonun lezzetli görünüyor.\r\n"
+    },
+    {
+      "id": "DoomBossIntro4",
+      "topic": "Doom Boss Intro 4",
+      "en": "Your champion looks delicious.\r\n",
+      "tr": "Şampiyonun lezzetli görünüyor.\r\n"
+    },
+    {
+      "id": "DoomBossPLayerDeathRandom",
+      "topic": "Doom Boss PLayer Death Random",
+      "en": "A feast of muscle and bone!",
+      "tr": "Kas ve kemikten bir şölen!"
+    },
+    {
+      "id": "DoomBossPLayerDeath2",
+      "topic": "Doom Boss PLayer Death 2",
+      "en": "A feast of muscle and bone!",
+      "tr": "Kas ve kemikten bir şölen!"
+    },
+    {
+      "id": "DoomBossPLayerDeath3",
+      "topic": "Doom Boss PLayer Death 3",
+      "en": "A feast of muscle and bone!",
+      "tr": "Kas ve kemikten bir şölen!"
+    },
+    {
+      "id": "DoomBossPLayerDeath4",
+      "topic": "Doom Boss PLayer Death 4",
+      "en": "A feast of muscle and bone!",
+      "tr": "Kas ve kemikten bir şölen!"
+    },
+    {
+      "id": "DoomBossPulveriseRandom",
+      "topic": "Doom Boss Pulverise Random",
+      "en": "Pulverise!",
+      "tr": "Ez!"
+    },
+    {
+      "id": "DoomBossPulverise2",
+      "topic": "Doom Boss Pulverise 2",
+      "en": "Pulverise!",
+      "tr": "Ez!"
+    },
+    {
+      "id": "DoomBossScapingTarpitRandom",
+      "topic": "Doom Boss Scaping Tarpit Random",
+      "en": "The Tangle will not be denied!",
+      "tr": "Tangle'ı kimse durduramaz!"
+    },
+    {
+      "id": "DoomBossScapingTarpit2",
+      "topic": "Doom Boss Scaping Tarpit 2",
+      "en": "The Tangle will not be denied!",
+      "tr": "Tangle'ı kimse durduramaz!"
+    },
+    {
+      "id": "DoomBossScapingTarpit3",
+      "topic": "Doom Boss Scaping Tarpit 3",
+      "en": "The Tangle will not be denied!",
+      "tr": "Tangle'ı kimse durduramaz!"
+    },
+    {
+      "id": "DoomBossSlamRandom",
+      "topic": "Doom Boss Slam Random",
+      "en": "Obliterate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "DoomBossSlam2",
+      "topic": "Doom Boss Slam 2",
+      "en": "Obliterate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "DoomBossSlam3",
+      "topic": "Doom Boss Slam 3",
+      "en": "Obliterate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "DoomBossSlam4",
+      "topic": "Doom Boss Slam 4",
+      "en": "Obliterate!",
+      "tr": "Yok et!"
+    },
+    {
+      "id": "DoomBossSlam5",
+      "topic": "Doom Boss Slam 5",
+      "en": "Mash!",
+      "tr": "Püre yap!"
+    },
+    {
+      "id": "DoomBossSlam6",
+      "topic": "Doom Boss Slam 6",
+      "en": "Mash!",
+      "tr": "Püre yap!"
+    },
+    {
+      "id": "DoomBossSlam7",
+      "topic": "Doom Boss Slam 7",
+      "en": "Mash!",
+      "tr": "Püre yap!"
+    },
+    {
+      "id": "DoomBossSmashRandom",
+      "topic": "Doom Boss Smash Random",
+      "en": "Smash!",
+      "tr": "Parçala!"
+    },
+    {
+      "id": "DoomBossSmash2",
+      "topic": "Doom Boss Smash 2",
+      "en": "Smash!",
+      "tr": "Parçala!"
+    },
+    {
+      "id": "DoomBossSmash3",
+      "topic": "Doom Boss Smash 3",
+      "en": "Smash!",
+      "tr": "Parçala!"
+    },
+    {
+      "id": "DoomBossTauntRandom",
+      "topic": "Doom Boss Taunt Random",
+      "en": "The Tangle will feast upon this realm forever.",
+      "tr": "Tangle bu diyarı sonsuza dek yiyip bitirecek."
+    },
+    {
+      "id": "DoomBossTaunt2",
+      "topic": "Doom Boss Taunt 2",
+      "en": "The Tangle will feast upon this realm forever.",
+      "tr": "Tangle bu diyarı sonsuza dek yiyip bitirecek."
+    },
+    {
+      "id": "DoomBossTaunt3",
+      "topic": "Doom Boss Taunt 3",
+      "en": "The Tangle will feast upon this realm forever.",
+      "tr": "Tangle bu diyarı sonsuza dek yiyip bitirecek."
+    },
+    {
+      "id": "DoomBossTaunt4",
+      "topic": "Doom Boss Taunt 4",
+      "en": "There is no escape.\r\n",
+      "tr": "Kaçış yok.\r\n"
+    },
+    {
+      "id": "DoomBossTaunt5",
+      "topic": "Doom Boss Taunt 5",
+      "en": "There is no escape.\r\n",
+      "tr": "Kaçış yok.\r\n"
+    },
+    {
+      "id": "DoomBossTaunt6",
+      "topic": "Doom Boss Taunt 6",
+      "en": "There is no escape.\r\n",
+      "tr": "Kaçış yok.\r\n"
+    },
+    {
+      "id": "DoomBossVomitRandom",
+      "topic": "Doom Boss Vomit Random",
+      "en": "Digestion!\r\n",
+      "tr": "Sindirim!\r\n"
+    },
+    {
+      "id": "DoomBossVomit2",
+      "topic": "Doom Boss Vomit 2",
+      "en": "Digestion!\r\n",
+      "tr": "Sindirim!\r\n"
+    },
+    {
+      "id": "DoomBossVomit3",
+      "topic": "Doom Boss Vomit 3",
+      "en": "Melt!",
+      "tr": "Erit!"
+    },
+    {
+      "id": "DoomBossVomit4",
+      "topic": "Doom Boss Vomit 4",
+      "en": "Melt!",
+      "tr": "Erit!"
+    },
+    {
+      "id": "DoomBossVomit5",
+      "topic": "Doom Boss Vomit 5",
+      "en": "Melt!",
+      "tr": "Erit!"
+    },
+    {
+      "id": "DoomBossDashEndRandom",
+      "topic": "Doom Boss Dash End Random",
+      "en": "Trample!",
+      "tr": "Çiğne!"
+    },
+    {
+      "id": "DoomBossDashEnd2",
+      "topic": "Doom Boss Dash End 2",
+      "en": "Trample!",
+      "tr": "Çiğne!"
+    },
+    {
+      "id": "DoomBossDashEnd3",
+      "topic": "Doom Boss Dash End 3",
+      "en": "Crush!\r\n",
+      "tr": "Ez geç!\r\n"
+    },
+    {
+      "id": "DoomBossDashEnd4",
+      "topic": "Doom Boss Dash End 4",
+      "en": "Crush!\r\n",
+      "tr": "Ez geç!\r\n"
+    },
+    {
+      "id": "DoomBossDashEnd5",
+      "topic": "Doom Boss Dash End 5",
+      "en": "Crush!\r\n",
+      "tr": "Ez geç!\r\n"
+    }
+  ]
+}

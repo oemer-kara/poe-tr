@@ -1,0 +1,156 @@
+{
+  "npc": "ZanaCombat",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "ZanaElderBossWarning",
+      "topic": "Zana Elder Boss Warning",
+      "en": "To me, exile! Quickly!",
+      "tr": "Bana gel, sürgün! Çabuk!"
+    },
+    {
+      "id": "SynthesisTipZanaInterrupt",
+      "topic": "Synthesis Tip Zana Interrupt",
+      "en": "Apologies for the intrusion, exile, but when we found my father's memory fragment, I thought we could explore it with Cavas' help... Now I know what a mistake that would have been. Cavas has altered this memory and he has likely been altering many others.",
+      "tr": "Bölünme için özür dilerim, sürgün, ama babamın anı parçasını bulduğumuzda Cavas'ın yardımıyla keşfedebileceğimizi düşündüm... Şimdi bunun ne büyük bir hata olacağını anlıyorum. Cavas bu anıyı değiştirdi ve muhtemelen pek çoğunu değiştiriyor."
+    },
+    {
+      "id": "SynthesisTipZanaProvokeOne",
+      "topic": "Synthesis Tip Zana Provoke One",
+      "en": "Of course they do. You've made sure of that. You're no stranger to rewriting history... High Templar.",
+      "tr": "Elbette öyle. Bunu sen sağladın. Tarihi yeniden yazmaya yabancı değilsin... Yüce Tapınakçı."
+    },
+    {
+      "id": "SynthesisTipZanaProvokeTwo",
+      "topic": "Synthesis Tip Zana Provoke Two",
+      "en": "Yes.",
+      "tr": "Evet."
+    },
+    {
+      "id": "SynthesisTipZanaPlea",
+      "topic": "Synthesis Tip Zana Plea",
+      "en": "Stop! Can't you see what you're doing?",
+      "tr": "Dur! Ne yaptığını görmüyor musun?"
+    },
+    {
+      "id": "SynthesisTipZanaPleaTwo",
+      "topic": "Synthesis Tip Zana Plea Two",
+      "en": "... protect Wraeclast...?",
+      "tr": "... Wraeclast'ı korumak...?"
+    },
+    {
+      "id": "SynthesisTipZanaJustifyReply",
+      "topic": "Synthesis Tip Zana Justify Reply",
+      "en": "And what does that mean?",
+      "tr": "Bu ne demek?"
+    },
+    {
+      "id": "SynthesisTipZanaPleasThree",
+      "topic": "Synthesis Tip Zana Pleas Three",
+      "en": "Then we're on the same side. The entity that fed on your memories is doing the same thing to my father. Help us stop it!",
+      "tr": "O halde aynı taraftayız. Anılarınla beslenen varlık babama da aynısını yapıyor. Onu durdurmamıza yardım et!"
+    },
+    {
+      "id": "SynthesisTipZanaFlee",
+      "topic": "Synthesis Tip Zana Flee",
+      "en": "We won't let you get away!",
+      "tr": "Kaçmana izin vermeyeceğiz!"
+    },
+    {
+      "id": "ZanaSynthCavasEventA",
+      "topic": "Zana Synth Cavas Event A",
+      "en": "Apologies for the intrusion, exile, but when we found my father's memory fragment, I thought we could explore it with Cavas' help... Now I know what a mistake that would have been. Cavas has altered this memory and he has likely been altering many others.",
+      "tr": "Bölünme için özür dilerim, sürgün, ama babamın anı parçasını bulduğumuzda Cavas'ın yardımıyla keşfedebileceğimizi düşündüm... Şimdi bunun ne büyük bir hata olacağını anlıyorum. Cavas bu anıyı değiştirdi ve muhtemelen pek çoğunu değiştiriyor."
+    },
+    {
+      "id": "ZanaSynthCavasEventB",
+      "topic": "Zana Synth Cavas Event B",
+      "en": "Of course they do... you've made sure of that. You're no stranger to rewriting history... High Templar.",
+      "tr": "Elbette öyle... bunu sen sağladın. Tarihi yeniden yazmaya yabancı değilsin... Yüce Tapınakçı."
+    },
+    {
+      "id": "ZanaSynthCavasEventC",
+      "topic": "Zana Synth Cavas Event C",
+      "en": "Oh, yes.",
+      "tr": "Ah, evet."
+    },
+    {
+      "id": "ZanaSynthCavasEventD",
+      "topic": "Zana Synth Cavas Event D",
+      "en": "Stop! Can't you see what you're doing?\r\n",
+      "tr": "Dur! Ne yaptığını görmüyor musun?\r\n"
+    },
+    {
+      "id": "ZanaSynthCavasEventE",
+      "topic": "Zana Synth Cavas Event E",
+      "en": "... Protect Wraeclast?",
+      "tr": "... Wraeclast'ı korumak mı?"
+    },
+    {
+      "id": "ZanaSynthCavasEventF",
+      "topic": "Zana Synth Cavas Event F",
+      "en": "And what does that mean?",
+      "tr": "Bu ne demek?"
+    },
+    {
+      "id": "ZanaSynthCavasEventG",
+      "topic": "Zana Synth Cavas Event G",
+      "en": "Then we are on the same side. The entity that fed on your memories is doing the same thing to my father. Help us stop it!",
+      "tr": "O halde aynı taraftayız. Anılarınla beslenen varlık babama da aynısını yapıyor. Onu durdurmamıza yardım et!"
+    },
+    {
+      "id": "ZanaSynthUnstableElderRandom",
+      "topic": "Zana Synth Unstable Elder Random",
+      "en": "Exile, to me! That thing is about to explode!",
+      "tr": "Sürgün, bana gel! O şey patlamak üzere!"
+    },
+    {
+      "id": "ZanaSynthUnstableElder2",
+      "topic": "Zana Synth Unstable Elder 2",
+      "en": "It's too unstable, exile! Come here! Quickly!",
+      "tr": "Çok kararsız, sürgün! Buraya gel! Çabuk!"
+    },
+    {
+      "id": "ZanaSynthElderLastPhase",
+      "topic": "Zana Synth Elder Last Phase",
+      "en": "Exile, it's almost ready! Just a little longer.",
+      "tr": "Sürgün, neredeyse hazır! Biraz daha."
+    },
+    {
+      "id": "ZanaSynthElderSealing",
+      "topic": "Zana Synth Elder Sealing",
+      "en": "For the men and women who died fighting you...\r\nFor the children you fed upon...\r\nI banish you to the void between voids!\r\nMay you never be free!\r\n",
+      "tr": "Seninle savaşırken ölen erkekler ve kadınlar için...\r\nBeslendiğin çocuklar için...\r\nSeni boşluklar arasındaki boşluğa sürüyorum!\r\nBir daha asla özgür olma!\r\n"
+    },
+    {
+      "id": "ZanaSynthElderBulletHell",
+      "topic": "Zana Synth Elder Bullet Hell",
+      "en": "I'm hurt - I can't protect you right now!",
+      "tr": "Yaralandım, şu an seni koruyamıyorum!"
+    },
+    {
+      "id": "ZanaSynthElderProtectMe",
+      "topic": "Zana Synth Elder Protect Me",
+      "en": "Protect me while I seal the portal!",
+      "tr": "Ben portalı mühürlerken beni koru!"
+    },
+    {
+      "id": "ZanaSynthRoses",
+      "topic": "Zana Synth Roses",
+      "en": "Bloom!",
+      "tr": "Çiçek aç!"
+    },
+    {
+      "id": "ZanaSynthSpaceSlash",
+      "topic": "Zana Synth Space Slash",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "ZanaSynthBeam",
+      "topic": "Zana Synth Beam",
+      "en": "I've got your back, exile!",
+      "tr": "Arkandayım, sürgün!"
+    }
+  ]
+}

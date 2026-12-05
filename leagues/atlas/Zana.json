@@ -1,0 +1,1584 @@
+{
+  "npc": "Zana",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "ZanaMissionIntro",
+      "topic": "Zana Mission Intro",
+      "en": "I need your help checking and securing a map. I apologise for the intrusion, but it's somewhat urgent.",
+      "tr": "Bir haritayı kontrol edip güvenceye almak için yardımına ihtiyacım var. Bölünme için özür dilerim ama biraz acil."
+    },
+    {
+      "id": "MissionStrDexInt0GiveQuest2",
+      "topic": "Mission Str Dex Int 0Give Quest 2",
+      "en": "There is plenty of work to be done, and who knows how long before we all vanish into the void. Let's get to work.",
+      "tr": "Yapılacak çok iş var ve hepimizin boşluğa karışmasına ne kadar kaldığını kim bilir. Haydi işe koyulalım."
+    },
+    {
+      "id": "ZanaMissionComplete",
+      "topic": "Zana Mission Complete",
+      "en": "Every one of our forays into the Atlas makes our homes just a little bit safer. It may not mean much to you, but it means the world to me.",
+      "tr": "Atlas'a yaptığımız her akın evlerimizi biraz daha güvenli kılıyor. Senin için pek bir şey ifade etmeyebilir ama benim için dünyalara bedel."
+    },
+    {
+      "id": "ZanaMissionFailed",
+      "topic": "Zana Mission Failed",
+      "en": "Mistakes happen. I just hope the consequences aren't too dire.",
+      "tr": "Hatalar olur. Umarım sonuçları çok kötü olmaz."
+    },
+    {
+      "id": "MissionStrDexInt1Failed1",
+      "topic": "Mission Str Dex Int 1Failed 1",
+      "en": "Mistakes happen. I just hope the consequences aren't too dire.",
+      "tr": "Hatalar olur. Umarım sonuçları çok kötü olmaz."
+    },
+    {
+      "id": "MissionStrDexInt1Rewarded",
+      "topic": "Mission Str Dex Int 1Rewarded",
+      "en": "I'm busy. Let's talk later.",
+      "tr": "Meşgulüm. Sonra konuşalım."
+    },
+    {
+      "id": "MissionStrDexInt1GiveQuest",
+      "topic": "Mission Str Dex Int 1Give Quest",
+      "en": "Back for more? I could use a hand turning back the tides of madness.",
+      "tr": "Daha mı istiyorsun? Delilik dalgalarını püskürtmek için bir ele ihtiyacım var."
+    },
+    {
+      "id": "MissionStrDexInt1GiveReward",
+      "topic": "Mission Str Dex Int 1Give Reward",
+      "en": "Again, you prove yourself more than capable out in the atlas. I feel hopeful about this admittedly desperate alliance. I've got to take a closer look at a few of the strange corpses you left behind. I think they hold the key to what is happening.\r\n\r\nCome find me later in the Eternal Laboratory. I've collected some maps that could be useful for you.",
+      "tr": "Yine Atlas'ta fazlasıyla yetkin olduğunu kanıtladın. Bu çaresiz ittifak konusunda umutlu hissediyorum. Geride bıraktığın şu tuhaf cesetlerden birkaçına daha yakından bakmam gerek. Olanların anahtarı onlarda sanırım.\r\n\r\nSonra Eternal Laboratory'de beni bul. Senin işine yarayabilecek birkaç harita topladım."
+    },
+    {
+      "id": "MissionStrDexInt2GiveQuest1",
+      "topic": "Mission Str Dex Int 2Give Quest 1",
+      "en": "Whatever is out in the Atlas changing and augmenting the land is extraordinarily dangerous, and it's got the potential to spill out into our home. We need to put a stop to it. Head out there and see what you can find.",
+      "tr": "Atlas'ta araziyi değiştiren ve güçlendiren her ne varsa olağanüstü tehlikeli ve evimize taşma ihtimali var. Buna son vermeliyiz. Oraya git ve neler bulabileceğine bak."
+    },
+    {
+      "id": "MissionStrDexInt2GiveQuest2",
+      "topic": "Mission Str Dex Int 2Give Quest 2",
+      "en": "Every moment we spend talking is time better spent finding a way to protect our homes. Let's get to work.",
+      "tr": "Konuşarak geçirdiğimiz her an, evlerimizi korumanın yolunu bulmaya harcansa daha iyi olur. İşe koyulalım."
+    },
+    {
+      "id": "MissionStrDexInt2GiveQuest3",
+      "topic": "Mission Str Dex Int 2Give Quest 3",
+      "en": "Darkness looms on the horizon and we need to stop it. Let's get ready to work.",
+      "tr": "Ufukta karanlık bekliyor ve onu durdurmamız gerek. Hazırlanalım."
+    },
+    {
+      "id": "MissionStrDexInt2GiveQuest4",
+      "topic": "Mission Str Dex Int 2Give Quest 4",
+      "en": "Back for more? I could use a hand turning back the tides of madness.",
+      "tr": "Daha mı istiyorsun? Delilik dalgalarını püskürtmek için bir ele ihtiyacım var."
+    },
+    {
+      "id": "MissionStrDexInt2GiveReward",
+      "topic": "Mission Str Dex Int 2Give Reward",
+      "en": "Every successful expedition buys us a little more time. I just hope it's enough.",
+      "tr": "Her başarılı sefer bize biraz daha zaman kazandırıyor. Umarım yeter."
+    },
+    {
+      "id": "MissionStrDexInt2Rewarded1",
+      "topic": "Mission Str Dex Int 2Rewarded 1",
+      "en": "What you saw out there is... not a good sign. I need some time to think it over.",
+      "tr": "Orada gördüğün şey... iyiye işaret değil. Üzerinde düşünmem için biraz zamana ihtiyacım var."
+    },
+    {
+      "id": "MissionStrDexInt2Rewarded2",
+      "topic": "Mission Str Dex Int 2Rewarded 2",
+      "en": "I'm glad you're so eager to help, but I need more time to work out the next step.",
+      "tr": "Yardım etmeye bu kadar istekli olmana sevindim ama bir sonraki adımı çözmem için daha fazla zamana ihtiyacım var."
+    },
+    {
+      "id": "MissionStrDexInt2Rewarded3",
+      "topic": "Mission Str Dex Int 2Rewarded 3",
+      "en": "It's unwise to rush into places unknown so quickly. Let me formulate a plan, then we'll talk.",
+      "tr": "Bilinmeyen yerlere bu kadar çabuk atılmak akıllıca değil. Bir plan kurayım, sonra konuşuruz."
+    },
+    {
+      "id": "MissionStrDexInt2Rewarded4",
+      "topic": "Mission Str Dex Int 2Rewarded 4",
+      "en": "Your job for now is done. Go get some rest, and I'll figure out what's next.",
+      "tr": "Şimdilik işin bitti. Git biraz dinlen, bir sonraki adımı ben çözerim."
+    },
+    {
+      "id": "MissionStrDexInt3GiveReward1",
+      "topic": "Mission Str Dex Int 3Give Reward 1",
+      "en": "I was wrong to ever doubt you when we met, exile.",
+      "tr": "Tanıştığımızda sana güvensizlik etmekle yanılmışım, sürgün."
+    },
+    {
+      "id": "MissionStrDexInt3GiveReward2",
+      "topic": "Mission Str Dex Int 3Give Reward 2",
+      "en": "Fantastic! Let's just hope it makes a difference.",
+      "tr": "Harika! Umarım bir fark yaratır."
+    },
+    {
+      "id": "MissionStrDexInt3GiveReward3",
+      "topic": "Mission Str Dex Int 3Give Reward 3",
+      "en": "Wraeclast's survival is a race against time. A race I think we can win.",
+      "tr": "Wraeclast'ın hayatta kalışı zamanla bir yarış. Bence kazanabileceğimiz bir yarış."
+    },
+    {
+      "id": "MissionStrDexInt3GiveReward4",
+      "topic": "Mission Str Dex Int 3Give Reward 4",
+      "en": "I think we're on the brink of a breakthrough.",
+      "tr": "Bence bir atılımın eşiğindeyiz."
+    },
+    {
+      "id": "ZanaLabIntro",
+      "topic": "Zana Lab Intro",
+      "en": "My name's Zana, but I already know who you are. I also know what you did, exile. If it weren't for you, none of us would be standing here. There mightn't have been a \"here\" to even stand on.",
+      "tr": "Adım Zana ama kim olduğunu zaten biliyorum. Ne yaptığını da biliyorum, sürgün. Sen olmasaydın hiçbirimiz burada durmuyor olurduk. Üzerinde durulacak bir \"burası\" bile olmayabilirdi."
+    },
+    {
+      "id": "ZanaUseMapDevice",
+      "topic": "Zana Use Map Device",
+      "en": "This map device is a miracle of both engineering and thaumaturgy. It's truly astounding.\r\n\r\nGiven the right coordinates from a map, this device can take you to places that... well, honestly I think it's easier for you to see for yourself just what it is capable of.\r\n\r\nWhat lies beyond is dangerous, but so are you. Yet even the godslayer may not be dangerous enough.\r\n\r\nTake a Map and use it in this device. I'll wait for you on the other side.",
+      "tr": "Bu harita cihazı hem mühendisliğin hem thaumaturjinin mucizesi. Gerçekten şaşırtıcı.\r\n\r\nBir haritadan doğru koordinatlar verildiğinde bu cihaz seni... şey, açıkçası neler yapabildiğini kendi gözünle görmen daha kolay.\r\n\r\nÖtesi tehlikeli ama sen de öylesin. Yine de godslayer bile yeterince tehlikeli olmayabilir.\r\n\r\nBir Map al ve bu cihazda kullan. Öbür tarafta bekleyeceğim."
+    },
+    {
+      "id": "ZanaGiveAtlas",
+      "topic": "Zana Give Atlas",
+      "en": "How fares your mind? Everything still intact? Good. Then there's something I need to show you. I've spent some time out there, exploring the maps, and despite their apparent randomness, there are threads that connect them. Threads we should follow. \r\n\r\nThe more we understand these connections, the more each of these maps can offer us, and the closer we'll be to finding out the secrets that twist them.\r\n\r\nThis is the Atlas of Worlds, and we can use it to track these connections; we can use it to chart a path.",
+      "tr": "Aklın nasıl? Her şey yerinde mi? İyi. O zaman sana göstermem gereken bir şey var. Orada biraz zaman geçirip haritaları keşfettim ve görünürdeki rastgeleliğe rağmen onları birbirine bağlayan iplikler var. Takip etmemiz gereken iplikler.\r\n\r\nBu bağlantıları ne kadar anlarsak her harita bize o kadar çok şey sunabilir ve onları büken sırları keşfetmeye o kadar yaklaşırız.\r\n\r\nBurası Atlas of Worlds ve bu bağlantıları izlemek için kullanabiliriz; bir yol çizmek için."
+    },
+    {
+      "id": "ZanaOnVorici",
+      "topic": "Zana On Vorici",
+      "en": "I know out here a quick kill solves a lot of problems, but Vorici's eagerness is... unsettling. Plus, he looks at me like I'm another one of his marks.",
+      "tr": "Buralarda hızlı bir ölümün çok sorunu çözdüğünü biliyorum ama Vorici'nin hevesi... huzursuz edici. Üstelik bana da onun hedeflerinden biriymişim gibi bakıyor."
+    },
+    {
+      "id": "ZanaOnTora",
+      "topic": "Zana On Tora",
+      "en": "When I utilise my map device, I usually have a pretty good idea of what's on the other side. But I will never know any place the way Tora knows Wraeclast.",
+      "tr": "Harita cihazımı kullandığımda öbür tarafta ne olduğu hakkında genelde iyi bir fikrim olur. Ama Tora'nın Wraeclast'ı bildiği gibi hiçbir yeri asla bilemeyeceğim."
+    },
+    {
+      "id": "ZanaOnCatarina",
+      "topic": "Zana On Catarina",
+      "en": "What can I say? I admire Catarina's... resourcefulness. I think it's all a bit unnecessary, and how she can bear the smell is beyond me, but I admire it all the same.",
+      "tr": "Ne diyeyim? Catarina'nın... becerikliliğine hayranım. Bence hepsi biraz gereksiz ve kokuya nasıl katlandığını anlamıyorum ama yine de hayranım."
+    },
+    {
+      "id": "ZanaOnVagan",
+      "topic": "Zana On Vagan",
+      "en": "He's handsome, charming, and a good dancer. And he knows it. Vagan is a piece of work, alright.",
+      "tr": "Yakışıklı, çekici ve iyi dans eder. Ve bunu biliyor. Vagan tam bir tip, doğrusu."
+    },
+    {
+      "id": "ZanaOnElreon",
+      "topic": "Zana On Elreon",
+      "en": "What Elreon says and what I've seen... Well, they just don't add up, do they? Don't bother trying to convince him though. Debating with him is about as pleasant as a stroll through Sarn's sewers.",
+      "tr": "Elreon'un söyledikleriyle benim gördüklerim... Şey, birbirini tutmuyor, değil mi? Yine de onu ikna etmeye uğraşma. Onunla tartışmak Sarn lağımlarında yürüyüş kadar keyifli."
+    },
+    {
+      "id": "ZanaOnHaku",
+      "topic": "Zana On Haku",
+      "en": "Well, let me put it this way. Haku once asked me if I could make the map device's portals wide enough for an army to march through. That's not a road I want to go down.",
+      "tr": "Şöyle söyleyeyim. Haku bir kez bana harita cihazının portallarını bir ordunun geçebileceği kadar geniş yapıp yapamayacağımı sordu. Gitmek istediğim bir yol değil."
+    },
+    {
+      "id": "ZanaOnExile",
+      "topic": "Zana On Exile",
+      "en": "My mother died not long after I was born, and my father, too, was gone only a handful of years later. Orphaned, my family's assets were seized and I was handed off to a series of well-off foster homes as an indentured servant.\r\n\r\nBut children are curious creatures, and even by those standards I was extremely curious indeed. I grew up reading everything I could get my hands on, and questioning everything they tried to teach me. I was too smart for my own good, I suppose, because eventually, I started drawing the attention of the Templar.\r\n\r\nLuckily for me, Dominus was much less subtle than the previous High Templars, so I managed to leave Oriath on my own terms, mostly, before my impending exile.",
+      "tr": "Annem ben doğduktan kısa süre sonra öldü, babam da birkaç yıl sonra gitti. Yetim kalınca ailemin mal varlığına el konuldu ve ben, bir dizi varlıklı koruyucu aileye, sözleşmeli hizmetçi olarak devredildim.\r\n\r\nAma çocuklar meraklı yaratıklardır ve o ölçülere göre bile son derece meraklıydım. Elime geçen her şeyi okuyarak büyüdüm ve bana öğretmeye çalıştıkları her şeyi sorguladım. Kendi iyiliğim için fazla zekiydim sanırım, çünkü sonunda Tapınakçıların dikkatini çekmeye başladım.\r\n\r\nNeyse ki Dominus öncekilerden çok daha az ince bir Yüce Tapınakçı'ydı, bu yüzden sürgün edilmeden önce Oriath'tan çoğunlukla kendi şartlarımla ayrılabildim."
+    },
+    {
+      "id": "ZanaOnKitava",
+      "topic": "Zana On Kitava",
+      "en": "Good riddance. In all honesty, I thought the gods were just fairy tales the Templars would tell children to keep them in line. I'd have much preferred that.\r\n\r\nNo one is happy about what occurred here, but if a silver lining can be found, we all have the opportunity to start again. All our past deeds, good or bad, now lie beneath the rubble.",
+      "tr": "Gitti de kurtulduk. Dürüst olmak gerekirse tanrıları, Tapınakçıların çocukları yola getirmek için anlattığı masallar sanıyordum. Keşke öyle olsaydı.\r\n\r\nBurada olanlardan kimse memnun değil ama bir parlak yan aranırsa, hepimiz yeniden başlama fırsatına sahibiz. Geçmişteki iyi kötü bütün işlerimiz artık enkazın altında."
+    },
+    {
+      "id": "ZanaOnRebuilding",
+      "topic": "Zana On Rebuilding",
+      "en": "Good quality stone is scarce on this island. It's plentiful on Wraeclast, but shipping it back is slow, and those ships are put to better use bringing back survivors.\r\n\r\nI know of a way that we might be able to source vast quantities of not just stone, but any resource you could possibly imagine. I just need to make sure it's safe.",
+      "tr": "Bu adada kaliteli taş az. Wraeclast'ta bol ama taşımak yavaş ve o gemiler hayatta kalanları geri getirmek için daha iyi kullanılıyor.\r\n\r\nYalnızca taş değil, aklına gelebilecek her kaynaktan büyük miktarlarda tedarik etmenin bir yolunu biliyorum. Güvenli olduğundan emin olmam gerek."
+    },
+    {
+      "id": "ZanaWildAttention",
+      "topic": "Zana Wild Attention",
+      "en": "Still sane, exile?",
+      "tr": "Hâlâ aklın yerinde mi, sürgün?"
+    },
+    {
+      "id": "ZanaWildUpTo2",
+      "topic": "Zana Wild Up To 2",
+      "en": "I really appreciate the help. There's a lot out there I don't understand, but two minds may be able to make sense of it all. \r\n\r\nMeet me in the Eternal Laboratory. We have much to discuss.",
+      "tr": "Yardımın için gerçekten minnettarım. Orada anlamadığım çok şey var ama iki akıl hepsini anlamlandırabilir.\r\n\r\nEternal Laboratory'de buluşalım. Konuşacak çok şeyimiz var."
+    },
+    {
+      "id": "ZanaWildUpTo3",
+      "topic": "Zana Wild Up To 3",
+      "en": "Bizarre. The more we uncover, the more questions are raised. I think we need to consider establishing some sort of base of operations. Look for me once you're back on familiar soil. I've got a proposal for you.",
+      "tr": "Tuhaf. Ortaya çıkardıkça daha çok soru doğuyor. Bence bir tür operasyon üssü kurmayı düşünmeliyiz. Tanıdık topraklara döndüğünde beni ara. Sana bir önerim var."
+    },
+    {
+      "id": "ZanaWildLevelUp1",
+      "topic": "Zana Wild Level Up 1",
+      "en": "The more we learn, the more we question.",
+      "tr": "Öğrendikçe sorguluyoruz."
+    },
+    {
+      "id": "ZanaWildLevelUp2",
+      "topic": "Zana Wild Level Up 2",
+      "en": "We have only just begun to pull back the curtain that obscures the nature of existence.",
+      "tr": "Varoluşun doğasını gizleyen perdeyi yeni yeni aralamaya başladık."
+    },
+    {
+      "id": "ZanaWildLevelUp3",
+      "topic": "Zana Wild Level Up 3",
+      "en": "Bizarre. The more we uncover, the more questions are raised. I think we need to consider establishing some sort of base of operations. Look for me once you're back on familiar soil. I've got a proposal for you.",
+      "tr": "Tuhaf. Ortaya çıkardıkça daha çok soru doğuyor. Bence bir tür operasyon üssü kurmayı düşünmeliyiz. Tanıdık topraklara döndüğünde beni ara. Sana bir önerim var."
+    },
+    {
+      "id": "ZanaWildLevelUp4",
+      "topic": "Zana Wild Level Up 4",
+      "en": "I don't presume to know your motivations for helping me. Honestly, it doesn't even matter, since if you didn't, there's a good chance we'd be wiped off the face of the continent. But I'm glad you're here anyway!",
+      "tr": "Bana yardım etme sebeplerini bildiğimi iddia etmiyorum. Açıkçası fark da etmez, çünkü yardım etmeseydin kıtanın yüzünden silinme ihtimalimiz yüksekti. Ama yine de burada olmana sevindim!"
+    },
+    {
+      "id": "ZanaUpTo2Hideout",
+      "topic": "Zana Up To 2Hideout",
+      "en": "I understand you've created a little hideout for yourself. If you have the room, cohabitation could allow us to strengthen our alliance. What do you think?",
+      "tr": "Kendine küçük bir sığınak yaptığını anladım. Yerin varsa birlikte yaşamak ittifakımızı güçlendirebilir. Ne düşünüyorsun?"
+    },
+    {
+      "id": "ZanaUpTo3",
+      "topic": "Zana Up To 3",
+      "en": "I've been thinking. We've been seeing a lot of strange things out there, and without a safe place to call home, it can all start to affect one's sanity. Fortunately, I have a nice little place that's out of the way, with enough room for the both of us... maybe more. Interested?",
+      "tr": "Düşünüyordum. Orada çok tuhaf şeyler görüyoruz ve güvenli bir yuvamız olmadan hepsi akıl sağlığımızı etkilemeye başlayabilir. Neyse ki ücra bir yerde ikimize yetecek, belki daha fazlasına da yer olan güzel bir yerim var. İlgin var mı?"
+    },
+    {
+      "id": "ZanaUpTo3Hideout",
+      "topic": "Zana Up To 3Hideout",
+      "en": "I've been thinking. We've been seeing a lot of strange things out there, and without a safe place to call home, it can all start to affect one's sanity. Your home here is... well, it's fine, but it never hurts to have options. \r\n\r\nI have a nice little place that's out of the way, with enough room for the both of us... maybe more. Interested?",
+      "tr": "Düşünüyordum. Orada çok tuhaf şeyler görüyoruz ve güvenli bir yuvamız olmadan hepsi akıl sağlığımızı etkilemeye başlayabilir. Buradaki evin... şey, fena değil ama seçeneklerin olması zarar vermez.\r\n\r\nÜcra bir yerde ikimize yetecek, belki daha fazlasına da yer olan güzel bir yerim var. İlgin var mı?"
+    },
+    {
+      "id": "ZanaUpTo4",
+      "topic": "Zana Up To 4",
+      "en": "I don't presume to know your motivations for helping me. Honestly, it doesn't even matter, since if you didn't, there's a good chance we'd be wiped off the face of the continent. But I'm glad you're here anyway!",
+      "tr": "Bana yardım etme sebeplerini bildiğimi iddia etmiyorum. Açıkçası fark da etmez, çünkü yardım etmeseydin kıtanın yüzünden silinme ihtimalimiz yüksekti. Ama yine de burada olmana sevindim!"
+    },
+    {
+      "id": "ZanaUpTo5",
+      "topic": "Zana Up To 5",
+      "en": "You know, even if our very existence weren't at risk, I think I'd still enjoy this work.",
+      "tr": "Biliyor musun, varlığımız tehlikede olmasa bile bu işi yine de severdim sanıyorum."
+    },
+    {
+      "id": "ZanaUpTo6",
+      "topic": "Zana Up To 6",
+      "en": "My father once told me: You cannot examine a shadow by shining a light on it. I'm finally beginning to understand what he meant.",
+      "tr": "Babam bir keresinde bana şöyle demişti: Gölgeyi ışık tutarak inceleyemezsin. Ne demek istediğini sonunda anlamaya başlıyorum."
+    },
+    {
+      "id": "ZanaUpTo7",
+      "topic": "Zana Up To 7",
+      "en": "I've been thinking lately: You can't truly find yourself if you are never lost. The deeper we get, the less I think I understand myself or where I come from...",
+      "tr": "Son zamanlarda düşünüyorum: Hiç kaybolmazsan kendini gerçekten bulamazsın. Derine indikçe kendimi ve nereden geldiğimi daha az anladığımı düşünüyorum..."
+    },
+    {
+      "id": "ZanaUpTo8",
+      "topic": "Zana Up To 8",
+      "en": "Do you remember when we first met? The godslayer, so full of confidence... But I wasn't sure you'd make it out there.\r\n\r\nI thought I knew everything I would ever need to know. I thought I was ready to go out and make the world my playground, but living amongst my father's books and papers prepared me no more than someone who spent years gazing out a window. Knowledge can only be tested when it is put to use.\r\n\r\nThank you for helping me test my knowledge. I have learnt just how much there is left to learn.",
+      "tr": "İlk tanıştığımızı hatırlıyor musun? Godslayer, özgüvenle dolu... Ama orada hayatta kalıp kalamayacağından emin değildim.\r\n\r\nBilmem gereken her şeyi bildiğimi sanıyordum. Dışarı çıkıp dünyayı oyun alanım yapmaya hazır olduğumu sanıyordum ama babamın kitapları ve belgeleri arasında yaşamak beni, yıllarca pencereden bakmış biri kadar hazırlamamıştı. Bilgi ancak kullanıldığında sınanabilir.\r\n\r\nBilgimi sınamama yardım ettiğin için teşekkürler. Öğrenilecek ne kadar çok şey kaldığını öğrendim."
+    },
+    {
+      "id": "ZanaDismissHideout",
+      "topic": "Zana Dismiss Hideout",
+      "en": "Stay sane, exile.",
+      "tr": "Aklını koru, sürgün."
+    },
+    {
+      "id": "ZanaCreateHideout",
+      "topic": "Zana Create Hideout",
+      "en": "Let me give you the grand tour...",
+      "tr": "Sana büyük turu vereyim..."
+    },
+    {
+      "id": "ZanaHideoutDemo",
+      "topic": "Zana Hideout Demo",
+      "en": "With a handful of torches, a bookshelf, perhaps a nice little reading nook, this place could be very homey indeed.",
+      "tr": "Bir avuç meşale, bir kitaplık, belki güzel bir okuma köşesiyle burası gerçekten sıcak bir yuva olabilir."
+    },
+    {
+      "id": "ZanaHideoutDemoSelected",
+      "topic": "Zana Hideout Demo Selected",
+      "en": "I think this will work out nicely for us. There's even room for a few friends.",
+      "tr": "Bence bu bizim için iyi gidecek. Birkaç arkadaşa bile yer var."
+    },
+    {
+      "id": "ZanaInviteHideout",
+      "topic": "Zana Invite Hideout",
+      "en": "I think this will work out nicely for us. There's even room for a few friends.",
+      "tr": "Bence bu bizim için iyi gidecek. Birkaç arkadaşa bile yer var."
+    },
+    {
+      "id": "ZanaHideoutGiveCraft",
+      "topic": "Zana Hideout Give Craft",
+      "en": "I'd like to keep my map device here, if you'll allow me. I found designs for it in my father's belongings and I spent much of my youth working on it. I wouldn't be able to forgive myself if I let it be damaged somehow. Of course, you are welcome to use it as much as you like. And, I think it would look rather fetching sitting here.",
+      "tr": "İzin verirsen harita cihazımı burada tutmak istiyorum. Tasarımlarını babamın eşyaları arasında buldum ve gençliğimin büyük kısmını onun üzerinde çalışarak geçirdim. Bir şekilde zarar görmesine izin verirsem kendimi affedemem. Tabii istediğin kadar kullanabilirsin. Ayrıca burada durması hayli şık görünür."
+    },
+    {
+      "id": "ZanaOnMaps",
+      "topic": "Zana On Maps",
+      "en": "Not too long ago I'd have told you that maps were a beautiful mix of science, thaumaturgy, and imagination, that I need only picture a place to conjure a path to it.\r\n \r\nI thought them a paradise waiting to happen, but they're more like a tempting morsel sitting below a massive cage. The hunter may be no more, but all the traps are still set.",
+      "tr": "Çok önce olmayan bir zamanda sana haritaların bilimin, thaumaturjinin ve hayal gücünün güzel bir karışımı olduğunu, bir yeri hayal etmemin oraya bir yol açmaya yettiğini söylerdim.\r\n \r\nOnları gerçekleşmeyi bekleyen bir cennet sanırdım ama aslında dev bir kafesin altındaki cezbedici bir lokmaya benziyorlar. Avcı artık yok olabilir ama bütün tuzaklar hâlâ kurulu."
+    },
+    {
+      "id": "ZanaHideoutDaily",
+      "topic": "Zana Hideout Daily",
+      "en": "While you're here, I've got a favour to ask of you. Follow me, and I'll fill you in on the details.",
+      "tr": "Buradayken senden bir ricam var. Beni takip et, ayrıntıları anlatayım."
+    },
+    {
+      "id": "ZanaMissionUniqueMap",
+      "topic": "Zana Mission Unique Map",
+      "en": "I've discovered a location in the Atlas with some... unique properties. Even by Atlas standards, this place is strange. I want you to check it out. It could be nothing, but I'd feel better knowing either way.",
+      "tr": "Atlas'ta bazı... benzersiz özelliklere sahip bir yer keşfettim. Atlas standartlarına göre bile burası tuhaf. Bir göz atmanı istiyorum. Hiçbir şey olmayabilir ama bilmek beni rahatlatır."
+    },
+    {
+      "id": "ZanaMissionTag",
+      "topic": "Zana Mission Tag",
+      "en": "Thaumaturgically-charged Lodestones placed throughout this map were providing a stable footing for me and my former allies. They've since been knocked out of alignment. I don't think we need much guesswork to figure out who is behind it, but that's a matter for later. Right now, I need those Lodestones realigned.",
+      "tr": "Bu haritaya yerleştirilmiş thaumaturjik yüklü Lodestone'lar bana ve eski müttefiklerime sağlam bir zemin sağlıyordu. Sonradan hizadan çıkarıldılar. Bunun arkasında kimin olduğunu anlamak için fazla tahmine gerek yok ama o sonraya kalsın. Şimdi o Lodestone'ların yeniden hizalanması lazım."
+    },
+    {
+      "id": "ZanaMissionKillBoss",
+      "topic": "Zana Mission Kill Boss",
+      "en": "There's a powerful presence in this map, and I think we'd be fools to leave it unchecked. Head on through and put it out of its misery before it can overcomplicate things.",
+      "tr": "Bu haritada güçlü bir varlık var ve onu kontrolsüz bırakmak aptallık olur. İçeri gir ve işleri karmaşıklaştırmadan önce işini bitir."
+    },
+    {
+      "id": "ZanaMissionFindMap",
+      "topic": "Zana Mission Find Map",
+      "en": "In my attempts to evade capture by my former allies, I lost track of some maps I'd been working on. I believe at least one is in the area I'm sending you to. I don't need it back, but I do need it kept out of dangerous hands.",
+      "tr": "Eski müttefiklerimin elinden kurtulmaya çalışırken üzerinde çalıştığım bazı haritaların izini kaybettim. En az birinin seni gönderdiğim bölgede olduğunu düşünüyorum. Geri almana gerek yok ama tehlikeli ellere geçmemesi lazım."
+    },
+    {
+      "id": "ZanaMissionFindUnique",
+      "topic": "Zana Mission Find Unique",
+      "en": "From time to time I'd come across items of curious origin. The Elderslayers were particularly interested in such finds, often adding them to their growing arsenal. There's one such item where I'm sending you, and I need you to get to it before they do.",
+      "tr": "Zaman zaman tuhaf kökenli eşyalara rastlardım. Elderslayer'lar bu tür buluntulara özellikle ilgi duyar, çoğunlukla büyüyen cephaneliğine eklerdi. Seni gönderdiğim yerde böyle bir eşya var ve ona onlardan önce ulaşmanı istiyorum."
+    },
+    {
+      "id": "ZanaMissionAnotherMission",
+      "topic": "Zana Mission Another Mission",
+      "en": "I'm trying to enlist the help of one of our friends, but it seems one favour demands another. If you can go and help me help them, then I can in turn help you.",
+      "tr": "Dostlarımızdan birinin yardımını almaya çalışıyorum ama anlaşılan bir iyilik başka bir iyilik istiyor. Onlara yardım etmeme yardım edersen ben de sana yardım edebilirim."
+    },
+    {
+      "id": "ZanaMissionKillExiles",
+      "topic": "Zana Mission Kill Exiles",
+      "en": "The group of exiles that slew the Elder was, unfortunately, not the first group I'd enlisted. The rest went mad or were slain much more quickly, and yet even the dead ones are still rattling around out there. I don't think they will cause much of a problem for you, unless one of my former allies gets to them first.",
+      "tr": "Elder'ı öldüren sürgün grubu, ne yazık ki ilk grup değildi. Geri kalanlar çok daha çabuk delirdi ya da öldü ve ölenler bile hâlâ orada dolaşıyor. Müttefiklerimden biri onlara ulaşmadıkça senin için pek sorun çıkaracaklarını sanmıyorum."
+    },
+    {
+      "id": "ZanaMissionKillMonsters",
+      "topic": "Zana Mission Kill Monsters",
+      "en": "The map I'm sending you to is infested with one of the Atlas' many strange manifestations -- this time, groups of corrupted monsters. It's not integral to our defense of Oriath, but ridding the Atlas of these fiends will make our efforts at least somewhat safer.",
+      "tr": "Seni gönderdiğim harita Atlas'ın pek çok tuhaf tezahüründen biriyle istila edilmiş; bu sefer yozlaşmış canavar grupları. Oriath savunmamız için şart değil ama Atlas'ı bu canavarlardan temizlemek çabalarımızı en azından biraz güvenli kılar."
+    },
+    {
+      "id": "ZanaMissionCompleteLabTrial",
+      "topic": "Zana Mission Complete Lab Trial",
+      "en": "Strange anomalies spring up throughout the Atlas from time to time, tempting fools to their deaths. One such anomaly has appeared in the map I'm sending you to -- it's a gauntlet of deadly traps. I'm not sure what's at the end of it, but I don't want any of the Elderslayers getting there before you do.",
+      "tr": "Atlas'ta zaman zaman tuhaf anomaliler beliriyor, aptalları ölüme çekiyor. Seni gönderdiğim haritada bunlardan biri çıkmış; ölümcül tuzaklardan oluşan bir kapışma alanı. Sonunda ne olduğundan emin değilim ama Elderslayer'ların oraya senden önce ulaşmasını istemiyorum."
+    },
+    {
+      "id": "ZanaMissionKillWarband",
+      "topic": "Zana Mission Kill Warband",
+      "en": "The Atlas contains many strange manifestations, the least of which are mirror-cultures of Wraeclast. I've come across a few groups of mercenaries that, if left alone, may become a real thorn in our sides. Exile, I need you to find and eliminate them.",
+      "tr": "Atlas'ın pek çok tuhaf tezahürü var; en önemsizi Wraeclast'ın ayna kültürleri. Kendi hallerine bırakılırsa gerçek bir baş belası olabilecek birkaç paralı asker grubuyla karşılaştım. Sürgün, onları bulup yok etmeni istiyorum."
+    },
+    {
+      "id": "ZanaMissionFindDivCard",
+      "topic": "Zana Mission Find Div Card",
+      "en": "Something on the other side of my map device has gotten ahold of a divination card, one that radiates with enough energy that I can detect it even from here. Find that card before any of our rivals do. I know they'll be hunting for it.",
+      "tr": "Harita cihazımın öbür tarafında bir şey bir divination card'ı ele geçirmiş; buradan bile algılayabileceğim kadar enerji yayıyor. O kartı rakiplerimizden önce bul. Peşinde olacaklarını biliyorum."
+    },
+    {
+      "id": "ZanaMissionFindVaalFragment",
+      "topic": "Zana Mission Find Vaal Fragment",
+      "en": "There's a strange object of Wraeclast origin in this map, and as far as I can tell, it didn't come from myself or any of my previous companions. Can you track it down? I just need to ensure we don't have yet another eager explorer like yourself making a mess.",
+      "tr": "Bu haritada Wraeclast kökenli tuhaf bir nesne var ve anlayabildiğim kadarıyla ne benden ne de önceki arkadaşlarımdan geldi. İzini sürebilir misin? Senin gibi hevesli bir kaşifin daha ortalığı karıştırmasını istemiyorum."
+    },
+    {
+      "id": "ZanaMissionOpenMonolith",
+      "topic": "Zana Mission Open Monolith",
+      "en": "Something in this next map is exhibiting some extremely strange energies, but... It's immobilised. I'm worried about what could happen if someone else gets to it before we do. And if it poses a danger, well, you know what to do.",
+      "tr": "Bir sonraki haritadaki bir şey son derece tuhaf enerjiler sergiliyor ama... hareketsiz. Başkası bize önce ulaşırsa ne olabileceğinden endişeliyim. Tehlike oluşturuyorsa, ne yapacağını biliyorsun."
+    },
+    {
+      "id": "ZanaMissionDarkshrine",
+      "topic": "Zana Mission Darkshrine",
+      "en": "I've discovered the presence of a strange shrine in this map. Normally such things wouldn't concern me, but if one of my former allies were to discover it, it could pose a problem for us later. Get there before they do, and make sure they can't use it.",
+      "tr": "Bu haritada tuhaf bir türbe tespit ettim. Normalde böyle şeyler beni ilgilendirmez ama eski müttefiklerimden biri bulursa bizim için sonradan sorun olabilir. Onlardan önce oraya git ve kullanamayacaklarından emin ol."
+    },
+    {
+      "id": "ZanaMissionKillInvasionBoss",
+      "topic": "Zana Mission Kill Invasion Boss",
+      "en": "Even among the erratic swarms of fiends, I've accidentally stumbled across an oddity. It's strong and dangerous, and doesn't belong in this map, so please make sure it doesn't stay there either.",
+      "tr": "Düzensiz canavar sürülerinin arasında bile yanlışlıkla bir tuhaflığa rastladım. Güçlü ve tehlikeli, bu haritaya ait değil, o yüzden orada da kalmasın lütfen."
+    },
+    {
+      "id": "ZanaMissionBeyond",
+      "topic": "Zana Mission Beyond",
+      "en": "A group of fiends is putting out a strange energy -- the sort usually associated with monsters from beyond the Atlas. I'm worried they are trying to bring something into the map. Make sure whatever it is doesn't cause us trouble.",
+      "tr": "Bir canavar grubu tuhaf bir enerji yayıyor; genelde Atlas ötesinden gelen canavarlarla ilişkilendirilen türden. Haritaya bir şey getirmeye çalışıyor olabilirler. Her ne ise bize sorun çıkarmasına izin verme."
+    },
+    {
+      "id": "ZanaMissionOpenUniqueStrongbox",
+      "topic": "Zana Mission Open Unique Strongbox",
+      "en": "I've managed to track down a potent cache of goods that might help us. That was the easy part. Now I need you to do the hard part: securing it before someone else with more nefarious intentions does. Whatever is in there is yours, so long as you get there first.",
+      "tr": "Bize yardım edebilecek güçlü bir mal zulası buldum. Kolay kısmı buydu. Şimdi zor kısmı sen yap: daha kötü niyetli biri ele geçirmeden güvene al. İçinde ne varsa senin, yeter ki önce sen ulaş."
+    },
+    {
+      "id": "ZanaMissionExtraNoDyingLeaving",
+      "topic": "Zana Mission Extra No Dying Leaving",
+      "en": "By the way, I've limited the access into and out of this map. You'll only get one shot at this, I'm afraid. We simply can't risk anything or anyone coming out of that portal besides you! So, watch yourself.",
+      "tr": "Bu arada, bu haritaya giriş ve çıkışı kısıtladım. Maalesef tek şansın olacak. O portaldan senden başka kimsenin ya da hiçbir şeyin çıkmasını göze alamayız! Kendine dikkat et."
+    },
+    {
+      "id": "ZanaMissionExtraTimeLimit",
+      "topic": "Zana Mission Extra Time Limit",
+      "en": "Another thing: Someone or something is tampering with my map device's ability to provide a stable connection between here and there. We've only got a small time window to do this before we'll need to call it off, so once inside, you'll need to be quick.",
+      "tr": "Bir şey daha: Biri ya da bir şey harita cihazımın buradan oraya kararlı bir bağlantı sağlama yeteneğini bozuyor. Bunu yapmak için küçük bir zaman aralığımız var, sonra iptal etmemiz gerekecek; içeri girince hızlı olman gerekecek."
+    },
+    {
+      "id": "ZanaMissionExtraTimeLimitIncreases",
+      "topic": "Zana Mission Extra Time Limit Increases",
+      "en": "There's a caveat. The connection between here and there is tenuous. I believe the creatures that lie on the other side are the source of the instability. Each one you slay should allow you to stay there a little longer. But if the connection becomes too weak, we'll have to call it off.",
+      "tr": "Bir uyarı var. Buradan oraya bağlantı zayıf. Öbür taraftaki yaratıkların kararsızlığın kaynağı olduğuna inanıyorum. Öldürdüğün her biri orada biraz daha kalmanı sağlamalı. Ama bağlantı çok zayıflarsa iptal etmemiz gerekecek."
+    },
+    {
+      "id": "ZanaMissionExtraTimeLimitFind",
+      "topic": "Zana Mission Extra Time Limit Find",
+      "en": "Also, this connection appears to be inherently unstable, so I'm not sure how long I can keep it open. That said, if you can activate any standing stones on the other side, then I should be able to buy you a little more time.",
+      "tr": "Ayrıca bu bağlantı doğası gereği kararsız görünüyor, ne kadar açık tutabileceğimden emin değilim. Yine de öbür tarafta herhangi bir dikili taşı etkinleştirebilirsen sana biraz daha zaman kazandırabilirim."
+    },
+    {
+      "id": "ZanaShaperFightHalf",
+      "topic": "Zana Shaper Fight Half",
+      "en": "Father, it's me! Let me help you!",
+      "tr": "Baba, benim! Yardım etmeme izin ver!"
+    },
+    {
+      "id": "ZanaShaperFightQuarter",
+      "topic": "Zana Shaper Fight Quarter",
+      "en": "They lie to you, Father. I'm your true memory!",
+      "tr": "Sana yalan söylüyorlar, Baba. Gerçek anın benim!"
+    },
+    {
+      "id": "ZanaGoToLab",
+      "topic": "Zana Go To Lab",
+      "en": "Before Kitava tore this city apart, the Templar kept many artefacts hidden deep beneath the city streets. The only surviving remnants of the Templar theocracy are what they hoped to hide forever.\r\n\r\nI think it's time to pull back the veil. There's an entrance to the Templar Laboratory not far from here. My father used to sneak me inside as a child. He never could stand the long work days apart...\r\n\r\nCome, there's something there I think you need to see.",
+      "tr": "Kitava bu şehri parçalamadan önce Tapınakçılar şehir sokaklarının derinliklerinde pek çok eseri gizlemişti. Tapınakçı teokrasisinin hayatta kalan tek kalıntıları, sonsuza dek saklamayı umduklarıdır.\r\n\r\nBence perdeyi kaldırma vakti geldi. Buradan çok uzak olmayan yerde Tapınakçı Laboratuvarı'na bir giriş var. Babam çocukken beni gizlice oraya sokardı. Uzun iş günlerinde ayrı kalmaya hiç dayanamazdı...\r\n\r\nGel, orada görmen gerektiğini düşündüğüm bir şey var."
+    },
+    {
+      "id": "ZanaArchitectQuest",
+      "topic": "Zana Architect Quest",
+      "en": "These worlds, they've changed since last I remember. They've become darker, more... twisted in a way that betrays their true origin.\r\n\r\nI no longer believe these are realms of chance, rather, they must have been formulated by a sentient mind... a designer or architect. Every shadow in this place creeps about with an unforeseen purpose.\r\n\r\nWhatever is out there forming these worlds concerns me. We should find the source of the darkness and put an end to it before something leaks out into our reality.",
+      "tr": "Bu dünyalar, en son hatırladığımdan beri değişti. Daha karanlık, gerçek kökenlerini ele veren bir biçimde daha... çarpık oldular.\r\n\r\nArtık bunların rastlantı diyarları olduğuna inanmıyorum; bilinçli bir zihin tarafından tasarlanmış olmalılar... bir tasarımcı ya da mimar. Buradaki her gölge öngörülmemiş bir amaçla sürünüyor.\r\n\r\nBu dünyaları şekillendiren her ne ise beni endişelendiriyor. Gerçekliğimize bir şey sızmadan önce karanlığın kaynağını bulup sona erdirmeliyiz."
+    },
+    {
+      "id": "ZanaArchitectComplete",
+      "topic": "Zana Architect Complete",
+      "en": "I've not been entirely honest... I'd suspected my father was involved in all this, now this memory fragment proves his engagement in ways I hadn't anticipated... I'm sorry for keeping the truth from you. I was worried that, had you known the truth, you would not have followed me into this nightmare... \r\n\r\nLet's start over. I need your help. My memory is cloudy, but I'll tell you all I can recall. When I was a child, my father and I, we were... separated. I was told he was lost to that unearthly realm when the Atlas closed, and the men who feared it took it apart. I spent my whole life trying to track down its pieces and repair his machine. A few years ago, I did just that. But now that we've found him, something is not right... My father was a kind, temperate man. A good person and a loving human being. Nothing like that... thing you just saw!\r\n\r\nPlease, take this. I found it while exploring. Hopefully it will help smooth things over... and if you continue to help me, I promise I'll find a way to make it all worth your while.",
+      "tr": "Sana tam dürüst olmadım... Babamın bütün bunlara karıştığından şüpheleniyordum, şimdi bu anı parçası katılımını beklemediğim biçimlerde kanıtlıyor... Gerçeği senden sakladığım için üzgünüm. Gerçeği bilirsen beni bu kâbusa kadar takip etmeyeceğinden endişelendim...\r\n\r\nBaştan başlayalım. Yardımına ihtiyacım var. Hafızam bulanık ama hatırladığım her şeyi anlatacağım. Çocukken babamla ben... ayrılmıştık. Atlas kapandığında ve ondan korkan adamlar onu parçalara ayırdığında onun o dünya dışı diyarda kaybolduğu söylendi. Bütün hayatımı onun parçalarını bulup makinesini onarmaya çalışarak geçirdim. Birkaç yıl önce bunu yaptım. Ama şimdi onu bulduğumuza göre bir şey yolunda değil... Babam nazik, ölçülü bir adamdı. İyi bir insan ve sevgi dolu biri. Az önce gördüğün o... şeye hiç benzemiyordu!\r\n\r\nLütfen, şunu al. Keşfederken buldum. Umarım işleri yoluna koymaya yardımcı olur... ve bana yardım etmeye devam edersen emeğine değeceğine söz veriyorum."
+    },
+    {
+      "id": "ZanaShaperClue",
+      "topic": "Zana Shaper Clue",
+      "en": "That creature you encountered out in the maps, he was... shaping things. Perhaps he's the architect we seek.\r\n\r\nThere was something off about him exile, something I can't place... Perhaps... no. This \"Shaper\" may have the answers.\r\n\r\nContinue in your explorations, track this mystery man down once more and question him, so that we might be able to learn what exactly these worlds are for.",
+      "tr": "Haritalarda karşılaştığın o yaratık, bir şeyleri... şekillendiriyordu. Belki aradığımız mimar odur.\r\n\r\nOnda bir tuhaflık vardı sürgün, tam yerleştiremediğim bir şey... Belki... hayır. Bu \"Shaper\" cevapları bilebilir.\r\n\r\nKeşfine devam et, bu gizemli adamı bir daha bul ve sorgula; bu dünyaların tam olarak ne için olduğunu öğrenebilelim."
+    },
+    {
+      "id": "ZanaOnWatchersOfDecay",
+      "topic": "Zana On Watchers Of Decay",
+      "en": "I'm sure you've noticed as much as I have, exile, that you, me, and my father... we are not the first people to have set foot in this world. There are signs of the Elder's victims everywhere, as well as memories and references to those who first stood against it.\r\n\r\nThe Watchers of Decay. A sect we could perhaps learn a great deal from. While you've busied yourself cutting through the swarms of abominations, I took some time to explore my Father's Laboratory once more in search of any references he might have collected regarding these \"Watchers.\" Though I couldn't ascertain anything relating to them in our modern age, there were some remaining scrolls hidden beneath the floorboards that detailed this group as having existed far back in the smoke of history.\r\n\r\nThe Watchers claim to have gotten their start when a nameless god of Wraeclast endowed an Azmeri mother with knowledge of the Elder's existence. She had lost her boy to it months before, you see, and sought revenge. Somehow the god saw it fit to help the woman in her quest. Perhaps he took pity on her? Or did he consider the knowledge a curse?",
+      "tr": "Eminim sen de benim kadar fark etmişsindir, sürgün: sen, ben ve babam... bu dünyaya ayak basan ilk insanlar değiliz. Elder'ın kurbanlarına dair her yerde izler var, ona ilk karşı duranlara dair anılar ve göndermeler de.\r\n\r\nWatchers of Decay. Belki çok şey öğrenebileceğimiz bir mezhep. Sen yaratık sürülerini biçmekle meşgulken ben Babamın Laboratuvarı'nı yeniden keşfedip bu \"Watcher\"lar hakkında topladığı göndermeleri aradım. Modern çağımızda onlarla ilgili bir şey bulamasam da yerin tahtalarının altında saklanmış, bu grubun tarihin dumanında çok eskiden var olduğunu anlatan bazı parşömenler kalmıştı.\r\n\r\nWatcher'lar, başlangıçlarının Wraeclast'ın isimsiz bir tanrısının bir Azmeri anneye Elder'ın varlığına dair bilgi bahşetmesiyle olduğunu iddia ediyor. Oğlunu aylar önce ona kaptırmıştı, anlıyorsun, intikam arıyordu. Tanrı bir şekilde kadının yolculuğuna yardım etmeyi uygun gördü. Belki ona acıdı? Yoksa bu bilgiyi bir lanet mi saydı?"
+    },
+    {
+      "id": "ZanaMemoryEaterQuest",
+      "topic": "Zana Memory Eater Quest",
+      "en": "This... thing, it appears to have been feeding on my father's memories. Should it eat its fill, he will be merely a hollowed out husk... A wraith and nothing more. Unless... If we were to locate more of these memory fragments, then perhaps we could restore his mind to him and free him from this nightmare. \r\n\r\nThis other creature complicates things however... It is alien, yet to me, it seems somehow familiar, like a bad dream once forgotten. All I remember is a sense of malevolent dread... \r\n\r\nIt must be stopped, whatever it is. It seems to bleed Decay into the surrounding areas. If that voracious... mould that grows from its very shadow were to ever find its way into Oriath or Wraeclast... We cannot let that happen.",
+      "tr": "Bu... şey, babamın anılarıyla besleniyor gibi. Doyana kadar yerse babam yalnızca içi boşaltılmış bir kabuk olacak... bir hayalet ve başka bir şey değil. Tabii ki... Bu anı parçalarından daha fazlasını bulursak belki zihnini ona geri verip bu kâbustan kurtarabiliriz.\r\n\r\nBu öbür yaratık işleri karmaşıklaştırıyor ama... Yabancı ama bana nedense tanıdık geliyor, bir zamanlar unutulmuş kötü bir rüya gibi. Tek hatırladığım kötücül bir dehşet hissi...\r\n\r\nHer ne ise durdurulmalı. Çevresindeki bölgelere Decay kanatıyor gibi. Gölgesinden büyüyen o obur... küf Oriath'a ya da Wraeclast'a yolunu bulursa... Buna izin veremeyiz."
+    },
+    {
+      "id": "ZanaMemoryEaterComplete",
+      "topic": "Zana Memory Eater Complete",
+      "en": "This... this should be enough. If he is to remember anything that might help, the story of how he got here is what we require. Thank you for finding these, exile. I can't imagine it was an easy task.\r\n\r\nWe must now try restore them to my father's mind. In the meantime, here - take this. I found it while doing my own investigations into this world. See it as a reward for your labour.",
+      "tr": "Bu... bu yeterli olmalı. Yardımı dokunabilecek bir şey hatırlayacaksa, buraya nasıl geldiğinin hikâyesi gerekli. Bunları bulduğun için sağ ol, sürgün. Kolay olmadığını hayal edebiliyorum.\r\n\r\nŞimdi bunları babamın zihnine geri vermeye çalışmalıyız. Bu arada, al şunu. Bu dünyayı kendi araştırmam sırasında buldum. Emeğinin ödülü say."
+    },
+    {
+      "id": "ZanaOnElder",
+      "topic": "Zana On Elder",
+      "en": "It appears my Father encountered this \"Elder\" sometime before his entrapment in its lair. Many of his most recent diaries make reference to the creature and his learnings around it. There wasn't much, just second-hand myths from the research journals of the Watchers of Decay. \r\n\r\nOne concept however, came up time and time again. This Elder is not a lord unto itself. It serves a greater master, or... a greater purpose... I'm unsure. It's confusing; both my father and the Watchers refer to the Elder as \"coming from the nothing\" while also being \"a carrier for the nothing.\" There are also mentions of an unholy desire to spoil and decay... perhaps it all relates somehow to those fungal growths we've seen in the maps...",
+      "tr": "Anlaşılan Babam bu \"Elder\"la, onun inine hapsolmadan bir süre önce karşılaşmış. Son günlüklerinin çoğunda yaratığa ve onunla ilgili öğrendiklerine değiniyor. Çok bir şey yoktu, Watchers of Decay'in araştırma günlüklerinden ikinci el mitler.\r\n\r\nAma bir kavram tekrar tekrar karşıma çıktı. Bu Elder kendi başına bir lord değil. Daha büyük bir efendiye ya da... daha büyük bir amaca hizmet ediyor... emin değilim. Kafa karıştırıcı; hem babam hem Watcher'lar Elder'dan \"hiçlikten gelen\" ve aynı zamanda \"hiçliğin taşıyıcısı\" diye bahsediyor. Ayrıca bozma ve çürütme yönünde kutsal olmayan bir arzudan söz ediliyor... belki hepsi bir şekilde haritalarda gördüğümüz mantar büyümeleriyle ilgilidir..."
+    },
+    {
+      "id": "ZanaOnVictims",
+      "topic": "Zana On Victims",
+      "en": "I've been doing more research into the Elder and its battle with the Watchers of Decay. It's truly mortifying the things they've endured at the creature's hands. \r\n\r\nThese Watchers, they were all... parents. It seems the Elder prefers its prey young. These men and women fought tooth and nail to avenge their children, perhaps even succeeding for a time... But the Elder has been free for the better part of two decades. Its taste in food could explain the steady disappearance of children in the upper class of Oriath.\r\n\r\nWhat if those children are still here, in this place? Twisted, tormented creatures, clinging to whatever fragments of happy memories they've left... We must alleviate their sufferings.",
+      "tr": "Elder ve Watchers of Decay'le savaşı hakkında daha fazla araştırma yaptım. Yaratığın ellerinde çektikleri gerçekten dehşet verici.\r\n\r\nBu Watcher'ların hepsi... ebeveyndi. Elder avını genç sevdiği anlaşılıyor. Bu erkekler ve kadınlar çocuklarının intikamı için dişleriyle tırnaklarıyla savaştı, hatta bir süre başardılar belki... Ama Elder yirmi yılın büyük bölümünde serbest. Yemek zevki, Oriath'ın üst sınıfındaki çocukların sürekli kaybolmasını açıklayabilir.\r\n\r\nYa o çocuklar hâlâ burada, bu yerdeyse? Çarpılmış, işkence çeken yaratıklar, geride kalan mutlu anı parçalarına tutunarak... Acılarını dindirmeliyiz."
+    },
+    {
+      "id": "ZanaRequiemQuest",
+      "topic": "Zana Requiem Quest",
+      "en": "Exile, it is time to make our move. We must save my father. These memories were sundered from his mind in a moment of great violence. I fear only great violence will provide us the opportunity to return them.\r\n\r\nI've scouted these worlds and I'm certain my father lies deep within the centre of the Atlas, but as suspected, he does not reside there unguarded. Four great brutes surround him, unpassable by me. If you were to go on ahead and remove those threats, then we will have a clear path to my father, and our little \"operation\" can begin.",
+      "tr": "Sürgün, hamlemizi yapma vakti. Babamı kurtarmalıyız. Bu anılar zihninden büyük bir şiddet anında koparıldı. Onları geri vermemiz için fırsatı yalnızca büyük bir şiddetin sağlayacağından korkuyorum.\r\n\r\nBu dünyaları keşfettim ve babamın Atlas'ın merkezinin derinlerinde olduğundan eminim ama tahmin ettiğim gibi orada korumasız değil. Etrafını dört büyük hayvan çevrelemiş, benim geçemeyeceğim kadar. Sen önden gidip o tehditleri kaldırırsan babama net bir yolumuz olur ve küçük \"operasyonumuz\" başlayabilir."
+    },
+    {
+      "id": "ZanaRequiemQuestUpdate",
+      "topic": "Zana Requiem Quest Update",
+      "en": "The way is clear. Though our agenda won't be without difficulty, exile. My father was a kind but stubborn man. If any of that stubbornness has survived, then restoring his memories will be no easy task. \r\n\r\nWe must enter this new realm of shadows at the centre of the Atlas and beat his madness into submission. Only then will his mind be pliable enough to remember these fragments as they are returned to his flesh.",
+      "tr": "Yol açık. Yine de gündemimiz zorluksuz olmayacak, sürgün. Babam nazik ama inatçı bir adamdı. O inadın bir kısmı hayatta kaldıysa anılarını geri vermek kolay olmayacak.\r\n\r\nAtlas'ın merkezindeki bu yeni gölgeler diyarına girip deliliğini yola getirmeliyiz. Ancak o zaman zihni, parçalar bedenine geri verildikçe onları hatırlayacak kadar esnek olur."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment2",
+      "topic": "Zana On Delivered Memory Fragment 2",
+      "en": "A fragment of my Father's memory! Even then, the Atlas called to him. Please, take this for your help...",
+      "tr": "Babamın anı parçası! O zaman bile Atlas ona sesleniyordu. Lütfen, yardımın için şunu al..."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment3",
+      "topic": "Zana On Delivered Memory Fragment 3",
+      "en": "Another fragment! So, like a temptress, the dreamlands seduced him... Oh, yes - forgive me. For you, exile.",
+      "tr": "Bir parça daha! Yani rüya diyarları ayartıcı bir kadın gibi onu baştan çıkarmış... Ah evet, bağışla. Senin için, sürgün."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment4",
+      "topic": "Zana On Delivered Memory Fragment 4",
+      "en": "More memories! What is this Shade? Such things can't exist in the real world, can they? Thank you exile - here's a little something for you.",
+      "tr": "Daha çok anı! Bu Shade de ne? Böyle şeyler gerçek dünyada var olamaz, değil mi? Sağ ol sürgün, sana küçük bir şey."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment5",
+      "topic": "Zana On Delivered Memory Fragment 5",
+      "en": "This fragment, I remember! I saw how his work consumed him... Please, take this, and don't be overwhelmed by this place.",
+      "tr": "Bu parçayı hatırlıyorum! İşinin onu nasıl yuttuğunu gördüm... Lütfen, şunu al ve bu yer seni bunaltmasın."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment6",
+      "topic": "Zana On Delivered Memory Fragment 6",
+      "en": "Another memory! Could this Shade be the creature we saw? Here's your bounty, now let's continue our search!",
+      "tr": "Bir anı daha! Bu Shade gördüğümüz yaratık olabilir mi? İşte ganimetin, aramaya devam edelim!"
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment7",
+      "topic": "Zana On Delivered Memory Fragment 7",
+      "en": "A fragment I hold in memorial. I thought my bones would break, he held me so tight, whimpering into the night... Oh yes, here, for your efforts.",
+      "tr": "Anısına sakladığım bir parça. Kemiklerimin kırılacağını sandım, bana o kadar sıkı sarılmıştı, geceye doğru inliyordu... Ah evet, al bakalım, çabaların için."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment8",
+      "topic": "Zana On Delivered Memory Fragment 8",
+      "en": "Ah yes, another memory. Uncle Eramir. I wonder, what ever happened to him? Perhaps with you in my pocket, we'll soon find out?",
+      "tr": "Ah evet, bir anı daha. Eramir Amca. Ona ne oldu merak ediyorum. Belki seninle cebimde yakında öğreniriz?"
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment9",
+      "topic": "Zana On Delivered Memory Fragment 9",
+      "en": "A memory I'm sure he would've preferred to forget. Ugh, a cold fear creeps through my very veins... Please, take this and let us be done with our quest!",
+      "tr": "Unutmak isteyeceğinden emin olduğum bir anı. Off, damarlarımda soğuk bir korku geziniyor... Lütfen, şunu al da görevimizi bitirelim!"
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment10",
+      "topic": "Zana On Delivered Memory Fragment 10",
+      "en": "A hopeful memory perhaps? I wonder what this invention of my fathers could be? Oh yes, here's your reward.",
+      "tr": "Belki umut dolu bir anı? Babamın bu icadı ne olabilir acaba? Ah evet, ödülün."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment11",
+      "topic": "Zana On Delivered Memory Fragment 11",
+      "en": "Another sad fragment. Venarius was a cruel and petty master. Here's a gift for a job well done.",
+      "tr": "Bir hüzünlü parça daha. Venarius zalim ve ufak tefek bir efendiydi. İşin hakkını verdiğin için bir hediye."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment12",
+      "topic": "Zana On Delivered Memory Fragment 12",
+      "en": "More memories! I remember these things, as if they were half-painted images on canvas... Here, take your reward, now let's get back to work.",
+      "tr": "Daha çok anı! Bu şeyleri, yarı boyanmış tuval resimleri gibi hatırlıyorum... İşte ödülün, şimdi işe dönelim."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment13",
+      "topic": "Zana On Delivered Memory Fragment 13",
+      "en": "Another fragment... That bastard... Here is what you are owed exile, now let's end this already. I am sick of remembering.",
+      "tr": "Bir parça daha... O piç... İşte hakkın, sürgün, şimdi şunu bitirelim artık. Hatırlamaktan bıktım."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment14",
+      "topic": "Zana On Delivered Memory Fragment 14",
+      "en": "An important memory. It's as if my mind has blacked out the horrific truth of these events... Your reward. Hopefully you'll get some use out of this.",
+      "tr": "Önemli bir anı. Sanki zihnim bu olayların korkunç gerçeğini karartmış... Ödülün. Umarım işine yarar."
+    },
+    {
+      "id": "ZanaOnDeliveredMemoryFragment15",
+      "topic": "Zana On Delivered Memory Fragment 15",
+      "en": "This... this should be enough. If he is to remember anything that might help, the story of how he got here is what we require. Thank you for finding these, exile. I can't imagine it was an easy task.\r\n\r\nWe must now try restore them to my father's mind. In the meantime, here - take this. I found it while doing my own investigations into this world. See it as a reward for your labour.",
+      "tr": "Bu... bu yeterli olmalı. Yardımı dokunabilecek bir şey hatırlayacaksa, buraya nasıl geldiğinin hikâyesi gerekli. Bunları bulduğun için sağ ol, sürgün. Kolay olmadığını hayal edebiliyorum.\r\n\r\nŞimdi bunları babamın zihnine geri vermeye çalışmalıyız. Bu arada, al şunu. Bu dünyayı kendi araştırmam sırasında buldum. Emeğinin ödülü say."
+    },
+    {
+      "id": "ZanaOnTheShaper",
+      "topic": "Zana On The Shaper",
+      "en": "It's all a blur... My father was the chief Arkhon for High Templar Venarius - a cruel and pernicious ruler. Venarius wished to hold the world ransom with his occult relics from the rubble of Wraeclast, he believed they could venerate him even higher in his status. \r\n\r\nMy father was forced to experiment on the map device for him, in hopes that he would uncover some kind of weapon. I don't need to tell you that my father found something worthy of attention. And instead of handing it over, he made sure its power could not be misused, a surety that cost him his freedom and me... my childhood.",
+      "tr": "Her şey bulanık... Babam Yüce Tapınakçı Venarius'un baş Arkhon'uydu; zalim ve zararlı bir hükümdar. Venarius Wraeclast'ın enkazındaki gizli yadigârlarıyla dünyayı rehin tutmak istiyordu, onların kendisini daha yüce bir makama çıkaracağına inanıyordu.\r\n\r\nBabam onun için harita cihazı üzerinde deney yapmaya zorlandı, bir tür silah bulunur umuduyla. Babamın dikkate değer bir şey bulduğunu sana söylememe gerek yok. Ve onu teslim etmek yerine gücünün kötüye kullanılamayacağından emin oldu, bu da ona özgürlüğüne, bana çocukluğuma mal oldu."
+    },
+    {
+      "id": "ZanaOnBookOfMemories",
+      "topic": "Zana On Book Of Memories",
+      "en": "My father's memories litter this place, like the first leaves of autumn. They may very well be the last precious things I have from him. I've stored them for safe keeping in a Book Of Memories back in the Laboratory. That way, even if we fail in our quest, I shall always have a record of his last acts. Feel free to have a look through them, should you find yourself there.",
+      "tr": "Babamın anıları buraya sonbaharın ilk yaprakları gibi saçılmış. Ondan kalan son değerli şeyler olabilirler. Onları Laboratuvar'da bir Anılar Kitabı'na güvenle sakladım. Böylece görevimizde başarısız olsak bile onun son eylemlerinin kaydı hep bende olacak. Oraya gittiğinde istersen göz atabilirsin."
+    },
+    {
+      "id": "ZanaInTheShapersRealm",
+      "topic": "Zana In The Shapers Realm",
+      "en": "I think I understand it now... This Atlas, these maps... they aren't so much worlds as they are like the performance stage in the Theopolis Amphitheatre. These worlds are merely disguises for what truly lies behind the curtain. \r\n\r\nThis place... this is the nexus of the Elder's worlds, the place from which all its hunting grounds are formed... We are close to the void from which it was birthed, yet my father has chosen this as his home. Curious indeed. Hiding in plain sight perhaps? Though, what captain regularly frequents the bowels of his ship? Maybe the Elder rarely visits this place. It is busy, I suppose, hunting and feasting elsewhere in the maps... \r\n\r\nExile, I will ready my father's memories. You go on ahead, scout this place, find my father, but be wary of what horrors might lurk down here in the belly of this evil machine.",
+      "tr": "Sanırım şimdi anlıyorum... Bu Atlas, bu haritalar... dünyalardan çok Theopolis Amfitiyatrosu'ndaki sahneye benziyor. Bu dünyalar, perdenin ardındakinin yalnızca kılıfı.\r\n\r\nBurası... Elder'ın dünyalarının merkezi, tüm av sahalarının biçimlendiği yer... Doğduğu boşluğa yakınız ama babam burayı yuva seçmiş. Gerçekten ilginç. Belki göz önünde saklanıyor? Ama hangi kaptan gemisinin bağırsaklarına sık sık uğrar? Belki Elder bu yere nadiren geliyor. Meşgul, sanırım, başka yerlerde haritalarda avlanıp ziyafet çekiyor...\r\n\r\nSürgün, ben babamın anılarını hazırlayacağım. Sen öne geç, burayı keşfet, babamı bul ama bu kötü makinenin karnında burada ne korkular gizlenebileceğine karşı dikkatli ol."
+    },
+    {
+      "id": "ZanaInTheShapersRealmWithoutAllMemories",
+      "topic": "Zana In The Shapers Realm Without All Memories",
+      "en": "I think I understand now. This Atlas, these maps... they aren't so much worlds as they are like the performance stage in the Theopolis Amphitheatre. These worlds are merely disguises for what truly lies behind the curtain. And here we are, brave explorers, peeking backstage. What treasures might we find here? What horrors?",
+      "tr": "Sanırım şimdi anlıyorum. Bu Atlas, bu haritalar... dünyalardan çok Theopolis Amfitiyatrosu'ndaki sahneye benziyor. Bu dünyalar, perdenin ardındakinin yalnızca kılıfı. Ve işte biz cesur kaşifler, perde arkasına göz atıyoruz. Burada hangi hazineleri bulabiliriz? Hangi dehşetleri?"
+    },
+    {
+      "id": "ZanaKillingShaperWithoutMemories",
+      "topic": "Zana Killing Shaper Without Memories",
+      "en": "He's been forced back for now, but without all the fragments of my father's memories, he'll never free him from his mental prison. Exile, please, let's continue on this path. My father doesn't deserve this. He should be at peace.",
+      "tr": "Şimdilik geri püskürtüldü ama babamın anı parçalarının hepsi olmadan onu zihin hapishanesinden asla kurtarmayacak. Sürgün, lütfen bu yolda devam edelim. Babam bunu hak etmiyor. Huzur içinde olmalı."
+    },
+    {
+      "id": "ZanaOnFathersMemories",
+      "topic": "Zana On Fathers Memories",
+      "en": "His memories... of me... gone. Devoured by that abomination! Curse it! My father will... he'll never know me again. \r\n\r\nAt least... at least I got to speak with him one last time. He recognised me. Did you see that, exile? He knew my face! ...and now he's in torment once again. \r\n\r\nIf we cannot restore his memories, then we must free him from this prison. I can't believe I am to ask this of you, but we must defeat this Elder. Perhaps with it gone, my father will give up his ghost and be finally laid to rest.",
+      "tr": "Anıları... bana dair... gitti. O iğrenç yaratık tarafından yutuldu! Lanet olsun! Babam beni bir daha tanımayacak...\r\n\r\nEn azından... en azından onunla son kez konuşabildim. Beni tanıdı. Gördün mü, sürgün? Yüzümü tanıdı! ...ve şimdi yine işkencede.\r\n\r\nAnılarını geri veremezsek onu bu hapishaneden kurtarmalıyız. Bunu senden isteyeceğime inanamıyorum ama bu Elder'ı yenmeliyiz. Belki o gidince babam ruhunu bırakır ve nihayet huzura erer."
+    },
+    {
+      "id": "ZanaShaperKeyQuest",
+      "topic": "Zana Shaper Key Quest",
+      "en": "What did you discover, exile? Ah! The key to his private study back in Oriath! If what he said is true, then there must be some kind of weapon inside that can stop this \"Elder\". And stop it, we must. \r\n\r\nI know I ask more than you've signed on for, but this creature - we've both seen the effects it has had on the maps. The Decay it spreads... that it births from its victims. If that Decay were to reach out of the maps, as I'm certain is its intention, all the world would be lost to those malignant spores! \r\n\r\nLet us depart now, back to Theopolis and investigate this lead. Please, if there's decency in you exile, meet me there when you're ready and we shall begin to plot our attack.",
+      "tr": "Ne keşfettin, sürgün? Ah! Oriath'taki özel çalışma odasının anahtarı! Söylediği doğruysa içeride bu \"Elder\"ı durdurabilecek bir tür silah olmalı. Ve durdurmalıyız.\r\n\r\nKabul ettiğinden fazlasını istediğimi biliyorum ama bu yaratık, ikimiz de haritalar üzerindeki etkilerini gördük. Yaydığı, kurbanlarından doğurduğu Decay... O Decay haritaların dışına taşarsa, ki niyetinin bu olduğundan eminim, bütün dünya o habis sporlara yenik düşer!\r\n\r\nHemen Theopolis'e dönüp bu ipucunu araştıralım. Lütfen, içinde biraz iyilik varsa sürgün, hazır olduğunda orada buluş, saldırımızı planlamaya başlarız."
+    },
+    {
+      "id": "ZanaShaperKeyQuestReward",
+      "topic": "Zana Shaper Key Quest Reward",
+      "en": "You're fast on your feet exile. I'm glad you have decided to stick through this with me. Look, it seems my concerns were... justified. The Decay we've seen throughout the Atlas, it's here. Perhaps our activities in the Atlas might have weakened the barriers between this world and the maps. Without my Father's full strength to keep it at bay, the Elder's true master - Decay - is seeping through.\r\n\r\nI promised you a reward for helping me find my father, well here it is - an item from my Father's secret study. Please, take it and stay on this journey with me - there is yet more we can accomplish together.",
+      "tr": "Hızlısın, sürgün. Bunu benimle sonuna kadar götürmeye karar vermene sevindim. Bak, endişelerim... haklı çıkmış gibi. Atlas boyunca gördüğümüz Decay burada. Belki Atlas'taki faaliyetlerimiz bu dünya ile haritalar arasındaki bariyerleri zayıflatmış olabilir. Babamın tam gücü olmadan onu uzak tutacak kimse yok, Elder'ın gerçek efendisi Decay sızıyor.\r\n\r\nBabamı bulmama yardımın için sana bir ödül vaat etmiştim, işte burada; Babamın gizli çalışma odasından bir eşya. Lütfen al ve bu yolculukta benimle kal; birlikte başarabileceğimiz daha çok şey var."
+    },
+    {
+      "id": "ZanaCosmicArcanaQuest",
+      "topic": "Zana Cosmic Arcana Quest",
+      "en": "This is it. The device that can save us. \"The Cosmic Arcana.\" With it, we can force the Elder from the maps and into the abstract of non-reality. The only catch? We must use it at the Atlas centre. The nexus of worlds where the veil is the thinnest. \r\n\r\nThat's where you come in, exile. I need you to lure the Elder into that place. I will use the weapon to remove it from our world. Keep your wits about you though, my father is still at large. He was weakened in that last battle, but knowing his current lunacy, I doubt he's stopped fighting against the Elder. We must conduct this final effort with considerable care...",
+      "tr": "İşte bu. Bizi kurtarabilecek cihaz. \"The Cosmic Arcana\". Onunla Elder'ı haritalardan çıkarıp gerçek dışının soyutuna sürebiliriz. Tek sorun? Atlas'ın merkezinde kullanmalıyız. Perdenin en ince olduğu dünyalar bağı.\r\n\r\nBurada senin işin başlıyor, sürgün. Elder'ı oraya çekmeni istiyorum. Silahı onu dünyamızdan çıkarmak için ben kullanacağım. Yine de dikkatli ol, babam hâlâ serbest. Son savaşta zayıfladı ama şu anki delilik hâliyle Elder'a karşı savaşmayı bıraktığını sanmıyorum. Bu son çabayı büyük özenle yürütmeliyiz..."
+    },
+    {
+      "id": "ZanaOnCosmicArcana",
+      "topic": "Zana On Cosmic Arcana",
+      "en": "I remember almost everything now about my Father's studies into the map device. I remember how he locked himself away to work on this weapon. I've managed to read his notes on the weapon while I was waiting for you to arrive. The science is... incomprehensible at best. Nearest I can tell, the Arcana exhibits a blast of wrath once it has been fully charged, and when directed at the Elder will force it to take on the form it held before it entered our dimension. \r\n\r\nWe know that form to be, as my father puts it, non-corporeal. In short - that which is not physical cannot exist in a dimension of physics. It will be forced out and back to where it belongs, hopefully unable to return. As I said, it is tenuous, but I trust my father, and this is the only hope we have.",
+      "tr": "Babamın harita cihazı üzerindeki çalışmalarının neredeyse hepsini hatırlıyorum. Bu silah üzerinde çalışmak için kendini nasıl kapattığını hatırlıyorum. Sen gelmeyi beklerken silahla ilgili notlarını okumayı başardım. Bilim... en iyi ihtimalle anlaşılmaz. Anlayabildiğim kadarıyla Arcana tamamen yüklendiğinde bir gazap patlaması yapıyor ve Elder'a yönlendirildiğinde onu boyutumuza girmeden önce sahip olduğu biçimi almaya zorluyor.\r\n\r\nO biçim, babamın deyişiyle, cisimsiz. Kısacası, fiziksel olmayan şey fizik boyutunda var olamaz. Ait olduğu yere geri itilecek, umarım dönemeyecek. Dediğim gibi, zayıf bir ihtimal ama babama güveniyorum ve tek umudumuz bu."
+    },
+    {
+      "id": "ZanaBeforeFinalFight",
+      "topic": "Zana Before Final Fight",
+      "en": "It's happening, isn't it? The Elder is on its way. We are at the end of the road, exile. Does it look off into success? Or does the horizon hold nothing but death and decay? I hope you're ready, my friend.\r\n\r\nWe need to weaken the creature before the Cosmic Arcana can do its job. I wish you luck, and should we not meet again... it's been an honour to fight by your side.\r\n",
+      "tr": "Oluyor, değil mi? Elder geliyor. Yolun sonundayız, sürgün. Başarıya mı gidiyor? Yoksa ufukta yalnızca ölüm ve çürüme mi var? Umarım hazırsındır, dostum.\r\n\r\nCosmic Arcana işini yapmadan önce yaratığı zayıflatmalıyız. Sana başarılar dilerim ve bir daha karşılaşmazsak... yanında savaşmak bir onurdu.\r\n"
+    },
+    {
+      "id": "ZanaAfterBanishingElder",
+      "topic": "Zana After Banishing Elder",
+      "en": "We did it... It's over... it's finally over. My father, wherever he is, I can sense him. He's at peace... Thank you, exile.\r\n\r\nThe Arcana! It worked! And I wasn't worried for a second! Though... The Elder and the Decay... Although we have banished them both, the encounter has... changed me somehow. I feel the creature, scratching at the skin between our dimensions. It's desperate. It's hungry. It's... trying to find a way back in.\r\n\r\nI don't think I'll sleep again for a long while. I need to make sure we are prepared in case it returns. Perhaps I'll restore the Watchers of Decay to guard our world... This place - the Atlas, is of the Elder. With more research it could give us further clues to the exact nature of the Decay. If you wish to, you're free to study and explore these worlds alongside me. Perhaps you could still do some good in this place - the Elder's victims - all those children... there must be thousands of them, wandering these lands, twisted and corrupted, alone - perhaps even afraid. Like my Father, they beg to be set free from their torment. Killing them would be an act of mercy. You could be an agent of that mercy, my friend.\r\n\r\nFor now, I must leave you. I need to prepare for my next expedition.",
+      "tr": "Başardık... Bitti... sonunda bitti. Babam, nerede olursa olsun, onu hissedebiliyorum. Huzurda... Sağ ol, sürgün.\r\n\r\nArcana! Çalıştı! Ve bir an bile endişelenmedim! Gerçi... Elder ve Decay... İkisini de sürsek de bu karşılaşma beni bir şekilde... değiştirdi. Yaratığı boyutlarımız arasındaki deride tırmalarken hissediyorum. Çaresiz. Aç. Geri dönmenin bir yolunu bulmaya çalışıyor...\r\n\r\nUzun bir süre bir daha uyuyacağımı sanmıyorum. Geri dönerse hazırlıklı olduğumuzdan emin olmam lazım. Belki Watchers of Decay'i dünyamızı korumak için yeniden kurarım... Burası, Atlas, Elder'a ait. Daha fazla araştırmayla Decay'in tam doğasına dair başka ipuçları verebilir. İstersen benimle birlikte bu dünyaları incelemekte ve keşfetmekte özgürsün. Belki bu yerde hâlâ iyilik yapabilirsin; Elder'ın kurbanları, o çocukların hepsi... binlercesi olmalı, bu topraklarda dolaşan, çarpılmış ve yozlaşmış, yalnız, belki korkmuş. Babam gibi onlar da acılarından kurtulmak için yalvarıyor. Onları öldürmek merhamet olur. O merhametin aracı olabilirsin, dostum.\r\n\r\nŞimdilik ayrılmam lazım. Sonraki seferime hazırlanmalıyım."
+    },
+    {
+      "id": "ZanaOnResearch",
+      "topic": "Zana On Research",
+      "en": "I first started exploring the Atlas as a way to grow closer to my estranged father. I had no idea just how close I would get to him, though there was not much left of his mind by then...\r\n\r\nLooking back, I think I was overly optimistic about what the Atlas could mean for... well, for everyone. Imagine limitless worlds, limitless resources, limitless open space in which to live.\r\n\r\nBut now I understand that it all comes at an insurmountable price. To dwell there is to leave yourself vulnerable to unspeakable madness. It's inescapable and insidious. It taps into your greatest desires, offering you a glimpse of what might be, and that temptation... it's all I could do to stop myself from falling into the same patterns as my friends...\r\n\r\nThe work we're doing is important, but it's also risky. Please, if you start to feel your sanity slip away, you need to tell me.",
+      "tr": "Atlas'ı keşfetmeye, yabancılaştığım babama daha yakın olmanın bir yolu olarak başladım. Ona ne kadar yaklaşacağımı bilmiyordum, o sıralar aklından pek bir şey kalmamıştı...\r\n\r\nGeriye dönüp bakınca, Atlas'ın... şey, herkes için ne anlama gelebileceği konusunda fazla iyimserdim. Sınırsız dünyalar, sınırsız kaynaklar, yaşamak için sınırsız açık alan hayal et.\r\n\r\nAma şimdi hepsinin aşılamaz bir bedeli olduğunu anlıyorum. Orada yaşamak, kendini tarif edilemez bir deliliğe açık bırakmak demek. Kaçınılmaz ve sinsi. En büyük arzularına dokunuyor, olabileceklere bir bakış sunuyor ve o ayartma... arkadaşlarımın düştüğü kalıplara düşmemi önlemek için elimden gelen tek şeydi...\r\n\r\nYaptığımız iş önemli ama riskli de. Lütfen, akıl sağlığının kaydığını hissetmeye başlarsan bana söylemelisin."
+    },
+    {
+      "id": "ZanaOnReturnToOriath",
+      "topic": "Zana On Return To Oriath",
+      "en": "I returned to Oriath with one of the early survivor fleets, excited to finally have the opportunity to put my knowledge to good use. During the rebuilding effort, we stumbled across the golden device -- a device I later learned once belonged to my father. \r\n\r\nI'd hoped that it might be useful in the resettlement effort at first, but when we discovered the Elder, it became clear that what lay beyond the device's portals was more likely to harm than help. I assembled a team in absolute secrecy, comprised of exiles who had proved their combat know-how in Wraeclast, and set to work sealing the Elder away. We were successful. The relief I felt... it was indescribable. But...\r\n\r\nThe Atlas is a dangerous place. It assaults both body and mind. It makes Wraeclast seem positively tame. My team, my friends, they were deeply affected by the journey. The allure of power finally caused them to lose their grip on reality.\r\n\r\nAnd it was only a matter of time until I joined them.",
+      "tr": "Erken hayatta kalanlar filosundan biriyle Oriath'a döndüm; bilgimi sonunda iyi kullanma fırsatını bulduğum için heyecanlıydım. Yeniden inşa çabası sırasında altın cihaza rastladık; sonradan bir zamanlar babama ait olduğunu öğrendiğim bir cihaz.\r\n\r\nİlk başta yerleşim çabasına yararlı olabileceğini umdum ama Elder'ı keşfettiğimizde cihazın portallarının ötesindekilerin yardımdan çok zarar verme ihtimalinin yüksek olduğu anlaşıldı. Mutlak gizlilik içinde, Wraeclast'ta savaş becerisini kanıtlamış sürgünlerden bir ekip topladım ve Elder'ı mühürlemeye koyuldum. Başardık. Hissettiğim rahatlama... tarif edilemezdi. Ama...\r\n\r\nAtlas tehlikeli bir yer. Hem bedene hem zihne saldırıyor. Wraeclast'ı kesinlikle evcil gösteriyor. Ekibim, arkadaşlarım yolculuktan derinden etkilendi. Gücün cazibesi sonunda gerçeklikle bağlarını kopardı.\r\n\r\nVe onlara katılmam an meselesiydi."
+    },
+    {
+      "id": "ZanaOnCorruption",
+      "topic": "Zana On Corruption",
+      "en": "I long thought corruption a phenomenon unique to Wraeclast, but you need only a passing glance at any one of the lands in the Atlas to see that something frighteningly similar, if not identical, has taken hold there. \r\n\r\nIs it the corruption that is unique to Wraeclast, or is it the apparent lack of corruption elsewhere that's truly the rarity? Instead of lamenting the cursed continent, perhaps we should be counting our uncorrupted blessings.",
+      "tr": "Yozlaşmanın Wraeclast'a özgü bir olgu olduğunu uzun süre sandım ama Atlas'taki herhangi bir diyara şöyle bir göz atmak, korkutucu derecede benzer, hatta aynı bir şeyin orada da yerleştiğini görmeye yeter.\r\n\r\nWraeclast'a özgü olan yozlaşma mı, yoksa başka yerde yozlaşmanın görünür yokluğu mu asıl nadir? Lanetli kıtaya yakınmak yerine belki yozlaşmamış nimetlerimizi saymalıyız."
+    },
+    {
+      "id": "ZanaMissionFindTheBreach",
+      "topic": "Zana Mission Find The Breach",
+      "en": "As if we didn't have enough problems already, there's something trying to tear a literal hole in the fabric of reality in this map. You need to stop it, or else I think our problems will continue to multiply.",
+      "tr": "Zaten yeterince sorunumuz yokmuş gibi, bu haritada biri gerçekliğin dokusunda kelimenin tam anlamıyla bir delik açmaya çalışıyor. Durdurman gerek, yoksa sorunlarımız çoğalmaya devam edecek."
+    },
+    {
+      "id": "ZanaMissionKillHarbingers",
+      "topic": "Zana Mission Kill Harbingers",
+      "en": "This map contains certain inexplicable entities that we Elderslayers faced a few times. They appear to be the advance scouts of an invasion from some unknown realm. I strongly suggest you do not give them time to gain a foothold in the Atlas.",
+      "tr": "Bu harita, biz Elderslayer'ların birkaç kez karşılaştığı açıklanamaz varlıklar içeriyor. Bilinmeyen bir diyardan gelen bir istilanın öncü keşif kolları gibi görünüyorlar. Atlas'ta tutunmaları için zaman tanımamanı şiddetle öneririm."
+    },
+    {
+      "id": "ZanaMissionCompleteAbyss",
+      "topic": "Zana Mission Complete Abyss",
+      "en": "The area I'm sending you to was displaying some curious seismic activity. At first I thought it was a quirk of the location, but I could hear... movement... below my feet. Exile, please stabilise this location by destroying whatever it is that's causing those tremors.",
+      "tr": "Seni gönderdiğim bölge ilginç sismik faaliyet gösteriyordu. İlk başta yerin bir tuhaflığı sandım ama ayaklarımın altında... hareket... duyabiliyordum. Sürgün, lütfen o sarsıntılara yol açan her neyse onu yok edip bu yeri dengele."
+    },
+    {
+      "id": "ZanaMissionExtraShaperInfluence",
+      "topic": "Zana Mission Extra Shaper Influence",
+      "en": "Alas, though my father is no more, some of the maps continue to resonate with echoes of his presence. I know not what shape it may take, so be ready for anything.",
+      "tr": "Ne yazık ki babam artık yok ama bazı haritalar hâlâ varlığının yankılarıyla çınlıyor. Hangi biçimi alabileceğini bilmiyorum, her şeye hazır ol."
+    },
+    {
+      "id": "ZanaMissionExtraElderInfluence",
+      "topic": "Zana Mission Extra Elder Influence",
+      "en": "We may have defeated the Elder, but there are still traces of whatever cosmic force it served. Be careful of the Decay. It lingers in this map, germinating unknown dangers, so stay on high alert.",
+      "tr": "Elder'ı yenmiş olabiliriz ama hizmet ettiği kozmik güçten hâlâ izler var. Decay'e dikkat et. Bu haritada kalıyor, bilinmeyen tehlikeler filizlendiriyor, o yüzden tetikte ol."
+    },
+    {
+      "id": "ZanaElderBossComplete",
+      "topic": "Zana Elder Boss Complete",
+      "en": "So that was the Elder... what terrible, monstrous power! We must find a way to defeat it, exile. We seem to have driven it from this world. There must be a way to defeat it for good...",
+      "tr": "Demek Elder buydu... ne korkunç, canavarca bir güç! Onu yenmenin bir yolunu bulmalıyız, sürgün. Onu bu dünyadan kovmuşa benziyoruz. Sonsuza dek yenmenin bir yolu olmalı..."
+    },
+    {
+      "id": "ZanaSynthOnNiko",
+      "topic": "Zana Synth On Niko",
+      "en": "I've seen men and women turn mad, but I've never seen a case like Niko... I think the ores and compounds he's been handling have been affecting his mind. He seems to be aware of it, too.\r\n\r\nCan it really be called madness when it is of your own doing?\r\n\r\nIt's a shame. I'm sure we will encounter many subterranean environments where his expertise would be invaluable, but I simply can't risk our safety. The Atlas presents its own potential threats to sanity... putting additional pressure on Niko might send him right over the brink.\r\n",
+      "tr": "Delirmiş erkek ve kadın gördüm ama Niko gibi bir vaka hiç görmedim... Ellerindeki cevherlerin ve bileşiklerin zihnini etkilediğini düşünüyorum. O da farkında gibi.\r\n\r\nKendi eserin olduğunda buna gerçekten delilik denir mi?\r\n\r\nYazık. Uzmanlığının paha biçilmez olacağı pek çok yeraltı ortamıyla karşılaşacağımıza eminim ama güvenliğimizi riske atamam. Atlas'ın akıl sağlığına kendi potansiyel tehditleri var... Niko'ya ek baskı yapmak onu uçurumdan aşağı itebilir.\r\n"
+    },
+    {
+      "id": "ZanaSynthOnEinhar",
+      "topic": "Zana Synth On Einhar",
+      "en": "When I was a young girl I used to play with the neighbourhood stray cat, and one day it started bringing me mice. Einhar is that stray cat. Has he been trying to feed you raw meat too? I just don't have the heart to tell him how inedible it is. \r\n\r\nThe first time he handed me a big raw steak, I began to cook it over the fire, and he told me I was 'ruining all the good red.' Since then, I've just hidden it when he isn't looking. Sometimes I open up a map and hurl it in there. I know how irresponsible it is, but... Einhar's a sweetheart. I don't need to see under the mask to know how deeply he feels emotions, and I can't bear to hurt him. \r\n\r\nWatch your step out there. You may land on some of my rotten scraps.\r\n",
+      "tr": "Küçük bir kızken mahalledeki sokak kedisiyle oynardım ve bir gün bana fare getirmeye başladı. Einhar o sokak kedisi. Sana da çiğ et yedirmeye çalıştı mı? Ne kadar yenmez olduğunu söylemeye kıyamıyorum.\r\n\r\nBana ilk kez kocaman çiğ bir biftek verdiğinde ateşte pişirmeye başladım, bana \"bütün güzel kırmızıyı bozuyorsun\" dedi. O zamandan beri o bakmazken saklıyorum. Bazen bir harita açıp oraya fırlatıyorum. Ne kadar sorumsuzca olduğunu biliyorum ama... Einhar bir tatlı. Maskenin altını görmem gerekmiyor, duygularını ne kadar derin yaşadığını biliyorum ve onu kırmaya dayanamam.\r\n\r\nOrada dikkat et. Çürük artıklarımdan bazılarının üstüne basabilirsin.\r\n"
+    },
+    {
+      "id": "ZanaSynthOnAlva",
+      "topic": "Zana Synth On Alva",
+      "en": "As a fellow explorer, I must admit admiration for Alva. Her motivations may not be as philanthropic as mine, but you can't deny that her methods get results. Do I wonder what kind of repercussions all her time travel is having on us? Of course! But we don't really know what the consequences of our travel through the Atlas are either, and I'm not interested in throwing stones while living in my own little glass house. \r\n\r\nI do wish she'd look past profits, but we've all benefited from her finds in one way or another.\r\n",
+      "tr": "Bir kaşif olarak Alva'ya hayranlığımı itiraf etmeliyim. Motivasyonları benimkiler kadar hayırsever olmayabilir ama yöntemlerinin sonuç verdiğini inkâr edemezsin. Bütün zaman yolculuğunun bize ne tür sonuçlar getirdiğini merak ediyor muyum? Elbette! Ama Atlas'taki yolculuklarımızın sonuçlarını da tam bilmiyoruz ve kendi küçük cam evimde yaşarken taş atmak istemiyorum.\r\n\r\nKeşke kârın ötesine baksa ama hepimiz buluntularından bir şekilde yararlandık.\r\n"
+    },
+    {
+      "id": "ZanaSynthOnNavali",
+      "topic": "Zana Synth On Navali",
+      "en": "Navali's powers are impressive, yes, but they are not without their limits. It seems her knowledge of things to come is restricted to our realm, however broad that may be. When it comes to the Atlas, her predictions don't seem as reliable. \r\n\r\nI wonder how much of this is due to the source of her powers... she claims to have been given the gift of second sight by the Karui goddess Hinekora, but since the gods returned I've heard nothing of Hinekora. Is Navali being misled by a deceptive entity? Or is Hinekora keeping a low profile? Perhaps the goddess simply has no interest in us, as she has her own flock to tend.\r\n\r\nRegardless, it may be worth remembering that although Navali is a good friend to have, she has her own agenda like anyone else; an agenda she may have been given by her benefactor.\r\n",
+      "tr": "Navali'nin güçleri etkileyici, evet, ama sınırsız değil. Geleceği bilmesi bizim diyarımızla sınırlı gibi, o ne kadar geniş olursa olsun. Atlas söz konusu olduğunda kehanetleri o kadar güvenilir görünmüyor.\r\n\r\nBunun ne kadarı güçlerinin kaynağından geliyor merak ediyorum... ikinci görüş armağanını Karui tanrıçası Hinekora'dan aldığını söylüyor ama tanrılar döndüğünden beri Hinekora'dan ses çıkmıyor. Navali aldatıcı bir varlık tarafından mı yanıltılıyor? Yoksa Hinekora sessiz mi duruyor? Belki tanrıçanın bizimle ilgisi yok, bakacak kendi sürüsü var.\r\n\r\nHer halükârda, Navali iyi bir arkadaş olsa da herkes gibi kendi gündemi olduğunu, belki velinimetinin verdiği bir gündem olduğunu hatırlamakta fayda var.\r\n"
+    },
+    {
+      "id": "ZanaSynthOnJun",
+      "topic": "Zana Synth On Jun",
+      "en": "I've tried getting to know Jun, and maybe I'm reading into things a little bit here, but I don't think she likes me. Whenever I try to talk to her, she gets quiet and averts her eyes. I've seen her fight, so I don't think she's exactly shy... and I catch her staring at me every so often. Long stares. The kind you do when you're lost in thought. \r\n\r\nI wonder what I did to offend her...\r\n\r\nNo matter! I'll just stay the course. I'm sure with a little more alone time we'll become fast friends.\r\n",
+      "tr": "Jun'u tanımaya çalıştım ve belki burada biraz fazla anlam yüklüyorum ama bence benden hoşlanmıyor. Her konuşmaya çalıştığımda sessizleşiyor, gözlerini kaçırıyor. Dövüştüğünü gördüm, tam olarak utangaç sayılmaz... ve arada sırada bana baktığını yakalıyorum. Uzun bakışlar. Düşüncelere daldığında yapılan türden.\r\n\r\nOnu neyle gücendirdim acaba...\r\n\r\nNeyse! Rotamdan şaşmayacağım. Biraz daha yalnız kalınca çabuk arkadaş oluruz eminim.\r\n"
+    },
+    {
+      "id": "ZanaSynthOnHelena",
+      "topic": "Zana Synth On Helena",
+      "en": "I wish I could say I trust Helena, but I've seen one too many of Dominus's blackguards suddenly snap. The training and indoctrination they go through does not leave much room for one's own judgement. \r\n\r\nI'm not trying to sound ungracious. She's done a lot for us, but I'd be telling a fib if I claimed I didn't sleep with a blade beneath my pillow when she's around. \r\n",
+      "tr": "Keşke Helena'ya güvendiğimi söyleyebilsem ama Dominus'un Blackguard'larının aniden çıldırdığını fazla gördüm. Geçtikleri eğitim ve telkin kişisel muhakemeye pek yer bırakmıyor.\r\n\r\nNankör görünmek istemiyorum. Bizim için çok şey yaptı ama o yakınımdayken yastığımın altında bıçak olmadan uyuduğumu söylesem yalan olur.\r\n"
+    },
+    {
+      "id": "ZanaSynthOnCavas",
+      "topic": "Zana Synth On Cavas",
+      "en": "What a strange entity you found, exile. Completely devoid of memory, yet cognisant, and even driven... I hope to find the time to really get to know him, but I've been so caught up with the happenings out in the Atlas.\r\n\r\nPerhaps I'll join you on one of your memory ventures soon.\r\n",
+      "tr": "Ne tuhaf bir varlık buldun, sürgün. Hafızası tamamen yok ama bilinçli, hatta hırslı... Onu gerçekten tanımak için zaman bulmayı umuyorum ama Atlas'taki gelişmelere çok dalmış durumdayım.\r\n\r\nBelki yakında hafıza seferlerinden birinde sana katılırım.\r\n"
+    },
+    {
+      "id": "ZanaSynthAfterCavasEvent",
+      "topic": "Zana Synth After Cavas Event",
+      "en": "I can't... I don't...\r\n\r\nExile, did you know? No, of course not. I don't think Venarius even knew who he was, how could you? But he knows now, and it seems he may remember many other things as well. \r\n\r\nIf Venarius is capable of rewriting memories, he could plant very dangerous ideas into the minds of the vulnerable. We need to find those memories before he does. Don't worry, you're not alone in this. We are a team. \r\n",
+      "tr": "Yapamıyorum... Anlamıyorum...\r\n\r\nSürgün, biliyor muydun? Hayır, tabii ki bilmiyordun. Venarius'un kim olduğunu bilip bilmediğini sanmıyorum, sen nasıl bilebilirdin? Ama şimdi biliyor ve görünüşe göre başka pek çok şeyi de hatırlıyor olabilir.\r\n\r\nVenarius anıları yeniden yazabiliyorsa, savunmasızların zihnine çok tehlikeli fikirler ekleyebilir. O anıları Venarius'tan önce biz bulmalıyız. Merak etme, bunda yalnız değilsin. Bir takımız.\r\n"
+    },
+    {
+      "id": "ZanaQuestMapReward1",
+      "topic": "Zana Quest Map Reward 1",
+      "en": "Fantastic work, exile. Here, take one of these. It will help us continue to pursue that entity.",
+      "tr": "Harika iş, sürgün. Al, şunlardan birini al. O varlığın peşinden gitmemize yardımcı olacak."
+    },
+    {
+      "id": "ZanaQuestMapReward2",
+      "topic": "Zana Quest Map Reward 2",
+      "en": "We have to keep laying the pressure on him. Here, this should help.",
+      "tr": "Ona baskı yapmaya devam etmeliyiz. Al, bu işe yarar."
+    },
+    {
+      "id": "ZanaQuestMapReward3",
+      "topic": "Zana Quest Map Reward 3",
+      "en": "As long as he keeps running, we'll keep chasing. Here, take this, and be careful out there.",
+      "tr": "O kaçtıkça biz kovalayacağız. Al, şunu al ve dikkatli ol."
+    },
+    {
+      "id": "ZanaQuestMapReward4",
+      "topic": "Zana Quest Map Reward 4",
+      "en": "He's retreating deeper into the Atlas. We must keep up the chase! Use this wisely.",
+      "tr": "Atlas'ın daha derinlerine çekiliyor. Kovalamaya devam etmeliyiz! Akıllıca kullan."
+    },
+    {
+      "id": "ZanaQuestMapReward5",
+      "topic": "Zana Quest Map Reward 5",
+      "en": "We're cornering him now, exile. He must be running out of tricks. Keep pushing onwards!",
+      "tr": "Şimdi onu köşeye sıkıştırıyoruz, sürgün. Numaraları tükeniyor olmalı. İlerlemeye devam et!"
+    },
+    {
+      "id": "ZanaSynthIncompleteMemoryRandom",
+      "topic": "Zana Synth Incomplete Memory Random",
+      "en": "Interesting... It seems as though there may be more to that memory. We'll have to keep looking!",
+      "tr": "İlginç... Bu anının daha fazlası olabilir gibi. Aramaya devam etmeliyiz!"
+    },
+    {
+      "id": "ZanaSynthIncompleteMemory2",
+      "topic": "Zana Synth Incomplete Memory 2",
+      "en": "I think perhaps that isn't the whole story... Let's keep looking.",
+      "tr": "Belki hikâyenin tamamı bu değil... Aramaya devam edelim."
+    },
+    {
+      "id": "ZanaSynthIncompleteMemory3",
+      "topic": "Zana Synth Incomplete Memory 3",
+      "en": "There's more to that memory, I just know it. Perhaps we'll find the rest somewhere else.",
+      "tr": "Bu anının daha fazlası var, hissediyorum. Belki geri kalanını başka bir yerde buluruz."
+    },
+    {
+      "id": "ZanaSynthFailedMemoryRandom",
+      "topic": "Zana Synth Failed Memory Random",
+      "en": "I'm sorry, exile. That memory is gone. We were just not quick enough.",
+      "tr": "Üzgünüm, sürgün. O anı gitti. Yeterince hızlı olamadık."
+    },
+    {
+      "id": "ZanaSynthFailedMemory2",
+      "topic": "Zana Synth Failed Memory 2",
+      "en": "Oh... We were just too slow to save that memory... At least Venarius won't get his hands on it.",
+      "tr": "Ah... O anıyı kurtaracak kadar hızlı olamadık... En azından Venarius onu ele geçirmeyecek."
+    },
+    {
+      "id": "ZanaSynthMemoryFull",
+      "topic": "Zana Synth Memory Full",
+      "en": "We've collected a lot of memories, exile. Now might be a good time to visit the Memory Nexus. Perhaps we can lure that vicious little snake Venarius out of wherever he is hiding...",
+      "tr": "Epey anı topladık, sürgün. Memory Nexus'u ziyaret etmek için iyi bir zaman olabilir. Belki o hain küçük yılan Venarius'u saklandığı yerden çıkarabiliriz..."
+    },
+    {
+      "id": "ZanaSynthVenariusDefeated",
+      "topic": "Zana Synth Venarius Defeated",
+      "en": "I don't know that we will ever be able to truly destroy Venarius, exile, but we can prevent him from taking away people's autonomy. We didn't ask for this duty, but it is our duty all the same, for if we don't stop him, who will?",
+      "tr": "Venarius'u gerçekten yok edebilir miyiz bilmiyorum, sürgün, ama insanların özerkliğini elinden almasını önleyebiliriz. Bu görevi biz istemedik ama yine de görevimiz, çünkü onu biz durdurmazsak kim durduracak?"
+    },
+    {
+      "id": "ZanaSynthVenariusDefeatedAlt",
+      "topic": "Zana Synth Venarius Defeated Alt",
+      "en": "It's funny... I thought once we finally defeated Venarius I would feel happy... Instead I feel frustrated. Frustrated that a man like that was able to lead the Templar. Frustrated that he took my father from me. Frustrated that he released that entity into the Atlas... Frustrated that after all we've done, dangers still lurk out there. When will it stop, exile? When will we finally be safe?",
+      "tr": "Komik... Venarius'u sonunda yendiğimizde mutlu olacağımı sanmıştım. Onun yerine öfkeliyim. Böyle bir adamın Tapınakçılar'a önderlik edebilmesine öfkeliyim. Babamı benden almasına öfkeliyim. O varlığı Atlas'a salmasına öfkeliyim... Yaptığımız onca şeyden sonra bile dışarıda tehlikelerin pusuda olmasına öfkeliyim. Ne zaman bitecek, sürgün? Ne zaman nihayet güvende olacağız?"
+    },
+    {
+      "id": "ZanaSynthMemoryAcidCaveC",
+      "topic": "Zana Synth Memory Acid Cave C",
+      "en": "Monsters... To use a child like that... The Eternal Empire was truly cruel.",
+      "tr": "Canavarlar... Bir çocuğu böyle kullanmak... Ebedi İmparatorluk gerçekten zalimdi."
+    },
+    {
+      "id": "ZanaSynthMemoryAshenWoodC",
+      "topic": "Zana Synth Memory Ashen Wood C",
+      "en": "What devious maliciousness. War truly brings out the worst in people, doesn't it. It's clear to me this belongs to some unfortunate Karui.\r\n",
+      "tr": "Ne sinsi bir kötülük. Savaş gerçekten insanların en kötü yanını çıkarıyor, değil mi? Bunun şanssız bir Karui'ye ait olduğu bana belli.\r\n"
+    },
+    {
+      "id": "ZanaSynthMemoryBazaarC",
+      "topic": "Zana Synth Memory Bazaar C",
+      "en": "That was exhilarating, exile! Like truly seeing the mind and heart of another person, living and breathing right here with me. Why was his memory so intense? I can still feel Victario, as if he has just left the room only now.",
+      "tr": "Heyecan verici, sürgün! Sanki başka birinin zihnini ve kalbini gerçekten görüyormuşum gibi, tam burada, benimle yaşayıp nefes alıyormuş gibi. Anısı neden bu kadar yoğundu? Victario'yu hâlâ hissediyorum, sanki odadan az önce çıkmış gibi."
+    },
+    {
+      "id": "ZanaSynthMemoryBeachC",
+      "topic": "Zana Synth Memory Beach C",
+      "en": "Ugh, my neck feels stiff. Was that you, exile? You were in that memory, though looking a little worse for wear!",
+      "tr": "Off, boynum tutulmuş. Sen miydin, sürgün? O anının içindeydin ama biraz yıpranmış görünüyordun!"
+    },
+    {
+      "id": "ZanaSynthMemoryBellyC",
+      "topic": "Zana Synth Memory Belly C",
+      "en": "Ugh, I am left sickened and dirtied by the vile thoughts of someone intensely self-absorbed. Was that... Malachai? The monster who brought about the Cataclysm? Did I just relive that moment?",
+      "tr": "Off, son derece bencil birinin iğrenç düşünceleriyle midem bulandı ve kirlendim. O... Malachai miydi? Cataclysm'e yol açan canavar? O anı yeniden mi yaşadım?"
+    },
+    {
+      "id": "ZanaSynthMemoryCaveC",
+      "topic": "Zana Synth Memory Cave C",
+      "en": "Was that Merveil? That poor woman. Somewhere within her monstrous form lived the woman she once was. What a terrible curse.",
+      "tr": "Merveil miydi o? Zavallı kadın. Canavar biçiminin içinde bir yerde bir zamanlar olduğu kadın yaşıyordu. Ne korkunç bir lanet."
+    },
+    {
+      "id": "ZanaSynthMemoryChambersC",
+      "topic": "Zana Synth Memory Chambers C",
+      "en": "Exile! That was the moment Venarius decided to seize life and vie for power. That was the moment doom for men like my father was assured.",
+      "tr": "Sürgün! Venarius'un hayatı ele geçirip iktidar için yarışmaya karar verdiği an buydu. Babam gibi adamlar için yıkımın garantilendiği an."
+    },
+    {
+      "id": "ZanaSynthMemoryFissureC",
+      "topic": "Zana Synth Memory Fissure C",
+      "en": "A memory from someone close to the Inquisitor. How exciting! I bet there are many historians who would be interested in such a find.",
+      "tr": "Engizisyoncu'ya yakın birinin anısı. Ne heyecan verici! Böyle bir buluşla ilgilenecek pek çok tarihçi olduğuna eminim."
+    },
+    {
+      "id": "ZanaSynthMemoryForestC",
+      "topic": "Zana Synth Memory Forest C",
+      "en": "Could it be...? Exile, this sounds just like the entity hunting my father. But... the memory is so old. How is this possible?",
+      "tr": "Olabilir mi...? Sürgün, bu tam babamın peşindeki varlığa benziyor. Ama... anı çok eski. Bu nasıl mümkün?"
+    },
+    {
+      "id": "ZanaSynthMemoryGardenC",
+      "topic": "Zana Synth Memory Garden C",
+      "en": "I think... I think this is a memory from Venarius. How horrible. Why would he want to join an organisation like this?",
+      "tr": "Sanırım... sanırım bu Venarius'un bir anısı. Ne korkunç. Neden böyle bir örgüte katılmak istedi?"
+    },
+    {
+      "id": "ZanaSynthMemoryMushCaveC",
+      "topic": "Zana Synth Memory Mush Cave C",
+      "en": "Well, I'm not sure whose memory that was, but it's safe to say you shouldn't eat mushrooms you don't know.",
+      "tr": "Kimin anısı olduğundan emin değilim ama tanımadığın mantarları yememen gerektiği kesin."
+    },
+    {
+      "id": "ZanaSynthMemoryCoastC",
+      "topic": "Zana Synth Memory Coast C",
+      "en": "Hmm, this memory seems too ancient to have belonged to Venarius.",
+      "tr": "Hım, bu anı Venarius'a ait olmak için fazla kadim görünüyor."
+    },
+    {
+      "id": "ZanaSynthMemoryDungeonC",
+      "topic": "Zana Synth Memory Dungeon C",
+      "en": "I felt so... so strong! Yet I couldn't shake the feeling I was at my breaking point. What a terrible sensation! Was that the Warden of Axiom?",
+      "tr": "Kendimi çok... çok güçlü hissettim! Yine de kırılma noktamda olduğum hissinden kurtulamadım. Ne korkunç bir his! O Warden of Axiom muydu?"
+    },
+    {
+      "id": "ZanaSynthMemoryParkC",
+      "topic": "Zana Synth Memory Park C",
+      "en": "Was that Venarius as a child? I think perhaps it was... society has not changed much since he was young.",
+      "tr": "Çocuk Venarius muydu o? Sanırım öyleydi... toplum o gençken pek değişmemiş."
+    },
+    {
+      "id": "ZanaSynthMemoryPierC",
+      "topic": "Zana Synth Memory Pier C",
+      "en": "This was almost certainly one of the High Templar's memories. In fact, I think this was not long before he spoke to my father!",
+      "tr": "Bu neredeyse kesinlikle Yüce Tapınakçı'nın anılarından biriydi. Hatta bunun babamla konuşmasından çok önce olmadığını düşünüyorum!"
+    },
+    {
+      "id": "ZanaSynthMemoryPier2C",
+      "topic": "Zana Synth Memory Pier 2C",
+      "en": "A young Venarius, innocent and helpless. If only he'd stayed that way. It never ceases to amaze me how much a person can change over their lifetime.",
+      "tr": "Genç bir Venarius, masum ve çaresiz. Keşke öyle kalsaydı. Bir insanın ömrü boyunca ne kadar değişebileceği beni şaşırtmaktan hiç vazgeçmiyor."
+    },
+    {
+      "id": "ZanaSynthMemoryPrisonC",
+      "topic": "Zana Synth Memory Prison C",
+      "en": "The most upsetting thing about this memory is how unsurprising it is. It's hard to tell whose memory this was. Certainly not Venarius, but I wouldn't be shocked to hear he was the judge.",
+      "tr": "Bu anının en üzücü yanı ne kadar şaşırtıcı olmadığı. Kimin anısı olduğunu söylemek zor. Kesinlikle Venarius'unki değil ama yargıç olduğunu duysam şaşırmam."
+    },
+    {
+      "id": "ZanaSynthMemoryQuarryC",
+      "topic": "Zana Synth Memory Quarry C",
+      "en": "This must have been one of the Eternal slaves... an Ezomyte, maybe. But sinew beneath stone? What could that be?",
+      "tr": "Bu Ebedi kölelerden biri olmalı... belki bir Ezomyte. Ama taşın altındaki kiriş mi? O ne olabilir?"
+    },
+    {
+      "id": "ZanaSynthMemoryAntiquaryC",
+      "topic": "Zana Synth Memory Antiquary C",
+      "en": "A single decision made out of fear had such grave consequences. I wonder, if that researcher had spoken up, could the cult of Kitava have been stopped before ravaging Oriath?",
+      "tr": "Korkudan alınan tek bir karar bu kadar ağır sonuçlar doğurdu. Merak ediyorum, o araştırmacı konuşsaydı Kitava tarikatı Oriath'ı kasıp kavurmadan durdurulabilir miydi?"
+    },
+    {
+      "id": "ZanaSynthMemoryArchivesC",
+      "topic": "Zana Synth Memory Archives C",
+      "en": "I've never met him directly, but I think I know whose memory this was. It's someone Helena talks about: Eramir. I believe he lives with the Azmeri now.",
+      "tr": "Onunla doğrudan tanışmadım ama sanırım anının kimin olduğunu biliyorum. Helena'nın söz ettiği biri: Eramir. Şimdi Azmeri'lerle yaşıyor sanırım."
+    },
+    {
+      "id": "ZanaSynthMemoryBathsC",
+      "topic": "Zana Synth Memory Baths C",
+      "en": "You know what I find most disturbing about this memory, exile? None of the bystanders so much as lifted a finger to help poor Drusus.",
+      "tr": "Bu anıda beni en çok rahatsız eden ne biliyor musun, sürgün? Görenlerin hiçbiri zavallı Drusus'a yardım için parmağını bile kıpırdatmadı."
+    },
+    {
+      "id": "ZanaSynthMemoryCaveMineC",
+      "topic": "Zana Synth Memory Cave Mine C",
+      "en": "Human beings seem to believe the world has an inherent decency. It cost those men their lives.",
+      "tr": "İnsanlar dünyanın doğuştan bir iyiliği olduğuna inanıyor gibi. O adamların hayatına mal oldu."
+    },
+    {
+      "id": "ZanaSynthMemoryChambers2C",
+      "topic": "Zana Synth Memory Chambers 2C",
+      "en": "You know all too well how little true justice the Templar meted out. I hope you at least got to argue your case.",
+      "tr": "Tapınakçıların ne kadar az gerçek adalet dağıttığını gayet iyi biliyorsun. Umarım en azından davanı savunabildin."
+    },
+    {
+      "id": "ZanaSynthMemoryCryptC",
+      "topic": "Zana Synth Memory Crypt C",
+      "en": "I wish I could tell you what he remembered, exile. It seems these memories have their limits.",
+      "tr": "Keşke ne hatırladığını söyleyebilsem, sürgün. Bu anıların sınırları olduğu anlaşılıyor."
+    },
+    {
+      "id": "ZanaSynthMemoryDarkForestC",
+      "topic": "Zana Synth Memory Dark Forest C",
+      "en": "So that's what faith feels like... I'm no stranger to religion, but I never truly believed what the Templars taught us. I just had a brief glimpse into a life without doubt. I must say, I understand the allure.",
+      "tr": "Demek iman böyle hissettiriyor... Dine yabancı değilim ama Tapınakçıların öğrettiklerine hiç gerçekten inanmadım. Şüphesiz bir hayata kısa bir bakış attım. Cazibesini anlıyorum, itiraf etmeliyim."
+    },
+    {
+      "id": "ZanaSynthMemoryFieldsC",
+      "topic": "Zana Synth Memory Fields C",
+      "en": "It's hard to believe, but the Eternals of Sarn back then were even more rotten than the people of Oriath today. Sometimes I wonder if the Empire was doomed with or without the Cataclysm.",
+      "tr": "İnanması zor ama o günlerin Sarn Ebedileri bugünün Oriath halkından bile daha çürümüştü. Bazen İmparatorluk'un Cataclysm olsun olmasın mahvolmaya mahkûm olup olmadığını merak ediyorum."
+    },
+    {
+      "id": "ZanaSynthMemoryGlacierC",
+      "topic": "Zana Synth Memory Glacier C",
+      "en": "That was quite a brutal memory. You know, I'd never dare ask her, but is Jun Mutewind?",
+      "tr": "Hayli acımasız bir anıydı. Biliyor musun, ona sormaya asla cesaret edemem ama Jun Mutewind mi?"
+    },
+    {
+      "id": "ZanaSynthMemoryGraveYardC",
+      "topic": "Zana Synth Memory Grave Yard C",
+      "en": "Gods, the terror that gripped him in those final moments. I hope I never feel that again!",
+      "tr": "Tanrılar, son anlarında onu saran dehşet. Umarım bir daha hiç hissetmem!"
+    },
+    {
+      "id": "ZanaSynthMemoryHauntC",
+      "topic": "Zana Synth Memory Haunt C",
+      "en": "Exile, how does a ghost form memories without a brain? It seems there's much more left to discover in this world.",
+      "tr": "Sürgün, hayalet beyni olmadan nasıl anı oluşturur? Bu dünyada keşfedilecek çok daha fazla şey kalmış gibi."
+    },
+    {
+      "id": "ZanaSynthMemoryIcebergC",
+      "topic": "Zana Synth Memory Iceberg C",
+      "en": "I never knew barren mountains could be so beautiful.",
+      "tr": "Çorak dağların bu kadar güzel olabileceğini hiç bilmiyordum."
+    },
+    {
+      "id": "ZanaSynthMemoryLibraryC",
+      "topic": "Zana Synth Memory Library C",
+      "en": "So many books have been destroyed by Wraeclast's troubles through the years. I hope one day I can help rebuild Oriath's libraries with new knowledge.",
+      "tr": "Wraeclast'ın dertleri yıllar içinde çok kitabı yok etti. Umarım bir gün Oriath'ın kütüphanelerini yeni bilgilerle yeniden kurmaya yardım edebilirim."
+    },
+    {
+      "id": "ZanaSynthMemoryLunarisC",
+      "topic": "Zana Synth Memory Lunaris C",
+      "en": "Just following orders... spineless little--! How many lives were lost because someone wouldn't stand up for what's right? Wouldn't think for themselves?",
+      "tr": "Sadece emirleri yerine getiriyordu... omurgasız küçük--! Biri doğru olanın arkasında durmadığı, kendi başına düşünmediği için kaç hayat kaybedildi?"
+    },
+    {
+      "id": "ZanaSynthMemoryMineshaftC",
+      "topic": "Zana Synth Memory Mineshaft C",
+      "en": "It seems the mines of Highgate were sealed before everyone could be evacuated... what a terrible fate...",
+      "tr": "Highgate madenleri herkes tahliye edilmeden mühürlenmiş gibi... ne korkunç bir son..."
+    },
+    {
+      "id": "ZanaSynthMemoryMoonTempleC",
+      "topic": "Zana Synth Memory Moon Temple C",
+      "en": "Somewhere in history, the old religions lost their way. Or perhaps this is the journey every religion takes eventually...",
+      "tr": "Tarihin bir yerinde eski dinler yollarını kaybetti. Ya da belki her dinin eninde sonunda izlediği yolculuk budur..."
+    },
+    {
+      "id": "ZanaSynthMemoryRooftopC",
+      "topic": "Zana Synth Memory Rooftop C",
+      "en": "That was Dominus' ascension to power. I remember seeing the smoke from the orphanage... it was so soon after my father's disappearance.",
+      "tr": "Bu Dominus'un iktidara yükselişiydi. Yetimhaneden dumanın yükselişini görmüştüm... babamın kaybolmasından hemen sonraydı."
+    },
+    {
+      "id": "ZanaSynthMemorySanctuaryC",
+      "topic": "Zana Synth Memory Sanctuary C",
+      "en": "Exile, who was that? How did he come to have pieces of the map device? Were they then delivered to my father?",
+      "tr": "Sürgün, o kimdi? Harita cihazının parçaları nasıl onun eline geçti? Sonra babama mı teslim edildiler?"
+    },
+    {
+      "id": "ZanaSynthMemoryScepterC",
+      "topic": "Zana Synth Memory Scepter C",
+      "en": "Ugh, I feel disgusting after that. Even within that memory I could feel Malachai's presence wrapping around my mind like grasping little fingers.",
+      "tr": "Off, bundan sonra kendimi iğrenç hissediyorum. O anının içinde bile Malachai'nin varlığını zihnime parmaklar gibi sarılırken hissedebiliyordum."
+    },
+    {
+      "id": "ZanaSynthMemorySewersC",
+      "topic": "Zana Synth Memory Sewers C",
+      "en": "There are times, exile, when I wish those memories weren't so vivid. Sometimes I don't need to know what a memory smells like.",
+      "tr": "Bazen, sürgün, bu anıların bu kadar canlı olmamasını diliyorum. Bir anının nasıl koktuğunu bilmem gerekmiyor bazen."
+    },
+    {
+      "id": "ZanaSynthMemorySolarisC",
+      "topic": "Zana Synth Memory Solaris C",
+      "en": "I felt my body split into two. Agony! That's the last thing I remember. This memory must have belonged to Ondar, the Betrayer. For some reason, I always thought that was a myth... but apparently not.",
+      "tr": "Bedenimin ikiye ayrıldığını hissettim. Acı! Hatırladığım son şey bu. Bu anı Ondar'a, Betrayer'a ait olmalı. Nedense bunu hep efsane sanmıştım... ama görünüşe göre değil."
+    },
+    {
+      "id": "ZanaSynthMemorySpiderForestC",
+      "topic": "Zana Synth Memory Spider Forest C",
+      "en": "Exile, if you ever find me trapped in webbing like that... put me out of my misery.",
+      "tr": "Sürgün, beni bir gün böyle ağlara dolanmış bulursan... acımdan kurtar beni."
+    },
+    {
+      "id": "ZanaSynthMemorySwampBogC",
+      "topic": "Zana Synth Memory Swamp Bog C",
+      "en": "How horrible... the founders of Sarn! Not such a promising start.",
+      "tr": "Ne korkunç... Sarn'ın kurucuları! Pek umut vaat eden bir başlangıç değil."
+    },
+    {
+      "id": "ZanaSynthMemoryThicketC",
+      "topic": "Zana Synth Memory Thicket C",
+      "en": "Huh... I've never felt lost like that before... I didn't care for it. I think I prefer knowing exactly where I stand.",
+      "tr": "Hıh... Daha önce hiç bu kadar kaybolmuş hissetmemiştim... Hoşlanmadım. Tam olarak nerede durduğumu bilmeyi tercih ediyorum sanırım."
+    },
+    {
+      "id": "ZanaSynthMemoryCausewayC",
+      "topic": "Zana Synth Memory Causeway C",
+      "en": "I saw her, exile... I saw the Queen of the Vaal! She had such a terrible presence...",
+      "tr": "Onu gördüm, sürgün... Vaal Kraliçesi'ni gördüm! Öyle korkunç bir varlığı vardı..."
+    },
+    {
+      "id": "ZanaSynthMemoryDriedLakeC",
+      "topic": "Zana Synth Memory Dried Lake C",
+      "en": "They ate-- Gods, exile...! I feel sick to my stomach.",
+      "tr": "Yediler-- Tanrılar, sürgün...! Midem bulanıyor."
+    },
+    {
+      "id": "ZanaSynthMemoryCellsC",
+      "topic": "Zana Synth Memory Cells C",
+      "en": "After everything that has happened, this one hits too close to home.",
+      "tr": "Olan her şeyden sonra bu, can evime çok yakın."
+    },
+    {
+      "id": "ZanaSynthMemoryLushBeachCliffC",
+      "topic": "Zana Synth Memory Lush Beach Cliff C",
+      "en": "She leapt, exile. I felt her fall. What terrible anguish she felt...",
+      "tr": "Atladı, sürgün. Düşüşünü hissettim. Ne korkunç bir ıstırap yaşamış..."
+    },
+    {
+      "id": "ZanaSynthMemoryRidgeC",
+      "topic": "Zana Synth Memory Ridge C",
+      "en": "It's hard to feel pity for a man like that, desperate as he was.",
+      "tr": "Çaresiz de olsa böyle bir adama acımak zor."
+    },
+    {
+      "id": "ZanaSynthMemoryPoolsAndStreamsC",
+      "topic": "Zana Synth Memory Pools And Streams C",
+      "en": "It's not all doom and gloom, exile. It's worth remembering that.",
+      "tr": "Her şey kasvet ve yıkım değil, sürgün. Bunu hatırlamak lazım."
+    },
+    {
+      "id": "ZanaSynthMemoryReefC",
+      "topic": "Zana Synth Memory Reef C",
+      "en": "Just goes to show, even as the world around us lays in ruins, things could always be worse.",
+      "tr": "Etrafımızdaki dünya harabeye dönerken bile işlerin hep daha kötü olabileceğini gösteriyor."
+    },
+    {
+      "id": "ZanaSynthMemoryForestCaveC",
+      "topic": "Zana Synth Memory Forest Cave C",
+      "en": "How horrible... I wonder what ever happened to those children. Perhaps it's better not to know.",
+      "tr": "Ne korkunç... O çocuklara ne olduğunu merak ediyorum. Belki bilmemek daha iyi."
+    },
+    {
+      "id": "ZanaSynthMemoryForestCanalsC",
+      "topic": "Zana Synth Memory Forest Canals C",
+      "en": "The most horrible thing is, I'm certain that parent was doing their child a mercy.",
+      "tr": "En korkunç olan şey, o ebeveynin çocuğuna bir merhamet yaptığından eminim."
+    },
+    {
+      "id": "ZanaSynthMemoryRuinedTempleC",
+      "topic": "Zana Synth Memory Ruined Temple C",
+      "en": "Knowing what we now know about the gods, I think we can safely say benevolence was not the cause.",
+      "tr": "Tanrılar hakkında şimdi bildiklerimizle, iyiliğin sebep olmadığını rahatça söyleyebiliriz."
+    },
+    {
+      "id": "ZanaSynthMemorySpiderThicketC",
+      "topic": "Zana Synth Memory Spider Thicket C",
+      "en": "Ugh, what a horrid way to die. Exile, if you ever find me in that state, you know what to do, right?",
+      "tr": "Off, ne korkunç bir ölüm biçimi. Sürgün, beni o halde bulursan ne yapacağını biliyorsun, değil mi?"
+    },
+    {
+      "id": "ZanaSynthMemoryCitySlumsC",
+      "topic": "Zana Synth Memory City Slums C",
+      "en": "With Oriath in the state it's in, I worry we're not far from tumbling down this same road. At least we can rule Venarius out of that memory.",
+      "tr": "Oriath'ın durumu böyleyken bu yola düşmekten pek uzak olmadığımızdan endişeliyim. En azından o anıdan Venarius'u çıkarabiliriz."
+    },
+    {
+      "id": "ZanaSynthMemoryDaressoC",
+      "topic": "Zana Synth Memory Daresso C",
+      "en": "Ha! We know how that ended, don't we?",
+      "tr": "Ha! Nasıl bittiğini biliyoruz, değil mi?"
+    },
+    {
+      "id": "ZanaSynthMemoryPlateauC",
+      "topic": "Zana Synth Memory Plateau C",
+      "en": "Ah, what I would give for a boring life...",
+      "tr": "Ah, sıkıcı bir hayat için neler vermezdim..."
+    },
+    {
+      "id": "ZanaSynthMemoryControlBlocksC",
+      "topic": "Zana Synth Memory Control Blocks C",
+      "en": "Bastard... that bastard! Do you think he knew what he was about to loose upon us? No... I can't believe anyone would knowingly do that.",
+      "tr": "Piç... o piç! Başımıza ne salmak üzere olduğunu bildiğini düşünüyor musun? Hayır... kimsenin bunu bile bile yapacağına inanamıyorum."
+    },
+    {
+      "id": "ZanaSynthMemoryCanalsC",
+      "topic": "Zana Synth Memory Canals C",
+      "en": "That was... deeply uncomfortable to witness.",
+      "tr": "Tanık olması... çok rahatsız ediciydi."
+    },
+    {
+      "id": "ZanaSynthMemoryReef2C",
+      "topic": "Zana Synth Memory Reef 2C",
+      "en": "Roth? Could it be-- no, that is simply too much of a coincidence. Still, I can't help but wonder...",
+      "tr": "Roth? Olabilir mi-- hayır, bu fazla büyük bir tesadüf. Yine de merak etmeden duramıyorum..."
+    },
+    {
+      "id": "ZanaSynthMemoryArachnidTombC",
+      "topic": "Zana Synth Memory Arachnid Tomb C",
+      "en": "Exile, if you ever find me trapped in webbing like that... put me out of my misery.",
+      "tr": "Sürgün, beni bir gün böyle ağlara dolanmış bulursan... acımdan kurtar beni."
+    },
+    {
+      "id": "ZanaSynthMemoryColosseumC",
+      "topic": "Zana Synth Memory Colosseum C",
+      "en": "Ha! We know how that ended, don't we?",
+      "tr": "Ha! Nasıl bittiğini biliyoruz, değil mi?"
+    },
+    {
+      "id": "ZanaSynthMemoryLushCraterC",
+      "topic": "Zana Synth Memory Lush Crater C",
+      "en": "She leapt, exile. I felt her fall... What terrible anguish she felt...",
+      "tr": "Atladı, sürgün. Düşüşünü hissettim... Ne korkunç bir ıstırap yaşamış..."
+    },
+    {
+      "id": "ZanaSynthMemoryMesaC",
+      "topic": "Zana Synth Memory Mesa C",
+      "en": "Ah, what I would give for a boring life...",
+      "tr": "Ah, sıkıcı bir hayat için neler vermezdim..."
+    },
+    {
+      "id": "ZanaInitialAttention",
+      "topic": "Zana Initial Attention",
+      "en": "You... idiot! What are you doing!?",
+      "tr": "Sen... aptal! Ne yapıyorsun!?"
+    },
+    {
+      "id": "ZanaIntroduction",
+      "topic": "Zana Introduction",
+      "en": "Do you have any idea what you've done!? No one was meant to ever come back here. No one was ever meant to even know this place existed! Your brash stupidity may have just doomed everyone back home!\r\n\r\nWe need to talk, but it isn't safe here. Follow me through this portal.",
+      "tr": "Ne yaptığının farkında mısın!? Kimsenin buraya geri gelmesi, hatta bu yerin var olduğunu bilmesi bile istenmiyordu! Senin pervasız aptallığın evdeki herkesi mahvetmiş olabilir!\r\n\r\nKonuşmamız lazım ama burası güvenli değil. Bu portaldan beni takip et."
+    },
+    {
+      "id": "ZanaQuest",
+      "topic": "Zana Quest",
+      "en": "I suppose I was a fool for thinking I could just lock us all away -- it was always only a matter of time before someone's curiosity got the better of them.\r\n\r\nExile, I know who you are and what you've done. I know you are strong. Capable of slaying gods! But the other exiles in the Atlas... they are beyond compare.\r\n\r\nYet, they must be stopped. We have a small window while they do not understand that there is a way back to Wraeclast. They are trying to find other ways out. \r\n\r\nI've begun finding altars like this one hidden in the spaces between maps. I'm worried the others are building them as a means of escape. We need to find a way to stop them.\r\n\r\nI'm sorry. I know you've done so much... but who else can possibly do what I ask?\r\n\r\nThese exiles have found hidden pathways like this one. I'm not sure where they hide, but if you can find out, I can get us there. I'll be waiting in your hideout.",
+      "tr": "Hepimizi kilit altına alabileceğimi sanmakla aptallık etmişim; birinin merakının ağır basması an meselesiydi.\r\n\r\nSürgün, kim olduğunu ve ne yaptığını biliyorum. Güçlü olduğunu da. Tanrı öldürebilecek kapasitede! Ama Atlas'taki diğer sürgünler... kıyaslanamaz.\r\n\r\nYine de durdurulmalılar. Wraeclast'a bir geri dönüş yolu olduğunu anlamadıkları sürece küçük bir pencere var. Başka çıkış yolları bulmaya çalışıyorlar.\r\n\r\nHaritalar arasındaki boşluklarda saklı bunun gibi sunaklar bulmaya başladım. Diğerlerinin bunları kaçış aracı olarak inşa ettiğinden endişeliyim. Onları durdurmanın bir yolunu bulmalıyız.\r\n\r\nÜzgünüm. Çok şey yaptığını biliyorum ama benim istediğimi yapabilecek başka kim var?\r\n\r\nBu sürgünler bunun gibi gizli geçitler buldu. Nerede saklandıklarından emin değilim ama bulabilirsen oraya gitmemizi ben sağlayabilirim. Sığınağında bekleyeceğim."
+    },
+    {
+      "id": "ZanaGoCorner",
+      "topic": "Zana Go Corner",
+      "en": "I don't know for sure where the exiles are hiding, but it's probably safe to assume they are going to move deeper into the Atlas to evade us. I'd suggest moving farther out in your search for them.",
+      "tr": "Sürgünlerin tam olarak nerede saklandığını bilmiyorum ama bizden kaçmak için muhtemelen Atlas'ın daha derinlerine gideceklerini varsaymak güvenli. Onları ararken daha uzağa gitmeni öneririm."
+    },
+    {
+      "id": "ZanaSirusDiscovered",
+      "topic": "Zana Sirus Discovered",
+      "en": "No... Sirus is still alive? Gods, I thought he was dead! He took the brunt of the energy released when we sealed the Elder. How did he survive? \r\n\r\nSirus was the leader of the group of exiles I recruited. Brilliant and determined, and a force to be reckoned with even before we travelled the Atlas together. We... grew close. I was distraught when he vanished with the Elder. At first I thought the other exiles were looking for him as I was, but perhaps they knew he was still alive...\r\n\r\nI have a terrible feeling that Sirus may be tied to the madness of the others. Or perhaps he is just as mad as they are. We need to find and stop him -- if the others are looking for a way out, I'm certain he is too.",
+      "tr": "Hayır... Sirus hâlâ hayatta mı? Tanrılar, öldü sanıyordum! Elder'ı mühürlediğimizde açığa çıkan enerjinin yükünü o aldı. Nasıl hayatta kaldı?\r\n\r\nSirus topladığım sürgün grubunun lideriydi. Parlak ve kararlı, Atlas'ı birlikte dolaşmadan önce bile hesaba katılması gereken bir güç. Yakınlaştık... Elder'la birlikte kaybolduğunda perişan oldum. İlk başta diğer sürgünlerin de onu benim gibi aradığını sandım ama belki hayatta olduğunu biliyorlardı...\r\n\r\nSirus'un diğerlerinin delilikleriyle bağlantılı olabileceğine dair korkunç bir his var. Ya da onlar kadar deli olabilir. Onu bulup durdurmalıyız; diğerleri çıkış yolu arıyorsa onun da aradığından eminim."
+    },
+    {
+      "id": "ZanaSirusLocation",
+      "topic": "Zana Sirus Location",
+      "en": "I'd never have thought the others were masking Sirus's location... He'd been using them as a barrier the whole time! Listen, be sure you are ready for this. Sirus will not leave without a fight. He has spent all this time in the heart of the Atlas, growing more and more powerful. I've drawn up a map to get you to his location.\r\n\r\nExile, please, be careful. I really can't bear to lose any more friends.",
+      "tr": "Diğerlerinin Sirus'un yerini gizlediğini hiç düşünmezdim... Boyunca onları bariyer olarak kullanmış! Dinle, buna hazır olduğundan emin ol. Sirus bir dövüş olmadan gitmeyecek. Bunca zamanı Atlas'ın kalbinde, giderek daha da güçlenerek geçirdi. Seni konumuna götürecek bir harita çizdim.\r\n\r\nSürgün, lütfen dikkatli ol. Daha fazla dost kaybetmeye dayanamam."
+    },
+    {
+      "id": "ZanaMissionGuardianMaps",
+      "topic": "Zana Mission Guardian Maps",
+      "en": "Exile, I think it's important you understand what you're up against. Words don't adequately convey just how dangerous the Elderslayers are. So to that end, I've managed to recover a memory of one of the trials they had to endure, so you can see for yourself just what they're made of. This map is identical to one they conquered on their journey to face my father, the Shaper.",
+      "tr": "Sürgün, neyle karşı karşıya olduğunu anlaman önemli. Sözler Elderslayer'ların ne kadar tehlikeli olduğunu yeterince anlatmıyor. Bu yüzden maruz kaldıkları sınavlardan birinin anısını kurtarmayı başardım, neyden yapıldıklarını kendi gözünle görebilesin. Bu harita, babam Shaper'la yüzleşmek için yolculuklarında fethettikleri haritalardan birinin aynısı."
+    },
+    {
+      "id": "ZanaMissionElderGuardianMaps",
+      "topic": "Zana Mission Elder Guardian Maps",
+      "en": "You must think me a fool for taking so long to understand just how mad the Elderslayers have become, but... you don't know what we were up against. Look, I'm going to show you a memory of a battle against one of the Elder's guardians. Perhaps then you'll see why it wasn't so clear.",
+      "tr": "Elderslayer'ların ne kadar delirdiğini anlamam bu kadar uzun sürdü diye aptal olduğumu düşünüyor olmalısın ama... neyle karşı karşıya olduğumuzu bilmiyorsun. Bak, sana Elder'ın koruyucularından biriyle bir savaşın anısını göstereceğim. O zaman neden net olmadığını görürsün belki."
+    },
+    {
+      "id": "ZanaMissionSynthesisMaps",
+      "topic": "Zana Mission Synthesis Maps",
+      "en": "My father was dragged into the Atlas by the High Templar Venarius. Surely you remember just how cruel and conniving he was before he \"disappeared\". Well, I discovered he didn't simply disappear... He was trapped and slain in the Atlas, and now his soul haunts the fragmented memories that are scattered across the Atlas. See for yourself, but... be careful.",
+      "tr": "Babam Yüce Tapınakçı Venarius tarafından Atlas'a sürüklendi. \"Kaybolmadan\" önce ne kadar zalim ve düzenbaz olduğunu hatırlıyorsundur. Ben onun sadece kaybolmadığını öğrendim... Atlas'ta hapsedilip öldürüldü ve şimdi ruhu Atlas'a saçılmış parçalanmış anıları rahatsız ediyor. Kendin gör ama... dikkatli ol."
+    },
+    {
+      "id": "ZanaMissionLegionMonolith",
+      "topic": "Zana Mission Legion Monolith",
+      "en": "This will no doubt sound strange, but there's a map with an odd stone monolith in it, and everything seems to indicate it's actually of Wraeclast origin. To make things even stranger, it appears to be surrounded by people from Wraeclast, except... not. I know, it sounds like nonsense. That's why I need you to see what's really going on.",
+      "tr": "Kulağa tuhaf gelecek ama garip bir taş monolitin olduğu bir harita var ve her şey aslında Wraeclast kökenli olduğunu gösteriyor. Daha da garibi, etrafı Wraeclast'tan insanlarla çevrili gibi görünüyor, ancak... değil. Biliyorum, saçma geliyor. Bu yüzden gerçekten ne olduğunu görmeni istiyorum."
+    },
+    {
+      "id": "ZanaOnNiko",
+      "topic": "Zana On Niko",
+      "en": "I'm no stranger to madness, as you know, and Niko's definitely heading down that path. The madness of the Atlas creeps up slowly and almost imperceptibly until you're too far gone to be rescued. Niko seems to be aware, to some degree, of what's happening to him, and even what the cause is, yet he continues to expose himself to it, and even craves it. \r\n\r\nExile, I urge you to keep an eye on him. I know I will.",
+      "tr": "Bildiğin gibi deliliğe yabancı değilim ve Niko kesinlikle o yola gidiyor. Atlas'ın çılgınlığı yavaş yavaş, neredeyse fark edilmeden sinsice ilerliyor, kurtarılamayacak kadar ileri gidene kadar. Niko, kendine olanın ve hatta sebebin bir ölçüde farkında görünüyor, yine de kendini buna maruz bırakmaya devam ediyor, hatta özlüyor.\r\n\r\nSürgün, ona göz kulak olmanı rica ediyorum. Ben edeceğim."
+    },
+    {
+      "id": "ZanaOnEinhar",
+      "topic": "Zana On Einhar",
+      "en": "I've spent far more time with far worse people than Einhar. He's eccentric, sure, but his actions come from a place of love. Well, not for his game, but for us. Yes, he keeps bringing me slabs of completely inedible animal flesh, and yes, he is loud enough to draw every fiend in a ten mile radius towards us, but you can be damned sure he'll stand and fight each and every fiend that comes running.\r\n\r\nThe meat I could do without.",
+      "tr": "Einhar'dan çok daha kötü insanlarla çok daha fazla zaman geçirdim. Evet, garip ama eylemleri sevgiden geliyor. Şey, avına duyduğu sevgi değil, bize. Evet, bana hep tamamen yenmez hayvan eti parçaları getiriyor ve evet, on mil çevredeki bütün canavarları bize çekecek kadar gürültücü ama koşup gelen her canavara karşı duracağından emin olabilirsin.\r\n\r\nEt olmasa da olur."
+    },
+    {
+      "id": "ZanaOnAlva",
+      "topic": "Zana On Alva",
+      "en": "I worry about that girl... I don't think she fully understands what she is getting herself into. I used to be like her -- headstrong, impulsive and results-focused, and all it got me was more trouble. Alva has completely glossed over what a miracle she has access to.",
+      "tr": "O kız için endişeleniyorum... Ne belaya bulaştığını tam anlamadığını sanıyorum. Eskiden ben de onun gibiydim; dik başlı, düşüncesiz ve sonuç odaklı, bana da yalnızca daha çok dert getirdi. Alva elindeki mucizenin ne olduğunu tamamen geçiştirmiş."
+    },
+    {
+      "id": "ZanaOnNavali",
+      "topic": "Zana On Navali",
+      "en": "If it weren't for the surprising accuracy of Navali's predictions in Wraeclast, I'd have thought she was as mad as the exiles in the Atlas. In my experience, anyone who claims to know the future is a few cogs short of a timepiece, or they're trying to trick you. \r\n\r\nI have to question her motives though... She claims to be an agent of Hinekora, and so far even the most benevolent of gods tend to cause utter chaos. Let alone a god of death...",
+      "tr": "Navali'nin Wraeclast'taki tahminlerinin şaşırtıcı doğruluğu olmasaydı onun da Atlas'taki sürgünler kadar deli olduğunu düşünürdüm. Tecrübeme göre geleceği bildiğini iddia eden ya birkaç vidası eksik biridir ya da seni kandırmaya çalışıyordur.\r\n\r\nYine de niyetini sorgulamak zorundayım... Hinekora'nın ajanı olduğunu iddia ediyor ve şimdiye dek en iyiliksever tanrılar bile tam bir kaosa yol açma eğiliminde. Ölüm tanrısı hiç şart değil..."
+    },
+    {
+      "id": "ZanaOnJun",
+      "topic": "Zana On Jun",
+      "en": "I don't think Jun trusts me yet. When we speak, she always averts her eyes and keeps her sentences short, like she wants to leave. I've caught her staring at me too. I understand why she might be suspicious, especially given what she has been through, but... We need all the close friends we can get. We need to be able to trust each other!\r\n\r\nWhat can I do to win her over?",
+      "tr": "Jun'un bana henüz güvendiğini sanmıyorum. Konuştuğumuzda hep gözlerini kaçırıyor ve cümleleri kısa tutuyor, sanki gitmek istiyormuş gibi. Onu bana baktığı sırada da yakaladım. Özellikle yaşadıklarını düşününce neden şüpheli olabileceğini anlıyorum ama... Elimizdeki her yakın dosta ihtiyacımız var. Birbirimize güvenebilmeliyiz!\r\n\r\nOnu kazanmak için ne yapabilirim?"
+    },
+    {
+      "id": "ZanaOnHelena",
+      "topic": "Zana On Helena",
+      "en": "Not long ago I would have had a tough time trusting someone like Helena. The training the Blackguards underwent borders on brainwashing, and it's tough to undo something like that. But I've learned that trust isn't about someone's past -- it's about someone's actions.\r\n\r\nHelena's actions have gone a long way to prove just how trustworthy she is.",
+      "tr": "Çok önce olmayan bir zamanda Helena gibi birine güvenmekte zorlanırdım. Blackguard'ların geçtiği eğitim beyin yıkamaya yaklaşıyor ve böyle bir şeyi geri almak zor. Ama güvenin kişinin geçmişiyle değil, eylemleriyle ilgili olduğunu öğrendim.\r\n\r\nHelena'nın eylemleri ne kadar güvenilir olduğunu kanıtlamakta çok yol aldı."
+    },
+    {
+      "id": "ZanaOnBaran",
+      "topic": "Zana On Baran",
+      "en": "Like many of those once loyal to the Templar regime, Baran held particular contempt for his former brethren. Our mutual disdain for Dominus helped us bond. We stayed up far too late on many nights, discussing where science and spirituality overlapped... and where they clashed. \r\n\r\nWhile I tended to agree with Veritania's secular view that people must be responsible for their own actions, Baran was still a firm believer that trust in God was necessary for good moral judgement. Despite everything the Templar put him through, his faith was unshaken.\r\n\r\nWe didn't always see eye-to-eye, but we respected each other's positions. Of course, once the madness set in, that respect vanished, replaced by fevered argument and name-calling. As the group dwindled, he found reasons to cast doubt on each of the departed. In our last fight before the two of us went our separate ways, he accused me of being sent by a shadowy demon to draw him away from the righteous path...\r\n\r\nAnd then I was alone.",
+      "tr": "Tapınakçı rejimine bir zamanlar sadık olanların çoğu gibi Baran da eski kardeşlerine özel bir hor görmeyle bakardı. Dominus'a karşı ortak nefretimiz bağ kurmamızı sağladı. Pek çok gece fazla geç saatlere kadar bilimle maneviyatın nerede örtüştüğünü... ve nerede çatıştığını tartıştık.\r\n\r\nBen Veritania'nın insanların kendi eylemlerinden sorumlu olması gerektiğine dair seküler görüşüne katılmaya meyilliydim, Baran ise iyi ahlaki yargı için Tanrı'ya güvenin şart olduğuna hâlâ sıkı sıkıya inanıyordu. Tapınakçıların ona yaşattığı her şeye rağmen imanı sarsılmamıştı.\r\n\r\nHep aynı fikirde olmadık ama birbirimizin görüşüne saygı gösterdik. Tabii delilik başlayınca o saygı yok oldu, yerini hummalı tartışmalar ve hakaretler aldı. Grup azaldıkça ayrılan herkes hakkında şüphe duymak için nedenler buldu. Yollarımızı ayırmadan önceki son kavgamızda beni, onu doğru yoldan uzaklaştırmak için gölgeli bir iblisin gönderdiğini söyleyerek suçladı...\r\n\r\nVe sonra yalnız kaldım."
+    },
+    {
+      "id": "ZanaOnVeritania",
+      "topic": "Zana On Veritania",
+      "en": "When I met her, Veritania was a paradox. She was quiet and reserved to the point of reclusiveness, yet she seemed to feel compelled to help others by a humanistic moral code she'd profess by the campfire. Before, she took care of the hungry, the down-on-their-luck, the homeless, the addicted, and the enslaved alike. She was, in fact, exiled for her charity work... helping one too many mistreated Maraketh or Karui made powerful people in Oriath very angry.\r\n\r\nAs we explored the Atlas, Veritania's mind became an invaluable resource. Thanks to her, we were able to stretch our limited resources farther than I could've possibly hoped, avoiding fruitless confrontations and conserving our strength for moments that mattered most. She'd see a bad situation coming sooner than anyone, and help steer us away from it. \r\n\r\nBut her mind, like the others, soon broke beneath the weight of the Atlas, and the once-merciful Veritania became contemptuous of all we encountered. It was impossible for anyone but Drox to meet her increasingly high standards. She broke away from the group not long after we left him. The last time I saw her, she accused me of using the mysteries of Atlas as a drug to distract myself from the loss of my father. After that barb, you can imagine I'm not too eager to see her again.",
+      "tr": "Tanıştığımda Veritania bir paradokstu. Münzevilik derecesinde sessiz ve çekingendi ama kamp ateşi başında vaaz ettiği hümanist bir ahlak kuralı onu başkalarına yardım etmeye zorluyor gibiydi. Eskiden aç, talihsiz, evsiz, bağımlı ve köle olanlarla ilgilenirdi. Hatta hayırseverlik çalışmaları yüzünden sürgün edilmişti... kötü muamele gören bir Maraketh ya da Karui'ye fazla yardım etmek Oriath'ta güçlü insanları çok kızdırmıştı.\r\n\r\nAtlas'ı keşfederken Veritania'nın zihni paha biçilmez bir kaynak oldu. Onun sayesinde sınırlı kaynaklarımızı umduğumdan daha uzağa yaydık, verimsiz çatışmalardan kaçındık ve gücümüzü en önemli anlara sakladık. Kötü bir durumu herkesten önce görür ve bizi ondan uzaklaştırmaya yardım ederdi.\r\n\r\nAma onun zihni de diğerleri gibi çok geçmeden Atlas'ın ağırlığı altında kırıldı ve bir zamanlar merhametli olan Veritania karşılaştığımız her şeye karşı küçümseyici oldu. Drox dışında kimsenin gitgide yükselen standartlarını karşılaması imkânsızdı. Onu bıraktıktan kısa süre sonra gruptan ayrıldı. Onu son gördüğümde, babamı kaybetmenin acısından dikkatimi dağıtmak için Atlas'ın gizemlerini uyuşturucu gibi kullandığımı söyleyerek beni suçladı. O iğneden sonra onu tekrar görmeye pek hevesli olmadığımı tahmin edersin."
+    },
+    {
+      "id": "ZanaOnDrox",
+      "topic": "Zana On Drox",
+      "en": "I've seen my fair share of combat, exile, but never have I seen someone more comfortable on the battlefield than Drox. Though he was not our leader, he was our commander. When an impossible decision had to be made in the midst of battle, somehow, Drox always found the right path forward. He led us through numerous situations we thought fatal with an unflagging warm grin that let us know he believed in us.\r\n\r\nBut at some point, almost imperceptibly, Drox stopped making decisions for the group, and started focusing only on his new dream. His smiles turned to scowls. He remained fixated on this mad idea of building a kingdom in the Atlas. He became cold to Veritania and distant to the rest of us. All his efforts went towards securing the Atlas and establishing law. His obsession was putting us in danger, and that is something I could not tolerate.\r\n\r\nWhen I led the group away from him, he either didn't notice, or didn't care.",
+      "tr": "Payıma düşen çatışmayı gördüm, sürgün, ama Drox'tan daha rahat bir savaşçı hiç görmedim. Lider olmasa da komutanımızdı. Savaşın ortasında imkânsız bir karar gerektiğinde Drox bir şekilde hep doğru yolu bulurdu. Bizi ölümcül sandığımız sayısız durumdan, bize inandığını gösteren yılmaz sıcak bir sırıtışla çıkardı.\r\n\r\nAma bir noktada, neredeyse fark edilmeden, Drox grup için karar vermeyi bıraktı ve yalnızca yeni hayaline odaklanmaya başladı. Gülümsemeleri kaşlarına dönüştü. Atlas'ta krallık kurma çılgın fikrine takılıp kaldı. Veritania'ya soğuk, geri kalanımıza uzak oldu. Bütün çabasını Atlas'ı güvene almaya ve kanun kurmaya harcadı. Saplantısı bizi tehlikeye atıyordu ve buna tahammül edemezdim.\r\n\r\nGrubu ondan uzağa götürdüğümde ya fark etmedi ya da umursamadı."
+    },
+    {
+      "id": "ZanaOnAl-Hezmin",
+      "topic": "Zana On Al-Hezmin",
+      "en": "When you spend as much time in the Atlas as we did, basic survival skills no longer suffice, and it becomes necessary to master the lay of the land. That's a tall ask in a place where the land changes from day to day, and yet Al-Hezmin took to it like a rhoa to mud. I could not count the number of times he saved us from getting lost in endless twisting caverns, or spotted the tracks of a dangerous beast far sooner than the rest of us would have. \r\n\r\nOur praise must have gone to his head, because he began to strive to be the best at all times. If Drox brought back two boars from a hunt, he needed to bring back three. In battle, he had to deal the flashiest and most devastating blows, and he had to make sure we all saw him do it.\r\n\r\nHis fixation on honing his skills was actually quite useful during our campaign against the Elder, so at the time we thought nothing of it, but... It hollowed him out in some fundamental way. He was full of bravado, yet at the same time desperately afraid of being exposed as merely second or third best. He was never unkind to me, even as the madness crept upon him, but for capable warriors like Drox that threatened his self-image... A clash was inevitable. We slipped away in the dead of night, but I doubt we've escaped a man of his talents. He's out there, lurking and watching, waiting for the best time to strike...",
+      "tr": "Atlas'ta bizim kadar zaman geçirdiğinde temel hayatta kalma becerileri yetmez, arazinin yapısına hâkim olmak şart olur. Arazinin her gün değiştiği bir yerde bu çok zor ve yine de Al-Hezmin çamura rhoa gibi alıştı. Bizi sonsuz dolambaçlı mağaralarda kaybolmaktan kaç kez kurtardığını ya da tehlikeli bir canavarın izlerini bizden çok önce fark ettiğini sayamam.\r\n\r\nÖvgülerimiz kafasına gitmiş olmalı, çünkü her zaman en iyi olmaya çabalamaya başladı. Drox avdan iki yaban domuzu getirdiyse o üç getirmeliydi. Savaşta en gösterişli ve yıkıcı darbeleri vurmalı ve hepimizin bunu görmesini sağlamalıydı.\r\n\r\nBecerilerini geliştirmeye saplanması Elder'a karşı seferimizde aslında oldukça işe yarıyordu, o yüzden o zaman üzerinde durmadık ama... Onu temelde içten boşalttı. Kendini beğenmişlik doluydu ama aynı zamanda yalnızca ikinci ya da üçüncü en iyi olduğunun ortaya çıkmasından çaresizce korkuyordu. Delilik kendisine yaklaşırken bile bana hiç kötü davranmadı ama Drox gibi yetenekli savaşçılar için bu özimgesini tehdit ediyordu... Çatışma kaçınılmazdı. Gecenin bir yarısı kaçtık ama onun gibi yetenekli birinden kurtulduğumuzu sanmıyorum. Dışarıda, pusuda ve gözetliyor, vurmak için en iyi zamanı bekliyor..."
+    },
+    {
+      "id": "ZanaOnKirac",
+      "topic": "Zana On Kirac",
+      "en": "Baran did mention he had a brother who served on a distant deployment, a career military man. I'd like to think that Kirac could bring Baran back to reality, but I think he may be too far gone. I think they all might be.",
+      "tr": "Baran uzak bir görevde hizmet eden, kariyerli bir asker kardeşi olduğundan söz etmişti. Kirac'ın Baran'ı gerçekliğe döndürebileceğini düşünmek istiyorum ama bence artık çok ileri gitmiş. Sanırım hepsi öyle."
+    },
+    {
+      "id": "ZanaHideoutOnExperience2",
+      "topic": "Zana Hideout On Experience 2",
+      "en": "During my first forays into the Atlas, I felt like every bit of progress unlocked deeper understanding about the nature of existence. Now I'm beginning to wonder if it isn't the reverse. \r\n\r\nThere are times when I feel like the Atlas is watching me, observing me, and offering me a glimpse of my desires to keep me coming back. It's as though the deeper into it I explore, the more it wraps itself around my mind.",
+      "tr": "Atlas'a ilk akınlarımda her ilerlemenin varoluşun doğasına dair daha derin bir kavrayış açtığını hissediyordum. Şimdi tam tersi olup olmadığını merak etmeye başlıyorum.\r\n\r\nBazen Atlas'ın beni izlediğini, gözlemlediğini ve geri dönmem için arzularımdan bir kesit sunduğunu hissediyorum. Sanki içine ne kadar derin girersem zihnimi o kadar sarıyor."
+    },
+    {
+      "id": "ZanaPostSirus",
+      "topic": "Zana Post Sirus",
+      "en": "My home... Our home... It's... it's just... gone. After everything it has been through, I still thought Oriath could recover, could become the place I always hoped it would be... \r\n\r\nNow...? Now it's just ash. There's not even enough rubble left for us to scavenge through. \r\n\r\nSirus, why did you have to--...?\r\n\r\nI'm sorry, exile. I should be happy. I should be thanking you for your help. I should be focused on the future. But I don't even know where to begin. Oriath, and the people who were in it, are scattered to the wind. We'll just... keep going, I suppose. What else can we do? Perhaps we can settle here... Stay in one place for a change.\r\n\r\nBut at least you're done now, right, exile? You'll leave the Atlas alone... right?",
+      "tr": "Evim... Evimiz... Sadece... gitti. Başına gelen her şeyden sonra bile Oriath'ın toparlanabileceğini, hep umduğum yer olabileceğini sanmıştım...\r\n\r\nŞimdi...? Şimdi sadece kül. Karıştırıp bir şeyler bulacak kadar enkaz bile kalmamış.\r\n\r\nSirus, neden yapmak zorundaydın--...?\r\n\r\nÜzgünüm, sürgün. Mutlu olmalıyım. Yardımın için sana teşekkür etmeliyim. Geleceğe odaklanmalıyım. Ama nereden başlayacağımı bile bilmiyorum. Oriath ve içindeki insanlar rüzgâra savruldu. Devam edeceğiz, sanırım. Başka ne yapabiliriz? Belki burada yerleşebiliriz... Bir kez olsun tek yerde kalmak.\r\n\r\nAma en azından sen artık bitirdin, değil mi, sürgün? Atlas'ı rahat bırakacaksın... değil mi?"
+    },
+    {
+      "id": "ZanaCitadelFound",
+      "topic": "Zana Citadel Found",
+      "en": "Kirac says he's pinpointed the location of an exile Citadel. It seems they must anchor their Citadel to an existing location, which should make getting there straightforward. \r\n\r\nI've drawn up a map that should land you there. Be careful, though. You have no idea just how strong these exiles are.",
+      "tr": "Kirac bir sürgün Citadel'inin yerini tespit ettiğini söylüyor. Citadel'lerini mevcut bir konuma demirlemeleri gerekiyor, bu da oraya gitmeyi kolaylaştırmalı.\r\n\r\nSeni oraya indirecek bir harita çizdim. Dikkatli ol ama. Bu sürgünlerin ne kadar güçlü olduğunu hayal bile edemezsin."
+    },
+    {
+      "id": "ZanaCitadelFound2",
+      "topic": "Zana Citadel Found 2",
+      "en": "Kirac has located another Citadel, so I've taken the liberty of drawing up another map. Good luck out there. We're counting on you.",
+      "tr": "Kirac bir Citadel daha buldu, ben de bir harita daha çizdim. İyi şanslar. Sana güveniyoruz."
+    },
+    {
+      "id": "ZanaCitadelMoved",
+      "topic": "Zana Citadel Moved",
+      "en": "Unfortunately, we've lost track of one of the Exile Citadels. You'll have to hunt it down again. I'm sure Kirac could be of help there.",
+      "tr": "Ne yazık ki Exile Citadel'lerinden birinin izini kaybettik. Onu yeniden avlamak zorunda kalacaksın. Kirac'ın burada yardımı dokunabilir eminim."
+    },
+    {
+      "id": "ZanaEncounterSirus",
+      "topic": "Zana Encounter Sirus",
+      "en": "Sirus, please, we want to help you. Don't do anything hasty.",
+      "tr": "Sirus, lütfen, sana yardım etmek istiyoruz. Acele bir şey yapma."
+    },
+    {
+      "id": "ZanaEncounterSirusTwo",
+      "topic": "Zana Encounter Sirus Two",
+      "en": "No, don't -",
+      "tr": "Hayır, yapma -"
+    },
+    {
+      "id": "ZanaEncounterSirusThree",
+      "topic": "Zana Encounter Sirus Three",
+      "en": "Kirac!",
+      "tr": "Kirac!"
+    },
+    {
+      "id": "ZanaEncounterSirusFour",
+      "topic": "Zana Encounter Sirus Four",
+      "en": "Exile, go. I'll stay with Kirac. Get Sirus out of Oriath. Go!",
+      "tr": "Sürgün, git. Kirac'la ben kalıyorum. Sirus'u Oriath'tan çıkar. Git!"
+    },
+    {
+      "id": "ZanaEncounterSirusSix",
+      "topic": "Zana Encounter Sirus Six",
+      "en": "Kirac, now!",
+      "tr": "Kirac, şimdi!"
+    },
+    {
+      "id": "ZanaEncounterSirusSeven",
+      "topic": "Zana Encounter Sirus Seven",
+      "en": "I'm sorry... Sirus... This was all my fault. I'm sorry. I'm so, so sorry.",
+      "tr": "Üzgünüm... Sirus... Hepsi benim suçumdu. Üzgünüm. Çok, çok üzgünüm."
+    },
+    {
+      "id": "ZanaCraftUnlocked",
+      "topic": "Zana Craft Unlocked",
+      "en": "While you've been pursuing the exiles, I've been tinkering with the map device. I've added some new functionality. I've set it up so you can try it out immediately, but after that you'll need to provide some reagents.",
+      "tr": "Sen sürgünleri avlarken ben harita cihazıyla uğraştım. Bazı yeni işlevler ekledim. Hemen deneyebilesin diye kurdum ama sonrasında bazı reaktifler sağlaman gerekecek."
+    },
+    {
+      "id": "ZanaMissionGeneric",
+      "topic": "Zana Mission Generic",
+      "en": "I'm not sure if it's my former allies or simply manifestations of the Atlas itself, but there are foul creatures plaguing this map, and I need them gone.",
+      "tr": "Eski müttefiklerim mi yoksa Atlas'ın kendi tezahürleri mi emin değilim ama bu haritayı kötü yaratıklar kuşatmış, gitmelerini istiyorum."
+    },
+    {
+      "id": "ZanaBackInHideout",
+      "topic": "Zana Back In Hideout",
+      "en": "I'm sorry if I came across as harsh, but by entering the Atlas, you may have jeopardised all of humanity. \r\n\r\nMy name is Zana, and some time ago I took a group of exiles like yourself into the Atlas. Our task, to ensure a creature named the Elder never reached our world, was of immeasurable importance. Even though the exiles I recruited were adept combatants, the journey was difficult. Yet we succeeded. We defeated the Elder. Though we couldn't save--... we still succeeded. \r\n\r\nI thought we were done, but... but my companions just kept... returning. Over and over again, they would enter the Atlas, wiping clean entire worlds. It wasn't about saving Oriath, or discovery, it was just... killing. \r\n\r\nThe Atlas does strange things to one's thought processes. I thought at first the madness was a symptom of the Elder, but now... it's the Atlas itself. I'm sure of it. \r\n\r\nBut these exiles are now so strong... I saw no other choice but to destroy our only way out. I sealed us all in and waited for death to find us.\r\n\r\nInstead, I found you.",
+      "tr": "Sert göründüysem özür dilerim ama Atlas'a girerek bütün insanlığı tehlikeye atmış olabilirsin.\r\n\r\nAdım Zana ve bir süre önce senin gibi sürgünlerden oluşan bir grubu Atlas'a götürdüm. Görevimiz, Elder denen bir yaratığın dünyamıza ulaşmamasını sağlamaktı ve ölçülemez derecede önemliydi. Topladığım sürgünler usta savaşçılar olsa da yolculuk zordu. Yine de başardık. Elder'ı yendik. Kurtaramasak da... yine de başardık.\r\n\r\nBittiğini sandım ama... ama yoldaşlarım dönmeye devam etti. Tekrar tekrar Atlas'a girip bütün dünyaları temizlediler. Oriath'ı kurtarmak ya da keşif değildi, sadece... öldürmekti.\r\n\r\nAtlas insanın düşünce süreçlerine tuhaf şeyler yapıyor. İlk başta deliliğin Elder'ın bir belirtisi olduğunu sandım ama şimdi... Atlas'ın kendisi. Eminim.\r\n\r\nAma bu sürgünler artık o kadar güçlü ki... tek çıkış yolumuzu yok etmekten başka çare görmedim. Hepimizi içeri mühürleyip ölümün bizi bulmasını bekledim.\r\n\r\nOnun yerine seni buldum."
+    },
+    {
+      "id": "ZanaWatchstoneFound",
+      "topic": "Zana Watchstone Found",
+      "en": "When Baran fled, he left a stone behind. Superficially, it resembles a virtue gem, but I don't think that's quite what it is. \r\n\r\nWhen we defeated the Elder, we didn't kill it. I don't think something like that can be killed. Instead, we sealed the Elder using a device designed by my father -- a design we salvaged from physical memories of his we found. When we sealed the demon, some of my father's memories were expelled, along with those of the Elder's countless other victims. They were muddled together, completely unparsable.\r\n\r\nThese stones are what's left of the Elder's victims from across aeons. Crystallised and concentrated, and drawing the latent energies of the Atlas towards them. To hold one is to hold countless lives in your hand, to fill your mind with a maddening mix of sounds and images and emotions. \r\n\r\nI don't know if Baran knew what he had, but I think he knew what it did. They are intoxicatingly powerful. It took all my willpower to lift my hand from the stone and step away. I can't in good conscience let you take them, but that doesn't mean we can't use them in our fight against the Elderslayers.",
+      "tr": "Baran kaçarken bir taş bıraktı. Yüzeyde bir erdem mücevherine benziyor ama sanırım tam olarak o değil.\r\n\r\nElder'ı yendiğimizde onu öldürmedik. Böyle bir şeyin öldürülebileceğini sanmıyorum. Onun yerine Elder'ı, babamın tasarladığı bir cihazla mühürledik; bulduğumuz onun fiziksel anılarından kurtardığımız bir tasarım. İblisi mühürlediğimizde babamın anılarından bazıları, Elder'ın sayısız başka kurbanınınkilerle birlikte dışarı atıldı. Birbirine karıştılar, tamamen çözümlenemez haldeler.\r\n\r\nBu taşlar Elder'ın çağlar boyunca kurbanlarından geriye kalanlar. Kristalleşmiş ve yoğunlaşmış, Atlas'ın gizli enerjilerini kendilerine çekiyorlar. Birini tutmak, avucunda sayısız hayat taşımak, zihnini sesler, görüntüler ve duyguların çıldırtıcı bir karışımıyla doldurmak demek.\r\n\r\nBaran elinde ne olduğunu biliyor muydu bilmiyorum ama ne yaptığını biliyordu sanırım. Başdöndürücü derecede güçlüler. Elimi taştan çekip uzaklaşmak bütün irademi aldı. Vicdanım rahat bir şekilde almana izin veremem ama bu, Elderslayer'lara karşı mücadelemizde onları kullanamayacağımız anlamına gelmiyor."
+    },
+    {
+      "id": "ZanaWatchstoneExplanation",
+      "topic": "Zana Watchstone Explanation",
+      "en": "Each Watchstone contains an immense amount of information from the earliest explorers of the Atlas. As the exiles seek to hide from us, they will undoubtedly move into deeper territories, masking their paths. But these paths are known to the souls in these stones. \r\n\r\nI know of places in the Atlas where these stones might be used to reveal those paths. Show me on the Atlas where you want to explore more deeply, and I can use the stones to reveal locations long-hidden. Be careful, though, for these Watchstones will empower everything near them, and are certain to draw our foes out of hiding.",
+      "tr": "Her Watchstone, Atlas'ın en eski kaşiflerinden muazzam miktarda bilgi içeriyor. Sürgünler bizden saklanmaya çalıştıkça şüphesiz daha derin bölgelere geçecek, yollarını gizleyecekler. Ama bu yollar bu taşlardaki ruhlarca biliniyor.\r\n\r\nAtlas'ta bu taşların yolları ortaya çıkarmak için kullanılabileceği yerler biliyorum. Atlas'ta daha derin keşfetmek istediğin yeri bana göster, taşları uzun süredir gizli konumları ortaya çıkarmak için kullanabilirim. Dikkatli ol ama, bu Watchstone'lar yakınlarındaki her şeyi güçlendirecek ve düşmanlarımızı saklandıkları yerden çıkaracağı kesin."
+    },
+    {
+      "id": "ZanaWatchstonesCaptured",
+      "topic": "Zana Watchstones Captured",
+      "en": "I have some good news and some bad news. The Watchstones we placed in the Atlas have been captured by one of the Elderslayers. The good news is Kirac can now track the location of this Elderslayer. The bad news, they are not going to give up the stones without a fight.",
+      "tr": "Bir iyi haberim, bir kötü haberim var. Atlas'a yerleştirdiğimiz Watchstone'lar Elderslayer'lardan biri tarafından ele geçirildi. İyi haber, Kirac artık bu Elderslayer'ın yerini izleyebilir. Kötü haber, taşları savaşmadan bırakmayacaklar."
+    },
+    {
+      "id": "ZanaOnMapDevice",
+      "topic": "Zana On Map Device",
+      "en": "The map device Kirac assembled is very similar to the one Venarius had my father put together. My clever father managed to find a few optimisations he could make. I've taken the liberty of enhancing yours in the same way. It's nothing major, but it will help you scavenge a little more out of each map.",
+      "tr": "Kirac'ın kurduğu harita cihazı, Venarius'un babama yaptırdığı cihaza çok benziyor. Akıllı babam yapabileceği birkaç optimizasyon buldu. Seninkini de aynı şekilde geliştirme özgürlüğünü kullandım. Büyük bir şey değil ama her haritadan biraz daha fazla şey toplamana yardım edecek."
+    },
+    {
+      "id": "ZanaOnTheMaven",
+      "topic": "Zana On The Maven",
+      "en": "There are two sources of entities within the Atlas that I know of, and I'm certain no one has entered from this side. \r\n\r\nWhatever that thing is, it has come from somewhere beyond the Atlas; some unknown parallel realm. It is entirely possible it has the same provenance as The Elder, though I desperately hope not. We simply don't have the tools to seal away another such creature.\r\n\r\nPerhaps we're lucky. Perhaps we are too insignificant for it to take notice of us. We are on a small island of safety for the time being, but the waters are rising, and strange new things are beginning to wash ashore. Be careful, exile. We know not what we are dealing with, and we should all fear the unknown.",
+      "tr": "Atlas'ta bildiğim iki varlık kaynağı var ve bu taraftan kimsenin girmediğinden eminim.\r\n\r\nO şey her ne ise Atlas'ın ötesinde bir yerden, bilinmeyen bir paralel diyardan geldi. Elder'la aynı kökenden olması tamamen mümkün, umarım değildir. Başka bir yaratığı mühürleyecek araçlarımız yok.\r\n\r\nBelki şanslıyız. Belki bizi fark edemeyecek kadar önemsiziz. Şimdilik küçük bir güvenlik adasındayız ama sular yükseliyor ve tuhaf yeni şeyler kıyıya vurmaya başlıyor. Dikkatli ol, sürgün. Neyle uğraştığımızı bilmiyoruz ve bilinmeyenden hepimiz korkmalıyız."
+    },
+    {
+      "id": "ZanaOnTheMavenPostSirus",
+      "topic": "Zana On The Maven Post Sirus",
+      "en": "I hope you know what you're doing, exile. We don't have the tools we need to seal away another creature like The Elder, or even begin constructing anything like the Cosmic Arcana. We barely have what we need to get by day to day. \r\n\r\nIf that... that <i>{thing} were to turn its gaze towards us, toward our home... We have no idea what it is capable of, or what it wants. Not really.",
+      "tr": "Umarım ne yaptığını biliyorsundur, sürgün. Elder gibi başka bir yaratığı mühürleyecek araçlarımız yok, Cosmic Arcana gibi bir şey inşa etmeye başlayacak kadar bile. Günlük geçinmeye zor yetecek kadarımız var.\r\n\r\nO... o <i>{şey} bakışlarını bize, evimize çevirirse... Neler yapabileceğini ya da ne istediğini bilmiyoruz. Gerçekten bilmiyoruz."
+    },
+    {
+      "id": "ZanaOnGettingMapDeviceAugment",
+      "topic": "Zana On Getting Map Device Augment",
+      "en": "I've never seen anything quite like it. It's clearly mechanical in part, almost like the map device itself. But there's an energy that swirls within it that fills me with dread. It's reminiscent of The Elder, but there's something less malignant, less in-control about it.\r\n\r\nI'd find some way to destroy it if I were you. The forces of the Atlas are not to be trifled with. They are beyond any reason or sense. They are chaotic, and you cannot expect to be able to wield chaos without it turning on you. I fear no good can come of this.",
+      "tr": "Hiç buna benzer bir şey görmedim. Kısmen mekanik olduğu belli, neredeyse harita cihazının kendisi gibi. Ama içinde dönen bir enerji var ve beni dehşetle dolduruyor. Elder'ı anımsatıyor ama daha az habis, daha az kontrollü bir yanı var.\r\n\r\nYerinde olsam onu yok etmenin bir yolunu bulurdum. Atlas'ın güçleriyle oynanmaz. Akıl ve mantığın ötesindeler. Kaotikler ve kaosu sana karşı dönmeden kullanabileceğini sanamazsın. Bundan iyi bir şey çıkmayacağından korkuyorum."
+    },
+    {
+      "id": "ZanaOnMapDeviceAugmented",
+      "topic": "Zana On Map Device Augmented",
+      "en": "Do you have any idea what you've just done?! Because I don't, and we are meant to be cooperating! \r\n\r\nHow do you know this isn't some sort of scrying orb designed to allow that entity to peer into our realm, or even pass into it uncontested? Or perhaps it will simply turn you into dust when you next attempt to journey into the Atlas! You're playing with tools you have no comprehension of, exile. You're following in the footsteps of my father and Venarius when they released The Elder. \r\n\r\nI want to work with you, for the sake of Wraeclast's safety, but... I can't help but question your judgement right now.",
+      "tr": "Ne yaptığının farkında mısın?! Çünkü ben değilim ve iş birliği yapıyor olmamız gerekiyor!\r\n\r\nBunun o varlığın bizim diyarımıza bakmasına, hatta itirazsız geçmesine izin vermek için tasarlanmış bir tür görü küresi olmadığını nereden biliyorsun? Ya da belki Atlas'a bir dahaki girişinde seni toza çevirir! Hiç anlamadığın aletlerle oynuyorsun, sürgün. Babam ve Venarius'un Elder'ı serbest bırakırken attığı adımları izliyorsun.\r\n\r\nWraeclast'ın güvenliği için seninle çalışmak istiyorum ama... şu an muhakemeni sorgulamadan edemiyorum."
+    },
+    {
+      "id": "ZanaMissionMetamorph",
+      "topic": "Zana Mission Metamorph",
+      "en": "Tane, a young but ambitious friend of mine, is researching manifestations of what he calls the intrinsic darkness, some primordial essence of ill intent that he believes pervades every living creature. I'd like you to help him source samples to further his research.\r\n\r\nHe's waiting for you on the other side of those portals.",
+      "tr": "Tane, genç ama hırslı bir arkadaşım, içsel karanlık dediği şeyin tezahürlerini araştırıyor; her canlıyı kuşattığına inandığı, kötü niyetin ilkel bir özü. Araştırmasını ilerletmek için örnek bulmasına yardım etmeni istiyorum.\r\n\r\nO portalların öbür tarafında seni bekliyor."
+    },
+    {
+      "id": "ZanaMissionDelirium",
+      "topic": "Zana Mission Delirium",
+      "en": "I'm picking up a presence that, well, I just don't have any explanation for. It's not unlike that left in the wake of the Elderslayers, but it's... indistinct. I've tried to find a source, but it's as if it is concentrated one moment and everywhere the next. Just as I think I'm making progress, something changes. It's maddening.\r\n\r\nI'm hoping you will have better luck. Look for something -- <i>{anything} -- out of the ordinary.",
+      "tr": "Açıklamam olmayan bir varlık algılıyorum. Elderslayer'ların ardında bıraktığına benziyor ama... belirsiz. Kaynağı bulmaya çalıştım ama bir an yoğunlaşmış, bir sonraki an her yerde gibi. Ne zaman ilerleme kaydettiğimi sansam bir şey değişiyor. Çıldırtıcı.\r\n\r\nSenin daha şanslı olacağını umuyorum. Sıra dışı bir şey ara; <i>{herhangi} bir şey."
+    },
+    {
+      "id": "ZanaMissionHarvest",
+      "topic": "Zana Mission Harvest",
+      "en": "I've found something highly unusual. Plants supported by mechanisms that are remarkably similar in style to the kind employed by modern-day Oriathans. It seems someone has been carefully maintaining a crop of some kind, though not one likely to whet the appetite. \r\n\r\nPlease investigate this strange garden, and be wary of its fruits.",
+      "tr": "Çok sıra dışı bir şey buldum. Modern Oriathlıların kullandığına çarpıcı derecede benzeyen mekanizmalarla desteklenen bitkiler. Biri bir tür ürünü özenle yetiştiriyor gibi, iştah açıcı olmasa da.\r\n\r\nLütfen bu garip bahçeyi araştır ve meyvelerine dikkat et."
+    },
+    {
+      "id": "ZanaMissionBlightedMap",
+      "topic": "Zana Mission Blighted Map",
+      "en": "Sister Cassia has alerted me to a fungal growth that seems to have completely taken over a landmass of some significance. I'll send you her way. She's got her pump set up, but needs someone combat-capable to help hold back the fungal defenders.",
+      "tr": "Sister Cassia bana, önemli bir kara parçasını tamamen ele geçirmiş görünen bir mantar büyümesini bildirdi. Seni ona yönlendireceğim. Pompasını kurdu ama mantar savunucularını geri tutmak için savaşabilen birine ihtiyacı var."
+    },
+    {
+      "id": "ZanaMissionBlight",
+      "topic": "Zana Mission Blight",
+      "en": "I'm sending you to a location that shows signs of a malign fungal infestation. Sister Cassia is already there, and setting up her equipment. I need you to help her exterminate the Blight before it can spread and infect other regions of the Atlas. Cassia can provide more information, should you need it.",
+      "tr": "Seni kötü huylu bir mantar istilası belirtileri gösteren bir yere gönderiyorum. Sister Cassia oradan oraya ekipmanını kuruyor. Blight'ın yayılıp Atlas'ın diğer bölgelerini enfekte etmeden önce yok edilmesi için ona yardım etmeni istiyorum. Gerekirse Cassia daha fazla bilgi verebilir."
+    },
+    {
+      "id": "ZanaPleadsWithSirus",
+      "topic": "Zana Pleads With Sirus",
+      "en": "Sirus, please, stop! You're not well! Please, let us help!",
+      "tr": "Sirus, lütfen, dur! İyi değilsin! Lütfen yardım etmemize izin ver!"
+    },
+    {
+      "id": "ZanaOnSirusDeath",
+      "topic": "Zana On Sirus Death",
+      "en": "The man Sirus was and the entity that destroyed our homes are night and day. Whatever happened to him in the wake of The Elder's sealing stole the very essence of his being. When Sirus returned, he returned incomplete, missing that vital essence.\r\n\r\nNot long ago I might've held hope that we'd find that piece out there, that the true Sirus might be drifting through the Atlas, waiting for us to find him and bring him home. \r\n\r\nI know better now than to hope. Perhaps the Atlas has eroded that part of me, as well.",
+      "tr": "Sirus'un eskiden olduğu adamla evlerimizi yok eden varlık gece ile gündüz gibi. Elder mühürlendikten sonra ona ne olduysa varlığının özünü çaldı. Sirus döndüğünde eksik döndü, o hayati özden yoksun.\r\n\r\nÇok önce olmayan bir zamanda o parçayı orada bulacağımıza, gerçek Sirus'un Atlas'ta sürüklendiğine, onu bulup eve getirmemizi beklediğine dair umut besleyebilirdim.\r\n\r\nArtık umut etmemeyi daha iyi biliyorum. Belki Atlas içimdeki o parçayı da aşındırdı."
+    },
+    {
+      "id": "ZanaOnKiracTwo",
+      "topic": "Zana On Kirac Two",
+      "en": "Kirac is fixated on saving Baran, and I can't blame him. I've been in his shoes. I know the desperation and powerlessness that comes from losing a loved one out there. It's why he works tirelessly to track the movements of the Elderslayers. It's why we keep plunging headlong into that mad place. For Kirac's sake, I hope we do save Baran.",
+      "tr": "Kirac Baran'ı kurtarmaya saplanmış durumda ve onu suçlayamam. Ben onun yerindeydim. Orada bir sevdiğini kaybetmenin getirdiği çaresizliği ve güçsüzlüğü biliyorum. Elderslayer'ların hareketlerini yorulmadan izlemesinin sebebi bu. O çılgın yere kafa üstü dalmaya devam etmemizin sebebi bu. Kirac'ın hatırına Baran'ı kurtarabilmeyi umuyorum."
+    },
+    {
+      "id": "ZanaOnKiracThree",
+      "topic": "Zana On Kirac Three",
+      "en": "Kirac blames me for Baran's affliction. Maybe he's right. I led these people into the Atlas. I put them in the path of The Elder. But he can't yet understand the importance of our mission - not really. He didn't see what the Elder was capable of. He doesn't know the fate worse than death that would have befallen our entire world were it not for our sacrifice. Were it not for... Sirus' sacrifice. Kirac will come around in time. Perhaps even Sirus will, as well.",
+      "tr": "Kirac Baran'ın hali için beni suçluyor. Belki haklı. Bu insanları Atlas'a ben götürdüm. Onları Elder'ın yoluna ben koydum. Ama görevimizin önemini henüz anlayamıyor, gerçekten değil. Elder'ın neler yapabileceğini görmedi. Fedakârlığımız olmasaydı bütün dünyamızın başına gelecek ölümden beter akıbeti bilmiyor. Sirus'un fedakârlığı olmasaydı... Kirac zamanla yola gelecek. Belki Sirus bile gelecek."
+    },
+    {
+      "id": "ZanaOnKiracFour",
+      "topic": "Zana On Kirac Four",
+      "en": "Sirus attempted to kill me, and were it not for Kirac's quick thinking and selflessness, he would have succeeded. That beam carried a unique type of disintegrating energy I still can't identify or heal... I don't know why Kirac did what he did, but just as he will remain forever scarred, I will remain forever grateful.\r\n\r\nWith Oriath now in ruins, it seems I'm off the hook in the eyes of the Citizen Vanguard as well. Perhaps Kirac vouched for me, or perhaps they simply have their hands full with other things. Either way, it's one small relief amongst a mountain of new worries... but it is something.",
+      "tr": "Sirus beni öldürmeye çalıştı ve Kirac'ın çabuk düşünmesi ve fedakârlığı olmasaydı başarırdı. O ışın hâlâ teşhis edemediğim ve iyileştiremediğim benzersiz bir çözücü enerji taşıyordu... Kirac'ın neden öyle yaptığını bilmiyorum ama onun sonsuza dek yaralı kalacağı gibi ben de sonsuza dek minnettar kalacağım.\r\n\r\nOriath artık harabeye dönmüşken Citizen Vanguard'ın gözünde de aklandım gibi görünüyor. Belki Kirac benim için kefil oldu, belki de başka işlerle uğraşıyorlar. Her halükârda yeni endişeler dağının arasında küçük bir rahatlama... ama bir şey."
+    },
+    {
+      "id": "ZanaToTheEyeOfTheStorm",
+      "topic": "Zana To The Eye Of The Storm",
+      "en": "Exile, this is urgent. While you were gone, our Map Device began acting strangely. Vibrating, humming, aligning its gears as though being tugged by invisible strings. I fear I know the cause...\r\n\r\nThere's an enormous storm at the heart of the Atlas that has masked all information in that region since Sirus' return. Sirus wants to escape, and he may have found a way. A Map Device of his own creation, built inside the Atlas, for a journey back to Wraeclast. That's the only possible explanation for our own Map Device's erratic movements. Even that storm wouldn't be able to diffuse the energies of another Device.\r\n\r\nWe must hurry, exile. If Sirus makes it back to Oriath... Gods... We must destroy that device, or all is lost.",
+      "tr": "Sürgün, bu acil. Sen yokken Map Device'ımız tuhaf davranmaya başladı. Titriyor, uğulduyor, dişlileri sanki görünmez ipler tarafından çekiliyormuş gibi hizalanıyor. Nedenini bildiğimden korkuyorum...\r\n\r\nAtlas'ın kalbinde, Sirus'un dönüşünden beri o bölgedeki bütün bilgileri gizleyen devasa bir fırtına var. Sirus kaçmak istiyor ve bir yol bulmuş olabilir. Atlas'ın içinde, Wraeclast'a dönüş için kendi yaptığı bir Map Device. Kendi Map Device'ımızın düzensiz hareketlerinin tek olası açıklaması bu. O fırtına bile başka bir Device'ın enerjilerini dağıtamazdı.\r\n\r\nAcele etmeliyiz, sürgün. Sirus Oriath'a ulaşırsa... Tanrılar... O cihazı yok etmeliyiz yoksa her şey kaybolur."
+    }
+  ]
+}

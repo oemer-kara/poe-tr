@@ -1,0 +1,1716 @@
+{
+  "npc": "CadiroNew",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "CadiroOnChaosOrb1",
+      "topic": "Cadiro On Chaos Orb 1",
+      "en": "You know... I thought about making a deal with Chaos, but the price was too high. Prospero is a much better master. ",
+      "tr": "Biliyor musun, Chaos'la anlaşma yapmayı düşündüm ama bedeli çok yüksekti. Prospero çok daha iyi bir efendi."
+    },
+    {
+      "id": "CadiroOnChaosOrb2",
+      "topic": "Cadiro On Chaos Orb 2",
+      "en": "It's been well over a century since I've bargained with the entity known as Chaos.",
+      "tr": "Chaos denen varlıkla pazarlık edeli yüz yıldan fazla oldu."
+    },
+    {
+      "id": "CadiroOnDivineOrb1",
+      "topic": "Cadiro On Divine Orb 1",
+      "en": "I see you've got a Divine Orb there. Ah, that would make a fine addition to the Perandus cache...",
+      "tr": "Elinde bir Divine Orb görüyorum. Ah, Perandus hazinesine yakışırdı..."
+    },
+    {
+      "id": "CadiroOnDivineOrb2",
+      "topic": "Cadiro On Divine Orb 2",
+      "en": "I see you've got a Divine Orb there. One of the most coveted currencies in the realm, to be sure.",
+      "tr": "Elinde bir Divine Orb görüyorum. Şüphesiz diyarın en çok arzulanan paralarından biri."
+    },
+    {
+      "id": "CadiroOnExaltedOrb1",
+      "topic": "Cadiro On Exalted Orb 1",
+      "en": "An Exalted Orb? These used to be worth a lot more, you know.",
+      "tr": "Exalted Orb mu? Eskiden çok daha değerliydi, biliyor musun."
+    },
+    {
+      "id": "CadiroOnExaltedOrb2",
+      "topic": "Cadiro On Exalted Orb 2",
+      "en": "Exalted Orbs were once revered by the people of Wraeclast, celebrated in pure exaltation. But now that the ceremonies have ceased, their worth is waning.",
+      "tr": "Exalted Orb'lar bir zamanlar Wraeclast halkının saygı gösterdiği, saf bir yücelişle kutlanan şeylerdi. Ama törenler kesilince değerleri düşüyor."
+    },
+    {
+      "id": "CadiroOnSacredOrb1",
+      "topic": "Cadiro On Sacred Orb 1",
+      "en": "A Sacred Orb? A considerably rare piece of currency. ",
+      "tr": "Sacred Orb mu? Hayli nadir bir para birimi."
+    },
+    {
+      "id": "CadiroOnSacredOrb2",
+      "topic": "Cadiro On Sacred Orb 2",
+      "en": "A Sacred Orb? Best left to the highly experienced.",
+      "tr": "Sacred Orb mu? Çok tecrübeli olanlara bırakmak en iyisi."
+    },
+    {
+      "id": "CadiroOnVaalOrb1",
+      "topic": "Cadiro On Vaal Orb 1",
+      "en": "I don't deal in currency I don't understand.",
+      "tr": "Anlamadığım parayla iş yapmam."
+    },
+    {
+      "id": "CadiroOnVaalOrb2",
+      "topic": "Cadiro On Vaal Orb 2",
+      "en": "I don't know what that piece of currency is... and honestly, it looks unnerving.",
+      "tr": "Bu paranın ne olduğunu bilmiyorum... ve açıkçası ürkütücü görünüyor."
+    },
+    {
+      "id": "CadiroOnMirrorOfKalandra1",
+      "topic": "Cadiro On Mirror Of Kalandra 1",
+      "en": "Rumour has it that Kalandra is an ancient being, eternally trapped in a lake that exists outside Wraeclast, possessing the body of an owl and the head of a human. Sounds a bit ridiculous to me.",
+      "tr": "Söylentiye göre Kalandra, Wraeclast'ın dışında var olan bir gölde sonsuza dek hapsolmuş, bir baykuşun bedenine ve bir insanın kafasına sahip kadim bir varlıkmış. Bana biraz saçma geliyor."
+    },
+    {
+      "id": "CadiroOnMirrorOfKalandra2",
+      "topic": "Cadiro On Mirror Of Kalandra 2",
+      "en": "You have a Mirror of Kalandra? An exceptionally rare find. I've only ever seen one before, and I've seen almost everything.",
+      "tr": "Mirror of Kalandra'n mı var? Olağanüstü nadir bir buluntu. Daha önce yalnızca bir tane gördüm, ben ise neredeyse her şeyi gördüm."
+    },
+    {
+      "id": "CadiroOnRoguesMarker1",
+      "topic": "Cadiro On Rogues Marker 1",
+      "en": "A Rogue's Marker? That will take you straight to a den of thieves. Can't say I'm affiliated with common scoundrels, but I know a discerning eye when I see one. ",
+      "tr": "Rogue's Marker mı? Seni doğruca bir hırsızlar inine götürür. Adi külhanbeyleriyle ilgim olduğunu söyleyemem ama seçici bir gözü görünce tanırım."
+    },
+    {
+      "id": "CadiroOnRoguesMarker2",
+      "topic": "Cadiro On Rogues Marker 2",
+      "en": "Rogue's Markers? I hear those will buy you all kinds of mischief in the Rogue Harbour.",
+      "tr": "Rogue's Marker mı? Duyduğuma göre Rogue Harbour'da her türlü yaramazlığı satın alırmış."
+    },
+    {
+      "id": "CadiroOnSoulTaker1",
+      "topic": "Cadiro On Soul Taker 1",
+      "en": "Soul Taker... It's rumoured that axe claims the souls of its victims. ",
+      "tr": "Soul Taker... Söylentiye göre bu balta kurbanlarının ruhunu alırmış."
+    },
+    {
+      "id": "CadiroOnSoulTaker2",
+      "topic": "Cadiro On Soul Taker 2",
+      "en": "Soul Taker... It's rumoured that axe chills the souls of its victims.",
+      "tr": "Soul Taker... Söylentiye göre bu balta kurbanlarının ruhunu dondurur."
+    },
+    {
+      "id": "CadiroOnActum",
+      "topic": "Cadiro On Actum",
+      "en": "You're not particularly bright, are you? But I'd rather not get on your bad side while you're wielding that... thing.",
+      "tr": "Pek parlak değilsin, değil mi? Ama o... şeyi tutarken seninle araları bozmak istemem."
+    },
+    {
+      "id": "CadiroOnKingmaker",
+      "topic": "Cadiro On Kingmaker",
+      "en": "A weapon symbolising pure rebellion. I'd be careful with the sharp end, if I were you. You might end up overthrowing an empire.",
+      "tr": "Saf isyanı simgeleyen bir silah. Senin yerinde olsam keskin tarafına dikkat ederdim. Bir imparatorluğu devirebilirsin."
+    },
+    {
+      "id": "CadiroOnDoomfletch",
+      "topic": "Cadiro On Doomfletch",
+      "en": "It's said that arrows loosed from Doomfletch channel the primordial elements themselves.",
+      "tr": "Derler ki Doomfletch'ten fırlatılan oklar ilk elementleri yönlendirirmiş."
+    },
+    {
+      "id": "CadiroOnIronCommander",
+      "topic": "Cadiro On Iron Commander",
+      "en": "Ah, I remember when entire legions were commanded by the Eternal holding that bow...",
+      "tr": "Ah, o yayı tutan Ebedî'nin koca lejyonlara komuta ettiği günleri hatırlıyorum..."
+    },
+    {
+      "id": "CadiroOnTheGluttonousTide",
+      "topic": "Cadiro On The Gluttonous Tide",
+      "en": "Oh, to lose oneself in gorging upon the riches of a crumbling empire... It wasn't until I entered the service of Prospero that I began to relax a little.",
+      "tr": "Ah, çöken bir imparatorluğun zenginliklerine gömülüp kaybolmak... Prospero'nun hizmetine girene kadar biraz olsun rahatlayamadım."
+    },
+    {
+      "id": "CadiroOnReachOfTheCouncil",
+      "topic": "Cadiro On Reach Of The Council",
+      "en": "There is immense power in unity. Never forget this. A lone Undying is as mindless as an automaton, but a legion of Undying is a force to be reckoned with.",
+      "tr": "Birlikte büyük güç var. Bunu asla unutma. Tek başına bir Undying makine kadar akılsızdır ama bir Undying lejyonu hesaba katılması gereken bir güçtür."
+    },
+    {
+      "id": "CadiroOnWindripper",
+      "topic": "Cadiro On Windripper",
+      "en": "It is said that Windripper contains the very essence of the tempests themselves.",
+      "tr": "Derler ki Windripper fırtınaların özünü taşır."
+    },
+    {
+      "id": "CadiroOnLawOfTheWilds",
+      "topic": "Cadiro On Law Of The Wilds",
+      "en": "The Law of the Wilds... an inevitable strengthening process in which the powerful are rewarded, and the weak are exterminated.",
+      "tr": "Vahşi Doğa'nın Yasası... güçlünün ödüllendirildiği, zayıfın yok edildiği kaçınılmaz bir güçlenme süreci."
+    },
+    {
+      "id": "CadiroOnArakaalisFang",
+      "topic": "Cadiro On Arakaalis Fang",
+      "en": "Make no mistake, my Azmeri ancestors worshipped Arakaali long before the Vaal did, although I'm not entirely sure why. She was hardly a goddess of love or fertility; no, she was naught but a predator, ensnaring her victims in silk and sedating them with venom.",
+      "tr": "Yanılma, Azmeri atalarım Arakaali'ye Vaal'dan çok önce tapıyordu, nedenini tam bilmiyorum ama. Aşk ya da bereket tanrıçası sayılmazdı; hayır, o bir avcıdan başka bir şey değildi, kurbanlarını ipeğe sarıp zehirle uyuşturan."
+    },
+    {
+      "id": "CadiroOnTheHiddenBlade",
+      "topic": "Cadiro On The Hidden Blade",
+      "en": "The Hidden Blade is aptly named. Your enemies won't know what hit them.",
+      "tr": "Hidden Blade adını hak ediyor. Düşmanların neyin vurduğunu anlamayacak."
+    },
+    {
+      "id": "CadiroOnSongOfTheSirens",
+      "topic": "Cadiro On Song Of The Sirens",
+      "en": "The Song of the Sirens... almost as alluring as the clinking of gold coins in a nobleman's pocket. And just as elusive...",
+      "tr": "Song of the Sirens... bir soylunun cebindeki altın şıngırtısı kadar çekici. Ve o kadar da ele geçmez..."
+    },
+    {
+      "id": "CadiroOnReefbane",
+      "topic": "Cadiro On Reefbane",
+      "en": "Only a fool goes looking for a fortune at the bottom of a lake.",
+      "tr": "Servet için bir gölün dibine bakmaya yalnızca aptallar gider."
+    },
+    {
+      "id": "CadiroOnMjolner",
+      "topic": "Cadiro On Mjolner",
+      "en": "An almighty mace. I hope your foes enjoy the calm before the storm.",
+      "tr": "Yüce bir gürz. Umarım düşmanların fırtına öncesi sessizliğin tadını çıkarır."
+    },
+    {
+      "id": "CadiroOnTrypanon",
+      "topic": "Cadiro On Trypanon",
+      "en": "It's a little odd to see you wielding the Trypanon, given that it once resided in the Perandus stronghold. Icius was always a little wary of it, given its, ahem, previous applications...",
+      "tr": "Trypanon'u senin elinde görmek biraz tuhaf, çünkü bir zamanlar Perandus kalesinde dururdu. Icius, hım, önceki kullanımları yüzünden ondan hep biraz çekinirdi..."
+    },
+    {
+      "id": "CadiroOnMarohiErqi",
+      "topic": "Cadiro On Marohi Erqi",
+      "en": "Ah yes, Marohi Erqi. It once fell into the hands of the Perandus family while we were on a brief excursion to the Karui Archipelago.",
+      "tr": "Ah evet, Marohi Erqi. Karui Takımadaları'na kısa bir geziye çıktığımızda Perandus ailesinin eline geçmişti."
+    },
+    {
+      "id": "CadiroOnAtzirisRule",
+      "topic": "Cadiro On Atziris Rule",
+      "en": "Atziri's Rule! A leftover relic from the Vaal Empire. As formidable a staff as the Vaal Queen herself.\r\n",
+      "tr": "Atziri's Rule! Vaal İmparatorluğu'ndan kalma bir yadigâr. Vaal Kraliçesi'nin kendisi kadar ürkütücü bir asa.\r\n"
+    },
+    {
+      "id": "CadiroOnPledgeOfHands",
+      "topic": "Cadiro On Pledge Of Hands",
+      "en": "It's ironic that Queen Atziri's advisor placed such high value on forming alliances, given that the Queen's subjects were being sacrificed to power the Vaal empire...",
+      "tr": "Kraliçe Atziri'nin danışmanının ittifaklara bu kadar değer vermesi ironik, çünkü Kraliçe'nin tebaası Vaal imparatorluğunu beslemek için kurban ediliyordu..."
+    },
+    {
+      "id": "CadiroOnVarunastra",
+      "topic": "Cadiro On Varunastra",
+      "en": "Varunastra... Another relic that was within the grasp of our family for a time. Yet now you brandish it, as if ignorant of its true value...",
+      "tr": "Varunastra... Ailemizin bir süre elinde tuttuğu bir yadigâr daha. Şimdi sen onu, gerçek değerinden habersizmiş gibi sallıyorsun..."
+    },
+    {
+      "id": "CadiroOnTheSaviour",
+      "topic": "Cadiro On The Saviour",
+      "en": "History never clarifies who is the saviour and who is the tyrant.",
+      "tr": "Tarih kimin kurtarıcı, kimin tiran olduğunu asla açıklığa kavuşturmaz."
+    },
+    {
+      "id": "CadiroOnParadoxica",
+      "topic": "Cadiro On Paradoxica",
+      "en": "Ah yes, Paradoxica. One of many relics that the Order of the Djinn fought to protect. They thought they operated in secret, but Perandus coin unveils all secrets in time.",
+      "tr": "Ah evet, Paradoxica. Order of the Djinn'in korumak için savaştığı pek çok yadigârdan biri. Gizli çalıştıklarını sanıyorlardı ama Perandus parası zamanla her sırrı ortaya çıkarır."
+    },
+    {
+      "id": "CadiroOnCosprisMalice",
+      "topic": "Cadiro On Cospris Malice",
+      "en": "Never before have I encountered a weapon that chills the very air around it. If only I were still in the manor, I'd have one of the servants light a fire...",
+      "tr": "Çevresindeki havayı bile donduran bir silaha daha önce hiç rastlamadım. Keşke hâlâ konakta olsaydım, hizmetkârlardan birine ateş yaktırırdım..."
+    },
+    {
+      "id": "CadiroOnStarforge",
+      "topic": "Cadiro On Starforge",
+      "en": "You've stumbled upon old Starforge, hmm? It's said that this blade was forged by the Order of the Djinn and given to the Watchers of Decay, who used it to seal away the Elder. Not quite sure how it ended up in your possession, but wield it with caution.",
+      "tr": "Eski Starforge'a rastlamışsın demek? Derler ki bu kılıcı Order of the Djinn dövmüş ve Elder'ı mühürlemek için kullanan Watchers of Decay'e vermiş. Senin eline nasıl geçtiğini bilmiyorum ama dikkatle kullan."
+    },
+    {
+      "id": "CadiroOnVoidBattery",
+      "topic": "Cadiro On Void Battery",
+      "en": "Void Battery – a hideous instrument used for a variety of unpleasant ends. It was a favourite tool of Inquisitor Maligaro. He was a very nasty man.",
+      "tr": "Void Battery, çeşitli nahoş amaçlarla kullanılan çirkin bir araç. Engizisyoncu Maligaro'nun gözde aletiydi. Çok kötü bir adamdı."
+    },
+    {
+      "id": "CadiroOnGreedsEmbrace",
+      "topic": "Cadiro On Greeds Embrace",
+      "en": "Greed's Embrace gleams golden even in the evening light, which is fitting, given the wealth of currency it attracts. Needless to say, I am rather fond of this one.",
+      "tr": "Greed's Embrace akşam ışığında bile altın gibi parlıyor, çektiği para servetine bakılırsa yakışıyor da. Söylemeye gerek yok, bunu epey severim."
+    },
+    {
+      "id": "CadiroOnVentorsGamble",
+      "topic": "Cadiro On Ventors Gamble",
+      "en": "Bear in mind that even the most perilous of risks can be worth taking, given the level of calculation done prior.",
+      "tr": "Unutma, en tehlikeli risk bile önceden yapılan hesabın düzeyine göre göze alınmaya değebilir."
+    },
+    {
+      "id": "CadiroOnLioneyesVision",
+      "topic": "Cadiro On Lioneyes Vision",
+      "en": "Ah, you're wearing the platemail of that old sod. Marceus Lioneye had about as much military vision as he did actual sight, which is to say, very little. He lost Lioneye's Watch to a siege by savages... A colossal failure.",
+      "tr": "Ah, o ihtiyarın zırhını giymişsin. Marceus Lioneye'ın askeri vizyonu gerçek görüşü kadardı, yani pek azdı. Lioneye's Watch'ı vahşilerin kuşatmasına kaptırdı... Büyük bir başarısızlık."
+    },
+    {
+      "id": "CadiroOnKaomsHeart",
+      "topic": "Cadiro On Kaoms Heart",
+      "en": "Kaom's Heart? Rotten to the core. I genuinely can't believe that madman commanded an army... ruled through barbarism and coercion, no doubt.",
+      "tr": "Kaom's Heart mı? İçi çürük. O delinin bir orduya komuta ettiğine gerçekten inanamıyorum... şüphesiz barbarlık ve zorbalıkla yönetti."
+    },
+    {
+      "id": "CadiroOnTabulaRasa",
+      "topic": "Cadiro On Tabula Rasa",
+      "en": "Are you encased in a white sheet? Oh, I see. You're wearing Tabula Rasa. Suffice it to say, you blend in. You could be anything.",
+      "tr": "Beyaz bir çarşafa mı sarındın? Ha, anladım. Tabula Rasa giymişsin. Kısacası etrafa karışıyorsun. Her şey olabilirsin."
+    },
+    {
+      "id": "CadiroOnDiallasMalefaction",
+      "topic": "Cadiro On Diallas Malefaction",
+      "en": "Ah... Dear Dialla. So intent on serving Malachai to the bitter end. Once upon a time, she was one of Chitus' mistresses, but her lustre didn't last. He turned her over to a thaumaturgist many times, and ultimately she fell into Malachai's hands – which led to all those dreadful gem implants...",
+      "tr": "Ah... Sevgili Dialla. Malachai'ye sonuna kadar hizmet etmeye öyle kararlı ki. Vaktiyle Chitus'un metreslerinden biriydi ama parlaklığı sürmedi. Onu defalarca bir büyücüye devretti ve sonunda Malachai'nin eline düştü; hani şu korkunç mücevher implantlarının hepsi o yüzden..."
+    },
+    {
+      "id": "CadiroOnShavronnesWrappings",
+      "topic": "Cadiro On Shavronnes Wrappings",
+      "en": "What on Earth are you wearing? That gaudy old robe... Ah, I actually recognise it as Shavronne's. Her attire became more lurid and twisted as her mind grew more corrupted.",
+      "tr": "Üstünde ne var böyle? O gösterişli eski cübbe... Ah, aslında tanıdım, Shavronne'un. Aklı çürüdükçe kıyafeti daha cıvık ve çarpık hale gelmişti."
+    },
+    {
+      "id": "CadiroOnDaressosDefiance",
+      "topic": "Cadiro On Daressos Defiance",
+      "en": "Daresso's Defiance... A fine piece of craftsmanship, although it didn't get him very far. His fate is one I wouldn't wish upon my worst enemy.",
+      "tr": "Daresso's Defiance... Güzel bir işçilik, gerçi onu pek uzağa götürmedi. Onun akıbetini en kötü düşmanıma bile istemezdim."
+    },
+    {
+      "id": "CadiroOnVollsProtector",
+      "topic": "Cadiro On Volls Protector",
+      "en": "I see you're wearing Voll's Protector. Needless to say, I'm not overly fond of Voll, who spearheaded the revolution to overthrow my nephew's empire. The Purity Rebellion culminated in Chitus' death, and Voll is predominantly to blame.",
+      "tr": "Voll's Protector giymişsin. Söylemeye gerek yok, yeğenimin imparatorluğunu devirme devriminin başını çeken Voll'dan pek hazzetmem. Purity Rebellion Chitus'un ölümüyle sonuçlandı ve suçun büyük kısmı Voll'da."
+    },
+    {
+      "id": "CadiroOnGeofrisSanctuary",
+      "topic": "Cadiro On Geofris Sanctuary",
+      "en": "Ah, I see you've got Geofri's ringmail. That man was one of Voll's lackeys, forever plotting and scheming alongside him. I do commend him for having a hand in Inquisitor Maligaro's downfall, though.",
+      "tr": "Ah, Geofri'nin zincir zırhı üstünde. O adam Voll'un uşaklarından biriydi, hep onunla birlikte entrika çevirirdi. Yine de Engizisyoncu Maligaro'nun düşüşünde parmağı olduğu için takdir ederim."
+    },
+    {
+      "id": "CadiroOnShroudOfTheLightless",
+      "topic": "Cadiro On Shroud Of The Lightless",
+      "en": "The Shroud of the Lightless is immeasurably ancient, stemming from a time when none but the Lightless prevailed. Repugnant creatures who infested Prospero's domain with their wickedness.",
+      "tr": "Shroud of the Lightless ölçülemeyecek kadar eski; Lightless'tan başkasının var olmadığı bir çağdan kalma. Prospero'nun diyarını kötülükleriyle istila eden iğrenç yaratıklar."
+    },
+    {
+      "id": "CadiroOnFarrulsFur",
+      "topic": "Cadiro On Farruls Fur",
+      "en": "Furs blessed by an Ezomyte goddess? I'd wash those before you wear them. The Ezomytes are a primitive breed, yet they fancy themselves as romantic poets. Make no mistake: what they lack in eloquence, they make up for with sheer brutality.",
+      "tr": "Bir Ezomyte tanrıçasının kutsadığı kürkler mi? Giymeden önce yıkardım. Ezomyte'ler ilkel bir ırktır ama kendilerini romantik şair sanırlar. Yanılma: belagatte eksik kaldıklarını acımasızlıkla kapatırlar."
+    },
+    {
+      "id": "CadiroOnTheSquire",
+      "topic": "Cadiro On The Squire",
+      "en": "I see you're using a shield as your squire. Do you really hate people that much? You must be quite the misanthrope... After all, you are drenched in the blood of your enemies.",
+      "tr": "Kalkanı yaverin olarak kullandığını görüyorum. İnsanlardan bu kadar mı nefret ediyorsun? Tam bir insan düşmanı olmalısın... Sonuçta düşmanlarının kanına bulanmışsın."
+    },
+    {
+      "id": "CadiroOnLycosidae",
+      "topic": "Cadiro On Lycosidae",
+      "en": "Careful now. An apex predator such as yourself might soon become the prey.",
+      "tr": "Dikkat et şimdi. Senin gibi bir tepe avcı yakında av olabilir."
+    },
+    {
+      "id": "CadiroOnTukohamasFortress",
+      "topic": "Cadiro On Tukohamas Fortress",
+      "en": "Tukohama's Fortress... This is said to be a relic taken from the very walls of his abode. What kind of brute would vandalise his own home to make a shield? Well, I suppose it wasn't a manor...",
+      "tr": "Tukohama's Fortress... Derler ki onun meskeninin duvarlarından alınmış bir yadigâr. Kalkan yapmak için kendi evini tahrip eden nasıl bir hayvandır? Şey, konak değildi herhalde..."
+    },
+    {
+      "id": "CadiroOnCrestOfPerandus",
+      "topic": "Cadiro On Crest Of Perandus",
+      "en": "Now there's a shield I recognise, emblazoned with my family crest. \"With piety and justice\"... it's a shame that Piety's misdemeanours tainted that motto for us permanently.",
+      "tr": "İşte tanıdığım bir kalkan, aile armamla süslü. \"Takva ve adaletle\"... Piety'nin suçlarının o sözü bizim için kalıcı olarak lekelemesi yazık."
+    },
+    {
+      "id": "CadiroOnEmperorsVigilance",
+      "topic": "Cadiro On Emperors Vigilance",
+      "en": "One of the finest kite shields I've ever had the pleasure of laying eyes upon – and an aptly named one. Emperor Chitus was forever vigilant, only taking calculated risks which he knew would fortify his position. I suppose it must run in the family, heh.",
+      "tr": "Şimdiye dek gördüğüm en güzel kite kalkanlardan biri ve adını da hak ediyor. İmparator Chitus hep teyakkuzdaydı, yalnızca konumunu sağlamlaştıracağını bildiği hesaplı riskleri alırdı. Herhalde ailede var, he he."
+    },
+    {
+      "id": "CadiroOnMahuxotlsMachination",
+      "topic": "Cadiro On Mahuxotls Machination",
+      "en": "Mahuxotl's Machination. An enigmatic shield, to be sure, imbued with the darkest of Vaal magics by the Banished Architect himself.",
+      "tr": "Mahuxotl's Machination. Şüphesiz muammalı bir kalkan, Banished Architect'in bizzat en karanlık Vaal büyüleriyle yüklediği."
+    },
+    {
+      "id": "CadiroOnAegisAurora",
+      "topic": "Cadiro On Aegis Aurora",
+      "en": "The Aegis Aurora? That's a mighty fine shield you've got there. If Chitus had had a shield like that, things might have gone differently.",
+      "tr": "Aegis Aurora mı? Çok güzel bir kalkanın var. Chitus'ta böyle bir kalkan olsaydı belki işler farklı giderdi."
+    },
+    {
+      "id": "CadiroOnMagnaEclipsis",
+      "topic": "Cadiro On Magna Eclipsis",
+      "en": "Ah, the Magna Eclipsis. I hear it glows more brightly during a solar eclipse.",
+      "tr": "Ah, Magna Eclipsis. Güneş tutulması sırasında daha parlak parladığını duydum."
+    },
+    {
+      "id": "CadiroOnHeadhunter",
+      "topic": "Cadiro On Headhunter",
+      "en": "Oho, a mighty Headhunter! I'm <i>{so} impressed. Try to duck when the brain fragments splatter everywhere, you wouldn't want to sully your armour.",
+      "tr": "Oho, ne güçlü bir Headhunter! <i>{Çok} etkilendim. Beyin parçaları her yere sıçradığında eğilmeyi dene, zırhını kirletmek istemezsin."
+    },
+    {
+      "id": "CadiroOnMageblood",
+      "topic": "Cadiro On Mageblood",
+      "en": "Who needs Mageblood when you have liquid gold in your veins?",
+      "tr": "Damarlarında sıvı altın varken Mageblood'a kim ihtiyaç duyar?"
+    },
+    {
+      "id": "CadiroOnUmbilicusImmortalis",
+      "topic": "Cadiro On Umbilicus Immortalis",
+      "en": "The Umbilicus Immortalis. Icius was fond of this one. He spent hours poring over it, trying to determine the origin of its arcane properties. He couldn't understand why your wounds seem to heal over when you wear it.",
+      "tr": "Umbilicus Immortalis. Icius bunu severdi. Saatlerce üzerinde inceleyip gizemli özelliklerinin kaynağını anlamaya çalıştı. Giyince yaraların neden kapandığını anlayamadı."
+    },
+    {
+      "id": "CadiroOnPerandusSignet",
+      "topic": "Cadiro On Perandus Signet",
+      "en": "Ah, the Perandus Signet! How could I not recognise this fine piece of craftsmanship? I do miss dear old Medici... he was an outstanding advisor, and we devised many clever plots together to bolster the wealth of the Treasury.",
+      "tr": "Ah, Perandus Signet! Bu güzel işçiliği nasıl tanımam? Sevgili yaşlı Medici'yi özlüyorum... olağanüstü bir danışmandı ve Hazine'nin servetini artırmak için birlikte pek çok akıllıca plan kurduk."
+    },
+    {
+      "id": "CadiroOnKaomsSign",
+      "topic": "Cadiro On Kaoms Sign",
+      "en": "Word has it that Kaom saw this ring as a sign for him to lead his people to Wraeclast, although I wish he hadn't.",
+      "tr": "Söylentiye göre Kaom bu yüzüğü halkını Wraeclast'a götürmesi için bir işaret saymış, keşke saymasaydı."
+    },
+    {
+      "id": "CadiroOnMalachaisArtifice",
+      "topic": "Cadiro On Malachais Artifice",
+      "en": "Malachai was a treacherous old bastard, but he certainly knew how to master the thaumaturgical arts. It's said that this ring was one of many instruments he used to manipulate virtue gems.",
+      "tr": "Malachai hain bir ihtiyardı ama thaumaturji sanatlarında ustalaşmayı iyi bilirdi. Derler ki bu yüzük, erdem mücevherlerini manipüle etmekte kullandığı pek çok aletten biriymiş."
+    },
+    {
+      "id": "CadiroOnShavronnesRevelation",
+      "topic": "Cadiro On Shavronnes Revelation",
+      "en": "Shavronne's Revelation? Ha. Perhaps if Shavronne had truly seen the light, she wouldn't have been so easily slain.",
+      "tr": "Shavronne's Revelation mı? Ha. Belki Shavronne gerçekten ışığı görseydi bu kadar kolay öldürülmezdi."
+    },
+    {
+      "id": "CadiroOnKaomsSpirit",
+      "topic": "Cadiro On Kaoms Spirit",
+      "en": "The Karui Way preaches a number of fallacies, all dutifully upheld by its ignorant followers. Kaom was arguably its strongest proponent... but if he had truly been a traditionalist, he wouldn't have murdered his own army.",
+      "tr": "Karui Way bir sürü yanılgı öğütler ve bilgisiz takipçileri bunları görev bilinciyle savunur. Kaom tartışmasız en güçlü savunucusuydu... ama gerçekten bir gelenekçi olsaydı kendi ordusunu öldürmezdi."
+    },
+    {
+      "id": "CadiroOnAnglersPlait",
+      "topic": "Cadiro On Anglers Plait",
+      "en": "Best I not speak on this one...",
+      "tr": "Bu konuda hiç konuşmasam iyi olur..."
+    },
+    {
+      "id": "CadiroOnRomirasBanquet",
+      "topic": "Cadiro On Romiras Banquet",
+      "en": "Romira's Banquet? Ugh. Romira Phrecian, the absolute savage, fed his wife's two sons to her during that famed banquet. It was an act of vengeance, since her sons were sired by his brother.",
+      "tr": "Romira's Banquet mı? Off. Romira Phrecian, o tam bir vahşi, ünlü ziyafet sırasında karısına kendi iki oğlunu yedirdi. Oğulları kardeşinden olduğu için intikamdı."
+    },
+    {
+      "id": "CadiroOnTriumvirateAuthority",
+      "topic": "Cadiro On Triumvirate Authority",
+      "en": "It's said that the Triumvirate Authority is imbued with the sigil of the god Yaomac – the shepherd of Vaal souls, and the arbiter of the balance of the seasons. Three unique blessings are conferred by each of Yaomac's three serpentine heads.",
+      "tr": "Derler ki Triumvirate Authority, Vaal ruhlarının çobanı ve mevsimlerin dengesinin hakemi olan tanrı Yaomac'ın mührüyle yüklü. Yaomac'ın yılan gibi üç başının her biri üç benzersiz bereket verir."
+    },
+    {
+      "id": "CadiroOnBadgeOfTheBrotherhood",
+      "topic": "Cadiro On Badge Of The Brotherhood",
+      "en": "It's strange to see you wearing a Badge of the Brotherhood. The Perandus family are no strangers to the Brotherhood of Silence. Indeed, we have hired their services on many occasions...",
+      "tr": "Seni Badge of the Brotherhood takarken görmek tuhaf. Perandus ailesi Brotherhood of Silence'a yabancı değildir. Hatta hizmetlerini pek çok kez kiraladık..."
+    },
+    {
+      "id": "CadiroOnHyrrisTruth",
+      "topic": "Cadiro On Hyrris Truth",
+      "en": "Hyrri's Truth? Her arrows may have struck true, but she was fighting for the wrong cause.",
+      "tr": "Hyrri's Truth mu? Okları hedefi bulmuş olabilir ama yanlış dava için savaşıyordu."
+    },
+    {
+      "id": "CadiroOnStoneOfLazhwar",
+      "topic": "Cadiro On Stone Of Lazhwar",
+      "en": "Ah, the Stone of Lazhwar. Lazhwar was an unmistakably great mind of our time. Indeed, many of his ideas were stolen by Malachai and used to construct the Eternal Laboratory. It's a shame that Malachai had a hand in his downfall.",
+      "tr": "Ah, Stone of Lazhwar. Lazhwar çağımızın tartışmasız büyük bir zekâsıydı. Hatta pek çok fikri Malachai tarafından çalınıp Eternal Laboratory'yi kurmakta kullanıldı. Malachai'nin düşüşünde parmağı olması yazık."
+    },
+    {
+      "id": "CadiroOnAtzirisFoible",
+      "topic": "Cadiro On Atziris Foible",
+      "en": "I see you're wearing Atziri's Foible. Even the Queen's advisors could recognise her folly. You cannot force your people into sacrificing themselves and expect there to be no consequences.",
+      "tr": "Atziri's Foible giydiğini görüyorum. Kraliçe'nin danışmanları bile hatasını görebiliyordu. Halkını kendini kurban etmeye zorlayıp sonuçsuz kalmasını bekleyemezsin."
+    },
+    {
+      "id": "CadiroOnDaressosSalute",
+      "topic": "Cadiro On Daressos Salute",
+      "en": "Ah yes, Daresso's Salute. An amulet with history behind it. Daresso wore this into the arena many times during his glory days.",
+      "tr": "Ah evet, Daresso's Salute. Tarihi olan bir muska. Daresso şanlı günlerinde bunu pek çok kez arenaya taktı."
+    },
+    {
+      "id": "CadiroOnShapersSeed",
+      "topic": "Cadiro On Shapers Seed",
+      "en": "The Shaper's Seed is one of the oldest amulets of all time, emerging from a primal landscape without form.",
+      "tr": "Shaper's Seed her zamanın en eski muskalarından biri, şekilsiz ilkel bir manzaradan çıkmış."
+    },
+    {
+      "id": "CadiroOnVictariosAcuity",
+      "topic": "Cadiro On Victarios Acuity",
+      "en": "Victario's Acuity? He may have had a sharp wit, but he wasn't perspicacious enough to evade the Cataclysm.",
+      "tr": "Victario's Acuity mi? Zekâsı keskin olabilir ama Cataclysm'den kaçacak kadar öngörülü değildi."
+    },
+    {
+      "id": "CadiroOnEyeOfChayula",
+      "topic": "Cadiro On Eye Of Chayula",
+      "en": "You're wearing the Eye of Chayula? A truly horrifying entity. He watches the dreams of the unwary, and the willing...",
+      "tr": "Eye of Chayula mı takıyorsun? Gerçekten ürkütücü bir varlık. Tedbirsizlerin ve gönüllülerin rüyalarını izliyor..."
+    },
+    {
+      "id": "CadiroOnUulNetolsVow",
+      "topic": "Cadiro On Uul Netols Vow",
+      "en": "Uul-Netol's Vow? I've no idea what her vow was, but it was no doubt something nightmarish.",
+      "tr": "Uul-Netol's Vow? Yeminin ne olduğunu bilmiyorum ama şüphesiz kâbus gibi bir şeydi."
+    },
+    {
+      "id": "CadiroOnMaligarosCruelty",
+      "topic": "Cadiro On Maligaros Cruelty",
+      "en": "Maligaro was cruel, indeed. To never feel love, or remorse, or think of the consequences... This was Maligaro through and through. I would hesitate to think of what atrocities he would commit if he were still alive.",
+      "tr": "Maligaro gerçekten zalimdi. Hiç sevgi, vicdan duymamak, sonuçlarını düşünmemek... Maligaro tam buydu. Hayatta olsa ne vahşetler yapacağını düşünmek bile istemem."
+    },
+    {
+      "id": "CadiroOnStarOfWraeclast",
+      "topic": "Cadiro On Star Of Wraeclast",
+      "en": "Ah, The Star of Wraeclast. Daresso gave that necklace to Merveil as a token of his love, and her voice became melodic and pleasing to the ear. Little did he know that it would turn her mind and body into something truly grotesque, ultimately mutating her into a hideous siren – and so Daresso left her, and she pined for the love she'd lost, and fed sailors to her offspring.",
+      "tr": "Ah, The Star of Wraeclast. Daresso bu gerdanlığı sevgisinin simgesi olarak Merveil'e verdi ve sesi ahenkli, kulağa hoş geldi. Zihnini ve bedenini gerçekten grotesk bir şeye çevireceğini, sonunda iğrenç bir deniz kızına dönüştüreceğini bilmiyordu; bu yüzden Daresso onu terk etti, o da kaybettiği aşkın hasretiyle yanıp tutuştu ve denizcileri yavrularına yem etti."
+    },
+    {
+      "id": "CadiroOnVollsDevotion",
+      "topic": "Cadiro On Volls Devotion",
+      "en": "Voll's Devotion? Bah! He was devoted to a cause that was far less pure than Victario's writings would have anyone believe.",
+      "tr": "Voll's Devotion mı? Bah! Victario'nun yazılarının herkese inandırmaya çalıştığından çok daha az saf bir davaya adanmıştı."
+    },
+    {
+      "id": "CadiroOnHinekorasSight",
+      "topic": "Cadiro On Hinekoras Sight",
+      "en": "Hinekora's Sight, eh? They say all are welcome in Hinekora's eternal home, but I honestly have no desire to go there.",
+      "tr": "Hinekora's Sight, ha? Derler ki Hinekora'nın ebedi evinde herkes hoş karşılanır ama dürüst olayım, oraya gitmek istemem."
+    },
+    {
+      "id": "CadiroOnAulsUprising",
+      "topic": "Cadiro On Auls Uprising",
+      "en": "Ah, Aul's Uprising. My nephew was a fine leader, but he could've learned a thing or two from Aul. It's said that Aul, the Crystal King, was once a slave who quarried stone, and he ascended to power predominantly through his leadership. He earned the respect of the people. Chitus could have worked harder to do the same.",
+      "tr": "Ah, Aul's Uprising. Yeğenim iyi bir liderdi ama Aul'dan birkaç şey öğrenebilirdi. Derler ki Kristal Kral Aul bir zamanlar taş ocağında çalışan bir köleydi ve iktidara en çok liderliği sayesinde yükseldi. Halkın saygısını kazandı. Chitus da aynısını yapmak için daha çok çalışabilirdi."
+    },
+    {
+      "id": "CadiroOnEyeOfInnocence",
+      "topic": "Cadiro On Eye Of Innocence",
+      "en": "The Eye of Innocence, huh? Not such a fitting name, given that his gaze incinerated a group of townspeople. Nothing innocent about it.",
+      "tr": "Eye of Innocence ha? Pek uygun bir ad değil, bakışları bir grup kasabalıyı yaktı. Masumca bir yanı yok."
+    },
+    {
+      "id": "CadiroOnLeadershipsPrice",
+      "topic": "Cadiro On Leaderships Price",
+      "en": "Chitus knew the price of leadership better than anyone. He readily made use of his diplomacy, cunning, and all of the resources at his disposal. But alas, it was not enough to save his life.",
+      "tr": "Chitus liderliğin bedelini herkesten iyi bilirdi. Diplomasisini, kurnazlığını ve elindeki tüm kaynakları seve seve kullandı. Ama ne yazık ki hayatını kurtarmaya yetmedi."
+    },
+    {
+      "id": "CadiroOnTheAscetic",
+      "topic": "Cadiro On The Ascetic",
+      "en": "How does asceticism lead to more wealth? That makes no sense!",
+      "tr": "Çilecilik nasıl daha fazla servete götürür? Hiç mantıklı değil!"
+    },
+    {
+      "id": "CadiroOnBiscosCollar",
+      "topic": "Cadiro On Biscos Collar",
+      "en": "To have a canine at your heel is to have companionship that is almost as valuable as gold. Almost, but not quite.",
+      "tr": "Topuğunda bir köpek olması, altın kadar değerli sayılabilecek bir yoldaşlık demek. Neredeyse, ama tam olarak değil."
+    },
+    {
+      "id": "CadiroOnEmpiresGrasp",
+      "topic": "Cadiro On Empires Grasp",
+      "en": "Ah, Empire's Grasp! My nephew, Chitus, wore these into combat. He was a fine swordsman, and a formidable enemy.",
+      "tr": "Ah, Empire's Grasp! Yeğenim Chitus bunları savaşa takardı. İyi bir kılıç ustasıydı ve zorlu bir düşmandı."
+    },
+    {
+      "id": "CadiroOnAtzirisAcuity",
+      "topic": "Cadiro On Atziris Acuity",
+      "en": "Atziri's Acuity? She didn't exactly have an abundance of it. In her narcissism and pursuit of eternal youth, innumerable lives were lost... and she couldn't escape the Cataclysm that was likely her own doing.",
+      "tr": "Atziri's Acuity mi? Pek bol sayılmazdı. Kendini beğenmişliği ve ebedi gençlik peşinde koşması yüzünden sayısız hayat kaybedildi... ve muhtemelen kendi eseri olan Cataclysm'den kaçamadı."
+    },
+    {
+      "id": "CadiroOnDoryanisFist",
+      "topic": "Cadiro On Doryanis Fist",
+      "en": "Doryani's Fist, hmm? This weapon seems to weave its way in and out of history...",
+      "tr": "Doryani's Fist, hım? Bu silah tarihin içinde girip çıkıyor gibi..."
+    },
+    {
+      "id": "CadiroOnVerusosBatteringRams",
+      "topic": "Cadiro On Verusos Battering Rams",
+      "en": "Ah, Veruso's Battering Rams. I'm rather fond of dear old Tarcus – may he rest in peace. He founded our hometown of Sarn, where the Perandus family first established their mercantile presence.",
+      "tr": "Ah, Veruso's Battering Rams. Sevgili yaşlı Tarcus'u epey severim, ruhu şad olsun. Perandus ailesinin ticari varlığını ilk kurduğu memleketimiz Sarn'ı o kurdu."
+    },
+    {
+      "id": "CadiroOnMaligarosVirtuosity",
+      "topic": "Cadiro On Maligaros Virtuosity",
+      "en": "Maligaro's Virtuosity? He wasn't the most virtuous of individuals, though I suppose the gloves are named after his penchant for virtue gems. He was a masterful thaumaturgist, there's no doubt about it.",
+      "tr": "Maligaro's Virtuosity mi? En erdemli kişi sayılmazdı ama herhalde eldivenler onun erdem mücevherlerine düşkünlüğünden adını alıyor. Usta bir büyücüydü, bu su götürmez."
+    },
+    {
+      "id": "CadiroOnKalisasGrace",
+      "topic": "Cadiro On Kalisas Grace",
+      "en": "That's a rather elegant pair of gloves. Kalisa's Grace, if I'm not mistaken. Kalisa Maas, the Prima Donna of Sarn, was the finest opera singer in all of Wraeclast, partly due to the corrupted gem that was implanted in her throat. That very same gem was later set into the Star of Wraeclast – the necklace that transformed Merveil into a monster.",
+      "tr": "Hayli şık bir çift eldiven. Yanılmıyorsam Kalisa's Grace. Sarn'ın Prima Donna'sı Kalisa Maas, boğazına yerleştirilmiş yozlaşmış mücevher sayesinde de olmak üzere Wraeclast'ın en iyi opera sanatçısıydı. Aynı mücevher sonradan Merveil'i canavara dönüştüren gerdanlık Star of Wraeclast'a yerleştirildi."
+    },
+    {
+      "id": "CadiroOnGripOfTheCouncil",
+      "topic": "Cadiro On Grip Of The Council",
+      "en": "I don't believe any ever truly leave the Pale Council, not even in death. They have the means to prolong life far beyond the natural order.",
+      "tr": "Pale Council'dan kimsenin gerçekten ayrıldığını sanmıyorum, ölümde bile. Ömrü doğal düzenin çok ötesinde uzatacak araçları var."
+    },
+    {
+      "id": "CadiroOnDoedresMalevolence",
+      "topic": "Cadiro On Doedres Malevolence",
+      "en": "Doedre's Malevolence... An aptly named pair of gloves, for her malevolence knew no bounds. Even when her tongue was removed by Maligaro, she still managed to find new methods of spellcasting to continue torturing her subjects.",
+      "tr": "Doedre's Malevolence... Adını hak eden bir çift eldiven, çünkü kötülüğünün sınırı yoktu. Maligaro dilini kesince bile tebaasına işkence etmeyi sürdürecek yeni büyü yolları buldu."
+    },
+    {
+      "id": "CadiroOnHandsOfTheHighTemplar",
+      "topic": "Cadiro On Hands Of The High Templar",
+      "en": "The Templars consider themselves to be men of faith, but even the most pious of men are amenable to a little coin when it suits them. We've had some dealings in the past...",
+      "tr": "Tapınakçılar kendilerini iman adamı sayar ama en dindar adamlar bile işlerine geldiğinde biraz paraya yumuşar. Geçmişte aramızda bazı işler döndü..."
+    },
+    {
+      "id": "CadiroOnOndarsClasp",
+      "topic": "Cadiro On Ondars Clasp",
+      "en": "Ondar! That traitorous, treacherous bastard! How dare you flounce about here wearing the gloves of the man who slew the Emperor!",
+      "tr": "Ondar! O hain, ihanetkâr herif! İmparator'u öldüren adamın eldivenlerini buraya takıp gezmeye nasıl cüret edersin!"
+    },
+    {
+      "id": "CadiroOnMalachaisMark",
+      "topic": "Cadiro On Malachais Mark",
+      "en": "Malachai certainly left his mark upon Wraeclast. There are still remnants of his evil plaguing the continent. We may never truly know a land untouched by the Cataclysm.",
+      "tr": "Malachai Wraeclast'ta kesinlikle iz bıraktı. Kıtayı hâlâ kötülüğünün kalıntıları kemiriyor. Cataclysm'in dokunmadığı bir toprağı belki hiç tanımayacağız."
+    },
+    {
+      "id": "CadiroOnSevenLeagueStep",
+      "topic": "Cadiro On Seven League Step",
+      "en": "Ah, I recognise those old boots. Seven-League Step... I used to chase Chitus around the manor when he was small, but when he put those boots on, he started chasing <i>{me}.",
+      "tr": "Ah, o eski botları tanıyorum. Seven-League Step... Chitus küçükken konakta peşinden koşardım ama o botları giyince <i>{beni} kovalamaya başladı."
+    },
+    {
+      "id": "CadiroOnDoryanisDelusion",
+      "topic": "Cadiro On Doryanis Delusion",
+      "en": "Icius had much to say about Doryani. Doryani was a cold and calculating figure, one motivated only by a desire to save his people... forever. Take that ominous note as you will. A shame we never managed to excavate Utzaal.",
+      "tr": "Icius'un Doryani hakkında çok söyleyeceği vardı. Doryani soğuk ve hesapçı biriydi, tek güdüsü halkını kurtarma arzusu... sonsuza dek. Bu uğursuz notu nasıl alırsan öyle al. Utzaal'ı kazı yapamamamız yazık."
+    },
+    {
+      "id": "CadiroOnKaomsRoots",
+      "topic": "Cadiro On Kaoms Roots",
+      "en": "Oh, you're wearing those clanky old things? Kaom's Roots... He fancied himself an almighty warrior, but those rusted greaves could not save him in the end.",
+      "tr": "Ah, o şangırdayan eski şeyleri mi giyiyorsun? Kaom's Roots... Kendini yüce bir savaşçı sanırdı ama o paslı kaval zırhları sonunda onu kurtaramadı."
+    },
+    {
+      "id": "CadiroOnVictariosFlight",
+      "topic": "Cadiro On Victarios Flight",
+      "en": "Victario's Flight, eh? He was best known for denigrating my nephew and sowing seeds of dissent among the populace. He couldn't fly far enough. It's fortunate that he met a bitter end.",
+      "tr": "Victario's Flight, ha? En çok yeğenimi karalayıp halkın arasına nifak tohumları ekmesiyle tanınırdı. Yeterince uzağa uçamadı. Acı bir sonla karşılaşması talihli."
+    },
+    {
+      "id": "CadiroOnAtzirisStep",
+      "topic": "Cadiro On Atziris Step",
+      "en": "Atziri's Step? Bah! Every move she made brought Wraeclast closer to ruin.",
+      "tr": "Atziri's Step? Bah! Attığı her adım Wraeclast'ı yıkıma bir adım daha yaklaştırdı."
+    },
+    {
+      "id": "CadiroOnShavronnesGambit",
+      "topic": "Cadiro On Shavronnes Gambit",
+      "en": "Like all of Malachai's students, Shavronne was brilliant and adept in the art of deceit.",
+      "tr": "Malachai'nin bütün öğrencileri gibi Shavronne de parlak ve hile sanatında ustaydı."
+    },
+    {
+      "id": "CadiroOnShavronnesPace",
+      "topic": "Cadiro On Shavronnes Pace",
+      "en": "If you can keep up with the pace of Shavronne's accomplishments, you'll be well on your way to success.",
+      "tr": "Shavronne'un başarılarının temposuna yetişebilirsen başarının eşiğindesin."
+    },
+    {
+      "id": "CadiroOnLioneyesPaws",
+      "topic": "Cadiro On Lioneyes Paws",
+      "en": "It's a shame that Marceus couldn't claw out the Karui where they stood.",
+      "tr": "Marceus'un Karui'leri oldukları yerden söküp atamaması yazık."
+    },
+    {
+      "id": "CadiroOnRalakeshsImpatience",
+      "topic": "Cadiro On Ralakeshs Impatience",
+      "en": "The Vaal gods were cruel masters – I wouldn't want to have tested Ralakesh's patience.",
+      "tr": "Vaal tanrıları zalim efendilerdi; Ralakesh'in sabrını sınamak istemezdim."
+    },
+    {
+      "id": "CadiroOnAurseize",
+      "topic": "Cadiro On Aurseize",
+      "en": "Aurseize are most auspicious gloves indeed. An old favourite of mine.",
+      "tr": "Aurseize gerçekten çok uğurlu eldivenler. Eskiden gözdelerimdendi."
+    },
+    {
+      "id": "CadiroOnUsupersPenance",
+      "topic": "Cadiro On Usupers Penance",
+      "en": "I doubt many usurpers truly show penance. They're too busy reaping the rewards of having overthrown their masters.",
+      "tr": "Pek çok gaspçının gerçekten tövbe ettiğini sanmıyorum. Efendilerini devirmenin meyvelerini toplamakla çok meşguller."
+    },
+    {
+      "id": "CadiroOnFairgravesTricorne",
+      "topic": "Cadiro On Fairgraves Tricorne",
+      "en": "Looks like a good hat for fishing. Don't want the sun in your eyes, you know. Perandus Manor was always stocked with all sorts of exotic fish...",
+      "tr": "Balık tutmak için iyi bir şapkaya benziyor. Güneş gözüne girmesin, bilirsin. Perandus Manor'da her türlü egzotik balık bulunurdu..."
+    },
+    {
+      "id": "CadiroOnWreathOfPhrecia",
+      "topic": "Cadiro On Wreath Of Phrecia",
+      "en": "I thank the Phrecians for establishing that labyrinth, which was most certainly in my nephew's favour. But they were shoddy rulers at best.",
+      "tr": "O labirenti kurdukları için Phrecian'lara teşekkür ederim, yeğenimin lehine olduğu kesin. Ama en iyi ihtimalle özensiz hükümdarlardı."
+    },
+    {
+      "id": "CadiroOnDoedresScorn",
+      "topic": "Cadiro On Doedres Scorn",
+      "en": "Ah, I recognise that circlet. It belonged to Doedre Darktongue... the perverse old hag that she was. Her mind was more twisted even than Malachai's.",
+      "tr": "Ah, o tacı tanıyorum. Doedre Darktongue'ındı... o sapık yaşlı cadı. Aklı Malachai'ninkinden bile daha çarpıktı."
+    },
+    {
+      "id": "CadiroOnChitusApex",
+      "topic": "Cadiro On Chitus Apex",
+      "en": "Oh... I see you're wearing Chitus' Apex. You could show a little respect, you know... He was my nephew, after all.",
+      "tr": "Oh... Chitus' Apex giyiyorsun. Biraz saygı gösterebilirsin, biliyorsun... Sonuçta benim yeğenimdi."
+    },
+    {
+      "id": "CadiroOnKitavasThirst",
+      "topic": "Cadiro On Kitavas Thirst",
+      "en": "Kitava's Thirst, eh? I have little respect for the Karui, and even less for Kitava... Fah! Gluttonous old fool.",
+      "tr": "Kitava's Thirst ha? Karui'lere saygım az, Kitava'ya daha da az... Pöh! Obur yaşlı budala."
+    },
+    {
+      "id": "CadiroOnGeofrisCrest",
+      "topic": "Cadiro On Geofris Crest",
+      "en": "Bah, take that blasted crest out of my sight! It belonged to a Phrecian slimeball who worked alongside Voll to overthrow all that I held dear.",
+      "tr": "Bah, o lanet arması gözümün önünden çek! Voll'la birlikte değer verdiğim her şeyi yıkan Phrecian bir sümüklüye aitti."
+    },
+    {
+      "id": "CadiroOnCrownOfTheTyrant",
+      "topic": "Cadiro On Crown Of The Tyrant",
+      "en": "The Crown of the Tyrant, hmm? I see you've got some grand aspirations. All I'll say is that you'd do well to ensure that people like you before you grasp the reins of power.",
+      "tr": "Crown of the Tyrant, hım? Büyük emelleri olduğunu görüyorum. Tek diyeceğim, iktidarın dizginlerini ele almadan önce insanlara sevilmeye bakman iyi olur."
+    },
+    {
+      "id": "CadiroOnGeofrisLegacy",
+      "topic": "Cadiro On Geofris Legacy",
+      "en": "Geofri's Legacy? Bah! All he left behind was the tattered ruins of an empire, and a primitive vision for the future. He hated thaumaturgy, but can you imagine a world without virtue gems? Think of all the profits squandered...",
+      "tr": "Geofri's Legacy mi? Bah! Geride bıraktığı tek şey parçalanmış bir imparatorluk ve gelecek için ilkel bir vizyon. Thaumaturjiden nefret ediyordu ama erdem mücevherleri olmayan bir dünya düşünebiliyor musun? Heba olan kârları bir düşün..."
+    },
+    {
+      "id": "CadiroOnMalachaisVision",
+      "topic": "Cadiro On Malachais Vision",
+      "en": "Malachai's Vision, eh? You may be wearing his crown, but I doubt you'll ever see things in quite the same way as he did.",
+      "tr": "Malachai's Vision ha? Tacını takıyor olabilirsin ama dünyaya onun gibi bakacağını sanmıyorum."
+    },
+    {
+      "id": "CadiroOnVollsVision",
+      "topic": "Cadiro On Volls Vision",
+      "en": "Honestly, I'm surprised you're wearing Voll's Vision. It's a testament to the acts of treason that threw Wraeclast into disarray.",
+      "tr": "Doğrusu Voll's Vision taktığına şaşırdım. Wraeclast'ı karmaşaya sürükleyen ihanetlerin kanıtı."
+    },
+    {
+      "id": "CadiroOnMalachaisSimula",
+      "topic": "Cadiro On Malachais Simula",
+      "en": "We're all better off now that Malachai is gone, but you can't say he wasn't a clever old bastard.",
+      "tr": "Malachai gittiğine göre hepimiz daha iyiyiz ama kurnaz bir ihtiyar olduğunu inkâr edemezsin."
+    },
+    {
+      "id": "CadiroOnMalachaisAwakening",
+      "topic": "Cadiro On Malachais Awakening",
+      "en": "Malachai's Awakening, eh? May he sleep eternally. Although, if I had a mere fraction of the power he had, I'd be even wealthier than I am now.",
+      "tr": "Malachai's Awakening ha? Sonsuza dek uyusun. Gerçi onun gücünün ufacık bir kısmına sahip olsam şimdikinden daha da zengin olurdum."
+    },
+    {
+      "id": "CadiroOnZerphisLastBreath",
+      "topic": "Cadiro On Zerphis Last Breath",
+      "en": "Ah, that flask used to be part of my collection. Zerphi's Last Breath, if I'm not mistaken. He was a serial killer; possibly one who was siphoning life from his victims, since he lived to the ripe old age of 168.",
+      "tr": "Ah, o matara koleksiyonumun parçasıydı. Yanılmıyorsam Zerphi's Last Breath. Seri katildi; belki de kurbanlarından can çekiyordu, çünkü 168 yaşına kadar yaşadı."
+    },
+    {
+      "id": "CadiroOnTheWrithingJar",
+      "topic": "Cadiro On The Writhing Jar",
+      "en": "Ha! The Writhing Jar. High Templar Voll loathed this flask, despite being quite the worm himself...",
+      "tr": "Ha! Writhing Jar. Yüce Tapınakçı Voll, kendisi tam bir solucan olmasına rağmen bu mataradan nefret ederdi..."
+    },
+    {
+      "id": "CadiroOnSoulCatcher",
+      "topic": "Cadiro On Soul Catcher",
+      "en": "Word has it that Soul Catcher entraps the souls of those slain by the imbiber, and grants them heightened power.",
+      "tr": "Söylentiye göre Soul Catcher, içenin öldürdüğü kişilerin ruhlarını hapsedip güçlerini artırıyor."
+    },
+    {
+      "id": "CadiroOnSoulRipper",
+      "topic": "Cadiro On Soul Ripper",
+      "en": "It's said that Soul Ripper was used by Vaal priests in their dark rituals, to aid their practices of human sacrifice.",
+      "tr": "Derler ki Soul Ripper, Vaal rahipleri tarafından karanlık ayinlerde insan kurban etme uygulamalarına yardım için kullanılırmış."
+    },
+    {
+      "id": "CadiroOnOlrothsResolve",
+      "topic": "Cadiro On Olroths Resolve",
+      "en": "Ah yes, Olroth's Resolve. He had a little too much resolve, if you ask me...",
+      "tr": "Ah evet, Olroth's Resolve. Bence biraz fazla kararlılığı vardı..."
+    },
+    {
+      "id": "CadiroOnCinderswallowUrn",
+      "topic": "Cadiro On Cinderswallow Urn",
+      "en": "The Cinderswallow Urn. Takes me back to the days when Janus Perandus, Chitus' great-grandson, joined the Order of the Djinn. Somehow, most of the Order ended up being dispatched, which allowed Catarina to pilfer the Horns of Kulemak from the Forbidden Vault. Catarina then used the Horns to resurrect the dead – without them becoming Undying – and established the Immortal Syndicate. Janus, of course, has joined the noble ranks of the Immortal Syndicate. I'm a little envious, truth be told.",
+      "tr": "Cinderswallow Urn. Chitus'un torunu Janus Perandus'un Order of the Djinn'e katıldığı günleri hatırlatıyor. Bir şekilde Order'ın çoğu etkisiz hale getirildi ve Catarina, Forbidden Vault'tan Horns of Kulemak'ı çalabildi. Catarina boynuzlarla ölüleri Undying olmadan diriltti ve Immortal Syndicate'i kurdu. Janus tabii ki Immortal Syndicate'in asil saflarına katıldı. Doğrusu biraz kıskanıyorum."
+    },
+    {
+      "id": "CadiroOnDyingSun",
+      "topic": "Cadiro On Dying Sun",
+      "en": "Ah... Dying Sun. I imagine that would burn the throat more fiercely than a fine whiskey.",
+      "tr": "Ah... Dying Sun. İyi bir viskiden bile fazla boğazı yakar herhalde."
+    },
+    {
+      "id": "CadiroOnGrandSpectrum",
+      "topic": "Cadiro On Grand Spectrum",
+      "en": "Did you loot that jewel from Izaro's coffers?",
+      "tr": "O mücevheri Izaro'nun kasasından mı yağmaladın?"
+    },
+    {
+      "id": "CadiroOnMegalomaniac",
+      "topic": "Cadiro On Megalomaniac",
+      "en": "A fitting jewel for one such as yourself to be wearing, eh?",
+      "tr": "Senin gibi biri için uygun bir mücevher, ha?"
+    },
+    {
+      "id": "CadiroOnVoices",
+      "topic": "Cadiro On Voices",
+      "en": "It's said that the gods themselves whisper to the one who harnesses the power of this jewel...",
+      "tr": "Derler ki bu mücevherin gücünü kullanana tanrıların kendisi fısıldarmış..."
+    },
+    {
+      "id": "CadiroMultipleUniques1A",
+      "topic": "Cadiro Multiple Uniques 1A",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroMultipleUniques1B",
+      "topic": "Cadiro Multiple Uniques 1B",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroMultipleUniques1C",
+      "topic": "Cadiro Multiple Uniques 1C",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroMultipleUniques1D",
+      "topic": "Cadiro Multiple Uniques 1D",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroMultipleUniques2A",
+      "topic": "Cadiro Multiple Uniques 2A",
+      "en": "These will make excellent additions to the Perandus caches.",
+      "tr": "Bunlar Perandus hazinelerine mükemmel eklemeler olacak."
+    },
+    {
+      "id": "CadiroMultipleUniques2B",
+      "topic": "Cadiro Multiple Uniques 2B",
+      "en": "These will make excellent additions to the Perandus caches.",
+      "tr": "Bunlar Perandus hazinelerine mükemmel eklemeler olacak."
+    },
+    {
+      "id": "CadiroMultipleUniques2C",
+      "topic": "Cadiro Multiple Uniques 2C",
+      "en": "These will make excellent additions to the Perandus caches.",
+      "tr": "Bunlar Perandus hazinelerine mükemmel eklemeler olacak."
+    },
+    {
+      "id": "CadiroMultipleUniques2D",
+      "topic": "Cadiro Multiple Uniques 2D",
+      "en": "These will make excellent additions to the Perandus caches.",
+      "tr": "Bunlar Perandus hazinelerine mükemmel eklemeler olacak."
+    },
+    {
+      "id": "CadiroMultipleUniques3A",
+      "topic": "Cadiro Multiple Uniques 3A",
+      "en": "I might even put these on display.",
+      "tr": "Hatta bunları sergileyebilirim."
+    },
+    {
+      "id": "CadiroMultipleUniques3B",
+      "topic": "Cadiro Multiple Uniques 3B",
+      "en": "I might even put these on display.",
+      "tr": "Hatta bunları sergileyebilirim."
+    },
+    {
+      "id": "CadiroMultipleUniques3C",
+      "topic": "Cadiro Multiple Uniques 3C",
+      "en": "I might even put these on display.",
+      "tr": "Hatta bunları sergileyebilirim."
+    },
+    {
+      "id": "CadiroMultipleUniques3D",
+      "topic": "Cadiro Multiple Uniques 3D",
+      "en": "I might even put these on display.",
+      "tr": "Hatta bunları sergileyebilirim."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe1A",
+      "topic": "Cadiro Multiple Item Vendor Recipe 1A",
+      "en": "Let me see what I can rustle up with these.",
+      "tr": "Bunlarla ne yapabileceğime bir bakayım."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe1B",
+      "topic": "Cadiro Multiple Item Vendor Recipe 1B",
+      "en": "Let me see what I can rustle up with these.",
+      "tr": "Bunlarla ne yapabileceğime bir bakayım."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe1C",
+      "topic": "Cadiro Multiple Item Vendor Recipe 1C",
+      "en": "Let me see what I can rustle up with these.",
+      "tr": "Bunlarla ne yapabileceğime bir bakayım."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe1D",
+      "topic": "Cadiro Multiple Item Vendor Recipe 1D",
+      "en": "Let me see what I can rustle up with these.",
+      "tr": "Bunlarla ne yapabileceğime bir bakayım."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe2A",
+      "topic": "Cadiro Multiple Item Vendor Recipe 2A",
+      "en": "I know what to do with these.",
+      "tr": "Bunlarla ne yapacağımı biliyorum."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe2B",
+      "topic": "Cadiro Multiple Item Vendor Recipe 2B",
+      "en": "I know what to do with these.",
+      "tr": "Bunlarla ne yapacağımı biliyorum."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe2C",
+      "topic": "Cadiro Multiple Item Vendor Recipe 2C",
+      "en": "I know what to do with these.",
+      "tr": "Bunlarla ne yapacağımı biliyorum."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe2D",
+      "topic": "Cadiro Multiple Item Vendor Recipe 2D",
+      "en": "I know what to do with these.",
+      "tr": "Bunlarla ne yapacağımı biliyorum."
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe3A",
+      "topic": "Cadiro Multiple Item Vendor Recipe 3A",
+      "en": "You want me to do what?",
+      "tr": "Ne yapmamı istiyorsun?"
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe3B",
+      "topic": "Cadiro Multiple Item Vendor Recipe 3B",
+      "en": "You want me to do what?",
+      "tr": "Ne yapmamı istiyorsun?"
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe3C",
+      "topic": "Cadiro Multiple Item Vendor Recipe 3C",
+      "en": "You want me to do what?",
+      "tr": "Ne yapmamı istiyorsun?"
+    },
+    {
+      "id": "CadiroMultipleItemVendorRecipe3D",
+      "topic": "Cadiro Multiple Item Vendor Recipe 3D",
+      "en": "You want me to do what?",
+      "tr": "Ne yapmamı istiyorsun?"
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier1A",
+      "topic": "Cadiro Vendor Recipes Item Modifier 1A",
+      "en": "I'm a banker, not a blacksmith!",
+      "tr": "Ben bankacıyım, demirci değilim!"
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier1B",
+      "topic": "Cadiro Vendor Recipes Item Modifier 1B",
+      "en": "I'm a banker, not a blacksmith!",
+      "tr": "Ben bankacıyım, demirci değilim!"
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier1C",
+      "topic": "Cadiro Vendor Recipes Item Modifier 1C",
+      "en": "I'm a banker, not a blacksmith!",
+      "tr": "Ben bankacıyım, demirci değilim!"
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier1D",
+      "topic": "Cadiro Vendor Recipes Item Modifier 1D",
+      "en": "I'm a banker, not a blacksmith!",
+      "tr": "Ben bankacıyım, demirci değilim!"
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier2A",
+      "topic": "Cadiro Vendor Recipes Item Modifier 2A",
+      "en": "Do you really expect me, a man of esteem and affluence, to do that? Oh, I suppose...",
+      "tr": "Benim gibi itibarlı ve varlıklı bir adamdan bunu yapmasını gerçekten bekliyor musun? Ah, sanırım..."
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier2B",
+      "topic": "Cadiro Vendor Recipes Item Modifier 2B",
+      "en": "Do you really expect me, a man of esteem and affluence, to do that? Oh, I suppose...",
+      "tr": "Benim gibi itibarlı ve varlıklı bir adamdan bunu yapmasını gerçekten bekliyor musun? Ah, sanırım..."
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier2C",
+      "topic": "Cadiro Vendor Recipes Item Modifier 2C",
+      "en": "Do you really expect me, a man of esteem and affluence, to do that? Oh, I suppose...",
+      "tr": "Benim gibi itibarlı ve varlıklı bir adamdan bunu yapmasını gerçekten bekliyor musun? Ah, sanırım..."
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier2D",
+      "topic": "Cadiro Vendor Recipes Item Modifier 2D",
+      "en": "Do you really expect me, a man of esteem and affluence, to do that? Oh, I suppose...",
+      "tr": "Benim gibi itibarlı ve varlıklı bir adamdan bunu yapmasını gerçekten bekliyor musun? Ah, sanırım..."
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier3A",
+      "topic": "Cadiro Vendor Recipes Item Modifier 3A",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier3B",
+      "topic": "Cadiro Vendor Recipes Item Modifier 3B",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier3C",
+      "topic": "Cadiro Vendor Recipes Item Modifier 3C",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroVendorRecipesItemModifier3D",
+      "topic": "Cadiro Vendor Recipes Item Modifier 3D",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroDivinationCardStack1A",
+      "topic": "Cadiro Divination Card Stack 1A",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroDivinationCardStack1B",
+      "topic": "Cadiro Divination Card Stack 1B",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroDivinationCardStack1C",
+      "topic": "Cadiro Divination Card Stack 1C",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroDivinationCardStack1D",
+      "topic": "Cadiro Divination Card Stack 1D",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroDivinationCardStack2A",
+      "topic": "Cadiro Divination Card Stack 2A",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    },
+    {
+      "id": "CadiroDivinationCardStack2B",
+      "topic": "Cadiro Divination Card Stack 2B",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    },
+    {
+      "id": "CadiroDivinationCardStack2C",
+      "topic": "Cadiro Divination Card Stack 2C",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    },
+    {
+      "id": "CadiroDivinationCardStack2D",
+      "topic": "Cadiro Divination Card Stack 2D",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    },
+    {
+      "id": "CadiroDivinationCardStack3A",
+      "topic": "Cadiro Divination Card Stack 3A",
+      "en": "Whoops!",
+      "tr": "Hay aksi!"
+    },
+    {
+      "id": "CadiroDivinationCardStack3B",
+      "topic": "Cadiro Divination Card Stack 3B",
+      "en": "Whoops!",
+      "tr": "Hay aksi!"
+    },
+    {
+      "id": "CadiroDivinationCardStack3C",
+      "topic": "Cadiro Divination Card Stack 3C",
+      "en": "Whoops!",
+      "tr": "Hay aksi!"
+    },
+    {
+      "id": "CadiroDivinationCardStack3D",
+      "topic": "Cadiro Divination Card Stack 3D",
+      "en": "Whoops!",
+      "tr": "Hay aksi!"
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems1A",
+      "topic": "Cadiro Multiple Normal Rarity Items 1A",
+      "en": "Ah, look what the cat has dragged in... off the dregs of the dungeon floor, no doubt.",
+      "tr": "Ah, bak kedi neyi getirmiş... zindan zemininin tortusundan, hiç şüphesiz."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems1B",
+      "topic": "Cadiro Multiple Normal Rarity Items 1B",
+      "en": "Ah, look what the cat has dragged in... off the dregs of the dungeon floor, no doubt.",
+      "tr": "Ah, bak kedi neyi getirmiş... zindan zemininin tortusundan, hiç şüphesiz."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems1C",
+      "topic": "Cadiro Multiple Normal Rarity Items 1C",
+      "en": "Ah, look what the cat has dragged in... off the dregs of the dungeon floor, no doubt.",
+      "tr": "Ah, bak kedi neyi getirmiş... zindan zemininin tortusundan, hiç şüphesiz."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems1D",
+      "topic": "Cadiro Multiple Normal Rarity Items 1D",
+      "en": "Ah, look what the cat has dragged in... off the dregs of the dungeon floor, no doubt.",
+      "tr": "Ah, bak kedi neyi getirmiş... zindan zemininin tortusundan, hiç şüphesiz."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems2A",
+      "topic": "Cadiro Multiple Normal Rarity Items 2A",
+      "en": "You're selling me... these? I hope you're not expecting much in return...",
+      "tr": "Bana bunları mı satıyorsun? Karşılığında pek bir şey beklemiyorsundur umarım..."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems2B",
+      "topic": "Cadiro Multiple Normal Rarity Items 2B",
+      "en": "You're selling me... these? I hope you're not expecting much in return...",
+      "tr": "Bana bunları mı satıyorsun? Karşılığında pek bir şey beklemiyorsundur umarım..."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems2C",
+      "topic": "Cadiro Multiple Normal Rarity Items 2C",
+      "en": "You're selling me... these? I hope you're not expecting much in return...",
+      "tr": "Bana bunları mı satıyorsun? Karşılığında pek bir şey beklemiyorsundur umarım..."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems2D",
+      "topic": "Cadiro Multiple Normal Rarity Items 2D",
+      "en": "You're selling me... these? I hope you're not expecting much in return...",
+      "tr": "Bana bunları mı satıyorsun? Karşılığında pek bir şey beklemiyorsundur umarım..."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems3A",
+      "topic": "Cadiro Multiple Normal Rarity Items 3A",
+      "en": "Ah yes, I know a crate in the basement that will be perfect for these to moulder in.",
+      "tr": "Ah evet, bodrumda bunların küflenmesi için mükemmel bir sandık biliyorum."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems3B",
+      "topic": "Cadiro Multiple Normal Rarity Items 3B",
+      "en": "Ah yes, I know a crate in the basement that will be perfect for these to moulder in.",
+      "tr": "Ah evet, bodrumda bunların küflenmesi için mükemmel bir sandık biliyorum."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems3C",
+      "topic": "Cadiro Multiple Normal Rarity Items 3C",
+      "en": "Ah yes, I know a crate in the basement that will be perfect for these to moulder in.",
+      "tr": "Ah evet, bodrumda bunların küflenmesi için mükemmel bir sandık biliyorum."
+    },
+    {
+      "id": "CadiroMultipleNormalRarityItems3D",
+      "topic": "Cadiro Multiple Normal Rarity Items 3D",
+      "en": "Ah yes, I know a crate in the basement that will be perfect for these to moulder in.",
+      "tr": "Ah evet, bodrumda bunların küflenmesi için mükemmel bir sandık biliyorum."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe1A",
+      "topic": "Cadiro Chaos Orb Recipe 1A",
+      "en": "I feel strangely compelled to give you a better price than usual for these.",
+      "tr": "Bunlar için sana her zamankinden iyi bir fiyat vermek zorunda hissediyorum."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe1B",
+      "topic": "Cadiro Chaos Orb Recipe 1B",
+      "en": "I feel strangely compelled to give you a better price than usual for these.",
+      "tr": "Bunlar için sana her zamankinden iyi bir fiyat vermek zorunda hissediyorum."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe1C",
+      "topic": "Cadiro Chaos Orb Recipe 1C",
+      "en": "I feel strangely compelled to give you a better price than usual for these.",
+      "tr": "Bunlar için sana her zamankinden iyi bir fiyat vermek zorunda hissediyorum."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe1D",
+      "topic": "Cadiro Chaos Orb Recipe 1D",
+      "en": "I feel strangely compelled to give you a better price than usual for these.",
+      "tr": "Bunlar için sana her zamankinden iyi bir fiyat vermek zorunda hissediyorum."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe2A",
+      "topic": "Cadiro Chaos Orb Recipe 2A",
+      "en": "I see you're seeking the favour of Chaos. A risky endeavour.",
+      "tr": "Chaos'un gözüne girmeye çalışıyorsun, görüyorum. Riskli bir girişim."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe2B",
+      "topic": "Cadiro Chaos Orb Recipe 2B",
+      "en": "I see you're seeking the favour of Chaos. A risky endeavour.",
+      "tr": "Chaos'un gözüne girmeye çalışıyorsun, görüyorum. Riskli bir girişim."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe2C",
+      "topic": "Cadiro Chaos Orb Recipe 2C",
+      "en": "I see you're seeking the favour of Chaos. A risky endeavour.",
+      "tr": "Chaos'un gözüne girmeye çalışıyorsun, görüyorum. Riskli bir girişim."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe2D",
+      "topic": "Cadiro Chaos Orb Recipe 2D",
+      "en": "I see you're seeking the favour of Chaos. A risky endeavour.",
+      "tr": "Chaos'un gözüne girmeye çalışıyorsun, görüyorum. Riskli bir girişim."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe3A",
+      "topic": "Cadiro Chaos Orb Recipe 3A",
+      "en": "What an interesting collection! I suppose I can spare a little extra for them.",
+      "tr": "Ne ilginç bir koleksiyon! Sanırım bunlar için biraz fazladan ayırabilirim."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe3B",
+      "topic": "Cadiro Chaos Orb Recipe 3B",
+      "en": "What an interesting collection! I suppose I can spare a little extra for them.",
+      "tr": "Ne ilginç bir koleksiyon! Sanırım bunlar için biraz fazladan ayırabilirim."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe3C",
+      "topic": "Cadiro Chaos Orb Recipe 3C",
+      "en": "What an interesting collection! I suppose I can spare a little extra for them.",
+      "tr": "Ne ilginç bir koleksiyon! Sanırım bunlar için biraz fazladan ayırabilirim."
+    },
+    {
+      "id": "CadiroChaosOrbRecipe3D",
+      "topic": "Cadiro Chaos Orb Recipe 3D",
+      "en": "What an interesting collection! I suppose I can spare a little extra for them.",
+      "tr": "Ne ilginç bir koleksiyon! Sanırım bunlar için biraz fazladan ayırabilirim."
+    },
+    {
+      "id": "CadiroMultipleFlasks1A",
+      "topic": "Cadiro Multiple Flasks 1A",
+      "en": "That might be a little too much to drink, even for me.",
+      "tr": "Bu benim için bile biraz fazla içki olurdu."
+    },
+    {
+      "id": "CadiroMultipleFlasks1B",
+      "topic": "Cadiro Multiple Flasks 1B",
+      "en": "That might be a little too much to drink, even for me.",
+      "tr": "Bu benim için bile biraz fazla içki olurdu."
+    },
+    {
+      "id": "CadiroMultipleFlasks1C",
+      "topic": "Cadiro Multiple Flasks 1C",
+      "en": "That might be a little too much to drink, even for me.",
+      "tr": "Bu benim için bile biraz fazla içki olurdu."
+    },
+    {
+      "id": "CadiroMultipleFlasks1D",
+      "topic": "Cadiro Multiple Flasks 1D",
+      "en": "That might be a little too much to drink, even for me.",
+      "tr": "Bu benim için bile biraz fazla içki olurdu."
+    },
+    {
+      "id": "CadiroMultipleFlasks2A",
+      "topic": "Cadiro Multiple Flasks 2A",
+      "en": "I doubt I'll ever be able to quaff all of those.",
+      "tr": "Bunların hepsini içebileceğimi sanmıyorum."
+    },
+    {
+      "id": "CadiroMultipleFlasks2B",
+      "topic": "Cadiro Multiple Flasks 2B",
+      "en": "I doubt I'll ever be able to quaff all of those.",
+      "tr": "Bunların hepsini içebileceğimi sanmıyorum."
+    },
+    {
+      "id": "CadiroMultipleFlasks2C",
+      "topic": "Cadiro Multiple Flasks 2C",
+      "en": "I doubt I'll ever be able to quaff all of those.",
+      "tr": "Bunların hepsini içebileceğimi sanmıyorum."
+    },
+    {
+      "id": "CadiroMultipleFlasks2D",
+      "topic": "Cadiro Multiple Flasks 2D",
+      "en": "I doubt I'll ever be able to quaff all of those.",
+      "tr": "Bunların hepsini içebileceğimi sanmıyorum."
+    },
+    {
+      "id": "CadiroMultipleFlasks3A",
+      "topic": "Cadiro Multiple Flasks 3A",
+      "en": "Are you trying to impair my judgement, exile?",
+      "tr": "Muhakememi bozmaya mı çalışıyorsun, sürgün?"
+    },
+    {
+      "id": "CadiroMultipleFlasks3B",
+      "topic": "Cadiro Multiple Flasks 3B",
+      "en": "Are you trying to impair my judgement, exile?",
+      "tr": "Muhakememi bozmaya mı çalışıyorsun, sürgün?"
+    },
+    {
+      "id": "CadiroMultipleFlasks3C",
+      "topic": "Cadiro Multiple Flasks 3C",
+      "en": "Are you trying to impair my judgement, exile?",
+      "tr": "Muhakememi bozmaya mı çalışıyorsun, sürgün?"
+    },
+    {
+      "id": "CadiroMultipleFlasks3D",
+      "topic": "Cadiro Multiple Flasks 3D",
+      "en": "Are you trying to impair my judgement, exile?",
+      "tr": "Muhakememi bozmaya mı çalışıyorsun, sürgün?"
+    },
+    {
+      "id": "CadiroSkillGems1A",
+      "topic": "Cadiro Skill Gems 1A",
+      "en": "Rumour has it that skill gems are essentially crystallised corruption – fragments of the Beast's skin that broke off as it grew. It's also said they are fuelled by the willpower of the user.",
+      "tr": "Söylentiye göre skill gem'ler özünde kristalleşmiş yozlaşma; Canavar büyürken kopan derisinin parçaları. Ayrıca kullanıcının irade gücüyle beslendikleri söylenir."
+    },
+    {
+      "id": "CadiroSkillGems1B",
+      "topic": "Cadiro Skill Gems 1B",
+      "en": "Rumour has it that skill gems are essentially crystallised corruption – fragments of the Beast's skin that broke off as it grew. It's also said they are fuelled by the willpower of the user.",
+      "tr": "Söylentiye göre skill gem'ler özünde kristalleşmiş yozlaşma; Canavar büyürken kopan derisinin parçaları. Ayrıca kullanıcının irade gücüyle beslendikleri söylenir."
+    },
+    {
+      "id": "CadiroSkillGems1C",
+      "topic": "Cadiro Skill Gems 1C",
+      "en": "Rumour has it that skill gems are essentially crystallised corruption – fragments of the Beast's skin that broke off as it grew. It's also said they are fuelled by the willpower of the user.",
+      "tr": "Söylentiye göre skill gem'ler özünde kristalleşmiş yozlaşma; Canavar büyürken kopan derisinin parçaları. Ayrıca kullanıcının irade gücüyle beslendikleri söylenir."
+    },
+    {
+      "id": "CadiroSkillGems1D",
+      "topic": "Cadiro Skill Gems 1D",
+      "en": "Rumour has it that skill gems are essentially crystallised corruption – fragments of the Beast's skin that broke off as it grew. It's also said they are fuelled by the willpower of the user.",
+      "tr": "Söylentiye göre skill gem'ler özünde kristalleşmiş yozlaşma; Canavar büyürken kopan derisinin parçaları. Ayrıca kullanıcının irade gücüyle beslendikleri söylenir."
+    },
+    {
+      "id": "CadiroUnidentifiedItems1A",
+      "topic": "Cadiro Unidentified Items 1A",
+      "en": "It's not entirely clear what these are... Trying to keep me guessing, eh?",
+      "tr": "Bunların ne olduğu pek belli değil... Beni tahmin yürütmeye mi zorluyorsun, ha?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems1B",
+      "topic": "Cadiro Unidentified Items 1B",
+      "en": "It's not entirely clear what these are... Trying to keep me guessing, eh?",
+      "tr": "Bunların ne olduğu pek belli değil... Beni tahmin yürütmeye mi zorluyorsun, ha?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems1C",
+      "topic": "Cadiro Unidentified Items 1C",
+      "en": "It's not entirely clear what these are... Trying to keep me guessing, eh?",
+      "tr": "Bunların ne olduğu pek belli değil... Beni tahmin yürütmeye mi zorluyorsun, ha?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems1D",
+      "topic": "Cadiro Unidentified Items 1D",
+      "en": "It's not entirely clear what these are... Trying to keep me guessing, eh?",
+      "tr": "Bunların ne olduğu pek belli değil... Beni tahmin yürütmeye mi zorluyorsun, ha?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems2A",
+      "topic": "Cadiro Unidentified Items 2A",
+      "en": "What in Prospero's name are you trying to sell me?",
+      "tr": "Prospero aşkına bana ne satmaya çalışıyorsun?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems2B",
+      "topic": "Cadiro Unidentified Items 2B",
+      "en": "What in Prospero's name are you trying to sell me?",
+      "tr": "Prospero aşkına bana ne satmaya çalışıyorsun?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems2C",
+      "topic": "Cadiro Unidentified Items 2C",
+      "en": "What in Prospero's name are you trying to sell me?",
+      "tr": "Prospero aşkına bana ne satmaya çalışıyorsun?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems2D",
+      "topic": "Cadiro Unidentified Items 2D",
+      "en": "What in Prospero's name are you trying to sell me?",
+      "tr": "Prospero aşkına bana ne satmaya çalışıyorsun?"
+    },
+    {
+      "id": "CadiroUnidentifiedItems3A",
+      "topic": "Cadiro Unidentified Items 3A",
+      "en": "Selling goods you don't even understand displays a marked absence of wisdom.",
+      "tr": "Anlamadığın malları satmak belirgin bir bilgelik eksikliği gösterir."
+    },
+    {
+      "id": "CadiroUnidentifiedItems3B",
+      "topic": "Cadiro Unidentified Items 3B",
+      "en": "Selling goods you don't even understand displays a marked absence of wisdom.",
+      "tr": "Anlamadığın malları satmak belirgin bir bilgelik eksikliği gösterir."
+    },
+    {
+      "id": "CadiroUnidentifiedItems3C",
+      "topic": "Cadiro Unidentified Items 3C",
+      "en": "Selling goods you don't even understand displays a marked absence of wisdom.",
+      "tr": "Anlamadığın malları satmak belirgin bir bilgelik eksikliği gösterir."
+    },
+    {
+      "id": "CadiroUnidentifiedItems3D",
+      "topic": "Cadiro Unidentified Items 3D",
+      "en": "Selling goods you don't even understand displays a marked absence of wisdom.",
+      "tr": "Anlamadığın malları satmak belirgin bir bilgelik eksikliği gösterir."
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod1A",
+      "topic": "Cadiro Non Unique Fishing Rod 1A",
+      "en": "Pass on my regards to Krillson, if you encounter him.",
+      "tr": "Krillson'la karşılaşırsan benden selam söyle."
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod1B",
+      "topic": "Cadiro Non Unique Fishing Rod 1B",
+      "en": "Pass on my regards to Krillson, if you encounter him.",
+      "tr": "Krillson'la karşılaşırsan benden selam söyle."
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod1C",
+      "topic": "Cadiro Non Unique Fishing Rod 1C",
+      "en": "Pass on my regards to Krillson, if you encounter him.",
+      "tr": "Krillson'la karşılaşırsan benden selam söyle."
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod1D",
+      "topic": "Cadiro Non Unique Fishing Rod 1D",
+      "en": "Pass on my regards to Krillson, if you encounter him.",
+      "tr": "Krillson'la karşılaşırsan benden selam söyle."
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod2A",
+      "topic": "Cadiro Non Unique Fishing Rod 2A",
+      "en": "Trawling for treasures, are we?",
+      "tr": "Hazine mi avlıyoruz yani?"
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod2B",
+      "topic": "Cadiro Non Unique Fishing Rod 2B",
+      "en": "Trawling for treasures, are we?",
+      "tr": "Hazine mi avlıyoruz yani?"
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod2C",
+      "topic": "Cadiro Non Unique Fishing Rod 2C",
+      "en": "Trawling for treasures, are we?",
+      "tr": "Hazine mi avlıyoruz yani?"
+    },
+    {
+      "id": "CadiroNonUniqueFishingRod2D",
+      "topic": "Cadiro Non Unique Fishing Rod 2D",
+      "en": "Trawling for treasures, are we?",
+      "tr": "Hazine mi avlıyoruz yani?"
+    },
+    {
+      "id": "CadiroSellingItemsForScrollsOfWisdom1A",
+      "topic": "Cadiro Selling Items For Scrolls Of Wisdom 1A",
+      "en": "Perhaps you're somewhat lacking in wisdom? You may need to pore over these scroll fragments for a while.",
+      "tr": "Belki biraz bilgelikten yoksunsun? Bu parşömen parçalarının üzerinde bir süre kafa yormak gerekebilir."
+    },
+    {
+      "id": "CadiroSellingItemsForScrollsOfWisdom1B",
+      "topic": "Cadiro Selling Items For Scrolls Of Wisdom 1B",
+      "en": "Perhaps you're somewhat lacking in wisdom? You may need to pore over these scroll fragments for a while.",
+      "tr": "Belki biraz bilgelikten yoksunsun? Bu parşömen parçalarının üzerinde bir süre kafa yormak gerekebilir."
+    },
+    {
+      "id": "CadiroSellingItemsForScrollsOfWisdom1C",
+      "topic": "Cadiro Selling Items For Scrolls Of Wisdom 1C",
+      "en": "Perhaps you're somewhat lacking in wisdom? You may need to pore over these scroll fragments for a while.",
+      "tr": "Belki biraz bilgelikten yoksunsun? Bu parşömen parçalarının üzerinde bir süre kafa yormak gerekebilir."
+    },
+    {
+      "id": "CadiroSellingItemsForScrollsOfWisdom1D",
+      "topic": "Cadiro Selling Items For Scrolls Of Wisdom 1D",
+      "en": "Perhaps you're somewhat lacking in wisdom? You may need to pore over these scroll fragments for a while.",
+      "tr": "Belki biraz bilgelikten yoksunsun? Bu parşömen parçalarının üzerinde bir süre kafa yormak gerekebilir."
+    },
+    {
+      "id": "CadiroDemigodUnique1A",
+      "topic": "Cadiro Demigod Unique 1A",
+      "en": "This is absolutely priceless! What are you doing, pawning this off to me?",
+      "tr": "Bu kesinlikle paha biçilmez! Bunu bana satmak da ne demek?"
+    },
+    {
+      "id": "CadiroDemigodUnique1B",
+      "topic": "Cadiro Demigod Unique 1B",
+      "en": "This is absolutely priceless! What are you doing, pawning this off to me?",
+      "tr": "Bu kesinlikle paha biçilmez! Bunu bana satmak da ne demek?"
+    },
+    {
+      "id": "CadiroDemigodUnique1C",
+      "topic": "Cadiro Demigod Unique 1C",
+      "en": "This is absolutely priceless! What are you doing, pawning this off to me?",
+      "tr": "Bu kesinlikle paha biçilmez! Bunu bana satmak da ne demek?"
+    },
+    {
+      "id": "CadiroDemigodUnique1D",
+      "topic": "Cadiro Demigod Unique 1D",
+      "en": "This is absolutely priceless! What are you doing, pawning this off to me?",
+      "tr": "Bu kesinlikle paha biçilmez! Bunu bana satmak da ne demek?"
+    },
+    {
+      "id": "CadiroDemigodUnique2A",
+      "topic": "Cadiro Demigod Unique 2A",
+      "en": "Selling that to me has got to be one of the most daft acts I've ever seen. This treasure will have its own display cabinet in the Perandus manor.",
+      "tr": "Bunu bana satmak şimdiye dek gördüğüm en aptalca işlerden biri olmalı. Bu hazineye Perandus konağında kendi vitrini açılacak."
+    },
+    {
+      "id": "CadiroDemigodUnique2B",
+      "topic": "Cadiro Demigod Unique 2B",
+      "en": "Selling that to me has got to be one of the most daft acts I've ever seen. This treasure will have its own display cabinet in the Perandus manor.",
+      "tr": "Bunu bana satmak şimdiye dek gördüğüm en aptalca işlerden biri olmalı. Bu hazineye Perandus konağında kendi vitrini açılacak."
+    },
+    {
+      "id": "CadiroDemigodUnique2C",
+      "topic": "Cadiro Demigod Unique 2C",
+      "en": "Selling that to me has got to be one of the most daft acts I've ever seen. This treasure will have its own display cabinet in the Perandus manor.",
+      "tr": "Bunu bana satmak şimdiye dek gördüğüm en aptalca işlerden biri olmalı. Bu hazineye Perandus konağında kendi vitrini açılacak."
+    },
+    {
+      "id": "CadiroDemigodUnique2D",
+      "topic": "Cadiro Demigod Unique 2D",
+      "en": "Selling that to me has got to be one of the most daft acts I've ever seen. This treasure will have its own display cabinet in the Perandus manor.",
+      "tr": "Bunu bana satmak şimdiye dek gördüğüm en aptalca işlerden biri olmalı. Bu hazineye Perandus konağında kendi vitrini açılacak."
+    },
+    {
+      "id": "CadiroNewIntroduction",
+      "topic": "Cadiro New Introduction",
+      "en": "My name is Cadiro Perandus, Lord of the Coin and the former Minister of Finance. There was a time when I had grown enormously comfortable in my opulence and influence; but alas, my fortunes were snatched away by the cruel hands of fate... stashed away in troves to evade the prying hands of Voll, the Usurper, and scattered hither and thither during that frightful Cataclysm. I have made every attempt to recover the lost caches of the Perandus family, with a substantial degree of success... thankfully, for I must appease the Lord of the Underworld to stay alive.",
+      "tr": "Adım Cadiro Perandus, Sikke Lordu ve eski Maliye Bakanı. Bir zamanlar debdebemde ve nüfuzumda son derece rahat bir hale gelmiştim; ne yazık ki servetim kaderin zalim elleri tarafından alındı... Gaspçı Voll'un meraklı ellerinden kaçsın diye hazinelere gizlendi ve o korkunç Cataclysm sırasında oraya buraya saçıldı. Perandus ailesinin kayıp hazinelerini geri almak için her yolu denedim, hatırı sayılır bir başarıyla... çok şükür, çünkü yaşamak için Yeraltı Dünyası'nın Lordu'nu memnun etmem gerek."
+    },
+    {
+      "id": "CadiroNewOnProspero",
+      "topic": "Cadiro New On Prospero",
+      "en": "It has been over two hundred years since I signed a contract with Prospero – a deal which has prolonged my contented existence considerably. He was our household god, and our family paid homage to him in a tokenistic manner. It's one thing to make an offering here and there, or bat tithes in his general direction, but it's quite another to devote oneself utterly to his cause. I cannot imagine a life devoid of a partnership with him. Indeed, it would not exist. And I am all the happier for it... although it does come at a price.",
+      "tr": "Prospero'yla sözleşme imzalayalı iki yüz yıldan fazla oldu; bu anlaşma memnun varlığımı hayli uzattı. O bizim hane tanrımızdı ve ailemiz ona sembolik biçimde saygı gösterirdi. Orada burada adak sunmak ya da genel yönünde vergi savurmak bir şey, davasına tamamen adanmak bambaşka bir şey. Onunla ortaklık olmayan bir hayat düşünemiyorum. Gerçekten de olmazdı. Ve bundan çok mutluyum... ama bir bedeli var."
+    },
+    {
+      "id": "CadiroOnPerandusFamily",
+      "topic": "Cadiro On Perandus Family",
+      "en": "Once, the Perandus Family presided over the city of Sarn. Our presence in Sarn began as a handful of merchant stalls. We were an affluent family, and accrued more wealth readily, but little did we know that our influence would one day expand into an Empire... although Chitus did have his sights set on the throne from a very early age. And, dare I say it myself, he could not have ascended to power without my assistance.",
+      "tr": "Bir zamanlar Perandus Ailesi Sarn şehrini yönetirdi. Sarn'daki varlığımız bir avuç tüccar tezgâhıyla başladı. Varlıklı bir aileydik ve servet kolayca birikiyordu, ama nüfuzumuzun bir gün İmparatorluğa dönüşeceğini bilmiyorduk... gerçi Chitus daha çok küçük yaştan tahta göz dikmişti. Ve kendim söylemeliyim ki, yardımım olmadan iktidara yükselemezdi."
+    },
+    {
+      "id": "CadiroOnEmperorChitus",
+      "topic": "Cadiro On Emperor Chitus",
+      "en": "I nurtured that little tyke from cradle to the grave. I was closer to him even than his parents were. When he took the throne, I couldn't have been prouder... except, perhaps, for the day when he successfully navigated the Lord's Labyrinth. He was the first person to ever do it, too. And I was indispensable to his success.",
+      "tr": "O ufaklığı beşikten mezara kadar besledim. Ona ana babasından bile yakındım. Tahta çıktığında bundan daha gururlu olamazdım... belki Lord's Labyrinth'i başarıyla geçtiği gün hariç. Bunu yapan ilk kişiydi de. Ve başarısında vazgeçilmezdim."
+    },
+    {
+      "id": "CadiroOnNiko",
+      "topic": "Cadiro On Niko",
+      "en": "It's a shame how the sulphite has addled his brain so irreparably. We have a thing or two in common, given that he resides in the mines, which fall under Prospero's domain. I do wonder if he ever encountered the god himself.",
+      "tr": "Sülfitin beynini bu kadar onarılmaz biçimde bozması yazık. Ortak bir yanımız var, çünkü o Prospero'nun egemenliğindeki madenlerde yaşıyor. Tanrının kendisiyle karşılaşıp karşılaşmadığını merak ediyorum."
+    },
+    {
+      "id": "CadiroDuelistIntroduction",
+      "topic": "Cadiro Duelist Introduction",
+      "en": "Ah, I was hoping it was you Prospero was sending me to do business with! He only mentioned a Duelist, not that I would be getting the best of the best, Oriath's greatest showman! I made a fortune dealing in bets on you. Not on your fights, mind you, but on which noblewoman you would bed next, and when you might finally get yourself exiled. Consider me your biggest fan.",
+      "tr": "Ah, Prospero'nun iş yapmam için seni göndermesini umuyordum! Yalnızca bir Duelist'ten söz etmişti, en iyilerin en iyisini, Oriath'ın en büyük şovmenini alacağımı söylemedi! Senin üzerine bahis oynayarak servet yaptım. Dövüşlerine değil, sıradaki soylu kadının kim olacağına ve nihayet ne zaman sürgün edileceğine. Beni en büyük hayranın say."
+    },
+    {
+      "id": "CadiroShadowIntroduction",
+      "topic": "Cadiro Shadow Introduction",
+      "en": "It's been many years since I did business with a member of the Brotherhood of Silence. Oh, sore spot? This hideout doesn't exactly look as opulent as those dens of old, so I assume you have had a falling out with your fellows. This place will do, however, as long as our dealings remain profitable.",
+      "tr": "Brotherhood of Silence üyesiyle iş yapalı uzun yıllar oldu. Ah, hassas bir nokta mı? Bu saklanma yeri o eski inler kadar debdebeli görünmüyor, demek ki arkadaşlarınla arayı bozdun. Yine de bu yer idare eder, yeter ki ticaretimiz kârlı kalsın."
+    },
+    {
+      "id": "CadiroMarauderIntroduction",
+      "topic": "Cadiro Marauder Introduction",
+      "en": "It's rare that I've done business with a Karui. Your people and mine often had... less than diplomatic encounters. Personally, I believe each man should be free to seek profit on his own merits. I'm happy to set up shop here and support your pursuits.",
+      "tr": "Bir Karui'yle nadiren iş yaptım. Halklarımız arasında genelde... pek diplomatik olmayan karşılaşmalar yaşandı. Şahsen herkesin kendi liyakatiyle kâr aramakta özgür olması gerektiğine inanıyorum. Burada dükkân açıp senin peşindeki işlere destek olmaktan mutluluk duyarım."
+    },
+    {
+      "id": "CadiroWitchIntroduction",
+      "topic": "Cadiro Witch Introduction",
+      "en": "I don't know what deal you've made with Prospero to get me sent here, Witch, but I'll have you know that your dark powers will not work on me. My prices are not open to haggling or negotiation, no matter your... charms. Ahem.",
+      "tr": "Prospero'yla beni buraya göndermesi için ne anlaşma yaptın bilmiyorum, Witch, ama karanlık güçlerinin bende işe yaramayacağını bil. Fiyatlarım pazarlığa açık değil, senin... cazibelerin ne olursa olsun. Öhm."
+    },
+    {
+      "id": "CadiroRangerIntroduction",
+      "topic": "Cadiro Ranger Introduction",
+      "en": "You're the one Prospero sent me to do business with, Ranger? You seem like the last person who might be interested in partaking in civilised trading. Oh well, treasure is treasure. Let's make a deal.",
+      "tr": "Prospero'nun benimle iş yapsın diye gönderdiği sen misin, Ranger? Medeni ticarete ilgi duyacak son kişiye benziyorsun. Neyse, hazine hazinedir. Anlaşalım."
+    },
+    {
+      "id": "CadiroTemplarIntroduction",
+      "topic": "Cadiro Templar Introduction",
+      "en": "This must be a cruel joke on Prospero's part, sending me here to do business with a Templar! It was your kind that visited misery upon my line, and ended the otherwise 'Eternal' Empire. Though I suppose if you've been exiled, you hardly support those who would emulate Malachai... perhaps we can deal with each other cordially after all.",
+      "tr": "Prospero'nun beni buraya bir Templar'la iş yapmaya göndermesi zalim bir şaka olmalı! Soyuma sefaleti getiren ve aksi halde \"Ebedi\" olacak İmparatorluğu bitiren sizin türünüzdü. Gerçi sürgün edildiysen Malachai'ye öykünenleri pek desteklemezsin... belki sonuçta birbirimizle nezaketle anlaşabiliriz."
+    },
+    {
+      "id": "CadiroScionIntroduction",
+      "topic": "Cadiro Scion Introduction",
+      "en": "A woman of noble bearing and talent such as yours, exiled? Simply unthinkable. I am happy to set up shop here and do business with you, my lady. I have a feeling we shall get along famously.",
+      "tr": "Senin gibi asil duruşlu, yetenekli bir kadın sürgünde mi? Düşünülemez. Burada dükkân açıp seninle iş yapmaktan memnuniyet duyarım, hanımefendi. Çok iyi geçineceğimizi hissediyorum."
+    },
+    {
+      "id": "CadiroOnAlva",
+      "topic": "Cadiro On Alva",
+      "en": "That woman has a lust for gold that matches even my own. A shame about our multi-century age gap. She would have made a worthy Perandus wife.",
+      "tr": "O kadının altın tutkusu benimkine bile denk. Çok yüzyıllık yaş farkımız yazık. Layık bir Perandus eşi olurdu."
+    },
+    {
+      "id": "CadiroNewOnEinhar",
+      "topic": "Cadiro New On Einhar",
+      "en": "How do you know the Wandering Ezomyte? That strange man poached a few exotic animals from Perandus estates. Our soldiers never could track him down. Eventually, I just gave up and wrote off the losses. I'm rather astounded to see him still on the hunt...",
+      "tr": "Wandering Ezomyte'ı nereden tanıyorsun? O tuhaf adam Perandus mülklerinden birkaç egzotik hayvan çaldı. Askerlerimiz onu asla bulamadı. Sonunda pes edip zararı sildim. Hâlâ avda olduğunu görmek beni oldukça şaşırtıyor..."
+    },
+    {
+      "id": "CadiroOnTane",
+      "topic": "Cadiro On Tane",
+      "en": "Poor fool. A rare learned Karui, but still so misguided. There is only one Intrinsic Darkness in the heart of man, exile, and you and I know it well... Greed.",
+      "tr": "Zavallı budala. Nadir okumuş bir Karui ama yine de çok yanılmış. İnsanın kalbinde tek bir Özünde Karanlık var, sürgün, ve sen de ben de onu iyi biliriz... Açgözlülük."
+    },
+    {
+      "id": "CadiroOnJun",
+      "topic": "Cadiro On Jun",
+      "en": "She is an enemy of the Perandus family. I do not care to discuss her.",
+      "tr": "O Perandus ailesinin düşmanı. Onu konuşmak istemem."
+    },
+    {
+      "id": "CadiroOnZana",
+      "topic": "Cadiro On Zana",
+      "en": "I do business with her as well, but she has asked me to keep those dealings private for now...",
+      "tr": "Onunla da iş yapıyorum ama şimdilik bu işlerin gizli kalmasını istedi..."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_Random",
+      "topic": "Cadiro Repurpose_Reroll Offer_Random",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_2",
+      "topic": "Cadiro Repurpose_Reroll Offer_2",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_3",
+      "topic": "Cadiro Repurpose_Reroll Offer_3",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_4",
+      "topic": "Cadiro Repurpose_Reroll Offer_4",
+      "en": "You want me to do what? Bah, as long as you're good for the payment.",
+      "tr": "Ne yapmamı istiyorsun? Bah, ödemeyi yaptığın sürece olur."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_5",
+      "topic": "Cadiro Repurpose_Reroll Offer_5",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_6",
+      "topic": "Cadiro Repurpose_Reroll Offer_6",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_7",
+      "topic": "Cadiro Repurpose_Reroll Offer_7",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_8",
+      "topic": "Cadiro Repurpose_Reroll Offer_8",
+      "en": "Thank you kindly for adding to my collection.",
+      "tr": "Koleksiyonuma katkın için çok teşekkür ederim."
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_9",
+      "topic": "Cadiro Repurpose_Reroll Offer_9",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_10",
+      "topic": "Cadiro Repurpose_Reroll Offer_10",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_11",
+      "topic": "Cadiro Repurpose_Reroll Offer_11",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_12",
+      "topic": "Cadiro Repurpose_Reroll Offer_12",
+      "en": "Did you do that on purpose? No refunds, remember!",
+      "tr": "Bunu kasten mi yaptın? İade yok, unutma!"
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_13",
+      "topic": "Cadiro Repurpose_Reroll Offer_13",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_14",
+      "topic": "Cadiro Repurpose_Reroll Offer_14",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_15",
+      "topic": "Cadiro Repurpose_Reroll Offer_15",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    },
+    {
+      "id": "CadiroRepurpose_RerollOffer_16",
+      "topic": "Cadiro Repurpose_Reroll Offer_16",
+      "en": "Are you sure that's what you meant to do?",
+      "tr": "Gerçekten yapmak istediğin bu mu, emin misin?"
+    }
+  ]
+}

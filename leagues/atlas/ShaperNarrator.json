@@ -1,0 +1,1182 @@
+{
+  "npc": "ShaperNarrator",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "ShaperMaps1",
+      "topic": "Shaper Maps 1",
+      "en": "The first step in a dream takes you further than a thousand in this world.",
+      "tr": "Bir rüyadaki ilk adım, bu dünyadaki bin adımdan daha ileri götürür seni."
+    },
+    {
+      "id": "ShaperMaps2",
+      "topic": "Shaper Maps 2",
+      "en": "Unending filth spills forth, like blood ... From a severed jugular.",
+      "tr": "Dinmeyen pislik, kan gibi taşıyor... Kesik bir şah damarından."
+    },
+    {
+      "id": "ShaperMiniboss1Killed",
+      "topic": "Shaper Miniboss 1Killed",
+      "en": "Turn back, trespasser. Cease this madness.",
+      "tr": "Geri dön, davetsiz misafir. Bu çılgınlığa son ver."
+    },
+    {
+      "id": "ShaperMiniboss2Killed",
+      "topic": "Shaper Miniboss 2Killed",
+      "en": "You tamper with things you do not understand.",
+      "tr": "Anlamadığın şeylerle oynuyorsun."
+    },
+    {
+      "id": "ShaperMiniboss3Killed",
+      "topic": "Shaper Miniboss 3Killed",
+      "en": "Your recklessness will not go unpunished.",
+      "tr": "Pervasızlığın cezasız kalmayacak."
+    },
+    {
+      "id": "ShaperMiniboss4Killed",
+      "topic": "Shaper Miniboss 4Killed",
+      "en": "This is your final warning: Leave, or perish.",
+      "tr": "Bu son uyarın: Git ya da yok ol."
+    },
+    {
+      "id": "ShaperPCUseSextant",
+      "topic": "Shaper PCUse Sextant",
+      "en": "The mediocre turned remarkable",
+      "tr": "Sıradan olan olağanüstüye dönüştü"
+    },
+    {
+      "id": "ShaperPCUseShapersOrb",
+      "topic": "Shaper PCUse Shapers Orb",
+      "en": "Curiosity is followed by ambition. Ambition is followed by madness.",
+      "tr": "Merakın ardından hırs gelir. Hırsın ardından delilik."
+    },
+    {
+      "id": "ShaperPCDeath",
+      "topic": "Shaper PCDeath",
+      "en": "Failure. Ambivalence. Death. A final abyss of unending darkness.",
+      "tr": "Başarısızlık. Kayıtsızlık. Ölüm. Sonsuz karanlığın son uçurumu."
+    },
+    {
+      "id": "ShaperNewMapDrops",
+      "topic": "Shaper New Map Drops",
+      "en": "What can be found in a dream? A bigger dream.",
+      "tr": "Rüyada ne bulunur? Daha büyük bir rüya."
+    },
+    {
+      "id": "ShaperAtlasMapDrops",
+      "topic": "Shaper Atlas Map Drops",
+      "en": "This is the key to a crucible that stretches the sanity of the mind.",
+      "tr": "Bu, aklın sağlığını sonuna kadar geren bir potanın anahtarı."
+    },
+    {
+      "id": "ShaperMapArcade",
+      "topic": "Shaper Map Arcade",
+      "en": "We create so that some part of us may remain after death.",
+      "tr": "Yaratırız ki bir parçamız ölümden sonra kalsın."
+    },
+    {
+      "id": "ShaperMapCrystalOre",
+      "topic": "Shaper Map Crystal Ore",
+      "en": "As the torch flickers, brilliance emerges in boundless variance.",
+      "tr": "Meşale titredikçe sınırsız çeşitlilikte bir parlaklık ortaya çıkar."
+    },
+    {
+      "id": "ShaperMapDesert",
+      "topic": "Shaper Map Desert",
+      "en": "Heat. Dust. Wind. These are what forge strong minds and bodies.",
+      "tr": "Sıcak. Toz. Rüzgâr. Güçlü zihinleri ve bedenleri dövenler bunlar."
+    },
+    {
+      "id": "ShaperMapJungleValley",
+      "topic": "Shaper Map Jungle Valley",
+      "en": "Verdant canopies shroud the world in darkness.",
+      "tr": "Yemyeşil çatılar dünyayı karanlığa gömer."
+    },
+    {
+      "id": "ShaperMapBeach",
+      "topic": "Shaper Map Beach",
+      "en": "A paradise, forever replenished by endless waves teeming with life.",
+      "tr": "Yaşamla dolup taşan sonsuz dalgalarla durmadan yenilenen bir cennet."
+    },
+    {
+      "id": "ShaperMapFactory",
+      "topic": "Shaper Map Factory",
+      "en": "Repetition. Convention. Duplication. Creation distilled to perfection.",
+      "tr": "Tekrar. Gelenek. Çoğaltma. Mükemmelliğe damıtılmış yaratım."
+    },
+    {
+      "id": "ShaperMapGhetto",
+      "topic": "Shaper Map Ghetto",
+      "en": "Amongst the rabble, brutality is the law.",
+      "tr": "Ayaktakımının arasında yasa acımasızlıktır."
+    },
+    {
+      "id": "ShaperMapDesertSpring",
+      "topic": "Shaper Map Desert Spring",
+      "en": "As mirage becomes reality, hardship is briefly quenched.",
+      "tr": "Serap gerçeğe dönüşürken zorluk kısa bir süre dinir."
+    },
+    {
+      "id": "ShaperMapAridLake",
+      "topic": "Shaper Map Arid Lake",
+      "en": "Water vanishes; an impromptu prison becomes a tomb.",
+      "tr": "Su kaybolur; derme çatma bir hapishane mezara dönüşür."
+    },
+    {
+      "id": "ShaperMapFloodedMine",
+      "topic": "Shaper Map Flooded Mine",
+      "en": "In darkness, beast and man alike clamour to survive.",
+      "tr": "Karanlıkta hayvan da insan da hayatta kalmak için çığlık atar."
+    },
+    {
+      "id": "ShaperMapChannel",
+      "topic": "Shaper Map Channel",
+      "en": "The stone cannot stop the torrent. It can only divert it.",
+      "tr": "Taş sel baskınını durduramaz. Yalnızca yönünü değiştirir."
+    },
+    {
+      "id": "ShaperMapGrotto",
+      "topic": "Shaper Map Grotto",
+      "en": "Trapped in absolute darkness. Despair. Panic. Terror.",
+      "tr": "Mutlak karanlığa hapsolmuş. Umutsuzluk. Panik. Dehşet."
+    },
+    {
+      "id": "ShaperMapMarshes",
+      "topic": "Shaper Map Marshes",
+      "en": "Embraced by mud. Grasped by roots. The careless are silently swallowed.",
+      "tr": "Çamurla sarılı. Köklerle kavranmış. Dikkatsizler sessizce yutulur."
+    },
+    {
+      "id": "ShaperMapToxicSewer",
+      "topic": "Shaper Map Toxic Sewer",
+      "en": "Affluence and effluence, separated by a few feet of soil.",
+      "tr": "Zenginlik ve pislik, birkaç ayak toprakla ayrılmış."
+    },
+    {
+      "id": "ShaperMapVaalPyramid",
+      "topic": "Shaper Map Vaal Pyramid",
+      "en": "A good slave is driven by only two thoughts: service and sacrifice.",
+      "tr": "İyi bir köleyi yalnızca iki düşünce sürer: hizmet ve fedakârlık."
+    },
+    {
+      "id": "ShaperMapAcademy",
+      "topic": "Shaper Map Academy",
+      "en": "They came for enlightenment, but were imprisoned by madness.",
+      "tr": "Aydınlanma için geldiler ama delilik tarafından hapsedildiler."
+    },
+    {
+      "id": "ShaperMapAcidLakes",
+      "topic": "Shaper Map Acid Lakes",
+      "en": "Clear water springs forth. A moment of purity before it too gathers filth.",
+      "tr": "Berrak su fışkırır. Onun da pislik toplamasından önceki bir saflık anı."
+    },
+    {
+      "id": "ShaperMapDungeon",
+      "topic": "Shaper Map Dungeon",
+      "en": "A penitentiary for those who are not penitent is nothing more than an inn for the evil.",
+      "tr": "Tövbe etmeyenler için bir ıslahevi, kötülere verilmiş bir handan başka bir şey değildir."
+    },
+    {
+      "id": "ShaperMapGraveyard",
+      "topic": "Shaper Map Graveyard",
+      "en": "Unknown legacies. Untold stories.",
+      "tr": "Bilinmeyen miraslar. Anlatılmamış hikâyeler."
+    },
+    {
+      "id": "ShaperMapPhantasmagoria",
+      "topic": "Shaper Map Phantasmagoria",
+      "en": "Every movement is watched, recorded, remembered.",
+      "tr": "Her hareket izleniyor, kaydediliyor, hatırlanıyor."
+    },
+    {
+      "id": "ShaperMapVilla",
+      "topic": "Shaper Map Villa",
+      "en": "Wealth is powerless to stop the corroding force of time.",
+      "tr": "Servet, zamanın aşındırıcı gücünü durdurmakta çaresizdir."
+    },
+    {
+      "id": "ShaperMapWastePool",
+      "topic": "Shaper Map Waste Pool",
+      "en": "Verdant life blossoms amidst death.",
+      "tr": "Ölümün ortasında yemyeşil hayat çiçek açar."
+    },
+    {
+      "id": "ShaperMapBurialChambers",
+      "topic": "Shaper Map Burial Chambers",
+      "en": "Vile fiends hide beneath the peaceful plains.",
+      "tr": "Alçak canavarlar huzurlu ovaların altında saklanır."
+    },
+    {
+      "id": "ShaperMapPeninsula",
+      "topic": "Shaper Map Peninsula",
+      "en": "The farmer no longer plows or sows. Only the flattened soil remains.",
+      "tr": "Çiftçi artık ne sürüyor ne ekiyor. Geriye yalnızca ezilmiş toprak kalmış."
+    },
+    {
+      "id": "ShaperMapDunes",
+      "topic": "Shaper Map Dunes",
+      "en": "Shifting, morphing, expanding. A reminder of the virtues of an agile mind.",
+      "tr": "Kayan, biçim değiştiren, genişleyen. Çevik bir zihnin erdemlerinin hatırlatıcısı."
+    },
+    {
+      "id": "ShaperMapMesa",
+      "topic": "Shaper Map Mesa",
+      "en": "Barren and sun-bleached. Emptiness as far as the eye can reach.",
+      "tr": "Çorak ve güneşten ağarmış. Gözün görebildiği kadar boşluk."
+    },
+    {
+      "id": "ShaperMapPit",
+      "topic": "Shaper Map Pit",
+      "en": "Blood turns the soil to mud.",
+      "tr": "Kan toprağı çamura çevirir."
+    },
+    {
+      "id": "ShaperMapPrimordialPool",
+      "topic": "Shaper Map Primordial Pool",
+      "en": "A dough of bad blood. A yeast of ill will.",
+      "tr": "Kötü kandan bir hamur. Kötü niyetten bir maya."
+    },
+    {
+      "id": "ShaperMapSpiderLair",
+      "topic": "Shaper Map Spider Lair",
+      "en": "Panic only hastens the venom's passage to the heart.",
+      "tr": "Panik, zehrin kalbe ulaşmasını yalnızca hızlandırır."
+    },
+    {
+      "id": "ShaperMapTower",
+      "topic": "Shaper Map Tower",
+      "en": "We ascend to great heights to commit low acts.",
+      "tr": "Alçak işler yapmak için büyük yüksekliklere çıkarız."
+    },
+    {
+      "id": "ShaperMapCanyon",
+      "topic": "Shaper Map Canyon",
+      "en": "A deep wound in the land. One that will never heal.",
+      "tr": "Toprağın derin bir yarası. Hiç iyileşmeyecek olan."
+    },
+    {
+      "id": "ShaperMapGeode",
+      "topic": "Shaper Map Geode",
+      "en": "Many hands may move a mountain.",
+      "tr": "Çok el bir dağı kımıldatabilir."
+    },
+    {
+      "id": "ShaperMapRacecourse",
+      "topic": "Shaper Map Racecourse",
+      "en": "Rats chase their tails for the amusement of fools.",
+      "tr": "Fareler budalaların eğlencesi için kuyruklarını kovalar."
+    },
+    {
+      "id": "ShaperMapRamparts",
+      "topic": "Shaper Map Ramparts",
+      "en": "A wall is the surest sign for raiders that there is something of value to take.",
+      "tr": "Duvar, akıncılar için alınacak değerli bir şey olduğunun en kesin işaretidir."
+    },
+    {
+      "id": "ShaperMapSpiderForest",
+      "topic": "Shaper Map Spider Forest",
+      "en": "Each branch, each leaf, an extension of a web that spans sanity.",
+      "tr": "Her dal, her yaprak, akıl sağlığını kaplayan bir ağın uzantısı."
+    },
+    {
+      "id": "ShaperMapStrand",
+      "topic": "Shaper Map Strand",
+      "en": "Nothing good washes up on this dark shore.",
+      "tr": "Bu karanlık kıyıya iyi bir şey vurmaz."
+    },
+    {
+      "id": "ShaperMapThicket",
+      "topic": "Shaper Map Thicket",
+      "en": "Little light enters. No life escapes.",
+      "tr": "Az ışık girer. Hiçbir can çıkmaz."
+    },
+    {
+      "id": "ShaperMapAncientCity",
+      "topic": "Shaper Map Ancient City",
+      "en": "This was not the first civilization to believe itself the greatest. And it will not be the last.",
+      "tr": "Kendini en büyük sanan ilk uygarlık bu değildi. Ve son da olmayacak."
+    },
+    {
+      "id": "ShaperMapWharf",
+      "topic": "Shaper Map Wharf",
+      "en": "Reach out into the abyss, and the abyss reaches back.",
+      "tr": "Uçuruma uzan, uçurum da sana uzanır."
+    },
+    {
+      "id": "ShaperMapArachnidTomb",
+      "topic": "Shaper Map Arachnid Tomb",
+      "en": "They feel your every move, your every breath, with a million little wires.",
+      "tr": "Milyonlarca küçük telle her hareketini, her nefesini hissediyorlar."
+    },
+    {
+      "id": "ShaperMapCastleRuins",
+      "topic": "Shaper Map Castle Ruins",
+      "en": "When the castle falls, it has failed its only purpose.",
+      "tr": "Kale düştüğünde tek amacında başarısız olmuştur."
+    },
+    {
+      "id": "ShaperMapBoneCrypt",
+      "topic": "Shaper Map Bone Crypt",
+      "en": "The dead ask to be remembered, but such requests are seldom met.",
+      "tr": "Ölüler hatırlanmak ister ama bu istekler nadiren yerine getirilir."
+    },
+    {
+      "id": "ShaperMapCells",
+      "topic": "Shaper Map Cells",
+      "en": "Life crushed together. Left to crumble to dust.",
+      "tr": "Hayat birbirine ezilmiş. Toza dönüşmeye terk edilmiş."
+    },
+    {
+      "id": "ShaperMapColonnade",
+      "topic": "Shaper Map Colonnade",
+      "en": "Small minds demand the largest structures.",
+      "tr": "Küçük akıllar en büyük yapıları ister."
+    },
+    {
+      "id": "ShaperMapAshenWood",
+      "topic": "Shaper Map Ashen Wood",
+      "en": "Desperately reaching skyward and digging downwards. Sustenance is an eternal struggle.",
+      "tr": "Çaresizce göğe uzanıp aşağı kazıyor. Geçim ebedi bir mücadele."
+    },
+    {
+      "id": "ShaperMapMudGeyser",
+      "topic": "Shaper Map Mud Geyser",
+      "en": "Filth springs forth like blood from a severed jugular.",
+      "tr": "Pislik, kesik bir şah damarından kan gibi fışkırır."
+    },
+    {
+      "id": "ShaperMapArachnidNest",
+      "topic": "Shaper Map Arachnid Nest",
+      "en": "Man is not the only beast to bend nature to its will.",
+      "tr": "İnsan, doğayı iradesine eğen tek canavar değil."
+    },
+    {
+      "id": "ShaperMapArena",
+      "topic": "Shaper Map Arena",
+      "en": "The sound of a thousand calls for blood echo for eternity.",
+      "tr": "Bin kan çağrısının sesi sonsuza dek yankılanır."
+    },
+    {
+      "id": "ShaperMapBog",
+      "topic": "Shaper Map Bog",
+      "en": "Layer upon layer of death and rot. Disgusting.",
+      "tr": "Kat kat ölüm ve çürüme. İğrenç."
+    },
+    {
+      "id": "ShaperMapCemetery",
+      "topic": "Shaper Map Cemetery",
+      "en": "A stone forest of forgotten names.",
+      "tr": "Unutulmuş adlardan bir taş orman."
+    },
+    {
+      "id": "ShaperMapBarrows",
+      "topic": "Shaper Map Barrows",
+      "en": "Man burrows for only the eternal hibernation.",
+      "tr": "İnsan yalnızca ebedi uykuya yatmak için kazar."
+    },
+    {
+      "id": "ShaperMapAtoll",
+      "topic": "Shaper Map Atoll",
+      "en": "Time turns even the vicious volcanoes to hollow shells.",
+      "tr": "Zaman acımasız yanardağları bile içi boş kabuklara çevirir."
+    },
+    {
+      "id": "ShaperMapPier",
+      "topic": "Shaper Map Pier",
+      "en": "Man's reach extends into the ocean, clawing at its infinite depths.",
+      "tr": "İnsanın uzanışı okyanusa varır, sonsuz derinliklerini tırmalar."
+    },
+    {
+      "id": "ShaperMapShore",
+      "topic": "Shaper Map Shore",
+      "en": "Each life, each act, as fleeting as footprints in the sand.",
+      "tr": "Her hayat, her eylem, kumdaki ayak izleri kadar geçici."
+    },
+    {
+      "id": "ShaperMapTropicalIsland",
+      "topic": "Shaper Map Tropical Island",
+      "en": "The temptations of paradise draw forth the good and the bad alike.",
+      "tr": "Cennetin ayartıları iyiyi de kötüyü de ortaya çıkarır."
+    },
+    {
+      "id": "ShaperMapCoves",
+      "topic": "Shaper Map Coves",
+      "en": "The dark seas swallow the careless and spit them against sharp rocks.",
+      "tr": "Karanlık denizler dikkatsizleri yutar ve keskin kayalara tükürür."
+    },
+    {
+      "id": "ShaperMapCursedCrypt",
+      "topic": "Shaper Map Cursed Crypt",
+      "en": "Saints and heathens look the same once the rot takes hold.",
+      "tr": "Çürüme başlayınca azizler ve kâfirler aynı görünür."
+    },
+    {
+      "id": "ShaperMapMuseum",
+      "topic": "Shaper Map Museum",
+      "en": "Ancient artefacts and beautiful baubles. All paid for in blood.",
+      "tr": "Kadim eserler ve güzel biblolar. Hepsinin bedeli kanla ödenmiş."
+    },
+    {
+      "id": "ShaperMapOrchard",
+      "topic": "Shaper Map Orchard",
+      "en": "The fruit that grows from bloody ground tastes sweetest.",
+      "tr": "Kanlı topraktan yetişen meyve en tatlı olandır."
+    },
+    {
+      "id": "ShaperMapOvergrownShrine",
+      "topic": "Shaper Map Overgrown Shrine",
+      "en": "A once great monument, now a forgotten memorial.",
+      "tr": "Bir zamanlar büyük bir anıt, şimdi unutulmuş bir hatıra."
+    },
+    {
+      "id": "ShaperMapPromenade",
+      "topic": "Shaper Map Promenade",
+      "en": "Even the greatest achievements will eventually be abandoned.",
+      "tr": "En büyük başarılar bile eninde sonunda terk edilir."
+    },
+    {
+      "id": "ShaperMapReef",
+      "topic": "Shaper Map Reef",
+      "en": "Each plank of rotting wood, each dead sailor, feeds the island and makes it grow.",
+      "tr": "Her çürüyen tahta, her ölü denizci adayı besler ve büyütür."
+    },
+    {
+      "id": "ShaperMapTemple",
+      "topic": "Shaper Map Temple",
+      "en": "Immaculate white stone rises from the abyss. Perfection.",
+      "tr": "Kusursuz beyaz taş uçurumdan yükselir. Mükemmellik."
+    },
+    {
+      "id": "ShaperMapArmoury",
+      "topic": "Shaper Map Armoury",
+      "en": "There is no war. There is no army. Only fear lingers.",
+      "tr": "Savaş yok. Ordu yok. Yalnızca korku kalmış."
+    },
+    {
+      "id": "ShaperMapArsenal",
+      "topic": "Shaper Map Arsenal",
+      "en": "There is no war. There is no army. Only rage lingers.",
+      "tr": "Savaş yok. Ordu yok. Yalnızca öfke kalmış."
+    },
+    {
+      "id": "ShaperMapCourtyard",
+      "topic": "Shaper Map Courtyard",
+      "en": "An elaborate, beautiful garden, hidden from the public. Selfish.",
+      "tr": "Halktan saklanan, özenle yapılmış güzel bir bahçe. Bencil."
+    },
+    {
+      "id": "ShaperMapMalformation",
+      "topic": "Shaper Map Malformation",
+      "en": "Boils swell from the earth. Foul malignant flesh without purpose.",
+      "tr": "Yerden çıbanlar kabarıyor. Amaçsız, pis, habis et."
+    },
+    {
+      "id": "ShaperMapPort",
+      "topic": "Shaper Map Port",
+      "en": "The wealthy foolishly battle the ocean for domain.",
+      "tr": "Zenginler alan için akılsızca okyanusla savaşıyor."
+    },
+    {
+      "id": "ShaperMapGardens",
+      "topic": "Shaper Map Gardens",
+      "en": "Vibrant colours dash across the grey, consuming Man's work.",
+      "tr": "Canlı renkler griyi aşıyor, insanın eserini yutuyor."
+    },
+    {
+      "id": "ShaperMapUndergroundRiver",
+      "topic": "Shaper Map Underground River",
+      "en": "Life, like still water, becomes trapped. Stagnant. Foul.",
+      "tr": "Hayat, durgun su gibi hapsolur. Bayatlar. Kokar."
+    },
+    {
+      "id": "ShaperMapBazaar",
+      "topic": "Shaper Map Bazaar",
+      "en": "Greed is the only god here.",
+      "tr": "Burada tek tanrı açgözlülük."
+    },
+    {
+      "id": "ShaperMapChateau",
+      "topic": "Shaper Map Chateau",
+      "en": "Beauty and brutality in such close proximity.",
+      "tr": "Güzellik ve vahşet bu kadar yakın."
+    },
+    {
+      "id": "ShaperMapExcavation",
+      "topic": "Shaper Map Excavation",
+      "en": "Two unexplored frontiers remain: The skies and the soil.",
+      "tr": "İki keşfedilmemiş sınır kaldı: Gökler ve toprak."
+    },
+    {
+      "id": "ShaperMapPrecinct",
+      "topic": "Shaper Map Precinct",
+      "en": "Crushed together and fenced in, to live out their lives like cattle.",
+      "tr": "Birbirine ezilmiş ve çitlenmiş, hayatlarını sığır gibi yaşıyorlar."
+    },
+    {
+      "id": "ShaperMapTortureChamber",
+      "topic": "Shaper Map Torture Chamber",
+      "en": "Who is the true criminal, the one behind bars, or the one who tortures him?",
+      "tr": "Asıl suçlu kim, parmaklıkların ardındaki mi, ona işkence eden mi?"
+    },
+    {
+      "id": "ShaperMapUndergroundSea",
+      "topic": "Shaper Map Underground Sea",
+      "en": "Silent stillness. The waters are as cold as they are black.",
+      "tr": "Sessiz bir durgunluk. Sular siyah olduğu kadar soğuk."
+    },
+    {
+      "id": "ShaperMapWasteland",
+      "topic": "Shaper Map Wasteland",
+      "en": "A white bone stripped of its fertile flesh. Life spirals towards its end.",
+      "tr": "Verimli etinden sıyrılmış beyaz bir kemik. Hayat sonuna doğru sarmal çiziyor."
+    },
+    {
+      "id": "ShaperMapLavaChamber",
+      "topic": "Shaper Map Lava Chamber",
+      "en": "Fiend and fortune-hunter alike turned to ash. A sorry alliance of unending agony.",
+      "tr": "Canavar da servet avcısı da küle döndü. Sonsuz acının acınası bir ittifakı."
+    },
+    {
+      "id": "ShaperMapEstuary",
+      "topic": "Shaper Map Estuary",
+      "en": "Where land springs from water, life will shortly follow.",
+      "tr": "Karanın sudan fışkırdığı yerde yaşam da çok geçmeden gelir."
+    },
+    {
+      "id": "ShaperMapNecropolis",
+      "topic": "Shaper Map Necropolis",
+      "en": "Even in death, we long to be close to one another.",
+      "tr": "Ölümde bile birbirimize yakın olmayı özleriz."
+    },
+    {
+      "id": "ShaperMapPlateau",
+      "topic": "Shaper Map Plateau",
+      "en": "Steep cliffs divide where the trees may grow, and where they may not.",
+      "tr": "Dik kayalıklar ağaçların nerede büyüyebileceğini, nerede büyüyemeyeceğini ayırır."
+    },
+    {
+      "id": "ShaperMapIvoryTemple",
+      "topic": "Shaper Map Ivory Temple",
+      "en": "Man and nature intertwined, but only for the chosen few.",
+      "tr": "İnsan ve doğa iç içe, ama yalnızca seçilmiş birkaçı için."
+    },
+    {
+      "id": "ShaperMapResidence",
+      "topic": "Shaper Map Residence",
+      "en": "Home only to misery now.",
+      "tr": "Şimdi yalnızca sefalete yuva."
+    },
+    {
+      "id": "ShaperMapShipyard",
+      "topic": "Shaper Map Shipyard",
+      "en": "The stone and lumber sleeps. The captains are long dead. Only the sea knows their end.",
+      "tr": "Taş ve kereste uyuyor. Kaptanlar çoktan öldü. Sonlarını yalnızca deniz bilir."
+    },
+    {
+      "id": "ShaperMapVault",
+      "topic": "Shaper Map Vault",
+      "en": "Wealth beyond imagining, locked beyond reach.",
+      "tr": "Hayal edilemez servet, ulaşılmaz biçimde kilitli."
+    },
+    {
+      "id": "ShaperMapLair",
+      "topic": "Shaper Map Lair",
+      "en": "In darkness, the alpha rises. The companionship of beasts is fragile indeed.",
+      "tr": "Karanlıkta alfa yükselir. Hayvanların yoldaşlığı gerçekten kırılgandır."
+    },
+    {
+      "id": "ShaperMapLighthouse",
+      "topic": "Shaper Map Lighthouse",
+      "en": "Fire ignites the sky. A signal to keep away. An invitation to invade.",
+      "tr": "Ateş göğü tutuşturur. Uzak durma işareti. İstila daveti."
+    },
+    {
+      "id": "ShaperMapGorge",
+      "topic": "Shaper Map Gorge",
+      "en": "So much power in the hands of so few.",
+      "tr": "Çok az kişinin elinde bu kadar çok güç."
+    },
+    {
+      "id": "ShaperMapTerrace",
+      "topic": "Shaper Map Terrace",
+      "en": "A garden on a stone pedestal. An incredible, and foolish, feat.",
+      "tr": "Taş bir kaidenin üzerinde bir bahçe. Muazzam ve akılsızca bir başarı."
+    },
+    {
+      "id": "ShaperMapPlaza",
+      "topic": "Shaper Map Plaza",
+      "en": "Drought took the plants, famine took the people.",
+      "tr": "Kuraklık bitkileri aldı, kıtlık insanları."
+    },
+    {
+      "id": "ShaperMapScriptorium",
+      "topic": "Shaper Map Scriptorium",
+      "en": "Knowledge balanced atop a vast pit. Hold on, or perish in the darkness of ignorance.",
+      "tr": "Devasa bir çukurun üstünde dengede duran bilgi. Tutun ya da cehaletin karanlığında yok olun."
+    },
+    {
+      "id": "ShaperMapLeyline",
+      "topic": "Shaper Map Leyline",
+      "en": "Amidst the barren wastes, a slender strand of life blooms.",
+      "tr": "Çorak ıssızlığın ortasında ince bir hayat teli çiçek açar."
+    },
+    {
+      "id": "ShaperMapWaterways",
+      "topic": "Shaper Map Waterways",
+      "en": "A river in the sky, far from that which so desperately needs it.",
+      "tr": "Gökte bir nehir, ona çaresizce ihtiyacı olan şeyden çok uzakta."
+    },
+    {
+      "id": "ShaperMapMaze",
+      "topic": "Shaper Map Maze",
+      "en": "They live trapped forever in darkness and confusion. We are no different.",
+      "tr": "Sonsuza dek karanlıkta ve kafa karışıklığında hapsolmuş yaşıyorlar. Biz de farklı değiliz."
+    },
+    {
+      "id": "ShaperMapMineralPools",
+      "topic": "Shaper Map Mineral Pools",
+      "en": "God's jar of raw materials. Life lying dormant, waiting to sprout.",
+      "tr": "Tanrı'nın hammadde kavanozu. Uyuyan, filizlenmeyi bekleyen hayat."
+    },
+    {
+      "id": "ShaperMapPalace",
+      "topic": "Shaper Map Palace",
+      "en": "Death forces even the most determined of despots to pass the crown.",
+      "tr": "Ölüm en kararlı despotları bile tacı devretmeye zorlar."
+    },
+    {
+      "id": "ShaperMapShrine",
+      "topic": "Shaper Map Shrine",
+      "en": "Black tiles don't stain so easily.",
+      "tr": "Siyah karolar kolay lekelenmez."
+    },
+    {
+      "id": "ShaperMapSprings",
+      "topic": "Shaper Map Springs",
+      "en": "The water brings life, the poison takes it away.",
+      "tr": "Su hayat getirir, zehir alır götürür."
+    },
+    {
+      "id": "ShaperMapVolcano",
+      "topic": "Shaper Map Volcano",
+      "en": "Tremble in the might of the flames.",
+      "tr": "Alevlerin gücü karşısında titre."
+    },
+    {
+      "id": "ShaperMapCaldera",
+      "topic": "Shaper Map Caldera",
+      "en": "From the heart of fire, rivers of burning rage billow forth.",
+      "tr": "Ateşin kalbinden yanan öfke nehirleri taşıyor."
+    },
+    {
+      "id": "ShaperMapColosseum",
+      "topic": "Shaper Map Colosseum",
+      "en": "Life means as little as a passing moment of entertainment. Let them rot.",
+      "tr": "Hayat geçen bir eğlence anı kadar değersiz. Çürüsünler."
+    },
+    {
+      "id": "ShaperMapCore",
+      "topic": "Shaper Map Core",
+      "en": "Black monstrous bridges cross oily rivers, leading nowhere. Nothing as it should be.",
+      "tr": "Yağlı nehirleri geçen kara, canavar köprüler hiçbir yere gitmez. Hiçbir şey olması gerektiği gibi değil."
+    },
+    {
+      "id": "ShaperMapDarkForest",
+      "topic": "Shaper Map Dark Forest",
+      "en": "The trees grow twisted and gnarled, without a hint of light. A curse lingers here.",
+      "tr": "Ağaçlar ışıktan yoksun, çarpık ve budaklı büyüyor. Burada bir lanet asılı."
+    },
+    {
+      "id": "ShaperMapOvergrownRuin",
+      "topic": "Shaper Map Overgrown Ruin",
+      "en": "Only fear remains unforgotten, where once magnificent rites drew important crowds.",
+      "tr": "Bir zamanlar muhteşem ayinlerin önemli kalabalıkları çektiği yerde yalnızca korku unutulmadan kalmış."
+    },
+    {
+      "id": "ShaperMapChimera",
+      "topic": "Shaper Map Chimera",
+      "en": "One of my captors hid a beast within his heart. Now his true self can be seen by all.",
+      "tr": "Esirlerimden biri yüreğinde bir canavar saklıyordu. Şimdi gerçek benliğini herkes görebiliyor."
+    },
+    {
+      "id": "ShaperMapHydra",
+      "topic": "Shaper Map Hydra",
+      "en": "One of my captors wore many faces, yet kept her true face hidden. Now she cannot escape her true face.",
+      "tr": "Esirlerimden biri birçok yüz taşıyordu ama gerçek yüzünü saklı tutuyordu. Şimdi gerçek yüzünden kaçamıyor."
+    },
+    {
+      "id": "ShaperMapMinotaur",
+      "topic": "Shaper Map Minotaur",
+      "en": "One of my captors felt no emotion. He did not hesitate to inflict pain. Now all he feels is intense, unstoppable agony.",
+      "tr": "Esirlerimden biri hiçbir duygu hissetmiyordu. Acı vermekte tereddüt etmezdi. Şimdi tek hissettiği yoğun, dinmez bir ıstırap."
+    },
+    {
+      "id": "ShaperMapPhoenix",
+      "topic": "Shaper Map Phoenix",
+      "en": "One of my captors refused redemption. He did not see value in a new life. Now new life surrounds him.",
+      "tr": "Esirlerimden biri kurtuluşu reddetti. Yeni bir hayatta değer görmedi. Şimdi etrafı yeni hayatla sarılı."
+    },
+    {
+      "id": "ShaperMapShapersRealm",
+      "topic": "Shaper Map Shapers Realm",
+      "en": "I see you, little mouse... you don't belong here. Run along!",
+      "tr": "Seni görüyorum, küçük fare... Burası sana göre değil. Hadi git!"
+    },
+    {
+      "id": "ShaperMapVaalTemple",
+      "topic": "Shaper Map Vaal Temple",
+      "en": "Voices. Visions. Violence. They will haunt these grounds for all of eternity.",
+      "tr": "Sesler. Görüntüler. Şiddet. Bu toprakları sonsuza dek rahatsız edecekler."
+    },
+    {
+      "id": "ShaperMapAlleyways",
+      "topic": "Shaper Map Alleyways",
+      "en": "An unwashed gutter, where wretches cut purses and throats alike.",
+      "tr": "Yıkanmamış bir lağım, sefillerin hem kese hem boğaz kestiği yer."
+    },
+    {
+      "id": "ShaperMapLookout",
+      "topic": "Shaper Map Lookout",
+      "en": "A glorious vista once exclusive to emperors. Not anymore.",
+      "tr": "Bir zamanlar yalnızca imparatorlara ait olan görkemli manzara. Artık değil."
+    },
+    {
+      "id": "ShaperMapPen",
+      "topic": "Shaper Map Pen",
+      "en": "Slaves held like cattle. A blood-soaked revolution, just waiting to happen.",
+      "tr": "Sığır gibi tutulan köleler. Gerçekleşmeyi bekleyen kana bulanmış bir devrim."
+    },
+    {
+      "id": "ShaperMapIceberg",
+      "topic": "Shaper Map Iceberg",
+      "en": "Icy fangs seek tender hulls to sink themselves into.",
+      "tr": "Buzlu dişler batacak hassas gövdeler arıyor."
+    },
+    {
+      "id": "ShaperMapCage",
+      "topic": "Shaper Map Cage",
+      "en": "Treat a man like a wild animal, and he will soon learn to bite.",
+      "tr": "Bir insana vahşi hayvan gibi davran, çok geçmeden ısırmayı öğrenir."
+    },
+    {
+      "id": "ShaperMapCitySquare",
+      "topic": "Shaper Map City Square",
+      "en": "Countless generations have walked these time-worn stones.",
+      "tr": "Sayısız nesil bu zamanın yıprattığı taşlarda yürüdü."
+    },
+    {
+      "id": "ShaperMapRelicChambers",
+      "topic": "Shaper Map Relic Chambers",
+      "en": "Relics of a forbidden past. Hidden away. Forgotten.",
+      "tr": "Yasak bir geçmişin kalıntıları. Saklanmış. Unutulmuş."
+    },
+    {
+      "id": "ShaperMapCourthouse",
+      "topic": "Shaper Map Courthouse",
+      "en": "Justice born of love is a surrender. Justice born of law is a punishment.",
+      "tr": "Sevgiden doğan adalet bir teslimiyettir. Yasadan doğan adalet bir cezadır."
+    },
+    {
+      "id": "ShaperMapConservatory",
+      "topic": "Shaper Map Conservatory",
+      "en": "Ornate, elaborate, ostentatious... and dripping with death.",
+      "tr": "Süslü, ayrıntılı, gösterişli... ve ölümden damlıyor."
+    },
+    {
+      "id": "ShaperMapSulphurVents",
+      "topic": "Shaper Map Sulphur Vents",
+      "en": "The creatures that prowl the wildest extremes, nature anoints with cruel efficacy to defend her.",
+      "tr": "En vahşi uçlarda dolaşan yaratıkları doğa, onu savunmaları için acımasız bir verimlilikle seçer."
+    },
+    {
+      "id": "ShaperMapHauntedMansion",
+      "topic": "Shaper Map Haunted Mansion",
+      "en": "Forlorn and sorrowful, this once opulent ruin conceals the sins of a fallen line.",
+      "tr": "Kimsesiz ve kederli, bir zamanlar debdebeli bu harabe, çökmüş bir soyun günahlarını saklıyor."
+    },
+    {
+      "id": "ShaperMapMausoleum",
+      "topic": "Shaper Map Mausoleum",
+      "en": "A vault for the dead, as if they were valuable. Pathetic.",
+      "tr": "Ölüler için bir kasa, sanki değerliymişler gibi. Acınası."
+    },
+    {
+      "id": "ShaperMapFields",
+      "topic": "Shaper Map Fields",
+      "en": "They pleaded for the gods to bless their land. Now they lie under the soil.",
+      "tr": "Tanrılardan topraklarını kutsamalarını dilediler. Şimdi toprağın altında yatıyorlar."
+    },
+    {
+      "id": "ShaperMapTribunal",
+      "topic": "Shaper Map Tribunal",
+      "en": "We must all walk the narrow, winding path. The end is always the same.",
+      "tr": "Hepimiz dar, dolambaçlı yolda yürümek zorundayız. Son hep aynı."
+    },
+    {
+      "id": "ShaperMapCoralRuins",
+      "topic": "Shaper Map Coral Ruins",
+      "en": "Thrust above the waves, still teeming with horrors from the depths.",
+      "tr": "Dalgaların üstüne fırlatılmış, hâlâ derinlerden gelen dehşetlerle dolu."
+    },
+    {
+      "id": "ShaperMapLaboratory",
+      "topic": "Shaper Map Laboratory",
+      "en": "My last waking moments looked very much like this place... I miss it. I miss her.",
+      "tr": "Son uyanık anlarım bu yere çok benziyordu... Özlüyorum. Onu özlüyorum."
+    },
+    {
+      "id": "ShaperMapInfestedValley",
+      "topic": "Shaper Map Infested Valley",
+      "en": "Should we feel disgusted at how the weak predate the strong, or should we feel... admiration?",
+      "tr": "Zayıfın güçlüyü avlamasından iğrenmeli miyiz, yoksa... hayranlık mı duymalıyız?"
+    },
+    {
+      "id": "ShaperMapMoonTemple",
+      "topic": "Shaper Map Moon Temple",
+      "en": "Night's promises are dark, for even the stars must be harvested.",
+      "tr": "Gecenin vaatleri karanlıktır, çünkü yıldızlar bile hasat edilmeli."
+    },
+    {
+      "id": "ShaperMapSepulchre",
+      "topic": "Shaper Map Sepulchre",
+      "en": "Lives come and go. Only bones and dust remain.",
+      "tr": "Hayatlar gelir geçer. Yalnızca kemik ve toz kalır."
+    },
+    {
+      "id": "ShaperMapSiege",
+      "topic": "Shaper Map Siege",
+      "en": "No rest, no peace, no negotiation. Only War.",
+      "tr": "Dinlenme yok, huzur yok, pazarlık yok. Yalnızca Savaş."
+    },
+    {
+      "id": "ShaperMapBelfry",
+      "topic": "Shaper Map Belfry",
+      "en": "Bells are rung in celebration, and in sorrow. And, finally, in despair.",
+      "tr": "Çanlar kutlamada, yasta çalar. Ve sonunda umutsuzlukta."
+    },
+    {
+      "id": "ShaperMapDefiledCathedral",
+      "topic": "Shaper Map Defiled Cathedral",
+      "en": "Crafted with reverence. Defiled with ease.",
+      "tr": "Saygıyla yaratıldı. Kolayca kirletildi."
+    },
+    {
+      "id": "ShaperMapSummit",
+      "topic": "Shaper Map Summit",
+      "en": "We are swept ever upwards by our ambition, with no thought of what awaits us at the peak.",
+      "tr": "Hırsımızla sürekli yukarı sürükleniyoruz, zirvede bizi neyin beklediğini düşünmeden."
+    },
+    {
+      "id": "ShaperMapPark",
+      "topic": "Shaper Map Park",
+      "en": "A brief respite in a sea of obligation and uncertainty.",
+      "tr": "Yükümlülük ve belirsizlik denizinde kısa bir mola."
+    },
+    {
+      "id": "ShaperMapCrimsonTemple",
+      "topic": "Shaper Map Crimson Temple",
+      "en": "A sanguine supplication to death and depravity.",
+      "tr": "Ölüme ve sefahate kanlı bir yakarış."
+    },
+    {
+      "id": "ShaperMapDig",
+      "topic": "Shaper Map Dig",
+      "en": "A hollow echo of bygone times in a land where none lived long.",
+      "tr": "Kimsenin uzun yaşamadığı bir diyarda geçmiş zamanların içi boş yankısı."
+    },
+    {
+      "id": "ShaperMapLavaLake",
+      "topic": "Shaper Map Lava Lake",
+      "en": "At the heart of a peaceful, secluded valley, an island of burning, consuming fury.",
+      "tr": "Huzurlu, ıssız bir vadinin kalbinde, yanan, yutan öfkeden bir ada."
+    },
+    {
+      "id": "ShaperMapBasilica",
+      "topic": "Shaper Map Basilica",
+      "en": "Built so the prayers would echo. A resonance no god could hear.",
+      "tr": "Dualar yankılansın diye inşa edildi. Hiçbir tanrının duyamadığı bir rezonans."
+    },
+    {
+      "id": "ShaperMapSunkenCity",
+      "topic": "Shaper Map Sunken City",
+      "en": "From the walls, water, and ferns... Death comes crawling on ancient steps.",
+      "tr": "Duvarlardan, sudan, eğrelti otlarından... Ölüm kadim basamaklarda sürünerek geliyor."
+    },
+    {
+      "id": "ShaperMapCarcass",
+      "topic": "Shaper Map Carcass",
+      "en": "Life's wet, reproductive stink abates, relenting to death's chaste ritual of decay.",
+      "tr": "Hayatın ıslak, üretken kokusu yatışıyor, ölümün saf çürüme ayinine boyun eğiyor."
+    },
+    {
+      "id": "ShaperMapDrySea",
+      "topic": "Shaper Map Dry Sea",
+      "en": "Heat. Dust. Wind. These are what forge strong minds and bodies.",
+      "tr": "Sıcak. Toz. Rüzgâr. Güçlü zihinleri ve bedenleri dövenler bunlar."
+    },
+    {
+      "id": "ShaperMapStagnation",
+      "topic": "Shaper Map Stagnation",
+      "en": "The trees grow twisted and gnarled, without a hint of light. A curse lingers here.",
+      "tr": "Ağaçlar ışıktan yoksun, çarpık ve budaklı büyüyor. Burada bir lanet asılı."
+    },
+    {
+      "id": "ShaperMapBrambleFall",
+      "topic": "Shaper Map Bramble Fall",
+      "en": "The trees grow twisted and gnarled, without a hint of light. A curse lingers here.",
+      "tr": "Ağaçlar ışıktan yoksun, çarpık ve budaklı büyüyor. Burada bir lanet asılı."
+    },
+    {
+      "id": "ShaperMapFrozenCabins",
+      "topic": "Shaper Map Frozen Cabins",
+      "en": "Icy fangs seek tender hulls to sink themselves into.",
+      "tr": "Buzlu dişler batacak hassas gövdeler arıyor."
+    },
+    {
+      "id": "ShaperMapBurn",
+      "topic": "Shaper Map Burn",
+      "en": "A stone forest of forgotten names.",
+      "tr": "Unutulmuş adlardan bir taş orman."
+    },
+    {
+      "id": "ShaperMapCrimsonTownship",
+      "topic": "Shaper Map Crimson Township",
+      "en": "Crafted with reverence. Defiled with ease.",
+      "tr": "Saygıyla yaratıldı. Kolayca kirletildi."
+    },
+    {
+      "id": "ShaperMapForkingRiver",
+      "topic": "Shaper Map Forking River",
+      "en": "Embraced by mud. Grasped by roots. The careless are silently swallowed.",
+      "tr": "Çamurla sarılı. Köklerle kavranmış. Dikkatsizler sessizce yutulur."
+    },
+    {
+      "id": "ShaperMapThaumaturgy",
+      "topic": "Shaper Map Thaumaturgy",
+      "en": "Repetition. Convention. Duplication. Creation distilled to perfection.",
+      "tr": "Tekrar. Gelenek. Çoğaltma. Mükemmelliğe damıtılmış yaratım."
+    },
+    {
+      "id": "ShaperMapIceRiver",
+      "topic": "Shaper Map Ice River",
+      "en": "Night's promises are dark, for even the stars must be harvested.",
+      "tr": "Gecenin vaatleri karanlıktır, çünkü yıldızlar bile hasat edilmeli."
+    },
+    {
+      "id": "ShaperMapForbiddenWoods",
+      "topic": "Shaper Map Forbidden Woods",
+      "en": "Little light enters. No life escapes.",
+      "tr": "Az ışık girer. Hiçbir can çıkmaz."
+    },
+    {
+      "id": "ShaperMapSilo",
+      "topic": "Shaper Map Silo",
+      "en": "Fiend and fortune-hunter alike turned to ash. A sorry alliance of unending agony.",
+      "tr": "Canavar da servet avcısı da küle döndü. Sonsuz acının acınası bir ittifakı."
+    },
+    {
+      "id": "ShaperIntro",
+      "topic": "Shaper Intro",
+      "en": "You force my hand again, little mouse... So be it. You've chosen to side with Chaos. This is my world, and you shall obey my Order!",
+      "tr": "Yine elimi zorluyorsun, küçük fare... Öyle olsun. Chaos'un yanında yer almışsın. Burası benim dünyam ve sen benim Order'ıma uyacaksın!"
+    },
+    {
+      "id": "ShaperHalfHealthA",
+      "topic": "Shaper Half Health A",
+      "en": "Behold the face of your unmaking!",
+      "tr": "Yok oluşunun yüzüne bak!"
+    },
+    {
+      "id": "ShaperHalfHealthB",
+      "topic": "Shaper Half Health B",
+      "en": "The horror must be stopped, obstacles destroyed!",
+      "tr": "Dehşet durdurulmalı, engeller yok edilmeli!"
+    },
+    {
+      "id": "ShaperQuarterHealthA",
+      "topic": "Shaper Quarter Health A",
+      "en": "These memories are mine! I cannot lose them!",
+      "tr": "Bu anılar benim! Onları kaybedemem!"
+    },
+    {
+      "id": "ShaperQuarterHealthB",
+      "topic": "Shaper Quarter Health B",
+      "en": "To save the future, the past must be sacrificed!",
+      "tr": "Geleceği kurtarmak için geçmiş kurban edilmeli!"
+    },
+    {
+      "id": "ShaperQuest1a",
+      "topic": "Shaper Quest 1a",
+      "en": "What's this? A little mouse, running in my maze... I hope you've said your prayers... and lost your faith. The gods do not answer us here.",
+      "tr": "Bu da ne? Labirentimde koşan küçük bir fare... Umarım dualarını ettin... ve imanını yitirdin. Tanrılar burada bize cevap vermez."
+    },
+    {
+      "id": "ShaperQuest1b",
+      "topic": "Shaper Quest 1b",
+      "en": "Well done, little mouse. But there are far worse things lurking in these realms...",
+      "tr": "Aferin, küçük fare. Ama bu diyarlarda çok daha kötü şeyler pusuda..."
+    },
+    {
+      "id": "ShaperQuest2a",
+      "topic": "Shaper Quest 2a",
+      "en": "The void nourishes, elevates, perfects. Break yourself upon my creation!",
+      "tr": "Boşluk besler, yükseltir, kusursuzlaştırır. Yaratılışımın üzerinde parçalan!"
+    },
+    {
+      "id": "ShaperQuest2b",
+      "topic": "Shaper Quest 2b",
+      "en": "Another lost... no matter. The void will provide. Insignificant.",
+      "tr": "Bir tane daha kayıp... önemli değil. Boşluk sağlar. Önemsiz."
+    },
+    {
+      "id": "ShaperQuest3a",
+      "topic": "Shaper Quest 3a",
+      "en": "You tread on the foundations of a new empire, behold!",
+      "tr": "Yeni bir imparatorluğun temellerine basıyorsun, bak!"
+    },
+    {
+      "id": "ShaperQuest3b",
+      "topic": "Shaper Quest 3b",
+      "en": "The strong feed upon the weak. It's only a matter of time.",
+      "tr": "Güçlüler zayıflarla beslenir. Sadece zaman meselesi."
+    },
+    {
+      "id": "ShaperQuest4a",
+      "topic": "Shaper Quest 4a",
+      "en": "What drives you to such violence, little mouse? We shall see...",
+      "tr": "Seni bu şiddete iten ne, küçük fare? Göreceğiz..."
+    },
+    {
+      "id": "ShaperQuest4b",
+      "topic": "Shaper Quest 4b",
+      "en": "Your actions betray your true nature.",
+      "tr": "Eylemlerin gerçek doğanı ele veriyor."
+    },
+    {
+      "id": "ShaperQuest5",
+      "topic": "Shaper Quest 5",
+      "en": "You shall trespass no further. It is time to end this... Argh!",
+      "tr": "Daha fazla ileri gitmeyeceksin. Bunu bitirme zamanı... Argh!"
+    },
+    {
+      "id": "ShaperTrueDefeat1_ExtraAudio",
+      "topic": "Shaper True Defeat 1_Extra Audio",
+      "en": "Oh... Where am I...? Zana? My little girl? You're all grown up...",
+      "tr": "Oh... Neredeyim...? Zana? Küçük kızım? Büyümüşsün..."
+    },
+    {
+      "id": "ShaperOutroGenericRandom",
+      "topic": "Shaper Outro Generic Random",
+      "en": "Cast once more into the infinite void. Inconsequential...",
+      "tr": "Bir kez daha sonsuz boşluğa atıldı. Önemsiz..."
+    },
+    {
+      "id": "ShaperOutroGeneric2",
+      "topic": "Shaper Outro Generic 2",
+      "en": "Death comes for us all, eventually. Even you...",
+      "tr": "Ölüm eninde sonunda hepimize gelir. Sana bile..."
+    },
+    {
+      "id": "ShaperOutroGeneric3",
+      "topic": "Shaper Outro Generic 3",
+      "en": "You should pray that it does not reach you first...",
+      "tr": "Önce sana gelmemesi için dua etsen iyi edersin..."
+    },
+    {
+      "id": "ShaperOutroGeneric4",
+      "topic": "Shaper Outro Generic 4",
+      "en": "Savour this moment of victory. There will not be another.",
+      "tr": "Zaferin bu anının tadını çıkar. Bir tane daha olmayacak."
+    },
+    {
+      "id": "ShaperOutroGeneric5",
+      "topic": "Shaper Outro Generic 5",
+      "en": "Your vile acts ripple outwards... can't you feel it...?",
+      "tr": "Alçak işlerin dışa doğru dalgalanıyor... hissetmiyor musun...?"
+    },
+    {
+      "id": "ShaperIntroGenericRandom",
+      "topic": "Shaper Intro Generic Random",
+      "en": "Tread no further, villain.",
+      "tr": "Daha fazla ilerleme, alçak."
+    },
+    {
+      "id": "ShaperIntroGeneric2",
+      "topic": "Shaper Intro Generic 2",
+      "en": "These worlds are not yours.",
+      "tr": "Bu dünyalar senin değil."
+    },
+    {
+      "id": "ShaperIntroGeneric3",
+      "topic": "Shaper Intro Generic 3",
+      "en": "You reek of imperfection.",
+      "tr": "Kusur kokuyorsun."
+    },
+    {
+      "id": "ShaperIntroGeneric4",
+      "topic": "Shaper Intro Generic 4",
+      "en": "Cast yourself into oblivion.",
+      "tr": "Kendini yok oluşa at."
+    },
+    {
+      "id": "ShaperIntroGeneric5",
+      "topic": "Shaper Intro Generic 5",
+      "en": "Prepare to face your unmaking.",
+      "tr": "Yok oluşunla yüzleşmeye hazırlan."
+    },
+    {
+      "id": "ShaperIntroGeneric6",
+      "topic": "Shaper Intro Generic 6",
+      "en": "You do not belong here.",
+      "tr": "Burası sana göre değil."
+    },
+    {
+      "id": "ShaperBanishRandom",
+      "topic": "Shaper Banish Random",
+      "en": "Imperfect!",
+      "tr": "Kusurlu!"
+    },
+    {
+      "id": "ShaperBanish2",
+      "topic": "Shaper Banish 2",
+      "en": "Imperfect!",
+      "tr": "Kusurlu!"
+    },
+    {
+      "id": "ShaperBanish3",
+      "topic": "Shaper Banish 3",
+      "en": "Irrelevant!",
+      "tr": "Alakasız!"
+    },
+    {
+      "id": "ShaperBanish4",
+      "topic": "Shaper Banish 4",
+      "en": "Insubstantial!",
+      "tr": "Cılız!"
+    },
+    {
+      "id": "ShaperBanish5",
+      "topic": "Shaper Banish 5",
+      "en": "Insignificant!",
+      "tr": "Önemsiz!"
+    },
+    {
+      "id": "ShaperBanish6",
+      "topic": "Shaper Banish 6",
+      "en": "Inconsequential!",
+      "tr": "Sonuçsuz!"
+    },
+    {
+      "id": "ShaperIntro_MoraEmpowerment",
+      "topic": "Shaper Intro_Mora Empowerment",
+      "en": "You force my hand again, little mouse... So be it. You've chosen to side with Chaos. This is my world, and you shall obey my Order!",
+      "tr": "Yine elimi zorluyorsun, küçük fare... Öyle olsun. Chaos'un yanında yer almışsın. Burası benim dünyam ve sen benim Order'ıma uyacaksın!"
+    },
+    {
+      "id": "ShaperHalfHealthA_MoraEmpowerment",
+      "topic": "Shaper Half Health A_Mora Empowerment",
+      "en": "Behold the face of your unmaking!",
+      "tr": "Yok oluşunun yüzüne bak!"
+    }
+  ]
+}

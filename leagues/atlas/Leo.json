@@ -1,0 +1,348 @@
+{
+  "npc": "Leo",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "LeoMeeting1",
+      "topic": "Leo Meeting 1",
+      "en": "Good to see a man cut from the same cloth as myself. Leo Redmane's the name, though no doubt the Grand Arena still remembers me.",
+      "tr": "Benimle aynı hamurdan bir adam görmek ne güzel. Adım Leo Redmane, gerçi Grand Arena hâlâ hatırlıyordur beni."
+    },
+    {
+      "id": "LeoMeeting2",
+      "topic": "Leo Meeting 2",
+      "en": "A fine day to you. Leo Redmane's the name, though no doubt the streets of Theopolis still remember me.\r\n\r\nSo welcome to the ruckus, Shadow. They would never have let you anywhere near an arena in Oriath, snooty bastards. But don't worry, no one's looking for a fair fight here.",
+      "tr": "İyi günler dilerim. Adım Leo Redmane, gerçi Theopolis sokakları hâlâ hatırlıyordur beni.\r\n\r\nHoş geldin kıyamete, Shadow. Oriath'ta seni arenanın yanına bile yaklaştırmazlardı, o burnu havada ayaklar. Ama merak etme, burada kimse adil dövüş peşinde değil."
+    },
+    {
+      "id": "LeoMeeting3",
+      "topic": "Leo Meeting 3",
+      "en": "Your brothers and sisters tend to get a raw deal in the arenas of Oriath. Drugged-up fodder for the bloodthirsty masses. Nothing like that going on with Leo Redmane's events, I promise you.\r\n\r\nSo welcome to the ruckus, Marauder. Red's the only colour that matters to me.",
+      "tr": "Oriath arenalarında kardeşlerine pek haksızlık edilir. Kana susamış kalabalıklar için uyuşturulmuş yem. Leo Redmane'in etkinliklerinde böyle bir şey yok, söz veriyorum.\r\n\r\nHoş geldin kıyamete, Marauder. Benim için önemli tek renk kırmızıdır."
+    },
+    {
+      "id": "LeoMeeting4",
+      "topic": "Leo Meeting 4",
+      "en": "I know your type aren't big on rules and regulations, Ranger. The wild doesn't have much use for them. I can respect that.\r\n\r\nSo don't worry your pretty, little head about it. I, Leo Redmane, have only one rule in my events: Give it everything you've got. The audience loves a tryer.",
+      "tr": "Senin gibilerin kural ve yönetmeliklerden pek hoşlanmadığını biliyorum, Ranger. Vahşi doğanın bunlara pek ihtiyacı yok. Buna saygı duyarım.\r\n\r\nYani o güzel kafanı yorma. Ben, Leo Redmane, etkinliklerimde tek bir kural koyarım: Elinden geleni ver. Seyirci gayret edeni sever."
+    },
+    {
+      "id": "LeoMeeting5",
+      "topic": "Leo Meeting 5",
+      "en": "Giving up your box seat for a place on the stage are we, your lordship? A bloody fine thing by Leo Redmane.\r\n\r\nThe title isn't the man, if you know what I'm saying. And to be honest, 'winner' is the only title I've ever been interested in.",
+      "tr": "Loca koltuğunu sahnedeki yerle takas mı ediyorsun, lordum? Leo Redmane için hayra alamet.\r\n\r\nUnvan adamı yapmaz, ne demek istediğimi anlıyorsan. Doğrusu benim ilgilendiğim tek unvan \"kazanan\"."
+    },
+    {
+      "id": "LeoMeeting6",
+      "topic": "Leo Meeting 6",
+      "en": "Leo Redmane's the name, m'lady, and it would be an honour to have one of such beauty and prowess grace my humble affrays.\r\n\r\nWelcome to the ruckus, darling. I am so looking forward to seeing you in action.",
+      "tr": "Adım Leo Redmane, hanımefendi, sizin gibi güzel ve yetenekli birinin mütevazı kavgalarıma şeref vermesi benim için onur olur.\r\n\r\nKıyamete hoş geldin, tatlım. Seni sahnede görmeyi iple çekiyorum."
+    },
+    {
+      "id": "LeoMeeting7",
+      "topic": "Leo Meeting 7",
+      "en": "Got myself banished from Theopolis Arena for dealing with your kind, Witch. But this isn't Theopolis, and Leo Redmane's arena welcomes anyone who can put up a good fight... or a bad one.\r\n\r\nIt's not the methods, but the ruckus that matters to me.",
+      "tr": "Theopolis Arena'dan seninkilerle iş yaptığım için kovuldum, Witch. Ama burası Theopolis değil, Leo Redmane'in arenası iyi dövüşebilen, hatta kötü dövüşebilen herkesi karşılar.\r\n\r\nBenim için önemli olan yöntem değil, kıyamet."
+    },
+    {
+      "id": "MissionPvPDuelFirst",
+      "topic": "Mission Pv PDuel First",
+      "en": "Get out there and shoulder-tap someone for a bit of casual biffo. \r\n\r\nWhy are you looking at me like that? This isn't Theopolis. There are no marketeer fixers hustling to match-make you a duel. In Sarn, we pick our own fights. \r\n\r\nSo go on, slap someone in the face with a gauntlet. Then come and see me when you've done fighting.",
+      "tr": "Dışarı çık, birinin omzuna dokunup küçük bir sokak dayağı iste.\r\n\r\nBana neden öyle bakıyorsun? Burası Theopolis değil. Seni düelloya yazdıran pazarlamacı aracılar yok. Sarn'da dövüşümüzü kendimiz seçeriz.\r\n\r\nHadi, birinin suratına eldiven çarp. Dövüşmeyi bitirince gel beni gör."
+    },
+    {
+      "id": "MissionPvPDuel",
+      "topic": "Mission Pv PDuel",
+      "en": "Find yourself an exile to take on and see if you can best them. We'll catch up when the ruckus is done.",
+      "tr": "Kendine karşı çıkacak bir sürgün bul, yenebilecek misin gör. Kıyamet bitince konuşuruz."
+    },
+    {
+      "id": "MissionPvPFFAFirst",
+      "topic": "Mission Pv PFFAFirst",
+      "en": "It's the arena for you! Be honoured. That's not a suggestion, by the way. Be honoured. Sarn Arena is where everything and anything can happen. \r\n\r\nI never cease to be amazed by the spectacle when you throw a mixed bag of exiles into the old 'sand bucket'. An all day breakfast of free-range ruckus on toast. \r\n\r\nSo get in there, and see how long you can take the heat. I'll be around to listen to your tales of woe when you're done.",
+      "tr": "Sana arena düştü! Şeref duy. Bu bir öneri değil, bu arada. Şeref duy. Sarn Arena'da her şey ve hiçbir şey olabilir.\r\n\r\nKarışık bir sürgün torbasını eski \"kum kovası\"na attığın zaman ortaya çıkan manzaraya hâlâ şaşarım. Tostun üstünde serbest gezen kıyamet, tam gün kahvaltısı.\r\n\r\nHadi gir içeri, ne kadar dayanacaksın bir gör. İşin bitince dert hikâyeni dinlemeye buralarda olurum."
+    },
+    {
+      "id": "MissionPvPFFA",
+      "topic": "Mission Pv PFFA",
+      "en": "Into the arena you go. Gird your loins and be ready for... well, pretty much anything! See you on the other side.",
+      "tr": "Arenaya gidiyorsun. Kuşanıp hazırlan, çünkü... şey, hemen hemen her şey olabilir! Öbür tarafta görüşürüz."
+    },
+    {
+      "id": "MissionPvPTeamFirst",
+      "topic": "Mission Pv PTeam First",
+      "en": "Let's see if you can play nicely with others.\r\n\r\nNot everyone's a lone wolf. It'd be a sad, lonely world if we were. There's many who stick with the pack, who thrive in the camaraderie of battle. \r\n\r\nGet out there, muster a pack and find yourself a battle. See if you can lead your friends to glory.\r\n\r\nWe'll speak again after.",
+      "tr": "Bakalım başkalarıyla uyumlu oynayabiliyor musun.\r\n\r\nHerkes yalnız kurt değil. Öyle olsaydı dünya kasvetli, yalnız bir yer olurdu. Sürüye bağlı kalan, savaşın yoldaşlığında gelişen çok kişi var.\r\n\r\nDışarı çık, bir sürü topla ve kendine bir savaş bul. Arkadaşlarını zafere götürebilecek misin bak.\r\n\r\nSonra yine konuşuruz."
+    },
+    {
+      "id": "MissionPvPTeam",
+      "topic": "Mission Pv PTeam",
+      "en": "Get yourself a crew and go make some trouble. I'll look forward to hearing the gory details.",
+      "tr": "Kendine bir ekip bul ve gidip biraz bela çıkar. Kanlı ayrıntıları duymayı iple çekeceğim."
+    },
+    {
+      "id": "MissionPvPCTFFirst",
+      "topic": "Mission Pv PCTFFirst",
+      "en": "What you need is a goal. Yeah, I know. I sound like a school teacher when I say that. What I mean is, get out there, get yourself a crew together, and try your hand at capturing a flag or two. \r\n\r\nExiles fighting together for something they believe in. Coveting, protecting... makes a man think there might be some hope for humanity.\r\n\r\nWhat? A man's got to care about something. We'll talk some more when the affray is done.",
+      "tr": "Sana bir hedef lazım. Evet, biliyorum. Bunu söylerken okul öğretmeni gibi konuşuyorum. Demek istediğim, dışarı çık, bir ekip topla ve bir iki bayrak ele geçirmeyi dene.\r\n\r\nİnandıkları bir şey için omuz omuza dövüşen sürgünler. Arzulamak, korumak... insana belki insanlıkta biraz umut olduğunu düşündürüyor.\r\n\r\nNe? Adam bir şeyi önemsemeli. Kavga bitince biraz daha konuşuruz."
+    },
+    {
+      "id": "MissionPvPCTF",
+      "topic": "Mission Pv PCTF",
+      "en": "There's a flag out there with your name on it. Don't keep it waiting. I'll look forward to hearing the results.",
+      "tr": "Orada üzerinde adın yazan bir bayrak var. Onu bekletme. Sonuçları duymayı iple çekeceğim."
+    },
+    {
+      "id": "MissionPvPGenericFirst",
+      "topic": "Mission Pv PGeneric First",
+      "en": "Your timing couldn't be better! I've just the ruckus for you. A fresh affray for those who hunger for glory and violence.\r\n\r\nThink I'm talking it up a bit, do you? Well, that's my job. Don't tell me how to do my job and I won't tell you how to do yours... unless you're making a mess of it. And your job is to get in there and put in some good, clean violence.\r\n\r\nWe'll talk after, if you're able.",
+      "tr": "Zamanlaman mükemmel! Tam sana göre bir kıyametim var. Zafer ve şiddete aç olanlar için taptaze bir kavga.\r\n\r\nBiraz abarttığımı mı düşünüyorsun? Eh, benim işim bu. Bana işimi nasıl yapacağımı söyleme, ben de sana senin işini söylemem... tabii ki beceremiyorsan. Senin işin de içeri girip güzel, temiz bir şiddet göstermek.\r\n\r\nSonra konuşuruz, ayakta kalabilirsen."
+    },
+    {
+      "id": "MissionPvPGeneric",
+      "topic": "Mission Pv PGeneric",
+      "en": "I've just the brutality you're looking for. No expense spared on my part. Come tell me all about it when you're done.",
+      "tr": "Tam aradığın vahşeti buldum. Benim cebimden hiçbir masraf esirgenmedi. İşin bitince gel bana her şeyi anlat."
+    },
+    {
+      "id": "MissionPvP0GiveReward",
+      "topic": "Mission Pv P0Give Reward",
+      "en": "You acquitted yourself fairly well that time. There's always room for improvement, of course.",
+      "tr": "Bu sefer kendini hayli iyi savundun. Gelişmeye açık yer her zaman var tabii."
+    },
+    {
+      "id": "MissionPvP1GiveReward1",
+      "topic": "Mission Pv P1Give Reward 1",
+      "en": "You're a keen one, aren't you? Good. Keen blades are good for killing. Keen thoughts are good for living.",
+      "tr": "Hevesli biri çıktın, değil mi? İyi. Keskin kılıç öldürmeye, keskin düşünce yaşamaya yarar."
+    },
+    {
+      "id": "MissionPvP1GiveReward2",
+      "topic": "Mission Pv P1Give Reward 2",
+      "en": "Nicely done, for an amateur. Let me know when you feel like sharpening those skills of yours a bit more.",
+      "tr": "Amatör için fena değil. Becerilerini biraz daha bilemek istediğinde haber ver."
+    },
+    {
+      "id": "MissionPvP2GiveReward",
+      "topic": "Mission Pv P2Give Reward",
+      "en": "And here I thought I might have dumped you in the deep end.",
+      "tr": "Ben de seni derin uca atmış olabilirim sanmıştım."
+    },
+    {
+      "id": "MissionPvP3GiveReward1",
+      "topic": "Mission Pv P3Give Reward 1",
+      "en": "Pretty fine work. Think you can top it next time?",
+      "tr": "Hayli güzel iş. Bir dahaki sefere üstüne çıkabilir misin?"
+    },
+    {
+      "id": "MissionPvP3GiveReward2",
+      "topic": "Mission Pv P3Give Reward 2",
+      "en": "You made a real statement, that time. I reckon we should keep you talking.",
+      "tr": "Bu sefer gerçek bir mesaj verdin. Seni konuşturmaya devam etmeliyiz sanırım."
+    },
+    {
+      "id": "MissionPvP3GiveReward3",
+      "topic": "Mission Pv P3Give Reward 3",
+      "en": "You're on a bit of a roll, here!",
+      "tr": "Bir seri yakaladın!"
+    },
+    {
+      "id": "MissionPvP3GiveReward4",
+      "topic": "Mission Pv P3Give Reward 4",
+      "en": "Violence really suits you! Brings out the red in your eyes.",
+      "tr": "Şiddet sana gerçekten yakışıyor! Gözlerindeki kırmızıyı öne çıkarıyor."
+    },
+    {
+      "id": "MissionPvP3GiveReward5",
+      "topic": "Mission Pv P3Give Reward 5",
+      "en": "You better be careful, or you're going to get a name for yourself!",
+      "tr": "Dikkatli ol, yoksa kendine bir ad yapacaksın!"
+    },
+    {
+      "id": "MissionPvP3GiveReward6",
+      "topic": "Mission Pv P3Give Reward 6",
+      "en": "You surely do put on a good show.",
+      "tr": "Gerçekten güzel gösteri yapıyorsun."
+    },
+    {
+      "id": "LeoUpTo2",
+      "topic": "Leo Up To 2",
+      "en": "At this rate, we'll make quite the decent gladiator out of you.\r\n\r\nThat said, I'm bit concerned about your gear. It's one thing to have talent, but if you don't have the right gear, you'll be a talented corpse. \r\n\r\nFlasks are a must-have, especially the ones that can wash away any ailments an enemy might curse you with. The fastest, strongest fighter can be rendered as slow and soft as a slug. Thaumaturgy's a bugger like that. Choose your flasks wisely and use them sparingly. They've got to last you the whole fight, remember. \r\n\r\nAnyway, have a look at the bits and bobs I've mustered here. Every item hand-picked to make other exile's lives miserable. See if anything takes your fancy.",
+      "tr": "Böyle giderse senden hatırı sayılır bir gladyatör çıkarırız.\r\n\r\nAma teçhizatın için biraz endişeliyim. Yeteneğin olması bir şey, ama doğru teçhizatın yoksa yetenekli bir ceset olursun.\r\n\r\nMataralar şart, özellikle düşmanın sana attığı lanetlerden kurtulmanı sağlayanlar. En hızlı, en güçlü dövüşçü bile bir sümüklüböcek kadar yavaş ve yumuşak hale getirilebilir. Thaumaturji böyle bir baş belasıdır. Mataralarını akıllıca seç ve idareli kullan. Hatırla, bütün dövüşe yetmeleri gerekir.\r\n\r\nNeyse, burada topladığım şeylere bir göz at. Her biri diğer sürgünlerin hayatını cehenneme çevirmek için elle seçildi. İlgini çeken bir şey var mı bak."
+    },
+    {
+      "id": "LeoUpTo2Hideout",
+      "topic": "Leo Up To 2Hideout",
+      "en": "Turns out you've found yourself a hideout. And as luck would have it, I find myself in need of somewhere to sleep.\r\n\r\nMaramoa's given me the boot, you see. Oh, you didn't know about us? Not surprised. Pretty tight-lipped about her private life, that girl. Wouldn't mention anything to her either, unless you're looking for a piece of axe. \r\n\r\nSo, how about it? I don't take up much space, so there'll be plenty of room for others, and I'll defend your house like its my own. What do you say?",
+      "tr": "Anlaşılan kendine bir sığınak bulmuşsun. Şans bu ya, benim de uyuyacak bir yere ihtiyacım var.\r\n\r\nBiliyorsun, Maramoa beni kapı dışarı etti. Ah, bizi bilmiyor muydun? Şaşırmadım. O kız özel hayatı konusunda pek ağzı sıkıdır. Ona da bir şey söyleme, balta yemek istemiyorsan.\r\n\r\nNe dersin? Fazla yer kaplamam, başkaları için de bolca yer kalır, evini kendi evim gibi savunurum. Ne diyorsun?"
+    },
+    {
+      "id": "LeoUpTo3",
+      "topic": "Leo Up To 3",
+      "en": "You're proving to be quite the reliable one. I like predictability in an ally, helps me sleep at night. And as luck would have it, I've just found myself a new resting spot. \r\n\r\nMaramoa's given me the boot, you see. Oh, you didn't know about us? Not surprised. Pretty tight-lipped about her private life, that girl. Wouldn't mention anything to her, either, unless you're looking for a piece of axe. \r\n\r\nSo, how about joining me, eh? I could do with the company and, as we all know, there's safety in numbers when it comes to living in Wraeclast.",
+      "tr": "Hayli güvenilir olduğunu kanıtlıyorsun. Bir müttefikte öngörülebilirliği severim, geceleri uyumama yardım eder. Şans bu ya, yeni bir dinlenme yeri buldum.\r\n\r\nBiliyorsun, Maramoa beni kapı dışarı etti. Ah, bizi bilmiyor muydun? Şaşırmadım. O kız özel hayatı konusunda pek ağzı sıkıdır. Ona da bir şey söyleme, balta yemek istemiyorsan.\r\n\r\nNe dersin, bana katılsana, ha? Biraz arkadaşlığa ihtiyacım var, herkesin bildiği gibi Wraeclast'ta yaşarken sayıca fazlalık güvenlik demek."
+    },
+    {
+      "id": "LeoUpTo3Hideout",
+      "topic": "Leo Up To 3Hideout",
+      "en": "So, you've gone and set up a cosy, little nest with one of the other masters, have you? It's your fight, your funeral, as they say. \r\n\r\nShould you change your mind though, I might still have a spot that'd serve the two us just as nicely, if not better. Defendable, comfortable, adaptable and whole lot of other 'ables' that escape me for the moment. \r\n\r\nWhat do you reckon? Take a look for curiosity's sake?",
+      "tr": "Demek diğer ustalardan biriyle rahat, küçük bir yuva kurdun, öyle mi? Senin dövüşün, senin cenazen, derler.\r\n\r\nFikrini değiştirirsen ikimize de hayli uygun, hatta daha iyi bir yerim olabilir. Savunulabilir, rahat, uyarlanabilir ve şu an aklıma gelmeyen bir sürü \"-ilir\". \r\n\r\nNe dersin? Merak için bir göz at?"
+    },
+    {
+      "id": "LeoCreateHideout",
+      "topic": "Leo Create Hideout",
+      "en": "You won't regret this.",
+      "tr": "Pişman olmayacaksın."
+    },
+    {
+      "id": "LeoHideoutDemo",
+      "topic": "Leo Hideout Demo",
+      "en": "Sure, it's no imperial penthouse, but if you've been keeping up with real estate these last couple hundred years, you'll notice that the Wraeclast market's been a bit flat.\r\n\r\nSo what do you think? Is it a keeper?",
+      "tr": "Tamam, imparatorluk çatı katı değil ama son birkaç yüz yılın emlak piyasasını izlediysen Wraeclast pazarının biraz durgun olduğunu görürsün.\r\n\r\nNe düşünüyorsun? Tutacak mısın?"
+    },
+    {
+      "id": "LeoHideoutChosen",
+      "topic": "Leo Hideout Chosen",
+      "en": "Well played, my friend. Well played. Of course, there's room for one or two others to join us, if you feel so inclined.\r\n\r\nI'm not fussy when it comes to house-mates, so I'll leave the choosing to you, eh? Just make sure none of them snore.",
+      "tr": "İyi oynadın dostum. İyi oynadın. Tabii bize katılmak isteyen bir iki kişiye daha yer var.\r\n\r\nEv arkadaşı konusunda titiz değilim, seçimi sana bırakıyorum, tamam mı? Yeter ki horlamasınlar."
+    },
+    {
+      "id": "LeoUpTo4",
+      "topic": "Leo Up To 4",
+      "en": "Bet you're itching to know how I ended up with a hook, right? Not half as much as my left hand itches in the middle of the night. The mind, eh? It's the damndest of things. \r\n\r\nBut here it is. I got complacent. Been fighting in arenas and gutter pits so long I thought I knew it all. It took a waif of a girl with a rusty dirk to take my hand and my pride with one out-of-the-blue slash. \r\n\r\nSo here's a bit of blood-earned wisdom for you. Life is a school from which you never graduate. Those who stop learning, start dying.",
+      "tr": "Kancayı nasıl bulduğumu merak ettiğine bahse girerim, değil mi? Gece yarısı sol elimin kaşınması kadar değil. Akıl, ha? Her şeyin en lanetlisi.\r\n\r\nAma işte böyle. Rehavete kapıldım. O kadar uzun süre arenalarda ve lağım çukurlarında dövüştüm ki her şeyi bildiğimi sandım. Paslı bir hançer tutan bir ufaklığın bir ansızın darbesiyle elimi ve gururumu aldı.\r\n\r\nİşte kanla öğrenilmiş bir bilgelik. Hayat hiç mezun olunmayan bir okul. Öğrenmeyi bırakan ölmeye başlar."
+    },
+    {
+      "id": "LeoUpTo5",
+      "topic": "Leo Up To 5",
+      "en": "Since you seem pretty committed to proving yourself against your fellow exiles, here's a word of caution. Exsanguination.",
+      "tr": "Sürgün arkadaşlarına karşı kendini kanıtlamaya hayli kararlı göründüğün için bir uyarı: Kan kaybı."
+    },
+    {
+      "id": "LeoUpTo6",
+      "topic": "Leo Up To 6",
+      "en": "You're getting quite a reputation for yourself in fighting circles. So here's another tip from the Redmane School of Not Dying, just to make sure you don't trip over your own pedestal. \r\n\r\nSome say you should focus on your strengths. That's good for the ego, not so good for keeping your throat unslit. Instead, drag your weaknesses kicking and screaming into the light, and give them a damned good looking-over. That'll help you protect your soft bits, but more importantly, it'll train your eye to spot weaknesses in others. \r\n\r\nWhy go toe-to-toe with a man who has bigger toes than you, when it's his dodgy hamstring you should be going after?",
+      "tr": "Dövüş çevrelerinde epey ad yaptın. İşte Redmane Ölmeme Okulu'ndan bir ipucu daha, kendi kaidene takılıp düşmeyesin diye.\r\n\r\nBazıları güçlü yanlarına odaklan der. Bu egoya iyi gelir, boğazını kesilmekten korumakta pek değil. Onun yerine zayıflıklarını tekmeleyip çığlık çığlığa ışığa çıkar ve iyice bir baksana. Bu yumuşak yerlerini korumana yardım eder ama daha önemlisi gözünü başkalarının zayıflıklarını görmeye alıştırır.\r\n\r\nSenden büyük ayak parmakları olan bir adamla neden ayak ayağa gelesin, saldırman gereken onun şüpheli kasığı olduğu halde?"
+    },
+    {
+      "id": "LeoUpTo7",
+      "topic": "Leo Up To 7",
+      "en": "I wish we'd met back in Oriath. I could have made a bloody fortune out of you. Ah well, ancient history, that. Let's look to the present, and to keeping you from becoming ancient history yourself. \r\n\r\nI've met some mighty big hitters in my time, and picked up one valuable lesson from them: Don't get hit. A fighter can learn to take punishment. Body conditioning, armour, stamina... it all helps. But there are still attacks out there that'll cut through you like you're yesterday's bog paper. \r\n\r\nBest thing when one of those blows falls? Be somewhere else.",
+      "tr": "Keşke Oriath'ta tanışsaydık. Senden bir servet kazanabilirdim. Neyse, eski tarih. Şimdiye bakalım ve senin eski tarih olmanı önleyelim.\r\n\r\nHayatım boyunca epey sert vuranlarla tanıştım ve onlardan değerli bir ders aldım: Vurulma. Bir dövüşçü cezaya katlanmayı öğrenebilir. Beden kondisyonu, zırh, dayanıklılık... hepsi yardım eder. Yine de seni dünün tuvalet kâğıdı gibi kesen saldırılar var.\r\n\r\nO darbelerden biri geldiğinde en iyisi? Başka bir yerde olmak."
+    },
+    {
+      "id": "LeoUpTo8",
+      "topic": "Leo Up To 8",
+      "en": "You probably know me well enough by now to understand that I don't say what I'm about to lightly. So here it is. \r\n\r\nYou're a better fighter than I am. Better than Vagan, better even than the great Daresso, in my mind at least. And you know why you're better? You just don't bloody give up! \r\n\r\nThat's what it takes for true mastery, inside the arena and out. Sure, we all know how to put the blood, sweat and tears into something. How to just keep swinging that sword until it hits what we want it to hit. That makes us good. But you, you're different. You're so full of the fight that you've forgotten how to live any other way. \r\n\r\nThat's why you, my friend, are one of the Greats.",
+      "tr": "Beni artık yeterince tanıyorsundur, söyleyeceğimi hafife almadığımı anlarsın. İşte söylüyorum.\r\n\r\nBenden daha iyi bir dövüşçüsün. Vagan'dan, hatta büyük Daresso'dan bile daha iyi, bana göre. Neden daha iyi olduğunu biliyor musun? Pes etmiyorsun, lanet olsun!\r\n\r\nGerçek ustalık bunu gerektirir, arenanın içinde ve dışında. Elbette biz herkes bir şeye kan, ter ve gözyaşı dökmeyi biliriz. Kılıcı istediğimiz yere çarpana kadar savurmaya devam etmeyi. Bu bizi iyi yapar. Ama sen farklısın. Dövüşle o kadar doldun ki başka türlü yaşamayı unuttun.\r\n\r\nİşte bu yüzden, dostum, sen Büyükler'den birisin."
+    },
+    {
+      "id": "LeoGiveCrafting",
+      "topic": "Leo Give Crafting",
+      "en": "I know how exiles think and more importantly, how they fight. Oriathan and Karui, brawler and thaumaturge, I've seen every type of combatant. I've recorded their strengths and nutted out their weaknesses. \r\n\r\nWhat do I do with all this know-how? I carve and hammer it into weapons and other bits and bobs. I could teach you a thing or two about that, if you're willing.\r\n\r\nAfter all, if you're going to take down exiles, you'll need the right gear. Can't eat steak with a spoon, you know.",
+      "tr": "Sürgünlerin nasıl düşündüğünü ve daha önemlisi nasıl dövüştüğünü biliyorum. Oriathlı ve Karui, kavgacı ve thaumaturg, her tür savaşçıyı gördüm. Güçlü yanlarını kaydettim, zayıflıklarını çözdüm.\r\n\r\nBütün bu bilgiyle ne yapıyorum? Silahlara ve diğer zımbırtılara oyup çekiçliyorum. İstersen sana bu konuda bir iki şey öğretebilirim.\r\n\r\nSonuçta sürgünleri indirecekseniz doğru teçhizata ihtiyacınız var. Biftek kaşıkla yenmez, bilirsin."
+    },
+    {
+      "id": "LeoOnDailies",
+      "topic": "Leo On Dailies",
+      "en": "Speaking of which, stop in from time to time for a chat. I've always got a few events on the go. Exiles do love to bash each other... as if Wraeclast wasn't enough of a challenge for them!\r\n\r\nBut now and then, I like to streamline things. Make sure the ruckus has a bit of form and grace to it. Time your visit right, and I'll be able to point you in the direction of a right, top-notch ruckus.",
+      "tr": "Lafın gelişi, ara sıra sohbete uğra. Hep birkaç etkinliğim var. Sürgünler birbirini dövmeyi gerçekten seviyor... sanki Wraeclast onlar için yeterince zorluk değilmiş gibi!\r\n\r\nAma arada bir işleri düzene sokmak hoşuma gidiyor. Kıyametin biraz biçimi ve zarafeti olsun. Ziyaretini doğru zamanlarsan seni birinci sınıf bir kıyamete yönlendirebilirim."
+    },
+    {
+      "id": "LeoOnCrafting",
+      "topic": "Leo On Crafting",
+      "en": "Why should exile fight exile, you ask? This is our new home, so we need to get to know each other. And I reckon you can't truly know someone until you've fought them.",
+      "tr": "Neden sürgün sürgünle dövüşsün diye soruyorsun? Burası yeni evimiz, birbirimizi tanımalıyız. Birini ancak onunla dövüşünce gerçekten tanıyabileceğini düşünüyorum."
+    },
+    {
+      "id": "LeoOnPvPCharacter",
+      "topic": "Leo On Pv PCharacter",
+      "en": "You know, I've a few friends we should think about inviting over. Not your usual rank and file exile, all survivalism and vengeance. \r\n\r\nThey're what I'd call your 'exile's exile', far more interested in beating the corruption out of each other than in taking on the twisted hordes out there.\r\n\r\nA sensible coping strategy, if you ask me. And a damned fine philosophy for producing gladiators! \r\n\r\nAnyway, you just say the word. I'm sure they'll be thrilled to meet you.",
+      "tr": "Biliyor musun, davet etmeyi düşünmemiz gereken birkaç arkadaşım var. Hayatta kalma ve intikam peşindeki sıradan, sürgün neferi değiller.\r\n\r\nOnlar benim \"sürgünün sürgünü\" dediğim tipler; oradaki çarpık sürülerle uğraşmaktansa birbirlerindeki yozlaşmayı dövüp çıkarmaya çok daha meraklı.\r\n\r\nBence mantıklı bir baş etme stratejisi. Ve gladyatör yetiştirmek için de lanet güzel bir felsefe!\r\n\r\nNeyse, sen bir söyle. Eminim seninle tanışmaya bayılacaklardır."
+    },
+    {
+      "id": "LeoDaily",
+      "topic": "Leo Daily",
+      "en": "Another day, another ruckus. You feeling fighting fit?",
+      "tr": "Bir gün daha, bir kıyamet daha. Dövüşe hazır mısın?"
+    },
+    {
+      "id": "LeoDailySelected",
+      "topic": "Leo Daily Selected",
+      "en": "Good on you. Now, how can we best make use of your violent cravings?",
+      "tr": "Aferin. Şimdi şiddet iştahını en iyi nasıl kullanabiliriz?"
+    },
+    {
+      "id": "LeoDismissed",
+      "topic": "Leo Dismissed",
+      "en": "Another day, another ruckus.",
+      "tr": "Bir gün daha, bir kıyamet daha."
+    },
+    {
+      "id": "LeoOnVorici",
+      "topic": "Leo On Vorici",
+      "en": "Vorici's a backstabbing ponce with delusions of grandeur.\r\n\r\nI had a gutsful of his type back in Oriath. Now they're turning up in Wraeclast. There goes the neighbourhood.",
+      "tr": "Vorici, büyüklük sanrılı, sırtından bıçaklayan bir züppe.\r\n\r\nOnun gibilerden Oriath'ta bıkmıştım. Şimdi Wraeclast'ta da çıkıyorlar. Mahalle bitti."
+    },
+    {
+      "id": "LeoOnCatarina",
+      "topic": "Leo On Catarina",
+      "en": "I don't mind admitting that Catarina scares me bloody rigid.\r\n\r\nCan't say I understand her obsession with the deceased, but it's not for me to tell anyone how to run their life, or death for that matter.",
+      "tr": "Catarina'nın beni ödümü patlatacak kadar korkuttuğunu söylemekten çekinmem.\r\n\r\nÖlülere saplantısını anladığımı söyleyemem ama kimseye hayatını, hatta ölümünü nasıl yöneteceğini söylemek bana düşmez."
+    },
+    {
+      "id": "LeoOnTora",
+      "topic": "Leo On Tora",
+      "en": "Tora's a pussy cat. Scratch her belly and she's all purrs. Pull her tail and she'll have your eyes out before you can blink.",
+      "tr": "Tora bir kedi yavrusu. Karnını kaşı, hep mırlar. Kuyruğunu çek, sen göz kırpmadan gözlerini çıkarır."
+    },
+    {
+      "id": "LeoOnZana",
+      "topic": "Leo On Zana",
+      "en": "Zana? I respect a woman who knows exactly where things are. Bloody helpful when you lose your keys.",
+      "tr": "Zana mı? Her şeyin tam olarak nerede olduğunu bilen kadına saygı duyarım. Anahtarlarını kaybettiğinde lanet derecede yardımcı."
+    },
+    {
+      "id": "LeoOnVagan",
+      "topic": "Leo On Vagan",
+      "en": "Vagan and I go way back. Even faced each other in the arena a few times in our younger days. He's not a bad bloke.\r\n\r\nIt's just that I wish he'd been understanding enough to set up shop in some other part of Wraeclast.\r\n\r\nIt's not the competition, I mind. It's the evening chinwags that get to me. A man likes to get a word in, now and then.",
+      "tr": "Vagan'la eski dostuz. Gençliğimizde arenada birkaç kez karşılaştık bile. Fena adam değil.\r\n\r\nTek istediğim, Wraeclast'ın başka bir yerinde dükkân kuracak kadar anlayışlı olmasıydı.\r\n\r\nRekabet beni rahatsız etmiyor. Akşam sohbetleri bana dokunuyor. Adam arada bir lafa karışmak ister."
+    },
+    {
+      "id": "LeoOnElreon",
+      "topic": "Leo On Elreon",
+      "en": "Never been one to believe in God myself, but damned if I'm going to tell Elreon that. Just in case I'm wrong, you see. \r\n\r\nA good fighter always knows where the exits are.",
+      "tr": "Kendim hiç Tanrı'ya inanmadım ama Elreon'a bunu söyleyecek değilim. Yanılıyorsam diye, anlarsın.\r\n\r\nİyi bir dövüşçü çıkışların nerede olduğunu her zaman bilir."
+    },
+    {
+      "id": "LeoOnHaku",
+      "topic": "Leo On Haku",
+      "en": "Haku's a bit on the intense side for my liking. It worries me when a man can't see the funny side of life. Makes him real dangerous.",
+      "tr": "Haku benim zevkime göre biraz fazla yoğun. Bir adamın hayatın komik yanını görememesi beni endişelendiriyor. Onu gerçekten tehlikeli yapıyor."
+    },
+    {
+      "id": "LeoOnArena",
+      "topic": "Leo On Arena",
+      "en": "Eternals would travel from far and wide to see the spectacles of Sarn Arena. The gemling diva Kalisa gave her final performance in there for Emperor Chitus himself.\r\n\r\nLegend has it, on that same day, the first gemling legionnaire cut through four Ezomyte warriors in less time than it would've taken Kalisa to sing a single bar. \r\n\r\nIt's seen more artists of war and of culture than any other place in the whole of Wraeclast.\r\n\r\nWhatever becomes of this land, I'm going to make damned sure of one thing. Sarn Arena will continue to celebrate the spirit of glory. God knows, we all need a bit of glory in a place like this.",
+      "tr": "Ebedîler Sarn Arena'nın gösterilerini görmek için çok uzak diyarlardan gelirdi. Gemling divası Kalisa son performansını İmparator Chitus'un huzurunda orada verdi.\r\n\r\nEfsaneye göre aynı gün ilk gemling lejyoner, Kalisa'nın tek bir ölçü şarkı söylemesinden kısa sürede dört Ezomyte savaşçıyı biçti.\r\n\r\nWraeclast'ın başka hiçbir yerinden daha fazla savaş ve kültür sanatçısı gördü.\r\n\r\nBu topraklara ne olursa olsun, bir şeyden emin olacağım. Sarn Arena zafer ruhunu kutlamaya devam edecek. Tanrı biliyor ya, böyle bir yerde hepimizin biraz zafere ihtiyacı var."
+    },
+    {
+      "id": "LeoOnMarylane",
+      "topic": "Leo On Marylane",
+      "en": "Fair Marylene was one of the true greats of the arena in Sarn. Her skill with a longsword was second to none. Pinpoint accuracy and fast as a viper. \r\n\r\nAs the story goes, she started out as a gutter kid, brought up by her maidservant mother. No one knew for sure who her dad was, but some pegged Kre Faarblood as the most likely candidate. Apparently sowed more than his fair share of wild oats in his day. \r\n\r\nYou know why she was called 'Fair' Marylene? She was a looker, by all accounts, but that wasn't how she earned the nickname. It was down to her fighting style. The girl was a dancer, so sure on her feet that she was bloody near untouchable. \r\n\r\nCould be something you want to try. Not the dancing bit, not literally, but working on your movement. Some fighters learn to take the hits, others learn to avoid them. Never seen a fighter successfully do both.",
+      "tr": "Fair Marylene Sarn arenasının gerçek büyüklerindendi. Uzun kılıçtaki ustalığı eşsizdi. Hedefi tam on ikiden vuruyor, engerek kadar hızlıydı.\r\n\r\nHikâyeye göre sokak çocuğu olarak başladı, hizmetçi annesi büyüttü. Babasının kim olduğunu kimse tam bilmiyordu ama bazıları en olası aday olarak Kre Faarblood'u gösteriyordu. Gençliğinde hayli çapkınlık yapmış.\r\n\r\nNeden \"Fair\" Marylene dendiğini biliyor musun? Her şeye bakılırsa güzeldi ama lakabı bundan almadı. Dövüş tarzından geldi. Kız bir dansçıydı, ayaklarının üstünde o kadar emindi ki dokunulmazlığa yakındı.\r\n\r\nBelki denemek istersin. Dansı değil, lafın gelişi, ama hareketin üzerinde çalışmayı. Bazı dövüşçüler darbeleri almayı öğrenir, bazıları onlardan kaçınmayı. İkisini birden başaran bir dövüşçü hiç görmedim."
+    },
+    {
+      "id": "LeoOnFaarblood",
+      "topic": "Leo On Faarblood",
+      "en": "It's through studying the greats that you learn how to be great yourself. Fighters who live in isolation tend to die there.",
+      "tr": "Büyükleri inceleyerek büyük olmayı öğrenirsin. Tek başına yaşayan dövüşçüler orada ölme eğilimindedir."
+    },
+    {
+      "id": "LeoOnTitucius",
+      "topic": "Leo On Titucius",
+      "en": "This isn't widely known, but Hector Titucius was an Ezomyte by birth.",
+      "tr": "Pek bilinmez ama Hector Titucius doğuştan Ezomyte'ti."
+    }
+  ]
+}

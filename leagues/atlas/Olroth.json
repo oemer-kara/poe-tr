@@ -1,0 +1,336 @@
+{
+  "npc": "Olroth",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "OlrothAssaultRandom",
+      "topic": "Olroth Assault Random",
+      "en": "Assault!",
+      "tr": "Hücum!"
+    },
+    {
+      "id": "OlrothAssault2",
+      "topic": "Olroth Assault 2",
+      "en": "Assault!",
+      "tr": "Hücum!"
+    },
+    {
+      "id": "OlrothAssault3",
+      "topic": "Olroth Assault 3",
+      "en": "Assault!",
+      "tr": "Hücum!"
+    },
+    {
+      "id": "OlrothBurnRandom",
+      "topic": "Olroth Burn Random",
+      "en": "Burn!",
+      "tr": "Yan!"
+    },
+    {
+      "id": "OlrothBurn2",
+      "topic": "Olroth Burn 2",
+      "en": "Burn!",
+      "tr": "Yan!"
+    },
+    {
+      "id": "OlrothBurn3",
+      "topic": "Olroth Burn 3",
+      "en": "Burn!",
+      "tr": "Yan!"
+    },
+    {
+      "id": "OlrothIAmTheDoomRandom",
+      "topic": "Olroth IAm The Doom Random",
+      "en": "I am the doom at the door!",
+      "tr": "Ben kapıdaki yıkımım!"
+    },
+    {
+      "id": "OlrothIAmTheDoom2",
+      "topic": "Olroth IAm The Doom 2",
+      "en": "I am the doom at the door!",
+      "tr": "Ben kapıdaki yıkımım!"
+    },
+    {
+      "id": "OlrothIAmTheDoom3",
+      "topic": "Olroth IAm The Doom 3",
+      "en": "I am the doom at the door!",
+      "tr": "Ben kapıdaki yıkımım!"
+    },
+    {
+      "id": "OlrothHoldTheLineRandom",
+      "topic": "Olroth Hold The Line Random",
+      "en": "Hold the line!",
+      "tr": "Hattı koruyun!"
+    },
+    {
+      "id": "OlrothHoldTheLine2",
+      "topic": "Olroth Hold The Line 2",
+      "en": "Hold the line!",
+      "tr": "Hattı koruyun!"
+    },
+    {
+      "id": "OlrothHoldTheLine3",
+      "topic": "Olroth Hold The Line 3",
+      "en": "Hold the line!",
+      "tr": "Hattı koruyun!"
+    },
+    {
+      "id": "OlrothICannotYieldRandom",
+      "topic": "Olroth ICannot Yield Random",
+      "en": "I cannot yield!",
+      "tr": "Teslim olamam!"
+    },
+    {
+      "id": "OlrothICannotYield2",
+      "topic": "Olroth ICannot Yield 2",
+      "en": "I cannot yield!",
+      "tr": "Teslim olamam!"
+    },
+    {
+      "id": "OlrothIHaveBecomeTheDarknessRandom",
+      "topic": "Olroth IHave Become The Darkness Random",
+      "en": "I have become the darkness...",
+      "tr": "Karanlığın ta kendisi oldum..."
+    },
+    {
+      "id": "OlrothIHaveBecomeTheDarkness2",
+      "topic": "Olroth IHave Become The Darkness 2",
+      "en": "I have become the darkness...",
+      "tr": "Karanlığın ta kendisi oldum..."
+    },
+    {
+      "id": "OlrothIHaveBecomeTheDarkness3",
+      "topic": "Olroth IHave Become The Darkness 3",
+      "en": "I have become the darkness...",
+      "tr": "Karanlığın ta kendisi oldum..."
+    },
+    {
+      "id": "OlrothIWillNeverYieldRandom",
+      "topic": "Olroth IWill Never Yield Random",
+      "en": "I will never yield!",
+      "tr": "Asla teslim olmayacağım!"
+    },
+    {
+      "id": "OlrothIWillNeverYield2",
+      "topic": "Olroth IWill Never Yield 2",
+      "en": "I will never yield!",
+      "tr": "Asla teslim olmayacağım!"
+    },
+    {
+      "id": "OlrothIWillNeverYield3",
+      "topic": "Olroth IWill Never Yield 3",
+      "en": "I will never yield!",
+      "tr": "Asla teslim olmayacağım!"
+    },
+    {
+      "id": "OlrothIWillNeverYield4",
+      "topic": "Olroth IWill Never Yield 4",
+      "en": "I will never yield!",
+      "tr": "Asla teslim olmayacağım!"
+    },
+    {
+      "id": "OlrothIWillNeverYield5",
+      "topic": "Olroth IWill Never Yield 5",
+      "en": "I will never yield!",
+      "tr": "Asla teslim olmayacağım!"
+    },
+    {
+      "id": "OlrothIWillNeverYield6",
+      "topic": "Olroth IWill Never Yield 6",
+      "en": "I will never yield!",
+      "tr": "Asla teslim olmayacağım!"
+    },
+    {
+      "id": "OlrothNeverRandom",
+      "topic": "Olroth Never Random",
+      "en": "Never!",
+      "tr": "Asla!"
+    },
+    {
+      "id": "OlrothNever2",
+      "topic": "Olroth Never 2",
+      "en": "Never!",
+      "tr": "Asla!"
+    },
+    {
+      "id": "OlrothNever3",
+      "topic": "Olroth Never 3",
+      "en": "Never!",
+      "tr": "Asla!"
+    },
+    {
+      "id": "OlrothNever4",
+      "topic": "Olroth Never 4",
+      "en": "For the king!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "OlrothNever5",
+      "topic": "Olroth Never 5",
+      "en": "For the king!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "OlrothNever6",
+      "topic": "Olroth Never 6",
+      "en": "For the king!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "OlrothPurifyRandom",
+      "topic": "Olroth Purify Random",
+      "en": "Purify!",
+      "tr": "Arın!"
+    },
+    {
+      "id": "OlrothPurify2",
+      "topic": "Olroth Purify 2",
+      "en": "Purify!",
+      "tr": "Arın!"
+    },
+    {
+      "id": "OlrothPurify3",
+      "topic": "Olroth Purify 3",
+      "en": "Purify!",
+      "tr": "Arın!"
+    },
+    {
+      "id": "OlrothStarfireRandom",
+      "topic": "Olroth Starfire Random",
+      "en": "Starfire!",
+      "tr": "Yıldız Ateşi!"
+    },
+    {
+      "id": "OlrothStarfire2",
+      "topic": "Olroth Starfire 2",
+      "en": "Starfire!",
+      "tr": "Yıldız Ateşi!"
+    },
+    {
+      "id": "OlrothStarfire3",
+      "topic": "Olroth Starfire 3",
+      "en": "Starfire!",
+      "tr": "Yıldız Ateşi!"
+    },
+    {
+      "id": "OlrothTheCurseRandom",
+      "topic": "Olroth The Curse Random",
+      "en": "The curse... sprung from the mountain...",
+      "tr": "Lanet... dağdan fışkırdı..."
+    },
+    {
+      "id": "OlrothTheCurse2",
+      "topic": "Olroth The Curse 2",
+      "en": "The curse... sprung from the mountain...",
+      "tr": "Lanet... dağdan fışkırdı..."
+    },
+    {
+      "id": "OlrothTheCurse3",
+      "topic": "Olroth The Curse 3",
+      "en": "The curse... sprung from the mountain...",
+      "tr": "Lanet... dağdan fışkırdı..."
+    },
+    {
+      "id": "OlrothTraitorRandom",
+      "topic": "Olroth Traitor Random",
+      "en": "Traitor!",
+      "tr": "Hain!"
+    },
+    {
+      "id": "OlrothTraitor2",
+      "topic": "Olroth Traitor 2",
+      "en": "Traitor!",
+      "tr": "Hain!"
+    },
+    {
+      "id": "OlrothTraitor3",
+      "topic": "Olroth Traitor 3",
+      "en": "Traitor!",
+      "tr": "Hain!"
+    },
+    {
+      "id": "OlrothTripleBladeRandom",
+      "topic": "Olroth Triple Blade Random",
+      "en": "Triple blade!",
+      "tr": "Üçlü Kılıç!"
+    },
+    {
+      "id": "OlrothTripleBlade2",
+      "topic": "Olroth Triple Blade 2",
+      "en": "Triple blade!",
+      "tr": "Üçlü Kılıç!"
+    },
+    {
+      "id": "OlrothTripleBlade3",
+      "topic": "Olroth Triple Blade 3",
+      "en": "Triple blade!",
+      "tr": "Üçlü Kılıç!"
+    },
+    {
+      "id": "OlrothWastelandRandom",
+      "topic": "Olroth Wasteland Random",
+      "en": "Wasteland!",
+      "tr": "Çorak Toprak!"
+    },
+    {
+      "id": "OlrothWasteland2",
+      "topic": "Olroth Wasteland 2",
+      "en": "Wasteland!",
+      "tr": "Çorak Toprak!"
+    },
+    {
+      "id": "OlrothWasteland3",
+      "topic": "Olroth Wasteland 3",
+      "en": "Wasteland!",
+      "tr": "Çorak Toprak!"
+    },
+    {
+      "id": "OlrothWhoDares",
+      "topic": "Olroth Who Dares",
+      "en": "Who... Dares?",
+      "tr": "Kim... Cüret Eder?"
+    },
+    {
+      "id": "OlrothYouveDoomedUsAllRandom",
+      "topic": "Olroth Youve Doomed Us All Random",
+      "en": "You've doomed us all!",
+      "tr": "Hepimizi mahvettin!"
+    },
+    {
+      "id": "OlrothYouveDoomedUsAll2",
+      "topic": "Olroth Youve Doomed Us All 2",
+      "en": "You've doomed us all!",
+      "tr": "Hepimizi mahvettin!"
+    },
+    {
+      "id": "OlrothYouveDoomedUsAll3",
+      "topic": "Olroth Youve Doomed Us All 3",
+      "en": "You've doomed us all!",
+      "tr": "Hepimizi mahvettin!"
+    },
+    {
+      "id": "OlrothYouWillFail",
+      "topic": "Olroth You Will Fail",
+      "en": "You will fail!",
+      "tr": "Başaramayacaksın!"
+    },
+    {
+      "id": "OlrothDarknessAtLast",
+      "topic": "Olroth Darkness At Last",
+      "en": "Darkness... at last...",
+      "tr": "Karanlık... sonunda..."
+    },
+    {
+      "id": "OlrothICannotDieRandom",
+      "topic": "Olroth ICannot Die Random",
+      "en": "I cannot... die...",
+      "tr": "Ölemem... ölemem..."
+    },
+    {
+      "id": "OlrothICannotDie2",
+      "topic": "Olroth ICannot Die 2",
+      "en": "I cannot... die...",
+      "tr": "Ölemem... ölemem..."
+    }
+  ]
+}

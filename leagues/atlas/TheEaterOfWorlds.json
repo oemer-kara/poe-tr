@@ -1,0 +1,450 @@
+{
+  "npc": "TheEaterOfWorlds",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "ConsumeBossIntroRandom",
+      "topic": "Consume Boss Intro Random",
+      "en": "This is not a battle you can win, hatchling.",
+      "tr": "Bu kazanabileceğin bir savaş değil, yavru."
+    },
+    {
+      "id": "ConsumeBossIntro2",
+      "topic": "Consume Boss Intro 2",
+      "en": "This is not a battle you can win, hatchling.",
+      "tr": "Bu kazanabileceğin bir savaş değil, yavru."
+    },
+    {
+      "id": "ConsumeBossIntro3",
+      "topic": "Consume Boss Intro 3",
+      "en": "This is not a battle you can win, hatchling.",
+      "tr": "Bu kazanabileceğin bir savaş değil, yavru."
+    },
+    {
+      "id": "ConsumeBossBeamBlastRandom",
+      "topic": "Consume Boss Beam Blast Random",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast2",
+      "topic": "Consume Boss Beam Blast 2",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast3",
+      "topic": "Consume Boss Beam Blast 3",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast4",
+      "topic": "Consume Boss Beam Blast 4",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast5",
+      "topic": "Consume Boss Beam Blast 5",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast6",
+      "topic": "Consume Boss Beam Blast 6",
+      "en": "Perish!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast7",
+      "topic": "Consume Boss Beam Blast 7",
+      "en": "Succumb!",
+      "tr": "Boyun eğ!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast8",
+      "topic": "Consume Boss Beam Blast 8",
+      "en": "Succumb!",
+      "tr": "Boyun eğ!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast9",
+      "topic": "Consume Boss Beam Blast 9",
+      "en": "Succumb!",
+      "tr": "Boyun eğ!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast10",
+      "topic": "Consume Boss Beam Blast 10",
+      "en": "Succumb!",
+      "tr": "Boyun eğ!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast11",
+      "topic": "Consume Boss Beam Blast 11",
+      "en": "Succumb!",
+      "tr": "Boyun eğ!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast12",
+      "topic": "Consume Boss Beam Blast 12",
+      "en": "Succumb!",
+      "tr": "Boyun eğ!"
+    },
+    {
+      "id": "ConsumeBossBeamBlast13",
+      "topic": "Consume Boss Beam Blast 13",
+      "en": "Succumb!",
+      "tr": "Boyun eğ!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerLongRandom",
+      "topic": "Consume Boss Dash Slam Hunger Long Random",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerLong2",
+      "topic": "Consume Boss Dash Slam Hunger Long 2",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerLong3",
+      "topic": "Consume Boss Dash Slam Hunger Long 3",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerLong4",
+      "topic": "Consume Boss Dash Slam Hunger Long 4",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerLong5",
+      "topic": "Consume Boss Dash Slam Hunger Long 5",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerShortRandom",
+      "topic": "Consume Boss Dash Slam Hunger Short Random",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerShort2",
+      "topic": "Consume Boss Dash Slam Hunger Short 2",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerShort3",
+      "topic": "Consume Boss Dash Slam Hunger Short 3",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerShort4",
+      "topic": "Consume Boss Dash Slam Hunger Short 4",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerShort5",
+      "topic": "Consume Boss Dash Slam Hunger Short 5",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDashSlamHungerShort6",
+      "topic": "Consume Boss Dash Slam Hunger Short 6",
+      "en": "Hunger!",
+      "tr": "Açlık!"
+    },
+    {
+      "id": "ConsumeBossDefeatedRandom",
+      "topic": "Consume Boss Defeated Random",
+      "en": "You deny us... escape from pain...",
+      "tr": "Bizi... acıdan kaçıştan... yoksun bırakıyorsun..."
+    },
+    {
+      "id": "ConsumeBossDefeated2",
+      "topic": "Consume Boss Defeated 2",
+      "en": "You deny us... escape from pain...",
+      "tr": "Bizi... acıdan kaçıştan... yoksun bırakıyorsun..."
+    },
+    {
+      "id": "ConsumeBossDefeated3",
+      "topic": "Consume Boss Defeated 3",
+      "en": "You deny us... escape from pain...",
+      "tr": "Bizi... acıdan kaçıştan... yoksun bırakıyorsun..."
+    },
+    {
+      "id": "ConsumeBossGenericAttackRandom",
+      "topic": "Consume Boss Generic Attack Random",
+      "en": "All will be devoured.",
+      "tr": "Her şey yutulacak."
+    },
+    {
+      "id": "ConsumeBossGenericAttack2",
+      "topic": "Consume Boss Generic Attack 2",
+      "en": "All will be devoured.",
+      "tr": "Her şey yutulacak."
+    },
+    {
+      "id": "ConsumeBossGenericAttack3",
+      "topic": "Consume Boss Generic Attack 3",
+      "en": "All will be devoured.",
+      "tr": "Her şey yutulacak."
+    },
+    {
+      "id": "ConsumeBossGenericAttack4",
+      "topic": "Consume Boss Generic Attack 4",
+      "en": "All will be devoured.",
+      "tr": "Her şey yutulacak."
+    },
+    {
+      "id": "ConsumeBossGenericAttack5",
+      "topic": "Consume Boss Generic Attack 5",
+      "en": "All will be devoured.",
+      "tr": "Her şey yutulacak."
+    },
+    {
+      "id": "ConsumeBossGenericAttack6",
+      "topic": "Consume Boss Generic Attack 6",
+      "en": "All will be devoured.",
+      "tr": "Her şey yutulacak."
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwoRandom",
+      "topic": "Consume Boss Generic Attack Two Random",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo2",
+      "topic": "Consume Boss Generic Attack Two 2",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo3",
+      "topic": "Consume Boss Generic Attack Two 3",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo4",
+      "topic": "Consume Boss Generic Attack Two 4",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo5",
+      "topic": "Consume Boss Generic Attack Two 5",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo6",
+      "topic": "Consume Boss Generic Attack Two 6",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo7",
+      "topic": "Consume Boss Generic Attack Two 7",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo8",
+      "topic": "Consume Boss Generic Attack Two 8",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo9",
+      "topic": "Consume Boss Generic Attack Two 9",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo10",
+      "topic": "Consume Boss Generic Attack Two 10",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossGenericAttackTwo11",
+      "topic": "Consume Boss Generic Attack Two 11",
+      "en": "Consume!",
+      "tr": "Tüket!"
+    },
+    {
+      "id": "ConsumeBossOtherPrisonOfFleshRandom",
+      "topic": "Consume Boss Other Prison Of Flesh Random",
+      "en": "Prison of flesh...",
+      "tr": "Et hapishanesi..."
+    },
+    {
+      "id": "ConsumeBossOtherPrisonOfFlesh2",
+      "topic": "Consume Boss Other Prison Of Flesh 2",
+      "en": "Prison of flesh...",
+      "tr": "Et hapishanesi..."
+    },
+    {
+      "id": "ConsumeBossOtherPrisonOfFlesh3",
+      "topic": "Consume Boss Other Prison Of Flesh 3",
+      "en": "Prison of flesh...",
+      "tr": "Et hapishanesi..."
+    },
+    {
+      "id": "ConsumeBossOtherPrisonOfFlesh4",
+      "topic": "Consume Boss Other Prison Of Flesh 4",
+      "en": "Prison of flesh...",
+      "tr": "Et hapishanesi..."
+    },
+    {
+      "id": "ConsumeBossOtherPrisonOfFlesh5",
+      "topic": "Consume Boss Other Prison Of Flesh 5",
+      "en": "Prison of flesh...",
+      "tr": "Et hapishanesi..."
+    },
+    {
+      "id": "ConsumeBossOtherPrisonOfFlesh6",
+      "topic": "Consume Boss Other Prison Of Flesh 6",
+      "en": "Prison of flesh...",
+      "tr": "Et hapishanesi..."
+    },
+    {
+      "id": "ConsumeBossOtherWrithingMassRandom",
+      "topic": "Consume Boss Other Writhing Mass Random",
+      "en": "Writhing mass!",
+      "tr": "Kıvranan yığın!"
+    },
+    {
+      "id": "ConsumeBossOtherWrithingMass2",
+      "topic": "Consume Boss Other Writhing Mass 2",
+      "en": "Writhing mass!",
+      "tr": "Kıvranan yığın!"
+    },
+    {
+      "id": "ConsumeBossOtherWrithingMass3",
+      "topic": "Consume Boss Other Writhing Mass 3",
+      "en": "Writhing mass!",
+      "tr": "Kıvranan yığın!"
+    },
+    {
+      "id": "ConsumeBossOtherWrithingMass4",
+      "topic": "Consume Boss Other Writhing Mass 4",
+      "en": "Writhing mass!",
+      "tr": "Kıvranan yığın!"
+    },
+    {
+      "id": "ConsumeBossOtherWrithingMass5",
+      "topic": "Consume Boss Other Writhing Mass 5",
+      "en": "Writhing mass!",
+      "tr": "Kıvranan yığın!"
+    },
+    {
+      "id": "ConsumeBossPlayerDeathRandom",
+      "topic": "Consume Boss Player Death Random",
+      "en": "This realm's infinite delights belong to us now.",
+      "tr": "Bu diyarın sonsuz zevkleri artık bizim."
+    },
+    {
+      "id": "ConsumeBossPlayerDeath2",
+      "topic": "Consume Boss Player Death 2",
+      "en": "This realm's infinite delights belong to us now.",
+      "tr": "Bu diyarın sonsuz zevkleri artık bizim."
+    },
+    {
+      "id": "ConsumeBossPlayerDeath3",
+      "topic": "Consume Boss Player Death 3",
+      "en": "This realm's infinite delights belong to us now.",
+      "tr": "Bu diyarın sonsuz zevkleri artık bizim."
+    },
+    {
+      "id": "ConsumeBossPlayerDeath4",
+      "topic": "Consume Boss Player Death 4",
+      "en": "This realm's infinite delights belong to us now.",
+      "tr": "Bu diyarın sonsuz zevkleri artık bizim."
+    },
+    {
+      "id": "ConsumeBossPlayerDeath5",
+      "topic": "Consume Boss Player Death 5",
+      "en": "This realm's infinite delights belong to us now.",
+      "tr": "Bu diyarın sonsuz zevkleri artık bizim."
+    },
+    {
+      "id": "ConsumeBossSlamRandom",
+      "topic": "Consume Boss Slam Random",
+      "en": "Devour!",
+      "tr": "Yut!"
+    },
+    {
+      "id": "ConsumeBossSlam2",
+      "topic": "Consume Boss Slam 2",
+      "en": "Devour...",
+      "tr": "Yut..."
+    },
+    {
+      "id": "ConsumeBossSlam3",
+      "topic": "Consume Boss Slam 3",
+      "en": "Devour!",
+      "tr": "Yut!"
+    },
+    {
+      "id": "ConsumeBossSlam4",
+      "topic": "Consume Boss Slam 4",
+      "en": "Devour!",
+      "tr": "Yut!"
+    },
+    {
+      "id": "ConsumeBossSlam5",
+      "topic": "Consume Boss Slam 5",
+      "en": "Devour...",
+      "tr": "Yut..."
+    },
+    {
+      "id": "ConsumeBossSlam6",
+      "topic": "Consume Boss Slam 6",
+      "en": "Devour...",
+      "tr": "Yut..."
+    },
+    {
+      "id": "ConsumeBossSlam7",
+      "topic": "Consume Boss Slam 7",
+      "en": "Devour...",
+      "tr": "Yut..."
+    },
+    {
+      "id": "ConsumeBossUltimateRandom",
+      "topic": "Consume Boss Ultimate Random",
+      "en": "Inescapable doom!",
+      "tr": "Kaçışı olmayan yıkım!"
+    },
+    {
+      "id": "ConsumeBossUltimate2",
+      "topic": "Consume Boss Ultimate 2",
+      "en": "Inescapable doom!",
+      "tr": "Kaçışı olmayan yıkım!"
+    },
+    {
+      "id": "ConsumeBossUltimate3",
+      "topic": "Consume Boss Ultimate 3",
+      "en": "Inescapable doom!",
+      "tr": "Kaçışı olmayan yıkım!"
+    },
+    {
+      "id": "ConsumeBossIntro2_MoraEmpowerment",
+      "topic": "Consume Boss Intro 2_Mora Empowerment",
+      "en": "This is not a battle you can win, hatchling.",
+      "tr": "Bu kazanabileceğin bir savaş değil, yavru."
+    }
+  ]
+}

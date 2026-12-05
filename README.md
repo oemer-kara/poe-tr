@@ -166,7 +166,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | Lig | Diyalog | Durum |
 |-----|---------|-------|
 | `cosmetic` | 13 / 1951 | 🚧 Devam ediyor |
-| `atlas` | 2 / 1794 | 🚧 Devam ediyor |
+| `atlas` | 1794 / 1794 | ✅ Tamamlandı |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
 | `betrayal` | 2404 / 2404 | ✅ Tamamlandı |
 | `bestiary` | 46 / 46 | ✅ Tamamlandı |

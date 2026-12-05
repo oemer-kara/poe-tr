@@ -1,0 +1,204 @@
+{
+  "npc": "Sirus",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "SirusExilEnters",
+      "topic": "Sirus Exil Enters",
+      "en": "My friends are dead, and now you come to me. Is it bravery? Or foolishness?",
+      "tr": "Dostlarım öldü ve şimdi sen geliyorsun. Cesaret mi bu, yoksa aptallık mı?"
+    },
+    {
+      "id": "SirusProtectsBody",
+      "topic": "Sirus Protects Body",
+      "en": "Did you really think this would work?",
+      "tr": "Bunun işe yarayacağını gerçekten düşündün mü?"
+    },
+    {
+      "id": "SirusMerges",
+      "topic": "Sirus Merges",
+      "en": "I transcended all this long ago.",
+      "tr": "Ben bütün bunları çoktan aştım."
+    },
+    {
+      "id": "SirusAttacksZana",
+      "topic": "Sirus Attacks Zana",
+      "en": "Destroying you is as easy as flicking a pest.",
+      "tr": "Seni yok etmek, bir haşereyi fiske atmak kadar kolay."
+    },
+    {
+      "id": "SirusSeesKiracWounded",
+      "topic": "Sirus Sees Kirac Wounded",
+      "en": "How boring and small.",
+      "tr": "Ne sıkıcı, ne küçük."
+    },
+    {
+      "id": "SirusTurnsTowardRealWorldA",
+      "topic": "Sirus Turns Toward Real World A",
+      "en": "There is nothing left for me here. For a few brief days, destroying something real may make me feel alive again.",
+      "tr": "Burada bana kalan bir şey yok. Birkaç kısacık gün gerçek bir şeyi yok etmek, belki beni yeniden canlı hissettirir."
+    },
+    {
+      "id": "SirusTurnsTowardRealWorldB",
+      "topic": "Sirus Turns Toward Real World B",
+      "en": "You slew my friends. You brought ruin to my worlds. You have invaded my very sanctum. I should be furious, and yet... I feel nothing.",
+      "tr": "Dostlarımı öldürdün. Dünyalarıma yıkım getirdin. Tam kalbime, kutsal alanıma girdin. Öfkeden deliye dönmeliyim ama... hiçbir şey hissetmiyorum."
+    },
+    {
+      "id": "SirusTurnsTowardRealWorldC",
+      "topic": "Sirus Turns Toward Real World C",
+      "en": "You want the Atlas? Take it. It's yours. But Oriath? Oriath I will burn to the ground. Perhaps the suffering of my fellow citizens will finally stir something.",
+      "tr": "Atlas'ı mı istiyorsun? Al. Senin olsun. Ama Oriath? Oriath'ı yerle bir edeceğim. Belki hemşehrilerimin acısı sonunda içimde bir şeyi kıpırdatır."
+    },
+    {
+      "id": "SirusShortCooldownAHuman",
+      "topic": "Sirus Short Cooldown AHuman",
+      "en": "Die.",
+      "tr": "Öl."
+    },
+    {
+      "id": "SirusShortCooldownBHuman",
+      "topic": "Sirus Short Cooldown BHuman",
+      "en": "Give in.",
+      "tr": "Teslim ol."
+    },
+    {
+      "id": "SirusShortCooldownCHuman",
+      "topic": "Sirus Short Cooldown CHuman",
+      "en": "Be silent.",
+      "tr": "Sus."
+    },
+    {
+      "id": "SirusDismountA",
+      "topic": "Sirus Dismount A",
+      "en": "What's this? A real challenge? You've finally caught my attention!",
+      "tr": "Bu da ne? Gerçek bir meydan okuma mı? Sonunda dikkatimi çektin!"
+    },
+    {
+      "id": "SirusDismountB",
+      "topic": "Sirus Dismount B",
+      "en": "The others found strength in their projections. They became reliant on them. I am not so foolish.",
+      "tr": "Diğerleri yansımalarında güç buldu. Onlara bağımlı oldular. Ben o kadar aptal değilim."
+    },
+    {
+      "id": "SirusDismountC",
+      "topic": "Sirus Dismount C",
+      "en": "You assumed I share the same weakness as my fellows. I do not.",
+      "tr": "Benim de arkadaşlarım gibi aynı zaafa sahip olduğumu sandın. Değilim."
+    },
+    {
+      "id": "SirusAcknowledgesExile",
+      "topic": "Sirus Acknowledges Exile",
+      "en": "A fellow exile? One more fool under Zana's sway. Allow me to destroy you before she has a chance to betray you, too. At least my way will be quick.",
+      "tr": "Başka bir sürgün mü? Zana'nın etkisindeki bir aptal daha. Zana sana ihanet etmeden ben seni yok edeyim. En azından benim yolum hızlı."
+    },
+    {
+      "id": "SirusDismountOneA",
+      "topic": "Sirus Dismount One A",
+      "en": "Is life really interesting enough to warrant all this pain?",
+      "tr": "Hayat, bunca acıya değecek kadar ilginç mi gerçekten?"
+    },
+    {
+      "id": "SirusDismountOneB",
+      "topic": "Sirus Dismount One B",
+      "en": "Do you yet see the futility of your efforts?",
+      "tr": "Çabalarının boşluğunu henüz görüyor musun?"
+    },
+    {
+      "id": "SirusDismountTwoA",
+      "topic": "Sirus Dismount Two A",
+      "en": "Why do you insist on continuing to exist?",
+      "tr": "Neden hâlâ var olmakta ısrar ediyorsun?"
+    },
+    {
+      "id": "SirusDismountTwoB",
+      "topic": "Sirus Dismount Two B",
+      "en": "Everything ends. Everything crumbles. Everything.",
+      "tr": "Her şey biter. Her şey çöker. Her şey."
+    },
+    {
+      "id": "SirusDismountThreeA",
+      "topic": "Sirus Dismount Three A",
+      "en": "On the edge of death, my heart races. I <italic>{am} alive!",
+      "tr": "Ölümün eşiğinde kalbim hızlanıyor. Ben <italic>{canlıyım}!"
+    },
+    {
+      "id": "SirusDismountThreeB",
+      "topic": "Sirus Dismount Three B",
+      "en": "Savour your excitement, your fear... they are the last things you will feel.",
+      "tr": "Heyecanının, korkunun tadını çıkar... son hissedeceğin şeyler onlar."
+    },
+    {
+      "id": "SirusSimpleDeathLine",
+      "topic": "Sirus Simple Death Line",
+      "en": "At least I felt something...",
+      "tr": "En azından bir şey hissetmiştim..."
+    },
+    {
+      "id": "SirusComplexDeathLineA",
+      "topic": "Sirus Complex Death Line A",
+      "en": "You left me there, Zana... centuries alone in the Atlas... all I wanted was to feel something again...",
+      "tr": "Beni orada bıraktın, Zana... Atlas'ta yüzyıllarca yalnız... tek istediğim yeniden bir şey hissetmekti..."
+    },
+    {
+      "id": "SirusComplexDeathLineBOne",
+      "topic": "Sirus Complex Death Line BOne",
+      "en": "Impressive... but now you will fight on <italic>{my} lands.",
+      "tr": "Etkileyici... ama şimdi <italic>{benim} topraklarımda savaşacaksın."
+    },
+    {
+      "id": "SirusComplexDeathLineBTwo",
+      "topic": "Sirus Complex Death Line BTwo",
+      "en": "I feel... something... at last...",
+      "tr": "Hissediyorum... bir şey... sonunda..."
+    },
+    {
+      "id": "SirusComplexDeathLineCOne",
+      "topic": "Sirus Complex Death Line COne",
+      "en": "The Atlas will fuel me. Behold. ...What?! No!",
+      "tr": "Atlas bana güç verecek. Bak. ...Ne?! Hayır!"
+    },
+    {
+      "id": "SirusComplexDeathLineCTwo",
+      "topic": "Sirus Complex Death Line CTwo",
+      "en": "I always knew it would be you... Zana... to make me feel something... one last... time...",
+      "tr": "Hep biliyordum, sen olacaksın... Zana... bana bir şey hissettirecek olan... son... kez..."
+    },
+    {
+      "id": "SirusGlyph1",
+      "topic": "Sirus Glyph 1",
+      "en": "I always wanted a purpose. I wanted to find my place in life. Had I known just what it would entail, I probably would have tried to enjoy my purposeless life a little more.\r\n\r\nI hate this place. I hate what it makes us do. I don't want to be in charge of these people, because I don't believe we will survive this, and it will be my fault. \r\n\r\nIf it weren't for Zana... \r\n\r\nIf it weren't for Zana, I'd probably still be miserable.\r\n\r\nI'll do it for her.",
+      "tr": "Hep bir amacım olsun istedim. Hayatta yerimi bulmak istedim. Bunun neleri gerektirdiğini bilseydim, amaçsız hayatımın tadını biraz daha çıkarmaya çalışırdım herhalde.\r\n\r\nBurayı nefret ediyorum. Bizi yaptırdıklarından nefret ediyorum. Bu insanların başında olmak istemiyorum, çünkü kurtulacağımıza inanmıyorum ve suç benim olacak.\r\n\r\nZana olmasaydı...\r\n\r\nZana olmasaydı, muhtemelen hâlâ sefil olurdum.\r\n\r\nBunu onun için yapacağım."
+    },
+    {
+      "id": "SirusGlyph2",
+      "topic": "Sirus Glyph 2",
+      "en": "I've done a fair bit of travelling in my life, as smugglers tend to. I'd seen some strange sights. Met some very homely, unsympathetic, and downright frightening individuals, usually 'round the pub. I thought I was as brave as they come. \r\n\r\nWhat I saw today shook me to my core. It emerged from nothing, like mist rising from the water's edge, accompanied by dozens of shapeless... things. I felt my heart freeze. Goosebumps, everywhere, and I really mean everywhere. Its arms were tangled and many, its mouth an endless black abyss. It was the monster we were pursuing\r\n\r\nI have never been more scared. Just being in its presence, I could feel my life being ripped away, dissolving like sugar in water. \r\n\r\nI understand now just how great the stakes are. I wanted a purpose... well, now I have one.",
+      "tr": "Hayatım boyunca epey seyahat ettim; kaçakçılar böyle olur. Bir sürü tuhaf manzara gördüm. Genelde meyhane köşelerinde çok sıradan, sevimsiz ve düpedüz korkunç tiplerle karşılaştım. Kendimi pek cesur sanırdım.\r\n\r\nBugün gördüğüm beni kemiklerime kadar sarstı. Hiçlikten çıktı, suyun kıyısından yükselen sis gibi, onlarca şekilsiz... şeyin eşliğinde. Kalbimin dondu sandım. Her yerim, gerçekten her yerim ürperdi. Kolları dolaşık ve sayısızdı, ağzı sonsuz bir kara uçurumdu. Peşinde olduğumuz canavar oydu.\r\n\r\nHiç bu kadar korkmamıştım. Yanında bulunmak bile hayatımın yırtılıp kopmasına, suya düşen şeker gibi erimesine yetiyordu.\r\n\r\nŞimdi tehlikenin ne kadar büyük olduğunu anlıyorum. Bir amaç istemiştim... işte, şimdi var."
+    },
+    {
+      "id": "SirusGlyph3",
+      "topic": "Sirus Glyph 3",
+      "en": "We have cornered our foe in the heart of the Atlas. My heart aches for Zana. Her father is caught in the centre of this whole debacle, and I don't see any way he leaves this alive. \r\n\r\nDrox has been unusually silent all day. Al-Hezmin has been checking and rechecking his supplies. Baran and Veritania haven't even argued. We all realise these may be our last moments of life.\r\n\r\nTo have spent so long pursuing wealth and notoriety... Gods, if only I could wind back the clock. Without meaning, without purpose beyond my own selfishness... So much time wasted.\r\n\r\nIf I survive after tomorrow, I'm going to tell her how I feel.",
+      "tr": "Düşmanımızı Atlas'ın kalbinde köşeye sıkıştırdık. Yüreğim Zana için sızlıyor. Babası bu rezaletin tam ortasında kalmış ve hayatta çıkmasının bir yolunu görmüyorum.\r\n\r\nDrox bütün gün alışılmadık biçimde sessiz. Al-Hezmin erzaklarını durmadan kontrol ediyor. Baran'la Veritania tartışmadı bile. Hepimiz bunların son anlarımız olabileceğini biliyoruz.\r\n\r\nBunca zamanı servet ve şöhret peşinde harcamak... Tanrılar, keşke zamanı geri alabilsem. Kendi bencilliğimin ötesinde anlamsız, amaçsız... Ne çok zaman boşa gitmiş.\r\n\r\nYarından sonra sağ kalırsam, ona ne hissettiğimi söyleyeceğim."
+    },
+    {
+      "id": "SirusGlyph4",
+      "topic": "Sirus Glyph 4",
+      "en": "They left me. In my moment of need, they left me.\r\n\r\nI remember seeing a light swallowed in an orb of darkness. Suspended. I remember its hands reaching out for something to hold. Desperation. I remember stepping forward. I wasn't thinking of myself, or of Oriath. I was thinking of my friends, and of my brothers and sisters whose lives depended on me. I remember its cold grip tightening, then I slipped away. \r\n\r\nI remember... glass. Encased in glass. I couldn't move. Couldn't speak. But I could see everything. I saw everything. I saw everyone. Saw them leave. Saw her leave. It was all so quick. A thousand days and nights passed in a flash. Then...\r\n\r\nNothing. I felt nothing. No sadness or anger. No joy. No pain. No pleasure. I was free. Free to move, to go where I please. Free of desire. Free to see the universe for what it was.\r\n\r\nEmpty.",
+      "tr": "Beni bıraktılar. İhtiyacım olduğu anda beni bıraktılar.\r\n\r\nKaranlıktan bir kürenin içinde yutulan bir ışık hatırlıyorum. Asılı kalmış. Ellerinin tutunacak bir şey aradığını hatırlıyorum. Çaresizlik. Öne adım attığımı hatırlıyorum. Kendimi ya da Oriath'ı düşünmüyordum. Dostlarımı, hayatları bana bağlı kardeşlerimi düşünüyordum. Soğuk kavrayışının sıkıştığını, sonra kayıp gittiğimi hatırlıyorum.\r\n\r\nHatırlıyorum... cam. Camın içine hapsolmuştum. Kıpırdayamıyordum. Konuşamıyordum. Ama her şeyi görebiliyordum. Her şeyi gördüm. Herkesi gördüm. Gidişlerini gördüm. Onun gidişini gördüm. Hepsi çok hızlıydı. Bin gün, bin gece göz açıp kapayıncaya kadar geçti. Sonra...\r\n\r\nHiçlik. Hiçbir şey hissetmedim. Ne keder, ne öfke. Ne sevinç. Ne acı. Ne zevk. Özgürdüm. Hareket etmekte, istediğim yere gitmekte özgürdüm. Arzudan özgür. Evrenin gerçekte ne olduğunu görmekte özgür.\r\n\r\nBomboş."
+    },
+    {
+      "id": "SirusTurnsTowardRealWorld_MoraEmpowered",
+      "topic": "Sirus Turns Toward Real World_Mora Empowered",
+      "en": "You want the Atlas? Take it. It's yours. But Oriath? Oriath I will burn to the ground. Perhaps the suffering of my fellow citizens will finally stir something.",
+      "tr": "Atlas'ı mı istiyorsun? Al. Senin olsun. Ama Oriath? Oriath'ı yerle bir edeceğim. Belki hemşehrilerimin acısı sonunda içimde bir şeyi kıpırdatır."
+    },
+    {
+      "id": "SirusShortCooldownAHuman_MoraEmpowerment",
+      "topic": "Sirus Short Cooldown AHuman_Mora Empowerment",
+      "en": "Die.",
+      "tr": "Öl."
+    }
+  ]
+}

@@ -6,7 +6,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | Lig | Çevrilen / Toplam | Konuşmacı dosyası | Durum |
 |---|---|---|---|
 | `cosmetic` | 13 / 1951 | 16 | [ ] |
-| `atlas` | 2 / 1794 | 30 | [ ] |
+| `atlas` | 1794 / 1794 | 30 | [x] |
 | `synthesis` | 415 / 415 | 4 | [x] |
 | `betrayal` | 2404 / 2404 | 2 | [x] |
 | `bestiary` | 46 / 46 | 1 | [x] |

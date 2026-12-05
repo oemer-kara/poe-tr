@@ -1,0 +1,288 @@
+{
+  "npc": "Veritania",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "VeritaniaNoStoneEncounterOne",
+      "topic": "Veritania No Stone Encounter One",
+      "en": "Another glutton come to feast on the infinite delights of the Atlas.",
+      "tr": "Atlas'ın sonsuz zevklerinde ziyafet çekmeye gelen bir oburdan daha."
+    },
+    {
+      "id": "VeritaniaNoStoneEncounterTwo",
+      "topic": "Veritania No Stone Encounter Two",
+      "en": "You simply cannot resist your own hunger.",
+      "tr": "Kendi açlığına karşı koyamıyorsun."
+    },
+    {
+      "id": "VeritaniaNoStoneEncounterThree",
+      "topic": "Veritania No Stone Encounter Three",
+      "en": "Take your first step into gluttonous obsession with a feast of violence.",
+      "tr": "Oburluk tutkusuna ilk adımını, bir şiddet ziyafetiyle at."
+    },
+    {
+      "id": "VeritaniaNoStoneFleeing",
+      "topic": "Veritania No Stone Fleeing",
+      "en": "You and I both know this isn't over.",
+      "tr": "İkimiz de bunun bitmediğini biliyoruz."
+    },
+    {
+      "id": "VeritaniaOneStoneEncounterOne",
+      "topic": "Veritania One Stone Encounter One",
+      "en": "Like a Trarthan to a flesh-pit, I knew you'd come crawling back.",
+      "tr": "Trarthanlı'nın et çukuruna sürünmesi gibi, senin de sürünerek döneceğini biliyordum."
+    },
+    {
+      "id": "VeritaniaOneStoneEncounterTwo",
+      "topic": "Veritania One Stone Encounter Two",
+      "en": "The lust for violence and treasure has already germinated in your heart. It will be your undoing.",
+      "tr": "Şiddet ve hazine hırsı kalbinde çoktan filizlendi. Seni yıkıma o götürecek."
+    },
+    {
+      "id": "VeritaniaOneStoneEncounterThree",
+      "topic": "Veritania One Stone Encounter Three",
+      "en": "Let us indulge your disgusting lust.",
+      "tr": "Şu iğrenç şehvetine gönlünce dalalım."
+    },
+    {
+      "id": "VeritaniaOneStoneFleeing",
+      "topic": "Veritania One Stone Fleeing",
+      "en": "The roots have taken hold. We shall see each other again.",
+      "tr": "Kökler tuttu. Yine görüşeceğiz."
+    },
+    {
+      "id": "VeritaniaTwoStoneEncounterOne",
+      "topic": "Veritania Two Stone Encounter One",
+      "en": "You have no idea you are the lead of a tragedy that has already been written.",
+      "tr": "Çoktan yazılmış bir trajedinin başrolü olduğunun farkında bile değilsin."
+    },
+    {
+      "id": "VeritaniaTwoStoneEncounterTwo",
+      "topic": "Veritania Two Stone Encounter Two",
+      "en": "Tread further upon my domain. Bring your tragedy of pride toward its apex.",
+      "tr": "Hâkimiyet alanımda biraz daha ilerle. Kibir trajedini doruğuna ulaştır."
+    },
+    {
+      "id": "VeritaniaTwoStoneEncounterThree",
+      "topic": "Veritania Two Stone Encounter Three",
+      "en": "I shall save you from your own mortal frailties.",
+      "tr": "Seni ölümlü zaaflarından kurtaracağım."
+    },
+    {
+      "id": "VeritaniaTwoStoneFleeing",
+      "topic": "Veritania Two Stone Fleeing",
+      "en": "You insist on dooming yourself...",
+      "tr": "Kendi sonunu hazırlamakta ısrar ediyorsun..."
+    },
+    {
+      "id": "VeritaniaThreeStoneEncounterOne",
+      "topic": "Veritania Three Stone Encounter One",
+      "en": "You are incapable of stopping yourself. Pathetic.",
+      "tr": "Kendine engel olamıyorsun. Acınası."
+    },
+    {
+      "id": "VeritaniaThreeStoneEncounterTwo",
+      "topic": "Veritania Three Stone Encounter Two",
+      "en": "There are no words to sway those who will not listen.",
+      "tr": "Dinlemeyenleri hiçbir söz ikna edemez."
+    },
+    {
+      "id": "VeritaniaThreeStoneEncounterThree",
+      "topic": "Veritania Three Stone Encounter Three",
+      "en": "Some are simply beyond saving.",
+      "tr": "Bazıları kurtarılamayacak kadar uzaktır."
+    },
+    {
+      "id": "VeritaniaThreeStoneFleeing",
+      "topic": "Veritania Three Stone Fleeing",
+      "en": "The thrill of victory shall forever be your prison...",
+      "tr": "Zaferin heyecanı sonsuza dek hapishanen olacak..."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter1a",
+      "topic": "Veritania Four Stone Encounter 1a",
+      "en": "The beginning of the cycle of madness.",
+      "tr": "Çılgınlık döngüsünün başlangıcı."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter1b",
+      "topic": "Veritania Four Stone Encounter 1b",
+      "en": "There was hope for you before. No longer.",
+      "tr": "Eskiden senin için umut vardı. Artık yok."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter1c",
+      "topic": "Veritania Four Stone Encounter 1c",
+      "en": "You think only of victory. It is your prison.",
+      "tr": "Aklında yalnızca zafer var. Hapishanen bu."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter2a",
+      "topic": "Veritania Four Stone Encounter 2a",
+      "en": "There once was a fox who found a valley of infinite rabbits...",
+      "tr": "Vaktiyle sonsuz tavşanlarla dolu bir vadi bulan bir tilki varmış..."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter2b",
+      "topic": "Veritania Four Stone Encounter 2b",
+      "en": "... but when the fox finished one hunt, there was always another. A slave to greed, he could never rest.",
+      "tr": "... ama tilki bir avı bitirdiğinde bir yenisi hep çıkıyormuş. Hırsın kölesi olmuş, bir türlü dinlenememiş."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter2c",
+      "topic": "Veritania Four Stone Encounter 2c",
+      "en": "When was the last time you saw the sun, exile? The true sun.",
+      "tr": "Güneşi en son ne zaman gördün, sürgün? Gerçek güneşi."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter3a",
+      "topic": "Veritania Four Stone Encounter 3a",
+      "en": "You pursue my tower yet again, even knowing I will be waiting.",
+      "tr": "Beni bekleyeceğimi bile bile kuleme yine geliyorsun."
+    },
+    {
+      "id": "VeritaniaFourStoneEncounter3b",
+      "topic": "Veritania Four Stone Encounter 3b",
+      "en": "How can we help but hate each other?",
+      "tr": "Birbirimizden nefret etmeden nasıl durabiliriz?"
+    },
+    {
+      "id": "VeritaniaFourStoneFighta",
+      "topic": "Veritania Four Stone Fighta",
+      "en": "This is my punishment. Come receive yours, exile.",
+      "tr": "Cezam bu. Gel de seninkini al, sürgün."
+    },
+    {
+      "id": "VeritaniaFourStoneFightb",
+      "topic": "Veritania Four Stone Fightb",
+      "en": "This time, I may show mercy.",
+      "tr": "Bu sefer merhamet edebilirim."
+    },
+    {
+      "id": "VeritaniaFourStoneFightc",
+      "topic": "Veritania Four Stone Fightc",
+      "en": "The truth is cold. Let me show you.",
+      "tr": "Gerçek soğuktur. Göstereyim sana."
+    },
+    {
+      "id": "VeritaniaFourStoneFightd",
+      "topic": "Veritania Four Stone Fightd",
+      "en": "I think I shall torture you this time.",
+      "tr": "Bu sefer sanırım sana işkence edeceğim."
+    },
+    {
+      "id": "VeritaniaFourStoneFighte",
+      "topic": "Veritania Four Stone Fighte",
+      "en": "Welcome! Time has no meaning here. Your pain will be endless.",
+      "tr": "Hoş geldin! Burada zamanın anlamı yok. Acın sonsuz olacak."
+    },
+    {
+      "id": "VeritaniaFourStoneDeatha",
+      "topic": "Veritania Four Stone Deatha",
+      "en": "The end of the cycle of madness... until next time...",
+      "tr": "Çılgınlık döngüsünün sonu... ta ki bir dahaki sefere..."
+    },
+    {
+      "id": "VeritaniaFourStoneDeathb",
+      "topic": "Veritania Four Stone Deathb",
+      "en": "I thought myself better than you... but you and I are bound to waltz together forever...",
+      "tr": "Kendimi senden üstün sanıyordum... ama sen ve ben sonsuza dek vals yapmaya mahkûmuz..."
+    },
+    {
+      "id": "VeritaniaFourStoneDeathc",
+      "topic": "Veritania Four Stone Deathc",
+      "en": "My only consolation... is that I am not alone in this torture... see you soon...",
+      "tr": "Tek tesellim... bu işkencede yalnız olmamam... yakında görüşürüz..."
+    },
+    {
+      "id": "VeritaniaFourStoneDeathd",
+      "topic": "Veritania Four Stone Deathd",
+      "en": "You stand victorious, your heart's desire... the Atlas provides... your addiction...",
+      "tr": "Zaferle dikiliyorsun, kalbinin arzusu... Atlas sağlar... bağımlılığını..."
+    },
+    {
+      "id": "VeritaniaFourStoneWina",
+      "topic": "Veritania Four Stone Wina",
+      "en": "In death, there is still no escape from your lusts.",
+      "tr": "Ölümde bile şehvetlerinden kaçış yok."
+    },
+    {
+      "id": "VeritaniaFourStoneWinb",
+      "topic": "Veritania Four Stone Winb",
+      "en": "A glutton for punishment.",
+      "tr": "Cezaya doymayan biri."
+    },
+    {
+      "id": "VeritaniaFourStoneWinc",
+      "topic": "Veritania Four Stone Winc",
+      "en": "Pride preceded the fall.",
+      "tr": "Düşüşten önce kibir vardı."
+    },
+    {
+      "id": "VeritaniaResponseToSirus0",
+      "topic": "Veritania Response To Sirus 0",
+      "en": "There is one who has transcended all mortal vice.",
+      "tr": "Bütün ölümlü ayıpları aşmış biri var."
+    },
+    {
+      "id": "VeritaniaResponseToSirus2",
+      "topic": "Veritania Response To Sirus 2",
+      "en": "None stand fit to judge one such as he.",
+      "tr": "Onun gibisini yargılamaya kimse layık değil."
+    },
+    {
+      "id": "VeritaniaResponseToSirus3",
+      "topic": "Veritania Response To Sirus 3",
+      "en": "Sirus sits in judgement of all mankind.",
+      "tr": "Sirus tüm insanlığın yargıcıdır."
+    },
+    {
+      "id": "VeritaniaResponseToSirus4",
+      "topic": "Veritania Response To Sirus 4",
+      "en": "Pride and gluttony will be cleansed from this world.",
+      "tr": "Kibir ve oburluk bu dünyadan arındırılacak."
+    },
+    {
+      "id": "VeritaniaResponseToSirus5",
+      "topic": "Veritania Response To Sirus 5",
+      "en": "Sirus was once a mortal man with vices like any other, but they consumed his humanity, leaving him pure.",
+      "tr": "Sirus bir zamanlar herkes gibi kusurları olan ölümlü bir adamdı ama o kusurlar insanlığını tüketti ve geriye saflık kaldı."
+    },
+    {
+      "id": "VeritaniaResponseToSirus6",
+      "topic": "Veritania Response To Sirus 6",
+      "en": "What use is the war against vice in a dead world?",
+      "tr": "Ölü bir dünyada kusurlara karşı savaşın ne faydası var?"
+    },
+    {
+      "id": "VeritaniaResponseToSirus7",
+      "topic": "Veritania Response To Sirus 7",
+      "en": "You've doomed us all, exile.",
+      "tr": "Hepimizi mahvettin, sürgün."
+    },
+    {
+      "id": "VeritaniaGlyph1",
+      "topic": "Veritania Glyph 1",
+      "en": "This so-called 'Atlas' makes me uneasy. When the Elder and the Shaper fought for dominion, their territories made a certain violent sense. There was a known purpose behind the miscreations we fought. Now that those purposes are gone, these lands have reverted to a primordial malleable clay which seems to offer up our very desires as offering and appeasement.\r\n\r\nLong ago, before I was exiled, indeed before I truly knew the uncouth adult realities of humanity, I wandered a hall of mirrors at a carnival in Theopolis. By flickering torchlight, I saw myself reflected into infinity, finally obscured not by any horizon, but by the darkening and shrinking of my own image as it grew more and more distant behind echoes of itself.\r\n\r\nThe mists of the Atlas are the same. There is no fog, no humidity, no obscuring and coiling haze. There is only my will, my thoughts, and my expectations, reflected as countless echoes through a vast and immeasurable space. A pure being might make this a paradise, but we are mortal, and brimming with vices.\r\n\r\nDesire is the true enemy here.\r\n\r\nVeritania the Disciplined",
+      "tr": "Sözde \"Atlas\" beni huzursuz ediyor. Elder ile Shaper hâkimiyet için savaştığında toprakları kanlı da olsa bir anlam taşıyordu. Savaştığımız yaratıkların ardında bilinen bir amaç vardı. O amaçlar ortadan kalkınca bu topraklar ilkel, biçimlenebilir bir çamura dönüştü; sanki arzularımızı bize kurban ve rüşvet olarak sunuyor.\r\n\r\nÇok önce, sürgüne gönderilmeden, hatta insanlığın kaba yetişkin gerçeklerini tam öğrenmeden, Theopolis'te bir panayırda aynalar salonunda gezmiştim. Titreyen meşale ışığında kendimi sonsuza kadar yansırken gördüm. Sonunda beni gizleyen bir ufuk değildi; kendi görüntümün kararması ve küçülmesiydi, kendi yankılarının ardında gittikçe uzaklaşırken.\r\n\r\nAtlas'ın sisi de aynı. Sis yok, nem yok, saran, kıvrılan bir pus yok. Yalnızca benim irademin, düşüncelerimin ve beklentilerimin geniş, ölçüsüz bir boşlukta sayısız yankı olarak yansıması var. Saf biri bunu cennete çevirebilirdi ama biz ölümlüyüz ve kusurlarla doluyuz.\r\n\r\nArzu burada gerçek düşman.\r\n\r\nDisiplinli Veritania"
+    },
+    {
+      "id": "VeritaniaGlyph2",
+      "topic": "Veritania Glyph 2",
+      "en": "For a brief time before we lost Sirus, I would have called these fellow exiles friends. Perhaps, even family. A certain bond forms between those who believe they are about to die, and that kept us focused... but we did not die. Sirus sacrificed himself, and we won the day.\r\n\r\nAt what cost? We are drifting apart. Each of us sees that which we desire on the formless horizon, and each of us pursues our own path. I saw Baran continuing his crusade in a righteous wrath, though I know not how many days past, for the sun is false in this place. I suspect each valley I tread has a sun only because I expect it to be hanging in the sky. Does each valley only have a sky because I expect that, too? I no longer believe anything at all.\r\n\r\nI would not call myself bitter, but I do see the others descending, while I remain steadfast in my convictions. Drox believes he can forge a new land here, with himself as king. His pride draws him ever further from me. Al-Hezmin seeks to hone his skills against ever more dangerous enemies in a vain attempt to be more powerful than Drox and Baran, a curious kind of envy that poisons both his soul and the land around him.\r\n\r\nThey are all becoming disgusting.\r\n\r\nVeritania the Principled",
+      "tr": "Sirus'u kaybetmeden önce kısa bir süre bu sürgünlere dost diyebilirdim. Belki aile bile. Öleceğine inananlar arasında bir bağ oluşur, bizi odaklı tutan da buydu... ama ölmedik. Sirus kendini feda etti ve günü biz kazandık.\r\n\r\nHangi bedelle? Birbirimizden uzaklaşıyoruz. Her birimiz şekilsiz ufukta arzuladığını görüyor ve kendi yoluna gidiyor. Baran'ın haklı bir öfkeyle haçlı seferine devam ettiğini gördüm, kaç gün önce olduğunu bilmiyorum; çünkü burada güneş yalan. Bastığım her vadide güneşin olması yalnızca gökte olmasını beklediğim içindir diye düşünüyorum. Her vadide gökyüzü de mi yalnızca ben beklediğim için var? Artık hiçbir şeye inanmıyorum.\r\n\r\nKendime acı demezdim ama diğerlerinin alçaldığını görüyorum, ben ise inançlarımda sağlam duruyorum. Drox burada kendi krallığını kurabileceğine inanıyor, kral kendisi olacak. Kibri onu benden gittikçe uzaklaştırıyor. Al-Hezmin yeteneklerini gittikçe tehlikeli düşmanlarla biliyor, Drox ve Baran'dan güçlü olmaya çalışıyor; kıskançlığın tuhaf bir türü bu, hem ruhunu hem etrafındaki toprağı zehirliyor.\r\n\r\nHepsi iğrençleşiyor.\r\n\r\nİlkeli Veritania"
+    },
+    {
+      "id": "VeritaniaGlyph3",
+      "topic": "Veritania Glyph 3",
+      "en": "I understand now. I must serve as the moral heart of this place. The others are lost in their own gluttonous pursuits. They have become naught but delusional addicts lost in a haze of indulgence, and the thought of them makes me nauseous.\r\n\r\nI continue to fight the horrors out of the mists because I must keep them in check. The pure require strength to impose order on a chaotic world, and I cannot allow the likes of Al-Hezmin or Drox to spread their filthy vices.\r\n\r\nYes, I am the only one among us free of the hall of mirrors. I am the only one still thinking clearly. I have to get us out of here before it is too late... I am the only one that can save us.\r\n\r\nVeritania the Pure",
+      "tr": "Şimdi anlıyorum. Burada ahlakın kalbi ben olmalıyım. Diğerleri kendi oburluk peşinde kayboldu. Şimdi şımarıklık sisinde yitmiş hayalperest bağımlılardan başka bir şey değiller; düşünmek bile midemi bulandırıyor.\r\n\r\nSisin içinden çıkan dehşetlerle savaşmaya devam ediyorum, çünkü onları dizginlemem gerek. Saflar kaosa düzen getirmek için güce ihtiyaç duyar; Al-Hezmin ya da Drox gibilerin pis ayıplarını yaymasına izin veremem.\r\n\r\nEvet, içimizde aynalar salonundan kurtulan tek kişi benim. Hâlâ net düşünebilen tek kişi benim. Çok geç olmadan bizi buradan çıkarmalıyım... Bizi kurtarabilecek tek kişi benim.\r\n\r\nArı Veritania"
+    },
+    {
+      "id": "VeritaniaGlyph4",
+      "topic": "Veritania Glyph 4",
+      "en": "Loathsome, foul creatures! This 'Atlas' is infested with vice. In every direction, they emerge from the mists, dancing, laughing, eating, drinking, and cavorting in grotesque exaggeration of mortal frailties. The smack of their lips as they chew grates on my ears, the gulps from their bulging throats as they down their wine fills me with fury, and the embrace of coins and jewels and golden treasure makes me shudder.\r\n\r\nDo you not see how repugnant you are? Stop consuming, stop partaking, and look at the abomination you have become! Every morsel you stuff down your gullet and every lie you tell yourself just makes you that much more monstrous. You are changing. You are misshapen. Your mouth bulges and grows, your eyes bulge, and your hands bloat. Do you not see yourself?!\r\n\r\nI shall save you from your own vices by purging your weakness.\r\n\r\nVeritania the Redeemer",
+      "tr": "İğrenç, pis yaratıklar! Bu \"Atlas\" ayıplarla kaynıyor. Her yönden sisin içinden çıkıyorlar; dans ediyor, gülüyor, yiyor, içiyor, ölümlü zaaflarını iğrenç biçimde abartarak eğleniyorlar. Çiğnerken dudaklarının şapırtısı kulaklarımı tırmalıyor, şarap yuttukça şişen boğazlarının yutkunması beni öfkelendiriyor, sikke, mücevher ve altın hazineye sarılışları ise tüylerimi diken diken ediyor.\r\n\r\nNe kadar iğrenç olduğunu görmüyor musun? Tüketmeyi bırak, katılmayı bırak, dönüştüğün şu iğrençliğe bak! Boğazından indirdiğin her lokma ve kendine söylediğin her yalan seni daha da canavarlaştırıyor. Değişiyorsun. Biçimin bozuluyor. Ağzın şişip büyüyor, gözlerin fırlıyor, ellerin kabarıyor. Kendini görmüyor musun?!\r\n\r\nSeni kendi ayıplarından, zaafını temizleyerek kurtaracağım.\r\n\r\nKurtarıcı Veritania"
+    }
+  ]
+}

@@ -1,0 +1,1278 @@
+{
+  "npc": "Kirac",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "KiracEnterTemplarCourts",
+      "topic": "Kirac Enter Templar Courts",
+      "en": "The Courts haven't been secured yet. Be ready for a tussle. The abominations left in Kitava's wake have gone slack-jawed since his destruction, but they're still prone to fly into rages if provoked.",
+      "tr": "Courts henüz güvenli değil. Kapışmaya hazır ol. Kitava'nın ardında bıraktığı yaratıklar o yok olduktan sonra ağızları açık kaldı ama kışkırtılırlarsa hâlâ çıldırmaya meyilliler."
+    },
+    {
+      "id": "KiracEnterReliquary",
+      "topic": "Kirac Enter Reliquary",
+      "en": "The Vault of Venarius has been sealed for years. There's no telling what might be inside.",
+      "tr": "Vault of Venarius yıllardır mühürlü. İçinde ne olduğu belli değil."
+    },
+    {
+      "id": "KiracReliquaryPressurePlate",
+      "topic": "Kirac Reliquary Pressure Plate",
+      "en": "I'll stand on this one. You stand on the other, exile!",
+      "tr": "Ben şuraya geçeyim. Sen öbürüne geç, sürgün!"
+    },
+    {
+      "id": "KiracIntroduction",
+      "topic": "Kirac Introduction",
+      "en": "Kirac's my name, tracker and officer in Oriath's new Citizen Vanguard. We're the front line, ensuring the likes of Kitava and Innocence never blindside us again. The Templar kept the true nature of the world hidden from the populace, but now the rhoa's out of the sack, and we'll keep both eyes open. Or the one eye open, in my case.",
+      "tr": "Adım Kirac, Oriath'ın yeni Citizen Vanguard'ında izci ve subayım. Biz ön safız; Kitava ve Innocence gibilerin bir daha bizi gafil avlamasına izin vermeyeceğiz. Tapınakçılar dünyanın gerçek yüzünü halktan sakladı ama artık rhoa çuvaldan çıktı, iki gözümüzü de açık tutacağız. Benim durumumda tek gözü."
+    },
+    {
+      "id": "KiracMapDeviceQuest",
+      "topic": "Kirac Map Device Quest",
+      "en": "I'll come right out with it, Godslayer. I have a problem, and you may be the only one that can help. \r\n\r\nMy younger brother, Baran, fell in with a radical by the name of Zana Caeserius some time ago. She's a bit of a famous one in certain parts. Many who have worked with her have ended up two pews short of a congregation, ranting and raving on street corners or accosting random citizens... you can see the cause for my concern. I've reason to believe she was working out of an old Templar Laboratory off the Square. Head there with me now.",
+      "tr": "Lafı dolandırmayacağım, Godslayer. Bir sorunum var ve belki de yardım edebilecek tek kişi sensin.\r\n\r\nKüçük kardeşim Baran, bir süre önce Zana Caeserius diye bir radikale kapıldı. Bazı çevrelerde biraz meşhur. Onunla çalışanların çoğu kafayı üşütüp sokak köşelerinde bağırıp çağırıyor ya da rastgele vatandaşlara sataşıyor... endişemin nedenini anlarsın. Meydan'ın yakınındaki eski bir Tapınakçı Laboratuvarı'ndan çalıştığına inanmak için sebeplerim var. Şimdi benimle oraya git."
+    },
+    {
+      "id": "KiracExplosionReaction",
+      "topic": "Kirac Explosion Reaction",
+      "en": "By the muscular golden arse of Innocence! What was that?!",
+      "tr": "Innocence'ın kaslı altın kıçı aşkına! O da neydi?!"
+    },
+    {
+      "id": "KiracOnExplosion",
+      "topic": "Kirac On Explosion",
+      "en": "My brother spoke of a device like that in his letters. He said they used it to open passage to distant lands, whatever that means... However it works, it's clearly dangerous if it can explode in such a manner. We must do our work somewhere away from civilians. I'm going to requisition a team of tinkerers and engineers. Using the notes in this laboratory, we can construct a similar device. Your hideout will do nicely as a base of operations. Yes, I know where it is. I came up the ranks as a tracker, mind you.",
+      "tr": "Kardeşim mektuplarında böyle bir cihazdan söz etmişti. Uzak diyarlara geçit açmakta kullandıklarını yazmıştı, ne demekse... Nasıl çalışırsa çalışsın, böyle patlayabiliyorsa tehlikeli. İşimizi sivillerden uzak bir yerde yapmalıyız. Bir ekip tamirci ve mühendis görevlendireceğim. Bu laboratuvardaki notlarla benzer bir cihaz yapabiliriz. Senin sığınağın harekât üssü olarak işimizi görür. Evet, nerede olduğunu biliyorum. Unutma, rütbeleri izci olarak tırmandım."
+    },
+    {
+      "id": "KiracKeyQuest",
+      "topic": "Kirac Key Quest",
+      "en": "Rumour has it this was built by order of a previous High Templar, the name of Venarius. If the impossible components we need are anywhere in our mortal realm, they would be in the Vault of Venarius in the Reliquary.\r\n\r\nWe're going to need to find the key to that Vault. Dominus was the next High Templar, and thus the one who declared his predecessor's pursuits heretical and had them sealed as blasphemous. A load of manure to secure the secrets for himself, no doubt. A man like him would have kept the key close. My gut tells me it's likely in his old office in the Templar Courts. Let's head there.",
+      "tr": "Söylentiye göre burası, Venarius adlı eski bir Yüce Tapınakçı'nın emriyle yapılmış. İhtiyacımız olan imkânsız parçalar bu ölümlü diyarda bir yerdeyse Reliquary'deki Vault of Venarius'tadır.\r\n\r\nO Vault'un anahtarını bulmamız gerekecek. Sonraki Yüce Tapınakçı Dominus'tu ve selefinin uğraşlarını sapkınlık ilan edip küfür diye mühürleten oydu. Sırları kendine saklamak için saçma sapan bir bahane, şüphesiz. Onun gibi bir adam anahtarı yakınında tutardı. İçgüdüm, Templar Courts'taki eski ofisinde olduğunu söylüyor. Oraya gidelim."
+    },
+    {
+      "id": "KiracCourtsEnter",
+      "topic": "Kirac Courts Enter",
+      "en": "Search and destroy, men. We'll clear a path!",
+      "tr": "Ara ve yok et, adamlar. Yolu temizleyeceğiz!"
+    },
+    {
+      "id": "KiracFindOffice",
+      "topic": "Kirac Find Office",
+      "en": "There's the office of the man himself. Search his desk.",
+      "tr": "İşte adamın kendi ofisi. Masasını ara."
+    },
+    {
+      "id": "KiracFoundKey",
+      "topic": "Kirac Found Key",
+      "en": "That's what we need. Let's head to the Reliquary on the other side of Oriath Square.",
+      "tr": "İşte ihtiyacımız olan bu. Oriath Square'in öbür tarafındaki Reliquary'ye gidelim."
+    },
+    {
+      "id": "KiracVaultOpen",
+      "topic": "Kirac Vault Open",
+      "en": "There's a haunting odour in the air... be wary.",
+      "tr": "Havada ürkütücü bir koku var... dikkatli ol."
+    },
+    {
+      "id": "KiracVaultEnter",
+      "topic": "Kirac Vault Enter",
+      "en": "Men! Kill everything that moves... except us.",
+      "tr": "Adamlar! Kımıldayan her şeyi öldürün... bizden başka."
+    },
+    {
+      "id": "KiracPartsFound",
+      "topic": "Kirac Parts Found",
+      "en": "Hurts my eye just to look at. Those are definitely what we're looking for. Angles that don't make sense, shapes that shouldn't exist, and corners to trap the sight. Let's install these in the device and see what happens. Meet me in your hideout, exile.",
+      "tr": "Bakmak bile gözümü acıtıyor. Aradığımız şeyler bunlar kesin. Mantıksız açılar, var olmaması gereken şekiller, görüşü tuzağa düşüren köşeler. Bunları cihaza takalım, bakalım ne olacak. Seninle sığınağında buluşuruz, sürgün."
+    },
+    {
+      "id": "KiracRebuildMapDevice",
+      "topic": "Kirac Rebuild Map Device",
+      "en": "I think I can put the pieces together by following the plans we found. Careful now. This should either work perfectly, or explode. Based on what we've seen, it might even do both.",
+      "tr": "Bulduğumuz planları izleyerek parçaları birleştirebileceğimi düşünüyorum. Dikkatli ol. Bu ya mükemmel çalışacak ya da patlayacak. Gördüklerimize bakılırsa ikisini birden bile yapabilir."
+    },
+    {
+      "id": "KiracOfferMap",
+      "topic": "Kirac Offer Map",
+      "en": "The device seems stable now, though I've no inkling where its portals may lead. My instinct as a tracker usually gives me some sense of direction, but I just feel light-headed when I think about it... Baran's last letter included a small crudely hewn stone map so that I might follow him if anything happened. The carvings didn't make sense at the time, but now I understand.\r\n\r\nPut this map in the machine. Somehow, I'm certain it's our destination.",
+      "tr": "Cihaz artık kararlı görünüyor ama portallarının nereye açıldığı hakkında fikrim yok. İzci içgüdüm genelde bana bir yön duygusu verir ama bunu düşündükçe yalnızca başım dönüyor... Baran'ın son mektubunda, başına bir şey gelirse peşinden gelebileyim diye kabaca yontulmuş küçük bir taş harita vardı. Oymalar o zaman anlamsızdı ama şimdi anlıyorum.\r\n\r\nBu haritayı makineye yerleştir. Nedense varış noktamızın orası olduğundan eminim."
+    },
+    {
+      "id": "KiracUnlockAtlas",
+      "topic": "Kirac Unlock Atlas",
+      "en": "I found a specialised map in the Templar Laboratory near the old device. I believe we can fill it out to keep track of our progress.",
+      "tr": "Eski cihazın yakınındaki Tapınakçı Laboratuvarı'nda özel bir harita buldum. İlerlememizi izlemek için doldurabileceğimizi düşünüyorum."
+    },
+    {
+      "id": "KiracOnZana1",
+      "topic": "Kirac On Zana 1",
+      "en": "If Caeserius is still alive, I'll track her down, and I'll deliver her in chains for judgement. It's not for me to decide whether skulking around Oriath with mystical technologies that explode is a crime worthy of prison. The new citizen Magistrates will handle that.",
+      "tr": "Caeserius hâlâ hayattaysa onu bulup zincire vurarak yargıya teslim edeceğim. Patlayan mistik teknolojilerle Oriath'ta sinsi sinsi dolaşmanın hapse layık bir suç olup olmadığına karar vermek bana düşmez. Yeni vatandaş Magistrate'leri halledecek."
+    },
+    {
+      "id": "KiracOnZana2",
+      "topic": "Kirac On Zana 2",
+      "en": "I intended to bring Caeserius to the Magistrates, but it sounds like Baran is in real trouble. It runs at odds with my position in the Citizen Vanguard, but I think I've earned some discretion. We should work with her until we rescue my brother.",
+      "tr": "Caeserius'u Magistrate'lere teslim edecektim ama anlaşılan Baran gerçekten başı dertte. Bu Citizen Vanguard'daki konumuma ters düşüyor ama sanırım biraz takdir hakkı kazandım. Kardeşimi kurtarana dek onunla çalışmalıyız."
+    },
+    {
+      "id": "KiracOnZana3",
+      "topic": "Kirac On Zana 3",
+      "en": "Caeserius has a good head on her shoulders. I'm starting to think her reputation as a radical is unearned. By all accounts, regarding this 'Elder' creature she and her exiles defeated, she may have done Wraeclast a service, and nobody's the wiser. Of course, that opinion hinges on whether they're telling the truth, and whether my brother can be saved.",
+      "tr": "Caeserius'un aklı başında. Radikal ünü hak edilmemiş olmaya başladı bana. Anlaşıldığı kadarıyla onun ve sürgünlerinin yendiği \"Elder\" yaratığı konusunda Wraeclast'a bir iyilik yapmış olabilir ve kimse bilmiyor. Tabii bu görüş, doğruyu söyleyip söylemediklerine ve kardeşimin kurtarılıp kurtarılamayacağına bağlı."
+    },
+    {
+      "id": "KiracOnZana4",
+      "topic": "Kirac On Zana 4",
+      "en": "In my heart, I do blame her for what happened to Baran. If he was simply dead, that would be one thing, but he's out there suffering eternal madness because of her. I can't deny that bitterness. However, duty calls. The people we've got are it. If we tried to explain all this to the citizen Magistrates, Caeserius would be locked up for her associations with criminals, and we'd all be thrown in an asylum for our wild tales. We must face this 'Sirus' together, all grievances aside.",
+      "tr": "Yüreğimin derinliklerinde Baran'ın başına gelenler için onu suçluyorum. Basitçe ölmüş olsaydı bir şeydi ama o yüzünden orada sonsuz delilik içinde acı çekiyor. Bu kinimi inkâr edemem. Yine de görev çağırıyor. Elimizdeki insanlar bu kadar. Bütün bunları vatandaş Magistrate'lere anlatmaya kalksak Caeserius suçlularla ilişkisi yüzünden hapse atılır, biz de saçma masallarımızla tımarhaneye tıkılırdık. Bu \"Sirus\"la birlikte yüzleşmeliyiz, bütün dertler bir kenarda."
+    },
+    {
+      "id": "KiracOnZana5",
+      "topic": "Kirac On Zana 5",
+      "en": "I'll keep my own counsel on the topic of Zana, thank you. Uh, Caeserius, rather. However, it seems someone reported to the Magistrates that she's innocent of all her supposed underhanded activities... funny that.",
+      "tr": "Zana konusunda fikrimi kendime saklıyorum, sağ ol. Şey, Caeserius, yani. Gerçi Magistrate'lere biri onun bütün sözde sinsi faaliyetlerinden masum olduğunu bildirmiş... ne ilginç."
+    },
+    {
+      "id": "KiracOnBaran0",
+      "topic": "Kirac On Baran 0",
+      "en": "Baran sent me letters. He wrote that he was embarking on an expedition with Caeserius and several skilled exiles. Kitava's temper tantrum kept me from Oriath, but my brother should have long since returned by now. I know that searching for one man's brother is an inconsequential task for a Godslayer, but I have a bad feeling about this.",
+      "tr": "Baran bana mektup gönderdi. Caeserius ve birkaç yetenekli sürgünle bir keşif gezisine çıktığını yazmıştı. Kitava'nın öfke nöbeti beni Oriath'tan uzak tuttu ama kardeşim çoktan dönmüş olmalıydı. Bir Godslayer için bir adamın kardeşini aramak önemsiz bir iş, biliyorum ama bu konuda içimde kötü bir his var."
+    },
+    {
+      "id": "KiracOnBaran1",
+      "topic": "Kirac On Baran 1",
+      "en": "I knew I should have dropped everything and come back when he first wrote to me that he'd fallen in with that radical. We'll find him. Set this right.",
+      "tr": "O radikale kapıldığını ilk yazdığında her şeyi bırakıp dönmem gerektiğini biliyordum. Onu bulacağız. Bunu düzelt."
+    },
+    {
+      "id": "KiracOnBaran2",
+      "topic": "Kirac On Baran 2",
+      "en": "He's in trouble, but he's got us looking out for him. Use my skills. With my help, you can track him down in no time.",
+      "tr": "Başı dertte ama onu kollayan biz varız. Becerilerimi kullan. Yardımımla onu çabucak bulursun."
+    },
+    {
+      "id": "KiracOnBaran3",
+      "topic": "Kirac On Baran 3",
+      "en": "You actually saw my brother? He's alive? Then finding his sanctuary is our next move.",
+      "tr": "Kardeşimi gerçekten gördün mü? Yaşıyor mu? O zaman bir sonraki hamlemiz sığınağını bulmak."
+    },
+    {
+      "id": "KiracOnBaran4",
+      "topic": "Kirac On Baran 4",
+      "en": "It sounds like he's a bit out of sorts. Let's continue to pursue him. I just know that he can be saved, exile.",
+      "tr": "Biraz kendinde değil gibi. Peşinde olmaya devam edelim. Kurtarılabileceğini biliyorum, sürgün."
+    },
+    {
+      "id": "KiracOnBaran5",
+      "topic": "Kirac On Baran 5",
+      "en": "So that's it then. Baran can't be saved. Caeserius... did she understand the costs? Did she know the fate she was consigning my brother to? I've no small bitterness over how far she went to try to save her father, yet here we are, abandoning my brother to eternal madness. There's nothing to be done about it, but it still burns.",
+      "tr": "Demek bu kadar. Baran kurtarılamaz. Caeserius... bedelini anlamış mıydı? Kardeşimi nasıl bir akıbete mahkûm ettiğini biliyor muydu? Babasını kurtarmak için ne kadar ileri gittiğine kinim az değil, ama işte buradayız, kardeşimi sonsuz deliliğe terk ediyoruz. Yapılacak bir şey yok ama yine de yakıyor."
+    },
+    {
+      "id": "KiracOnBaran6",
+      "topic": "Kirac On Baran 6",
+      "en": "Even after all that's happened, I find myself unable to move on. Keep pursuing Baran, exile. Let's keep trying to save him. We won't fall into the same madness, either, because I'll stay out here in the real world. I'm the one with the desire, and you're the one with the strength. If we keep the two separate, the Atlas can't trap us.\r\n\r\nAnd one day, we'll find a way to save him.",
+      "tr": "Bunca olandan sonra bile ilerleyemiyorum. Baran'ın peşinden gitmeye devam et, sürgün. Onu kurtarmayı denemeye devam edelim. Biz de aynı çılgınlığa düşmeyiz, çünkü ben burada, gerçek dünyada kalacağım. Arzu bende, güç sende. İkisini ayrı tutarsak Atlas bizi hapsedemez.\r\n\r\nVe bir gün onu kurtarmanın yolunu buluruz."
+    },
+    {
+      "id": "KiracPostFightEndQuest",
+      "topic": "Kirac Post Fight End Quest",
+      "en": "Seems enough was enough. The Vanguard undertook the largest evacuation in history... hundreds of ships... and Oriath has been abandoned. After the domination of the Templar, then the crackdown under Innocence, then the slaughter at Kitava's hands, and finally the ruination by Sirus, it's clear our little island is no place for men to live. Even cursed, one could say, though we are not entirely blameless for those disasters.\r\n\r\nNo small irony that the Oriathan people now depend upon the Karui we once enslaved. I always said that if you kick a rhoa in the arse, one day, it'll kick you in the head, but I underestimated the honour of our new hosts. They're different after the death of their gods... and we are, too, after the departure of ours. I wasn't a believer, but I can feel it. We're on our own now.\r\n\r\nWe're going to have to work together to face what comes next...",
+      "tr": "Yeter dendiği anlaşılıyor. Vanguard tarihin en büyük tahliyesini yaptı... yüzlerce gemi... ve Oriath terk edildi. Tapınakçıların hâkimiyeti, sonra Innocence'ın baskısı, sonra Kitava'nın katliamı ve sonunda Sirus'un yıkımından sonra küçük adamızın insanların yaşayacağı bir yer olmadığı ortada. Lanetli bile denebilir, gerçi o felaketlerde tamamen suçsuz değiliz.\r\n\r\nOriathlıların artık bir zamanlar köleleştirdiğimiz Karui'lere bağımlı olması küçümsenmeyecek bir ironi. Hep derdim, rhoa'yı kıçından tekmelersen bir gün seni kafandan tekmeler diye ama yeni ev sahiplerimizin onurunu hafife almışım. Tanrılarının ölümünden sonra farklılar... biz de ötekilerinin gidişinden sonra öyleyiz. İnançlı biri değildim ama hissedebiliyorum. Artık yalnızız.\r\n\r\nSıradaki şeyle yüzleşmek için birlikte çalışmamız gerekecek..."
+    },
+    {
+      "id": "KiracForbidReliquaryEarly",
+      "topic": "Kirac Forbid Reliquary Early",
+      "en": "No sense in visiting the Vault without the key from Dominus' private office in the Courts.",
+      "tr": "Courts'taki Dominus'un özel ofisinden anahtarı almadan Vault'u ziyaret etmenin anlamı yok."
+    },
+    {
+      "id": "KiracFirstTrackFortress",
+      "topic": "Kirac First Track Fortress",
+      "en": "Caeserius is a skilled cartographer, but she hasn't got martial understanding of the terrain. If I was looking to build a fortress, I know where I'd place it. I've marked it on your Atlas. She might be able to get you there.",
+      "tr": "Caeserius yetenekli bir haritacı ama arazi hakkında askeri bir kavrayışı yok. Ben kale kuracak olsam yerini bilirim. Atlas'ına işaretledim. Seni oraya götürebilir."
+    },
+    {
+      "id": "KiracTrackFortressRepeat",
+      "topic": "Kirac Track Fortress Repeat",
+      "en": "Judging by the trail of our quarry, I'd wager on a stronghold... there. I've marked it on your Atlas. Caeserius might be able to get you there.",
+      "tr": "Avımızın izine bakılırsa şuraya bir kale olduğuna bahse girerim. Atlas'ına işaretledim. Caeserius seni oraya götürebilir."
+    },
+    {
+      "id": "KiracPreSirusFight",
+      "topic": "Kirac Pre Sirus Fight",
+      "en": "My brother may be lost, but I'll see this through to the end, in memory of him.",
+      "tr": "Kardeşim kaybolmuş olabilir ama onun anısına bunu sonuna kadar götüreceğim."
+    },
+    {
+      "id": "KiracSavesZana",
+      "topic": "Kirac Saves Zana",
+      "en": "Zana!",
+      "tr": "Zana!"
+    },
+    {
+      "id": "KiracWounded",
+      "topic": "Kirac Wounded",
+      "en": "Leave me... Oriath needs you!",
+      "tr": "Beni bırak... Oriath'ın sana ihtiyacı var!"
+    },
+    {
+      "id": "KiracKillingSirusOne",
+      "topic": "Kirac Killing Sirus One",
+      "en": "I've got him!",
+      "tr": "Yakaladım onu!"
+    },
+    {
+      "id": "KiracKillingSirusTwo",
+      "topic": "Kirac Killing Sirus Two",
+      "en": "Oh no you don't!",
+      "tr": "Ah, yok öyle yağma!"
+    },
+    {
+      "id": "KiracKillingSirusThree",
+      "topic": "Kirac Killing Sirus Three",
+      "en": "You're not getting away.",
+      "tr": "Kaçamazsın."
+    },
+    {
+      "id": "KiracKillingSirusFour",
+      "topic": "Kirac Killing Sirus Four",
+      "en": "Now, Zana!",
+      "tr": "Şimdi, Zana!"
+    },
+    {
+      "id": "KiracKillingSirusFive",
+      "topic": "Kirac Killing Sirus Five",
+      "en": "Now!",
+      "tr": "Şimdi!"
+    },
+    {
+      "id": "KiracKaruiArchipelagoGossip",
+      "topic": "Kirac Karui Archipelago Gossip",
+      "en": "Some say the Citizen Vanguard failed in its mission, but I say we succeeded, and wildly so. Oriath may have been ruined, but its people will live on, because you and I were out there in the wild unknown facing dangers that would have destroyed all of Wraeclast otherwise.\r\n\r\nLife in the Karui Archipelago will be tough, but we've been through worse many times over. We'll be alright.",
+      "tr": "Kimileri Citizen Vanguard'ın görevinde başarısız olduğunu söylüyor, ben ise başardığımızı, hem de fazlasıyla başardığımızı söylüyorum. Oriath harap olmuş olabilir ama halkı yaşayacak, çünkü sen ve ben orada, vahşi bilinmezde, aksi halde bütün Wraeclast'ı yok edecek tehlikelerle yüzleştik.\r\n\r\nKarui Archipelago'daki hayat zor olacak ama çok daha kötüsünü defalarca yaşadık. İyi olacağız."
+    },
+    {
+      "id": "KiracFoundWatchstone",
+      "topic": "Kirac Found Watchstone",
+      "en": "Got to be what we're looking for.",
+      "tr": "Aradığımız şey bu olmalı."
+    },
+    {
+      "id": "KiracCombatRandom",
+      "topic": "Kirac Combat Random",
+      "en": "One good eye is all I need!",
+      "tr": "Tek sağlam göz yeter bana!"
+    },
+    {
+      "id": "KiracCombat1",
+      "topic": "Kirac Combat 1",
+      "en": "One good eye is all I need!",
+      "tr": "Tek sağlam göz yeter bana!"
+    },
+    {
+      "id": "KiracCombat2",
+      "topic": "Kirac Combat 2",
+      "en": "For Oriath!",
+      "tr": "Oriath için!"
+    },
+    {
+      "id": "KiracCombat3",
+      "topic": "Kirac Combat 3",
+      "en": "For Oriath!",
+      "tr": "Oriath için!"
+    },
+    {
+      "id": "KiracCombat4",
+      "topic": "Kirac Combat 4",
+      "en": "Not in my city!",
+      "tr": "Benim şehrimde olmaz!"
+    },
+    {
+      "id": "KiracCombat5",
+      "topic": "Kirac Combat 5",
+      "en": "Not in my city!",
+      "tr": "Benim şehrimde olmaz!"
+    },
+    {
+      "id": "KiracCombat6",
+      "topic": "Kirac Combat 6",
+      "en": "Abominations!",
+      "tr": "Yaratıklar!"
+    },
+    {
+      "id": "KiracCombat7",
+      "topic": "Kirac Combat 7",
+      "en": "Abominations!",
+      "tr": "Yaratıklar!"
+    },
+    {
+      "id": "KiracOnTheEnvoy",
+      "topic": "Kirac On The Envoy",
+      "en": "This might sound naive, but any entity we run into out there that doesn't immediately try to eat us or drive us insane is a win in my book. We need to learn all we can. Scrutinize every word The Envoy says. The fate of the world may one day hinge upon it.",
+      "tr": "Safça gelebilir ama orada karşılaştığımız ve hemen bizi yemeye ya da çıldırtmaya kalkmayan her varlık bana göre kazanç. Öğrenebildiğimiz her şeyi öğrenmeliyiz. Envoy'un söylediği her kelimeyi irdele. Dünyanın kaderi bir gün buna bağlı olabilir."
+    },
+    {
+      "id": "KiracOnTheEnvoyPostMaven",
+      "topic": "Kirac On The Envoy Post Maven",
+      "en": "You've driven away The Maven for the moment, but The Envoy is still around? That's not a good sign. I assumed it served her, but if that isn't true, then we may soon have a bigger problem on our hands...",
+      "tr": "Maven'i şimdilik kovdun ama Envoy hâlâ etrafta mı? İyiye işaret değil. Ona hizmet ettiğini sanıyordum, ama değilse yakında elimizde daha büyük bir sorun olabilir..."
+    },
+    {
+      "id": "KiracOnTheMaven",
+      "topic": "Kirac On The Maven",
+      "en": "Never trust floating women. I learned that the hard way in my second campaign, and the less said about that, the better. If The Maven is trying to communicate with you, learn what you can, but don't let your guard down even for a moment.",
+      "tr": "Havada süzülen kadınlara asla güvenme. Bunu ikinci seferimde en zor yoldan öğrendim ve bu konuda ne kadar az konuşursam o kadar iyi. Maven seninle iletişim kurmaya çalışıyorsa öğrenebildiğini öğren ama bir an bile tetikte olmayı bırakma."
+    },
+    {
+      "id": "KiracOnTheMavenPostBaranKilled",
+      "topic": "Kirac On The Maven Post Baran Killed",
+      "en": "I've told you the job never ends, haven't I? We'll track down the Conquerors, we'll face Sirus, and then we'll figure out the mystery of this Maven entity as well. After that, we'll have a drink, and then we'll get right back to it when the next enemy of mankind appears. That's what I've signed up for, and that's what we'll do.",
+      "tr": "İş asla bitmez demiştim, değil mi? Conqueror'ları bulacağız, Sirus'la yüzleşeceğiz, sonra bu Maven denen varlığın gizemini de çözeceğiz. Sonra bir içki içeceğiz, bir sonraki insanlık düşmanı çıkınca da hemen işe döneceğiz. Bunun için yazıldım ve bunu yapacağız."
+    },
+    {
+      "id": "KiracOnTheMavenPostMavenKilled",
+      "topic": "Kirac On The Maven Post Maven Killed",
+      "en": "After all that, The Maven turns out to be a <i>{young} eldritch entity? I've seen many terrible things in my time, but this... I should be relieved. Instead, I'm filled with apprehension. If <i>{that} was a child, then what kind of powers do her elders possess? What happens when those cosmic fiends finally turn their countless eyes in <i>{our} direction? We are on a very dark path, exile.",
+      "tr": "Bunca şeyden sonra Maven <i>{genç} bir kadim varlık mı çıkıyor? Hayatım boyunca pek çok korkunç şey gördüm ama bu... rahatlamam gerek. Onun yerine içim endişeyle doldu. Eğer <i>{o} bir çocuksa, büyüklerinin ne tür güçleri var? O kozmik canavarlar sayısız gözlerini sonunda <i>{bize} çevirirse ne olur? Çok karanlık bir yoldayız, sürgün."
+    },
+    {
+      "id": "KiracOnBaranResurrection",
+      "topic": "Kirac On Baran Resurrection",
+      "en": "You <i>{saw} Baran? How is that possible, if you slew him? Unless -\r\n\r\nIt's The Maven. It has to be. She's been recreating other powerful creatures of the Atlas for her own amusement. Of course she would do the same to my brother, given his notable strength. None of the creatures out there can challenge him, either, which means The Maven is resurrecting him to watch his fights with <i>{you}, and the Atlas is already the perfect battleground for such a show.\r\n\r\nKeep her entertained, exile. It will give us more time to learn about her. If we can play this right, then perhaps Baran can be saved after all.",
+      "tr": "Baran'ı <i>{gördün} mü? Onu öldürdüysen bu nasıl mümkün? Yoksa -\r\n\r\nMaven bu. Olmak zorunda. Atlas'ın diğer güçlü yaratıklarını kendi eğlencesi için yeniden yaratıyor. Kardeşime de aynısını yapacaktır elbet, güçlü olduğu düşünülürse. Oradaki hiçbir yaratık ona meydan okuyamaz, yani Maven onu <i>{seninle} dövüşlerini izlemek için diriltiyor ve Atlas böyle bir gösteri için zaten mükemmel bir savaş alanı.\r\n\r\nOnu eğlendir, sürgün. Bu bize onu öğrenmek için zaman kazandırır. Bunu doğru oynarsak belki Baran sonuçta kurtarılabilir."
+    },
+    {
+      "id": "KiracOnBaranResurrectionTwo",
+      "topic": "Kirac On Baran Resurrection Two",
+      "en": "I was right. The Maven is capable of resurrecting Baran, and has been doing so to suit her whims. If she is the reason he cannot find peace, then we must either slay her, or convince her to let him go. In either case, we have a very long campaign ahead of us. Stay the course, exile.",
+      "tr": "Haklıydım. Maven Baran'ı diriltebiliyor ve bunu kendi keyfine göre yapıyor. Huzur bulamamasının sebebi oysa ya onu öldürmeliyiz ya da bırakması için ikna etmeliyiz. İki durumda da önümüzde çok uzun bir sefer var. Yoldan sapma, sürgün."
+    },
+    {
+      "id": "KiracOnBaranResurrectionThree",
+      "topic": "Kirac On Baran Resurrection Three",
+      "en": "You've taught The Maven a lesson, but she has not been defeated, if we can ever truly defeat an entity like her. I'm not even certain we can communicate with her on a meaningful level, but I have to maintain hope. Keep playing her games, exile. Maybe one day she will recognise you as a peer, and then perhaps we can ask her to give Baran back to us.",
+      "tr": "Maven'e bir ders verdin ama yenilmedi, onun gibi bir varlığı gerçekten yenebilirsek tabii. Onunla anlamlı bir düzeyde iletişim kurabileceğimizden bile emin değilim ama umudu korumalıyım. Onun oyunlarını oynamaya devam et, sürgün. Belki bir gün seni akranı olarak görür ve o zaman Baran'ı bize geri vermesini isteyebiliriz."
+    },
+    {
+      "id": "KiracToEyeOfTheStorm",
+      "topic": "Kirac To Eye Of The Storm",
+      "en": "Caeserius tells me that Sirus is on the verge of completing a map device. We should have counted on this happening once we prevented the Conquerors from interfering with each other.\r\n\r\nThe device's growing energy has given away the location of a secret citadel hidden within a tremendous storm. Caeserius can get us inside, and, from tracking your encounters with Sirus, I happen to know he isn't currently there. If we can get to his map device and destroy it before he can use it, we might just finish this before it begins.\r\n\r\nThe world is at stake once again. Danger be damned! We're both going with you. If this is the last time we speak, it has been an honour.",
+      "tr": "Caeserius, Sirus'un bir harita cihazını tamamlamak üzere olduğunu söylüyor. Conqueror'ların birbirine karışmasını engelledikten sonra bunun olmasına güvenmeliydik.\r\n\r\nCihazın artan enerjisi, muazzam bir fırtınanın içine gizlenmiş gizli bir kalenin yerini ele verdi. Caeserius bizi içeri sokabilir ve Sirus'la karşılaşmalarını izleyerek şu anda orada olmadığını biliyorum. Kullanmadan önce harita cihazına ulaşıp yok edebilirsek bunu başlamadan bitirebiliriz.\r\n\r\nDünyanın kaderi yine tehlikede. Tehlike batsın! İkimiz de seninle geliyoruz. Bu konuştuğumuz son seferse şeref duydum."
+    },
+    {
+      "id": "KiracOnSirusLives",
+      "topic": "Kirac On Sirus Lives",
+      "en": "Sirus <i>{lives?} I would imagine Caeserius is overjoyed, unless he's as mad as the rest of the Conquerors. I'll keep track of your encounters with him. Maybe we'll be able to figure out where he's been hiding.",
+      "tr": "Sirus <i>{yaşıyor mu?} Caeserius'un çok sevindiğini tahmin ederim, tabii diğer Conqueror'lar kadar delirmediyse. Onunla karşılaşmalarını takip edeceğim. Belki nerede saklandığını çözebiliriz."
+    },
+    {
+      "id": "KiracOnSirusLivesTwo",
+      "topic": "Kirac On Sirus Lives Two",
+      "en": "If my brother spent his last words warning us against Sirus, then he must truly pose a tremendous threat. I hadn't even considered what his storms could do to mankind if they were ravaging Wraeclast instead of the Atlas...",
+      "tr": "Kardeşim son sözlerini bizi Sirus'a karşı uyarmakla geçirdiyse, gerçekten büyük bir tehdit olmalı. Fırtınalarının Atlas yerine Wraeclast'ı kasıp kavurması halinde insanlığa neler yapabileceğini hiç düşünmemiştim..."
+    },
+    {
+      "id": "KiracOnAtlasAwakening",
+      "topic": "Kirac On Atlas Awakening",
+      "en": "There's something happening to the Atlas, exile. When you socketed the fourth Watchstone in a Citadel, something responded. A storm on the horizon... a creek becomes a river... I'm not a man of metaphor, but I don't know how else to describe the crackling feeling of power on the wind. If the Atlas is a sleeping giant, our unknown force out there is slowly waking it.",
+      "tr": "Atlas'a bir şey oluyor, sürgün. Bir Citadel'deki dördüncü Watchstone'u yerleştirdiğinde bir şey karşılık verdi. Ufukta bir fırtına... dere nehre dönüyor... benzetme adamı değilim ama rüzgârdaki o çatırdayan güç hissini başka nasıl anlatacağımı bilmiyorum. Atlas uyuyan bir devse, oradaki bilinmeyen güç onu yavaş yavaş uyandırıyor."
+    },
+    {
+      "id": "KiracOnUnknownAwakener",
+      "topic": "Kirac On Unknown Awakener",
+      "en": "While you've been tracking the Conquerors, I've continually noticed swaths of devastation left by a force unknown. The land reshapes and awakens with riotous power afterwards, so I thought it might simply be a property of the Atlas, but now I see there's a pattern: a storm. There's a storm somewhere out there, massive beyond anything we've ever seen, and roaring with enough force to disintegrate anything in its path. That storm... I'd bet my eye we'll find our enigmatic Awakener right at the centre.",
+      "tr": "Sen Conqueror'ların peşindeyken bilinmeyen bir gücün bıraktığı yıkım izlerini durmadan fark ettim. Sonrasında toprak yeniden şekilleniyor ve çılgın bir güçle uyanıyor, bu yüzden Atlas'ın bir özelliği sanmıştım ama şimdi bir örüntü görüyorum: bir fırtına. Oralarda bir yerde şimdiye dek gördüğümüz hiçbir şeye benzemeyen, önündeki her şeyi paramparça edecek güçte kükreyen kocaman bir fırtına var. O fırtına... gözüme bahse girerim ki muammalı Uyandırıcı'mızı tam merkezinde buluruz."
+    },
+    {
+      "id": "KiracOnSirusDead",
+      "topic": "Kirac On Sirus Dead",
+      "en": "Was he an evil man? I think on it when I'm trying to sleep at night, because it seems the wound he gave me will never fully heal. It itches like rabid mudflies, damn latent disintegration eating away at me about the same speed as the skin naturally grows back...\r\n\r\nOh, but Sirus. I can't imagine being abandoned in darkness for a subjective eternity. I also can't imagine becoming so hollow that I would attack people I loved. I suppose, in the end, it doesn't matter. We did what we had to do... and we will again, when the time comes.",
+      "tr": "Kötü bir adam mıydı? Geceleri uyumaya çalışırken bunu düşünüyorum, çünkü bana verdiği yara hiç tam iyileşmeyecek gibi. Kuduz çamur sinekleri gibi kaşınıyor, o lanet gizli çözülme deri doğal olarak yenilenirken bile beni aynı hızda yiyor...\r\n\r\nAh, ama Sirus. Öznel bir sonsuzluk boyunca karanlıkta terk edilmeyi hayal edemiyorum. Sevdiğim insanlara saldıracak kadar boşalmayı da hayal edemiyorum. Sanırım sonunda fark etmiyor. Yapmamız gerekeni yaptık... ve zamanı gelince yine yapacağız."
+    },
+    {
+      "id": "KiracOnNiko",
+      "topic": "Kirac On Niko",
+      "en": "He's loyal, but unsuitable for duty, for obvious reasons. Sometimes wish I had a hat with a light on it myself. I tend to stumble in the night on the way to the latrine. But perhaps it's best I not risk my one good eye with an open flame.",
+      "tr": "Sadık ama belli sebeplerle göreve uygun değil. Bazen keşke ışıklı bir şapkam olsa diye düşünüyorum. Geceleri tuvalete giderken tökezliyorum. Ama belki tek sağlam gözümü açık alevle riske atmasam iyi olur."
+    },
+    {
+      "id": "KiracOnNavali",
+      "topic": "Kirac On Navali",
+      "en": "Navali is dead, as I understand it. Or somewhere between life and death. I asked her if Hinekora could save Baran by doing the same for him, and Navali... she spoke with anger for the first and only time I've ever heard. One word: <i>{fool!}\r\n\r\nIt never occurred to me that her endless living death might be... painful.",
+      "tr": "Anladığım kadarıyla Navali öldü. Ya da yaşamla ölüm arasında bir yerde. Hinekora'nın Baran için de aynısını yapıp yapamayacağını sordum ve Navali... şimdiye dek duyduğum tek seferlik öfkeyle konuştu. Tek bir kelime: <i>{Aptal!}\r\n\r\nSonsuz yaşayan ölümünün... acı verici olabileceği hiç aklıma gelmemişti."
+    },
+    {
+      "id": "KiracOnJun",
+      "topic": "Kirac On Jun",
+      "en": "That one's a bottled up flask of rage, if I've ever seen it. I've known some good men who've suffered the same. When certain things happen to a soldier on the campaign trail, he returns home changed. Civilians will never understand. Let her work through her pain and revenge before we ask her to help us with the Conquerors.",
+      "tr": "O, görmüş geçirmiş bir öfke şişesi. Aynı şeyi yaşamış birkaç iyi adam tanıdım. Bir askere sefer yolunda bazı şeyler olduğunda eve değişmiş döner. Siviller bunu asla anlamaz. Conqueror'lar konusunda bizden yardım istemeden önce acısını ve intikamını yaşamasına izin verelim."
+    },
+    {
+      "id": "KiracOnHelena",
+      "topic": "Kirac On Helena",
+      "en": "Never trusted a Blackguard in my life. Reformed or not. Never have, never will. That bastard Gravicius and his psychotic disciple Cameria... but I suppose I shouldn't blame Helena for that. Just rankles me that he's still got my eye.",
+      "tr": "Hayatımda hiçbir Blackguard'a güvenmedim. Islah olmuş olsun olmasın. Güvenmedim, güvenmem. O piç Gravicius ve psikopat müridi Cameria... ama sanırım bunun için Helena'yı suçlamamalıyım. Gözümü hâlâ onun elinde tutması canımı sıkıyor."
+    },
+    {
+      "id": "KiracOnEinhar",
+      "topic": "Kirac On Einhar",
+      "en": "Being a tracker myself, I'm no stranger to the hunt, but him - he embodies the hunt, and nothing else. I tried to ask for his aid in chasing down the Conquerors, but it was impossible to get a straight answer out of him. I was given the distinct impression that he encounters them regularly while cavorting out in the wilds. He thinks... <i>{very highly} of each of them... even Sirus. I can't imagine what the two of them would even say to each other.",
+      "tr": "Ben de izci olduğum için ava yabancı değilim ama o, ava ve başka hiçbir şeye bürünmüş. Conqueror'ların peşine düşmekte yardımını istemeye çalıştım ama ondan net bir cevap almak imkânsızdı. Vahşi doğada dolaşırken onlarla düzenli karşılaştığı izlenimini edindim. Her birini <i>{çok yüksek} görüyor... Sirus dahil. İkisinin birbirine ne diyeceğini hayal bile edemiyorum."
+    },
+    {
+      "id": "KiracOnCassia",
+      "topic": "Kirac On Cassia",
+      "en": "She's beautiful - I'm one-eyed, not blind - but she's <i>{far} too intense. I worked with her once before, tangentially, when on the campaign for the Templars. Not that she'd remember. Too wrapped up in her God and her work. We soldiers did the dying, and she gave the credit to the divine. Wish I could get her damn songs out of my head.",
+      "tr": "Güzel, tek gözlüyüm, kör değilim, ama <i>{fazla} yoğun. Bir zamanlar Tapınakçılar için seferdeyken onunla dolaylı olarak çalıştım. Hatırlayacağından değil. Tanrısına ve işine fazla sarılmıştı. Biz askerler ölürdük, o övgüyü ilahi olana verirdi. Şu lanet şarkılarını kafamdan atabilsem."
+    },
+    {
+      "id": "KiracConquerorsCannotSpawn",
+      "topic": "Kirac Conquerors Cannot Spawn",
+      "en": "The trail has gone cold, exile. The Conquerors seek the Watchstones, but we've defended certain territories too well. Try placing a few Watchstones in regions we've investigated less thoroughly to draw them out. Use their agenda against them.",
+      "tr": "İz soğudu, sürgün. Conqueror'lar Watchstone'ları arıyor ama bazı bölgeleri fazla iyi savunduk. Onları dışarı çekmek için daha az araştırdığımız bölgelere birkaç Watchstone yerleştirmeyi dene. Gündemlerini onlara karşı kullan."
+    },
+    {
+      "id": "KiracSpawnConquerorsAdvice",
+      "topic": "Kirac Spawn Conquerors Advice",
+      "en": "In order to draw out our quarry, we need to tempt them with bait. The Conquerors seek the Watchstones, so let's give them the opportunity to get what they want. Place a few Watchstones in an open Citadel to draw their attention. When they leave hiding, we'll pick up their trails.",
+      "tr": "Avımızı dışarı çekmek için onları yemle ayartmalıyız. Conqueror'lar Watchstone arıyor, o halde istediklerini elde etme fırsatı verelim. Dikkatlerini çekmek için açık bir Citadel'e birkaç Watchstone yerleştir. Saklandıkları yerden çıkınca izlerini yakalarız."
+    },
+    {
+      "id": "KiracAdvisingWatchstone0",
+      "topic": "Kirac Advising Watchstone 0",
+      "en": "We don't know much about that region yet, exile. Let's do some exploration.",
+      "tr": "O bölge hakkında henüz fazla bir şey bilmiyoruz, sürgün. Biraz keşif yapalım."
+    },
+    {
+      "id": "KiracAdvisingWatchstone1",
+      "topic": "Kirac Advising Watchstone 1",
+      "en": "We're going to need at least one Watchstone in that region's Citadel to draw out a Conqueror.",
+      "tr": "Bir Conqueror'ı dışarı çekmek için o bölgenin Citadel'ine en az bir Watchstone gerekecek."
+    },
+    {
+      "id": "KiracAdvisingWatchstone2",
+      "topic": "Kirac Advising Watchstone 2",
+      "en": "They're wary of us. We're going to need at least two Watchstones in that region's Citadel to draw out a Conqueror.",
+      "tr": "Bizden çekiniyorlar. Bir Conqueror'ı dışarı çekmek için o bölgenin Citadel'ine en az iki Watchstone gerekecek."
+    },
+    {
+      "id": "KiracAdvisingWatchstone3",
+      "topic": "Kirac Advising Watchstone 3",
+      "en": "They've caught on to the hunt. We're going to need at least three Watchstones in that region's Citadel to tempt one of the Conquerors out of hiding.",
+      "tr": "Avı fark ettiler. Conqueror'lardan birini saklandığı yerden çıkarmak için o bölgenin Citadel'ine en az üç Watchstone gerekecek."
+    },
+    {
+      "id": "KiracAdvisingWatchstone4",
+      "topic": "Kirac Advising Watchstone 4",
+      "en": "They know it's a fight to the death now, exile. We're going to need at least four Watchstones in that region's Citadel to force them to make a move.",
+      "tr": "Artık ölümüne bir dövüş olduğunu biliyorlar, sürgün. Harekete geçmeye zorlamak için o bölgenin Citadel'ine en az dört Watchstone gerekecek."
+    },
+    {
+      "id": "KiracAdvisingLexProxima",
+      "topic": "Kirac Advising Lex Proxima",
+      "en": "I've seen hints of a trail in Lex Proxima.",
+      "tr": "Lex Proxima'da bir izin ipuçlarını gördüm."
+    },
+    {
+      "id": "KiracAdvisingTirnsEnd",
+      "topic": "Kirac Advising Tirns End",
+      "en": "A gut feeling tells me we should search Tirn's End.",
+      "tr": "İçgüdüm Tirn's End'i aramamız gerektiğini söylüyor."
+    },
+    {
+      "id": "KiracAdvisingGlennachCairns",
+      "topic": "Kirac Advising Glennach Cairns",
+      "en": "We probably need to investigate Glennach Cairns.",
+      "tr": "Muhtemelen Glennach Cairns'i araştırmamız gerekiyor."
+    },
+    {
+      "id": "KiracAdvisingValdosRest",
+      "topic": "Kirac Advising Valdos Rest",
+      "en": "Caeserius might not like this, but we're going to need to tread through Valdo's Rest.",
+      "tr": "Caeserius hoşlanmayabilir ama Valdo's Rest'in içinden geçmemiz gerekecek."
+    },
+    {
+      "id": "KiracAdvisingLexEjoris",
+      "topic": "Kirac Advising Lex Ejoris",
+      "en": "Lex Ejoris has shown signs of enemy activity.",
+      "tr": "Lex Ejoris'te düşman faaliyeti belirtileri var."
+    },
+    {
+      "id": "KiracAdvisingHaewarkHamlet",
+      "topic": "Kirac Advising Haewark Hamlet",
+      "en": "Haewark Hamlet seems to be playing host to our quarry.",
+      "tr": "Haewark Hamlet avımıza ev sahipliği yapıyor gibi görünüyor."
+    },
+    {
+      "id": "KiracAdvisingNewVastir",
+      "topic": "Kirac Advising New Vastir",
+      "en": "New Vastir's routes have been recently travelled by someone other than us.",
+      "tr": "New Vastir'in güzergâhlarından yakın zamanda bizden başka biri geçmiş."
+    },
+    {
+      "id": "KiracAdvisingLiraArthain",
+      "topic": "Kirac Advising Lira Arthain",
+      "en": "Lira Arthain is a refuge for a Conqueror. I'm certain of it.",
+      "tr": "Lira Arthain bir Conqueror'ın sığınağı. Eminim."
+    },
+    {
+      "id": "KiracAsApproaching",
+      "topic": "Kirac As Approaching",
+      "en": "Ah, Godslayer!",
+      "tr": "Ah, Godslayer!"
+    },
+    {
+      "id": "KiracIntroduction2",
+      "topic": "Kirac Introduction 2",
+      "en": "Kirac's my name, Commander of the Citizen Vanguard. We're the front line, ensuring callous gods and bloodthirsty fiends never blindside us again. The Templars kept the true nature of the world hidden from the populace, but now the rhoa's out of the sack, and we'll keep both eyes open. Or the one eye open, in my case.",
+      "tr": "Adım Kirac, Citizen Vanguard Komutanı. Biz ön safız; acımasız tanrıların ve kana susamış canavarların bir daha bizi gafil avlamasına izin vermeyeceğiz. Tapınakçılar dünyanın gerçek yüzünü halktan sakladı ama artık rhoa çuvaldan çıktı, iki gözümüzü de açık tutacağız. Benim durumumda tek gözü."
+    },
+    {
+      "id": "KiracMapTutorial",
+      "topic": "Kirac Map Tutorial",
+      "en": "We've a vital mission for you, Godslayer, but you're not going to believe me until you see this for yourself. Take this map and put it in one of the map devices below. It will take you to a realm we call the Atlas. Once you see the world on the other side and have yourself a battle or two, we'll talk.",
+      "tr": "Senin için hayati bir görevimiz var, Godslayer, ama bunu kendi gözlerinle görmeden bana inanmayacaksın. Şu haritayı al ve aşağıdaki harita cihazlarından birine yerleştir. Seni Atlas dediğimiz bir diyara götürecek. Öbür taraftaki dünyayı görüp bir iki savaşa girdikten sonra konuşuruz."
+    },
+    {
+      "id": "KiracAfterMapBossDefeat",
+      "topic": "Kirac After Map Boss Defeat",
+      "en": "Now that you've had a glimpse of the Atlas, our mission might make more sense. There's a whole uncharted realm out there, countless regions just like the one you explored, full of strange creatures and ancient threats. Nobody knows exactly what the Atlas is, but I can tell you my personal experience: danger, death, and loss.\r\n\r\nWe've been doing our best to explore its deeper reaches, but too many good men have died. We're out of our depth. That's why we need you. Keep exploring the Atlas. Look for anything we can use to defend Wraeclast. Believe me, we're going to need it against the coming darkness.",
+      "tr": "Atlas'a şöyle bir göz attığına göre görevimiz daha anlamlı gelebilir. Orada keşfedilmemiş bütün bir diyar var; senin keşfettiğin bölge gibi sayısız bölge, tuhaf yaratıklar ve kadim tehditlerle dolu. Atlas'ın tam ne olduğunu kimse bilmiyor ama kendi tecrübemi söyleyebilirim: tehlike, ölüm ve kayıp.\r\n\r\nDerinliklerini keşfetmek için elimizden geleni yaptık ama çok fazla iyi adam öldü. Altından kalkamıyoruz. Bu yüzden sana ihtiyacımız var. Atlas'ı keşfetmeye devam et. Wraeclast'ı savunmakta kullanabileceğimiz her şeyi ara. İnan bana, yaklaşan karanlığa karşı buna ihtiyacımız olacak."
+    },
+    {
+      "id": "KiracAfterEnvoyEncounter",
+      "topic": "Kirac After Envoy Encounter",
+      "en": "You encountered The Envoy? This is exactly what I was hoping for. He's an enigmatic being, but he never strays far from his ward. He serves and guards a being called The Maven, and she is the true reason I've asked you to work with us. She is... a horrific abomination of a similar kind to the ones that are on their way. You might think I'm crazy for seeking her on purpose, but she may be the only one who can help us. You'll understand when - and if - you find her.\r\n\r\nSomething dark is coming, Godslayer. Time is short. Keep exploring the Atlas. Where The Envoy resides, The Maven cannot be far.",
+      "tr": "Envoy'la karşılaştın mı? Tam da umduğum buydu. Muammalı bir varlık ama koruduğu kişiden asla uzaklaşmaz. Maven denen bir varlığa hizmet ediyor ve onu koruyor, benimle çalışmanı istememin asıl sebebi de o. Yaklaşanlara benzer bir tür korkunç yaratık. Onu bilerek aradığım için deli olduğumu düşünebilirsin ama bize yardım edebilecek tek kişi o olabilir. Onu bulduğunda, ya da bulursan, anlarsın.\r\n\r\nKaranlık bir şey geliyor, Godslayer. Zaman kısa. Atlas'ı keşfetmeye devam et. Envoy'un bulunduğu yerde Maven uzakta olamaz."
+    },
+    {
+      "id": "KiracAfterMavenEncounter",
+      "topic": "Kirac After Maven Encounter",
+      "en": "You've found The Maven! Then perhaps we have a chance after all. Do your best to win her over. She's drawn to conflict — the bloodier, the better. Try working your way deeper into the Atlas. Entertain her with combat. She might just aid her 'favourite toy' when the time comes.",
+      "tr": "Maven'i buldun! O zaman belki şansımız var. Onu kazanmak için elinden geleni yap. Çatışmaya, ne kadar kanlıysa o kadar çok, çekiliyor. Atlas'ın derinlerine doğru ilerlemeyi dene. Onu savaşla eğlendir. Zamanı geldiğinde \"en sevdiği oyuncağa\" yardım edebilir."
+    },
+    {
+      "id": "KiracAfterEldritchEntitiesHaveArrived",
+      "topic": "Kirac After Eldritch Entities Have Arrived",
+      "en": "After all this time, all this dread and waiting... they're finally here. This is it, Godslayer. A struggle for the fate of Wraeclast. From what I can gather, the Atlas is a tempting treasure that keeps these creatures occupied. So long as we wage war in the outer realms, Wraeclast is safe. Should we lose the Atlas to their control, it will only be a matter of time until they take notice of us... we are nothing to them, and that is our greatest opportunity. Aid The Maven. Pit these entities against each other. It may be our only chance.",
+      "tr": "Bunca zaman, bunca dehşet ve bekleyişten sonra... sonunda geldiler. İşte bu, Godslayer. Wraeclast'ın kaderi için bir mücadele. Anladığım kadarıyla Atlas, bu yaratıkları meşgul eden cezbedici bir hazine. Dış diyarlarda savaştığımız sürece Wraeclast güvende. Atlas'ı onların eline kaptırırsak, bizi fark etmeleri an meselesi... bizim onlar için hiçbir önemimiz yok ve en büyük fırsatımız bu. Maven'e yardım et. Bu varlıkları birbirine düşür. Tek şansımız bu olabilir."
+    },
+    {
+      "id": "KiracOnTangleLure",
+      "topic": "Kirac On Tangle Lure",
+      "en": "So The Maven has given you a tool to begin hunting The Tangle. I knew finding her was our best shot at facing these abominations. Attack it on her behalf, and we can begin setting them against each other.",
+      "tr": "Demek Maven sana Tangle'ı avlamaya başlaman için bir araç verdi. Onu bulmanın bu iğrençliklerle yüzleşmek için en iyi şansımız olduğunu biliyordum. Onun adına saldır, onları birbirine düşürmeye başlayabiliriz."
+    },
+    {
+      "id": "KiracOnCleansingFireLure",
+      "topic": "Kirac On Cleansing Fire Lure",
+      "en": "With this new piece of equipment, we can hunt The Cleansing Fire's footholds on the Atlas. Attack them on her behalf, and we can set them up to fight each other instead of us.",
+      "tr": "Bu yeni teçhizatla Cleansing Fire'ın Atlas'taki dayanak noktalarını avlayabiliriz. Onun adına saldır, bizimle değil birbirleriyle savaşmalarını sağlayabiliriz."
+    },
+    {
+      "id": "KiracOnInfiniteHungerKey",
+      "topic": "Kirac On Infinite Hunger Key",
+      "en": "My engineers have looked at that key... it's some sort of purposeful invitation, almost ceremonial in design. If you put this in the Map Device, it will open the way to somewhere far beyond the Atlas. It's about time we went on the offensive. Prepare yourself for a bit of a tussle.",
+      "tr": "Mühendislerim o anahtara baktı... bir tür amaçlı davet, tasarımı neredeyse törensel. Bunu Map Device'a koyarsan Atlas'ın çok ötesinde bir yere yol açar. Saldırıya geçmenin vakti geldi. Biraz çatışmaya hazır ol."
+    },
+    {
+      "id": "KiracOnBlackStarKey",
+      "topic": "Kirac On Black Star Key",
+      "en": "This key glows brighter in proximity to the Map Device, as if it's trying to tell us it wants to be used. It will take you beyond the Atlas itself, to some unknown place in the celestial realm. Rather than defending known lands, this will be an offensive mission into enemy territory. Wherever it leads, be ready for a skirmish.",
+      "tr": "Bu anahtar Map Device'ın yakınında daha parlak parlıyor, sanki kullanılmak istediğini söylüyor. Seni Atlas'ın ötesine, göksel diyarda bilinmeyen bir yere götürecek. Bilinen toprakları savunmak yerine düşman topraklarına saldırı görevi olacak. Nereye çıkarsa çıksın, çatışmaya hazır ol."
+    },
+    {
+      "id": "KiracOnInfiniteHungerDefeat",
+      "topic": "Kirac On Infinite Hunger Defeat",
+      "en": "Our best researchers believe you've just won some sort of ritual for control of the Atlas against The Tangle. Defeating The Infinite Hunger is just one stage of the conflict, however. It can never be simple, can it? Keep up the pursuit, Godslayer. There's something much worse out there, readying itself.",
+      "tr": "En iyi araştırmacılarımıza göre Atlas'ın kontrolü için Tangle'a karşı bir tür ritüeli kazandın. Gelgelelim Infinite Hunger'ı yenmek çatışmanın yalnızca bir aşaması. Hiçbir zaman basit olmuyor, değil mi? Peşini bırakma, Godslayer. Orada çok daha kötü bir şey hazırlanıyor."
+    },
+    {
+      "id": "KiracOnBlackStarDefeat",
+      "topic": "Kirac On Black Star Defeat",
+      "en": "Our strategists believe that by defeating The Black Star, you've strengthened The Maven's claim on the Atlas. No cause for celebration just yet, though. This is far from over. By all accounts, there's something far more deadly ahead. Be ready, Godslayer.",
+      "tr": "Stratejistlerimiz Black Star'ı yenerek Maven'in Atlas üzerindeki hak iddiasını güçlendirdiğini düşünüyor. Yine de henüz kutlama vakti değil. Bu işin sonu çok uzak. Her şeye bakılırsa ileride çok daha ölümcül bir şey var. Hazırlıklı ol, Godslayer."
+    },
+    {
+      "id": "KiracOnEaterOfWorldsKey",
+      "topic": "Kirac On Eater Of Worlds Key",
+      "en": "This is it, Godslayer. That key is an invitation to face The Tangle's primary champion in some far-off realm. The enemy is expecting you, so stay wary.",
+      "tr": "İşte bu, Godslayer. O anahtar, uzak bir diyarda Tangle'ın baş şampiyonuyla yüzleşmen için bir davet. Düşman seni bekliyor, tetikte kal."
+    },
+    {
+      "id": "KiracOnSearingExarchKey",
+      "topic": "Kirac On Searing Exarch Key",
+      "en": "That key is not a mechanism, nor a map. It appears to be an invitation. Brace yourself for battle. The Cleansing Fire's champion will be ready for you.",
+      "tr": "O anahtar ne bir mekanizma ne de bir harita. Bir davete benziyor. Savaşa hazırlan. Cleansing Fire'ın şampiyonu seni hazır bekleyecek."
+    },
+    {
+      "id": "KiracOnEaterOfWorldsDefeat",
+      "topic": "Kirac On Eater Of Worlds Defeat",
+      "en": "You've given The Tangle's champion a beating, but this was only one part of some ritual of ownership between eldritch entities. You've solidified The Maven's hold on the Atlas, but I doubt this is the end of the conflict. Stay wary.",
+      "tr": "Tangle'ın şampiyonunu bir güzel dövdün ama bu kadim varlıklar arasındaki bir sahiplik ritüelinin yalnızca bir parçasıydı. Maven'in Atlas üzerindeki hâkimiyetini pekiştirdin ama bunun çatışmanın sonu olduğunu sanmıyorum. Tetikte kal."
+    },
+    {
+      "id": "KiracOnSearingExarchDefeat",
+      "topic": "Kirac On Searing Exarch Defeat",
+      "en": "I'm glad you survived your battle with The Cleansing Fire's emissary, but I suspect this is hardly the end of The Maven's battle for ownership of the Atlas. Keep fighting as her champion, Godslayer. She's the best of our terrible options.",
+      "tr": "Cleansing Fire'ın elçisiyle savaşından sağ çıkmana sevindim ama bunun Maven'in Atlas sahipliği savaşının sonu olmadığından şüpheleniyorum. Onun şampiyonu olarak savaşmaya devam et, Godslayer. Korkunç seçeneklerimizin en iyisi o."
+    },
+    {
+      "id": "KiracAfterAllEntitesDefeated",
+      "topic": "Kirac After All Entites Defeated",
+      "en": "By the gods, you actually did it! You did battle with those eldritch fiends and lived to tell the tale. You've bought us some time, Godslayer. For the moment, The Maven has full control of the Atlas, and she's content to play there and leave us alone. Keep doing what you're doing... very carefully.",
+      "tr": "Tanrılar aşkına, gerçekten başardın! O kadim canavarlarla savaşıp anlatacak hikâyeyle döndün. Bize biraz zaman kazandırdın, Godslayer. Şimdilik Maven'in Atlas üzerinde tam kontrolü var ve orada oynamaktan memnun, bizi rahat bırakıyor. Yaptığını yapmaya devam et... çok dikkatli."
+    },
+    {
+      "id": "KiracOnTheComingDarkness",
+      "topic": "Kirac On The Coming Darkness",
+      "en": "Quite a bit has happened in the Atlas already. Suffice it to say, we have it on ominous authority that some unknown 'they' are coming. Judging by the one who gave us that warning, all of Wraeclast would be in jeopardy should 'they' take notice of us. It's best for everyone if we draw a hard line in the sand across the Atlas and keep them busy there instead.",
+      "tr": "Atlas'ta epey şey oldu. Kısacası, uğursuz bir kaynaktan bilinmeyen bir \"onların\" geldiği haberini aldık. Uyarıyı yapana bakılırsa \"onlar\" bizi fark ederse bütün Wraeclast tehlikeye girer. Atlas boyunca sert bir çizgi çekip onları orada meşgul etmek herkesin yararına."
+    },
+    {
+      "id": "KiracOnTheCitizenVanguard",
+      "topic": "Kirac On The Citizen Vanguard",
+      "en": "Families. These courageous men and women have families. That's the difference between them and a traditional military. No disrespect to my old comrades in arms, but this organisation is not comprised of solitary violent-minded young men. The Citizen Vanguard is a volunteer effort filled with the ranks of ordinary people who are tired of the endless parade of doom and nightmare we call Wraeclast. I said we'd all have to work together to face what's coming, and that's exactly what we're doing.",
+      "tr": "Aileler. Bu cesur erkek ve kadınların aileleri var. Geleneksel bir ordudan farkları bu. Eski silah arkadaşlarıma saygısızlık etmeden söylüyorum ama bu örgüt yalnız, şiddete meyilli genç erkeklerden oluşmuyor. Citizen Vanguard, Wraeclast dediğimiz bitmek bilmeyen yıkım ve kâbus geçit töreninden yorulmuş sıradan insanlarla dolu gönüllü bir çaba. Geleceklerle yüzleşmek için hepimizin birlikte çalışması gerektiğini söylemiştim ve tam olarak bunu yapıyoruz."
+    },
+    {
+      "id": "KiracOnTheAtlas",
+      "topic": "Kirac On The Atlas",
+      "en": "The Atlas is a grave threat to mankind, a realm unlike any we've seen. It offers up your wildest desires, urging you ever onward into madness and danger... and yet, it may be our greatest defence as well. The Atlas draws the attention of eldritch creatures that would otherwise destroy us without a second thought. It's too dangerous to interact with, but too valuable to be left alone. You can see the position that leaves us in.\r\n\r\nWe used to have the Atlas fully mapped, but it changes. It grows. After recent major events, it completely changed form. We've started from scratch at a moment we can ill afford to be blinded. The more you explore the Atlas, the better our chances of survival.",
+      "tr": "Atlas insanlık için ciddi bir tehdit, daha önce gördüğümüz hiçbir şeye benzemeyen bir diyar. En çılgın arzularını sunuyor, seni delilik ve tehlikeye doğru sürüklüyor... ve yine de en büyük savunmamız da olabilir. Atlas, aksi halde bizi hiç düşünmeden yok edecek kadim varlıkların dikkatini çekiyor. Etkileşime girmek çok tehlikeli ama başıboş bırakmak çok değerli. Bizi hangi duruma soktuğunu görüyorsun.\r\n\r\nAtlas'ı bir zamanlar tamamen haritalamıştık ama değişiyor. Büyüyor. Son büyük olaylardan sonra tamamen şekil değiştirdi. Kör kalmayı göze alamayacağımız bir anda sıfırdan başladık. Atlas'ı ne kadar keşfedersen hayatta kalma şansımız o kadar artar."
+    },
+    {
+      "id": "KiracOnTheMapDevice",
+      "topic": "Kirac On The Map Device",
+      "en": "The map device will transport you to a land unlike any other. We call that land the Atlas—a formidable, uncharted territory which harbours the greatest dangers man has ever seen.\r\n\r\nThe device itself—or, the devices, rather, since we've managed to acquire three—have a rather long and storied history. As our resident archaeologist, Helena might know more about that kind of thing.",
+      "tr": "Harita cihazı seni başka hiçbir yere benzemeyen bir diyara götürecek. Biz o diyara Atlas diyoruz; insanoğlunun gördüğü en büyük tehlikelere ev sahipliği yapan, ürkütücü, haritası çıkarılmamış bir bölge.\r\n\r\nCihazın kendisinin, daha doğrusu cihazların, çünkü üç tane edinebildik, hayli uzun ve olaylı bir geçmişi var. Yerleşik arkeoloğumuz olarak Helena bu konularda daha fazla bilgi sahibi olabilir."
+    },
+    {
+      "id": "KiracOnTheEnvoy2",
+      "topic": "Kirac On The Envoy 2",
+      "en": "He's a strange one. Takes the form of a man... poorly. I'm not sure what to make of him. He's prone to cryptic speeches, but every word he says has meaning. I suggest you listen closely. We need as much information as we can get if we're going to survive this.",
+      "tr": "Tuhaf biri. İnsan biçimine giriyor... kötü bir şekilde. Ne düşüneceğimi bilmiyorum. Gizemli konuşmalara meyilli ama söylediği her kelimenin bir anlamı var. Dikkatle dinlemeni öneririm. Hayatta kalacaksak elimizdeki her bilgiye ihtiyacımız var."
+    },
+    {
+      "id": "KiracOnTheMaven2",
+      "topic": "Kirac On The Maven 2",
+      "en": "The Maven is a powerful entity with a penchant for forcing combatants to fight to the death. Then, she resurrects them to do it all again, over and over. She's tortured more than a few of my men and added them to her collection... my own brother included.\r\n\r\nA previous exile worked with her on our behalf, catching her interest for a time. That didn't last. Don't let her make you part of her collection.",
+      "tr": "Maven, savaşçıları ölümüne dövüşmeye zorlama eğilimi olan güçlü bir varlık. Sonra onları tekrar tekrar aynısını yapsınlar diye diriltiyor. Adamlarımdan birkaçına işkence edip koleksiyonuna ekledi... kardeşim de dahil.\r\n\r\nÖnceki bir sürgün adımıza onunla çalıştı ve bir süre ilgisini çekti. Bu sürmedi. Seni koleksiyonunun parçası yapmasına izin verme."
+    },
+    {
+      "id": "KiracOnBaran",
+      "topic": "Kirac On Baran",
+      "en": "My brother, Baran, was one of the Elderslayers. I'm immensely proud of him for that, but the toll of that victory was too high. It cost him his sanity. In my first campaign in the Atlas, I worked with an exile who was forced to slay him. It couldn't have ended any other way. I thought that would be the end of it... but The Maven 'collected' Baran and keeps resurrecting him for her sick games.\r\n\r\nWhen all this is through, there will be a reckoning with that creature. Mark my words.",
+      "tr": "Kardeşim Baran Elderslayer'lardan biriydi. Bununla çok gurur duyuyorum ama o zaferin bedeli çok ağır oldu. Aklına mal oldu. Atlas'taki ilk seferimde onu öldürmek zorunda kalan bir sürgünle çalıştım. Başka türlü bitemezdi. Her şeyin bittiğini sanmıştım... ama Maven Baran'ı \"topladı\" ve hasta oyunları için tekrar tekrar diriltiyor.\r\n\r\nBütün bunlar bittiğinde o yaratıkla hesaplaşma olacak. Sözümü unutma."
+    },
+    {
+      "id": "KiracOnTheElder",
+      "topic": "Kirac On The Elder",
+      "en": "The Elder is the reason we're all in this mess. From what I'm told, it preyed upon humanity for thousands of years, eating memories and shrivelling bodies. That I can't vouch for, but I do know that other entities like it have noticed its sudden absence. We can ill afford that kind of attention. In defeating the Elder, the Elderslayers may have doomed us all.",
+      "tr": "Elder hepimizin bu halde olmasının sebebi. Bana anlatılana göre binlerce yıl insanlığı avladı, anıları yedi, bedenleri kuruttu. Buna kefil olamam ama onun gibi başka varlıkların aniden yokluğunu fark ettiğini biliyorum. Bu tür ilgiyi kaldıramayız. Elder'ı yenerek Elderslayer'lar hepimizi lanetlemiş olabilir."
+    },
+    {
+      "id": "KiracOnTheElderslayers",
+      "topic": "Kirac On The Elderslayers",
+      "en": "They were not the first to find the Atlas, but they may have been the most impactful. They worked to seal away an entity called The Elder that dominated that realm... and that victory cost most of them their sanity.\r\n\r\nNot long after, I worked with Zana and a powerful exile to defeat the mad Elderslayers, who by then fancied themselves Conquerors. Unfortunately, we were too slow, and the leader of the Elderslayers, Sirus, escaped from the Atlas and devastated Oriath's rebuilding efforts. Talk about kicking us while we're down...",
+      "tr": "Atlas'ı bulan ilkler değildiler ama belki en etkili olanlardı. Orayı hâkimiyeti altında tutan Elder denen bir varlığı mühürlemek için çalıştılar... ve bu zafer çoğunun akıl sağlığına mal oldu.\r\n\r\nÇok geçmeden Zana ve güçlü bir sürgünle birlikte, o zamana kadar kendilerini Conqueror sanan çılgın Elderslayer'ları yenmek için çalıştım. Ne yazık ki yavaş kaldık ve Elderslayer'ların lideri Sirus Atlas'tan kaçıp Oriath'ın yeniden inşa çabalarını yerle bir etti. Yere düşmüşken tekmelemek bu olsa gerek..."
+    },
+    {
+      "id": "KiracOnSirusIfMalePlayer",
+      "topic": "Kirac On Sirus If Male Player",
+      "en": "You've not seen tragedy until you've seen former comrades forced into killing one another by circumstance. Sirus could have been our salvation against the coming darkness, had he not been consumed by his own. The powerful exile I was working with at the time gave his life to deal Sirus a near-lethal wound, and then eight hundred of the Vanguard died finishing the bloody job. I myself earned an injury that will never fully heal... and Zana... well, often the heart suffers deeper cuts than the body. That was the last time any of us worked with her.",
+      "tr": "Eski silah arkadaşlarının koşullar yüzünden birbirini öldürmek zorunda kalmasını görmeden trajediyi görmüş sayılmazsın. Sirus, kendi karanlığı tarafından tüketilmemiş olsaydı yaklaşan karanlığa karşı kurtuluşumuz olabilirdi. O sırada çalıştığım güçlü sürgün canını vererek Sirus'a ölümcül denecek bir yara açtı, sonra Vanguard'dan sekiz yüz kişi bu kanlı işi bitirirken öldü. Ben de hiç tam iyileşmeyecek bir yara aldım... ve Zana... şey, kalp çoğu zaman bedenden daha derin kesikler alır. Hepimizin onunla çalıştığı son seferdi."
+    },
+    {
+      "id": "KiracOnSirusIfFemalePlayer",
+      "topic": "Kirac On Sirus If Female Player",
+      "en": "You've not seen tragedy until you've seen former comrades forced into killing one another by circumstance. Sirus could have been our salvation against the coming darkness, had he not been consumed by his own. The powerful exile I was working with at the time gave her life to deal Sirus a near-lethal wound, and then eight hundred of the Vanguard died finishing the bloody job. I myself earned an injury that will never fully heal... and Zana... well, often the heart suffers deeper cuts than the body. That was the last time any of us worked with her.",
+      "tr": "Eski silah arkadaşlarının koşullar yüzünden birbirini öldürmek zorunda kalmasını görmeden trajediyi görmüş sayılmazsın. Sirus, kendi karanlığı tarafından tüketilmemiş olsaydı yaklaşan karanlığa karşı kurtuluşumuz olabilirdi. O sırada çalıştığım güçlü sürgün canını vererek Sirus'a ölümcül denecek bir yara açtı, sonra Vanguard'dan sekiz yüz kişi bu kanlı işi bitirirken öldü. Ben de hiç tam iyileşmeyecek bir yara aldım... ve Zana... şey, kalp çoğu zaman bedenden daha derin kesikler alır. Hepimizin onunla çalıştığı son seferdi."
+    },
+    {
+      "id": "KiracOnOriath",
+      "topic": "Kirac On Oriath",
+      "en": "It's clear our little island is no place for men to live. Even cursed, one could say, though we are not entirely blameless for those disasters. We thought Kitava's rampage was bad enough, let alone the domination by the Templars and the crackdown under Innocence... but Oriath was attacked yet again while you were gone. The rebuilding efforts were all for nothing. The Vanguard undertook the largest evacuation in history... hundreds of ships... and Oriath has been abandoned.\r\n\r\nNo small irony that the Oriathan people now depend upon the Karui we once enslaved. I always said that if you kick a rhoa in the butt, one day, it'll kick you in the head, but I underestimated the honour of our new hosts. They're different after the death of their gods... and we are, too, after the departure of ours. I wasn't a believer, but I can feel it. We're on our own.\r\n\r\nWe're going to have to work together to face what comes next...",
+      "tr": "Küçük adamızın insanların yaşayacağı bir yer olmadığı ortada. Lanetli bile denebilir, gerçi o felaketlerde tamamen suçsuz değiliz. Kitava'nın çılgınlığını yeterince kötü sanıyorduk, Tapınakçıların hâkimiyetini ve Innocence'ın baskısını saymıyorum bile... ama sen yokken Oriath bir kez daha saldırıya uğradı. Yeniden inşa çabalarının hepsi boşunaymış. Vanguard tarihin en büyük tahliyesini yaptı... yüzlerce gemi... ve Oriath terk edildi.\r\n\r\nOriathlıların artık bir zamanlar köleleştirdiğimiz Karui'lere bağımlı olması küçümsenmeyecek bir ironi. Hep derdim, rhoa'yı kıçından tekmelersen bir gün seni kafandan tekmeler diye ama yeni ev sahiplerimizin onurunu hafife almışım. Tanrılarının ölümünden sonra farklılar... biz de ötekilerinin gidişinden sonra öyleyiz. İnançlı biri değildim ama hissedebiliyorum. Yalnızız.\r\n\r\nSıradaki şeyle yüzleşmek için birlikte çalışmamız gerekecek..."
+    },
+    {
+      "id": "KiracOnZana",
+      "topic": "Kirac On Zana",
+      "en": "She's got a long and storied tale involving the Atlas and her father, but you'll have to ask someone else about that. I'm not one for gossip. All I'll say: our campaign in the Atlas resulted in the death of a man she loved. She seemed filled with despair after that, and then, that sadness became anger. I know what a desire for vengeance looks like, Godslayer. Someone's going to get what's coming to them.",
+      "tr": "Atlas'ı ve babasını içeren uzun, olaylı bir hikâyesi var ama bunu başkasına sormalısın. Dedikodudan hoşlanmam. Tek diyeceğim: Atlas'taki seferimiz sevdiği bir adamın ölümüyle sonuçlandı. Ondan sonra umutsuzlukla dolu görünüyordu, sonra o hüzün öfkeye dönüştü. İntikam arzusunun neye benzediğini biliyorum, Godslayer. Biri hak ettiğini bulacak."
+    },
+    {
+      "id": "KiracOnHelena2",
+      "topic": "Kirac On Helena 2",
+      "en": "I once swore I'd never trust a Blackguard in my life, reformed or not. I've had to begrudgingly rethink that notion. Helena's been crucial in putting together the pieces of Wraeclast's ominous and ancient history. Everything we face today has its roots in the evils of the past.",
+      "tr": "Bir zamanlar hayatım boyunca hiçbir Blackguard'a güvenmeyeceğime yemin etmiştim, ıslah olmuş olsun olmasın. Bu fikri isteksizce gözden geçirmek zorunda kaldım. Helena, Wraeclast'ın uğursuz ve kadim tarihinin parçalarını birleştirmekte çok önemli oldu. Bugün karşılaştığımız her şeyin kökü geçmişin kötülüklerinde."
+    },
+    {
+      "id": "KiracToHideout",
+      "topic": "Kirac To Hideout",
+      "en": "Your operations are too important to be done in public. Let's move this to your hideout.",
+      "tr": "Operasyonların açıkta yapılamayacak kadar önemli. Bunu sığınağına taşıyalım."
+    },
+    {
+      "id": "KiracGivingMapDevice317",
+      "topic": "Kirac Giving Map Device 317",
+      "en": "We've managed to build another map device with salvaged parts. Setting it up in your hideout seems like a good idea. It'll better allow you to eat, sleep, and breathe Atlas exploration. That's the only way we're going to survive this. Give it everything you've got, Godslayer.",
+      "tr": "Kurtarma parçalarla bir harita cihazı daha yapmayı başardık. Sığınağına kurmak iyi fikir gibi. Atlas keşfini yiyip içip solumana daha çok imkân verir. Bundan sağ çıkmanın tek yolu bu. Elinden gelen her şeyi ver, Godslayer."
+    },
+    {
+      "id": "KiracOnMavenDefeat",
+      "topic": "Kirac On Maven Defeat",
+      "en": "After all that, The Maven turns out to be a <i>{young} eldritch entity? It's no wonder she needs you to fight as her champion. It's going to take everything our absurd coalition's got to survive this. A bunch of half-trained volunteers, an exile, and a psychopathic hatchling standing together against cosmic abominations... I need a drink!",
+      "tr": "Bunca şeyden sonra Maven <i>{genç} bir kadim varlık mı çıkıyor? Şampiyonu olarak dövüşmeni istemesine şaşmamalı. Bu saçma koalisyonumuzun bundan sağ çıkması için elinde ne varsa gerekecek. Yarım yamalak eğitimli bir avuç gönüllü, bir sürgün ve psikopat bir yavru, kozmik canavarlara karşı omuz omuza... İçki lazım bana!"
+    },
+    {
+      "id": "KiracRogueExilesMission",
+      "topic": "Kirac Rogue Exiles Mission",
+      "en": "You're not the first exile we've worked with. Wraeclast seems to be a crucible for forging powerful men and women. Unfortunately, ambition is a critical vulnerability in the Atlas. We've got a few rogues running rampant, so watch your back.",
+      "tr": "Birlikte çalıştığımız ilk sürgün sen değilsin. Wraeclast güçlü erkek ve kadınların dövüldüğü bir ocak gibi görünüyor. Ne yazık ki Atlas'ta hırs kritik bir zayıflık. Elimizde başıboş koşan birkaç haydut var, sırtını kolla."
+    },
+    {
+      "id": "KiracFindAMapMission",
+      "topic": "Kirac Find AMap Mission",
+      "en": "During a recent retreat, we were forced to leave behind some supplies. Most won't be missed, but there's at least one map in the area. You might find it useful, so keep an eye out.",
+      "tr": "Yakın zamanda bir geri çekilme sırasında bazı erzakları geride bırakmak zorunda kaldık. Çoğu kaybedilince özlenmez ama bölgede en az bir harita var. İşine yarayabilir, gözün üzerinde olsun."
+    },
+    {
+      "id": "KiracFindAUniqueItem",
+      "topic": "Kirac Find AUnique Item",
+      "en": "One of our scouts noticed a very unusual item in the area you'll be exploring. Details were sparse, but he'd never seen anything like it. Might be of use to you if you find it.",
+      "tr": "İzcilerimizden biri keşfedeceğin bölgede çok sıra dışı bir eşya fark etti. Ayrıntılar kıt ama daha önce böyle bir şey görmemiş. Bulursan işine yarayabilir."
+    },
+    {
+      "id": "KiracDivinationCard",
+      "topic": "Kirac Divination Card",
+      "en": "One of our technicians has detected a divination card in the region in question. Don't ask me how they figure these things out, I'm not one for technological babble. I just knew you'd want to get your hands on that card.",
+      "tr": "Teknisyenlerimizden biri söz konusu bölgede bir divination card tespit etti. Bunları nasıl çözdüklerini sorma, teknolojik zırvalardan anlamam. O kartı eline geçirmek isteyeceğini biliyordum."
+    },
+    {
+      "id": "KiracFindVaalFragment",
+      "topic": "Kirac Find Vaal Fragment",
+      "en": "We've spotted an ancient Vaal fragment in this map. Hard to say how it got from Wraeclast to the Atlas, but I suspect it's worth tracking down.",
+      "tr": "Bu haritada kadim bir Vaal parçası gördük. Wraeclast'tan Atlas'a nasıl geldiğini söylemek zor ama peşinden gitmeye değer sanıyorum."
+    },
+    {
+      "id": "KiracCompleteLabyrinthTrial",
+      "topic": "Kirac Complete Labyrinth Trial",
+      "en": "I've received a report of a mysterious gauntlet full of deadly traps located in this map. I have a feeling you're just mad enough to brave it. Do as you like, but don't get yourself killed.",
+      "tr": "Bu haritada ölümcül tuzaklarla dolu gizemli bir kapışma alanı olduğu yönünde bir rapor aldım. Buna cesaret edecek kadar çılgın olduğunu hissediyorum. Nasıl istersen ama kendini öldürtme."
+    },
+    {
+      "id": "KiracAbyssInMap",
+      "topic": "Kirac Abyss In Map",
+      "en": "You'll have to be careful in this one. Something seems to be lurking underground. We lost two soldiers to claws that ripped them out of sight in an instant.",
+      "tr": "Bunda dikkatli olman gerek. Yeraltında bir şey pusuda gibi. İki askerimizi gözden bir anda alıp götüren pençelere kaptırdık."
+    },
+    {
+      "id": "KiracGroupsOfCorruptedMonsters",
+      "topic": "Kirac Groups Of Corrupted Monsters",
+      "en": "The map ahead appears to be infested with groups of corrupted monsters. I recommend caution, but the area would certainly be safer if you managed to clear them out.",
+      "tr": "İlerideki harita yozlaşmış canavar gruplarıyla dolu görünüyor. Dikkatli olmanı öneririm ama onları temizleyebilirsen bölge kesinlikle daha güvenli olur."
+    },
+    {
+      "id": "KiracBeyondMission",
+      "topic": "Kirac Beyond Mission",
+      "en": "We've clashed more than a few times with invaders from beyond the Atlas, but this map has an uncommon concentration of bloodthirsty creatures. I suspect they're up to something, and I suggest you put an end to them before they can summon anything worse.",
+      "tr": "Atlas'ın ötesinden gelen istilacılarla birkaç kez çatıştık ama bu harita alışılmadık bir kana susamış yaratık yoğunluğuna sahip. Bir şeyler çevirdiklerinden şüpheleniyorum ve daha kötü bir şey çağırmadan önce işlerine son vermeni öneririm."
+    },
+    {
+      "id": "KiracEssenceMission",
+      "topic": "Kirac Essence Mission",
+      "en": "By all reports, this area contains at least one powerful beast frozen in some sort of crystal. Personally, I'd just leave it trapped, but it's up to you.",
+      "tr": "Tüm raporlara göre bu bölgede bir tür kristalde donmuş en az bir güçlü canavar var. Şahsen onu hapsolmuş bırakırdım ama karar senin."
+    },
+    {
+      "id": "KiracInvasionBoss",
+      "topic": "Kirac Invasion Boss",
+      "en": "General Atlas threats, we've learned to handle, but there's a particularly lethal beast in this map that has already slain a dozen of our men. Go do what you do... with prejudice.",
+      "tr": "Genel Atlas tehditleriyle başa çıkmayı öğrendik ama bu haritada çoktan düzinelerce adamımızı öldürmüş özellikle ölümcül bir canavar var. Git, yaptığın işi yap... acımasızca."
+    },
+    {
+      "id": "KiracHarbingerMission",
+      "topic": "Kirac Harbinger Mission",
+      "en": "Those bloody blue bastards are trying to gain a foothold on the Atlas. Don't let them! Give them a vengeful kick in the arse... for the Vanguard.",
+      "tr": "O lanet mavi piçler Atlas'ta tutunmaya çalışıyor. İzin verme! İntikam dolu bir tekme at kıçlarına... Vanguard adına."
+    },
+    {
+      "id": "KiracUniqueStrongboxMission",
+      "topic": "Kirac Unique Strongbox Mission",
+      "en": "Some of my men have spotted an ancient cache in this map. It's a trap, of course, but I have no doubt you can handle it.",
+      "tr": "Adamlarımdan bazıları bu haritada kadim bir hazine gördü. Tabii ki tuzak ama altından kalkabileceğinden hiç şüphem yok."
+    },
+    {
+      "id": "KiracBreachMission",
+      "topic": "Kirac Breach Mission",
+      "en": "We're detecting instability in this map, and not the usual kind. It's reading like a breach in the very fabric of reality. I don't know how violence can solve such a problem, but I'm sure you'll find a way.",
+      "tr": "Bu haritada kararsızlık tespit ediyoruz, alışılmış türden değil. Gerçekliğin dokusunda bir gedik gibi okunuyor. Şiddet böyle bir sorunu nasıl çözer bilmiyorum ama bir yolunu bulacağına eminim."
+    },
+    {
+      "id": "KiracElderGuadianMap",
+      "topic": "Kirac Elder Guadian Map",
+      "en": "This one's not your usual romp, Godslayer. This map leads to a raw memory, a battle against a guardian of the being known as The Elder. This happened long ago, but, somehow, memories can remain real in the Atlas... and lethal. Be careful.",
+      "tr": "Bu seferki sıradan bir gezinti değil, Godslayer. Bu harita ham bir anıya, Elder denen varlığın bir koruyucusuna karşı bir savaşa çıkıyor. Bu çok önce oldu ama Atlas'ta anılar bir şekilde gerçek kalabiliyor... ve ölümcül. Dikkatli ol."
+    },
+    {
+      "id": "KiracLegionMission",
+      "topic": "Kirac Legion Mission",
+      "en": "This map contains a strange monolith we sighted from afar. As with everything else in the Atlas, it's probably a trap, but I have no doubt you'll purposely charge right in. Good luck.",
+      "tr": "Bu harita, uzaktan gördüğümüz tuhaf bir monolit içeriyor. Atlas'taki her şey gibi muhtemelen bir tuzak ama kasten dalacağından şüphem yok. İyi şanslar."
+    },
+    {
+      "id": "KiracHarvestMission",
+      "topic": "Kirac Harvest Mission",
+      "en": "There's an odd sort of garden in this map. Can't make heads or tails of the reports. Be wary.",
+      "tr": "Bu haritada tuhaf bir tür bahçe var. Raporlardan bir şey anlayamıyorum. Dikkatli ol."
+    },
+    {
+      "id": "KiracBlightedMap",
+      "topic": "Kirac Blighted Map",
+      "en": "You'll be working with Sister Cassia on this one. The area's been completely taken over by a blighted fungus. If you defend her pump well enough, she might even give you a little credit for helping her.",
+      "tr": "Bunda Sister Cassia'yla çalışacaksın. Bölgeyi tamamen yozlaşmış bir mantar kaplamış. Pompasını yeterince iyi savunursan, yardımın için sana biraz pay bile verebilir."
+    },
+    {
+      "id": "KiracMapWithBlight",
+      "topic": "Kirac Map With Blight",
+      "en": "Sister Cassia has requested assistance in this map. She's set up her pump to work against a blighted fungus infection, and she needs someone skilled with violence to hold back the reaction when she begins her operation. Have fun with that one, Godslayer.",
+      "tr": "Sister Cassia bu haritada yardım istedi. Pompasını yozlaşmış mantar enfeksiyonuna karşı çalışacak şekilde kurmuş ve operasyona başladığında tepkiyi geri tutacak şiddette usta birine ihtiyacı var. İyi eğlenceler, Godslayer."
+    },
+    {
+      "id": "KiracDeliriumMission",
+      "topic": "Kirac Delirium Mission",
+      "en": "I know this sounds mad, but a sinister voice whispered in my ear not long ago, requesting you pay this area a visit... I wasn't certain whether I should mention this mission, but it won't be the first trap you've purposely sprung. Stay wary.",
+      "tr": "Çılgınca geleceğini biliyorum ama kısa süre önce kulağıma uğursuz bir ses fısıldadı ve bu bölgeyi ziyaret etmeni istedi... Bu görevden söz etmeli miyim emin değildim ama kasten kurduğun ilk tuzak olmayacak. Tetikte ol."
+    },
+    {
+      "id": "KiracMetamorphMission",
+      "topic": "Kirac Metamorph Mission",
+      "en": "Tane is already in the region doing research. He mentioned needing some aid of the violent variety, and I knew just who to send his way. Try not to have too much fun.",
+      "tr": "Tane zaten bölgede araştırma yapıyor. Şiddet türünden yardıma ihtiyacı olduğunu söyledi, ben de kimi göndereceğimi biliyordum. Çok eğlenmemeye çalış."
+    },
+    {
+      "id": "KiracElderInfluence",
+      "topic": "Kirac Elder Influence",
+      "en": "A ghastly influence lingers in this map, germinating unknown dangers. Stay on high alert.",
+      "tr": "Bu haritada korkunç bir etki asılı kalmış, bilinmeyen tehlikeler filizlendiriyor. Tetikte kal."
+    },
+    {
+      "id": "KiracShaperInfluence",
+      "topic": "Kirac Shaper Influence",
+      "en": "Fading echoes of power still resonate in this map. They're old, but not ancient, and vaguely remind me of someone I used to work with. It's very odd, and likely dangerous. Keep on your toes.",
+      "tr": "Bu haritada gücün silik yankıları hâlâ çınlıyor. Eskiler ama kadim değiller ve belli belirsiz bir zamanlar birlikte çalıştığım birini hatırlatıyorlar. Çok garip ve muhtemelen tehlikeli. Ayaklarının üstünde dur."
+    },
+    {
+      "id": "KiracExpeditionMission",
+      "topic": "Kirac Expedition Mission",
+      "en": "The Kalguurans have been working in this region, and I think they're ready for your 'expertise.' Go see if you can't unearth something interesting.",
+      "tr": "Kalguur'lular bu bölgede çalışıyor ve sanırım senin \"uzmanlığın\" için hazırlar. Git bak, ilginç bir şey çıkarabilecek misin."
+    },
+    {
+      "id": "KiracUltimatumMission",
+      "topic": "Kirac Ultimatum Mission",
+      "en": "My men encountered the Trialmaster in this map. If you want to take him up on his challenge, he's waiting. I'm certainly not going to do it.",
+      "tr": "Adamlarım bu haritada Trialmaster'la karşılaştı. Meydan okumasını kabul etmek istersen bekliyor. Ben kesinlikle yapmayacağım."
+    },
+    {
+      "id": "KiracRitualMission",
+      "topic": "Kirac Ritual Mission",
+      "en": "There's an odd series of altars in this map. We've given the area a wide berth, but I have no doubt you'll charge in and... touch things. Just keep your wits about you.",
+      "tr": "Bu haritada tuhaf bir sunak dizisi var. Bölgeden geniş bir daire çizdik ama sen dalıp... şeylere dokunacaksın, buna şüphem yok. Sadece aklını başında tut."
+    },
+    {
+      "id": "KiracHeistMission",
+      "topic": "Kirac Heist Mission",
+      "en": "One of my men followed a never-do-well recently. I believe there's a cache of stolen goods in this map. The criminals must have their own map device technology, but at least they're only using it for illicit exchanges. The cache is up for grabs, if you can find it.",
+      "tr": "Adamlarımdan biri yakın zamanda bir başıboşun peşine düştü. Bu haritada çalıntı mal zulası olduğuna inanıyorum. Suçluların kendi harita cihazı teknolojisi olmalı ama en azından yalnızca yasa dışı takaslar için kullanıyorlar. Bulabilirsen zula senin."
+    },
+    {
+      "id": "KiracSynthesisMission",
+      "topic": "Kirac Synthesis Mission",
+      "en": "From what we can tell, there's a raw memory floating around in this map, but we can't identify it from afar. I suggest you take a look, if you're inclined.",
+      "tr": "Anladığımız kadarıyla bu haritada dolaşan ham bir anı var ama uzaktan teşhis edemiyoruz. İstersen bir göz atmanı öneririm."
+    },
+    {
+      "id": "KiracAmbushMonstrousTreasure",
+      "topic": "Kirac Ambush Monstrous Treasure",
+      "en": "Oh, boy. There has never been so obvious a trap than this innocent-looking map. There are no monsters, and we've spotted countless massive strongboxes. None of my men are going to set foot in there, so I leave it to you to explore.",
+      "tr": "Ah, vay canına. Bu masum görünüşlü haritadan daha bariz bir tuzak olamaz. Canavar yok ve sayısız kocaman sandık gördük. Adamlarımdan hiçbiri oraya adım atmaz, keşfetmeyi sana bırakıyorum."
+    },
+    {
+      "id": "KiracConquerorMission",
+      "topic": "Kirac Conqueror Mission",
+      "en": "I know the Atlas can retain the impressions of powerful memories, but it still disturbs me to encounter one of my own. This map leads to a raw memory, a battle against an Elderslayer. You might even see my brother, Baran, but it's not truly him. Just an echo... so don't hold back on my account.",
+      "tr": "Atlas'ın güçlü anıların izlerini taşıyabildiğini biliyorum ama kendi anılarımdan biriyle karşılaşmak yine de beni rahatsız ediyor. Bu harita ham bir anıya, bir Elderslayer'a karşı bir savaşa çıkıyor. Kardeşim Baran'ı bile görebilirsin ama gerçek o değil. Sadece bir yankı... benim hatırım için elini çekme."
+    },
+    {
+      "id": "KiracOnHarbingerPortalInvasion",
+      "topic": "Kirac On Harbinger Portal Invasion",
+      "en": "Ah, the Battle of Phaaryl. My brigade was ordered to attack what our commanders believed to be a minor Harbinger outpost. To put it lightly, they were wrong. It was actually the primary staging ground for the entire invasion. Four thousand men marched onto that battlefield. A week later, when the Oriathan navy arrived to cover our escape, only two hundred of us were still alive. We did our share of damage - you can count on it - but the eager young man that went into that battle emerged disillusioned and weary.",
+      "tr": "Ah, Battle of Phaaryl. Tugayıma komutanlarımızın küçük bir Harbinger karakolu sandığı yere saldırma emri verildi. En hafif deyimle yanılmışlardı. Aslında bütün istilanın ana hazırlık alanıydı. O savaş alanına dört bin adam yürüdü. Bir hafta sonra Oriath donanması kaçışımızı korumaya geldiğinde hayatta yalnızca iki yüzümüz kalmıştık. Bize düşeni yaptık, buna güvenebilirsin ama o savaşa giren hevesli genç adam hayal kırıklığıyla ve yorgun çıktı."
+    },
+    {
+      "id": "KiracOnGroupsOfRogueExiles",
+      "topic": "Kirac On Groups Of Rogue Exiles",
+      "en": "Perhaps Dominus thought he could rid Oriath of undesirables simply by sending them away, but if so, he was wrong. One spring, I was assigned to a company meant to hunt down groups of exiles that had become... problematic. It started working together to raid shipping lines and supply caravans, and believe me, we soldiers were in over our heads. Not sure how I survived that assignment. To be honest... Not many did.",
+      "tr": "Belki Dominus, istenmeyenleri sadece göndererek Oriath'tan kurtulabileceğini sandı ama öyleyse yanılmıştı. Bir bahar, sorun çıkarmaya başlayan sürgün gruplarını avlamak üzere bir birliğe atandım. Nakliye hatlarını ve ikmal kervanlarını basmak için birlikte çalışmaya başladılar ve inan bana, biz askerler altından kalkamayacağımız bir işin içindeydik. O görevden nasıl sağ çıktığımı bilmiyorum. Doğrusu... Pek az kişi çıktı."
+    },
+    {
+      "id": "KiracOnPantheonShrines",
+      "topic": "Kirac On Pantheon Shrines",
+      "en": "The Templars call their faith their shield - and their weapon. I've seen some things on Wraeclast that make me wonder how true those sayings really are. Monsters I was told were mindless, circled around strange shrines, praying to their god. Nobody back home wanted to listen, so I kept my mouth shut, but I saw what I saw.",
+      "tr": "Tapınakçılar inançlarına kalkanları, silahları diyorlar. Wraeclast'ta bazı şeyler gördüm, bu sözlerin ne kadar doğru olduğunu merak ettiriyor. Bana akılsız dedikleri canavarlar tuhaf türbelerin çevresinde dönüp tanrılarına dua ediyordu. Evdeki kimse dinlemek istemedi, ağzımı kapalı tuttum ama gördüğümü gördüm."
+    },
+    {
+      "id": "KiracOnEssencesContainingMultipleMonsters",
+      "topic": "Kirac On Essences Containing Multiple Monsters",
+      "en": "There are many dangers lying in wait throughout Wraeclast. Some take advantage of basic human impulses, like curiosity. In the early days of my first command, we entered a valley to find the abominations we'd been pursuing were imprisoned within crystals. In our complacence, we assumed this encounter would be like those we had seen before, with one primary creature and some subordinate ones. However, we weren't prepared for multiple powerful foes to emerge. We lost two good soldiers in the ensuing struggle. I should have paid better attention.",
+      "tr": "Wraeclast'ta pusuda bekleyen pek çok tehlike var. Bazıları merak gibi temel insani dürtülerden yararlanır. İlk komutamın ilk günlerinde peşinde olduğumuz yaratıkların kristallerin içine hapsedildiği bir vadiye girdik. Rehavetle bu karşılaşmanın, bir ana yaratık ve bazı astlarla daha önce gördüklerimize benzeyeceğini varsaydık. Ancak birden fazla güçlü düşmanın çıkmasına hazır değildik. Ardından gelen çatışmada iki iyi askeri kaybettik. Daha dikkatli olmalıydım."
+    },
+    {
+      "id": "KiracOnManyHarbingerPortals",
+      "topic": "Kirac On Many Harbinger Portals",
+      "en": "Ah, the Battle of Phaaryl. My brigade was ordered to attack what our commanders believed to be a minor Harbinger outpost. To put it lightly, they were wrong. It was actually the primary staging ground for the entire invasion. Four thousand men marched onto that battlefield. A week later, when the Oriathan navy arrived to cover our escape, only two hundred of us were still alive. We did our share of damage - you can count on it - but the eager young man that went into that battle emerged disillusioned and weary.",
+      "tr": "Ah, Battle of Phaaryl. Tugayıma komutanlarımızın küçük bir Harbinger karakolu sandığı yere saldırma emri verildi. En hafif deyimle yanılmışlardı. Aslında bütün istilanın ana hazırlık alanıydı. O savaş alanına dört bin adam yürüdü. Bir hafta sonra Oriath donanması kaçışımızı korumaya geldiğinde hayatta yalnızca iki yüzümüz kalmıştık. Bize düşeni yaptık, buna güvenebilirsin ama o savaşa giren hevesli genç adam hayal kırıklığıyla ve yorgun çıktı."
+    },
+    {
+      "id": "KiracOnHarbingerDream",
+      "topic": "Kirac On Harbinger Dream",
+      "en": "After the massacre at Phaaryl, I had nightmares for months. I would dream that I was a Harbinger. I would dream that my fellow soldiers were attacking me, and I had to slaughter them to survive. I don't know why, but I always woke up feeling... guilty. Not for killing my fellows, because that had just been a dream, but... for surviving the real thing. Is that strange? To feel guilty for not dying? I wish I could reach back and tell that devastated young man I was that... that it wasn't his fault.\r\n\r\nAhem... enough reminiscing. Let's get back to work.",
+      "tr": "Phaaryl katliamından sonra aylarca kâbus gördüm. Harbinger olduğumu görürdüm. Silah arkadaşlarımın bana saldırdığını ve hayatta kalmak için onları katletmem gerektiğini görürdüm. Nedenini bilmiyorum ama hep... suçlu hissederek uyanırdım. Arkadaşlarımı öldürdüğüm için değil, çünkü o sadece bir rüyaydı, ama... gerçek olandan sağ çıktığım için. Garip mi? Ölmediğin için suçluluk duymak? Keşke geriye uzanıp o yıkılmış genç adama onun suçu olmadığını söyleyebilseydim.\r\n\r\nHıhım... yeter bu anılar. İşe dönelim."
+    },
+    {
+      "id": "KiracOnTormentedSpirits",
+      "topic": "Kirac On Tormented Spirits",
+      "en": "Wraeclast is home to many dangers, but the most invasive has got to be those damned wandering spirits. I've actually been possessed by them, more than once. Oh, it's a strange experience, I'll give you that, but they can be resisted. If it happens to you, ah, I'm sure you'll shake it off... eventually.",
+      "tr": "Wraeclast'ın pek çok tehlikesi var ama en istilacı olanı o lanet gezgin ruhlar olmalı. Aslında defalarca ele geçirildim. Ah, tuhaf bir deneyim, kabul ederim ama direnilebiliyorlar. Sana olursa, ah, eminim sonunda silkelersin."
+    },
+    {
+      "id": "KiracOnAlva",
+      "topic": "Kirac On Alva",
+      "en": "Those we can't convince to aid us out of common necessity are usually willing to offer equipment and services in exchange for gold. Alva is a continual source of ancient wealth, and I don't see the need to ask her where it comes from.",
+      "tr": "Ortak ihtiyaçtan bize yardım etmeye ikna edemediğimiz kişiler genelde altın karşılığında teçhizat ve hizmet sunmaya istekli. Alva sürekli kadim servet kaynağı ve nereden geldiğini sormaya gerek görmüyorum."
+    },
+    {
+      "id": "KiracOnTane",
+      "topic": "Kirac On Tane",
+      "en": "I have no moral qualms about using Tane's research. The fate of the world's on the line. We can't afford to get hung up on the use of torture... and unnecessary surgeries... and strange experiments. It's... necessary. That's my stance.",
+      "tr": "Tane'in araştırmasını kullanmakta ahlaki bir tereddüdüm yok. Dünyanın kaderi tehlikede. İşkence kullanımına... ve gereksiz ameliyatlara... ve tuhaf deneylere takılıp kalamayız. Gerekli. Benim duruşum bu."
+    },
+    {
+      "id": "Kirac_AfterFirstPinnacle",
+      "topic": "Kirac_After First Pinnacle",
+      "en": "You're on the right track. Maybe this Eagon fellow is who he claims to be after all. Keep on the trail. If there's any chance to save Zana, take it.",
+      "tr": "Doğru yoldasın. Belki bu Eagon denen adam sonuçta iddia ettiği kişi. İzi sürmeye devam et. Zana'yı kurtarma şansı varsa değerlendir."
+    },
+    {
+      "id": "Kirac_AfterThirdPinnacle",
+      "topic": "Kirac_After Third Pinnacle",
+      "en": "Zana intends to destroy the Atlas? It all makes sense now. The Atlas has caused her nothing but pain her entire life. I can't even begin to recount what she lost - her father, her childhood, her friends, the man she loved... I'm not sure what the consequences will be if she actually manages to bring the Atlas down... but I understand.",
+      "tr": "Zana Atlas'ı yok etmek mi istiyor? Artık her şey anlamlı. Atlas ona bütün hayatı boyunca acıdan başka bir şey vermedi. Neler kaybettiğini anlatmaya bile başlayamam; babasını, çocukluğunu, arkadaşlarını, sevdiği adamı... Atlas'ı gerçekten yıkmayı başarırsa sonuçlarının ne olacağından emin değilim... ama anlıyorum."
+    },
+    {
+      "id": "Kirac_MemeoryTormented",
+      "topic": "Kirac_Memeory Tormented",
+      "en": "We've spied several creatures that appear to be <i>{haunted} in this map. Might be worth your time to investigate.",
+      "tr": "Bu haritada <i>{perili} görünen birkaç yaratık gördük. Araştırmaya değer olabilir."
+    },
+    {
+      "id": "Kirac_MemoryAbyssals",
+      "topic": "Kirac_Memory Abyssals",
+      "en": "Abyssals have somehow found their way into this map. Let's... show them the light.",
+      "tr": "Abyssal'lar bir şekilde bu haritaya yolunu bulmuş. Haydi... onlara ışığı gösterelim."
+    },
+    {
+      "id": "Kirac_MemoryEssenceExiles",
+      "topic": "Kirac_Memory Essence Exiles",
+      "en": "From all reports, this map appears to contain some of our former... associates. Exiles that went rogue. Somehow, they've gotten themselves trapped in Essence crystals. You could let them out... or not.",
+      "tr": "Tüm raporlara göre bu harita bazı eski... bağlantılarımızı içeriyor. Başıboş gitmiş sürgünler. Bir şekilde Essence kristallerine hapsolmuşlar. Onları çıkarabilirsin... ya da çıkarmayabilirsin."
+    },
+    {
+      "id": "Kirac_MemoryFlashBreaches",
+      "topic": "Kirac_Memory Flash Breaches",
+      "en": "A great host of creatures from another plane are massing, poised to assault this map. It'll be quick and deadly. We could really use you out there.",
+      "tr": "Başka bir boyuttan büyük bir yaratık ordusu toplanıyor, bu haritaya saldırmaya hazır. Hızlı ve ölümcül olacak. Orada gerçekten sana ihtiyacımız var."
+    },
+    {
+      "id": "Kirac_MemoryHarbingerPortals",
+      "topic": "Kirac_Memory Harbinger Portals",
+      "en": "Those bloody blue bastards are trying to establish a foothold in this map! Get in there and wipe them out, before it's too late!",
+      "tr": "O lanet mavi piçler bu haritada tutunmaya çalışıyor! Çok geç olmadan içeri dal ve hepsini sil!"
+    },
+    {
+      "id": "Kirac_MemoryHarvestBeasts",
+      "topic": "Kirac_Memory Harvest Beasts",
+      "en": "Powerful beasts have migrated into this map. They're not the usual fare. Be careful.",
+      "tr": "Güçlü canavarlar bu haritaya göç etmiş. Sıradan işler değil. Dikkatli ol."
+    },
+    {
+      "id": "Kirac_MemoryHugeHarvest",
+      "topic": "Kirac_Memory Huge Harvest",
+      "en": "There's a rather lush harvest in this map, if you're keen on that sort of thing. Never been much of a farmer myself.",
+      "tr": "Bu haritada oldukça bereketli bir hasat var, bu tür şeylerden hoşlanıyorsan. Ben hiç çiftçi olmadım."
+    },
+    {
+      "id": "Kirac_MemoryPantheon",
+      "topic": "Kirac_Memory Pantheon",
+      "en": "I never like to mix war and religion, but our scouts have found what can only be described as a <i>{cult} forming among the denizens of this map. It's probably wise that you look into this.",
+      "tr": "Savaşla dini karıştırmaktan hoşlanmam ama izcilerimiz, bu haritanın sakinleri arasında ancak <i>{tarikat} diye tanımlanabilecek bir şeyin oluştuğunu buldu. Muhtemelen bakmanda fayda var."
+    },
+    {
+      "id": "Kirac_MemoryPlayerHarbinger",
+      "topic": "Kirac_Memory Player Harbinger",
+      "en": "I don't even know what to make of this map. Reality has been altered there, somehow. You'll find yourself changed into one of... <i>{them}.",
+      "tr": "Bu haritaya ne diyeceğimi bile bilmiyorum. Gerçeklik orada bir şekilde değiştirilmiş. Kendini <i>{onlardan} birine dönüşmüş bulacaksın."
+    },
+    {
+      "id": "Kirac_MemoryReverseIncursion",
+      "topic": "Kirac_Memory Reverse Incursion",
+      "en": "Someone in the past seems to be trying to break through into our time. It's probably best you put a stop to that, before everything comes apart.",
+      "tr": "Geçmişte biri bizim zamanımıza girmeye çalışıyor gibi. Her şey dağılmadan buna son vermen muhtemelen en iyisi."
+    },
+    {
+      "id": "Kirac_MemoryStrongbox",
+      "topic": "Kirac_Memory Strongbox",
+      "en": "Someone's laid a vast ambush for you in this map. At least, that's what I assume all those strongboxes are about. I imagine you'll open them right up, regardless.",
+      "tr": "Biri bu haritada senin için geniş bir pusu kurmuş. En azından o sandıkların hepsi bu olsa gerek. Ne olursa olsun hemen açacağını hayal ediyorum."
+    },
+    {
+      "id": "Kirac_OnEagonsArrival",
+      "topic": "Kirac_On Eagons Arrival",
+      "en": "A man claiming to be a Caeserius appears out of the blue... I've heard stranger things on this job, but I'll reserve my judgement until he proves himself.",
+      "tr": "Caeserius olduğunu iddia eden bir adam birdenbire beliriyor... Bu işte daha tuhaf şeyler duydum ama kendini kanıtlayana kadar yargımı saklı tutacağım."
+    },
+    {
+      "id": "Kirac_OnFirstPetals",
+      "topic": "Kirac_On First Petals",
+      "en": "You've encountered rose petals in the Atlas? It couldn't be... hmm... there was a friend of mine. She worked with us to help defeat would-be Conquerers of the Atlas. The cost of war breaks people though, and she walked off into the great unknown after... well. That's a story for another time. In any case, I remember her being quite partial to rose petals...",
+      "tr": "Atlas'ta gül yaprakları mı buldun? Olamaz... hım... bir arkadaşım vardı. Atlas'ın sözde Conqueror'larını yenmemize yardım etmişti. Savaşın bedeli insanları kırıyor, o da bilinmeze yürüyüp gitti... şey. O bir başka hikâye. Neyse, gül yapraklarına çok düşkün olduğunu hatırlıyorum..."
+    },
+    {
+      "id": "Kirac_OnLearningZanaTrapped",
+      "topic": "Kirac_On Learning Zana Trapped",
+      "en": "So, those petals were related to Zana... and she's in trouble. Alright. Your mission is simple. Rescue her. The Citizen Vanguard never leaves a man behind. We'll do our best to hold off those eldritch entities while you follow the trail.",
+      "tr": "Demek o yapraklar Zana'yla ilgiliymiş... ve başı dertte. Pekâlâ. Görevin basit. Onu kurtar. Citizen Vanguard hiçbir adamı geride bırakmaz. Sen izi sürerken o kadim varlıkları elimizden geldiğince oyalamaya çalışacağız."
+    },
+    {
+      "id": "Kirac_OnTheOriginator",
+      "topic": "Kirac_On The Originator",
+      "en": "So who is the 'Originator,' after all? Is it Zana? Working this job, I hear wild new things every day, but it'll take me some time to make sense of this. I like to think we were decently close, Zana and I, and she never mentioned a brother... or her mother, come to think of it... but Eagon has proven he truly does care for her, at the very least. If you get the chance, try to convince Zana to return to us. We could sorely use her aid.",
+      "tr": "Peki \"Originator\" kim? Zana mı? Bu işte her gün çılgın yeni şeyler duyuyorum ama bunu anlamlandırmam biraz zaman alacak. Zana'yla ikimizin epeyce yakın olduğunu düşünmek istiyorum ve bir kardeşinden hiç söz etmedi... annesinden de, düşününce... ama Eagon en azından onu gerçekten önemsediğini gösterdi. Fırsatın olursa Zana'yı bize dönmesi için ikna etmeye çalış. Yardımına gerçekten ihtiyacımız var."
+    },
+    {
+      "id": "Kirac_OnZana_328",
+      "topic": "Kirac_On Zana_328",
+      "en": "I understand these developments are concerning, but when it comes to the Atlas, there's no one I trust more than Zana Caeserius. I'm no fool.... I understand there's a decent chance she's emotionally compromised... but she's still our only true expert. I once risked my life to save hers... I have faith in her.",
+      "tr": "Bu gelişmelerin endişe verici olduğunu anlıyorum ama Atlas söz konusu olduğunda Zana Caeserius'tan fazla güvendiğim kimse yok. Aptal değilim... duygusal olarak zayıf düşmüş olma ihtimalinin hatırı sayılır olduğunu anlıyorum... ama hâlâ tek gerçek uzmanımız. Bir zamanlar onunkini kurtarmak için canımı tehlikeye attım... ona güveniyorum."
+    },
+    {
+      "id": "Kirac_OnEagon_328",
+      "topic": "Kirac_On Eagon_328",
+      "en": "I'd say he's proven himself as... <i>{somehow} involved in whatever's going on in the Atlas. Not a spy, not an eldritch entity. I'm going to keep a close eye on him, but for now, let's see how this plays out.",
+      "tr": "Atlas'ta ne oluyorsa <i>{bir şekilde} dahil olduğunu kanıtladı. Ne casus ne de kadim bir varlık. Onu yakından izleyeceğim ama şimdilik bakalım nasıl gelişecek."
+    },
+    {
+      "id": "Kirac_OnEndgame_328",
+      "topic": "Kirac_On Endgame_328",
+      "en": "Is the Atlas being destroyed, or is it simply changing once again? There was a time when I would have destroyed the Atlas without a second thought, had I the chance... but now, I'm not so sure what the consequences might be.",
+      "tr": "Atlas yok mu ediliyor, yoksa sadece bir kez daha mı değişiyor? Bir zamanlar şansım olsa Atlas'ı hiç düşünmeden yok ederdim... ama şimdi sonuçlarının ne olabileceğinden pek emin değilim."
+    },
+    {
+      "id": "Kirac_Wild_Idle_Random",
+      "topic": "Kirac_Wild_Idle_Random",
+      "en": "We're at the edge of doom here...",
+      "tr": "Burada yıkımın eşiğindeyiz..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_2",
+      "topic": "Kirac_Wild_Idle_2",
+      "en": "We're at the edge of doom here...",
+      "tr": "Burada yıkımın eşiğindeyiz..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_3",
+      "topic": "Kirac_Wild_Idle_3",
+      "en": "Damn the whole Caeserius line...",
+      "tr": "Lanet olsun bütün Caeserius soyuna..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_4",
+      "topic": "Kirac_Wild_Idle_4",
+      "en": "Damn the whole Caeserius line...",
+      "tr": "Lanet olsun bütün Caeserius soyuna..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_5",
+      "topic": "Kirac_Wild_Idle_5",
+      "en": "Damn the whole Caeserius line...",
+      "tr": "Lanet olsun bütün Caeserius soyuna..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_6",
+      "topic": "Kirac_Wild_Idle_6",
+      "en": "Three scouts dead in one week...",
+      "tr": "Bir haftada üç izci öldü..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_7",
+      "topic": "Kirac_Wild_Idle_7",
+      "en": "Ah... three scouts dead in one week...",
+      "tr": "Ah... bir haftada üç izci öldü..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_8",
+      "topic": "Kirac_Wild_Idle_8",
+      "en": "Three scouts dead in one week...",
+      "tr": "Bir haftada üç izci öldü..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_9",
+      "topic": "Kirac_Wild_Idle_9",
+      "en": "We've got so few moves left...",
+      "tr": "Çok az hamlemiz kaldı..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_10",
+      "topic": "Kirac_Wild_Idle_10",
+      "en": "We've got so few moves left...",
+      "tr": "Çok az hamlemiz kaldı..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_11",
+      "topic": "Kirac_Wild_Idle_11",
+      "en": "We've got so few moves left...",
+      "tr": "Çok az hamlemiz kaldı..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_12",
+      "topic": "Kirac_Wild_Idle_12",
+      "en": "If only Sirus had joined us instead...",
+      "tr": "Keşke Sirus yerine bize katılsaydı..."
+    },
+    {
+      "id": "Kirac_Wild_Idle_13",
+      "topic": "Kirac_Wild_Idle_13",
+      "en": "If only Sirus had joined us instead...",
+      "tr": "Keşke Sirus yerine bize katılsaydı..."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_Random",
+      "topic": "Kirac_Wild_Reroll Gold_Random",
+      "en": "I'll pull from the vault.",
+      "tr": "Kasadan çekeceğim."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_2",
+      "topic": "Kirac_Wild_Reroll Gold_2",
+      "en": "I'll pull from the vault.",
+      "tr": "Kasadan çekeceğim."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_3",
+      "topic": "Kirac_Wild_Reroll Gold_3",
+      "en": "I'll pull from the vault.",
+      "tr": "Kasadan çekeceğim."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_4",
+      "topic": "Kirac_Wild_Reroll Gold_4",
+      "en": "Mission critical supplies.",
+      "tr": "Görev için kritik erzak."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_5",
+      "topic": "Kirac_Wild_Reroll Gold_5",
+      "en": "Mission critical supplies.",
+      "tr": "Görev için kritik erzak."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_6",
+      "topic": "Kirac_Wild_Reroll Gold_6",
+      "en": "Mission critical supplies.",
+      "tr": "Görev için kritik erzak."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_7",
+      "topic": "Kirac_Wild_Reroll Gold_7",
+      "en": "Here's another crate.",
+      "tr": "Bir sandık daha."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_8",
+      "topic": "Kirac_Wild_Reroll Gold_8",
+      "en": "Here's another crate.",
+      "tr": "Bir sandık daha."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_9",
+      "topic": "Kirac_Wild_Reroll Gold_9",
+      "en": "Here's another crate.",
+      "tr": "Bir sandık daha."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_10",
+      "topic": "Kirac_Wild_Reroll Gold_10",
+      "en": "Anything you need.",
+      "tr": "İhtiyacın olan her şey."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_11",
+      "topic": "Kirac_Wild_Reroll Gold_11",
+      "en": "Anything you need.",
+      "tr": "İhtiyacın olan her şey."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_12",
+      "topic": "Kirac_Wild_Reroll Gold_12",
+      "en": "Anything you need.",
+      "tr": "İhtiyacın olan her şey."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_13",
+      "topic": "Kirac_Wild_Reroll Gold_13",
+      "en": "Back at it, eh?",
+      "tr": "Yine işe mi, ha?"
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_14",
+      "topic": "Kirac_Wild_Reroll Gold_14",
+      "en": "Back at it, eh?",
+      "tr": "Yine işe mi, ha?"
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_15",
+      "topic": "Kirac_Wild_Reroll Gold_15",
+      "en": "Back at it, eh?",
+      "tr": "Yine işe mi, ha?"
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_16",
+      "topic": "Kirac_Wild_Reroll Gold_16",
+      "en": "Pace yourself.",
+      "tr": "Kendi hızında git."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_17",
+      "topic": "Kirac_Wild_Reroll Gold_17",
+      "en": "Pace yourself.",
+      "tr": "Kendi hızında git."
+    },
+    {
+      "id": "Kirac_Wild_RerollGold_18",
+      "topic": "Kirac_Wild_Reroll Gold_18",
+      "en": "Pace yourself.",
+      "tr": "Kendi hızında git."
+    },
+    {
+      "id": "Kirac_329_OnAnomalies",
+      "topic": "Kirac_329_On Anomalies",
+      "en": "Ever since the Atlas fractured, these 'anomalies' have been appearing. My Vanguard says the anomalies take them... back to Wraeclast.\r\n\r\nNow, I've seen my fair share of oddities in the Atlas. But to find a familiar face? To open a map, and step onto your own land? It's unnerving.\r\n\r\nI suspect Eagon's work is adding fuel to the fire. He disagrees, of course. He's naive. He doesn't understand why these 'mundane' anomalies are alarming.\r\n\r\nStay sharp out there, will you? I hate to think what might happen if our eldritch friends found these new doorways into our home.\r\n",
+      "tr": "Atlas kırıldığından beri bu \"anomaliler\" ortaya çıkıyor. Vanguard'ım anomalilerin onları... Wraeclast'a götürdüğünü söylüyor.\r\n\r\nAtlas'ta kendi payıma düşen tuhaflıkları gördüm. Ama tanıdık bir yüz bulmak? Bir harita açıp kendi topraklarına adım atmak? Ürkütücü.\r\n\r\nEagon'un çalışmasının ateşe odun attığından şüpheleniyorum. O tabii katılmıyor. Saf. Bu \"sıradan\" anomalilerin neden alarm verici olduğunu anlamıyor.\r\n\r\nOrada gözünü dört aç, olur mu? Kadim dostlarımız evimize açılan bu yeni kapıları bulursa neler olabileceğini düşünmek bile istemiyorum.\r\n"
+    }
+  ]
+}

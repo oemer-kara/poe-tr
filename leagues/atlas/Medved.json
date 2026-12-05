@@ -1,0 +1,234 @@
+{
+  "npc": "Medved",
+  "league": "atlas",
+  "dialogues": [
+    {
+      "id": "MedvedIntroRandom",
+      "topic": "Medved Intro Random",
+      "en": "I have already seen you lose this battle.",
+      "tr": "Bu savaşı kaybettiğini çoktan gördüm."
+    },
+    {
+      "id": "MedvedIntro2",
+      "topic": "Medved Intro 2",
+      "en": "I have already seen you lose this battle.",
+      "tr": "Bu savaşı kaybettiğini çoktan gördüm."
+    },
+    {
+      "id": "MedvedIntro3",
+      "topic": "Medved Intro 3",
+      "en": "I have already seen you lose this battle.",
+      "tr": "Bu savaşı kaybettiğini çoktan gördüm."
+    },
+    {
+      "id": "MedvedSwarmRandom",
+      "topic": "Medved Swarm Random",
+      "en": "Swarm!",
+      "tr": "Sürü!"
+    },
+    {
+      "id": "MedvedSwarm2",
+      "topic": "Medved Swarm 2",
+      "en": "Swarm!",
+      "tr": "Sürü!"
+    },
+    {
+      "id": "MedvedSwarm3",
+      "topic": "Medved Swarm 3",
+      "en": "Swarm!",
+      "tr": "Sürü!"
+    },
+    {
+      "id": "MedvedSummonHealerRandom",
+      "topic": "Medved Summon Healer Random",
+      "en": "Aid me!",
+      "tr": "Yardım edin bana!"
+    },
+    {
+      "id": "MedvedSummonHealer2",
+      "topic": "Medved Summon Healer 2",
+      "en": "Aid me!",
+      "tr": "Yardım edin bana!"
+    },
+    {
+      "id": "MedvedSummonHealer3",
+      "topic": "Medved Summon Healer 3",
+      "en": "Aid me!",
+      "tr": "Yardım edin bana!"
+    },
+    {
+      "id": "MedvedSummonBuffRandom",
+      "topic": "Medved Summon Buff Random",
+      "en": "Belief overwhelms!",
+      "tr": "İnanç ezer geçer!"
+    },
+    {
+      "id": "MedvedSummonBuff2",
+      "topic": "Medved Summon Buff 2",
+      "en": "Belief overwhelms!",
+      "tr": "İnanç ezer geçer!"
+    },
+    {
+      "id": "MedvedSummonBuff3",
+      "topic": "Medved Summon Buff 3",
+      "en": "Belief overwhelms!",
+      "tr": "İnanç ezer geçer!"
+    },
+    {
+      "id": "MedvedSummonBuff4",
+      "topic": "Medved Summon Buff 4",
+      "en": "Belief overwhelms!",
+      "tr": "İnanç ezer geçer!"
+    },
+    {
+      "id": "MedvedSummonAreaDenialRandom",
+      "topic": "Medved Summon Area Denial Random",
+      "en": "Forbidden power!",
+      "tr": "Yasak güç!"
+    },
+    {
+      "id": "MedvedSummonAreaDenial2",
+      "topic": "Medved Summon Area Denial 2",
+      "en": "Forbidden power!",
+      "tr": "Yasak güç!"
+    },
+    {
+      "id": "MedvedSummonAreaDenial3",
+      "topic": "Medved Summon Area Denial 3",
+      "en": "Forbidden power!",
+      "tr": "Yasak güç!"
+    },
+    {
+      "id": "MedvedComboAttackRandom",
+      "topic": "Medved Combo Attack Random",
+      "en": "Headtaker!",
+      "tr": "Baş Alan!"
+    },
+    {
+      "id": "MedvedComboAttack2",
+      "topic": "Medved Combo Attack 2",
+      "en": "Headtaker!",
+      "tr": "Baş Alan!"
+    },
+    {
+      "id": "MedvedComboAttack3",
+      "topic": "Medved Combo Attack 3",
+      "en": "Headtaker!",
+      "tr": "Baş Alan!"
+    },
+    {
+      "id": "MedvedComboAttack4",
+      "topic": "Medved Combo Attack 4",
+      "en": "Headtaker!",
+      "tr": "Baş Alan!"
+    },
+    {
+      "id": "MedvedComboAttack5",
+      "topic": "Medved Combo Attack 5",
+      "en": "Heartrender!",
+      "tr": "Yürek Yaran!"
+    },
+    {
+      "id": "MedvedComboAttack6",
+      "topic": "Medved Combo Attack 6",
+      "en": "Heartrender!",
+      "tr": "Yürek Yaran!"
+    },
+    {
+      "id": "MedvedComboAttack7",
+      "topic": "Medved Combo Attack 7",
+      "en": "Heartrender!",
+      "tr": "Yürek Yaran!"
+    },
+    {
+      "id": "MedvedComboAttack8",
+      "topic": "Medved Combo Attack 8",
+      "en": "Heartrender!",
+      "tr": "Yürek Yaran!"
+    },
+    {
+      "id": "MedvedComboAttack9",
+      "topic": "Medved Combo Attack 9",
+      "en": "Limbslicer!",
+      "tr": "Uzuv Kesen!"
+    },
+    {
+      "id": "MedvedComboAttack10",
+      "topic": "Medved Combo Attack 10",
+      "en": "Limbslicer!",
+      "tr": "Uzuv Kesen!"
+    },
+    {
+      "id": "MedvedComboAttack11",
+      "topic": "Medved Combo Attack 11",
+      "en": "Limbslicer!",
+      "tr": "Uzuv Kesen!"
+    },
+    {
+      "id": "MedvedComboAttack12",
+      "topic": "Medved Combo Attack 12",
+      "en": "Limbslicer!",
+      "tr": "Uzuv Kesen!"
+    },
+    {
+      "id": "MedvedComboAttack13",
+      "topic": "Medved Combo Attack 13",
+      "en": "Axebite!",
+      "tr": "Balta Isırığı!"
+    },
+    {
+      "id": "MedvedComboAttack14",
+      "topic": "Medved Combo Attack 14",
+      "en": "Axebite!",
+      "tr": "Balta Isırığı!"
+    },
+    {
+      "id": "MedvedForthekingRandom",
+      "topic": "Medved Fortheking Random",
+      "en": "For the king!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "MedvedFortheking2",
+      "topic": "Medved Fortheking 2",
+      "en": "For the king!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "MedvedFortheking3",
+      "topic": "Medved Fortheking 3",
+      "en": "For the king!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "MedvedFortheking4",
+      "topic": "Medved Fortheking 4",
+      "en": "For the king!",
+      "tr": "Kral için!"
+    },
+    {
+      "id": "MedvedDeathRandom",
+      "topic": "Medved Death Random",
+      "en": "You have... broken the Circle...",
+      "tr": "Çemberi... bozdun..."
+    },
+    {
+      "id": "MedvedDeath2",
+      "topic": "Medved Death 2",
+      "en": "You have... broken the Circle...",
+      "tr": "Çemberi... bozdun..."
+    },
+    {
+      "id": "MedvedDeath3",
+      "topic": "Medved Death 3",
+      "en": "They built a temple... around the mirror...",
+      "tr": "Aynanın etrafına... bir tapınak kurdular..."
+    },
+    {
+      "id": "MedvedDeath4",
+      "topic": "Medved Death 4",
+      "en": "Under the earth... to hide from the night sky...",
+      "tr": "Yerin altına... gece göğünden saklanmak için..."
+    }
+  ]
+}
