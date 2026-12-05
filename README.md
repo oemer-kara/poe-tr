@@ -376,3 +376,8 @@ MIT
   - **Baran, Veritania, Drox, Al-Hezmin**: Atlas'ta aklını yitirmiş dört eski sürgün. Baran dindar ve kendini tanrı sanır; Veritania arı ve tiksintiyle yargılar; Drox kanun ve krallıktan söz eder; Al-Hezmin avcı kibriyle alay eder.
   - **Shaper (anlatıcı)**: Kopuk, özdeyiş gibi kısa cümleler; rüya ve uyarı dili. Düşmanlara "küçük fare" der.
   - **Cleansing Fire, Eater of Worlds, Infinite Hunger, Molten One**: Atlas boss'ları. Cleansing Fire "yavru" diye alaycı yukarıdan konuşur; Infinite Hunger yutma ve açlık sözcükleriyle; Molten One titan ağırlığıyla.
+  - **Loyal Companion (Angry, Happy, Sad)**: Sığınaktaki ve yolculuktaki yoldaş. Angry homurdanır, sokak ağzıyla sataşır ("Ne bakıyon?"); Happy dalkavuk, neşeli, hep "Patron" ve "lordum" der; Sad kederli, mızmız, "Bana ölme" diye yalvarır.
+  - **Chaos Orb zırhı**: Çoğul "biz" diliyle konuşan, kargaşadan zevk alan koro; düzenden tiksinir. Chaos adı İngilizce kalır.
+  - **Chieftain, Warlord'un Teğmeni**: Chieftain Maori esintili, savaşçı onuru ve atalar diliyle; Teğmen kısa, resmi, "lordum" diyen asker.
+  - **Ruh silah efektleri (Cultist, Mercenary, Pyromaniac, Templar Zealot)**: Ateş ve kıyım söyleyen, çılgın, kısa tepkiler. Zealot dindar ve Innocence'a atıf yapar.
+  - **First Mate, Maata, Demon Crafting Bench**: First Mate geveze, deniz argosuyla konuşan tayfa; Maata sakin, doğa ve ata sözleri söyleyen Karui bilgesi; zincirli iblis alaycı, kışkırtıcı.
