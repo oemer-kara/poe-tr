@@ -196,6 +196,10 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 
 Tablo `node tools/extract_league.mjs` ile güncellenir. Çalışma şekli aşağıdaki Lig Mekanikleri bölümünde.
 
+### Divination Cards
+
+470 kartın alt yazısı (şiir, söz, anekdot) çevrildi: 469 metin ✅ Tamamlandı. Kart adları, ödül satırları ve etiketler (`<size:31>{...}`) İngilizce kalır. Ayrıntı: [`divination-cards/README.md`](divination-cards/README.md).
+
 ## Lig Mekanikleri
 
 Lig diyalogları act yapısına benzer şekilde `leagues/<lig>/<konuşmacı>.json` altında tutulur (aynı `{npc, league, dialogues}` formatı, `patch_dat.mjs` hepsini otomatik yükler). Durum ve yapılacaklar listesi: [`leagues/TODO.md`](leagues/TODO.md).
@@ -221,6 +225,9 @@ tools/
   patch_dat.mjs    # Çeviri patcher; datc64 dosyalarını yamar
   extract_act.mjs  # Bir act'in görev ve seçenek metinlerini çeviri dosyalarına çıkarır
   extract_league.mjs # Lig durumu, TODO listesi ve çeviri iskeletleri
+divination-cards/
+  flavour.json     # Divination Card alt yazıları (FlavourText tablosu)
+  README.md        # Kartların kuralları ve durumu
 export/
   config.json      # pathofexile-dat export ayarları
 ```
@@ -360,7 +367,7 @@ Bu, CDN'den güncel oyun verilerini çeker. `export/tables/English/NPCTextAudio.
 node tools/patch_dat.mjs
 ```
 
-Bu komut `act*/*.json` ve `leagues/*/*.json` dosyalarındaki çevirileri okuyup her tablo için `tools/<Tablo>_original.datc64` dosyasından `tools/<Tablo>_patched.datc64` üretir: `NPCTextAudio`, `Quest`, `QuestStates`, `NPCTalk`. Orijinal dosyaları VisualGGPK2 ile `Data/` klasöründen çıkarın; eksik olan tablo atlanır. Patched dosyalar VisualGGPK2 ile Content.ggpk'ye import edilir. Patcher şema için internete bağlanır.
+Bu komut `act*/*.json`, `leagues/*/*.json` ve `divination-cards/*.json` dosyalarındaki çevirileri okuyup her tablo için `tools/<Tablo>_original.datc64` dosyasından `tools/<Tablo>_patched.datc64` üretir: `NPCTextAudio`, `Quest`, `QuestStates`, `NPCTalk`, `FlavourText`. Orijinal dosyaları VisualGGPK2 ile `Data/` klasöründen çıkarın; eksik olan tablo atlanır. Patched dosyalar VisualGGPK2 ile Content.ggpk'ye import edilir. Patcher şema için internete bağlanır.
 
 Testler: `npm test`
 

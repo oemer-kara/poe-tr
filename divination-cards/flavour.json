@@ -1,0 +1,2353 @@
+{
+  "table": "FlavourText",
+  "columns": [
+    "Text"
+  ],
+  "strings": [
+    {
+      "context": "Three Faces in the Dark",
+      "en": "For every threat you spy in the shadows, there are two others you don't.",
+      "tr": "Karanlıkta gördüğün her tehdidin yanında, görmediğin iki tehdit daha var."
+    },
+    {
+      "context": "The Doctor",
+      "en": "\"They said I needed my head examined, but I'd rather just take yours.\" - Klopek the Cannibal",
+      "tr": "\"Kafamı muayene ettirmem gerektiğini söylediler, ama ben senin kafanı almayı tercih ederim.\" - Klopek the Cannibal"
+    },
+    {
+      "context": "The Hermit",
+      "en": "The hermit's only friend is the greenery he can find.",
+      "tr": "Münzevinin tek dostu, bulabildiği yeşilliktir."
+    },
+    {
+      "context": "Lantador's Lost Love",
+      "en": "<smaller>{They fought the storm together as one, \r\nUntil the longest of days was done. \r\nTheir love grew stronger\r\nwith every breath, \r\nUntil it was broken apart in death.}",
+      "tr": "<smaller>{Fırtınaya birlikte, tek vücut karşı koydular,\r\nGünlerin en uzunu bitene dek.\r\nAşkları her nefeste\r\ndaha da büyüdü,\r\nta ki ölüm onları ayırana dek.}"
+    },
+    {
+      "context": "The Metalsmith's Gift",
+      "en": "<size:31>{A month's work, a year's wages, a foolish shortcut through a Rhoa's nest, and a grieving bride-to-be, who never received her betrothed's great gift.}",
+      "tr": "<size:31>{Bir ayın emeği, bir yılın maaşı, bir Rhoa yuvasından aptalca bir kestirme, ve sevgilisinin o büyük armağanını hiç alamayan yasındaki gelin adayı.}"
+    },
+    {
+      "context": "The Battle Born",
+      "en": "\"No man can best me, no demon can fell me. For I vanquish all with my axe!\"",
+      "tr": "\"Hiçbir insan beni yenemez, hiçbir iblis beni deviremez. Çünkü her şeyi baltamla alt ederim!\""
+    },
+    {
+      "context": "The Gladiator",
+      "en": "The thumb turns down\r\nand the crowd roars, \r\nthey want death \r\nand the blood is yours.",
+      "tr": "Başparmak aşağı döner,\r\nkalabalık kükrer,\r\nonlar ölüm ister,\r\nkan ise senindir."
+    },
+    {
+      "context": "The Scholar",
+      "en": "It is with the smallest of words that we find the largest of truths.",
+      "tr": "En büyük hakikatlere en küçük sözcüklerle ulaşırız."
+    },
+    {
+      "context": "The Brittle Emperor",
+      "en": "<size:31>{\"When Voll spared Malachai, accepting his aid in pursuit of Purity, the strongest faith was infected by Corruption and made brittle as glass.\"\r\n- Victario, the People's Poet}",
+      "tr": "<size:31>{\"Voll, Malachai'yi bağışlayıp Saflık yolunda onun yardımını kabul edince, en güçlü iman Yozlaşma'ya bulaştı ve cam gibi kırılgan oldu.\"\r\n- Victario, the People's Poet}"
+    },
+    {
+      "context": "The Poet",
+      "en": "<size:27>{God had forsaken the land \r\nAnd Victario wept.\r\nCorruption consumed the land \r\nAnd Victario's tears turned to blood.}",
+      "tr": "<size:27>{Tanrı bu diyarı terk etmişti\r\nve Victario ağladı.\r\nYozlaşma diyarı yuttu\r\nve Victario'nun gözyaşları kana döndü.}"
+    },
+    {
+      "context": "The Carrion Crow",
+      "en": "From death, life. \r\nFrom life, death. \r\nThe wheel turns, \r\nand the corbies wheel overhead.",
+      "tr": "Ölümden yaşam,\r\nyaşamdan ölüm.\r\nÇark döner,\r\nve leş kargaları tepede daireler çizer."
+    },
+    {
+      "context": "Hope",
+      "en": "<size:31>{The others succumbed to madness and depravity, but Lori fought on. Alone in the darkness, she could still see the dull light of hope's distant dawn.}",
+      "tr": "<size:31>{Diğerleri çılgınlığa ve sefahate yenik düştü, ama Lori savaşmaya devam etti. Karanlıkta yapayalnızken bile, umudun uzaktaki şafağının solgun ışığını görebiliyordu.}"
+    },
+    {
+      "context": "The Fiend",
+      "en": "<size:31>{Your era is now,\r\nyour power unwavered, \r\nsoon we will see\r\nwho the gods truly favoured.}",
+      "tr": "<size:31>{Çağın şimdi senin,\r\ngücün sarsılmaz,\r\nyakında göreceğiz,\r\ntanrılar gerçekte kimi kayırdı.}"
+    },
+    {
+      "context": "Birth of the Three",
+      "en": "A small token of Her affliction.",
+      "tr": "Onun ıstırabından küçük bir hatıra."
+    },
+    {
+      "context": "Vinia's Token",
+      "en": "You can change your name, but you cannot change your history.",
+      "tr": "Adını değiştirebilirsin, ama geçmişini değiştiremezsin."
+    },
+    {
+      "context": "The Summoner",
+      "en": "To own a piece of the Nightmare, you must first belong to the Nightmare.",
+      "tr": "Kâbus'tan bir parça sahibi olmak istiyorsan, önce Kâbus'a ait olmalısın."
+    },
+    {
+      "context": "The Cataclysm",
+      "en": "<size:27>{The mighty warriors traded in blows, the nimble archers in arrows, yet it was the brazen thaumaturgists who would bring catastrophe to all.}",
+      "tr": "<size:27>{Güçlü savaşçılar darbe indirdi, çevik okçular ok yağdırdı, ama herkese felaketi getirecek olanlar küstah thaumaturgist'ler oldu.}"
+    },
+    {
+      "context": "The Hunger",
+      "en": "\"How many lives have you consumed?\" \r\n\"How many times have you blinked?\"",
+      "tr": "\"Kaç canı tükettin?\"\r\n\"Kaç kez göz kırptın?\""
+    },
+    {
+      "context": "The Hoarder",
+      "en": "\"More! I want more!\" - Faendris, the Insatiable",
+      "tr": "\"Daha fazla! Daha fazlasını istiyorum!\" - Faendris, the Insatiable"
+    },
+    {
+      "context": "The Drunken Aristocrat",
+      "en": "The finer the brew, the harder it is to remember drinking it.",
+      "tr": "Şarap ne kadar iyiyse, onu içtiğini hatırlamak o kadar zordur."
+    },
+    {
+      "context": "The Sun",
+      "en": "<size:31>{Each night, the light dies, and each morning she is born anew, embracing the land in her golden wings.}",
+      "tr": "<size:31>{Her gece ışık söner, her sabah o yeniden doğar ve altın kanatlarıyla toprağı sarar.}"
+    },
+    {
+      "context": "The Warden",
+      "en": "<size:31>{Brutus' first innovation as Lord Incarcerator was a weighted chain around every neck so that his prisoners would forever bow to him.}",
+      "tr": "<size:31>{Lord Incarcerator Brutus'un ilk yeniliği, mahkûmları ona sonsuza dek eğilsin diye herkesin boynuna geçirilen ağır bir zincirdi.}"
+    },
+    {
+      "context": "The Scarred Meadow",
+      "en": "The earth offers nourishment, growth and healing. Unless, of course, the sky has other plans.",
+      "tr": "Toprak besin, büyüme ve şifa sunar. Tabii gökyüzünün başka planları yoksa."
+    },
+    {
+      "context": "The Dark Mage",
+      "en": "With staff in hand\r\nand wrath in heart,\r\nyour soul and corpse\r\nshall surely part.",
+      "tr": "Elinde asa,\r\nyüreğinde öfkeyle,\r\nruhun ve cesedin\r\nelbet ayrılacak."
+    },
+    {
+      "context": "The Gemcutter",
+      "en": "In the hands of a master craftsman, a worthless pebble can adorn the crown of a king.",
+      "tr": "Usta bir zanaatkârın elinde, değersiz bir çakıl taşı bile bir kralın tacını süsleyebilir."
+    },
+    {
+      "context": "The Gambler",
+      "en": "\"I don't believe in karma. If it were real, I would never win.\"",
+      "tr": "\"Karmaya inanmam. Gerçek olsaydı asla kazanamazdım.\""
+    },
+    {
+      "context": "The Lover",
+      "en": "<size:26>{\"I wanted to give you three things. I've given you my eternal love. I've sung to you my most beautiful song. I'd have given you the moon last, but it couldn't be found. I hope you'll accept this instead.\"}",
+      "tr": "<size:26>{\"Sana üç şey vermek istedim. Sana ebedi aşkımı verdim. Sana en güzel şarkımı söyledim. Son olarak sana ayı verecektim, ama bulunamadı. Umarım bunu kabul edersin.\"}"
+    },
+    {
+      "context": "Chaotic Disposition",
+      "en": "Life isn't what you make of it, it's already been made for you.",
+      "tr": "Hayat, senin ondan yaptığın şey değildir; sana çoktan yapılıp verilmiştir."
+    },
+    {
+      "context": "The Road to Power",
+      "en": "A beacon on the horizon; a guiding light, a call for help, or a warning to turn back.",
+      "tr": "Ufukta bir fener; yol gösteren bir ışık, bir yardım çağrısı ya da geri dön uyarısı."
+    },
+    {
+      "context": "The Avenger",
+      "en": "Justice comes swift \r\nEqual to the crime \r\nRevenge is a gift \r\nLife for a life \r\nEye for an eye",
+      "tr": "Adalet çabuk gelir,\r\nsuça denk düşer.\r\nİntikam bir armağandır,\r\ncan karşılığı can,\r\ngöze göz."
+    },
+    {
+      "context": "Emperor's Luck",
+      "en": "The house always wins.",
+      "tr": "Kazanan hep kumarhanedir."
+    },
+    {
+      "context": "Time-Lost Relic",
+      "en": "Time cannot wash away that which cannot be forgotten.",
+      "tr": "Unutulamayacak şeyi zaman silip götüremez."
+    },
+    {
+      "context": "Lucky Connections",
+      "en": "Luck is a fool's game, and I know plenty of rich fools.",
+      "tr": "Şans aptalların oyunudur ve ben bir sürü zengin aptal tanırım."
+    },
+    {
+      "context": "The Feast",
+      "en": "Shame what happened to my husband. He had such good taste.",
+      "tr": "Kocamın başına gelenlere üzüldüm. Çok iyi bir damak zevki vardı."
+    },
+    {
+      "context": "Rain of Chaos",
+      "en": "<size:27>{Fire filled the sky that night \r\nChaos reigned \r\nWhere the shards fell \r\nAll was destroyed \r\n-Jozen Kasigi, retelling an urban legend of the Cataclysm}",
+      "tr": "<size:27>{O gece gökyüzü ateşle doldu\r\nKaos hüküm sürdü\r\nParçaların düştüğü yerde\r\nHer şey yok oldu\r\n-Jozen Kasigi, Cataclysm'in bir şehir efsanesini anlatırken}"
+    },
+    {
+      "context": "The Watcher",
+      "en": "<size:31>{Strange eyes on top of spines \r\nGaze beyond the veil of time \r\nDeep down below the mines \r\nA dream of crimson and of grime}",
+      "tr": "<size:31>{Omurgaların tepesinde garip gözler\r\nZamanın perdesinin ötesine bakar\r\nMadenlerin çok derinlerinde\r\nKızıl ve kirli bir rüya}"
+    },
+    {
+      "context": "The Incantation",
+      "en": "When there is no other choice, even the meekest whisper can bring about the greatest storm.",
+      "tr": "Başka çare kalmadığında, en cılız fısıltı bile en büyük fırtınayı koparabilir."
+    },
+    {
+      "context": "Coveted Possession",
+      "en": "A taste of power brings a hunger for more.",
+      "tr": "Güçten bir tat, daha fazlasına açlık getirir."
+    },
+    {
+      "context": "The King's Heart",
+      "en": "<size:31>{500 times Kaom's axe fell, 500 times Kaom's Heart splintered. Finally, all that remained was a terrible, heartless Fury.}",
+      "tr": "<size:31>{Kaom'un baltası 500 kez indi, Kaom'un Kalbi 500 kez parçalandı. Sonunda geriye yalnızca korkunç, kalpsiz bir Öfke kaldı.}"
+    },
+    {
+      "context": "Abandoned Wealth",
+      "en": "When the world burned, the greedy burned with it, while the clever left as paupers.",
+      "tr": "Dünya yanarken açgözlüler onunla birlikte yandı, akıllılar ise züğürt olarak çekip gitti."
+    },
+    {
+      "context": "The Wind",
+      "en": "<size:33>{Weaving through the cracks, searching for weaknesses, silent, indiscriminate, leaving sorrow in its wake.}",
+      "tr": "<size:33>{Çatlaklardan sızıp zayıf noktaları arayan, sessiz, ayrım gözetmeyen, ardında keder bırakan.}"
+    },
+    {
+      "context": "The Pact",
+      "en": "\"On this day I mark the first of many agreements that I will have with this land and its people.\"",
+      "tr": "\"Bugün, bu topraklarla ve halkıyla yapacağım pek çok anlaşmanın ilkini işaretliyorum.\""
+    },
+    {
+      "context": "Gemcutter's Promise",
+      "en": "<size:29>{\"I swore to use my position to help the people. What good is power when it just accumulates on the already-powerful?\" - Erasmus, Imperial Gemcutter}",
+      "tr": "<size:29>{\"Konumumu halka yardım etmek için kullanacağıma yemin ettim. Güç, zaten güçlü olanların elinde birikip duruyorsa neye yarar?\" - Erasmus, Imperial Gemcutter}"
+    },
+    {
+      "context": "The Celestial Justicar",
+      "en": "Wrapped in the glory of the heavens, she comes to mete out justice for the fallen.",
+      "tr": "Göklerin ihtişamına bürünmüş olarak, düşenlere adaleti dağıtmaya gelir."
+    },
+    {
+      "context": "The Chains that Bind",
+      "en": "Scarier than any criminal is an innocent man in chains, for when he breaks free, his revenge will be justified.",
+      "tr": "Hiçbir suçlu, zincirlenmiş masum bir adam kadar korkutucu değildir; çünkü zincirlerini kırdığında intikamı haklı olacaktır."
+    },
+    {
+      "context": "The Artist",
+      "en": "\"Paint, metal, flesh... A true artist does not limit himself.\" - Malachai the Soulless",
+      "tr": "\"Boya, metal, et... Gerçek bir sanatçı kendini sınırlamaz.\" - Malachai the Soulless"
+    },
+    {
+      "context": "The Inventor",
+      "en": "Jump right in, \r\nBut beware \r\nOf things broken \r\nOr beyond compare.",
+      "tr": "Dal içeri,\r\nama sakın\r\nbozuk olandan\r\nya da eşsiz olandan."
+    },
+    {
+      "context": "The Pack Leader",
+      "en": "Become the leader you were born to be.",
+      "tr": "Doğuştan olman gereken lider ol."
+    },
+    {
+      "context": "Jack in the Box",
+      "en": "Turn the crank, \r\nclose your eyes, \r\nand pray to the gods \r\nfor a pleasant surprise.",
+      "tr": "Kolu çevir,\r\ngözlerini kapa,\r\nve tanrılara dua et,\r\nhoş bir sürpriz için."
+    },
+    {
+      "context": "The Union",
+      "en": "On the 21st of Eterni, \r\ntwo become one, \r\ntheir light outshines \r\nthe setting sun.",
+      "tr": "Eterni'nin 21'inde,\r\nikisi bir olur,\r\nışıkları batan\r\ngüneşi gölgede bırakır."
+    },
+    {
+      "context": "The Queen",
+      "en": "The power of the world, \r\nlies upon your hands.",
+      "tr": "Dünyanın gücü\r\nsenin ellerinde yatıyor."
+    },
+    {
+      "context": "Humility",
+      "en": " ",
+      "tr": " "
+    },
+    {
+      "context": "The Explorer",
+      "en": "A map is only useful if you know where you stand.",
+      "tr": "Harita, ancak nerede durduğunu biliyorsan işe yarar."
+    },
+    {
+      "context": "The Spoiled Prince",
+      "en": "A boy who grows up with everything learns to appreciate nothing.",
+      "tr": "Her şeyi olan bir çocuk, hiçbir şeye değer vermeyi öğrenmez."
+    },
+    {
+      "context": "The Betrayal",
+      "en": "It's sad times we live in when a friendship has a price people are willing to pay.",
+      "tr": "Bir dostluğun, insanların ödemeye razı olduğu bir bedeli varsa, ne acı zamanlarda yaşıyoruz."
+    },
+    {
+      "context": "The Flora's Gift",
+      "en": "Sturdy and strong,\r\ngrown from the stream.\r\nThe Flora that live here,\r\nA combatant's dream.",
+      "tr": "Sağlam ve güçlü,\r\nderenin yanında yetişmiş.\r\nBurada yaşayan Flora,\r\nbir savaşçının rüyası."
+    },
+    {
+      "context": "The Siren",
+      "en": "<size:26>{At the beck and call\r\nof The Siren's hand,\r\nwinter ravages\r\nthe trembling land,\r\nand the weight of ice that binds\r\nwill break the strongest of minds.}",
+      "tr": "<size:26>{Siren'in elinin\r\nbir işaretiyle,\r\nkış titreyen toprağı\r\nkasıp kavurur,\r\nve bağlayan buzun ağırlığı\r\nen güçlü zihinleri bile kırar.}"
+    },
+    {
+      "context": "The One With All",
+      "en": "<size:26>{Embrace death to honour the lost,\r\nno fear in life no matter the cost. \r\nWith one of all we are, \r\nand all of one we trust, \r\nthroughout past, present and future... be just.}",
+      "tr": "<size:26>{Ölümü kucakla, kayıpları onurlandır,\r\nbedeli ne olursa olsun yaşamdan korkma.\r\nHepsinden biri olduk,\r\nve birinin hepsine güveniriz,\r\ngeçmişte, şimdide ve gelecekte... adil ol.}"
+    },
+    {
+      "context": "The Last One Standing",
+      "en": "The strongest emerge from suffering. The toughest bear the most scars. The sole survivor claims the greatest of rewards.",
+      "tr": "En güçlüler acıdan doğar. En sertler en çok yara taşır. Tek hayatta kalan en büyük ödülü alır."
+    },
+    {
+      "context": "Doedre's Madness",
+      "en": "\"Hold your tongue before I claim it.\" - Doedre Darktongue",
+      "tr": "\"Dilimi tut, yoksa onu ben alırım.\" - Doedre Darktongue"
+    },
+    {
+      "context": "The Encroaching Darkness",
+      "en": "No matter where your dreams take you, Nightmare follows close behind.",
+      "tr": "Rüyaların seni nereye götürürse götürsün, Kâbus hemen arkandan gelir."
+    },
+    {
+      "context": "The Wrath",
+      "en": "<size:31>{\"Daughter of catastrophe, mother of pain. Amongst the filth of Wraeclast, she wanders, and her wrath follows.\" - Quintoon the Returned}",
+      "tr": "<size:31>{\"Felaketin kızı, acının anası. Wraeclast'in pisliği arasında dolaşır ve öfkesi onu izler.\" - Quintoon the Returned}"
+    },
+    {
+      "context": "The King's Blade",
+      "en": "<size:25>{\"To know for what you fight. To get up again when you've been struck down. To outmanoeuvre someone faster, trick someone smarter, crush someone stronger. That's what it takes to claim the crown.\"\r\n- Daresso, the King of Swords}",
+      "tr": "<size:25>{\"Ne için savaştığını bilmek. Yere serildiğinde yeniden kalkmak. Senden hızlı olanı alt etmek, senden akıllı olanı kandırmak, senden güçlü olanı ezmek. Tacı kazanmak bunu gerektirir.\"\r\n- Daresso, the King of Swords}"
+    },
+    {
+      "context": "The Trial",
+      "en": "You cannot journey to new lands until you have the courage to leave the safety of home.",
+      "tr": "Evinin güvenliğinden ayrılacak cesareti bulana dek yeni diyarlara yolculuk edemezsin."
+    },
+    {
+      "context": "The Gentleman",
+      "en": "\"Axes and mauls are so uncivilised. A good clean cut to the neck with a sharp blade, that's the Sarn way!\"",
+      "tr": "\"Baltalar ve topuzlar çok kaba. Keskin bir bıçakla boyna temiz bir darbe, işte Sarn usulü bu!\""
+    },
+    {
+      "context": "House of Mirrors",
+      "en": "What do you see in the mirror?",
+      "tr": "Aynada ne görüyorsun?"
+    },
+    {
+      "context": "Wealth and Power",
+      "en": "<size:31>{The greatness of a man is not in how much wealth or power he acquires, but in his integrity and his ability to positively affect those around him.}",
+      "tr": "<size:31>{Bir insanın büyüklüğü, ne kadar servet ya da güç edindiğinde değil, dürüstlüğünde ve çevresindekilere olumlu etki edebilmesindedir.}"
+    },
+    {
+      "context": "The Catalyst",
+      "en": "Simple actions can lead the world to an early grave.",
+      "tr": "Basit eylemler dünyayı erken bir mezara götürebilir."
+    },
+    {
+      "context": "The Vast",
+      "en": "<size:30>{Can you hear the siren's calls,\r\nJust beyond the sea?\r\nA voice which hearts\r\nof men enthralls,\r\nI too am hooked to thee.}",
+      "tr": "<size:30>{Denizin hemen ötesinden\r\nSiren'in çağrılarını duyuyor musun?\r\nİnsanların yüreklerini\r\nbüyüleyen bir ses,\r\nben de sana takıldım.}"
+    },
+    {
+      "context": "Gift of the Gemling Queen",
+      "en": "Our Lady Dialla,\r\nas a symbol of our progress,\r\nshines greater than all the gems.",
+      "tr": "Hanımefendimiz Dialla,\r\nilerlememizin simgesi olarak,\r\nbütün mücevherlerden daha parlak parlar."
+    },
+    {
+      "context": "The Dragon's Heart",
+      "en": "They say when a dragon dies, the flesh smoulders and burns until all that remains is the still, white-hot, heart.",
+      "tr": "Derler ki bir ejderha öldüğünde, eti kor gibi yanıp tütmeye devam eder ve geriye yalnızca sakin, beyaz-sıcak kalbi kalır."
+    },
+    {
+      "context": "The Fox",
+      "en": "\"Masters of wit, strength and cunning. To survive the harsh winters, you must be like the fox.\"\r\n- Ezomyte Proverb",
+      "tr": "\"Zekâda, güçte ve kurnazlıkta usta. Sert kışlardan sağ çıkmak için tilki gibi olmalısın.\"\r\n- Ezomyte Atasözü"
+    },
+    {
+      "context": "The Doppelganger",
+      "en": "Upon seeing her face, I am terrified—the moon shows me my own form!",
+      "tr": "Yüzünü görünce dehşete kapılıyorum; ay bana kendi suretimi gösteriyor!"
+    },
+    {
+      "context": "The Survivalist",
+      "en": "A lucky number \r\nFor us all \r\nTo help us through \r\nThe perils told.",
+      "tr": "Hepimiz için\r\nbir şanslı sayı,\r\nanlatılan tehlikelerden\r\ngeçmemize yardım etsin."
+    },
+    {
+      "context": "Death",
+      "en": "<size:31>{The end of the old,\r\nthe beginning of the new.\r\nA unique opportunity for transformation,\r\nfor those with the power\r\nto grasp it.}",
+      "tr": "<size:31>{Eskinin sonu,\r\nyeninin başlangıcı.\r\nDönüşüm için eşsiz bir fırsat,\r\nonu yakalayacak güce\r\nsahip olanlar için.}"
+    },
+    {
+      "context": "Grave Knowledge",
+      "en": "The dead tell me great insights. They've had nothing but time to sit and think.",
+      "tr": "Ölüler bana büyük sırlar anlatır. Oturup düşünmekten başka yapacak işleri yok."
+    },
+    {
+      "context": "The Jester",
+      "en": "<size:25>{Summoned for the King's desire,\r\nsoon applause came from the court.\r\nHowever insanity was his only sire,\r\nso the King's reign was cut short.}",
+      "tr": "<size:25>{Kralın arzusu için çağrıldı,\r\nçok geçmeden saraydan alkış yükseldi.\r\nAma delilikten başka babası yoktu,\r\nbu yüzden kralın saltanatı kısa sürdü.}"
+    },
+    {
+      "context": "The Mercenary",
+      "en": "Loyalty can be bought. Just make sure you know who the buyer is.",
+      "tr": "Sadakat satın alınabilir. Yeter ki alıcının kim olduğunu bil."
+    },
+    {
+      "context": "The Inoculated",
+      "en": "Chaos spread, wreaking havoc and death. They said none would be spared, and yet here I stand.",
+      "tr": "Kaos yayıldı, yıkım ve ölüm saçtı. Hiç kimsenin kurtulamayacağını söylediler, oysa işte buradayım."
+    },
+    {
+      "context": "Loyalty",
+      "en": "Bound by fate,\r\ninseparable by choice.",
+      "tr": "Kaderle bağlı,\r\nseçimle ayrılmaz."
+    },
+    {
+      "context": "Pride Before the Fall",
+      "en": "<size:27>{As Kaom slew the last of his kin,\r\nsomething deep inside him broke.\r\nAnd through the cracks, corruption,\r\npure and black, spread forth.}",
+      "tr": "<size:27>{Kaom kendi soyunun sonuncusunu öldürdüğünde,\r\niçinde derin bir şey kırıldı.\r\nVe çatlaklardan yozlaşma,\r\nsaf ve kara, dışarı yayıldı.}"
+    },
+    {
+      "context": "Audacity",
+      "en": "<size:27>{A jolt, and it moves. Or smolders.\r\nA current, and it lives. Or dies.\r\nA surge, and it transcends.\r\nOr... not.\r\nOnly one way to find out.}",
+      "tr": "<size:27>{Bir sarsıntı ve kıpırdar. Ya da için için yanar.\r\nBir akım ve yaşar. Ya da ölür.\r\nBir dalga ve aşkınlaşır.\r\nYa da... aşmaz.\r\nÖğrenmenin tek yolu var.}"
+    },
+    {
+      "context": "Assassin's Favour",
+      "en": "By the time their eyes meet, \r\nthe dark deal has long since been made, \r\nand his fate long since sealed.",
+      "tr": "Gözleri buluştuğunda,\r\nkaranlık anlaşma çoktan yapılmıştı,\r\nve onun kaderi çoktan mühürlenmişti."
+    },
+    {
+      "context": "Hunter's Resolve",
+      "en": "Primed, curved and sleek.\r\nDecisive and final.\r\nFor malice and righteousness.\r\nThere's but one solution.",
+      "tr": "Hazır, kavisli ve zarif.\r\nKesin ve son.\r\nKötülük ve doğruluk için.\r\nTek bir çözüm var."
+    },
+    {
+      "context": "Scholar of the Seas",
+      "en": "I've never come upon a ship I could not command. I have however met sailors that were not willing to be led.",
+      "tr": "Komuta edemeyeceğim bir gemiyle hiç karşılaşmadım. Ama önderlik edilmeye gönülsüz denizcilerle karşılaştım."
+    },
+    {
+      "context": "The Conduit",
+      "en": "The path to godhood is guided by the hand of sacrifice.",
+      "tr": "Tanrılığa giden yol, fedakârlığın eliyle yönlendirilir."
+    },
+    {
+      "context": "The Tower",
+      "en": "A tower built of the strongest stone is not eternal; a towering intellect is not enlightened.",
+      "tr": "En sağlam taştan yapılan bir kule ebedi değildir; yükselen bir zekâ da aydınlanmış değildir."
+    },
+    {
+      "context": "The Twins",
+      "en": "Two sides of a coin;\r\nHeads for a friend,\r\ntails a foe;\r\nGemini toss up",
+      "tr": "Bir madalyonun iki yüzü;\r\nyazı bir dost,\r\ntura bir düşman;\r\nİkizler yazı tura atıyor"
+    },
+    {
+      "context": "Anarchy's Price",
+      "en": "<size:31>{Born of relentless fury and abhorrence, warped by turmoil and anguish, tainted through desire and carnality, I thirst for bloodshed once more.}",
+      "tr": "<size:31>{Amansız öfke ve nefretten doğdum, kargaşa ve ıstırapla eğrildim, arzu ve şehvetle lekelendim, yine kan dökmeye susadım.}"
+    },
+    {
+      "context": "The Lich",
+      "en": "When the dead raise and master their own, the land is truly lost.",
+      "tr": "Ölüler kalkıp kendi soylarına hükmetmeye başladığında, o topraklar gerçekten yitirilmiştir."
+    },
+    {
+      "context": "The Thaumaturgist",
+      "en": "<size:31>{\"Mastery of thaumaturgy is like any other pursuit; it requires dedication and sacrifice. Sometimes several sacrifices.\"\r\n- Shavronne of Umbra}",
+      "tr": "<size:31>{\"Thaumaturgy'de ustalaşmak, her uğraş gibi adanmışlık ve fedakârlık ister. Bazen birkaç fedakârlık.\"\r\n- Shavronne of Umbra}"
+    },
+    {
+      "context": "The Aesthete",
+      "en": "\"Some see our mortal flesh as a limitation. I see it as an opportunity for vast, miraculous improvements.\"\r\n- Shavronne of Umbra",
+      "tr": "\"Kimileri ölümlü bedenimizi bir sınırlama olarak görür. Ben onu büyük, mucizevi gelişmeler için bir fırsat olarak görüyorum.\"\r\n- Shavronne of Umbra"
+    },
+    {
+      "context": "The Enlightened",
+      "en": "Weaving the six,\r\na serpent stands tall.\r\nWearing a crown,\r\nthe thousand petals call.",
+      "tr": "Altıyı örerek,\r\nbir yılan dimdik durur.\r\nBaşında bir taç,\r\nbin yapraklı çağırır."
+    },
+    {
+      "context": "Hunter's Reward",
+      "en": "To tame a beast, you first must subdue its heart.",
+      "tr": "Bir canavarı evcilleştirmek için önce kalbini boyun eğdirmelisin."
+    },
+    {
+      "context": "The Fletcher",
+      "en": "Let these fine arrows pack a punch.",
+      "tr": "Bu güzel oklar ağır bir yumruk gibi vursun."
+    },
+    {
+      "context": "The Surveyor",
+      "en": "Exploring lands made of flesh and sorrow, we'll reap and plunder like there's no tomorrow.",
+      "tr": "Et ve acıdan yapılmış diyarları keşfederken, yarın yokmuş gibi biçip yağmalayacağız."
+    },
+    {
+      "context": "Bowyer's Dream",
+      "en": "If this is my dream, I don't wish to wake.",
+      "tr": "Bu benim rüyamsa, uyanmak istemiyorum."
+    },
+    {
+      "context": "The Surgeon",
+      "en": "\"He might be lacking in vision, but his virtuosity is undeniable.\"\r\n- Malachai, on Maligaro",
+      "tr": "\"Görüşü kıt olabilir, ama ustalığı yadsınamaz.\"\r\n- Malachai, Maligaro hakkında"
+    },
+    {
+      "context": "Volatile Power",
+      "en": "Unlimited power is apt to corrupt the minds of those who possess it.",
+      "tr": "Sınırsız güç, ona sahip olanların zihnini yozlaştırmaya meyillidir."
+    },
+    {
+      "context": "Last Hope",
+      "en": "<size:31>{As their civilisation crumbled, the Vaal looked to their queen. In her, they saw a way out. In them, she saw a burden she was happy to free herself from.}",
+      "tr": "<size:31>{Uygarlıkları çökerken Vaal, kraliçesine baktı. Onda bir çıkış yolu gördüler. Onlarda ise o, kendini kurtarmaktan memnun olacağı bir yük gördü.}"
+    },
+    {
+      "context": "Hubris",
+      "en": "\"This one? It is NOT for sale. You would sooner pry it from my lifeless hand.\"\r\n- Jonfé Darontos, Ringmaker",
+      "tr": "\"Bu mu? SATILIK DEĞİL. Onu ancak cansız elimden söküp alırsın.\"\r\n- Jonfé Darontos, Ringmaker"
+    },
+    {
+      "context": "Blind Venture",
+      "en": "\"It's risky not knowing where your wares come from. That's why I source my own.\"\r\n- Klayver, the Antiquarian",
+      "tr": "\"Mallarının nereden geldiğini bilmemek riskli. Bu yüzden ben kendi mallarımı kendim bulurum.\"\r\n- Klayver, the Antiquarian"
+    },
+    {
+      "context": "Merciless Armament",
+      "en": "\"Through thick and thin,\r\nblood and bone,\r\na peaceful life\r\nis one I can't condone.\"\r\n- Tukohama, Father Of War",
+      "tr": "\"İyi günde kötü günde,\r\nkanda ve kemikte,\r\nhuzurlu bir yaşamı\r\nben onaylayamam.\"\r\n- Tukohama, Father Of War"
+    },
+    {
+      "context": "The Cartographer",
+      "en": "<size:31>{My son, you lost your way before you arrived.\r\nTo never lose you again,\r\nI make a path in my heart.}",
+      "tr": "<size:31>{Oğlum, sen gelmeden önce yolunu kaybettin.\r\nSeni bir daha kaybetmemek için,\r\nkalbimde bir yol açıyorum.}"
+    },
+    {
+      "context": "The Warlord",
+      "en": "To cure the Goddess,\r\nand break the chains of corruption,\r\nyou must shatter the world.",
+      "tr": "Tanrıçayı iyileştirmek\r\nve yozlaşmanın zincirlerini kırmak için\r\ndünyayı parçalamalısın."
+    },
+    {
+      "context": "The Demoness",
+      "en": "Wherever she went, death was sure to follow.",
+      "tr": "Nereye gittiyse, ölüm peşinden gelirdi."
+    },
+    {
+      "context": "The Traitor",
+      "en": "<size:31>{Sometimes an apprentice becomes a master through countless hours of hard work and practice.\r\nSometimes it happens by force.}",
+      "tr": "<size:31>{Bazen bir çırak, sayısız saatlik sıkı çalışma ve alıştırmayla usta olur.\r\nBazen de bu zorla gerçekleşir.}"
+    },
+    {
+      "context": "The Offering",
+      "en": "Eternal beauty has a cost, one which Shavronne was happy to pay with the lives of others.",
+      "tr": "Ebedi güzelliğin bir bedeli vardır; Shavronne bu bedeli başkalarının canlarıyla ödemekten memnundu."
+    },
+    {
+      "context": "Lost Worlds",
+      "en": "<size:27>{\"There are worlds that lie beyond the edge of my page, the edge of my understanding. Worlds of wonder. Worlds of terror.\"\r\nAramil - Cartographer to Emperor Chitus}",
+      "tr": "<size:27>{\"Sayfamın kenarının, kavrayışımın kenarının ötesinde dünyalar var. Hayranlık dolu dünyalar. Dehşet dolu dünyalar.\"\r\nAramil - Cartographer to Emperor Chitus}"
+    },
+    {
+      "context": "The Lord in Black",
+      "en": "<size:27>{Thy knee shall bend\r\nin shifting dark,\r\nthy blade shall serve his vigil.\r\nThy oath shall bind thee\r\nto his mark,\r\nthy flesh shall bear his sigil.}",
+      "tr": "<size:27>{Dizin değişen karanlıkta\r\nbükülecek,\r\nkılıcın onun nöbetine hizmet edecek.\r\nYeminin seni onun işaretine\r\nbağlayacak,\r\nbedenin onun mührünü taşıyacak.}"
+    },
+    {
+      "context": "A Mother's Parting Gift",
+      "en": "Nature was her domain,\r\nLove was her song,\r\nFamily was her devotion,\r\nKnowledge was her gift.",
+      "tr": "Doğa onun diyarıydı,\r\nSevgi onun şarkısıydı,\r\nAile onun adanmışlığıydı,\r\nBilgi onun armağanıydı."
+    },
+    {
+      "context": "The Body",
+      "en": "They say it is the head that leads, but all must flow through the body at some point.",
+      "tr": "Önderlik edenin baş olduğunu söylerler, ama her şey bir noktada bedenden geçmek zorundadır."
+    },
+    {
+      "context": "Turn the Other Cheek",
+      "en": "\"Only after one forsakes rage, can true power be found.\"\r\n- Sekhema Asenath",
+      "tr": "\"Öfkeyi bırakan kişi ancak ondan sonra gerçek gücü bulabilir.\"\r\n- Sekhema Asenath"
+    },
+    {
+      "context": "Glimmer of Hope",
+      "en": "When you dwell in total darkness, even the faintest light may guide you out.",
+      "tr": "Tam karanlıkta yaşarken en cılız ışık bile seni dışarı çıkarabilir."
+    },
+    {
+      "context": "The Ethereal",
+      "en": "<size:30>{\"Long ago, people looked to the stars, believing they influenced us. Soon, it will be us who influence the stars.\"\r\n- Doryani, Queen's Thaumaturge}",
+      "tr": "<size:30>{\"Çok eskiden insanlar yıldızlara bakıp onların bizi etkilediğine inandı. Yakında yıldızları etkileyen biz olacağız.\"\r\n- Doryani, Queen's Thaumaturge}"
+    },
+    {
+      "context": "Prosperity",
+      "en": "Accumulating wealth has its own costs.",
+      "tr": "Servet biriktirmenin kendine has bedelleri vardır."
+    },
+    {
+      "context": "The Sigil",
+      "en": "<size:29>{Three men travel\r\nthrough the gate;\r\nthey carry a protective ward.\r\nA faction conspires\r\nagainst their fate,\r\nbut magic unravels the sword.}",
+      "tr": "<size:29>{Üç adam geçit boyunca\r\nyol alır;\r\nkoruyucu bir mühür taşırlar.\r\nBir hizip onların kaderine\r\nkarşı düzen kurar,\r\nama büyü kılıcı çözer.}"
+    },
+    {
+      "context": "The Dapper Prodigy",
+      "en": "\"Many believe murder is a grisly, grim, and grotesque crime. Then there are those who simply make art of it.\"",
+      "tr": "\"Birçokları cinayeti çirkin, kasvetli ve acımasız bir suç sayar. Bir de onu sanat haline getirenler var.\""
+    },
+    {
+      "context": "The Rabid Rhoa",
+      "en": "\"Experiment 22A: Rhoas, when deprived of water, secrete a most delightfully potent toxin.\"\r\n- Maligaro",
+      "tr": "\"Deney 22A: Rhoa'lar sudan yoksun bırakılınca, son derece hoş bir güçlü zehir salgılar.\"\r\n- Maligaro"
+    },
+    {
+      "context": "The Soul",
+      "en": "\"Most people only have one. I'm a bit of a hoarder.\"",
+      "tr": "\"Çoğu insanda yalnızca bir tane olur. Ben biraz istifçiyim.\""
+    },
+    {
+      "context": "The Lion",
+      "en": "<size:31>{The Eternals lauded his valour. The Karui relished his defeat. Yet the final thoughts of Marceus Lioneye were naught but lament for his pride.}",
+      "tr": "<size:31>{Eternal'lar onun yiğitliğini övdü. Karui yenilgisinden zevk aldı. Oysa Marceus Lioneye'ın son düşünceleri, gururu için duyduğu pişmanlıktan başka bir şey değildi.}"
+    },
+    {
+      "context": "The Dragon",
+      "en": "<size:28>{Scaly beast of the skies,\r\nwatching with his golden eyes.\r\nShadow that blocks out the sun,\r\nit's too late for you to run.}",
+      "tr": "<size:28>{Göklerin pullu canavarı,\r\naltın gözleriyle bakar.\r\nGüneşi örten gölge,\r\nkaçmak için artık çok geç.}"
+    },
+    {
+      "context": "Rats",
+      "en": "Whoever said 'more is always better' has obviously never met a rat.",
+      "tr": "\"Fazlası her zaman iyidir\" diyen kişi, belli ki hiç sıçanla karşılaşmamış."
+    },
+    {
+      "context": "The Risk",
+      "en": "\"There is no right or wrong choice, no best or worst. There are only choices and their consequences.\"",
+      "tr": "\"Doğru ya da yanlış seçim yoktur, en iyisi ya da en kötüsü yoktur. Yalnızca seçimler ve sonuçları vardır.\""
+    },
+    {
+      "context": "Tranquillity",
+      "en": "Beware the sudden calm, for it is a sure sign of a storm on the horizon.",
+      "tr": "Ani sakinliğe dikkat et; ufukta fırtına olduğunun kesin işaretidir."
+    },
+    {
+      "context": "Her Mask",
+      "en": "To her beauty you submit,\r\nlest your neck the great Queen slit.",
+      "tr": "Onun güzelliğine boyun eğ,\r\nyoksa büyük Kraliçe boynunu keser."
+    },
+    {
+      "context": "Treasure Hunter",
+      "en": "\"Don't worry, I know what I'm doing.\"\r\n- Toggo's Last Words",
+      "tr": "\"Merak etme, ne yaptığımı biliyorum.\"\r\n- Toggo'nun Son Sözleri"
+    },
+    {
+      "context": "Earth Drinker",
+      "en": "Taste and grow strong. Drink too much and be buried.",
+      "tr": "Tat ve güçlen. Fazla içersen gömülürsün."
+    },
+    {
+      "context": "The Wolf's Shadow",
+      "en": "\"If I fall, we will fall together with my fangs in your throat.\"",
+      "tr": "\"Ben düşersem, dişlerim gırtlağında birlikte düşeriz.\""
+    },
+    {
+      "context": "The Arena Champion",
+      "en": "The fight is the easy part. It's the years of training that'll kill you.",
+      "tr": "Dövüş işin kolay kısmı. Seni öldürecek olan yıllarca süren eğitim."
+    },
+    {
+      "context": "The Sephirot",
+      "en": "If the path to divinity were simple, we'd all be gods.",
+      "tr": "İlahiyata giden yol basit olsaydı, hepimiz tanrı olurduk."
+    },
+    {
+      "context": "The Visionary",
+      "en": "Lioneye looked to the heights of glorious victory. And thus he missed the defeat right under his nose.",
+      "tr": "Lioneye zaferin şanlı doruklarına baktı. Ve bu yüzden tam burnunun dibindeki yenilgiyi kaçırdı."
+    },
+    {
+      "context": "Thunderous Skies",
+      "en": "<size:30>{Many that have wielded the power of lightning have said that death by electrocution looks like the victim is more alive than ever before.}",
+      "tr": "<size:30>{Yıldırımın gücünü kullanan birçokları, elektrik çarpmasıyla ölümün kurbanı her zamankinden daha canlı gösterdiğini söylemiştir.}"
+    },
+    {
+      "context": "Dying Anguish",
+      "en": "<size:29>{Moribund, he gazed upon the journey taken as blood trickled down his chin. His eye closed on the city ahead that he would never call home.}",
+      "tr": "<size:29>{Ölmek üzereyken, çenesinden kan süzülürken, yürüdüğü yola baktı. Gözü, asla yuvam diyemeyeceği ilerideki şehre kapandı.}"
+    },
+    {
+      "context": "The Immortal",
+      "en": "<size:30>{\"Greetings! Just because you think I'm greedy doesn't mean I'm not willing to share. You'll just have to kill me first.\"\r\n-Grandmaster Dy'Ness}",
+      "tr": "<size:30>{\"Selam! Açgözlü olduğumu düşünmen, paylaşmaya razı olmadığım anlamına gelmez. Sadece önce beni öldürmen gerekecek.\"\r\n-Grandmaster Dy'Ness}"
+    },
+    {
+      "context": "The Throne",
+      "en": "A king's movement is unwavering.",
+      "tr": "Bir kralın hareketi sarsılmazdır."
+    },
+    {
+      "context": "Boundless Realms",
+      "en": "Boundless is the distance between where we start and where we start again.",
+      "tr": "Başladığımız yer ile yeniden başladığımız yer arasındaki mesafe sınırsızdır."
+    },
+    {
+      "context": "The Devastator",
+      "en": "Only a fool tries to contain unlimited power.",
+      "tr": "Sınırsız gücü dizginlemeye ancak bir aptal kalkışır."
+    },
+    {
+      "context": "Destined to Crumble",
+      "en": "<size:30>{\"Let us not forget the most important lesson the Vaal taught us:\r\nNothing is eternal.\"\r\n- Siosa Foaga, Imperial Scholar}",
+      "tr": "<size:30>{\"Vaal'ın bize öğrettiği en önemli dersi unutmayalım:\r\nHiçbir şey ebedi değildir.\"\r\n- Siosa Foaga, Imperial Scholar}"
+    },
+    {
+      "context": "Shard of Fate",
+      "en": "Their whims left unknown,\r\nTheir life left for others.",
+      "tr": "Hevesleri bilinmez kalmış,\r\nhayatları başkalarına bırakılmış."
+    },
+    {
+      "context": "Heterochromia",
+      "en": "<size:26>{Black and White, Silver and Gold\r\nLet us see the world Unfold\r\nRed and Blue, Yellow and Green\r\nLet us remake it in colours Unseen}",
+      "tr": "<size:26>{Siyah ve Beyaz, Gümüş ve Altın\r\nDünyanın açılışını görelim\r\nKırmızı ve Mavi, Sarı ve Yeşil\r\nOnu görülmemiş renklerle yeniden yapalım}"
+    },
+    {
+      "context": "Rain Tempter",
+      "en": "Be like water, friend.",
+      "tr": "Su gibi ol, dostum."
+    },
+    {
+      "context": "The Void",
+      "en": "Reach into the Void and claim your prize.",
+      "tr": "Void'e uzan ve ödülünü al."
+    },
+    {
+      "context": "The Tyrant",
+      "en": "\"Fear controls the masses.\"\r\n- Laszlo, the Scourge",
+      "tr": "\"Korku kitleleri yönetir.\"\r\n- Laszlo, the Scourge"
+    },
+    {
+      "context": "The Web",
+      "en": "<size:30>{A weapon, a shelter, a prison.\r\nThe web's purpose changes\r\nwith the spider's needs.\r\nA lesson we should\r\ntake to heart.}",
+      "tr": "<size:30>{Bir silah, bir sığınak, bir hapishane.\r\nAğın amacı\r\nörümceğin ihtiyacına göre değişir.\r\nYüreğimize işlemesi gereken\r\nbir ders.}"
+    },
+    {
+      "context": "The Harvester",
+      "en": "<size:30>{Taste not of their\r\nforbidden fruit.\r\nTheirs is a harvest of\r\nthe darkest kind,\r\ntwisted, rotten and\r\ndamned for eternity.}",
+      "tr": "<size:30>{Onların yasak meyvesinden\r\ntatma.\r\nOnların hasadı\r\nen karanlık türdendir,\r\nçarpık, çürük ve\r\nsonsuza dek lanetli.}"
+    },
+    {
+      "context": "The Lunaris Priestess",
+      "en": "Embrace the Light,\r\nAwait the Morrow,\r\nNo more Spite,\r\nAnd no more Sorrow.",
+      "tr": "Işığı kucakla,\r\nYarını bekle,\r\nArtık kin yok,\r\nArtık keder yok."
+    },
+    {
+      "context": "Emperor of Purity",
+      "en": "True to his title,\r\nVoll, newly crowned,\r\nhad many of the\r\nEternal Empire's signature\r\nextravagances destroyed.",
+      "tr": "Unvanına sadık kalan,\r\nyeni tahta çıkmış Voll,\r\nEternal Empire'ın\r\nsimge israflarının\r\nçoğunu yıktırdı."
+    },
+    {
+      "context": "The Cursed King",
+      "en": "The First Ones\r\nmay be blasphemy,\r\nbut they are\r\npowerful blasphemy.",
+      "tr": "İlkler\r\nküfür olabilir,\r\nama onlar\r\ngüçlü bir küfürdür."
+    },
+    {
+      "context": "The Stormcaller",
+      "en": "If you beckon the\r\nLord of Lightning,\r\ndo not be surprised\r\nwhen you are struck.",
+      "tr": "Yıldırımın Efendisi'ni\r\nçağırırsan,\r\nçarpıldığında\r\nşaşırma."
+    },
+    {
+      "context": "Lysah's Respite",
+      "en": "So many memories,\r\nso much pain in\r\nsuch a small token.\r\nDrown it in blood\r\nso you can forget.",
+      "tr": "O kadar çok anı,\r\no kadar çok acı\r\ntek bir küçük hatıranın içinde.\r\nOnu kanda boğ,\r\nki unutabilesin."
+    },
+    {
+      "context": "Cartographer's Delight",
+      "en": "<size:28>{A map is similar\r\nto a pair of eyes,\r\nwithout one you stumble\r\naround, unable to find your way.}",
+      "tr": "<size:28>{Harita bir çift göze\r\nbenzer, o olmadan\r\nsendeleyip durursun,\r\nyolunu bulamazsın.}"
+    },
+    {
+      "context": "Lucky Deck",
+      "en": "When the outcome is the same, does it matter if it is fortune or trickery?",
+      "tr": "Sonuç aynıysa, talih mi hile mi olduğunun ne önemi var?"
+    },
+    {
+      "context": "Light and Truth",
+      "en": "Time and change\r\nshall naught avail,\r\nTo dim the Light\r\nof Truth's fair grail.",
+      "tr": "Zaman ve değişim\r\nHakikatin güzel kadehinin\r\nIşığını karartmaya\r\ngüç yetiremez."
+    },
+    {
+      "context": "Luck of the Vaal",
+      "en": "They can't be THAT lucky,\r\nor they'd still be here!",
+      "tr": "O kadar da ŞANSLI olamazlar,\r\nyoksa hâlâ burada olurlardı!"
+    },
+    {
+      "context": "The Endurance",
+      "en": "<size:28>{Crimson rubies, drops of vigour,\r\nflowing through my veins,\r\nflesh like coal, try to crush me,\r\ndiamond is what remains.}",
+      "tr": "<size:28>{Kızıl yakutlar, güç damlaları,\r\ndamarlarımda akar,\r\nkömür gibi et, ezmeye çalışır beni,\r\ngeriye elmas kalır.}"
+    },
+    {
+      "context": "The Penitent",
+      "en": "<size:28>{First, I gave my wealth, and we went hungry. Next, I gave my land, and we were homeless. Then, I gave my family, and I was alone. Last, I gave my eyes, and all I could dream was mine.}",
+      "tr": "<size:28>{Önce servetimi verdim, aç kaldık. Sonra toprağımı verdim, evsiz kaldık. Sonra ailemi verdim, yalnız kaldım. En sonda gözlerimi verdim, ve düşleyebildiğim her şey benim oldu.}"
+    },
+    {
+      "context": "The Wolf",
+      "en": "<size:29>{The largest beasts cannot be overpowered. The Greatwolf teaches us to use guile, not strength, to probe for the soft flesh and strike deep.}",
+      "tr": "<size:29>{En büyük canavarlar yenilemez. Greatwolf bize güç değil, kurnazlıkla yumuşak eti yoklayıp derine saplamayı öğretir.}"
+    },
+    {
+      "context": "Dialla's Subjugation",
+      "en": "<size:28>{A symbol of beauty and innocence\r\nThe gems corrupted her mind\r\nMalachai corrupted her gems\r\nAll but a glimmer of\r\ngreatness lost in madness}",
+      "tr": "<size:28>{Güzelliğin ve masumiyetin simgesi\r\nMücevherler aklını yozlaştırdı\r\nMalachai mücevherlerini yozlaştırdı\r\nDelilikte yitip giden büyüklükten\r\ngeriye bir ışıltı kaldı}"
+    },
+    {
+      "context": "The Calling",
+      "en": "<size:32>{Blood flows not just through veins, but through worlds.}",
+      "tr": "<size:32>{Kan yalnızca damarlarda değil, dünyalarda da akar.}"
+    },
+    {
+      "context": "The Valkyrie",
+      "en": "<size:26>{The villain strikes,\r\nthe world is torn.\r\nA war begins, a hero is born,\r\nThe nemesis sets the sky alight.\r\nA hero's sacrifice\r\nsets everything right.\r\n- Drake's Epitaph}",
+      "tr": "<size:26>{Kötü adam saldırır,\r\ndünya yırtılır.\r\nSavaş başlar, bir kahraman doğar,\r\nDüşman gökyüzünü tutuşturur.\r\nBir kahramanın fedakârlığı\r\nher şeyi yoluna koyar.\r\n- Drake'in Mezar Taşı}"
+    },
+    {
+      "context": "The Formless Sea",
+      "en": "Formless might,\r\nWild beauty tamed,\r\nThe brine of gods,\r\nThe seas restrained.",
+      "tr": "Biçimsiz güç,\r\nVahşi güzellik evcilleşti,\r\nTanrıların tuzlu suyu,\r\nDenizler dizginlendi."
+    },
+    {
+      "context": "The Oath",
+      "en": "An oath once made is an oath never broken. Do not delay in keeping it, for I take no pleasure in fools.",
+      "tr": "Verilen yemin asla bozulmayan yemindir. Onu tutmakta gecikme, çünkü aptallardan hoşlanmam."
+    },
+    {
+      "context": "The Scavenger",
+      "en": "Take small pieces of things and then assemble them together",
+      "tr": "Şeylerin küçük parçalarını al, sonra onları bir araya getir."
+    },
+    {
+      "context": "Mawr Blaidd",
+      "en": "Rigwald believed he'd seized great power, but it was the great power that had seized Rigwald",
+      "tr": "Rigwald büyük bir güce el koyduğunu sandı, ama Rigwald'a el koyan o büyük güçtü."
+    },
+    {
+      "context": "The Porcupine",
+      "en": "The first quill separates the quick learners from the dead.",
+      "tr": "İlk diken, çabuk öğrenenleri ölülerden ayırır."
+    },
+    {
+      "context": "The Coming Storm",
+      "en": "No man may hope to turn back the storm. You can only hope you do not attract its ire.",
+      "tr": "Hiç kimse fırtınayı geri çevirmeyi umamaz. Tek umabileceğin, onun gazabını üzerine çekmemektir."
+    },
+    {
+      "context": "The Polymath",
+      "en": "Genius knows no limits.",
+      "tr": "Dehanın sınırı yoktur."
+    },
+    {
+      "context": "The Wolverine",
+      "en": "Claw them from the bottom, you'll be glad that you have got 'em, claw them from the top, you'll never want to stop.",
+      "tr": "Onları aşağıdan tırmala, sahip olduğuna sevineceksin; yukarıdan tırmala, bırakmak istemeyeceksin."
+    },
+    {
+      "context": "Mitts",
+      "en": "Those whose hands are their livelihood know the importance of keeping them safe and warm.",
+      "tr": "Geçimi elleri olanlar, onları güvende ve sıcak tutmanın önemini bilir."
+    },
+    {
+      "context": "The Wretched",
+      "en": "Necromancers, believe me, are more terrifying than their thralls.",
+      "tr": "İnan bana, necromancer'lar kölelerinden daha korkutucudur."
+    },
+    {
+      "context": "The Wolven King's Bite",
+      "en": "<size:31>{A wolf does not bite his mate as he does his prey, yet both begin with bared teeth. Know who you are, and you will know the meaning of the bite.}",
+      "tr": "<size:31>{Kurt eşini avını ısırdığı gibi ısırmaz, yine de ikisi de çıplak dişlerle başlar. Kim olduğunu bil, ısırığın anlamını bilirsin.}"
+    },
+    {
+      "context": "The Standoff",
+      "en": "Sometimes your greatest enemy is the only one keeping you breathing.",
+      "tr": "Bazen en büyük düşmanın, seni nefes aldıran tek kişidir."
+    },
+    {
+      "context": "The Forsaken",
+      "en": "You gave us life and love, more than you could spare. Now you're gone, and we are stranded, alone, cold and without purpose.",
+      "tr": "Bize can verdin, sevgi verdin, esirgeyebileceğinden fazlasını. Şimdi gittin, biz ise kimsesiz, üşüyor ve amaçsız kaldık."
+    },
+    {
+      "context": "The Garish Power",
+      "en": "Maligaro may have valued function over form, but that did not mute his flair for the dramatic.",
+      "tr": "Maligaro biçimden çok işlevi önemsemiş olabilir, ama bu onun gösterişe olan düşkünlüğünü susturmadı."
+    },
+    {
+      "context": "Lingering Remnants",
+      "en": "Never dying, yet not living,\r\nEndlessly they wander\r\nbeneath the harvest moon.",
+      "tr": "Ne ölürler ne yaşarlar,\r\nhasat ayının altında\r\nsonsuza dek dolaşırlar."
+    },
+    {
+      "context": "The Spark and the Flame",
+      "en": "When sky meets ground the flames can be found, but who has the will to tame them.",
+      "tr": "Gök yere değdiğinde alevler bulunur, ama onları evcilleştirecek irade kimde var?"
+    },
+    {
+      "context": "The Saint's Treasure",
+      "en": "<size:31>{Publicly, he lived a pious and chaste life of poverty. Privately, tithes and tributes made him and his lascivious company very comfortable indeed.}",
+      "tr": "<size:31>{Herkesin önünde dindar ve iffetli bir yoksulluk içinde yaşadı. Gizlide ise öşürler ve haraçlar onu ve şehvet düşkünü çevresini gerçekten çok rahat ettirdi.}"
+    },
+    {
+      "context": "Call to the First Ones",
+      "en": "The Ezomyte, desperate for aid, cried out to the gods.",
+      "tr": "Yardıma muhtaç Ezomyte, tanrılara yakardı."
+    },
+    {
+      "context": "The Valley of Steel Boxes",
+      "en": "\"The most valuable treasures should be hidden in plain sight.\" \r\n- Ina, Keeper of Goods",
+      "tr": "\"En değerli hazineler apaçık ortada saklanmalıdır.\"\r\n- Ina, Keeper of Goods"
+    },
+    {
+      "context": "Might is Right",
+      "en": "The mind had much to endure before the advent of thaumaturgy.",
+      "tr": "Thaumaturgy gelmeden önce zihnin katlanacağı çok şey vardı."
+    },
+    {
+      "context": "The Opulent",
+      "en": "Wealth can, in fact, buy happiness.",
+      "tr": "Servet aslında mutluluğu satın alabilir."
+    },
+    {
+      "context": "Struck by Lightning",
+      "en": "'Lightning never strikes the same place twice'\r\nis really just wishful thinking.",
+      "tr": "\"Yıldırım aynı yere iki kez düşmez\"\r\nsadece bir temenni."
+    },
+    {
+      "context": "Atziri's Arsenal",
+      "en": "In the prison of all sins, will you grasp godhood or sorrow? Only hope lies under the shadows.",
+      "tr": "Tüm günahların hapishanesinde, tanrılığı mı yoksa kederi mi yakalayacaksın? Yalnızca umut gölgelerin altında yatar."
+    },
+    {
+      "context": "The Ruthless Ceinture",
+      "en": "In combat, a warrior must first be resourceful,\r\nand second, decisive.",
+      "tr": "Savaşta bir savaşçı önce becerikli,\r\nsonra kararlı olmalıdır."
+    },
+    {
+      "context": "No Traces",
+      "en": "<size:31>{There is no mistake so great that it cannot be undone.}",
+      "tr": "<size:31>{Geri alınamayacak kadar büyük hata yoktur.}"
+    },
+    {
+      "context": "The Realm",
+      "en": "If you wish to rush into strange places, be prepared to face strange things.",
+      "tr": "Yabancı yerlere atılmak istiyorsan, yabancı şeylerle yüzleşmeye hazır ol."
+    },
+    {
+      "context": "The Eye of the Dragon",
+      "en": "Some powers are far too great even for the\r\ngods of old.",
+      "tr": "Bazı güçler, eski\r\ntanrılar için bile fazla büyüktür."
+    },
+    {
+      "context": "The Blazing Fire",
+      "en": "Lethal, untouchable, keen, aflame. Just what I was looking for.",
+      "tr": "Ölümcül, dokunulmaz, keskin, alevli. Tam aradığım şey."
+    },
+    {
+      "context": "Left to Fate",
+      "en": "<size:30>{Many strive for greatness,\r\nbut it is challenge, unforeseen,\r\nthat forges heroes.}",
+      "tr": "<size:30>{Çoğu kişi büyüklük için çabalar,\r\nama kahramanları döven\r\nöngörülmemiş meydan okumadır.}"
+    },
+    {
+      "context": "Rebirth",
+      "en": "He shattered Her smile\r\nScattered the fragments like ash\r\nAll she did was laugh",
+      "tr": "O Onun gülüşünü paramparça etti\r\nParçaları kül gibi savurdu\r\nOnun tek yaptığı gülmek oldu"
+    },
+    {
+      "context": "The Insatiable",
+      "en": "A lust for souls. The urge to kill just to satisfy its thirst. An unbearable burden that would make even the purest heart blacken over time.",
+      "tr": "Ruh arzusu. Susuzluğunu gidermek için öldürme dürtüsü. En saf yüreği bile zamanla karartacak dayanılmaz bir yük."
+    },
+    {
+      "context": "The Obscured",
+      "en": "Our world, dangerous as it is, is far safer than what lies just beyond our sight.",
+      "tr": "Dünyamız, tehlikeli olsa da, gözlerimizin hemen ötesinde yatandan çok daha güvenlidir."
+    },
+    {
+      "context": "The Rusted Bard",
+      "en": "<size:19>{Fourfold the refrain, fortissimo cheer.\r\nOne hundred rent twain, naught left for a bier.\r\nThe song rattles on, though hollow a bit.\r\nSee the hope is gone, no prize shall ye get.}",
+      "tr": "<size:19>{Nakarat dört kat, ezgi fortissimo.\r\nYüz parça ikiye bölündü, tabuta bir şey kalmadı.\r\nŞarkı çalmaya devam eder, biraz boş olsa da.\r\nBak umut gitti, ödül kazanmayacaksın.}"
+    },
+    {
+      "context": "Forbidden Power",
+      "en": "Some things should not be used. Some power is too great a risk.",
+      "tr": "Bazı şeyler kullanılmamalıdır. Bazı güçler fazla riskli."
+    },
+    {
+      "context": "The Breach",
+      "en": "Ever get the feeling you're being watched...?",
+      "tr": "Hiç izlendiğini hissettin mi...?"
+    },
+    {
+      "context": "The Dreamer",
+      "en": "<size:29>{A dark note drips \r\nfrom the dreamer's lips, \r\nA honeyed melody. \r\nWe stand, we fall \r\non his beck and call, \r\nfor in his dream we're free.}",
+      "tr": "<size:29>{Rüyacının dudaklarından\r\nkaranlık bir nota damlar,\r\nbaldan bir ezgi.\r\nOnun çağrısıyla\r\nduruyor, düşüyoruz,\r\nçünkü onun rüyasında özgürüz.}"
+    },
+    {
+      "context": "The World Eater",
+      "en": "Its body knows no limits. Its appetite knows no bounds.",
+      "tr": "Bedeninin sınırı yoktur. İştahının sınırı yoktur."
+    },
+    {
+      "context": "The Deceiver",
+      "en": "Beware the combatant who shows no confidence, yet still enters the ring, for they are surely hiding something.",
+      "tr": "Kendinden emin görünmeyip yine de ringe çıkan dövüşçüden sakın, çünkü kesinlikle bir şey saklıyordur."
+    },
+    {
+      "context": "Blessing of God",
+      "en": "When the darkness weighs upon you, grow light from within.",
+      "tr": "Karanlık üzerine çöktüğünde, içinden bir ışık yetiştir."
+    },
+    {
+      "context": "The Puzzle",
+      "en": "As countless fractures weaken the divide, nightmares seep through from the other side.",
+      "tr": "Sayısız çatlak ayrımı zayıflattıkça, kâbuslar öbür taraftan sızıyor."
+    },
+    {
+      "context": "The Witch",
+      "en": "<size:27>{A wanderer in the wild strives \r\nAgainst countless foes he survives \r\nA fool pursues a quest contrived \r\nBy the gift of the witch, alive.}",
+      "tr": "<size:27>{Vahşi doğada bir gezgin çabalar\r\nSayısız düşmana karşı hayatta kalır\r\nBir aptal, cadının armağanıyla yaşayan\r\nkurgulanmış bir görevin peşindedir.}"
+    },
+    {
+      "context": "Immortal Resolve",
+      "en": "The threads of fate are the strongest ties.",
+      "tr": "Kader ipleri en güçlü bağlardır."
+    },
+    {
+      "context": "The Jeweller's Boon",
+      "en": "The jeweller's true talent is the capacity to see a jewel's beauty before they draw it out.",
+      "tr": "Kuyumcunun gerçek yeteneği, bir mücevherin güzelliğini onu çıkarmadan önce görebilmesidir."
+    },
+    {
+      "context": "The Darkest Dream",
+      "en": "A dream from which you cannot awake is nothing other than a nightmare.",
+      "tr": "Uyanamadığın bir rüya, kâbustan başka bir şey değildir."
+    },
+    {
+      "context": "The Master",
+      "en": "In a world filled with chaos, he could always seek comfort in the hands of his master.",
+      "tr": "Kaosla dolu bir dünyada, her zaman efendisinin ellerinde teselli bulabilirdi."
+    },
+    {
+      "context": "The Fathomless Depths",
+      "en": "Fall into endless night; a voyage into an ocean of oblivion.",
+      "tr": "Sonsuz geceye düş; unutuşun okyanusuna bir yolculuk."
+    },
+    {
+      "context": "The Undaunted",
+      "en": "<size:29>{\"Fate was always my nemesis... \r\nBut it didn't stop me then, and it won't stop me now.\"\r\n- Kjetilbrann, The Undaunted}",
+      "tr": "<size:29>{\"Kader hep düşmanımdı...\r\nAma o zaman beni durduramadı, şimdi de durduramayacak.\"\r\n- Kjetilbrann, The Undaunted}"
+    },
+    {
+      "context": "The Admirer",
+      "en": "Lucian lost himself in ancient scrolls and found in those scrolls a love whose power bridged a millennium.",
+      "tr": "Lucian kadim parşömenlerde kayboldu ve onlarda, gücü bin yıla köprü kuran bir aşk buldu."
+    },
+    {
+      "context": "The Sword King's Salute",
+      "en": "<size:26>{Many were slain by the sword king \r\nTheir blood decorating his ring \r\nThose who retreated were slaughtered \r\nThose who fought bravely were honoured}",
+      "tr": "<size:26>{Kılıç kralı çok kişiyi öldürdü\r\nKanları ringini süsledi\r\nGeri çekilenler kesildi\r\nCesurca savaşanlar onurlandırıldı}"
+    },
+    {
+      "context": "The Army of Blood",
+      "en": "<size:28>{I gave my mind without a fight, \r\nThe twelfth hour I lost control. \r\nThe day is gone but there is light, \r\neyes that glow like red-hot coal.}",
+      "tr": "<size:28>{Aklımı savaşmadan verdim,\r\nOn ikinci saatte kontrolü yitirdim.\r\nGün bitti ama ışık var,\r\nkızgın kömür gibi parlayan gözler.}"
+    },
+    {
+      "context": "The Celestial Stone",
+      "en": "Stare into its depths too long, and you may lose yourself entirely.",
+      "tr": "Derinliklerine fazla uzun bakarsan, kendini tamamen yitirebilirsin."
+    },
+    {
+      "context": "Perfection",
+      "en": "There are countless worlds, but only those with limitless potential will be able to achieve perfection.",
+      "tr": "Sayısız dünya var, ama yalnızca sınırsız potansiyele sahip olanlar kusursuzluğa ulaşabilir."
+    },
+    {
+      "context": "The Dreamland",
+      "en": "All dreams vanish when the dreamers wake.",
+      "tr": "Rüya görenler uyandığında tüm rüyalar yok olur."
+    },
+    {
+      "context": "Harmony of Souls",
+      "en": "<size:29>{Shrieking souls locked away \r\nHate splits frozen cells asunder \r\nThe knot of corruption\r\nundone at last}",
+      "tr": "<size:29>{Çığlık atan ruhlar kilitlendi\r\nNefret donmuş hücreleri parçalar\r\nYozlaşmanın düğümü\r\nnihayet çözüldü}"
+    },
+    {
+      "context": "The Samurai's Eye",
+      "en": "At night, when the seas are calm, and the skies dark, he can see it. The formless fiend that took his eye, and fractured his mind.",
+      "tr": "Geceleri, denizler dingin ve gökyüzü karanlıkken onu görebiliyor. Gözünü alan ve zihnini parçalayan biçimsiz iblisi."
+    },
+    {
+      "context": "The Hale Heart",
+      "en": "Though the years weakened his mind, his body remained deadly as ever.",
+      "tr": "Yıllar zihnini zayıflatsa da, bedeni her zamanki kadar ölümcül kaldı."
+    },
+    {
+      "context": "The Mayor",
+      "en": "A ruler is only as powerful as he is wealthy. \r\nControl the coin, control the empire.",
+      "tr": "Bir hükümdar, serveti kadar güçlüdür.\r\nParayı kontrol et, imparatorluğu kontrol et."
+    },
+    {
+      "context": "The Undisputed",
+      "en": "To create something truly spectacular, you must risk total failure.",
+      "tr": "Gerçekten muhteşem bir şey yaratmak için, tam bir başarısızlığı göze almalısın."
+    },
+    {
+      "context": "The Rite of Elements",
+      "en": "<size:29>{A mind as quick as lightning, \r\nfists as hard as stone, \r\na heart that burns with fury, \r\nand eyes that chill to the bone.}",
+      "tr": "<size:29>{Şimşek kadar çevik bir zihin,\r\ntaş kadar sert yumruklar,\r\nöfkeyle yanan bir yürek,\r\nve iliğe işleyen gözler.}"
+    },
+    {
+      "context": "Three Voices",
+      "en": "The village elders had a curious rule: If you hear three voices scream for aid, flee as fast as you can.",
+      "tr": "Köyün yaşlılarının tuhaf bir kuralı vardı: Üç ses yardım için çığlık atarsa, olabildiğince hızlı kaç."
+    },
+    {
+      "context": "The Professor",
+      "en": "The academic route to knowledge is wide and well-trodden; but it is the untaught one who scales the mountain.",
+      "tr": "Bilgiye giden akademik yol geniştir ve çok çiğnenmiştir; ama dağa tırmanan, öğretilmemiş olandır."
+    },
+    {
+      "context": "The Beast",
+      "en": "To know the monster, you must become the monster.",
+      "tr": "Canavarı tanımak için canavar olmalısın."
+    },
+    {
+      "context": "The Innocent",
+      "en": "His brother would not atone, so he took his brother's life, and with it, his sins.",
+      "tr": "Kardeşi kefaret ödemeyince, onun canını aldı ve onunla birlikte günahlarını da."
+    },
+    {
+      "context": "The Wilted Rose",
+      "en": "Though the path to divinity is fraught with peril, hope may bloom from within.",
+      "tr": "İlahiyata giden yol tehlikeyle dolu olsa da, umut içeriden çiçek açabilir."
+    },
+    {
+      "context": "The Endless Darkness",
+      "en": "Gaze towards the stars, but beware what gazes back.",
+      "tr": "Yıldızlara bak, ama sana bakan şeye dikkat et."
+    },
+    {
+      "context": "Beauty Through Death",
+      "en": "Her beauty did not fade \r\nher humanity did not survive.",
+      "tr": "Güzelliği solmadı,\r\ninsanlığı hayatta kalmadı."
+    },
+    {
+      "context": "The Price of Protection",
+      "en": "To protect her mansion, she would cut a deal with anyone. Anything. \r\n\r\nSomething answered.",
+      "tr": "Malikânesini korumak için herkesle, her şeyle anlaşma yapardı.\r\n\r\nBir şey cevap verdi."
+    },
+    {
+      "context": "Boon of the First Ones",
+      "en": "<size:28>{Wreathed in the skin and bones\r\nof the beasts she slew, \r\nher gift came from what she lost: \r\nher humanity.}",
+      "tr": "<size:28>{Öldürdüğü canavarların\r\nderisi ve kemikleriyle sarmalanmış,\r\narmağanı kaybettiğinden geldi:\r\ninsanlığından.}"
+    },
+    {
+      "context": "The Twilight Moon",
+      "en": "The day is dying, the night is born, the air grows cool, the sky is torn.",
+      "tr": "Gün ölüyor, gece doğuyor, hava soğuyor, gök yırtılıyor."
+    },
+    {
+      "context": "The Cacophony",
+      "en": "Nothing can be heard above the din or seen amongst the turmoil. The senses are shattered. All is left to fate.",
+      "tr": "Gürültünün üstünde hiçbir şey duyulmaz, kargaşanın içinde hiçbir şey görülmez. Duyular paramparça. Her şey kadere kalmış."
+    },
+    {
+      "context": "The Sacrifice",
+      "en": "For some, the price of power is never too great.",
+      "tr": "Kimileri için güç hiçbir zaman çok pahalı değildir."
+    },
+    {
+      "context": "A Dab of Ink",
+      "en": "The Poet's blood is the Empire's ink.",
+      "tr": "Şairin kanı İmparatorluğun mürekkebidir."
+    },
+    {
+      "context": "The Nurse",
+      "en": "We tried to tell him to get his head checked.",
+      "tr": "Ona kafasını kontrol ettirmesini söylemeye çalıştık."
+    },
+    {
+      "context": "The Master Artisan",
+      "en": "Perfection is the standard, excellence will be handled on a case by case basis.",
+      "tr": "Kusursuzluk standarttır, mükemmellik duruma göre ele alınır."
+    },
+    {
+      "context": "The Life Thief",
+      "en": "\"The process of eternal youth is a give and take. You give them death and take their youth.\"\r\n- Zerphi of the Vaal",
+      "tr": "\"Ebedi gençlik süreci bir ver-al işidir. Ölümü verirsin, gençliği alırsın.\"\r\n- Zerphi of the Vaal"
+    },
+    {
+      "context": "The Seeker",
+      "en": "All that is flawed is worthless. The slightest error, and this might as well be trash.",
+      "tr": "Kusurlu olan her şey değersizdir. En küçük hatada bu çöpten farksız."
+    },
+    {
+      "context": "The Messenger",
+      "en": "<<hbgi04>><<HBG04>><<HBGAt>><<HBG03>><<HBGAs>><<HBG01>><<HBGAy>><<HBG01>><<HBGBa>>\r\n<<hbgi04>><<HBG02>><<HBGAk>><<HBG03>><<HBGBd>>\r\n<<hbgi04>><<HBG02>><<HBGAm>><<HBG01>><<HBGAa>>\r\n<<HBGBc>><<HBG03>><<HBGAy>><<hbgi00>><<HBGBe>><<HBG03>><<HBGAd>>",
+      "tr": "<<hbgi04>><<HBG04>><<HBGAt>><<HBG03>><<HBGAs>><<HBG01>><<HBGAy>><<HBG01>><<HBGBa>>\r\n<<hbgi04>><<HBG02>><<HBGAk>><<HBG03>><<HBGBd>>\r\n<<hbgi04>><<HBG02>><<HBGAm>><<HBG01>><<HBGAa>>\r\n<<HBGBc>><<HBG03>><<HBGAy>><<hbgi00>><<HBGBe>><<HBG03>><<HBGAd>>"
+    },
+    {
+      "context": "The Mad King",
+      "en": "Fear the man who lusts for power, for he will do anything to get it.",
+      "tr": "Güce susamış adamdan kork, çünkü onu elde etmek için her şeyi yapar."
+    },
+    {
+      "context": "Boon of Justice",
+      "en": "Some gifts are obligations while others are simply opportunities.",
+      "tr": "Bazı armağanlar yükümlülüktür, bazıları ise yalnızca fırsat."
+    },
+    {
+      "context": "The Journey",
+      "en": "Oh the places you will go, the sights you will see, the things you will meet.",
+      "tr": "Ah, gideceğin yerler, göreceğin manzaralar, karşılaşacağın şeyler."
+    },
+    {
+      "context": "Arrogance of the Vaal",
+      "en": "Discovery can lead to beauty, or it can lead to ruin.",
+      "tr": "Keşif güzelliğe de götürebilir, yıkıma da."
+    },
+    {
+      "context": "The Landing",
+      "en": "Warriors of a distant land, you embark on a journey from which you may not return, but which we will be all the better for.",
+      "tr": "Uzak diyarın savaşçıları, dönemeyebileceğiniz ama hepimizi çok daha iyi kılacak bir yolculuğa çıkıyorsunuz."
+    },
+    {
+      "context": "The Mountain",
+      "en": "<size:28>{Charmed by beautiful stones \r\nConsumed with the \r\npursuit of perfection \r\nEver deeper into the waiting dark}",
+      "tr": "<size:28>{Güzel taşlara kapılmış\r\nkusursuzluk peşinde\r\ntükenen biri\r\nbekleyen karanlığa daha da derine}"
+    },
+    {
+      "context": "Seven Years Bad Luck",
+      "en": "If enough people believe something to be true, whether or not it is becomes irrelevant.",
+      "tr": "Yeterince insan bir şeyin doğru olduğuna inanırsa, gerçekten doğru olup olmadığı önemsizleşir."
+    },
+    {
+      "context": "The Golden Era",
+      "en": "Before gemlings, before thaumaturgy, a simple court magician could enthrall the masses.",
+      "tr": "Gemling'lerden, thaumaturgy'den önce, basit bir saray büyücüsü kitleleri büyüleyebilirdi."
+    },
+    {
+      "context": "Monochrome",
+      "en": "<size:28>{\"You cannot portray the world using just one colour. Together, you and I, we will paint our world into perfection.\" \r\n- Kyra, renegade thaumaturgist}",
+      "tr": "<size:28>{\"Dünyayı tek renkle resmedemezsin. Sen ve ben birlikte dünyamızı kusursuzluğa boyayacağız.\"\r\n- Kyra, renegade thaumaturgist}"
+    },
+    {
+      "context": "Dark Temptation",
+      "en": "\"Only a fool looks to the occult for power and expects to be spared from its wrath.\" \r\n- Voll, Emperor of Purity",
+      "tr": "\"Yalnızca bir aptal, okültte güç arar ve onun gazabından kurtulmayı umar.\"\r\n- Voll, Emperor of Purity"
+    },
+    {
+      "context": "Alone in the Darkness",
+      "en": "\"Sometimes, the most beautiful treasures...are the ones you cannot have.\" \r\n- Beryl, Survivor from the Azurite Mines",
+      "tr": "\"Bazen en güzel hazineler... sahip olamayacağın olanlardır.\"\r\n- Beryl, Survivor from the Azurite Mines"
+    },
+    {
+      "context": "Sambodhi's Vow",
+      "en": "<size:34>{He dispels dark realms\r\nuntil mortal sufferings\r\nyield to hopeful light.}",
+      "tr": "<size:34>{Karanlık diyarları dağıtır,\r\nölümlülerin acıları\r\numut dolu ışığa teslim olana dek.}"
+    },
+    {
+      "context": "The Lord of Celebration",
+      "en": "Though they were a pack of elite combatants, the Emperor's royal guards were not ready to face one of his notorious parties.",
+      "tr": "İmparatorun muhafızları seçkin savaşçılar sürüsü olsa da, onun adı çıkmış partilerinden birine hazır değillerdi."
+    },
+    {
+      "context": "Imperial Legacy",
+      "en": "A life lost, A legacy born.",
+      "tr": "Bir hayat kaybedildi, bir miras doğdu."
+    },
+    {
+      "context": "Burning Blood",
+      "en": "<size:28>{There's a place where up is down, \r\nwhere right is wrong, \r\nwhere pleasure is agony, \r\nand where the living wish only for death.}",
+      "tr": "<size:28>{Yukarının aşağı olduğu,\r\ndoğrunun yanlış olduğu,\r\nhazzın azap olduğu,\r\nve yaşayanların yalnızca ölüm dilediği bir yer var.}"
+    },
+    {
+      "context": "The Primordial",
+      "en": "We play at God with our necromancy, \r\nbut forces far more potent \r\nsleep within these stones.",
+      "tr": "Necromancy'mizle tanrı rolü oynuyoruz,\r\nama çok daha güçlü kuvvetler\r\nbu taşların içinde uyuyor."
+    },
+    {
+      "context": "Echoes of Love",
+      "en": "\"I gave up my body for you. I gave up my name for you. And one day I shall give up my life for you.\"",
+      "tr": "\"Senin için bedenimi bıraktım. Senin için adımı bıraktım. Ve bir gün senin için canımı vereceğim.\""
+    },
+    {
+      "context": "Thirst for Knowledge",
+      "en": "<size:28>{A ravenous mind can readily take in ideas from any source. \r\nFortunately for the scholars, he has already learned about sustainability.}",
+      "tr": "<size:28>{Doymak bilmez bir zihin, her kaynaktan kolayca fikir alabilir.\r\nBilginlerin şansına, o sürdürülebilirliği çoktan öğrendi.}"
+    },
+    {
+      "context": "Alluring Bounty",
+      "en": "<size:28>{A treasure worth killing for \r\nis a treasure worth dying for.}",
+      "tr": "<size:28>{Uğruna öldürmeye değen bir hazine,\r\nuğruna ölmeye de değer.}"
+    },
+    {
+      "context": "The Fool",
+      "en": "Even the most learned man is a fool to his own fate.",
+      "tr": "En bilgili adam bile kendi kaderi karşısında bir aptaldır."
+    },
+    {
+      "context": "Pride of the First Ones",
+      "en": "Upon silent paws and masked by the reeds, \r\nFarrul's hunt begins as the light recedes.",
+      "tr": "Sessiz pençelerle ve sazlıkların arasında gizlenmiş,\r\nışık çekilirken Farrul'un avı başlar."
+    },
+    {
+      "context": "The Deep Ones",
+      "en": "<size:28>{\"The Seas Call, the Mad Answer\"}",
+      "tr": "<size:28>{\"Denizler Çağırır, Delilik Cevap Verir\"}"
+    },
+    {
+      "context": "The Archmage's Right Hand",
+      "en": "\"When grasped in his hand, even an ordinary piece of wood can make the heavens tremble with fear.\"",
+      "tr": "\"Onun elinde, sıradan bir tahta parçası bile gökleri korkudan titretebilir.\""
+    },
+    {
+      "context": "Dark Dreams",
+      "en": "No one ever truly understood what she meant when she said she wanted to raise a family.",
+      "tr": "Bir aile kurmak istediğini söylediğinde, onun ne demek istediğini kimse gerçekten anlamadı."
+    },
+    {
+      "context": "Buried Treasure",
+      "en": "<size:28>{You can't seek riches without getting your hands dirty.}",
+      "tr": "<size:28>{Elini kirletmeden zenginlik aranmaz.}"
+    },
+    {
+      "context": "Demigod's Wager",
+      "en": "Sometimes you need to make your own luck.",
+      "tr": "Bazen kendi şansını kendin yaratmalısın."
+    },
+    {
+      "context": "The Old Man",
+      "en": "Hear me, fish! I love and respect you, but before this day ends I will kill you dead.",
+      "tr": "Beni dinle, balık! Seni seviyor ve sayıyorum, ama bu gün bitmeden seni öldüreceğim."
+    },
+    {
+      "context": "Nook's Crown",
+      "en": "<size:28>{Every skull was once a person. \r\nThough 'Who?' is rarely asked. \r\nFriends, who wear \r\nthe crown of Nook, \r\nNever need to ask. \r\nThey remember.}",
+      "tr": "<size:28>{Her kafatası bir zamanlar bir insandı.\r\nHer ne kadar 'Kimdi?' nadiren sorulsa da.\r\nNook'un tacını\r\ntakan dostlar\r\nasla sormak zorunda kalmaz.\r\nOnlar hatırlar.}"
+    },
+    {
+      "context": "The Side Quest",
+      "en": "You'll never know the things you miss if you keep your eyes closed",
+      "tr": "Gözlerini kapalı tutarsan kaçırdığın şeyleri asla bilemezsin."
+    },
+    {
+      "context": "The Price of Loyalty",
+      "en": "\"Forge me a carapace from their skin, imbued with their soul. Then feed their flesh to the hounds.\"",
+      "tr": "\"Derilerinden bana bir kabuk dök, ruhlarıyla doldur. Sonra etlerini av köpeklerine ver.\""
+    },
+    {
+      "context": "The Heroic Shot",
+      "en": "Try a thousand times, and eventually you'll have to give up.",
+      "tr": "Bin kez dene, sonunda vazgeçmek zorunda kalacaksın."
+    },
+    {
+      "context": "Remembrance",
+      "en": "<size:28>{\"For all your struggles, all your achievements, even for the greatest of us, a story is all that remains. Write it well.\" \r\n\r\n-Julius Perandus, Father of Chitus}",
+      "tr": "<size:28>{\"Bütün çabalarından, başarılarından sonra, hatta en büyüğümüz için bile geriye yalnızca bir hikâye kalır. İyi yaz.\"\r\n\r\n-Julius Perandus, Father of Chitus}"
+    },
+    {
+      "context": "More is Never Enough",
+      "en": "Greed is a hunger that only grows as you feed it",
+      "tr": "Açgözlülük, besledikçe büyüyen bir açlıktır."
+    },
+    {
+      "context": "Vile Power",
+      "en": "<size:24>{Dread and danger \r\nmakes the air feel thin. \r\nAbove, power slumbers, tempting fate. \r\nGreed and ambition \r\ndraws countless in, \r\nFor those who seek power \r\ncan never wait.}",
+      "tr": "<size:24>{Dehşet ve tehlike\r\nhavayı inceltir.\r\nYukarıda güç uyuyor, kadere meydan okuyor.\r\nHırs ve tamah\r\nsayısız insanı çeker,\r\nçünkü güç arayanlar\r\nasla bekleyemez.}"
+    },
+    {
+      "context": "The Bargain",
+      "en": "In the pursuit of power, as in that of wealth, anything goes.",
+      "tr": "Güç peşinde de, servet peşinde de her şey mubahtır."
+    },
+    {
+      "context": "Azyran's Reward",
+      "en": "Method transcends shape and size. Do something in parallel long enough, and you will always find \r\nanother way.",
+      "tr": "Yöntem, biçimin ve büyüklüğün ötesindedir. Yeterince uzun süre paralel çalışırsan, her zaman\r\nbaşka bir yol bulursun."
+    },
+    {
+      "context": "The Skeleton",
+      "en": "They stand among us, and within us.",
+      "tr": "Aramızda duruyorlar, ve içimizde."
+    },
+    {
+      "context": "The Eye of Terror",
+      "en": "The Lord of Chaos dreams as his Eye gazes, unblinking, at his prize. And soon, all shall tremble before his waking form.",
+      "tr": "Kaosun Efendisi, Gözü ödülüne kırpmadan bakarken rüya görüyor. Ve yakında herkes onun uyanmış hâli karşısında titreyecek."
+    },
+    {
+      "context": "The Demon",
+      "en": "A man who hears voices may not necessarily be crazy.",
+      "tr": "Ses duyan bir adam mutlaka deli olmayabilir."
+    },
+    {
+      "context": "Akil's Prophecy",
+      "en": "<size:28>{The hatungo know many answers to the same question, \r\nfor time itself is a tangled web.}",
+      "tr": "<size:28>{Hatungo aynı soruya birçok cevap bilir,\r\nçünkü zamanın kendisi dolaşık bir ağdır.}"
+    },
+    {
+      "context": "The Damned",
+      "en": "<size:28>{Souls along a conduit of blood, \r\nfrom one vessel to the next.}",
+      "tr": "<size:28>{Kandan bir kanal boyunca ruhlar,\r\nbir kaptan ötekine.}"
+    },
+    {
+      "context": "Void of the Elements",
+      "en": "Though the forces of nature are mighty and intimidating, it is their absence which should be feared.",
+      "tr": "Doğanın güçleri heybetli ve korkutucu olsa da, korkulması gereken onların yokluğudur."
+    },
+    {
+      "context": "The Deal",
+      "en": "In the pursuit of wealth, as in that of power, anything goes.",
+      "tr": "Servet peşinde de, güç peşinde de her şey mubahtır."
+    },
+    {
+      "context": "The Wolf's Legacy",
+      "en": "The howls and cackling could not mask the sadness.",
+      "tr": "Ulumalar ve kahkahalar hüznü gizleyemedi."
+    },
+    {
+      "context": "Baited Expectations",
+      "en": "The line between having not enough to do and too much to do is unusually fine.",
+      "tr": "Yapacak az işin olması ile çok işin olması arasındaki çizgi alışılmadık derecede incedir."
+    },
+    {
+      "context": "Succor of the Sinless",
+      "en": "Blessed is the blood of the beholden disciple. The earth is anointed by his step. The damnable are sanctified by his strike.",
+      "tr": "Günahsızların imdadı, bağlı müridin kanı mübarektir. Toprak onun adımıyla kutsanır. Lanetliler onun darbesiyle arınır."
+    },
+    {
+      "context": "Underground Forest",
+      "en": "\"In the forest again... But at least I have these.\"",
+      "tr": "\"Yine ormandayım... Ama en azından bunlar var.\""
+    },
+    {
+      "context": "The Escape",
+      "en": "In fleeing reality, you step into the realm of madness.",
+      "tr": "Gerçeklikten kaçarken, delilik diyarına adım atarsın."
+    },
+    {
+      "context": "Deathly Designs",
+      "en": "\"The Karui was correct; there is virtue in honouring my ancestors.\"",
+      "tr": "\"Karui haklıydı; atalarımı onurlandırmanın bir erdemi var.\""
+    },
+    {
+      "context": "The Chosen",
+      "en": "They whose lives were given to clothe the Dark Dreamer... They were the lucky ones.",
+      "tr": "Karanlık Rüya Gören'i giydirmek için hayatları verilenler... Onlar şanslı olanlardı."
+    },
+    {
+      "context": "Cameria's Cut",
+      "en": "\"There are two ways to pay, Gold and Blood. I'll take my share in both.\"\r\n\r\n-Cameria the Coldblooded",
+      "tr": "\"Ödemenin iki yolu var, Altın ve Kan. Payımı ikisinden de alırım.\"\r\n\r\n-Cameria the Coldblooded"
+    },
+    {
+      "context": "Divine Justice",
+      "en": "Many sought the Goddess' blessing. Few survived the Labyrinth to receive it.",
+      "tr": "Çokları Tanrıça'nın lütfunu aradı. Onu almak için Labirent'ten çok azı sağ çıktı."
+    },
+    {
+      "context": "The Fishmonger",
+      "en": "However vicious Rhoas might be, a dedicated angler may in time tame them.",
+      "tr": "Rhoa'lar ne kadar yırtıcı olursa olsun, kararlı bir olta balıkçısı zamanla onları evcilleştirebilir."
+    },
+    {
+      "context": "The Bones",
+      "en": "The flesh is a prison, and we are finally free.",
+      "tr": "Et bir hapishanedir ve nihayet özgürüz."
+    },
+    {
+      "context": "Friendship",
+      "en": "<size:30>{\"Set your life on fire. \r\nSeek those who\r\nfan your flames\"\r\n\r\n-Rumi of the Vaal}",
+      "tr": "<size:30>{\"Hayatını ateşe ver.\r\nAlevlerini körükleyenleri\r\nara.\"\r\n\r\n-Rumi of the Vaal}"
+    },
+    {
+      "context": "The Craving",
+      "en": "What was once a passing thought tickling the back of the mind is now a desperate, driving desire.",
+      "tr": "Bir zamanlar zihnin gerisinde gıdıklayan geçici bir düşünce, şimdi umutsuz, sürükleyen bir arzudur."
+    },
+    {
+      "context": "Etched in Blood",
+      "en": "When you strive to write your name on the dense pages of History, someone else, inevitably, must be crossed out.",
+      "tr": "Tarihin yoğun sayfalarına adını yazmak istediğinde, kaçınılmaz olarak bir başkasının üstü çizilmelidir."
+    },
+    {
+      "context": "Squandered Prosperity",
+      "en": "\"Our rulers are being ridiculous, and we are suffering.\"",
+      "tr": "\"Yöneticilerimiz saçmalıyor ve biz acı çekiyoruz.\""
+    },
+    {
+      "context": "The Strategist",
+      "en": "Know thine enemy better than you know thyself.",
+      "tr": "Düşmanını kendinden daha iyi tanı."
+    },
+    {
+      "context": "The Cheater",
+      "en": "Sometimes the best way to achieve greatness is to use a shortcut.",
+      "tr": "Bazen büyüklüğe ulaşmanın en iyi yolu bir kestirme kullanmaktır."
+    },
+    {
+      "context": "The Tinkerer's Table",
+      "en": "Trying to bring your vision to life is enough to drive you mad.",
+      "tr": "Vizyonunu hayata geçirmeye çalışmak insanı delirtmeye yeter."
+    },
+    {
+      "context": "The Easy Stroll",
+      "en": "\"I'm going for a walk. I'll be back soon.\"\r\n\r\n - Blonca's last words",
+      "tr": "\"Yürüyüşe çıkıyorum. Yakında dönerim.\"\r\n\r\n- Blonca'nın son sözleri"
+    },
+    {
+      "context": "The Progeny of Lunaris",
+      "en": "Born beneath silver light, bearing Lunaris' mark.\r\nConjuring all his might, the Prodigy turned light to dark.",
+      "tr": "Gümüş ışığın altında doğmuş, Lunaris'in işaretini taşıyan.\r\nTüm gücünü toplayan Deha, ışığı karanlığa çevirdi."
+    },
+    {
+      "context": "The Eldritch Decay",
+      "en": "Time dismantles all things eventually, but some wish to accelerate the process.",
+      "tr": "Zaman sonunda her şeyi söker, ama bazıları süreci hızlandırmak ister."
+    },
+    {
+      "context": "Council of Cats",
+      "en": "<size:30>{A King Loved By All,\r\nA Shadow Awaiting Nightfall,\r\nA Speaker Howling Away,\r\nA Hunter Seeking Prey}",
+      "tr": "<size:30>{Herkesin Sevdiği Bir Kral,\r\nGece Çökmesini Bekleyen Bir Gölge,\r\nUlumaya Devam Eden Bir Sözcü,\r\nAv Arayan Bir Avcı}"
+    },
+    {
+      "context": "The Tumbleweed",
+      "en": "Love is the only redemption after succumbing to the grasps of the Wasteland.",
+      "tr": "Çorak Topraklar'ın pençesine düştükten sonra tek kurtuluş sevgidir."
+    },
+    {
+      "context": "The Hive of Knowledge",
+      "en": "Within years of knowledge, distilled by careful craftsmanship, lies great power.",
+      "tr": "Yılların bilgisi içinde, titiz işçilikle damıtılmış, büyük güç yatar."
+    },
+    {
+      "context": "Gift of Asenath",
+      "en": "The Golden Sekhema's words could solve many a feud. Just what form that solution took was another matter.",
+      "tr": "Altın Sekhema'nın sözleri birçok kan davasını çözebilirdi. Çözümün hangi biçimde olduğu ise ayrı bir konuydu."
+    },
+    {
+      "context": "A Note in the Wind",
+      "en": "<size:30>{The artist is long dead,\r\nthe lyrics are long forgotten,\r\nyet the Song of War longs to be sung again}",
+      "tr": "<size:30>{Sanatçı çoktan öldü,\r\nsözler çoktan unutuldu,\r\nyine de Savaş Şarkısı yeniden söylenmeyi özlüyor}"
+    },
+    {
+      "context": "The Greatest Intentions",
+      "en": "Chasing purity in the rising light means facing the darkening edges of the spirit.",
+      "tr": "Yükselen ışıkta saflığı kovalamak, ruhun kararan kıyılarıyla yüzleşmek demektir."
+    },
+    {
+      "context": "The White Knight",
+      "en": "Where Decay festers, I shall expunge it, and leave in its place a shining monument.",
+      "tr": "Çürümenin kök saldığı yerde onu silip, yerine parlak bir anıt bırakacağım."
+    },
+    {
+      "context": "Prometheus' Armoury",
+      "en": "It is a mortal man's folly to seek power beyond his comprehension.",
+      "tr": "Bir ölümlünün anlayışının ötesinde güç aramak, aptallıktır."
+    },
+    {
+      "context": "The Sustenance",
+      "en": "She took all she had and turned it into something she was craving.",
+      "tr": "Elindeki her şeyi aldı ve arzuladığı bir şeye dönüştürdü."
+    },
+    {
+      "context": "Peaceful Moments",
+      "en": "Savour these moments, for they may never return.",
+      "tr": "Bu anların tadını çıkar, çünkü bir daha gelmeyebilirler."
+    },
+    {
+      "context": "The Awakened",
+      "en": "Some seek to change the world. Others change the world as a consequence of what they seek.",
+      "tr": "Kimi dünyayı değiştirmek ister. Kimi ise aradığı şeyin sonucu olarak dünyayı değiştirir."
+    },
+    {
+      "context": "A Familiar Call",
+      "en": "The mighty huntress always called for her share,\r\nBut what we shared was a lifelong bond.",
+      "tr": "Güçlü avcı kadın hep payını isterdi,\r\nama paylaştığımız şey ömür boyu bir bağdı."
+    },
+    {
+      "context": "The Long Con",
+      "en": "\"This was the proudest moment of my life.\"\r\n\r\n\"... so far\"",
+      "tr": "\"Bu hayatımın en gurur verici anıydı.\"\r\n\r\n\"... şimdilik\""
+    },
+    {
+      "context": "The Gulf",
+      "en": "<size:28>{I thought love stronger than all,\r\nbut time and isolation broke\r\nthat which madness could not.}",
+      "tr": "<size:28>{Aşkın her şeyden güçlü olduğunu sanmıştım,\r\nama zaman ve yalnızlık\r\ndelilik kıramadığı şeyi kırdı.}"
+    },
+    {
+      "context": "The Bitter Blossom",
+      "en": "The pain you feel is of no consequence, it is evolution, to be made whole within something greater.",
+      "tr": "Hissettiğin acı önemsizdir, bu evrimdir, daha büyük bir şeyin içinde bütünleşmek için."
+    },
+    {
+      "context": "Triskaidekaphobia",
+      "en": "The Mists of Madness prey on those who harbour the deepest of fears.",
+      "tr": "Delilik Sisleri, en derin korkuları barındıranları avlar."
+    },
+    {
+      "context": "Unrequited Love",
+      "en": "<size:26>{The pale flame of his heart disappeared in his azure reflection.\r\nThe work of a life.\r\nAmbitious, and unfinished.}",
+      "tr": "<size:26>{Kalbinin soluk alevi mavi yansımasında kayboldu.\r\nBir ömrün eseri.\r\nHırslı ve bitmemiş.}"
+    },
+    {
+      "context": "The Cache",
+      "en": "<size:23>{Vintage or crafted, Glittering and shiny\r\nDusty or glittering, huge or tiny\r\nSecured within a chest \r\nor unearthed from your mining\r\nFind jewellery everywhere, \r\nno need for divining!\r\nSo why is it so hard \r\nto figure out which one to wear?\r\nThis one makes me stronger, \r\nbut does it match my hair?}",
+      "tr": "<size:23>{Antika ya da el yapımı, Parlak ve pırıl pırıl\r\nTozlu ya da ışıltılı, dev ya da minicik\r\nBir sandığın içinde saklı\r\nya da madenciliğinden çıkmış\r\nMücevher her yerde bulunur,\r\nkehanete gerek yok!\r\nPeki hangisini takacağını\r\nbulmak neden bu kadar zor?\r\nBu beni güçlendiriyor,\r\nama saçıma uyuyor mu?}"
+    },
+    {
+      "context": "The Academic",
+      "en": "<size:26>{\"Such dedication for so many years,\r\nall for a couple extra letters at the front of your name...\"}",
+      "tr": "<size:26>{\"Bunca yıl böyle bir bağlılık,\r\nhepsi adının önündeki birkaç fazladan harf için...\"}"
+    },
+    {
+      "context": "Desecrated Virtue",
+      "en": "<size:25>{Awoken virtuous slivers of the void,\r\ndefiled by the avaricious, \r\nseized by the tyrannical.}",
+      "tr": "<size:25>{Void'in uyanmış erdemli kıymıkları,\r\naçgözlülerce kirletildi,\r\nzorbalarca ele geçirildi.}"
+    },
+    {
+      "context": "Brother's Stash",
+      "en": "Even though he found the stash just in time,\r\nHe would trade it all away and then some to have him back.",
+      "tr": "Gizli hazineyi tam zamanında bulsa da,\r\nonu geri getirmek için hepsini ve fazlasını verirdi."
+    },
+    {
+      "context": "Unchained",
+      "en": "Mold the world with your bare hands. Be careful, for what is your doing might become your undoing.",
+      "tr": "Dünyayı çıplak ellerinle biçimlendir. Dikkat et, çünkü yaptığın şey sonun olabilir."
+    },
+    {
+      "context": "The Unexpected Prize",
+      "en": "<size:26>{They came from far and wide under a common banner.\r\nThey sought companionship and competition,\r\nbut found a treasure none had foreseen.}",
+      "tr": "<size:26>{Ortak bir bayrak altında yakın uzaktan geldiler.\r\nDostluk ve rekabet aradılar,\r\nama kimsenin öngörmediği bir hazine buldular.}"
+    },
+    {
+      "context": "Cursed Words",
+      "en": "If you look hard enough for hidden meaning, you will find it.",
+      "tr": "Gizli anlamı yeterince arayan kişi, onu bulur."
+    },
+    {
+      "context": "The Journalist",
+      "en": "A good spy doesn't forget she's gone undercover.",
+      "tr": "İyi bir casus, gizli göreve çıktığını unutmaz."
+    },
+    {
+      "context": "Haunting Shadows",
+      "en": "In the dead of night you may elude your shadows,\r\nbut they will always find you by dawn.",
+      "tr": "Gecenin köründe gölgelerinden kaçabilirsin,\r\nama şafakta seni yine bulurlar."
+    },
+    {
+      "context": "Acclimatisation",
+      "en": "The world is ever-changing.\r\nOnce-lush woods now lost beneath shifting sands,\r\nGreat cities now drown beneath turbulent waters.\r\nAdapt or perish.",
+      "tr": "Dünya sürekli değişiyor.\r\nBir zamanlar gür ormanlar şimdi kayan kumlar altında kayıp,\r\nBüyük şehirler çalkantılı sular altında boğuluyor.\r\nUyum sağla ya da yok ol."
+    },
+    {
+      "context": "The Whiteout",
+      "en": "<size:25>{They thought winter had come early,\r\nthat snow blanketed the land,\r\nbut in truth, all their chickens\r\nhad come home to roost.}",
+      "tr": "<size:25>{Kışın erken geldiğini sandılar,\r\nkarın toprağı örttüğünü,\r\nama aslında tüm yaptıkları\r\nbaşlarına dönüp gelmişti.}"
+    },
+    {
+      "context": "Society's Remorse",
+      "en": "<size:28>{We live to dream of worlds we aren't in,\r\na false narrative that we use to fill our souls\r\nwith doubt;\r\nThe world is already beautiful,\r\nthere's no need to dream.}",
+      "tr": "<size:28>{İçinde olmadığımız dünyaları hayal etmek için yaşıyoruz,\r\nruhumuzu şüpheyle doldurmak için\r\nkullandığımız sahte bir anlatı;\r\nDünya zaten güzel,\r\nhayal etmeye gerek yok.}"
+    },
+    {
+      "context": "Dying Light",
+      "en": "Even the brightest eventually fade to darkness.",
+      "tr": "En parlak olan bile sonunda karanlığa solar."
+    },
+    {
+      "context": "Fateful Meeting",
+      "en": "<size:26>{Some people act as beacons, illuminating the path for others. I was lucky to meet one such person.\r\n\r\n- Anton to Zhenya}",
+      "tr": "<size:26>{Bazı insanlar fener gibi davranır, başkalarının yolunu aydınlatır. Böyle birini tanıdığım için şanslıydım.\r\n\r\n- Anton'dan Zhenya'ya}"
+    },
+    {
+      "context": "The Astromancer",
+      "en": "<size:24>{They would say that he was a dangerous man,\r\nunbound by the sense of morality,\r\nbut what does this matter,\r\nwhen his love for humanity is undeniable\r\nand completion of his work would benefit everyone?}",
+      "tr": "<size:24>{Onun tehlikeli bir adam olduğunu,\r\nahlak duygusundan yoksun olduğunu söylerler,\r\nama insanlığa olan sevgisi yadsınamazken\r\nve işinin tamamlanması herkese yarar sağlayacakken\r\nbunun ne önemi var?}"
+    },
+    {
+      "context": "Keeper's Corruption",
+      "en": "With great power comes...\r\n\r\n...Even greater power.",
+      "tr": "Büyük güçle birlikte gelir...\r\n\r\n...Daha da büyük güç."
+    },
+    {
+      "context": "Reckless Ambition",
+      "en": "Why settle when more is never enough.",
+      "tr": "Daha fazlası hiçbir zaman yetmezken neden yetinesin."
+    },
+    {
+      "context": "Love Through Ice",
+      "en": "\"I know one lady for whose sake I will rip out my heart\"\r\n\r\n- Derrok, the Dreamer",
+      "tr": "\"Uğruna kalbimi söküp atacağım bir hanım tanıyorum\"\r\n\r\n- Derrok, the Dreamer"
+    },
+    {
+      "context": "Draped in Dreams",
+      "en": "The suit I wear,\r\nIs heavy and bare.\r\nA canvas, it seems, breathing life into dreams.",
+      "tr": "Giydiğim takım ağır ve çıplak,\r\nbir tuval, görünüşe göre,\r\nrüyalara hayat veriyor."
+    },
+    {
+      "context": "The Patient",
+      "en": "I have a headache, can anyone find me a nurse?",
+      "tr": "Başım ağrıyor, bana bir hemşire bulabilen var mı?"
+    },
+    {
+      "context": "The Long Watch",
+      "en": "<size:26>{The rain pelts down, Mud grasping at his feet, as thoughts of those in his care bolster his resolve.}",
+      "tr": "<size:26>{Yağmur şakırdıyor, çamur ayaklarını yakalıyor, bakımındakileri düşünmek kararlılığını pekiştiriyor.}"
+    },
+    {
+      "context": "The Bear Woman",
+      "en": "<size:24>{For the blessed bear in the cave,\r\nA hundred days pass in silence and darkness,\r\nuntil moon begins its fourth passage,\r\nthe bear sheds her beastly fur,\r\nand is reborn, human and whole.}",
+      "tr": "<size:24>{Mağaradaki kutsanmış ayı için,\r\nyüz gün sessizlik ve karanlıkta geçer,\r\nay dördüncü geçişine başlayana dek,\r\nayı hayvan kürkünü döker,\r\nve insan olarak, bütün olarak yeniden doğar.}"
+    },
+    {
+      "context": "Brotherhood in Exile",
+      "en": "<size:25>{Seeking shelter from the night,\r\nin the warmth of the run-down inn,\r\nerstwhile foes put aside the fight,\r\nto bond over whiskey and gin.}",
+      "tr": "<size:25>{Geceden sığınmak için,\r\nköhne hanın sıcağında,\r\neski düşmanlar kavgayı bırakır,\r\nviski ve cinle kaynaşmak için.}"
+    },
+    {
+      "context": "Winter's Embrace",
+      "en": "<size:29>{Come home to me, my sweet.\r\nOh, how long you've been!\r\nLie with me in the frozen dark.\r\nI may yet find forgiveness\r\nNow that fear has left you.}",
+      "tr": "<size:29>{Eve dön bana, tatlım.\r\nAh, ne kadar uzun sürdü!\r\nDonmuş karanlıkta yanıma uzan.\r\nBelki hâlâ bağışlanma bulurum\r\nşimdi korku seni terk ettiğine göre.}"
+    },
+    {
+      "context": "Sambodhi's Wisdom",
+      "en": "<size:28>{No blade conquers sin;\r\nguide a sinner to virtue,\r\nunveil their lost sight—\r\nyour eyes, too, see in\r\neveryone the inner child,\r\nno matter their might.}",
+      "tr": "<size:28>{Hiçbir kılıç günahı yenemez;\r\ngünahkârı erdeme yönlendir,\r\nkayıp görüşünü ört—\r\nsenin gözün de görür\r\nherkeste iç çocuğu,\r\ngücü ne olursa olsun.}"
+    },
+    {
+      "context": "The Enthusiasts",
+      "en": "<size:25>{\"Glimmers of benevolence,\r\nShrouded a lacquered lust for power,\r\nYet still they followed his influence.\"}",
+      "tr": "<size:25>{\"İyilik ışıltıları,\r\ngüç için cilalı bir arzuyu örttü,\r\nyine de onun etkisini izlediler.\"}"
+    },
+    {
+      "context": "Broken Promises",
+      "en": "Experience teaches us that the cold is not the same as the absence of warmth.",
+      "tr": "Tecrübe bize soğuğun, sıcaklığın yokluğuyla aynı şey olmadığını öğretir."
+    },
+    {
+      "context": "Brush, Paint and Palette",
+      "en": "\"Man may shape the world, but these? These shape the man.\" -Inquisitor Maligaro",
+      "tr": "\"İnsan dünyayı şekillendirebilir, ama bunlar? Bunlar insanı şekillendirir.\" -Inquisitor Maligaro"
+    },
+    {
+      "context": "Deadly Joy",
+      "en": "<size:27>{\"Be fast. That is all that matters.\"\r\n- Rita of the Asylum}",
+      "tr": "<size:27>{\"Hızlı ol. Önemli olan tek şey bu.\"\r\n- Rita of the Asylum}"
+    },
+    {
+      "context": "The Adventuring Spirit",
+      "en": "Dost thou lead my men to victory, my child?",
+      "tr": "Adamlarımı zafere sen mi götürüyorsun, evladım?"
+    },
+    {
+      "context": "The Eternal War",
+      "en": "They believed, falsely, that the strongest of generals could outlast eons of corruption.",
+      "tr": "Yanlış bir şekilde, en güçlü generalin çağlar süren yozlaşmaya dayanabileceğine inandılar."
+    },
+    {
+      "context": "Prejudice",
+      "en": "One who is blinded by their past may only see a sliver of the present.",
+      "tr": "Geçmişiyle kör olan, şimdinin yalnızca bir dilimini görebilir."
+    },
+    {
+      "context": "The Shortcut",
+      "en": "If time is the most valuable currency, how do you make more of it?",
+      "tr": "Zaman en değerli para birimiyse, ondan nasıl daha fazla yaparsın?"
+    },
+    {
+      "context": "The Card Sharp",
+      "en": "\"The house always wins... except when I do.\"",
+      "tr": "\"Kazanan hep kumarhanedir... ben kazandığımda hariç.\""
+    },
+    {
+      "context": "A Modest Request",
+      "en": "<size:25>{Cede all power and wealth to me and serve me in perpetuity.\r\nA minor inconvenience I assure you.}",
+      "tr": "<size:25>{Tüm gücü ve serveti bana devret ve sonsuza dek bana hizmet et.\r\nÖnemsiz bir zahmet, sana temin ederim.}"
+    },
+    {
+      "context": "Luminous Trove",
+      "en": "<size:24>{Plenty enter, dreaming of treasure\r\nTwenty bled, slain as they fled\r\nShadows loom, half left doomed\r\nThe blind cries, five lost eyes\r\nCareless twins, a lich's new prize\r\nOne as a decoy, none pass the king\r\nGehennix feeds only on whispers}",
+      "tr": "<size:24>{Çoğu hazine hayaliyle girdi\r\nYirmisi kan kaybetti, kaçarken öldürüldü\r\nGölgeler belirir, yarısı lanetli kaldı\r\nKör haykırır, beş kayıp göz\r\nPervasız ikizler, bir lich'in yeni ödülü\r\nBiri tuzak, hiçbiri kralı geçemez\r\nGehennix yalnızca fısıltılarla beslenir}"
+    },
+    {
+      "context": "The Hook",
+      "en": "Every obsession began with a single, innocent taste.",
+      "tr": "Her takıntı, tek bir masum tadımla başlar."
+    },
+    {
+      "context": "The Last Supper",
+      "en": "\"Bino's brief career as a chef at Axiom saved the executioner a lot of work.\"",
+      "tr": "\"Bino'nun Axiom'daki kısa aşçılık kariyeri celladın epey işini hafifletti.\""
+    },
+    {
+      "context": "The Emptiness",
+      "en": "He appeared before the Light Eater, and at once knew his soul was damned.",
+      "tr": "Işık Yiyen'in karşısına çıktı ve ruhunun lanetli olduğunu anında anladı."
+    },
+    {
+      "context": "A Sea of Blue",
+      "en": "The harvest ended, the floods began.",
+      "tr": "Hasat bitti, sel başladı."
+    },
+    {
+      "context": "The Offspring",
+      "en": "The swarm began with just a couple of children. Now, it is her entire existence.",
+      "tr": "Sürü yalnızca birkaç çocukla başladı. Şimdi, onun bütün varlığı bu."
+    },
+    {
+      "context": "The Price of Prescience",
+      "en": "<size:26>{The strange voice showed Aul a future where his legacy was forgotten, where new cultures broke themselves upon Aul's ruined world.}",
+      "tr": "<size:26>{Garip ses Aul'a mirasının unutulduğu, yeni kültürlerin Aul'un harap dünyasında paramparça olduğu bir gelecek gösterdi.}"
+    },
+    {
+      "context": "The Mind's Eyes",
+      "en": "<size:28>{Through the eyes of a person, \r\nyou can see their soul\r\nThrough the eyes of a jewel, \r\nyou can see the universe}",
+      "tr": "<size:28>{Bir insanın gözlerinden\r\nruhunu görebilirsin.\r\nBir mücevherin gözlerinden\r\nevreni görebilirsin.}"
+    },
+    {
+      "context": "Terrible Secret of Space",
+      "en": "They said they were here to protect us.",
+      "tr": "Bizi korumak için burada olduklarını söylediler."
+    },
+    {
+      "context": "The Blessing of Moosh",
+      "en": "While the Labyrinth traps have claimed countless adventurers, they were not designed with felines in mind.",
+      "tr": "Labirent tuzakları sayısız maceracıyı alıp götürse de, kediler akılda tutularak tasarlanmamıştı."
+    },
+    {
+      "context": "Costly Curio",
+      "en": "\"Oh no, I couldn't possibly afford this fine artefact. I'm... just looking.\"",
+      "tr": "\"Ah hayır, bu güzel eseri asla karşılayamam. Ben... sadece bakıyorum.\""
+    },
+    {
+      "context": "Lachrymal Necrosis",
+      "en": "Without the ability to weep, the heart hardens against both the pure and the corrupt.",
+      "tr": "Ağlayamayan kalp, hem saflara hem yozlaşmışlara karşı katılaşır."
+    },
+    {
+      "context": "Dementophobia",
+      "en": "<size:28>{I never truly understood the depths of my insanity,\r\nuntil I realized the voices beckoning me towards the abyss,\r\nwere none other than my own.}",
+      "tr": "<size:28>{Delilik diyarımın derinliğini hiç gerçekten anlamamıştım,\r\nta ki beni uçuruma çağıran seslerin\r\nkendi sesim olduğunu fark edene dek.}"
+    },
+    {
+      "context": "Ambitious Obsession",
+      "en": "The most pathetic person in the world is someone who has sight, but no vision.",
+      "tr": "Dünyanın en acınası insanı, gözü olup da vizyonu olmayandır."
+    },
+    {
+      "context": "Desperate Crusade",
+      "en": "Through despondent hardships, those strong of spirit shall claim the prize.",
+      "tr": "Umutsuz zorluklar boyunca, ruhu güçlü olanlar ödülü alacaktır."
+    },
+    {
+      "context": "A Stone Perfected",
+      "en": "<size:28>{They gave the stone life. Over eons spent bathed in Corruption, that life evolved.}",
+      "tr": "<size:28>{Taşa can verdiler. Yozlaşma içinde yıkanarak geçen çağlar boyunca, o can evrildi.}"
+    },
+    {
+      "context": "Treasures of the Vaal",
+      "en": "<size:23>{The cities of the Empire were plundered\r\nby those who came after... all but one.}",
+      "tr": "<size:23>{İmparatorluğun şehirleri, sonradan gelenlerce\r\nyağmalandı... biri hariç.}"
+    },
+    {
+      "context": "The Rabbit's Foot",
+      "en": "It is said anyone who bears this trinket is the luckiest exile in all of Wraeclast. The gods would disagree, and forever curse any whom give it away.",
+      "tr": "Bu biblo taşıyan herkesin Wraeclast'in en şanslı sürgünü olduğu söylenir. Tanrılar aynı fikirde değil ve onu elden çıkaran herkesi sonsuza dek lanetler."
+    },
+    {
+      "context": "Chasing Risk",
+      "en": "A fond memory fills me with nostalgia; some men would have felt guilt, but I felt no regret over the anguish and fear my ambitions caused.",
+      "tr": "Tatlı bir anı beni özlemle dolduruyor; bazı insanlar suçluluk duyardı, ama ben hırslarımın yol açtığı ıstırap ve korku için hiçbir pişmanlık duymadım."
+    },
+    {
+      "context": "The Prince of Darkness",
+      "en": "<size:30>{Fear a man who is willing to sacrifice anything for power.}",
+      "tr": "<size:30>{Güç için her şeyi feda etmeye razı bir adamdan kork.}"
+    },
+    {
+      "context": "The Catch",
+      "en": "The largest hooks offer the greatest catch, but often the catch is the hook.",
+      "tr": "En büyük oltalar en büyük avı sunar, ama çoğu zaman av, oltanın kendisidir."
+    },
+    {
+      "context": "Eternal Bonds",
+      "en": "Separate, stories untold.\r\nTogether, memories unfold.",
+      "tr": "Ayrı, anlatılmamış hikâyeler.\r\nBirlikte, açılan anılar."
+    },
+    {
+      "context": "Disdain",
+      "en": "<size:28>{No man sees all, but you'll see more than some see in a lifetime.}",
+      "tr": "<size:28>{Hiçbir insan her şeyi görmez, ama sen kimilerinin bir ömürde gördüğünden fazlasını göreceksin.}"
+    },
+    {
+      "context": "The Scout",
+      "en": "The first to travel are often rewarded for their journey, but all the treasure in the world cannot bring back those that are lost.",
+      "tr": "Yola ilk çıkanlar çoğunlukla yolculuklarının ödülünü alır, ama dünyadaki tüm hazine kaybolanları geri getiremez."
+    },
+    {
+      "context": "Guardian's Challenge",
+      "en": "To accept a challenge from the void is merely suicide for the unprepared.",
+      "tr": "Void'den gelen bir meydan okumayı kabul etmek, hazırlıksız olanlar için intihardan başka bir şey değildir."
+    },
+    {
+      "context": "The Forgotten Treasure",
+      "en": "<size:28>{Don't let fool's gold deceive you.}",
+      "tr": "<size:28>{Kuru altın seni kandırmasın.}"
+    },
+    {
+      "context": "The Fox in the Brambles",
+      "en": "<size:26>{Hemmingsworth 6:10 - \"And the fox gazed out from the brambles, unreachable and smirking.\"}",
+      "tr": "<size:26>{Hemmingsworth 6:10 - \"Ve tilki çalılıklardan baktı, ulaşılmaz ve sırıtarak.\"}"
+    },
+    {
+      "context": "The Aspirant",
+      "en": "<size:26>{Those Exiles that survive Wraeclast\r\ndream not of home, but of power.}",
+      "tr": "<size:26>{Wraeclast'ten sağ çıkan Exile'lar\r\neve değil, güce hasret kalır.}"
+    },
+    {
+      "context": "Judging Voices",
+      "en": "He was seeking sanity, but the demons were inside his head.",
+      "tr": "Akıl sağlığı arıyordu, ama iblisler kafasının içindeydi."
+    },
+    {
+      "context": "Bijoux",
+      "en": "\"Such fine trinkets show their true value in times of crisis.\" - Tangmazu",
+      "tr": "\"Böyle güzel biblolar gerçek değerini kriz zamanlarında gösterir.\" - Tangmazu"
+    },
+    {
+      "context": "Silence and Frost",
+      "en": "Cry havoc!\r\nUnleash pandemonium!",
+      "tr": "Katliam diye bağır!\r\nKargaşayı serbest bırak!"
+    },
+    {
+      "context": "Misery in Darkness",
+      "en": "<size:30>{He wandered the bone-filled depths hoping each corner would be his last.\r\nEventually, he found Light.}",
+      "tr": "<size:30>{Kemiklerle dolu derinliklerde, her köşenin sonuncusu olmasını umarak dolaştı.\r\nSonunda Işığı buldu.}"
+    },
+    {
+      "context": "The Tireless Extractor",
+      "en": "<size:30>{\"I am not alone in this. I have God by my side! And... you help sometimes, I suppose.\"\r\n- Sister Cassia}",
+      "tr": "<size:30>{\"Bu işte yalnız değilim. Yanımda Tanrı var! Ve... bazen sen de yardım ediyorsun, sanırım.\"\r\n- Sister Cassia}"
+    },
+    {
+      "context": "Justified Ambition",
+      "en": "\"Everything I have done has been for Wraeclast. You would pledge your life to me if you saw things my way... and soon, you will.\"\r\n- High Templar Venarius",
+      "tr": "\"Yaptığım her şey Wraeclast içindi. Olaylara benim gözümle baksaydın hayatını bana adardın... ve yakında adayacaksın.\"\r\n- High Templar Venarius"
+    },
+    {
+      "context": "Parasitic Passengers",
+      "en": "Feeding on death, they grew stronger and stronger, until they were ready to hatch...",
+      "tr": "Ölümle beslenip, yumurtadan çıkmaya hazır olana dek gitgide güçlendiler..."
+    },
+    {
+      "context": "Duality",
+      "en": "Good and Evil can be woven together to become something greater than either.",
+      "tr": "İyilik ve Kötülük örülerek ikisinden de daha büyük bir şeye dönüşebilir."
+    },
+    {
+      "context": "The One That Got Away",
+      "en": "<size:30>{Savor life's missing pieces.\r\nTo complete one's final goal\r\nis to take one's last breath.}",
+      "tr": "<size:30>{Hayatın eksik parçalarının tadını çıkar.\r\nSon hedefi tamamlamak,\r\nson nefesini almaktır.}"
+    },
+    {
+      "context": "The Transformation",
+      "en": "Even the most beautiful of transformations can still have a dark side.",
+      "tr": "En güzel dönüşümlerin bile karanlık bir yüzü olabilir."
+    },
+    {
+      "context": "Magnum Opus",
+      "en": "Wraeclast will unite. This shall be my great work - the minds of the people made one.",
+      "tr": "Wraeclast birleşecek. Bu benim büyük eserim olacak - halkın zihinleri tek bir zihin."
+    },
+    {
+      "context": "Imperfect Memories",
+      "en": "Everything is eroded by time, but sometimes the edges that fade can make a wonderful memory even more beautiful.",
+      "tr": "Her şeyi zaman aşındırır, ama bazen solan kenarlar, harika bir anıyı daha da güzel kılabilir."
+    },
+    {
+      "context": "The Magma Crab",
+      "en": "Drink deeply of living rock and be as stone, with blood afire.",
+      "tr": "Canlı kayadan derin yudumlar al ve kanın tutuşmuşken taş gibi ol."
+    },
+    {
+      "context": "Altered Perception",
+      "en": "You mustn't forget: you won't be leaving this place.",
+      "tr": "Unutma: bu yerden ayrılmayacaksın."
+    },
+    {
+      "context": "Further Invention",
+      "en": "Why not both?",
+      "tr": "Neden ikisi birden olmasın?"
+    },
+    {
+      "context": "The Brawny Battle Mage",
+      "en": "A humble piece of wood offers the simplest solution to life's problems: just hit them really, really hard.",
+      "tr": "Sade bir tahta parçası, hayatın sorunlarına en basit çözümü sunar: onlara çok ama çok sert vur."
+    },
+    {
+      "context": "A Fate Worse Than Death",
+      "en": "\"It was as though my very thoughts were breaking... fracturing into tiny motes to be lost on the wind.\"",
+      "tr": "\"Sanki düşüncelerim kırılıyordu... rüzgârda kaybolacak küçük zerrelere ayrılıyordu.\""
+    },
+    {
+      "context": "The Destination",
+      "en": "You may be nothing to everybody, but you are everything to somebody.",
+      "tr": "Herkes için hiçbir şey olabilirsin, ama biri için her şeysin."
+    },
+    {
+      "context": "Rebirth and Renewal",
+      "en": "Life has an end, then life begins again.",
+      "tr": "Hayatın bir sonu var, sonra hayat yeniden başlar."
+    },
+    {
+      "context": "The Forward Gaze",
+      "en": "\"When they realize our true intent, they will decry us, assault us, and try to crush what we have built. We must stand tall, Qotra, and make the future our own.\"",
+      "tr": "\"Gerçek niyetimizi anladıklarında bizi kınayacaklar, saldıracaklar ve inşa ettiğimizi ezmeye çalışacaklar. Dik durmalıyız, Qotra, ve geleceği kendimize mal etmeliyiz.\""
+    },
+    {
+      "context": "The Apothecary",
+      "en": "\"You seek the power of my strongest potions, but the price will be far higher than you can imagine.\"",
+      "tr": "\"En güçlü iksirlerimin gücünü arıyorsun, ama bedeli hayal edebileceğinden çok daha ağır olacak.\""
+    },
+    {
+      "context": "Home",
+      "en": "<size:28>{There are countless people,\r\ncountless stories,\r\nand countless eras,\r\nbut there is one place that,\r\nfor a time, each of us loved\r\nand was loved. It matters.\r\nWe matter.}",
+      "tr": "<size:28>{Sayısız insan,\r\nsayısız hikâye,\r\nve sayısız çağ var,\r\nama hepimizin bir süre\r\nsevdiği ve sevildiği\r\ntek bir yer var. Bu önemli.\r\nBiz önemliyiz.}"
+    },
+    {
+      "context": "The Dungeon Master",
+      "en": "\"So desperate was I for control, I turned my entire world into a prison. Now you will share in my agony.\"",
+      "tr": "\"Kontrol için o kadar çaresizdim ki bütün dünyamı hapishaneye çevirdim. Şimdi sen de acımı paylaşacaksın.\""
+    },
+    {
+      "context": "From Bone to Ashes",
+      "en": "For centuries, they stood vigil in secret over their sleeping goddess, even as contamination oozed out of the decadent Vaal empire.",
+      "tr": "Yüzyıllarca, yozlaşma çürümüş Vaal imparatorluğundan sızarken bile, uyuyan tanrıçalarının başında gizlice nöbet tuttular."
+    },
+    {
+      "context": "Darker Half",
+      "en": "When you find what you're looking for, it's never quite right. When you have what you desire, yet you still want more.",
+      "tr": "Aradığını bulduğunda hiçbir zaman tam doğru değildir. İstediğine sahipken bile daha fazlasını istersin."
+    },
+    {
+      "context": "Broken Truce",
+      "en": "With a single act, years of peace have been shattered. An unknown assassin brings war upon us all.",
+      "tr": "Tek bir eylemle yıllarca süren barış paramparça oldu. Bilinmeyen bir suikastçı hepimize savaş getiriyor."
+    },
+    {
+      "context": "Doryani's Epiphany",
+      "en": "\"Virtue gems have facets beyond those that can be seen by the mortal eye. Let us look deeper...\"",
+      "tr": "\"Virtue gem'lerin ölümlü gözün göremediği yüzleri vardır. Daha derine bakalım...\""
+    },
+    {
+      "context": "Endless Night",
+      "en": "The sun shines not for me. I walk in darkness, never free. Time stopped when you both died in my arms.",
+      "tr": "Güneş benim için doğmuyor. Karanlıkta yürüyorum, asla özgür değilim. İkiniz de kollarımda ölünce zaman durdu."
+    },
+    {
+      "context": "The Shieldbearer",
+      "en": "While you grow, I shall be your knight, and you my squire. One day, you shall be the one who stands and defends our home.",
+      "tr": "Sen büyürken ben senin şövalyen, sen de benim silahtarım olacaksın. Bir gün evimizi savunan sen olacaksın."
+    },
+    {
+      "context": "Choking Guilt",
+      "en": "As death approached, clarity eluded him. The pain he had wrought surrounded him, dragging him into darkness.",
+      "tr": "Ölüm yaklaşırken zihni berraklığı yitirdi. Yol açtığı acı onu çepeçevre sardı ve karanlığa sürükledi."
+    },
+    {
+      "context": "The Enforcer",
+      "en": "<size:28>{\"Boss said to get rid of him, didn't say not to make a mess.\"\r\n- Rune The Goon}",
+      "tr": "<size:28>{\"Patron ondan kurtulmamı söyledi, ortalığı dağıtmamamı söylemedi.\"\r\n- Rune The Goon}"
+    },
+    {
+      "context": "The Shepherd's Sandals",
+      "en": "<size:30>{He who watches the flock is himself watched by those with loyalty beyond measure.}",
+      "tr": "<size:30>{Sürüyü gözeten, ölçüsüz bağlılığı olanlarca kendisi gözetilir.}"
+    },
+    {
+      "context": "Azure Rage",
+      "en": "<size:28>{The mask hides his identity\r\nbut also makes it hard to read...}",
+      "tr": "<size:28>{Maske kimliğini gizler\r\nama aynı zamanda onu okumayı da zorlaştırır...}"
+    },
+    {
+      "context": "The Leviathan",
+      "en": "<size:28>{Ancient behemoths swam the\r\ndepths of the oceans long\r\nbefore Man walked these lands.}",
+      "tr": "<size:28>{Kadim devler, insanoğlu bu topraklarda\r\nyürümeden çok önce\r\nokyanusların derinliklerinde yüzerdi.}"
+    },
+    {
+      "context": "The Price of Devotion",
+      "en": "<size:30>{Unbeknown to Atziri's finest thaumaturgists, their loyalty would require far greater devotion than mere research.}",
+      "tr": "<size:30>{Atziri'nin en iyi thaumaturgist'leri bilmiyordu ki, sadakatleri basit araştırmadan çok daha büyük bir adanmışlık gerektirecekti.}"
+    },
+    {
+      "context": "Astral Protection",
+      "en": "For a time, we had something stronger than eldritch evil.\r\nWe had each other.",
+      "tr": "Bir süre, ürkütücü kötülükten daha güçlü bir şeyimiz vardı.\r\nBirbirimiz."
+    },
+    {
+      "context": "Gemcutter's Mercy",
+      "en": "When you can only have one, which shall it be?\r\nRed?\r\nBlue?\r\nProbably Green.",
+      "tr": "Yalnızca birini seçebiliyorsan, hangisi olur?\r\nKırmızı?\r\nMavi?\r\nMuhtemelen Yeşil."
+    },
+    {
+      "context": "Checkmate",
+      "en": "When victory is impossible, each of us plays only to delay the end.",
+      "tr": "Zafer imkânsız olduğunda, her birimiz yalnızca sonu geciktirmek için oynarız."
+    },
+    {
+      "context": "Lethean Temptation",
+      "en": "My memories tortured me without end. To escape them, I embraced nothingness, but oblivion simply brought a different kind of pain...",
+      "tr": "Anılarım beni durmaksızın işkenceye uğrattı. Onlardan kaçmak için hiçliği kucakladım, ama unutuş sadece başka türlü bir acı getirdi..."
+    },
+    {
+      "context": "Something Dark",
+      "en": "Even in darkness you may find a friend.",
+      "tr": "Karanlıkta bile bir dost bulabilirsin."
+    },
+    {
+      "context": "Man With Bear",
+      "en": "A stereotypical joke may lead to an unexpected bond.",
+      "tr": "Basmakalıp bir şaka beklenmedik bir bağa yol açabilir."
+    },
+    {
+      "context": "Alivia's Grace",
+      "en": "Her innocence and grace were enough to tame even the wildest of beasts.",
+      "tr": "Onun masumiyeti ve zarafeti en vahşi canavarları bile evcilleştirmeye yetti."
+    },
+    {
+      "context": "Auspicious Ambitions",
+      "en": "<size:30>{\"Gaze upon the mirrors of what may come and step backward into infinity.\" \r\n- Dexion, Thaumetic Aspirant}",
+      "tr": "<size:30>{\"Olabileceklerin aynalarına bak ve geriye doğru sonsuzluğa adım at.\"\r\n- Dexion, Thaumetic Aspirant}"
+    },
+    {
+      "context": "Divine Beauty",
+      "en": "<size:30>{In a land far away lived \r\na maiden most fair.\r\nHer smile melted the coldest\r\nof hearts, her song made\r\nmen and beast cry, \r\nher beauty unparalleled;\r\nDivine.}",
+      "tr": "<size:30>{Çok uzaklardaki bir diyarda\r\nçok güzel bir kız yaşardı.\r\nGülüşü en soğuk kalpleri\r\nbile eritirdi, şarkısı\r\ninsanları ve hayvanları ağlatırdı,\r\ngüzelliği eşsizdi;\r\nİlahiydi.}"
+    },
+    {
+      "context": "The Wedding Gift",
+      "en": "The acolytes congratulated the lucky groom for becoming one with the goddess.",
+      "tr": "Müritler, tanrıçayla bir olduğu için şanslı damadı kutladı."
+    },
+    {
+      "context": "The Insane Cat",
+      "en": "One person's madness is another person's reality.",
+      "tr": "Birinin delilği, bir başkasının gerçekliğidir."
+    },
+    {
+      "context": "Ever-Changing",
+      "en": "The Atlas is our prison, and our only defence. She is our only hope, and our certain doom.",
+      "tr": "Atlas bizim hapishanemiz ve tek savunmamız. O bizim tek umudumuz ve kesin sonumuz."
+    },
+    {
+      "context": "A Dusty Memory",
+      "en": "<size:29>{In the oldest halls of my mind, at the end of a rarely used passage, lies my greatest treasure: one moment of happiness and innocence, pure and untouchable.}",
+      "tr": "<size:29>{Zihnimin en eski salonlarında, nadiren kullanılan bir geçidin sonunda, en büyük hazinem yatıyor: saf ve dokunulmaz bir mutluluk ve masumiyet anı.}"
+    },
+    {
+      "context": "The Return of the Rat",
+      "en": "And he shall be heralded by the screams of the damned.",
+      "tr": "Ve lanetlilerin çığlıklarıyla müjdelenecek."
+    },
+    {
+      "context": "The Finishing Touch",
+      "en": "<size:29>{A little extra flair never hurts.}",
+      "tr": "<size:29>{Biraz fazladan gösteriş asla zarar vermez.}"
+    },
+    {
+      "context": "Brother's Gift",
+      "en": "<size:23>{Even though his flame has burned out,\r\nhe will never fade away.}",
+      "tr": "<size:23>{Alevi sönmüş olsa da,\r\nasla yok olmayacak.}"
+    },
+    {
+      "context": "Soul Quenched",
+      "en": "<size:30>{Weapons such as these require a darker kind of forge...}",
+      "tr": "<size:30>{Bunlar gibi silahlar daha karanlık bir ocak gerektirir...}"
+    },
+    {
+      "context": "Poisoned Faith",
+      "en": "Even our most devout beliefs are subtly shaped by our darkest desires.",
+      "tr": "En sadık inançlarımız bile en karanlık arzularımızca ince ince biçimlenir."
+    },
+    {
+      "context": "A Chilling Wind",
+      "en": "<size:26>{All things slow under winter's \r\nonslaught - even life itself.}",
+      "tr": "<size:26>{Kışın saldırısı altında her şey yavaşlar -\r\nhayatın kendisi bile.}"
+    },
+    {
+      "context": "Matryoshka",
+      "en": "<size:28>{I cannot contain myself,\r\nbut I can barely squeak,\r\nso many words I'd have for you,\r\nif I could only speak!}",
+      "tr": "<size:28>{Kendimi tutamıyorum,\r\nama zar zor cıvıldayabiliyorum,\r\nsana söyleyecek o kadar çok sözüm var ki,\r\nkeşke konuşabilseydim!}"
+    },
+    {
+      "context": "The Fortunate",
+      "en": "<size:26>{The fortunate find \r\ngenerosity in the divine.}",
+      "tr": "<size:26>{Şanslılar ilahilikte\r\ncömertlik bulur.}"
+    },
+    {
+      "context": "Fire Of Unknown Origin",
+      "en": "<size:26>{Faith sparks the flame,\r\na frenzy on the wind;\r\na fervour that drives us wildly onward.}",
+      "tr": "<size:26>{İnanç alevi tutuşturur,\r\nrüzgârda bir çılgınlık;\r\nbizi çılgınca ileri iten bir coşku.}"
+    },
+    {
+      "context": "Father's Love",
+      "en": "Everything is not enough.",
+      "tr": "Her şey yetmez."
+    },
+    {
+      "context": "Who Asked",
+      "en": "<size:23>{In the midst \r\nof unrelenting requests,\r\nthe blacksmith's forge \r\nconjures the unpredictable\r\nCountless voices, countless desires – \r\nyielding weapons as diverse\r\nas those who ask}",
+      "tr": "<size:23>{Bitmek bilmeyen isteklerin\r\nortasında,\r\ndemircinin ocağı\r\nöngörülemez olanı çağırır.\r\nSayısız ses, sayısız arzu –\r\nisteyenler kadar çeşitli\r\nsilahlar ortaya çıkarır}"
+    },
+    {
+      "context": "Eldritch Perfection",
+      "en": "Embrace horror.\r\nBathe in its beauty.",
+      "tr": "Dehşeti kucakla.\r\nGüzelliğinde yıkan."
+    },
+    {
+      "context": "Assassin's Gift",
+      "en": "<size:32>{What matters are\r\nthe Marks of your life,\r\nnot its Longevity.}",
+      "tr": "<size:32>{Önemli olan\r\nhayatının İzleri,\r\nUzunluğu değil.}"
+    },
+    {
+      "context": "I See Brothers",
+      "en": "<size:34>{\"Where does the light go\r\nwhen it is dark?\"}",
+      "tr": "<size:34>{\"Işık karanlık olunca\r\nnereye gider?\"}"
+    },
+    {
+      "context": "Avian Pursuit",
+      "en": "Blazing through the night\r\nLonging for infinite flight\r\nAwaiting dawn's first light",
+      "tr": "Geceyi yara yara\r\nSonsuz uçuşa hasret\r\nŞafağın ilk ışığını beklerken"
+    },
+    {
+      "context": "Temperance",
+      "en": "Good things come\r\nto those who wait;\r\nbut, greatness seeks\r\nthose who do not come.",
+      "tr": "İyi şeyler\r\nbekleyenlere gelir;\r\nama büyüklük\r\ngelmeyenleri arar."
+    },
+    {
+      "context": "Lonely Warrior",
+      "en": "A true warrior fights\r\nfor those who cannot\r\nfight for themselves.",
+      "tr": "Gerçek bir savaşçı,\r\nkendisi için savaşamayanlar\r\nadına savaşır."
+    },
+    {
+      "context": "Toxic Tidings",
+      "en": "A beast even Einhar\r\nwill not hunt.",
+      "tr": "Einhar'ın bile\r\navlamayacağı bir canavar."
+    },
+    {
+      "context": "Runic Luck",
+      "en": "If you believe hard enough,\r\nyou'll win.",
+      "tr": "Yeterince inanırsan,\r\nkazanırsın."
+    },
+    {
+      "context": "Last Stand",
+      "en": "Return with your shield...\r\nor on it.",
+      "tr": "Kalkanınla dön...\r\nya da kalkanının üstünde."
+    },
+    {
+      "context": "Damnation",
+      "en": "Blood and death lead\r\nthe way to hell.",
+      "tr": "Kan ve ölüm\r\ncehenneme giden yolu açar."
+    },
+    {
+      "context": "When Currents Blaze",
+      "en": "In their fiery union,\r\nthe storm left the rivers\r\nforever changed.",
+      "tr": "Ateşli birlikteliklerinde,\r\nfırtına nehirleri\r\nsonsuza dek değiştirdi."
+    },
+    {
+      "context": "History",
+      "en": "The future is oft-foretold\r\nin records of the past.",
+      "tr": "Gelecek çoğu zaman geçmişin\r\nkayıtlarında önceden söylenir."
+    },
+    {
+      "context": "The Last Laugh",
+      "en": "<size:24>{Holding fast when shadows fall,\r\nOver ruins, jesters call.\r\nNothing breaks their twisted cheer,\r\nKings of chaos, friends sincere.}",
+      "tr": "<size:24>{Gölgeler düştüğünde sımsıkı tutunan,\r\nHarabelerin üstünde soytarılar çağırır.\r\nHiçbir şey çarpık neşelerini kıramaz,\r\nKaosun kralları, samimi dostlar.}"
+    },
+    {
+      "context": "The Lake",
+      "en": "Gaze upon the Lake\r\nGaze upon your Reflection\r\nYour full Potential",
+      "tr": "Göle bak\r\nYansımana bak\r\nTüm Potansiyeline"
+    },
+    {
+      "context": "One Last Score",
+      "en": "<size:30>{You want to know how\r\nI haven't been caught? \r\nIt's not just speed.\r\nYou need some luck.}",
+      "tr": "<size:30>{Nasıl yakalanmadığımı\r\nmerak mı ediyorsun?\r\nSadece hız değil.\r\nBiraz da şans gerek.}"
+    },
+    {
+      "context": "Bound by Flame",
+      "en": "<size:30>{In battle we burn together\r\nor not at all.}",
+      "tr": "<size:30>{Savaşta birlikte yanarız\r\nya da hiç yanmayız.}"
+    },
+    {
+      "context": "Outfoxed",
+      "en": "The prize vanished. \r\nNo trail, no struggle.\r\nJust a single, rust-red hair.",
+      "tr": "Ödül kayboldu.\r\nİz yok, mücadele yok.\r\nSadece tek bir paslı kızıl saç teli."
+    },
+    {
+      "context": "The Everlasting",
+      "en": "The Atlas invites us all\r\nto a lifelong journey.\r\nIt would be unwise\r\nto overstay our welcome.",
+      "tr": "Atlas hepimizi\r\nömür boyu bir yolculuğa davet eder.\r\nMisafirliğimizi uzatmak\r\nakıllıca olmaz."
+    },
+    {
+      "context": "Lucky Bastion",
+      "en": "Discipline forged our unbreakable Rampart.\r\nBastion against Despair.",
+      "tr": "Disiplin kırılmaz Surumuzu şekillendirdi.\r\nUmutsuzluğa karşı Kale."
+    },
+    {
+      "context": "The Miracle",
+      "en": "Despite arriving early,\r\nher silly seraphim\r\ncouldn't be happier.\r\nOctavia, 2023",
+      "tr": "Erken gelmesine rağmen,\r\naptal serafimi bundan\r\ndaha mutlu olamazdı.\r\nOctavia, 2023"
+    },
+    {
+      "context": "Apocalypse",
+      "en": "<size:24>{The Ezomytes,\r\nburied beneath flaming mountains\r\nby the First Ones.\r\nThe Vaal,\r\nundone by a cataclysm\r\nof their own making.\r\nAre all empires fated to fall to hubris?}",
+      "tr": "<size:24>{Ezomyte'ler,\r\nİlkler tarafından\r\nalevli dağların altına gömüldü.\r\nVaal,\r\nkendi yarattığı\r\nbir felaketle yıkıldı.\r\nBütün imparatorlukların kaderi kibirle çökmek mi?}"
+    },
+    {
+      "context": "The Slumbering Beast",
+      "en": "He slumbers...\r\nBut soon he will awaken.",
+      "tr": "O uyuyor...\r\nAma yakında uyanacak."
+    },
+    {
+      "context": "The Forbidden Fruit",
+      "en": "It's about working smarter,\r\nnot harder.",
+      "tr": "Daha akıllıca çalışmakla ilgili,\r\ndaha çok değil."
+    },
+    {
+      "context": "The Silly Boy",
+      "en": "From silly pondering\r\ncomes legend,\r\nand from legend,\r\nhorned fortune",
+      "tr": "Aptalca bir düşünceden\r\nefsane doğar,\r\nve efsaneden\r\nboynuzlu servet"
+    },
+    {
+      "context": "Reflection of the Heart",
+      "en": "He thought she was all\r\nhe ever wanted,\r\nyet his heart yearned\r\nfor something more.",
+      "tr": "Onun istediği tek şeyin\r\no olduğunu sandı,\r\nama kalbi\r\ndaha fazlasını özledi."
+    },
+    {
+      "context": "Pearls Before Swine",
+      "en": "<size:26>{The unknowledgeable know not\r\nwhat treasures lie so closely\r\nwithin their feeble reach.}",
+      "tr": "<size:26>{Bilgisizler, ellerinin bu kadar yakınında\r\nne hazineler yattığını\r\nbilmez.}"
+    },
+    {
+      "context": "Energy Sword",
+      "en": "To my number one fan.\r\n- Griffin, with love",
+      "tr": "En büyük hayranıma.\r\n- Griffin, sevgiyle"
+    },
+    {
+      "context": "Divine Shard",
+      "en": "<size:26>{Sin sought to contain Divinity\r\nso that no mortal would gain\r\nsuch monstrous power ever again.}",
+      "tr": "<size:26>{Sin, hiçbir ölümlü bir daha\r\nböylesine canavarca bir güç\r\nkazanmasın diye İlahiliği hapsetmeye çalıştı.}"
+    }
+  ]
+}
