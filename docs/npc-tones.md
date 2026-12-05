@@ -1,0 +1,69 @@
+# NPC Tonları
+
+Çeviri sırasında her NPC için seçilen konuşma tonu. Yeni bir satır eklenecekse aynı ton korunur.
+
+- **Bestel**: Yaşlı, biraz kaçık bir denizci. Hikayeci, renkli konuşur.
+- **Nessa**: Nazik, şefkatli ama kararlı genç kadın.
+- **Tarkleigh**: Sert, dobra ama iyi kalpli eski kaçakçı.
+- **Yeena**: Azmeri ruh bekçisi. Kısa, yalın cümleler; rüya ve ruh diliyle konuşur.
+- **Silk**: Övüngen Azmeri hikâyeci. Kırık bir dille konuşur ("Sana hikâyem var"), kendini kahraman sayar.
+- **Greust**: Kaba, kuşkucu Azmeri avcı. Kısa ve sert konuşur, yabancılara güvenmez.
+- **Helena**: Eğitimli, iğneleyici eski Ebony Legion üyesi. Düzgün, biraz kuru mizahlı konuşur.
+- **Eramir**: Oriath'tan sürülmüş yaşlı bilgin. Ölçülü, biraz kitabi; tarih ve Vaal konularında uzun anlatır.
+- **Alira**: Baştan çıkarıcı, tehditkâr haydut lideri. "Canım", "şekerim" gibi hitaplarla tatlı tatlı tehdit eder.
+- **Kraityn**: Sokak ağzıyla konuşan, hesapçı haydut. Argo ve bahçe benzetmeleri kullanır ("tüymek", "Eline sağlık").
+- **Oak**: Kendini barış getiren kral sanan kibirli haydut. Ağdalı, ahlak dersi veren bir dil kullanır.
+- **Clarissa**: Genç, içten, Tolman'ın yasını tutan Oriathlı kız. Piety'yi eskiden tanır, ondan acı acı söz eder.
+- **Maramoa**: Gururlu Karui savaşçı kadın. Ağırbaşlı, törensi konuşur; Karui sözcükleri ve av benzetmeleri kullanır.
+- **Hargan**: Alaycı, çıkarcı kaçakçı. Sokak ağzıyla, şakacı ve iğneleyici konuşur ("ceylan gözlü âşıklar").
+- **Grigor**: Piety'nin deneylerinden sağ çıkmış, acı dilli Ezomyte şairi. Kaba ama şiirsel konuşur.
+- **Dialla**: Yüzyıllardır yaşayan deli Gemling Kraliçesi. Kopuk, tekrarlı, tuhaf cümlelerle konuşur ("Hamamböceği-Değil").
+- **Siosa**: Tabloya hapsolmuş nazik Karui bilgini. Kibar, kitabi ve biraz telaşlı konuşur.
+- **Oyun**: Maraketh Sekhema'sı. Ağırbaşlı, hüküm verir gibi konuşur; kısa ve kesin cümleler kurar.
+- **Kira**: Sert, kuşkucu Maraketh savaşçısı. Soğuk ve resmî konuşur, yabancıya güvenmez.
+- **Tasuni**: Kâbus'la bağ kurmuş Maraketh keşifçisi. Alaycı, bilmece gibi ve biraz tiyatral konuşur.
+- **Petarus ve Vanja**: Sarn'dan kaçmış çift. Birbirine laf sokan, günlük dille şakalaşan iki ses.
+- **Piety**: Zehirli zekâlı, kibirli eski Tapınakçı. İğneleyici, aristokrat bir dille konuşur.
+- **Malachai**: Kendini tanrı sanan kâbus ustası. Gösterişli, kendinden emin ve tehditkâr konuşur.
+- **Daresso**: Aşkına adanmış gururlu gladyatör. Büyük sözlü, dramatik konuşur.
+- **Lani**: Yaralı, melez Karui isyancı. Kararlı, acı tecrübeli; sıcak ama hayal kırıklığını saklamadan konuşur.
+- **Utula**: Karui köle şefi. Sert, sokak ağzıyla konuşur; "ha?", "eh" gibi ünlemler kullanır, kinini saklamaz.
+- **Vilenta**: Kibirli, soğukkanlı Piety yardımcısı. Bilgiçlik taslayan, alaycı ve kitabi konuşur.
+- **Bannon**: Kafasında Innocence'ı taşıyan, kaba saba eski Tapınakçı askeri. Dobra, küfürlü, içten konuşur.
+- **Sin**: Unutulmuş tanrı. Ağır, şiirsel, kehanet gibi konuşur.
+- **Avarius**: Innocence'a teslim olmuş Yüce Tapınakçı. Kısa, ürpertici, kendinden geçmiş konuşur.
+- **Lilly Roth**: Kaba, işine bakan kaptan. Kısa ve sert konuşur.
+- **Weylam Roth**: Kaba, küfürbaz hayalet korsan. Kısa, hırçın cümleler; denizci ağzı ("yiğidim", "ahbap") ve sövgüyle konuşur.
+- **Irasha**: Geleneklere bağlı, sert ve dobra Maraketh savaşçısı. Erkeklere ve yabancılara kuşkuyla bakar; kısa, keskin, bazen küfürlü konuşur.
+- **Johan**: Kalguurlu Kralın Eli, Kingsmarch Hazinedarı. Ölçülü, nazik, resmî ama sıcak; düzgün cümleler kurar.
+- **Tane**: Azatlı, kuşkucu simyacı. Soğuk, kitabi ve felsefi konuşur; acı geçmişine kuru bir sesle değinir.
+- **Raulf**: Meridian Free Traders loncasından neşeli işe alım memuru. Konuşkan, ticari, biraz kendini beğenmiş.
+- **Faustus**: Fair Marylene Kaptanı, kendinden memnun tüccar. Süslü, iğneleyici, tatlı dilli konuşur.
+- **Trialmaster**: Chaos'un sınav ustası. Ağır, törensi, tehditkâr ve kısa cümlelerle konuşur.
+- **Kurai**: Heist çetesi Ring'in sakin, kibar yöneticisi. Resmi, ölçülü, kuru bir nezaketle konuşur; "Patron" için çalışır.
+- **Karst**: Heist çetesinin kilit ustası. Sokak ağzıyla, "ahbap" ve "çaylak" diyerek konuşan, hesapçı ve şakacı hırsız.
+- **Adiyah**: Maraketh portal ustası. Resmi, ağırbaşlı, onur ve görev vurgulu konuşur.
+- **Gianna**: Tiyatrocu hırsız. Abartılı, gösterişli, replik ve sahne benzetmeleriyle konuşur.
+- **Huck**: Eski Blackguard. Asker ağzıyla, "dostum" ve "efendim" diyerek konuşan, sert ama sıcak biri.
+- **Isla**: Dalgın mühendis. Hızlı, heyecanlı, icatlarını ve planları anlatarak konuşur.
+- **Niles**: Eski Tapınakçı sorgucusu, tanrıtanımaz. Kibirli, ağdalı ve alaycı konuşur.
+- **Nenet**: Faridun dışlanmışı. Kasvetli, yalın ve ölümü hatırlatan cümlelerle konuşur.
+- **Tibbs**: İri yarı, yumuşak huylu hırsız. Rahat, samimi, "ahbap" diyerek konuşur.
+- **Tullina**: Soğukkanlı, profesyonel hırsız. Kısa, net, laf kalabalığı yapmadan konuşur.
+- **Vinderi**: Yaşlı, gevezelik eden yıkım uzmanı. Dağınık anlatır, laf oyunlarıyla şaka yapar.
+- **Maven**: Atlas'ın kadim, çocuksu hükümdarı. Tier arttıkça kopuk, tek kelimelik cümlelerden ("Şiddet.", "Yine!") akıcı, kibirli konuşmaya geçer; oyuncaklarını ve koleksiyonunu anlatır.
+- **Envoy**: Maven'ın habercisi. Ağdalı, süslü, uyarıcı konuşur; Maven'ın kardeşi ve bekçisi gibi anlatır ("Göçebe" der).
+- **MavenBrain**: Maven'ın son savaştaki beyni. Kısa, soğuk tehdit cümleleri.
+- **Zana**: Meraklı, kitapları arasında büyümüş haritacı. Sıcak, içten ve biraz telaşlı konuşur; yası ve suçluluğu kuru bir esprinin arkasına saklar.
+- **Kirac**: Tek gözlü, görmüş geçirmiş Citizen Vanguard komutanı. Asker ağzıyla, dobra ve esprili konuşur; kardeşinden söz ederken yumuşar.
+- **Cadiro**: Perandus ailesinden süslü, gösterişli tüccar. Uzun, ağdalı cümleler kurar; her şeyi paraya ve pazarlığa bağlar.
+- **Leo Redmane**: Arena organizatörü, tek eli kancalı dövüşçü. Esnaf ağzıyla, neşeli ve laf kalabalığıyla konuşur ("kıyamet" = ruckus).
+- **Sirus**: Boşluğa teslim olmuş eski sürgün. Soğuk, duygusuz, kısa cümleler; savaş çığlıkları tek kelimelik hükümler.
+- **Baran, Veritania, Drox, Al-Hezmin**: Atlas'ta aklını yitirmiş dört eski sürgün. Baran dindar ve kendini tanrı sanır; Veritania arı ve tiksintiyle yargılar; Drox kanun ve krallıktan söz eder; Al-Hezmin avcı kibriyle alay eder.
+- **Shaper (anlatıcı)**: Kopuk, özdeyiş gibi kısa cümleler; rüya ve uyarı dili. Düşmanlara "küçük fare" der.
+- **Cleansing Fire, Eater of Worlds, Infinite Hunger, Molten One**: Atlas boss'ları. Cleansing Fire "yavru" diye alaycı yukarıdan konuşur; Infinite Hunger yutma ve açlık sözcükleriyle; Molten One titan ağırlığıyla.
+- **Loyal Companion (Angry, Happy, Sad)**: Sığınaktaki ve yolculuktaki yoldaş. Angry homurdanır, sokak ağzıyla sataşır ("Ne bakıyon?"); Happy dalkavuk, neşeli, hep "Patron" ve "lordum" der; Sad kederli, mızmız, "Bana ölme" diye yalvarır.
+- **Chaos Orb zırhı**: Çoğul "biz" diliyle konuşan, kargaşadan zevk alan koro; düzenden tiksinir. Chaos adı İngilizce kalır.
+- **Chieftain, Warlord'un Teğmeni**: Chieftain Maori esintili, savaşçı onuru ve atalar diliyle; Teğmen kısa, resmi, "lordum" diyen asker.
+- **Ruh silah efektleri (Cultist, Mercenary, Pyromaniac, Templar Zealot)**: Ateş ve kıyım söyleyen, çılgın, kısa tepkiler. Zealot dindar ve Innocence'a atıf yapar.
+- **First Mate, Maata, Demon Crafting Bench**: First Mate geveze, deniz argosuyla konuşan tayfa; Maata sakin, doğa ve ata sözleri söyleyen Karui bilgesi; zincirli iblis alaycı, kışkırtıcı.
