@@ -1,0 +1,420 @@
+{
+  "npc": "Envoy",
+  "league": "maven",
+  "dialogues": [
+    {
+      "id": "EnvoyMavenQuest1",
+      "topic": "Envoy Maven Quest 1",
+      "en": "Halt, and heed this warning. The Maven has come, Nomad. She has come to witness you struggle. She has come to witness you conquer. She has come to ensure you are adequately challenged, and that, should you falter, your death does not go unsavoured.\r\n\r\nShe is waiting for you, Nomad, and she is not known to be patient.",
+      "tr": "Dur ve bu uyarıyı dinle. Maven geldi, Göçebe. Mücadeleni görmeye geldi. Galibiyetini görmeye geldi. Yeterince zorlanmanı sağlamaya geldi, ve sendeleyecek olursan ölümünün tatsız geçmemesini de.\r\n\r\nSeni bekliyor Göçebe, sabırlı biri olarak da bilinmez."
+    },
+    {
+      "id": "EnvoyMavenQuest2",
+      "topic": "Envoy Maven Quest 2",
+      "en": "You have called The Maven to this place, for I too heard it. She is near, and eager to witness your struggle.",
+      "tr": "Maven'ı bu yere sen çağırdın, ben de duydum çünkü. Yakınlarda, mücadeleni görmeye can atıyor."
+    },
+    {
+      "id": "EnvoyMavenQuest3",
+      "topic": "Envoy Maven Quest 3",
+      "en": "The Maven has come once more, drawn by your beacon. Perform adequately for her, and you will be granted an invitation to a true test of your mettle.\r\n\r\nYou should not refuse it.",
+      "tr": "Maven bir kez daha geldi, ışığın onu çekti. Onun karşısında yeterince iyi bir iş çıkarırsan gerçek bir sınava davet edileceksin.\r\n\r\nReddetmemelisin."
+    },
+    {
+      "id": "EnvoyIntroduction",
+      "topic": "Envoy Introduction",
+      "en": "Good tidings, Nomad. I am a simple messenger from a place of great darkness and great distance, in a form most pleasing for those who must listen. \r\n\r\nThose great and unreachable have heard the Silence echoing from that which once hunted here, and they have turned their gaze to this place. Rejoice, Nomad, for she approaches, and she seeks to witness your struggle.",
+      "tr": "Hayırlı olsun Göçebe. Ben, büyük bir karanlıktan ve büyük bir uzaklıktan gelen basit bir habercim; dinlemek zorunda olanlara en hoş gelecek bir kılıkta.\r\n\r\nBüyük ve erişilmez olanlar, bir zamanlar burada avlanan şeyden yankılanan Sessizliği duydu ve bakışlarını bu yere çevirdi. Sevin Göçebe, çünkü o yaklaşıyor ve mücadeleni görmek istiyor."
+    },
+    {
+      "id": "EnvoyThoseItServes",
+      "topic": "Envoy Those It Serves",
+      "en": "Beware what you ask, Nomad. Curiosity is a charming trait until it is not. Information will be volunteered, not coerced. It will create more questions than it answers. When at last their shadow is cast upon the firmament, it will take more than you can possess to bind and silence the screams within your mind.",
+      "tr": "Ne sorduğuna dikkat et Göçebe. Merak hoş bir huydur, tâ ki öyle olmaktan çıkana kadar. Bilgi kendiliğinden sunulur, zorla koparılmaz. Cevaplardan çok soru doğurur. Sonunda onların gölgesi gök kubbeye düştüğünde, zihnindeki çığlıkları bağlayıp susturmak sahip olabileceğinden fazlasını ister."
+    },
+    {
+      "id": "EnvoyTheElder",
+      "topic": "Envoy The Elder",
+      "en": "It lurched across these places with a hunger insatiable. It craved events past and prevented events passing. A mind like yours, so full of ideas and memories that flutter and swirl around you like smoke, would have been an irresistible temptation. \r\n\r\nIt went by a great many names. The Unraveller. The Child of Decay. The echoing whispers of history here give a different name. The Elder.\r\n\r\nIt served greater forces, as I do. Those forces are still at work, but the servant is gone, the home left vacant. For now.",
+      "tr": "Doymak bilmeyen bir açlıkla bu yerlerde sendeleyerek dolaştı. Geçmiş olaylara iştahlıydı, akıp giden olayların önüne de geçti. Seninki gibi, dumanlar gibi etrafında uçuşup dönen fikir ve anılarla dolu bir zihin, karşı konulmaz bir cazibe olurdu.\r\n\r\nPek çok adla anılırdı. Çözücü. Çürümenin Çocuğu. Buradaki tarihin yankılanan fısıltıları ona başka bir ad veriyor. Elder.\r\n\r\nBenim gibi o da daha büyük güçlere hizmet ediyordu. O güçler hâlâ iş başında, ama uşak gitti, yurt boş kaldı. Şimdilik."
+    },
+    {
+      "id": "EnvoyTheMaven1",
+      "topic": "Envoy The Maven 1",
+      "en": "For an eternity, the darkness swelled within a ceaseless churn of its feeding, and then... silence. Such silence is deafening to those who listen for it. The abyss cast its gaze upon its source. The first lurching movement of boundaries drawn long before the dawn. A claimant has arrived. You may know who. You wish to know why.\r\n\r\nThe Maven seeks new conflict. Bored, she is, with the realm she has given. She is not the only one. The silence is deafening to all.\r\n\r\nYou fear The Maven. You fear she is The Elder, returned and emboldened. She is, and she is not. \r\n\r\nThe Maven serves not The Decay. She serves only her own amusement, passing eternity with an endless string of meaningless struggles. \r\n\r\nShe is not The Elder, but you are right to fear her.",
+      "tr": "Bir ebediyet boyunca karanlık, beslenmesinin dinmeyen çalkantısı içinde kabardı, sonra da... sessizlik. Böyle bir sessizlik, onu dinleyenler için sağır edicidir. Uçurum bakışlarını kaynağına çevirdi. Şafaktan çok önce çizilmiş sınırların ilk sarsıntılı hareketi. Bir hak sahibi geldi. Kim olduğunu bilebilirsin. Asıl merak ettiğin nedeni.\r\n\r\nMaven yeni bir çatışma arıyor. Armağan ettiği diyardan sıkılmış. Tek de o değil. Sessizlik herkesi sağır ediyor.\r\n\r\nMaven'dan korkuyorsun. Elder'ın geri döndüğünden, cesaretlenmiş olduğundan korkuyorsun. Öyle, ama değil de.\r\n\r\nMaven, Çürüme'ye hizmet etmiyor. Yalnızca kendi eğlencesine hizmet ediyor; ebediyeti anlamsız mücadelelerden oluşan sonsuz bir diziyle geçiriyor.\r\n\r\nElder değil, ama ondan korkmakta haklısın."
+    },
+    {
+      "id": "EnvoyTheMaven2",
+      "topic": "Envoy The Maven 2",
+      "en": "We are of one flesh, but two minds, two bodies. We are kin, both born of the tangled anarchy of the void, but we share not the same creator. She is my ward, and she is my prison. I am her protector, and I am her servant.",
+      "tr": "Tek bir ten, ama iki zihin, iki beden. Akrabayız, ikimiz de boşluğun karmaşık anarşisinden doğduk ama yaratıcımız aynı değil. O benim emanetim, aynı zamanda hapishanem. Ben onun koruyucusuyum, aynı zamanda hizmetkârı."
+    },
+    {
+      "id": "EnvoyGreetingT1MavenOne",
+      "topic": "Envoy Greeting T1Maven One",
+      "en": "They fought with such ferocity to protect the tree which held their nest. Now the woods burn, and smoke billows through the air, and their flapping wings only draw the flames closer. The fire is coming, Nomad, and it will consume us all.",
+      "tr": "Yuvalarını taşıyan ağacı korumak için büyük bir hırsla savaştılar. Şimdi orman yanıyor, dumanlar havaya yükseliyor, çırpınan kanatları alevleri ancak daha da yakına çekiyor. Ateş geliyor Göçebe, hepimizi yutacak."
+    },
+    {
+      "id": "EnvoyGreetingT1Maven2",
+      "topic": "Envoy Greeting T1Maven 2",
+      "en": "You think you are exploring the boundaries of existence. You are an insect charting cracks of the ancient stone on which you stand, blind to the dead stone forest that encircles.\r\n\r\nIt howls, Nomad. It weeps and howls and cries to be witnessed.",
+      "tr": "Varoluşun sınırlarını keşfettiğini sanıyorsun. Oysa üzerinde durduğun kadim taşın çatlaklarını haritalayan bir böceksin; seni çepeçevre saran ölü taş ormanına kör.\r\n\r\nO uluyor Göçebe. Ağlıyor, uluyor, görülmek için yakarıyor."
+    },
+    {
+      "id": "EnvoyGreetingT1Maven3",
+      "topic": "Envoy Greeting T1Maven 3",
+      "en": "Those I serve cast their eyes upon an endless, unchanging horizon, and have never had cause to look away. Without change, time passes like a tear in a stream. It is invisible, meaningless and insignificant to one with no beginning and no end. \r\n\r\nBut then came the Silence, and it deafened them, and dammed the stream, and now they can see nothing else, and can hear nothing else.",
+      "tr": "Hizmet ettiklerim bakışlarını sonsuz, değişmez bir ufka dikti ve hiç başka yere bakmaları gerekmedi. Değişim olmayınca zaman, derede akan bir gözyaşı gibi geçer. Başı da sonu da olmayan biri için görünmez, anlamsız ve önemsizdir.\r\n\r\nSonra Sessizlik geldi, onları sağır etti, dereyi bendledi. Şimdi başka hiçbir şey göremiyor, başka hiçbir şey duyamıyorlar."
+    },
+    {
+      "id": "EnvoyGreetingT1Maven4",
+      "topic": "Envoy Greeting T1Maven 4",
+      "en": "Creation begets creation begets creation. Order and ambition urge progress, and time and entropy stay progress' hand. Her progenitor sought to test the limits of limitless power, to bear the burden of the creator and wade through time's mire. A meaningless obstacle in the face of eternity. But the Silence deafened all.",
+      "tr": "Yaratım yaratımı doğurur, o da yaratımı doğurur. Düzen ve hırs ilerlemeyi dürter; zaman ve entropi ilerlemenin elini tutar. Onun ilk atası sınırsız gücün sınırlarını sınamak istedi, yaratıcının yükünü taşıyıp zamanın bataklığında yürümeyi. Ebediyetin karşısında anlamsız bir engeldi bu. Ama Sessizlik herkesi sağır etti."
+    },
+    {
+      "id": "EnvoyGreetingT1Maven5",
+      "topic": "Envoy Greeting T1Maven 5",
+      "en": "Woven, were we, from thread spun in long-dead stars, in its image, to take on the image of those who needed to hear its message. I try to remember its shape and cannot. Try to fall into my past and cannot. I am anchored by you, Nomad. Buried and drowned by your presence, by my duty, as, far above, the thread weaves on, a serpent swimming across the ocean surface.",
+      "tr": "Uzun zaman önce ölmüş yıldızlardan eğrilmiş ipliklerle dokunmuştuk, mesajını duymak isteyenlerin suretine bürünmek için onun suretinde. Şeklini hatırlamaya çalışıyorum, olmuyor. Geçmişime düşmeye çalışıyorum, olmuyor. Seninle çıpalanmışım Göçebe. Varlığınla, görevimle gömülmüş, boğulmuşum; çok yukarıda ise iplik dokunmaya devam ediyor, okyanus yüzeyinde yüzen bir yılan gibi."
+    },
+    {
+      "id": "EnvoyGreetingT1Maven6",
+      "topic": "Envoy Greeting T1Maven 6",
+      "en": "She grappled with her being from the beginning. A lesson hid in everything that moved and everything that did not. What separated the two? Why did it move, why did it not? A life, she determined, was the difference. But she moved, and would never not, for that was my duty. Was she alive? She did not know, and I could not answer her.",
+      "tr": "Başından beri varlığıyla boğuştu. Hareket eden her şeyde, etmeyen her şeyde bir ders gizliydi. İkisini ayıran neydi? Biri neden hareket ediyor, öteki neden etmiyordu? Hayatın o fark olduğuna karar verdi. Ama o hareket ediyordu, hiç de durmayacaktı, çünkü görevim buydu. Yaşıyor muydu? Bilmiyordu, ben de ona cevap veremedim."
+    },
+    {
+      "id": "EnvoyGreetingT1Maven7",
+      "topic": "Envoy Greeting T1Maven 7",
+      "en": "Full of youth and vibrancy was she, that all was new to her. Imbued with a childlike wonder at once enlivening and exhausting. They sought novelties from far and wide at her insistence, never satisfying her curiosity, her lust for conflict and contest.",
+      "tr": "Gençlik ve canlılıkla doluydu; her şey ona yeniydi. Hem canlandıran hem yoran çocuksu bir hayranlığa bürünmüştü. Onun ısrarıyla uzaktan yakından yenilikler aradılar, ama merakını, çatışma ve yarışma açlığını bir türlü doyuramadılar."
+    },
+    {
+      "id": "EnvoyGreetingT1Maven8",
+      "topic": "Envoy Greeting T1Maven 8",
+      "en": "They cried out for the milk of the mother and it was given. They danced rapturously beneath the nourishing rain, suffocating in the tangled amnion, falling one by one to the selfish scramble for survival.",
+      "tr": "Ana sütü için feryat ettiler ve verildi. Besleyen yağmurun altında coşkuyla dans ettiler, dolaşık amniyonda boğulurlarken, bencilce bir hayatta kalma telaşına birer birer yenik düştüler."
+    },
+    {
+      "id": "EnvoyGreetingT2MavenOne",
+      "topic": "Envoy Greeting T2Maven One",
+      "en": "I envy you at times, Nomad. You act in service of survival. You move with purpose, to protect a fragile existence. Your mind is assaulted by reality, that you are a mote of dust adrift a desert without end. Yet it shields itself with hope. A flimsy falsehood that halts the crashing truth of hopelessness all the same.",
+      "tr": "Zaman zaman seni kıskanıyorum Göçebe. Hayatta kalmaya hizmet edersin. Kırılgan bir varoluşu korumak için amaçla hareket edersin. Zihnin gerçeklik tarafından saldırıya uğrar; sonu olmayan bir çölde sürüklenen bir toz zerresi olduğun gerçeği. Yine de umutla kendini korur. Çarpan umutsuzluk gerçeğini yine de durduran, ince, kırılgan bir yalan."
+    },
+    {
+      "id": "EnvoyGreetingT2Maven2",
+      "topic": "Envoy Greeting T2Maven 2",
+      "en": "The Maven fixates on struggle and suffering. Such was the agony it created that it seeped deep into the fabric of the void. Its influence unseen but pervasive, filling every empty space with the recurring torment The Maven wrought. You feel it. You are filled with it. You are perpetuating it.",
+      "tr": "Maven mücadeleye ve acıya takılıp kalır. Yarattığı ıstırap boşluğun dokusuna öyle derin sızdı ki. Etkisi görünmez ama her yeri kaplıyor; Maven'ın doğurduğu o tekrarlayan işkenceyle her boş köşeyi dolduruyor. Hissediyorsun. İçin onunla dolu. Onu sürdüren de sensin."
+    },
+    {
+      "id": "EnvoyGreetingT2Maven3",
+      "topic": "Envoy Greeting T2Maven 3",
+      "en": "I saw in the Nomad the same lethal desperation for survival that I saw in the churning black masses. Its instincts took it this far, and it was right to trust them, but now it strayed to a place where nothing learned could be relied upon, where truth and lie could inhabit the same space, the same word, the same thought; the observer and the observed made one and the same.",
+      "tr": "Göçebe'de, çalkalanan kara kütlelerde gördüğüm hayatta kalma yolundaki ölümcül çaresizliğin aynısını gördüm. İçgüdüleri onu buraya kadar getirdi, onlara güvenmekte haklıydı, ama şimdi öğrenilen hiçbir şeye güvenilemeyecek bir yere sapmıştı; doğru ile yalanın aynı yerde, aynı sözde, aynı düşüncede barınabildiği bir yere, gözlemleyenle gözlemlenenin tek ve aynı olduğu bir yere."
+    },
+    {
+      "id": "EnvoyGreetingT2Maven4",
+      "topic": "Envoy Greeting T2Maven 4",
+      "en": "I thought myself different from the countless reflections I saw etched in the darkness. I am free, I thought. They are not. And each had the same thought, and each took the same path, and each befell the same fate. But I am different, I repeated, and heard its echoes forever.",
+      "tr": "Kendimi karanlığa kazınmış sayısız yansımadan farklı sandım. Ben özgürüm, dedim. Onlar değil. Hepsi de aynı şeyi düşündü, hepsi aynı yolu tuttu, hepsinin başına aynı şey geldi. Ama ben farklıyım, diye yineledim ve yankılarını sonsuza dek duydum."
+    },
+    {
+      "id": "EnvoyGreetingT2Maven5",
+      "topic": "Envoy Greeting T2Maven 5",
+      "en": "There was a time before time, and perhaps a time before that, it told us. A time of vast possibilities hemmed by petty squabbles. Constancy swept across like a veil, and all beneath its shadow was cooled and comforted and drawn into a steady sleep.",
+      "tr": "Zamandan önce bir zaman vardı, belki ondan da önce bir zaman, dedi bize. Küçük çekişmelerle sınırlanmış engin olasılıklar zamanı. Sebat bir perde gibi yayıldı ve gölgesinin altındaki her şey serinledi, rahatladı, durgun bir uykuya çekildi."
+    },
+    {
+      "id": "EnvoyGreetingT2Maven6",
+      "topic": "Envoy Greeting T2Maven 6",
+      "en": "There came a time when time seemed to leave us, and nothing came to pass, for passage and time must dance together. The ants in their nests swarmed and swelled and died and were reborn, but in truth, nothing changed, and we looked upon the ants with envy. A waking, hypnotic slumber.",
+      "tr": "Zamanın bizi terk ettiği sanılan bir zaman geldi ve hiçbir şey olup bitmedi, çünkü geçiş ile zaman birlikte dans etmeli. Yuvalarındaki karıncalar sürü halinde kabardı, çoğaldı, öldü, yeniden doğdu; ama aslında hiçbir şey değişmedi ve biz karıncalara imrenerek baktık. Uyanık, büyülü bir uyku."
+    },
+    {
+      "id": "EnvoyGreetingT2Maven7",
+      "topic": "Envoy Greeting T2Maven 7",
+      "en": "The stars watch in envy as life invades and envelops every open space, a cycle of birth and death that is as dynamic as it is rhythmic, while the stars themselves burn unceasingly and unchanging for countless lifetimes. Eternity is stagnation, and stagnation is torment.",
+      "tr": "Yaşam her açık alanı istila edip sararken yıldızlar kıskançlıkla izler; doğum ve ölümün, hem dinamik hem ritmik bu döngüsünü. Yıldızların kendisi ise sayısız ömür boyunca durmaksızın, değişmeden yanar. Ebediyet durgunluktur, durgunluk da azap."
+    },
+    {
+      "id": "EnvoyGreetingT3MavenOne",
+      "topic": "Envoy Greeting T3Maven One",
+      "en": "Time's tether tugs all life, like hounds on leashes, to the same terminus. Yet gleefully they canter along, always believing their master has their best interests at heart.",
+      "tr": "Zamanın bağı bütün canlıları, tasmalı tazılar gibi, aynı sona çeker. Yine de neşeyle tırıs gidiyorlar, efendilerinin onların iyiliğini düşündüğüne hep inanarak."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven2",
+      "topic": "Envoy Greeting T3Maven 2",
+      "en": "I followed her though I did not want to. I saw a moment, brief as a life, when I could stray and never return, and I did not take it. My thoughts were free and wandered and danced with abandon, but my form was ensnared and tethered.",
+      "tr": "İstemesem de onu izledim. Bir ömür kadar kısa bir an gördüm; sapıp bir daha dönmeyebilirdim, ama almadım. Düşüncelerim özgürdü, başıboş dolaştı, kendinden geçerek dans etti; ama bedenim tuzağa düşmüş, bağlanmıştı."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven3",
+      "topic": "Envoy Greeting T3Maven 3",
+      "en": "The vanquished lay waiting for the time of victory to sink beneath the noise of memory. Castles of bone and clay hold their beating hearts in sacred secrecy for the era of loss and rebirth to come.",
+      "tr": "Yenilenler, zaferin zamanının anıların gürültüsü altında batmasını bekleyerek yattı. Kemikten ve kilden kaleler, kayıp ve yeniden doğuş çağı gelene kadar atan yüreklerini kutsal bir gizlilik içinde saklıyor."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven4",
+      "topic": "Envoy Greeting T3Maven 4",
+      "en": "I set my eyes upon the great peaks of fire and light and watched them unravelled and devoured by the black sky above. I heard the choir of darkness sing as they drank their fill, and left the world below a frozen, lifeless shell. This was their gift to me, their eternal servant: to walk among the countless silent screaming dead and witness.",
+      "tr": "Gözlerimi ateşin ve ışığın büyük zirvelerine diktim; yukarıdaki kara gökyüzünün onları çözüp yuttuğunu izledim. Karanlığın korosunun doyasıya içerken söylediği şarkıyı işittim; aşağıdaki dünya donmuş, cansız bir kabuk olarak kaldı. Bu, ebedi hizmetkârları olan bana armağanlarıydı: sessizce çığlık atan sayısız ölünün arasında yürümek ve tanıklık etmek."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven5",
+      "topic": "Envoy Greeting T3Maven 5",
+      "en": "I wandered the valley of husks, treading on my own ancient bones, retracing my own footfalls, hearing my own voice echo across the monolithic walls. I knew the words yet not the meaning, knew the path yet not where it led, knew that I walked atop events that had not yet run their course.",
+      "tr": "Kabuklar vadisinde dolaştım; kendi kadim kemiklerime bastım, kendi ayak izlerimi yeniden izledim, kendi sesimin dev duvarlarda yankılandığını duydum. Sözleri biliyordum ama anlamını değil, yolu biliyordum ama nereye vardığını değil; henüz akışını tamamlamamış olayların üzerinde yürüdüğümü biliyordum."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven6",
+      "topic": "Envoy Greeting T3Maven 6",
+      "en": "I felt the leash cinch tight and sure, felt its pull towards the inky terminus. I grasped at the roots for anything that would hold against the gentle tug, but all I held tore free. I alone was to be drawn below, and I was, only to be thrust back into the searing illumination. Those I serve would not allow me more than a moment's respite.",
+      "tr": "Tasmanın sıkı ve kararlı bir şekilde gerildiğini, mürekkep karası sona doğru çektiğini hissettim. Hafif çekişe karşı dayanacak her şeye, köklere asıldım; ama tuttuğum her şey koptu. Yalnızca ben aşağı çekilecektim ve çekildim, sonra yalnızca kavurucu aydınlığa geri fırlatıldım. Hizmet ettiklerim bana bir anlık molaya bile izin vermezdi."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven7",
+      "topic": "Envoy Greeting T3Maven 7",
+      "en": "I watch the Nomad's passing with great admiration. Its life was brief and without consequence, and its struggle fuelled the growth and maturation of the wisened and eternal. For a flash, I felt the sadness I sought in my own youth, and the relief that I sought it no longer.",
+      "tr": "Göçebe'nin geçişini büyük bir hayranlıkla izliyorum. Ömrü kısaydı ve sonuçsuzdu, ama mücadelesi bilgelerin ve ebedilerin büyümesini, olgunlaşmasını besledi. Bir an için, kendi gençliğimde aradığım hüznü hissettim, ve artık aramadığım için duyduğum rahatlamayı."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven8",
+      "topic": "Envoy Greeting T3Maven 8",
+      "en": "Its body contorts weightlessly in the vast emptiness, twisting and dividing, etching scars in the darkness. Light spills through the rift, and a vast army follows, clamouring to be seen and sanctified by the living abyss.",
+      "tr": "Bedeni uçsuz bucaksız boşlukta ağırlıksızca kıvrılıyor, dönüyor, bölünüyor, karanlığa yaralar kazıyor. Işık yarıktan dökülüyor, arkasından devasa bir ordu geliyor; yaşayan uçurum tarafından görülmek ve kutsanmak için gürültü koparıyor."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven9",
+      "topic": "Envoy Greeting T3Maven 9",
+      "en": "I came across a bastion of flesh that towered above, smothering the stars. Those who followed in my footsteps did not halt, pushing me against the warm walls. I was crushed and swallowed whole, urged unerringly by those I led. I was welcomed into his embrace.",
+      "tr": "Yıldızları boğan, yukarıda yükselen etten bir kaleye rastladım. İzimden gelenler durmadı, beni sıcak duvarlara doğru ittiler. Ezildim ve bütün olarak yutuldum; önderlik ettiklerimin yanılmaz dürtüsüyle. Onun kucağına kabul edildim."
+    },
+    {
+      "id": "EnvoyGreetingT3Maven10",
+      "topic": "Envoy Greeting T3Maven 10",
+      "en": "I was led into the darkness and given a torch burning with fury to guide my path to her. I felt her pull, felt the fires grow and lick and lash at my face. I was consumed by the journey and thrust into her care as a hollow shell, to protect and limit and never leave her. This would be my punishment beyond measure.",
+      "tr": "Karanlığa götürüldüm ve ona giden yolumu aydınlatsın diye bana öfkeyle yanan bir meşale verildi. Onun çekimini hissettim, ateşlerin büyüyüp yüzümü yalayıp kamçıladığını hissettim. Yolculuk beni tükettirdi ve onun bakımına boş bir kabuk olarak bırakıldım; onu korumak, sınırlamak, asla terk etmemek için. Bu, ölçüyü aşan cezam olacaktı."
+    },
+    {
+      "id": "EnvoyGreetingT4MavenOne",
+      "topic": "Envoy Greeting T4Maven One",
+      "en": "Each night the silence came and drove all thoughts of leaving into the inky black sea. I watched my hopes drown, watched them wash ashore lifeless and limp, adorning the sharp sands like clothes cast off with reckless abandon.",
+      "tr": "Her gece sessizlik geldi ve gitme düşüncelerinin hepsini mürekkep karası denize sürdü. Umutlarımın boğulduğunu izledim; cansız ve bitkin kıyıya vuruşlarını, keskin kumları, pervasızca fırlatılmış giysiler gibi süslemelerini."
+    },
+    {
+      "id": "EnvoyGreetingT4Maven2",
+      "topic": "Envoy Greeting T4Maven 2",
+      "en": "She tried to flee, to leave the island prison of her making. Teeth gnashing, claws whirling like dancers to music I could not hear. But the prison walls towered so far above, lined with silent sentries armed with sharp spears that could pierce her shadow.",
+      "tr": "Kaçmaya, kendi yaptığı ada hapishanesinden çıkmaya çalıştı. Dişleri gıcırdadı, pençeleri duyamadığım bir müziğe dans edenler gibi döndü. Ama hapishane duvarları çok yukarılara yükseliyordu; gölgesini bile delebilecek keskin mızraklarla donanmış sessiz nöbetçilerle çevriliydi."
+    },
+    {
+      "id": "EnvoyGreetingT4Maven3",
+      "topic": "Envoy Greeting T4Maven 3",
+      "en": "The great Silence came suddenly and without warning and was deafening to all. The walls still towered but now folded and frayed to her touch. She fled and in doing so dragged countless in her wake. The invitation was clear and could not be refused. It was deafening to all, and we could not look away.",
+      "tr": "Büyük Sessizlik aniden ve uyarısız geldi, herkesi sağır etti. Duvarlar hâlâ yükseliyordu ama şimdi onun dokunuşuyla katlanıp yıprandı. Kaçtı ve bunu yaparken arkasında sayısız kişiyi sürükledi. Davet açıktı ve reddedilemezdi. Herkesi sağır etti, bakışlarımızı çeviremedik."
+    },
+    {
+      "id": "EnvoyGreetingT4Maven4",
+      "topic": "Envoy Greeting T4Maven 4",
+      "en": "Duty is a blessing afforded to the fortunate, to the ones whose fates are given over to the weavers of destiny. We act without hesitation or thought to the murmurs of the lightkeeper. Though the path is illuminated by him, we do not see it, and do not need to see it. To look ahead is to fall to dust in the light.",
+      "tr": "Görev, talihlilere bahşedilmiş bir nimettir; kaderlerini yazgı dokuyucularına bırakmış olanlara. Fener bekçisinin mırıltılarına tereddütsüz, düşünmeden uyarız. Yolu o aydınlatsa da biz onu görmeyiz, görmemize de gerek yoktur. İleri bakmak, ışıkta toza dönmektir."
+    },
+    {
+      "id": "EnvoyGreetingT4Maven5",
+      "topic": "Envoy Greeting T4Maven 5",
+      "en": "I tried to count the ones who followed her past the barrier but none did, or all who did fell to dust in the light. This was the duty of one alone, to hold vigil as nascence ripened and the raw and unshaped was forged in the heat of time's passage. My punishment would not be so easy to escape.",
+      "tr": "Onun peşinden bariyeri geçenleri saymaya çalıştım, ama hiçbiri geçmedi; ya da geçenlerin hepsi ışıkta toza dönüştü. Bu, tek başına bir kişinin görevi idi: doğuş olgunlaşırken ve ham, şekilsiz olan zamanın geçişinin sıcağında dövülürken nöbet tutmak. Cezamdan kaçmak o kadar kolay olmayacaktı."
+    },
+    {
+      "id": "EnvoyGreetingT5MavenOne",
+      "topic": "Envoy Greeting T5Maven One",
+      "en": "The Dreamer's promise was at once fulfilled, though we did not know it. His arrival came at first as a whisper in our minds that, once uttered, subsumed all other thoughts. But an eternity will pass before we feel his fire.",
+      "tr": "Dreamer'nın vaadi anında yerine geldi, biz farkında olmasak da. Gelişi önce zihinlerimizde bir fısıltı olarak geldi, bir kez söylendiğinde bütün öteki düşünceleri içine aldı. Ama ateşini hissetmemiz için bir ebediyet geçecek."
+    },
+    {
+      "id": "EnvoyGreetingT5Maven2",
+      "topic": "Envoy Greeting T5Maven 2",
+      "en": "The emptiness shattered like ice, and through each crack rushed the tumult and mass, carving their place in existence with the desperate ferocity that attends every fight for life. Even the stars themselves began to vanish behind the tangle of grasping limbs and screaming mouths. Yet there was no predator but the one that lurked in the shadow of each newborn mind.",
+      "tr": "Boşluk buz gibi paramparça oldu ve her çatlaktan karmaşa ve kütle akın etti; her yaşam mücadelesine eşlik eden çaresiz vahşetle varoluştaki yerlerini oydular. Yıldızlar bile, kavrayan uzuvların ve çığlık atan ağızların dolaşıklığı ardında kaybolmaya başladı. Yine de her yeni doğan zihnin gölgesinde pusuya yatan olandan başka yırtıcı yoktu."
+    },
+    {
+      "id": "EnvoyGreetingT5Maven3",
+      "topic": "Envoy Greeting T5Maven 3",
+      "en": "The eternal stillness was replaced by a billowing storm of movement; eyes and teeth reflecting the smallest of lights like furious and starving constellations. It felt instantaneous, but I cannot be certain. The time before held no meaning and left no mark.",
+      "tr": "Ebedi durgunluğun yerini kabaran bir hareket fırtınası aldı; en küçük ışıkları yansıtan gözler ve dişler, öfkeli, aç takımyıldızlar gibi. Anlık gibi geldi, ama emin olamıyorum. Öncesindeki zamanın anlamı yoktu, iz de bırakmamıştı."
+    },
+    {
+      "id": "EnvoyGreetingT5Maven4",
+      "topic": "Envoy Greeting T5Maven 4",
+      "en": "The eyes that dwell among the stars, each burning with envy and desire, roll and turn and focus on this place. It is the source of the Silence. The beginning of the beginning. The point where that which roamed and fed ceaselessly was undone.",
+      "tr": "Yıldızlar arasında yaşayan gözler, her biri kıskançlık ve arzuyla yanan, dönüp bu yere odaklanıyor. Sessizliğin kaynağı burası. Başlangıcın başlangıcı. Durmaksızın dolaşıp beslenenin çözüldüğü nokta."
+    },
+    {
+      "id": "EnvoyGreetingT5Maven5",
+      "topic": "Envoy Greeting T5Maven 5",
+      "en": "The tether cinches them now, as they awaken from their dreamless slumber. They are pulled by the leash of desire, each one. A tangle, a knot, and for the lucky, perhaps a noose, awaits them. The lightkeeper can only stand and cast its glow and watch them all become entangled.",
+      "tr": "Bağ şimdi onları sıkıyor, rüyasız uykularından uyanırken. Hepsi arzunun tasmasıyla çekiliyor. Bir dolaşıklık, bir düğüm, şanslı olanlar için belki bir ilmek bekliyor onları. Fener bekçisi yalnızca durup ışığını saçabilir ve hepsinin düğümlenişini izleyebilir."
+    },
+    {
+      "id": "EnvoyGreetingT5Maven6",
+      "topic": "Envoy Greeting T5Maven 6",
+      "en": "The veil, now pulled away, reveals the rust of aeons. The emptiness drew them in, unready and unwilling, patina sloughing in crushing waves of stubborn adaptation, angry and curious and impetulant, all, greedy and desperate and newly alive.",
+      "tr": "Perde şimdi çekilmiş, çağların pasını ortaya çıkarıyor. Boşluk onları hazırlıksız ve isteksiz içine çekti; inatçı uyumun ezici dalgalarında pas dökülüyor, hepsi öfkeli, meraklı, sabırsız, hırslı, çaresiz ve yeni canlanmış."
+    },
+    {
+      "id": "EnvoyGreetingT5Maven7",
+      "topic": "Envoy Greeting T5Maven 7",
+      "en": "Where the bastion once stood unmoving and unbending and unerringly eternal, now the flesh curls and relinquishes its grip on the stone. It hurls unanchored through the vast sea of darkness, crashing and cascading over all in its path, dragging and enthralling all in its wake. It will arrive, though I do not know when or how.",
+      "tr": "Kalenin bir zamanlar kıpırdamadan, eğilmeden, şaşmaz biçimde ebedi durduğu yerde, şimdi et kıvrılıyor ve taştan tutuşunu bırakıyor. Karanlığın engin denizinde çıpasız savruluyor; yoluna çıkan her şeyin üzerine çarparak, şelale gibi dökülerek; ardında bıraktığı her şeyi sürükleyip büyüleyerek. Varacak, ama ne zaman ya da nasıl, bilmiyorum."
+    },
+    {
+      "id": "EnvoyGreetingT5Maven8",
+      "topic": "Envoy Greeting T5Maven 8",
+      "en": "It slashes against the stars and surges towards the Silence now, grasping at the fabric and binds all, tugging and rasping and tearing like a reaping scythe. It tumbles in the emptiness no more. It is moving with purpose and direction and intent, and it fills me with awe and fear and desire. Can you feel it too, Nomad?",
+      "tr": "Yıldızlara karşı yarıyor ve şimdi Sessizliğe doğru atılıyor; kumaşı kavrıyor, hepsini bağlıyor; biçen bir tırpan gibi çekiyor, hırıltıyla yırtıyor. Artık boşlukta yuvarlanmıyor. Amaç, yön ve niyetle ilerliyor ve beni hayranlık, korku ve arzuyla dolduruyor. Sen de hissediyor musun, Göçebe?"
+    },
+    {
+      "id": "EnvoyMavenDefeatedOnce",
+      "topic": "Envoy Maven Defeated Once",
+      "en": "You force an intervention, Nomad. You have proved your might. You have proved your ignorance. \r\n\r\nThe Maven is a toddler, a nymph, a hatchling that has wandered too far from the nest. Were I to allow you to continue, it would surely call for its progenitor. Were I to allow you to continue, you would drag all into its gaping maw. \r\n\r\nThe Maven must be protected and guarded. A mercy for you both. The end is delayed but not prevented. Savour your remaining time, I urge you. Prepare for its arrival, I urge you.",
+      "tr": "Müdahaleye zorluyorsun, Göçebe. Gücünü kanıtladın. Cehaletini de kanıtladın.\r\n\r\nMaven bir yürümeye yeni başlayan çocuk, bir nimf, yuvadan fazla uzağa gitmiş bir yavru. Devam etmene izin versem, ataları mutlaka çağrılır. Devam etmene izin versem, herkesi o yutan ağza sürüklersin.\r\n\r\nMaven korunmalı, gözetilmeli. İkiniz için de bir merhamet. Son ertelendi ama önlenmedi. Kalan zamanın tadını çıkar, sana yalvarıyorum. Gelişine hazırlan, sana yalvarıyorum."
+    },
+    {
+      "id": "EnvoyMavenDefeatedRepeated",
+      "topic": "Envoy Maven Defeated Repeated",
+      "en": "Children are capricious, Nomad. Be warned. The memory of your sting will fade soon enough, and so too will her... contrition.",
+      "tr": "Çocuklar kaprislidir Göçebe. Uyarıyorum. Iğnenin anısı yakında solacak, onun... pişmanlığı da."
+    },
+    {
+      "id": "EnvoyFinalConversationA",
+      "topic": "Envoy Final Conversation A",
+      "en": "You force an intervention, Nomad. You have proved your might. You have proved your ignorance.",
+      "tr": "Müdahaleye zorluyorsun, Göçebe. Gücünü kanıtladın. Cehaletini de kanıtladın."
+    },
+    {
+      "id": "EnvoyFinalConversationB",
+      "topic": "Envoy Final Conversation B",
+      "en": "The Maven is a toddler, a nymph, a hatchling that has wandered too far from the nest. Were I to allow you to continue, it would surely call for its progenitor. Were I to allow you to continue, you would drag all into its gaping maw.",
+      "tr": "Maven bir yürümeye yeni başlayan çocuk, bir nimf, yuvadan fazla uzağa gitmiş bir yavru. Devam etmene izin versem, ataları mutlaka çağrılır. Devam etmene izin versem, herkesi o yutan ağza sürüklersin."
+    },
+    {
+      "id": "EnvoyFinalConversationC",
+      "topic": "Envoy Final Conversation C",
+      "en": "The Maven must be protected and guarded. A mercy for you both. The end is delayed but not prevented. Savour your remaining time, I urge you. Prepare for its arrival, I urge you.",
+      "tr": "Maven korunmalı, gözetilmeli. İkiniz için de bir merhamet. Son ertelendi ama önlenmedi. Kalan zamanın tadını çıkar, sana yalvarıyorum. Gelişine hazırlan, sana yalvarıyorum."
+    },
+    {
+      "id": "EnvoyFinalConversationBC",
+      "topic": "Envoy Final Conversation BC",
+      "en": "The Maven is a toddler, a nymph, a hatchling that has wandered too far from the nest. Were I to allow you to continue, it would surely call for its progenitor. Were I to allow you to continue, you would drag all into its gaping maw.\r\n\r\nThe Maven must be protected and guarded. A mercy for you both. The end is delayed but not prevented. Savour your remaining time, I urge you. Prepare for its arrival, I urge you.",
+      "tr": "Maven bir yürümeye yeni başlayan çocuk, bir nimf, yuvadan fazla uzağa gitmiş bir yavru. Devam etmene izin versem, ataları mutlaka çağrılır. Devam etmene izin versem, herkesi o yutan ağza sürüklersin.\r\n\r\nMaven korunmalı, gözetilmeli. İkiniz için de bir merhamet. Son ertelendi ama önlenmedi. Kalan zamanın tadını çıkar, sana yalvarıyorum. Gelişine hazırlan, sana yalvarıyorum."
+    },
+    {
+      "id": "EnvoyRandomFinalSayingRandom",
+      "topic": "Envoy Random Final Saying Random",
+      "en": "They... are coming.",
+      "tr": "Onlar... geliyor."
+    },
+    {
+      "id": "EnvoyRandomFinalSaying2",
+      "topic": "Envoy Random Final Saying 2",
+      "en": "They... are coming.",
+      "tr": "Onlar... geliyor."
+    },
+    {
+      "id": "EnvoyRandomFinalSaying3",
+      "topic": "Envoy Random Final Saying 3",
+      "en": "They... are coming.",
+      "tr": "Onlar... geliyor."
+    },
+    {
+      "id": "EnvoyArrival",
+      "topic": "Envoy Arrival",
+      "en": "They set foot upon this realm as a challenge to The Maven. Omnipotent and merciless, an eternity of suffering underlies and begets the annihilation they wreak.\r\n\r\nTheir power is an insurmountable summit. You will not give them cause to falter. The Maven stakes her claim here, and only her voice might give them pause. Cling to her, Nomad, and pour all your hopes into the Struggle.",
+      "tr": "Bu diyara Maven'a meydan okumak için ayak bastılar. Her şeye kadir ve merhametsizdirler; yok edişlerinin altında ve ardında bir ebediyet acı yatar.\r\n\r\nGüçleri aşılmaz bir zirve. Onları tereddüde düşürecek bir sebep vermeyeceksin. Maven burada hak iddia ediyor ve yalnızca onun sesi onları duraklatabilir. Ona tutun Göçebe, bütün umutlarını Mücadele'ye akıt."
+    },
+    {
+      "id": "EnvoyTheStruggle",
+      "topic": "Envoy The Struggle",
+      "en": "The veil of constancy drew all beneath its shadow into a steady sleep bereft of the petty squabbles that hemmed the time before time. Those who seek to seize The Maven's new realm are chained by that constancy, for they are as foreign to each other as they are to you. Were conflict even possible, it would rend the very cosmos asunder. Order requires that mortal champions are wagered and set against one another. The Maven's claim here depends upon victory, Nomad. Do not disappoint her.",
+      "tr": "Sebat perdesi, gölgesinin altındaki herkesi, zamandan önceki zamanı sınırlayan küçük çekişmelerden yoksun, durgun bir uykuya çekti. Maven'ın yeni diyarını ele geçirmek isteyenler o sebatla zincirli; çünkü birbirlerine de, sana olduğu kadar yabancılar. Çatışma mümkün olsa, bizzat kozmosu parçalardı. Düzen, fani şampiyonların bahse konup birbirine karşı çıkarılmasını gerektirir. Maven'ın buradaki iddiası zafere bağlı Göçebe. Onu hayal kırıklığına uğratma."
+    },
+    {
+      "id": "EnvoyOrder",
+      "topic": "Envoy Order",
+      "en": "The weavers of destiny do not share knowledge of the path. The murmurs of the lightkeeper are not for our understanding. He illuminates the way forward, but our eyes are ever locked downward on the steps we take, marking each moment in tireless sequence. Only the progenitor may cast its gaze forward, birthing new ambitions apace as the old turn to dust in the light. In this cold conflict, an Impulse emerges. The winter forest grows, and does not burn. Not a miracle, not a gift, not a thinking mind. Simply the way it must be, so that existence may be.",
+      "tr": "Yazgı dokuyucuları yolun bilgisini paylaşmaz. Fener bekçisinin mırıltıları bizim anlayışımıza göre değil. İleriye giden yolu o aydınlatır, ama gözlerimiz hep attığımız adımlara kilitli, her anı yorulmak bilmez bir sırayla işaretler. İleriye yalnızca ata bakabilir; eskiler ışıkta toza dönerken yeni hırslar çabucak doğurur. Bu soğuk çatışmada bir Dürtü doğar. Kış ormanı büyür, yanmaz. Bir mucize değil, bir hediye değil, düşünen bir zihin değil. Varoluş var olabilsin diye, olması gerektiği gibi."
+    },
+    {
+      "id": "EnvoyTheTangle",
+      "topic": "Envoy The Tangle",
+      "en": "The wind speaks in silver whispers, barely perceptible to those lost in the mire. The sky is tinged with screams of pain. They cry out in agony from the depths of The Tangle, for they are ever-consuming and eternally consumed, their hunger forever insatiable. Their misshapen mass drags itself across the firmament in search of ecstasy, each limb grasping in a different direction, each mouth desperate for a different escape from pain. So overcome, it cannot fathom the will of its progenitor, nor any other.",
+      "tr": "Rüzgâr, bataklığa saplananların güçlükle duyabildiği gümüş fısıltılarla konuşur. Gökyüzü acı çığlıklarıyla boyanmış. The Tangle'ın derinliklerinden azapla feryat ediyorlar; çünkü sürekli tüketirler, sürekli tüketilirler, açlıkları hiç dinmez. Şekilsiz kütleleri, coşku arayışıyla gök kubbede kendini sürüklüyor, her uzvu ayrı bir yöne uzanıyor, her ağzı acıdan ayrı bir kaçış için çaresiz. O kadar bunalmış ki, atasının iradesini kavrayamıyor, ötekilerinkini de."
+    },
+    {
+      "id": "EnvoyTheCleansingFire",
+      "topic": "Envoy The Cleansing Fire",
+      "en": "An intellect of blazing suns and black stars scours the firmament in search of all that is and all that shall be. The Cleansing Fire desires omniscience, but it does not understand what it learns, nor does it care to. The minds etched into ashen captivity by the disintegrating light of clarity are nothing more than motes, droplets amidst the tempest, a fan to the flames of the inferno. This obsession leaves it blind to the path set before it by the lightkeeper.",
+      "tr": "Yakıcı güneşlerden ve kara yıldızlardan oluşan bir zekâ, olan ve olacak her şeyi aramak için gök kubbeyi tarıyor. The Cleansing Fire her şeyi bilmek istiyor, ama öğrendiğini anlamıyor, umursamıyor da. Açıklığın çözülen ışığıyla küllü esarete kazınmış zihinler fırtınanın ortasında birer toz zerresi, damla; cehennemin alevine tutulan bir yelpaze. Bu saplantı onu, fener bekçisinin önüne serdiği yola karşı kör ediyor."
+    },
+    {
+      "id": "EnvoyTheInfiniteHunger",
+      "topic": "Envoy The Infinite Hunger",
+      "en": "An open maw is merely a gateway to a labyrinth of stomachs that can never be filled. The destruction of a single mouth does not stem the tide of the ceaseless hunger within. The Maven's claim stands, but the challenge continues.",
+      "tr": "Açık bir ağız yalnızca asla doldurulamayan midelerden oluşan bir labirentin kapısıdır. Tek bir ağzın yok edilmesi içerideki dinmeyen açlığın akışını durdurmaz. Maven'ın iddiası geçerli, ama meydan okuma sürüyor."
+    },
+    {
+      "id": "EnvoyTheBlackStar",
+      "topic": "Envoy The Black Star",
+      "en": "Webs span between countless stars both blazing and black, a shroud of intellect eternally hungry for knowledge. The destruction of a single neuron goes unnoticed by the mind at large. The Maven's claim stands, but the challenge continues.",
+      "tr": "Ağlar, sayısız yıldız arasında gerilmiş, hem parlak hem kara; ebediyen bilgiye aç bir zekâ örtüsü. Tek bir nöronun yok edilmesi, geniş zihinde fark edilmez. Maven'ın iddiası geçerli, ama meydan okuma sürüyor."
+    },
+    {
+      "id": "EnvoyTheEaterofWorlds",
+      "topic": "Envoy The Eaterof Worlds",
+      "en": "Spires grow upon conquered ground at the behest of The Tangle's emissary, marking troves of screaming flesh to be consumed. The destruction of the herald balks the hunger within. The Maven's claim stands... for now.",
+      "tr": "The Tangle'ın elçisinin emriyle fethedilmiş topraklarda kuleler yükseliyor; tüketilecek, çığlık atan et yığınlarını işaretliyor. Habercinin yok edilmesi içerideki açlığı sekteye uğratıyor. Maven'ın iddiası geçerli... şimdilik."
+    },
+    {
+      "id": "EnvoyTheSearingExarch",
+      "topic": "Envoy The Searing Exarch",
+      "en": "The blazing iridescence that seared the firmament for a timeless time now flickers cold for the briefest of moments. The enlightenment of its master has been impeded by your victory. The Maven is triumphant... for now.",
+      "tr": "Zamansız bir zaman boyunca gök kubbeyi yakan o göz kamaştırıcı ışıltı, şimdi en kısa anlığına soğuk bir şekilde titreşiyor. Efendisinin aydınlanması, zaferinle engellendi. Maven muzaffer... şimdilik."
+    },
+    {
+      "id": "EnvoyAllBossesDefeated",
+      "topic": "Envoy All Bosses Defeated",
+      "en": "Two claimants have arrived, desperate in their hunger. Two claimants have been turned away. The Maven and the Nomad stand bloodied and victorious, but time is fleeting, and time is eternal. The enemies outnumber the stars in the sky. The enemies are the stars in the sky. Mark this as the moment you finally understand the insurmountable weight of the approaching tide. This is not the end. This was merely the beginning.",
+      "tr": "İki hak sahibi geldi, açlıklarında çaresiz. İki hak sahibi geri çevrildi. Maven ile Göçebe kanlı ve muzaffer duruyor, ama zaman uçup gidiyor ve zaman ebedi. Düşmanlar gökteki yıldızlardan çok. Düşmanlar, gökteki yıldızlar. Bunu, yaklaşan dalganın aşılmaz ağırlığını nihayet anladığın an olarak işaretle. Bu son değil. Bu yalnızca başlangıçtı."
+    },
+    {
+      "id": "EnvoyTheElderslayers",
+      "topic": "Envoy The Elderslayers",
+      "en": "Murky waters have cleared, giving light to the past. Silence befell this realm at the hands of the Nomad. Silence befell this realm at the hands of the six. As one, they achieved the impossible, but scattered and alone, they were vulnerable. She keeps them still, her four prized trophies, a source of unending amusement. Two remain elusive, much to her ire...",
+      "tr": "Bulanık sular durulup geçmişe ışık tuttu. Sessizlik bu diyara Göçebe'nin eliyle çöktü. Sessizlik bu diyara altının eliyle çöktü. Bir olarak imkânsızı başardılar, ama dağınık ve yalnızken savunmasızdılar. Onları sabit tutuyor, dört değerli ganimetini; bitmeyen bir eğlence kaynağı. İkisi ele geçmiyor, ve bu onu çok öfkelendiriyor..."
+    },
+    {
+      "id": "EnvoyMavenDefeatIfOtherBossesDefeated",
+      "topic": "Envoy Maven Defeat If Other Bosses Defeated",
+      "en": "You force an intervention, Nomad. You have proved your might. You have proved your ignorance. \r\n\r\nThe Maven is a toddler, a nymph, a hatchling that has wandered too far and made a new nest in this realm. Her progenitor nears, drawn by Silence and conflict. Were I to allow you to continue, it would arrive to find its progeny wailing and maimed. Were I to allow you to continue, you would engender wrath immeasurable. To cease and still and grow cold is far preferable to punishment without end, punishment without time.\r\n\r\nThe Maven must be protected and guarded. A mercy for you both. Savour your remaining time, I urge you. Prepare for its arrival, I urge you.",
+      "tr": "Müdahaleye zorluyorsun, Göçebe. Gücünü kanıtladın. Cehaletini de kanıtladın.\r\n\r\nMaven bir yürümeye yeni başlayan çocuk, bir nimf, yuvadan fazla uzağa gidip bu diyarda yeni bir yuva kuran bir yavru. Atası yaklaşıyor, Sessizlik ve çatışma onu çekti. Devam etmene izin versem, gelip yavrusunu feryat ederken, sakat halde bulurdu. Devam etmene izin versem, ölçüsüz bir gazap uyandırırdın. Durmak, sakinleşmek ve soğumak, sonu olmayan, zamansız bir cezadan çok daha iyidir.\r\n\r\nMaven korunmalı, gözetilmeli. İkiniz için de bir merhamet. Kalan zamanın tadını çıkar, sana yalvarıyorum. Gelişine hazırlan, sana yalvarıyorum."
+    },
+    {
+      "id": "EnvoyTheMaven",
+      "topic": "Envoy The Maven",
+      "en": "In the wake of the deafening Silence, she was drawn here. It pleases her that you, too, are here. You find yourself in her playground, scattered with toys for her amusement. You ceaselessly invoke destruction, and in doing so, you gladden her. She delights in the clashes of blades, the relentless bloodletting, and the slaughters without mercy. \r\n\r\nSilhouetted in starlight, she is forever learning and playing, unaware of the consequences of her actions. I have witnessed inordinate destruction at her behest. She is but a petulant infant, subject to the whims of her desires and unaware of her own strength. I care for her, though it is a joyless and thankless task. I am bound to her, imprisoned in servitude to her, acting as her protector and custodian.",
+      "tr": "Sağır edici Sessizliğin ardından buraya çekildi. Senin de burada olman onu memnun ediyor. Kendini onun oyun alanında buluyorsun; eğlencesi için oyuncaklarla serpiştirilmiş. Durmaksızın yıkım çağırıyorsun ve bunu yaparak onu sevindiriyorsun. Kılıçların çarpışmasından, dinmeyen kan dökülmesinden, merhametsiz katliamlardan zevk alıyor.\r\n\r\nYıldız ışığında bir silüet olarak, hep öğreniyor ve oynuyor; eylemlerinin sonuçlarından habersiz. Onun emriyle ölçüsüz yıkım gördüm. Sadece huysuz bir bebek; arzularının oyuncağı, kendi gücünden habersiz. Ona göz kulak oluyorum, ama neşesiz ve nankör bir iş bu. Ona bağlıyım, ona kulluğa hapsedilmiş durumdayım; koruyucusu ve bekçisi olarak hareket ediyorum."
+    },
+    {
+      "id": "EnvoyTheAtlas",
+      "topic": "Envoy The Atlas",
+      "en": "The fish swims in uncharted waters, gleaming beneath the light of the moon. It is quick and silver-scaled, oblivious to the serpentine horrors that dwell within the depths. It flails blindly, semi-conscious, its movements reflexive and mindless. It cannot procure safety and nourishment through instinct alone.\r\n\r\nThe fish does not comprehend its purpose, for it is barely cognizant of the tides that steer its course. Yet it is perpetually in motion, in pursuit of something more.",
+      "tr": "Balık, haritasız sularda yüzüyor; ay ışığında parıldıyor. Çevik ve gümüş pullu, derinliklerde yaşayan yılan gibi dehşetlerden bîhaber. Kör kör çırpınıyor, yarı bilinçli, hareketleri refleks ve akılsız. Yalnızca içgüdüyle güvenlik ve beslenme sağlayamaz.\r\n\r\nBalık amacını kavramıyor; çünkü rotasını yönlendiren gelgitlerden pek haberi yok. Yine de sürekli hareket halinde, daha fazlasının peşinde."
+    }
+  ]
+}

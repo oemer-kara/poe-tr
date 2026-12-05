@@ -5,7 +5,6 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 
 | Lig | Çevrilen / Toplam | Konuşmacı dosyası | Durum |
 |---|---|---|---|
-| `maven` | 0 / 2170 | 3 | [ ] |
 | `cosmetic` | 13 / 1951 | 16 | [ ] |
 | `atlas` | 2 / 1794 | 30 | [ ] |
 | `synthesis` | 415 / 415 | 4 | [x] |
@@ -19,6 +18,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `harvest` | 104 / 104 | 2 | [x] |
 | `heist` | 2630 / 2630 | 30 | [x] |
 | `unsorted-boss-shouts` | 237 / 237 | 16 | [x] |
+| `maven` | 2170 / 2170 | 3 | [x] |
 | `ultimatum` | 1015 / 1015 | 3 | [x] |
 | `expedition` | 807 / 807 | 8 | [x] |
 | `trial-of-the-ancestors` | 1442 / 1442 | 12 | [x] |

@@ -165,7 +165,6 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
 |-----|---------|-------|
-| `maven` | 0 / 2170 | ⏳ Bekliyor |
 | `cosmetic` | 13 / 1951 | 🚧 Devam ediyor |
 | `atlas` | 2 / 1794 | 🚧 Devam ediyor |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
@@ -179,6 +178,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `harvest` | 104 / 104 | ✅ Tamamlandı |
 | `heist` | 2630 / 2630 | ✅ Tamamlandı |
 | `unsorted-boss-shouts` | 237 / 237 | ✅ Tamamlandı |
+| `maven` | 2170 / 2170 | ✅ Tamamlandı |
 | `ultimatum` | 1015 / 1015 | ✅ Tamamlandı |
 | `expedition` | 807 / 807 | ✅ Tamamlandı |
 | `trial-of-the-ancestors` | 1442 / 1442 | ✅ Tamamlandı |
@@ -335,6 +335,9 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Tibbs**: İri yarı, yumuşak huylu hırsız. Rahat, samimi, "ahbap" diyerek konuşur.
   - **Tullina**: Soğukkanlı, profesyonel hırsız. Kısa, net, laf kalabalığı yapmadan konuşur.
   - **Vinderi**: Yaşlı, gevezelik eden yıkım uzmanı. Dağınık anlatır, laf oyunlarıyla şaka yapar.
+  - **Maven**: Atlas'ın kadim, çocuksu hükümdarı. Tier arttıkça kopuk, tek kelimelik cümlelerden ("Şiddet.", "Yine!") akıcı, kibirli konuşmaya geçer; oyuncaklarını ve koleksiyonunu anlatır.
+  - **Envoy**: Maven'ın habercisi. Ağdalı, süslü, uyarıcı konuşur; Maven'ın kardeşi ve bekçisi gibi anlatır ("Göçebe" der).
+  - **MavenBrain**: Maven'ın son savaştaki beyni. Kısa, soğuk tehdit cümleleri.
 - Karakter ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır.
 - Türkçe karakterleri (İ/ı, ö, ü, ç, ş, ğ) düzgün kullanın.
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun.
