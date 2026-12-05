@@ -1,0 +1,1224 @@
+{
+  "npc": "Templar1",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_Templar1_Banish_Random",
+      "topic": "Merc_Templar 1_Banish_Random",
+      "en": "Fine. Leave me to wander.",
+      "tr": "Peki. Dolaşmaya bırak beni."
+    },
+    {
+      "id": "Merc_Templar1_Banish_2",
+      "topic": "Merc_Templar 1_Banish_2",
+      "en": "Fine. Leave me to wander.",
+      "tr": "Peki. Dolaşmaya bırak beni."
+    },
+    {
+      "id": "Merc_Templar1_Banish_3",
+      "topic": "Merc_Templar 1_Banish_3",
+      "en": "Fine. Leave me to wander.",
+      "tr": "Peki. Dolaşmaya bırak beni."
+    },
+    {
+      "id": "Merc_Templar1_Banish_4",
+      "topic": "Merc_Templar 1_Banish_4",
+      "en": "So be it. Keita taught me how to walk alone.",
+      "tr": "Öyle olsun. Keita bana yalnız yürümeyi öğretti."
+    },
+    {
+      "id": "Merc_Templar1_Banish_5",
+      "topic": "Merc_Templar 1_Banish_5",
+      "en": "So be it. Keita taught me how to walk alone.",
+      "tr": "Öyle olsun. Keita bana yalnız yürümeyi öğretti."
+    },
+    {
+      "id": "Merc_Templar1_Banish_6",
+      "topic": "Merc_Templar 1_Banish_6",
+      "en": "So be it. Keita taught me how to walk alone.",
+      "tr": "Öyle olsun. Keita bana yalnız yürümeyi öğretti."
+    },
+    {
+      "id": "Merc_Templar1_Banish_7",
+      "topic": "Merc_Templar 1_Banish_7",
+      "en": "As you wish. We're all alone, in the end.",
+      "tr": "Nasıl istersen. Sonunda hepimiz yalnızız."
+    },
+    {
+      "id": "Merc_Templar1_Banish_8",
+      "topic": "Merc_Templar 1_Banish_8",
+      "en": "As you wish. We're all alone, in the end.",
+      "tr": "Nasıl istersen. Sonunda hepimiz yalnızız."
+    },
+    {
+      "id": "Merc_Templar1_Banish_9",
+      "topic": "Merc_Templar 1_Banish_9",
+      "en": "As you wish. We're all alone, in the end.",
+      "tr": "Nasıl istersen. Sonunda hepimiz yalnızız."
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_Random",
+      "topic": "Merc_Templar 1_Battle Start_Random",
+      "en": "Let fear be your gospel!",
+      "tr": "Korku inancın olsun!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_2",
+      "topic": "Merc_Templar 1_Battle Start_2",
+      "en": "Let fear be your gospel!",
+      "tr": "Korku inancın olsun!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_3",
+      "topic": "Merc_Templar 1_Battle Start_3",
+      "en": "Let fear be your gospel!",
+      "tr": "Korku inancın olsun!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_4",
+      "topic": "Merc_Templar 1_Battle Start_4",
+      "en": "God does not care for you!",
+      "tr": "Tanrı seni umursamıyor!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_5",
+      "topic": "Merc_Templar 1_Battle Start_5",
+      "en": "God does not care for you!",
+      "tr": "Tanrı seni umursamıyor!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_6",
+      "topic": "Merc_Templar 1_Battle Start_6",
+      "en": "God does not care for you!",
+      "tr": "Tanrı seni umursamıyor!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_7",
+      "topic": "Merc_Templar 1_Battle Start_7",
+      "en": "We're both beyond salvation, exile!",
+      "tr": "İkimiz de kurtuluşun ötesindeyiz, sürgün!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_8",
+      "topic": "Merc_Templar 1_Battle Start_8",
+      "en": "We're both beyond salvation, exile!",
+      "tr": "İkimiz de kurtuluşun ötesindeyiz, sürgün!"
+    },
+    {
+      "id": "Merc_Templar1_BattleStart_9",
+      "topic": "Merc_Templar 1_Battle Start_9",
+      "en": "We're both beyond salvation, exile!",
+      "tr": "İkimiz de kurtuluşun ötesindeyiz, sürgün!"
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_Random",
+      "topic": "Merc_Templar 1_Change Gear_Random",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_2",
+      "topic": "Merc_Templar 1_Change Gear_2",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_3",
+      "topic": "Merc_Templar 1_Change Gear_3",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_4",
+      "topic": "Merc_Templar 1_Change Gear_4",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_5",
+      "topic": "Merc_Templar 1_Change Gear_5",
+      "en": "Won't argue.",
+      "tr": "Tartışmam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_6",
+      "topic": "Merc_Templar 1_Change Gear_6",
+      "en": "Won't argue.",
+      "tr": "Tartışmam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_7",
+      "topic": "Merc_Templar 1_Change Gear_7",
+      "en": "Won't argue.",
+      "tr": "Tartışmam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_8",
+      "topic": "Merc_Templar 1_Change Gear_8",
+      "en": "Won't argue.",
+      "tr": "Tartışmam."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_9",
+      "topic": "Merc_Templar 1_Change Gear_9",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_10",
+      "topic": "Merc_Templar 1_Change Gear_10",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_11",
+      "topic": "Merc_Templar 1_Change Gear_11",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "Merc_Templar1_ChangeGear_12",
+      "topic": "Merc_Templar 1_Change Gear_12",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_Random",
+      "topic": "Merc_Templar 1_Check Gear_Random",
+      "en": "Do what you will.",
+      "tr": "Ne istersen yap."
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_2",
+      "topic": "Merc_Templar 1_Check Gear_2",
+      "en": "Do what you will.",
+      "tr": "Ne istersen yap."
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_3",
+      "topic": "Merc_Templar 1_Check Gear_3",
+      "en": "Do what you will.",
+      "tr": "Ne istersen yap."
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_4",
+      "topic": "Merc_Templar 1_Check Gear_4",
+      "en": "Another step in 'God's plan', eh?",
+      "tr": "'Tanrı'nın planı'nda bir adım daha, ha?"
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_5",
+      "topic": "Merc_Templar 1_Check Gear_5",
+      "en": "Another step in 'God's plan', eh?",
+      "tr": "'Tanrı'nın planı'nda bir adım daha, ha?"
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_6",
+      "topic": "Merc_Templar 1_Check Gear_6",
+      "en": "Another step in 'God's plan', eh?",
+      "tr": "'Tanrı'nın planı'nda bir adım daha, ha?"
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_7",
+      "topic": "Merc_Templar 1_Check Gear_7",
+      "en": "Still here.",
+      "tr": "Hâlâ buradayım."
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_8",
+      "topic": "Merc_Templar 1_Check Gear_8",
+      "en": "Still here.",
+      "tr": "Hâlâ buradayım."
+    },
+    {
+      "id": "Merc_Templar1_CheckGear_9",
+      "topic": "Merc_Templar 1_Check Gear_9",
+      "en": "Still here.",
+      "tr": "Hâlâ buradayım."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_Random",
+      "topic": "Merc_Templar 1_Dismiss_Random",
+      "en": "If that's your wish.",
+      "tr": "İsteğin buysa."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_2",
+      "topic": "Merc_Templar 1_Dismiss_2",
+      "en": "If that's your wish.",
+      "tr": "İsteğin buysa."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_3",
+      "topic": "Merc_Templar 1_Dismiss_3",
+      "en": "If that's your wish.",
+      "tr": "İsteğin buysa."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_4",
+      "topic": "Merc_Templar 1_Dismiss_4",
+      "en": "Solitude suits me.",
+      "tr": "Yalnızlık bana yakışır."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_5",
+      "topic": "Merc_Templar 1_Dismiss_5",
+      "en": "Solitude suits me.",
+      "tr": "Yalnızlık bana yakışır."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_6",
+      "topic": "Merc_Templar 1_Dismiss_6",
+      "en": "Solitude suits me.",
+      "tr": "Yalnızlık bana yakışır."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_7",
+      "topic": "Merc_Templar 1_Dismiss_7",
+      "en": "I'll find a new path to walk.",
+      "tr": "Yürüyecek yeni bir yol bulurum."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_8",
+      "topic": "Merc_Templar 1_Dismiss_8",
+      "en": "I'll find a new path to walk.",
+      "tr": "Yürüyecek yeni bir yol bulurum."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_9",
+      "topic": "Merc_Templar 1_Dismiss_9",
+      "en": "I'll find a new path to walk.",
+      "tr": "Yürüyecek yeni bir yol bulurum."
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_10",
+      "topic": "Merc_Templar 1_Dismiss_10",
+      "en": "Yer bum's out the window!",
+      "tr": "Bittin sen!"
+    },
+    {
+      "id": "Merc_Templar1_Dismiss_11",
+      "topic": "Merc_Templar 1_Dismiss_11",
+      "en": "Yer bum's out the window!",
+      "tr": "Bittin sen!"
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_Random",
+      "topic": "Merc_Templar 1_First Approach_Random",
+      "en": "Think your god's watching? Then you're a greater fool than even I was.",
+      "tr": "Tanrının seni izlediğini mi sanıyorsun? O zaman benden bile büyük bir aptalsın."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_2",
+      "topic": "Merc_Templar 1_First Approach_2",
+      "en": "Think your god's watching? Then you're a greater fool than even I was.",
+      "tr": "Tanrının seni izlediğini mi sanıyorsun? O zaman benden bile büyük bir aptalsın."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_3",
+      "topic": "Merc_Templar 1_First Approach_3",
+      "en": "Think your god's watching? Then you're a greater fool than even I was.",
+      "tr": "Tanrının seni izlediğini mi sanıyorsun? O zaman benden bile büyük bir aptalsın."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_4",
+      "topic": "Merc_Templar 1_First Approach_4",
+      "en": "You'll find no faith here. Keita made sure of that.",
+      "tr": "Burada iman bulamazsın. Keita bunu garantiledi."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_5",
+      "topic": "Merc_Templar 1_First Approach_5",
+      "en": "You'll find no faith here. Keita made sure of that.",
+      "tr": "Burada iman bulamazsın. Keita bunu garantiledi."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_6",
+      "topic": "Merc_Templar 1_First Approach_6",
+      "en": "You'll find no faith here. Keita made sure of that.",
+      "tr": "Burada iman bulamazsın. Keita bunu garantiledi."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_7",
+      "topic": "Merc_Templar 1_First Approach_7",
+      "en": "I gave up the cloth. Gave up on God. You should do the same.",
+      "tr": "Cüppeyi bıraktım. Tanrıdan vazgeçtim. Sen de öyle yap."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_8",
+      "topic": "Merc_Templar 1_First Approach_8",
+      "en": "I gave up the cloth. Gave up on God. You should do the same.",
+      "tr": "Cüppeyi bıraktım. Tanrıdan vazgeçtim. Sen de öyle yap."
+    },
+    {
+      "id": "Merc_Templar1_FirstApproach_9",
+      "topic": "Merc_Templar 1_First Approach_9",
+      "en": "I gave up the cloth. Gave up on God. You should do the same.",
+      "tr": "Cüppeyi bıraktım. Tanrıdan vazgeçtim. Sen de öyle yap."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_Random",
+      "topic": "Merc_Templar 1_Inspect_Random",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_2",
+      "topic": "Merc_Templar 1_Inspect_2",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_3",
+      "topic": "Merc_Templar 1_Inspect_3",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_4",
+      "topic": "Merc_Templar 1_Inspect_4",
+      "en": "Choose. No god will answer for you.",
+      "tr": "Seç. Hiçbir tanrı senin yerine cevap vermez."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_5",
+      "topic": "Merc_Templar 1_Inspect_5",
+      "en": "Choose. No god will answer for you.",
+      "tr": "Seç. Hiçbir tanrı senin yerine cevap vermez."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_6",
+      "topic": "Merc_Templar 1_Inspect_6",
+      "en": "Choose. No god will answer for you.",
+      "tr": "Seç. Hiçbir tanrı senin yerine cevap vermez."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_7",
+      "topic": "Merc_Templar 1_Inspect_7",
+      "en": "Pick your path, and walk it alone.",
+      "tr": "Yolunu seç ve yalnız yürü."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_8",
+      "topic": "Merc_Templar 1_Inspect_8",
+      "en": "Pick your path, and walk it alone.",
+      "tr": "Yolunu seç ve yalnız yürü."
+    },
+    {
+      "id": "Merc_Templar1_Inspect_9",
+      "topic": "Merc_Templar 1_Inspect_9",
+      "en": "Pick your path, and walk it alone.",
+      "tr": "Yolunu seç ve yalnız yürü."
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_Random",
+      "topic": "Merc_Templar 1_Inspect Notable_Random",
+      "en": "No gods in Trarthus. Only Houses. I learned that the hard way. ",
+      "tr": "Trarthus'ta tanrı yok. Sadece Haneler var. Bunu zor yoldan öğrendim."
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_2",
+      "topic": "Merc_Templar 1_Inspect Notable_2",
+      "en": "No gods in Trarthus. Only Houses. I learned that the hard way. ",
+      "tr": "Trarthus'ta tanrı yok. Sadece Haneler var. Bunu zor yoldan öğrendim."
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_3",
+      "topic": "Merc_Templar 1_Inspect Notable_3",
+      "en": "No gods in Trarthus. Only Houses. I learned that the hard way. ",
+      "tr": "Trarthus'ta tanrı yok. Sadece Haneler var. Bunu zor yoldan öğrendim."
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_4",
+      "topic": "Merc_Templar 1_Inspect Notable_4",
+      "en": "The Code's the only scripture I have left. What will you choose?",
+      "tr": "Elimde kalan tek kutsal kitap Code. Ne seçeceksin?"
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_5",
+      "topic": "Merc_Templar 1_Inspect Notable_5",
+      "en": "The Code's the only scripture I have left. What will you choose?",
+      "tr": "Elimde kalan tek kutsal kitap Code. Ne seçeceksin?"
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_6",
+      "topic": "Merc_Templar 1_Inspect Notable_6",
+      "en": "I once preached mercy. The Keitan in me stamped that out.",
+      "tr": "Bir zamanlar merhameti vaaz ederdim. İçimdeki Keitan bunu söndürdü."
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_7",
+      "topic": "Merc_Templar 1_Inspect Notable_7",
+      "en": "I once preached mercy. The Keitan in me stamped that out.",
+      "tr": "Bir zamanlar merhameti vaaz ederdim. İçimdeki Keitan bunu söndürdü."
+    },
+    {
+      "id": "Merc_Templar1_InspectNotable_8",
+      "topic": "Merc_Templar 1_Inspect Notable_8",
+      "en": "I once preached mercy. The Keitan in me stamped that out.",
+      "tr": "Bir zamanlar merhameti vaaz ederdim. İçimdeki Keitan bunu söndürdü."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_Random",
+      "topic": "Merc_Templar 1_Join Party_Random",
+      "en": "Keita respects strength. I follow suit.",
+      "tr": "Keita güce saygı duyar. Ben de öyle."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_2",
+      "topic": "Merc_Templar 1_Join Party_2",
+      "en": "Keita respects strength. I follow suit.",
+      "tr": "Keita güce saygı duyar. Ben de öyle."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_3",
+      "topic": "Merc_Templar 1_Join Party_3",
+      "en": "Keita respects strength. I follow suit.",
+      "tr": "Keita güce saygı duyar. Ben de öyle."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_4",
+      "topic": "Merc_Templar 1_Join Party_4",
+      "en": "Very well - you win. I'll do as you ask.",
+      "tr": "Peki, kazandın. İstediğini yapacağım."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_5",
+      "topic": "Merc_Templar 1_Join Party_5",
+      "en": "Very well - you win. I'll do as you ask.",
+      "tr": "Peki, kazandın. İstediğini yapacağım."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_6",
+      "topic": "Merc_Templar 1_Join Party_6",
+      "en": "Very well - you win. I'll do as you ask.",
+      "tr": "Peki, kazandın. İstediğini yapacağım."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_7",
+      "topic": "Merc_Templar 1_Join Party_7",
+      "en": "So be it. I knelt for God once. Now I kneel for you.",
+      "tr": "Öyle olsun. Bir zamanlar Tanrı için diz çöktüm. Şimdi senin için çökerim."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_8",
+      "topic": "Merc_Templar 1_Join Party_8",
+      "en": "So be it. I knelt for God once. Now I kneel for you.",
+      "tr": "Öyle olsun. Bir zamanlar Tanrı için diz çöktüm. Şimdi senin için çökerim."
+    },
+    {
+      "id": "Merc_Templar1_JoinParty_9",
+      "topic": "Merc_Templar 1_Join Party_9",
+      "en": "So be it. I knelt for God once. Now I kneel for you.",
+      "tr": "Öyle olsun. Bir zamanlar Tanrı için diz çöktüm. Şimdi senin için çökerim."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_Random",
+      "topic": "Merc_Templar 1_Kill Unique_Random",
+      "en": "No glory. Just death.",
+      "tr": "Şan yok. Sadece ölüm."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_2",
+      "topic": "Merc_Templar 1_Kill Unique_2",
+      "en": "No glory. Just death.",
+      "tr": "Şan yok. Sadece ölüm."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_3",
+      "topic": "Merc_Templar 1_Kill Unique_3",
+      "en": "No glory. Just death.",
+      "tr": "Şan yok. Sadece ölüm."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_4",
+      "topic": "Merc_Templar 1_Kill Unique_4",
+      "en": "Another one down.",
+      "tr": "Bir tane daha düştü."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_5",
+      "topic": "Merc_Templar 1_Kill Unique_5",
+      "en": "Another one down.",
+      "tr": "Bir tane daha düştü."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_6",
+      "topic": "Merc_Templar 1_Kill Unique_6",
+      "en": "Another one down.",
+      "tr": "Bir tane daha düştü."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_7",
+      "topic": "Merc_Templar 1_Kill Unique_7",
+      "en": "Strength fails us all in time.",
+      "tr": "Güç zamanla hepimizi yarı yolda bırakır."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_8",
+      "topic": "Merc_Templar 1_Kill Unique_8",
+      "en": "Strength fails us all in time.",
+      "tr": "Güç zamanla hepimizi yarı yolda bırakır."
+    },
+    {
+      "id": "Merc_Templar1_KillUnique_9",
+      "topic": "Merc_Templar 1_Kill Unique_9",
+      "en": "Strength fails us all in time.",
+      "tr": "Güç zamanla hepimizi yarı yolda bırakır."
+    },
+    {
+      "id": "Merc_Templar1_Nenet",
+      "topic": "Merc_Templar 1_Nenet",
+      "en": "Nenet is brutal. Real. She walks a truer path than most here.",
+      "tr": "Nenet acımasız. Gerçek. Burada çoğundan daha doğru bir yolda yürüyor."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_Random",
+      "topic": "Merc_Templar 1_Player Dies_Random",
+      "en": "Another prayer goes unanswered.",
+      "tr": "Bir dua daha cevapsız."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_2",
+      "topic": "Merc_Templar 1_Player Dies_2",
+      "en": "Another prayer goes unanswered.",
+      "tr": "Bir dua daha cevapsız."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_3",
+      "topic": "Merc_Templar 1_Player Dies_3",
+      "en": "Another prayer goes unanswered.",
+      "tr": "Bir dua daha cevapsız."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_4",
+      "topic": "Merc_Templar 1_Player Dies_4",
+      "en": "God turns his face, as always.",
+      "tr": "Tanrı yüzünü çevirir, her zamanki gibi."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_5",
+      "topic": "Merc_Templar 1_Player Dies_5",
+      "en": "God turns his face, as always.",
+      "tr": "Tanrı yüzünü çevirir, her zamanki gibi."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_6",
+      "topic": "Merc_Templar 1_Player Dies_6",
+      "en": "God turns his face, as always.",
+      "tr": "Tanrı yüzünü çevirir, her zamanki gibi."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_7",
+      "topic": "Merc_Templar 1_Player Dies_7",
+      "en": "Can only rely on myself.",
+      "tr": "Sadece kendime güvenebilirim."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_8",
+      "topic": "Merc_Templar 1_Player Dies_8",
+      "en": "Ugh. Can only rely on myself.",
+      "tr": "Off. Sadece kendime güvenebilirim."
+    },
+    {
+      "id": "Merc_Templar1_PlayerDies_9",
+      "topic": "Merc_Templar 1_Player Dies_9",
+      "en": "Ugh. Can only rely on myself.",
+      "tr": "Off. Sadece kendime güvenebilirim."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_Random",
+      "topic": "Merc_Templar 1_Player Kill_Random",
+      "en": "Your spirit is brittle. So is your body.",
+      "tr": "Ruhun kırılgan. Bedenin de."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_2",
+      "topic": "Merc_Templar 1_Player Kill_2",
+      "en": "Your spirit is brittle. So is your body.",
+      "tr": "Ruhun kırılgan. Bedenin de."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_3",
+      "topic": "Merc_Templar 1_Player Kill_3",
+      "en": "Your spirit is brittle. So is your body.",
+      "tr": "Ruhun kırılgan. Bedenin de."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_4",
+      "topic": "Merc_Templar 1_Player Kill_4",
+      "en": "Your god has abandoned you, as mine did me.",
+      "tr": "Tanrın seni terk etti, benimki beni terk ettiği gibi."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_5",
+      "topic": "Merc_Templar 1_Player Kill_5",
+      "en": "Your god has abandoned you, as mine did me.",
+      "tr": "Tanrın seni terk etti, benimki beni terk ettiği gibi."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_6",
+      "topic": "Merc_Templar 1_Player Kill_6",
+      "en": "Your god has abandoned you, as mine did me.",
+      "tr": "Tanrın seni terk etti, benimki beni terk ettiği gibi."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_7",
+      "topic": "Merc_Templar 1_Player Kill_7",
+      "en": "Another soul forsaken...",
+      "tr": "Bir ruh daha terk edildi..."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_8",
+      "topic": "Merc_Templar 1_Player Kill_8",
+      "en": "Another soul forsaken...",
+      "tr": "Bir ruh daha terk edildi..."
+    },
+    {
+      "id": "Merc_Templar1_PlayerKill_9",
+      "topic": "Merc_Templar 1_Player Kill_9",
+      "en": "Another soul forsaken...",
+      "tr": "Bir ruh daha terk edildi..."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_Random",
+      "topic": "Merc_Templar 1_Player Retreat_Random",
+      "en": "Do you leave in search of answers? There are none to be found.",
+      "tr": "Cevap aramak için mi gidiyorsun? Bulunacak cevap yok."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_2",
+      "topic": "Merc_Templar 1_Player Retreat_2",
+      "en": "Do you leave in search of answers? There are none to be found.",
+      "tr": "Cevap aramak için mi gidiyorsun? Bulunacak cevap yok."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_3",
+      "topic": "Merc_Templar 1_Player Retreat_3",
+      "en": "Do you leave in search of answers? There are none to be found.",
+      "tr": "Cevap aramak için mi gidiyorsun? Bulunacak cevap yok."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_4",
+      "topic": "Merc_Templar 1_Player Retreat_4",
+      "en": "Leave, then. You'll learn the hard way, as I did.",
+      "tr": "Git o zaman. Ben nasıl öğrendiysem sen de zor yoldan öğrenirsin."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_5",
+      "topic": "Merc_Templar 1_Player Retreat_5",
+      "en": "Leave, then. You'll learn the hard way, as I did.",
+      "tr": "Git o zaman. Ben nasıl öğrendiysem sen de zor yoldan öğrenirsin."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_6",
+      "topic": "Merc_Templar 1_Player Retreat_6",
+      "en": "Leave, then. You'll learn the hard way, as I did.",
+      "tr": "Git o zaman. Ben nasıl öğrendiysem sen de zor yoldan öğrenirsin."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_7",
+      "topic": "Merc_Templar 1_Player Retreat_7",
+      "en": "Then go. The world won't mourn another coward.",
+      "tr": "Öyleyse git. Dünya bir korkak için yas tutmaz."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_8",
+      "topic": "Merc_Templar 1_Player Retreat_8",
+      "en": "Then go. The world won't mourn another coward.",
+      "tr": "Öyleyse git. Dünya bir korkak için yas tutmaz."
+    },
+    {
+      "id": "Merc_Templar1_PlayerRetreat_9",
+      "topic": "Merc_Templar 1_Player Retreat_9",
+      "en": "Then go. The world won't mourn another coward.",
+      "tr": "Öyleyse git. Dünya bir korkak için yas tutmaz."
+    },
+    {
+      "id": "Merc_Templar1_Rehire_Random",
+      "topic": "Merc_Templar 1_Rehire_Random",
+      "en": "A broken blade still cuts.",
+      "tr": "Kırık bıçak yine de keser."
+    },
+    {
+      "id": "Merc_Templar1_Rehire_2",
+      "topic": "Merc_Templar 1_Rehire_2",
+      "en": "A broken blade still cuts.",
+      "tr": "Kırık bıçak yine de keser."
+    },
+    {
+      "id": "Merc_Templar1_Rehire_3",
+      "topic": "Merc_Templar 1_Rehire_3",
+      "en": "A broken blade still cuts.",
+      "tr": "Kırık bıçak yine de keser."
+    },
+    {
+      "id": "Merc_Templar1_Rehire_4",
+      "topic": "Merc_Templar 1_Rehire_4",
+      "en": "The flesh holds. For now.",
+      "tr": "Et dayanıyor. Şimdilik."
+    },
+    {
+      "id": "Merc_Templar1_Rehire_5",
+      "topic": "Merc_Templar 1_Rehire_5",
+      "en": "The flesh holds. For now.",
+      "tr": "Et dayanıyor. Şimdilik."
+    },
+    {
+      "id": "Merc_Templar1_Rehire_6",
+      "topic": "Merc_Templar 1_Rehire_6",
+      "en": "The flesh holds. For now.",
+      "tr": "Et dayanıyor. Şimdilik."
+    },
+    {
+      "id": "Merc_Templar1_Retreat_Random",
+      "topic": "Merc_Templar 1_Retreat_Random",
+      "en": "Even God would flee this fight!",
+      "tr": "Tanrı bile bu dövüşten kaçardı!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_2",
+      "topic": "Merc_Templar 1_Retreat_2",
+      "en": "Even God would flee this fight!",
+      "tr": "Tanrı bile bu dövüşten kaçardı!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_3",
+      "topic": "Merc_Templar 1_Retreat_3",
+      "en": "Even God would flee this fight!",
+      "tr": "Tanrı bile bu dövüşten kaçardı!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_4",
+      "topic": "Merc_Templar 1_Retreat_4",
+      "en": "I need time to mend!",
+      "tr": "İyileşecek zamana ihtiyacım var!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_5",
+      "topic": "Merc_Templar 1_Retreat_5",
+      "en": "I need time to mend!",
+      "tr": "İyileşecek zamana ihtiyacım var!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_6",
+      "topic": "Merc_Templar 1_Retreat_6",
+      "en": "I need time to mend!",
+      "tr": "İyileşecek zamana ihtiyacım var!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_7",
+      "topic": "Merc_Templar 1_Retreat_7",
+      "en": "Retreating while I still can.",
+      "tr": "Hâlâ yapabilirken geri çekiliyorum."
+    },
+    {
+      "id": "Merc_Templar1_Retreat_8",
+      "topic": "Merc_Templar 1_Retreat_8",
+      "en": "Retreating while I still can.",
+      "tr": "Hâlâ yapabilirken geri çekiliyorum."
+    },
+    {
+      "id": "Merc_Templar1_Retreat_9",
+      "topic": "Merc_Templar 1_Retreat_9",
+      "en": "Retreating while I still can.",
+      "tr": "Hâlâ yapabilirken geri çekiliyorum."
+    },
+    {
+      "id": "Merc_Templar1_Retreat_10",
+      "topic": "Merc_Templar 1_Retreat_10",
+      "en": "I cannae go on!",
+      "tr": "Devam edemiyorum!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_11",
+      "topic": "Merc_Templar 1_Retreat_11",
+      "en": "I cannae go on!",
+      "tr": "Devam edemiyorum!"
+    },
+    {
+      "id": "Merc_Templar1_Retreat_12",
+      "topic": "Merc_Templar 1_Retreat_12",
+      "en": "I cannae go on!",
+      "tr": "Devam edemiyorum!"
+    },
+    {
+      "id": "Merc_Templar1_RogueHarbour",
+      "topic": "Merc_Templar 1_Rogue Harbour",
+      "en": "Godless left and right. Perfect.",
+      "tr": "Sağda solda tanrısızlar. Mükemmel."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_Random",
+      "topic": "Merc_Templar 1_Set To Reserve_Random",
+      "en": "I'll await your call.",
+      "tr": "Çağrını bekleyeceğim."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_2",
+      "topic": "Merc_Templar 1_Set To Reserve_2",
+      "en": "I'll await your call.",
+      "tr": "Çağrını bekleyeceğim."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_3",
+      "topic": "Merc_Templar 1_Set To Reserve_3",
+      "en": "I'll await your call.",
+      "tr": "Çağrını bekleyeceğim."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_4",
+      "topic": "Merc_Templar 1_Set To Reserve_4",
+      "en": "You know where to find me.",
+      "tr": "Beni nerede bulacağını biliyorsun."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_5",
+      "topic": "Merc_Templar 1_Set To Reserve_5",
+      "en": "You know where to find me.",
+      "tr": "Beni nerede bulacağını biliyorsun."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_6",
+      "topic": "Merc_Templar 1_Set To Reserve_6",
+      "en": "You know where to find me.",
+      "tr": "Beni nerede bulacağını biliyorsun."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_7",
+      "topic": "Merc_Templar 1_Set To Reserve_7",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_8",
+      "topic": "Merc_Templar 1_Set To Reserve_8",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "Merc_Templar1_SetToReserve_9",
+      "topic": "Merc_Templar 1_Set To Reserve_9",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_Random",
+      "topic": "Merc_Templar 1_Take Item Generic_Random",
+      "en": "Take it, then. Makes no difference to me.",
+      "tr": "O zaman al. Bana fark etmez."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_2",
+      "topic": "Merc_Templar 1_Take Item Generic_2",
+      "en": "Take it, then. Makes no difference to me.",
+      "tr": "O zaman al. Bana fark etmez."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_3",
+      "topic": "Merc_Templar 1_Take Item Generic_3",
+      "en": "Take it, then. Makes no difference to me.",
+      "tr": "O zaman al. Bana fark etmez."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_4",
+      "topic": "Merc_Templar 1_Take Item Generic_4",
+      "en": "Fine - it's yours. Never liked it anyway.",
+      "tr": "Peki, senin. Zaten hiç sevmemiştim."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_5",
+      "topic": "Merc_Templar 1_Take Item Generic_5",
+      "en": "Fine - it's yours. Never liked it anyway.",
+      "tr": "Peki, senin. Zaten hiç sevmemiştim."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_6",
+      "topic": "Merc_Templar 1_Take Item Generic_6",
+      "en": "Fine - it's yours. Never liked it anyway.",
+      "tr": "Peki, senin. Zaten hiç sevmemiştim."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_7",
+      "topic": "Merc_Templar 1_Take Item Generic_7",
+      "en": "Never been one to disregard the Code. Take it.",
+      "tr": "Code'u hiçe sayan biri olmadım. Al."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_8",
+      "topic": "Merc_Templar 1_Take Item Generic_8",
+      "en": "Never been one to disregard the Code. Take it.",
+      "tr": "Code'u hiçe sayan biri olmadım. Al."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemGeneric_9",
+      "topic": "Merc_Templar 1_Take Item Generic_9",
+      "en": "Never been one to disregard the Code. Take it. ",
+      "tr": "Code'u hiçe sayan biri olmadım. Al."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_Random",
+      "topic": "Merc_Templar 1_Take Item Rare_Random",
+      "en": "You strip me of all I have left, but such is your right.",
+      "tr": "Elimde kalan her şeyi alıyorsun, ama bu senin hakkın."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_2",
+      "topic": "Merc_Templar 1_Take Item Rare_2",
+      "en": "You strip me of all I have left, but such is your right.",
+      "tr": "Elimde kalan her şeyi alıyorsun, ama bu senin hakkın."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_3",
+      "topic": "Merc_Templar 1_Take Item Rare_3",
+      "en": "You strip me of all I have left... Such is your right.",
+      "tr": "Elimde kalan her şeyi alıyorsun... Bu senin hakkın."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_4",
+      "topic": "Merc_Templar 1_Take Item Rare_4",
+      "en": "That's precious to me... Or rather, it <i>{was}.",
+      "tr": "Bu benim için çok kıymetliydi... Ya da daha doğrusu, <i>{kıymetliydi}."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_5",
+      "topic": "Merc_Templar 1_Take Item Rare_5",
+      "en": "That's precious to me... Or rather, it <i>{was}.",
+      "tr": "Bu benim için çok kıymetliydi... Ya da daha doğrusu, <i>{kıymetliydi}."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_6",
+      "topic": "Merc_Templar 1_Take Item Rare_6",
+      "en": "That's precious to me... Or rather, it <i>{was}.",
+      "tr": "Bu benim için çok kıymetliydi... Ya da daha doğrusu, <i>{kıymetliydi}."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_7",
+      "topic": "Merc_Templar 1_Take Item Rare_7",
+      "en": "This meant something to me. Now it's yours.",
+      "tr": "Bu benim için bir şey ifade ediyordu. Artık senin."
+    },
+    {
+      "id": "Merc_Templar1_TakeItemRare_8",
+      "topic": "Merc_Templar 1_Take Item Rare_8",
+      "en": "This meant something to me. Now it's yours.",
+      "tr": "Bu benim için bir şey ifade ediyordu. Artık senin."
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_Random",
+      "topic": "Merc_Templar 1_Ultimate_Random",
+      "en": "Hand of the Godless!",
+      "tr": "Tanrısızların eli!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_2",
+      "topic": "Merc_Templar 1_Ultimate_2",
+      "en": "Hand of the Godless!",
+      "tr": "Tanrısızların eli!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_3",
+      "topic": "Merc_Templar 1_Ultimate_3",
+      "en": "Hand of the Godless!",
+      "tr": "Tanrısızların eli!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_4",
+      "topic": "Merc_Templar 1_Ultimate_4",
+      "en": "You will know true fear!",
+      "tr": "Gerçek korkuyu tadacaksın!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_5",
+      "topic": "Merc_Templar 1_Ultimate_5",
+      "en": "You will know true fear!",
+      "tr": "Gerçek korkuyu tadacaksın!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_6",
+      "topic": "Merc_Templar 1_Ultimate_6",
+      "en": "You will know true fear!",
+      "tr": "Gerçek korkuyu tadacaksın!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_7",
+      "topic": "Merc_Templar 1_Ultimate_7",
+      "en": "I speak for no god!",
+      "tr": "Hiçbir tanrı adına konuşmam!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_8",
+      "topic": "Merc_Templar 1_Ultimate_8",
+      "en": "I speak for no god!",
+      "tr": "Hiçbir tanrı adına konuşmam!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_9",
+      "topic": "Merc_Templar 1_Ultimate_9",
+      "en": "I speak for no god!",
+      "tr": "Hiçbir tanrı adına konuşmam!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_10",
+      "topic": "Merc_Templar 1_Ultimate_10",
+      "en": "Stand and fight!",
+      "tr": "Dur ve dövüş!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_11",
+      "topic": "Merc_Templar 1_Ultimate_11",
+      "en": "Stand and fight!",
+      "tr": "Dur ve dövüş!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_12",
+      "topic": "Merc_Templar 1_Ultimate_12",
+      "en": "Stand and fight!",
+      "tr": "Dur ve dövüş!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_13",
+      "topic": "Merc_Templar 1_Ultimate_13",
+      "en": "Insignificant! ",
+      "tr": "Önemsiz!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_14",
+      "topic": "Merc_Templar 1_Ultimate_14",
+      "en": "Insignificant! ",
+      "tr": "Önemsiz!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_15",
+      "topic": "Merc_Templar 1_Ultimate_15",
+      "en": "Insignificant! ",
+      "tr": "Önemsiz!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_16",
+      "topic": "Merc_Templar 1_Ultimate_16",
+      "en": "Your end comes!",
+      "tr": "Sonun geliyor!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_17",
+      "topic": "Merc_Templar 1_Ultimate_17",
+      "en": "Your end comes!",
+      "tr": "Sonun geliyor!"
+    },
+    {
+      "id": "Merc_Templar1_Ultimate_18",
+      "topic": "Merc_Templar 1_Ultimate_18",
+      "en": "Your end comes!",
+      "tr": "Sonun geliyor!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_Random",
+      "topic": "Merc_Templar 1_Enemy Ultimate_Random",
+      "en": "Hand of the Godless!",
+      "tr": "Tanrısızların eli!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_2",
+      "topic": "Merc_Templar 1_Enemy Ultimate_2",
+      "en": "Hand of the Godless!",
+      "tr": "Tanrısızların eli!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_3",
+      "topic": "Merc_Templar 1_Enemy Ultimate_3",
+      "en": "Hand of the Godless!",
+      "tr": "Tanrısızların eli!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_4",
+      "topic": "Merc_Templar 1_Enemy Ultimate_4",
+      "en": "You will know true fear!",
+      "tr": "Gerçek korkuyu tadacaksın!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_5",
+      "topic": "Merc_Templar 1_Enemy Ultimate_5",
+      "en": "You will know true fear!",
+      "tr": "Gerçek korkuyu tadacaksın!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_6",
+      "topic": "Merc_Templar 1_Enemy Ultimate_6",
+      "en": "You will know true fear!",
+      "tr": "Gerçek korkuyu tadacaksın!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_7",
+      "topic": "Merc_Templar 1_Enemy Ultimate_7",
+      "en": "I speak for no god!",
+      "tr": "Hiçbir tanrı adına konuşmam!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_8",
+      "topic": "Merc_Templar 1_Enemy Ultimate_8",
+      "en": "I speak for no god!",
+      "tr": "Hiçbir tanrı adına konuşmam!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_9",
+      "topic": "Merc_Templar 1_Enemy Ultimate_9",
+      "en": "I speak for no god!",
+      "tr": "Hiçbir tanrı adına konuşmam!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_10",
+      "topic": "Merc_Templar 1_Enemy Ultimate_10",
+      "en": "Stand and fight!",
+      "tr": "Dur ve dövüş!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_11",
+      "topic": "Merc_Templar 1_Enemy Ultimate_11",
+      "en": "Stand and fight!",
+      "tr": "Dur ve dövüş!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_12",
+      "topic": "Merc_Templar 1_Enemy Ultimate_12",
+      "en": "Stand and fight!",
+      "tr": "Dur ve dövüş!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_13",
+      "topic": "Merc_Templar 1_Enemy Ultimate_13",
+      "en": "Insignificant!",
+      "tr": "Önemsiz!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_14",
+      "topic": "Merc_Templar 1_Enemy Ultimate_14",
+      "en": "Insignificant!",
+      "tr": "Önemsiz!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_15",
+      "topic": "Merc_Templar 1_Enemy Ultimate_15",
+      "en": "Insignificant!",
+      "tr": "Önemsiz!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_16",
+      "topic": "Merc_Templar 1_Enemy Ultimate_16",
+      "en": "Your end comes!",
+      "tr": "Sonun geliyor!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_17",
+      "topic": "Merc_Templar 1_Enemy Ultimate_17",
+      "en": "Your end comes!",
+      "tr": "Sonun geliyor!"
+    },
+    {
+      "id": "Merc_Templar1_EnemyUltimate_18",
+      "topic": "Merc_Templar 1_Enemy Ultimate_18",
+      "en": "Your end comes!",
+      "tr": "Sonun geliyor!"
+    }
+  ]
+}

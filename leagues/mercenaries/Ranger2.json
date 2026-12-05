@@ -1,0 +1,1218 @@
+{
+  "npc": "Ranger2",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_Ranger2_Banish_Random",
+      "topic": "Merc_Ranger 2_Banish_Random",
+      "en": "Aw, you're no fun! ",
+      "tr": "Aw, hiç eğlenceli değilsin!"
+    },
+    {
+      "id": "Merc_Ranger2_Banish_2",
+      "topic": "Merc_Ranger 2_Banish_2",
+      "en": "Aw, you're no fun!",
+      "tr": "Aw, hiç eğlenceli değilsin!"
+    },
+    {
+      "id": "Merc_Ranger2_Banish_3",
+      "topic": "Merc_Ranger 2_Banish_3",
+      "en": "Aw, you're no fun!",
+      "tr": "Aw, hiç eğlenceli değilsin!"
+    },
+    {
+      "id": "Merc_Ranger2_Banish_4",
+      "topic": "Merc_Ranger 2_Banish_4",
+      "en": "Fine. I'll go make my own fun elsewhere.",
+      "tr": "Peki. Gidip eğlenceyi başka yerde yaratırım."
+    },
+    {
+      "id": "Merc_Ranger2_Banish_5",
+      "topic": "Merc_Ranger 2_Banish_5",
+      "en": "Fine. I'll go make my own fun elsewhere.",
+      "tr": "Peki. Gidip eğlenceyi başka yerde yaratırım."
+    },
+    {
+      "id": "Merc_Ranger2_Banish_6",
+      "topic": "Merc_Ranger 2_Banish_6",
+      "en": "Fine. I'll go make my own fun elsewhere.",
+      "tr": "Peki. Gidip eğlenceyi başka yerde yaratırım."
+    },
+    {
+      "id": "Merc_Ranger2_Banish_7",
+      "topic": "Merc_Ranger 2_Banish_7",
+      "en": "Suit yourself. I'm better on me own anyhow.",
+      "tr": "Nasıl istersen. Ben zaten yalnız daha iyiyim."
+    },
+    {
+      "id": "Merc_Ranger2_Banish_8",
+      "topic": "Merc_Ranger 2_Banish_8",
+      "en": "Suit yourself. I'm better on me own anyhow.",
+      "tr": "Nasıl istersen. Ben zaten yalnız daha iyiyim."
+    },
+    {
+      "id": "Merc_Ranger2_Banish_9",
+      "topic": "Merc_Ranger 2_Banish_9",
+      "en": "Suit yourself. I'm better on me own anyhow. ",
+      "tr": "Nasıl istersen. Ben zaten yalnız daha iyiyim."
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_Random",
+      "topic": "Merc_Ranger 2_Battle Start_Random",
+      "en": "Start runnin'!",
+      "tr": "Koşmaya başla!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_2",
+      "topic": "Merc_Ranger 2_Battle Start_2",
+      "en": "Start runnin'!",
+      "tr": "Koşmaya başla!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_3",
+      "topic": "Merc_Ranger 2_Battle Start_3",
+      "en": "Start runnin'!",
+      "tr": "Koşmaya başla!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_4",
+      "topic": "Merc_Ranger 2_Battle Start_4",
+      "en": "Time to bag me a kill!",
+      "tr": "Bir ölüm avlama vakti!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_5",
+      "topic": "Merc_Ranger 2_Battle Start_5",
+      "en": "Time to bag me a kill!",
+      "tr": "Bir ölüm avlama vakti!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_6",
+      "topic": "Merc_Ranger 2_Battle Start_6",
+      "en": "Time to bag me a kill!",
+      "tr": "Bir ölüm avlama vakti!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_7",
+      "topic": "Merc_Ranger 2_Battle Start_7",
+      "en": "Try not to scream too much!",
+      "tr": "Fazla bağırmamaya bak!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_8",
+      "topic": "Merc_Ranger 2_Battle Start_8",
+      "en": "Try not to scream too much!",
+      "tr": "Fazla bağırmamaya bak!"
+    },
+    {
+      "id": "Merc_Ranger2_BattleStart_9",
+      "topic": "Merc_Ranger 2_Battle Start_9",
+      "en": "Try not to scream too much!",
+      "tr": "Fazla bağırmamaya bak!"
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_Random",
+      "topic": "Merc_Ranger 2_Change Gear_Random",
+      "en": "Yeah, alright.",
+      "tr": "Evet, tamam."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_2",
+      "topic": "Merc_Ranger 2_Change Gear_2",
+      "en": "Yeah, alright.",
+      "tr": "Evet, tamam."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_3",
+      "topic": "Merc_Ranger 2_Change Gear_3",
+      "en": "Yeah, alright.",
+      "tr": "Evet, tamam."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_4",
+      "topic": "Merc_Ranger 2_Change Gear_4",
+      "en": "Yeah, alright.",
+      "tr": "Evet, tamam."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_5",
+      "topic": "Merc_Ranger 2_Change Gear_5",
+      "en": "Good. Now back to killin'.",
+      "tr": "İyi. Şimdi öldürmeye dönelim."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_6",
+      "topic": "Merc_Ranger 2_Change Gear_6",
+      "en": "Good. Now back to killin'.",
+      "tr": "İyi. Şimdi öldürmeye dönelim."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_7",
+      "topic": "Merc_Ranger 2_Change Gear_7",
+      "en": "Hope it's an upgrade.",
+      "tr": "Umarım daha iyidir."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_8",
+      "topic": "Merc_Ranger 2_Change Gear_8",
+      "en": "Hope it's an upgrade.",
+      "tr": "Umarım daha iyidir."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_9",
+      "topic": "Merc_Ranger 2_Change Gear_9",
+      "en": "Hope it's an upgrade.",
+      "tr": "Umarım daha iyidir."
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_10",
+      "topic": "Merc_Ranger 2_Change Gear_10",
+      "en": "What? No gems?",
+      "tr": "Ne? Gem yok mu?"
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_11",
+      "topic": "Merc_Ranger 2_Change Gear_11",
+      "en": "What? No gems?",
+      "tr": "Ne? Gem yok mu?"
+    },
+    {
+      "id": "Merc_Ranger2_ChangeGear_12",
+      "topic": "Merc_Ranger 2_Change Gear_12",
+      "en": "What? No gems?",
+      "tr": "Ne? Gem yok mu?"
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_Random",
+      "topic": "Merc_Ranger 2_Check Gear_Random",
+      "en": "Hurry up! I'm bored!",
+      "tr": "Çabuk ol! Sıkıldım!"
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_2",
+      "topic": "Merc_Ranger 2_Check Gear_2",
+      "en": "Don't poke around too long.",
+      "tr": "Fazla karıştırma."
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_3",
+      "topic": "Merc_Ranger 2_Check Gear_3",
+      "en": "Don't poke around too long.",
+      "tr": "Fazla karıştırma."
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_4",
+      "topic": "Merc_Ranger 2_Check Gear_4",
+      "en": "Don't poke around too long.",
+      "tr": "Fazla karıştırma."
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_5",
+      "topic": "Merc_Ranger 2_Check Gear_5",
+      "en": "Well? What?",
+      "tr": "Eee? Ne?"
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_6",
+      "topic": "Merc_Ranger 2_Check Gear_6",
+      "en": "Well? What?",
+      "tr": "Eee? Ne?"
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_7",
+      "topic": "Merc_Ranger 2_Check Gear_7",
+      "en": "Well? What?",
+      "tr": "Eee? Ne?"
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_8",
+      "topic": "Merc_Ranger 2_Check Gear_8",
+      "en": "Hurry up! I'm bored!",
+      "tr": "Çabuk ol! Sıkıldım!"
+    },
+    {
+      "id": "Merc_Ranger2_CheckGear_9",
+      "topic": "Merc_Ranger 2_Check Gear_9",
+      "en": "Hurry up! I'm bored!",
+      "tr": "Çabuk ol! Sıkıldım!"
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_Random",
+      "topic": "Merc_Ranger 2_Dismiss_Random",
+      "en": "What!? You serious?",
+      "tr": "Ne!? Cidden mi?"
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_2",
+      "topic": "Merc_Ranger 2_Dismiss_2",
+      "en": "What!? You serious?",
+      "tr": "Ne!? Cidden mi?"
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_3",
+      "topic": "Merc_Ranger 2_Dismiss_3",
+      "en": "What!? You serious?",
+      "tr": "Ne!? Cidden mi?"
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_4",
+      "topic": "Merc_Ranger 2_Dismiss_4",
+      "en": "Don't come cryin' when it all goes to shite.",
+      "tr": "Her şey boka sarınca ağlayarak gelme."
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_5",
+      "topic": "Merc_Ranger 2_Dismiss_5",
+      "en": "Don't come cryin' when it all goes to shite.",
+      "tr": "Her şey boka sarınca ağlayarak gelme."
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_6",
+      "topic": "Merc_Ranger 2_Dismiss_6",
+      "en": "Don't come cryin' when it all goes to shite.",
+      "tr": "Her şey boka sarınca ağlayarak gelme."
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_7",
+      "topic": "Merc_Ranger 2_Dismiss_7",
+      "en": "Didn't fancy stickin' around anyhow.",
+      "tr": "Zaten burada kalmak istemiyordum."
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_8",
+      "topic": "Merc_Ranger 2_Dismiss_8",
+      "en": "Didn't fancy stickin' around anyhow.",
+      "tr": "Zaten burada kalmak istemiyordum."
+    },
+    {
+      "id": "Merc_Ranger2_Dismiss_9",
+      "topic": "Merc_Ranger 2_Dismiss_9",
+      "en": "Didn't fancy stickin' around anyhow.",
+      "tr": "Zaten burada kalmak istemiyordum."
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_Random",
+      "topic": "Merc_Ranger 2_First Approach_Random",
+      "en": "My gems and I'll make short work of you!",
+      "tr": "Gemlerim ve ben seni çabucak hallederiz!"
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_2",
+      "topic": "Merc_Ranger 2_First Approach_2",
+      "en": "My gems and I'll make short work of you!",
+      "tr": "Gemlerim ve ben seni çabucak hallederiz!"
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_3",
+      "topic": "Merc_Ranger 2_First Approach_3",
+      "en": "My gems and I'll make short work of you!",
+      "tr": "Gemlerim ve ben seni çabucak hallederiz!"
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_4",
+      "topic": "Merc_Ranger 2_First Approach_4",
+      "en": "You're not Cyaxan, are you? I'd hate to have to be nice.",
+      "tr": "Cyaxan değilsin, değil mi? Nazik olmak zorunda kalmak istemem."
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_5",
+      "topic": "Merc_Ranger 2_First Approach_5",
+      "en": "You're not Cyaxan, are you? I'd hate to have to be nice.",
+      "tr": "Cyaxan değilsin, değil mi? Nazik olmak zorunda kalmak istemem."
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_6",
+      "topic": "Merc_Ranger 2_First Approach_6",
+      "en": "You're not Cyaxan, are you? I'd hate to have to be nice.",
+      "tr": "Cyaxan değilsin, değil mi? Nazik olmak zorunda kalmak istemem."
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_7",
+      "topic": "Merc_Ranger 2_First Approach_7",
+      "en": "Were we back in Trarthus, you'd already be dead!",
+      "tr": "Trarthus'ta olsaydık çoktan ölmüştün!"
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_8",
+      "topic": "Merc_Ranger 2_First Approach_8",
+      "en": "Were we back in Trarthus, you'd already be dead! Ha!",
+      "tr": "Trarthus'ta olsaydık çoktan ölmüştün! Ha!"
+    },
+    {
+      "id": "Merc_Ranger2_FirstApproach_9",
+      "topic": "Merc_Ranger 2_First Approach_9",
+      "en": "Were we back in Trarthus, you'd already be dead! Haha!",
+      "tr": "Trarthus'ta olsaydık çoktan ölmüştün! Haha!"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_Random",
+      "topic": "Merc_Ranger 2_Inspect_Random",
+      "en": "What'll it be, then?",
+      "tr": "Ne olacak peki?"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_2",
+      "topic": "Merc_Ranger 2_Inspect_2",
+      "en": "What'll it be, then?",
+      "tr": "Ne olacak peki?"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_3",
+      "topic": "Merc_Ranger 2_Inspect_3",
+      "en": "What'll it be, then?",
+      "tr": "Ne olacak peki?"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_4",
+      "topic": "Merc_Ranger 2_Inspect_4",
+      "en": "Get on with it!",
+      "tr": "Hadi bitir şu işi!"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_5",
+      "topic": "Merc_Ranger 2_Inspect_5",
+      "en": "Get on with it!",
+      "tr": "Hadi bitir şu işi!"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_6",
+      "topic": "Merc_Ranger 2_Inspect_6",
+      "en": "Get on with it!",
+      "tr": "Hadi bitir şu işi!"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_7",
+      "topic": "Merc_Ranger 2_Inspect_7",
+      "en": "Well...? Haven't got all day!",
+      "tr": "Eee...? Bütün günüm yok!"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_8",
+      "topic": "Merc_Ranger 2_Inspect_8",
+      "en": "Well...? Haven't got all day!",
+      "tr": "Eee...? Bütün günüm yok!"
+    },
+    {
+      "id": "Merc_Ranger2_Inspect_9",
+      "topic": "Merc_Ranger 2_Inspect_9",
+      "en": "Well...? Haven't got all day!",
+      "tr": "Eee...? Bütün günüm yok!"
+    },
+    {
+      "id": "Merc_Ranger2_InspectNotable_Random",
+      "topic": "Merc_Ranger 2_Inspect Notable_Random",
+      "en": "Shoot first, shoot last - that's the Cyaxan way. ",
+      "tr": "Önce vur, en son vur, Cyaxan usulü bu."
+    },
+    {
+      "id": "Merc_Ranger2_InspectNotable_2",
+      "topic": "Merc_Ranger 2_Inspect Notable_2",
+      "en": "Shoot first, shoot last - that's the Cyaxan way. ",
+      "tr": "Önce vur, en son vur, Cyaxan usulü bu."
+    },
+    {
+      "id": "Merc_Ranger2_InspectNotable_3",
+      "topic": "Merc_Ranger 2_Inspect Notable_3",
+      "en": "Think you can go shot for shot with a Cyaxan? Good luck with that.",
+      "tr": "Bir Cyaxan'la atış atışa gidebileceğini mi sanıyorsun? Bol şans."
+    },
+    {
+      "id": "Merc_Ranger2_InspectNotable_4",
+      "topic": "Merc_Ranger 2_Inspect Notable_4",
+      "en": "Think you can go shot for shot with a Cyaxan? Ha! Good luck with that.",
+      "tr": "Bir Cyaxan'la atış atışa gidebileceğini mi sanıyorsun? Ha! Bol şans."
+    },
+    {
+      "id": "Merc_Ranger2_InspectNotable_5",
+      "topic": "Merc_Ranger 2_Inspect Notable_5",
+      "en": "Think you can go shot for shot with a Cyaxan? Ha! Good luck with that.",
+      "tr": "Bir Cyaxan'la atış atışa gidebileceğini mi sanıyorsun? Ha! Bol şans."
+    },
+    {
+      "id": "Merc_Ranger2_InspectNotable_6",
+      "topic": "Merc_Ranger 2_Inspect Notable_6",
+      "en": "If you knew my family, you'd already be runnin'.",
+      "tr": "Ailemi tanısaydın, şimdiye kaçıyor olurdun."
+    },
+    {
+      "id": "Merc_Ranger2_InspectNotable_7",
+      "topic": "Merc_Ranger 2_Inspect Notable_7",
+      "en": "If you knew my family, you'd already be runnin'.",
+      "tr": "Ailemi tanısaydın, şimdiye kaçıyor olurdun."
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_Random",
+      "topic": "Merc_Ranger 2_Join Party_Random",
+      "en": "Well, well. Looks like you get to tell me where to shoot. ",
+      "tr": "Bakın bakın. Nereye ateş edeceğimi sen söyleyeceksin demek."
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_2",
+      "topic": "Merc_Ranger 2_Join Party_2",
+      "en": "Well, well. Looks like you get to tell me where to shoot. ",
+      "tr": "Bakın bakın. Nereye ateş edeceğimi sen söyleyeceksin demek."
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_3",
+      "topic": "Merc_Ranger 2_Join Party_3",
+      "en": "Well, well. Looks like you get to tell me where to shoot. ",
+      "tr": "Bakın bakın. Nereye ateş edeceğimi sen söyleyeceksin demek."
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_4",
+      "topic": "Merc_Ranger 2_Join Party_4",
+      "en": "Can't bloody believe it! Alright, you win.",
+      "tr": "İnanamıyorum! Peki, sen kazandın."
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_5",
+      "topic": "Merc_Ranger 2_Join Party_5",
+      "en": "Can't bloody believe it! Alright, you win.",
+      "tr": "İnanamıyorum! Peki, sen kazandın."
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_6",
+      "topic": "Merc_Ranger 2_Join Party_6",
+      "en": "Can't bloody believe it! Alright, you win.",
+      "tr": "İnanamıyorum! Peki, sen kazandın."
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_7",
+      "topic": "Merc_Ranger 2_Join Party_7",
+      "en": "Alright, partners it is. Now let's cause some chaos!",
+      "tr": "Pekâlâ, ortağız o zaman. Şimdi biraz kaos çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_8",
+      "topic": "Merc_Ranger 2_Join Party_8",
+      "en": "Alright, partners it is. Now let's cause some chaos!",
+      "tr": "Pekâlâ, ortağız o zaman. Şimdi biraz kaos çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_JoinParty_9",
+      "topic": "Merc_Ranger 2_Join Party_9",
+      "en": "Alright, partners it is. Now let's cause some chaos!",
+      "tr": "Pekâlâ, ortağız o zaman. Şimdi biraz kaos çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_Random",
+      "topic": "Merc_Ranger 2_Kill Unique_Random",
+      "en": "Let's do that again!",
+      "tr": "Bir daha yapalım!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_2",
+      "topic": "Merc_Ranger 2_Kill Unique_2",
+      "en": "Let's do that again!",
+      "tr": "Bir daha yapalım!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_3",
+      "topic": "Merc_Ranger 2_Kill Unique_3",
+      "en": "Let's do that again!",
+      "tr": "Bir daha yapalım!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_4",
+      "topic": "Merc_Ranger 2_Kill Unique_4",
+      "en": "That was fun!",
+      "tr": "Çok eğlenceliydi!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_5",
+      "topic": "Merc_Ranger 2_Kill Unique_5",
+      "en": "That was fun!",
+      "tr": "Çok eğlenceliydi!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_6",
+      "topic": "Merc_Ranger 2_Kill Unique_6",
+      "en": "Ooh, that was fun!",
+      "tr": "Ooh, çok eğlenceliydi!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_7",
+      "topic": "Merc_Ranger 2_Kill Unique_7",
+      "en": "Ha! Clean kill! ",
+      "tr": "Ha! Temiz öldürme!"
+    },
+    {
+      "id": "Merc_Ranger2_KillUnique_8",
+      "topic": "Merc_Ranger 2_Kill Unique_8",
+      "en": "Ha! Clean kill! ",
+      "tr": "Ha! Temiz öldürme!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_Random",
+      "topic": "Merc_Ranger 2_Player Dies_Random",
+      "en": "You bloody fool!",
+      "tr": "Seni kahrolası aptal!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_2",
+      "topic": "Merc_Ranger 2_Player Dies_2",
+      "en": "Ha! You bloody fool!",
+      "tr": "Ha! Seni kahrolası aptal!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_3",
+      "topic": "Merc_Ranger 2_Player Dies_3",
+      "en": "Haha! You bloody fool!",
+      "tr": "Haha! Seni kahrolası aptal!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_4",
+      "topic": "Merc_Ranger 2_Player Dies_4",
+      "en": "Are you... dead?",
+      "tr": "Sen... öldün mü?"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_5",
+      "topic": "Merc_Ranger 2_Player Dies_5",
+      "en": "Are you... dead?",
+      "tr": "Sen... öldün mü?"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_6",
+      "topic": "Merc_Ranger 2_Player Dies_6",
+      "en": "Are you... dead?",
+      "tr": "Sen... öldün mü?"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_7",
+      "topic": "Merc_Ranger 2_Player Dies_7",
+      "en": "Are you... dead?",
+      "tr": "Sen... öldün mü?"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_8",
+      "topic": "Merc_Ranger 2_Player Dies_8",
+      "en": "Ahh... Figures.",
+      "tr": "Ahh... Tahmin etmeliydim."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_9",
+      "topic": "Merc_Ranger 2_Player Dies_9",
+      "en": "Ugh... Figures.",
+      "tr": "Ugh... Tahmin etmeliydim."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerDies_10",
+      "topic": "Merc_Ranger 2_Player Dies_10",
+      "en": "Ahh... Figures.",
+      "tr": "Ahh... Tahmin etmeliydim."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_Random",
+      "topic": "Merc_Ranger 2_Player Kill_Random",
+      "en": "Now let's have a look at those virtue gems...",
+      "tr": "Şimdi şu virtue gemlerine bir bakalım..."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_2",
+      "topic": "Merc_Ranger 2_Player Kill_2",
+      "en": "Now let's have a look at those virtue gems...",
+      "tr": "Şimdi şu virtue gemlerine bir bakalım..."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_3",
+      "topic": "Merc_Ranger 2_Player Kill_3",
+      "en": "Now let's have a look at those virtue gems...",
+      "tr": "Şimdi şu virtue gemlerine bir bakalım..."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_4",
+      "topic": "Merc_Ranger 2_Player Kill_4",
+      "en": "Well, that was fun!",
+      "tr": "Eh, eğlenceliydi!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_5",
+      "topic": "Merc_Ranger 2_Player Kill_5",
+      "en": "Well, that was fun!",
+      "tr": "Eh, eğlenceliydi!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_6",
+      "topic": "Merc_Ranger 2_Player Kill_6",
+      "en": "Well, that was fun!",
+      "tr": "Eh, eğlenceliydi!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_7",
+      "topic": "Merc_Ranger 2_Player Kill_7",
+      "en": "Almost had me! ... Well, not really.",
+      "tr": "Neredeyse beni yakalıyordun! ... Şey, pek değil."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_8",
+      "topic": "Merc_Ranger 2_Player Kill_8",
+      "en": "Almost had me! ... Well, not really.",
+      "tr": "Neredeyse beni yakalıyordun! ... Şey, pek değil."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerKill_9",
+      "topic": "Merc_Ranger 2_Player Kill_9",
+      "en": "Almost had me! ... Well, not really.",
+      "tr": "Neredeyse beni yakalıyordun! ... Şey, pek değil."
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_Random",
+      "topic": "Merc_Ranger 2_Player Retreat_Random",
+      "en": "Do I smell or somethin'?",
+      "tr": "Kokuyor muyum ne?"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_2",
+      "topic": "Merc_Ranger 2_Player Retreat_2",
+      "en": "Do I smell or somethin'?",
+      "tr": "Kokuyor muyum ne?"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_3",
+      "topic": "Merc_Ranger 2_Player Retreat_3",
+      "en": "Do I smell or somethin'?",
+      "tr": "Kokuyor muyum ne?"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_4",
+      "topic": "Merc_Ranger 2_Player Retreat_4",
+      "en": "More gems for me, then!",
+      "tr": "O zaman gemler bana!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_5",
+      "topic": "Merc_Ranger 2_Player Retreat_5",
+      "en": "More gems for me, then!",
+      "tr": "O zaman gemler bana!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_6",
+      "topic": "Merc_Ranger 2_Player Retreat_6",
+      "en": "More gems for me, then!",
+      "tr": "O zaman gemler bana!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_7",
+      "topic": "Merc_Ranger 2_Player Retreat_7",
+      "en": "Ugh. Bor-ing!",
+      "tr": "Off. Sııı-kıcı!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_8",
+      "topic": "Merc_Ranger 2_Player Retreat_8",
+      "en": "Ugh. Bor-ing!",
+      "tr": "Off. Sııı-kıcı!"
+    },
+    {
+      "id": "Merc_Ranger2_PlayerRetreat_9",
+      "topic": "Merc_Ranger 2_Player Retreat_9",
+      "en": "Ugh. Bor-ing!",
+      "tr": "Off. Sııı-kıcı!"
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_Random",
+      "topic": "Merc_Ranger 2_Rehire_Random",
+      "en": "Good as new! ",
+      "tr": "Yeni gibiyim!"
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_2",
+      "topic": "Merc_Ranger 2_Rehire_2",
+      "en": "Good as new! ",
+      "tr": "Yeni gibiyim!"
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_3",
+      "topic": "Merc_Ranger 2_Rehire_3",
+      "en": "Good as new! ",
+      "tr": "Yeni gibiyim!"
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_4",
+      "topic": "Merc_Ranger 2_Rehire_4",
+      "en": "Back to it! Cyaxan's don't quit! ",
+      "tr": "Işe dönelim! Cyaxanlar pes etmez!"
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_5",
+      "topic": "Merc_Ranger 2_Rehire_5",
+      "en": "Back to it! Cyaxan's don't quit! ",
+      "tr": "Işe dönelim! Cyaxanlar pes etmez!"
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_6",
+      "topic": "Merc_Ranger 2_Rehire_6",
+      "en": "Back to it! Cyaxan's don't quit! ",
+      "tr": "Işe dönelim! Cyaxanlar pes etmez!"
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_7",
+      "topic": "Merc_Ranger 2_Rehire_7",
+      "en": "I'm itchin' to get back out there.",
+      "tr": "Tekrar dışarı çıkmak için can atıyorum."
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_8",
+      "topic": "Merc_Ranger 2_Rehire_8",
+      "en": "I'm itchin' to get back out there.",
+      "tr": "Tekrar dışarı çıkmak için can atıyorum."
+    },
+    {
+      "id": "Merc_Ranger2_Rehire_9",
+      "topic": "Merc_Ranger 2_Rehire_9",
+      "en": "I'm itchin' to get back out there.",
+      "tr": "Tekrar dışarı çıkmak için can atıyorum."
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_Random",
+      "topic": "Merc_Ranger 2_Retreat_Random",
+      "en": "Need to sit this out!",
+      "tr": "Bu turu oturmam lazım!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_2",
+      "topic": "Merc_Ranger 2_Retreat_2",
+      "en": "Need to sit this out!",
+      "tr": "Bu turu oturmam lazım!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_3",
+      "topic": "Merc_Ranger 2_Retreat_3",
+      "en": "Need to sit this out!",
+      "tr": "Bu turu oturmam lazım!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_4",
+      "topic": "Merc_Ranger 2_Retreat_4",
+      "en": "Try not to cock it up! ",
+      "tr": "Rezil etme!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_5",
+      "topic": "Merc_Ranger 2_Retreat_5",
+      "en": "Try not to cock it up! ",
+      "tr": "Rezil etme!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_6",
+      "topic": "Merc_Ranger 2_Retreat_6",
+      "en": "Try not to cock it up! ",
+      "tr": "Rezil etme!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_7",
+      "topic": "Merc_Ranger 2_Retreat_7",
+      "en": "Feel like shite - good luck!",
+      "tr": "Kendimi boktan hissediyorum, bol şans!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_8",
+      "topic": "Merc_Ranger 2_Retreat_8",
+      "en": "Feel like shite - good luck!",
+      "tr": "Kendimi boktan hissediyorum, bol şans!"
+    },
+    {
+      "id": "Merc_Ranger2_Retreat_9",
+      "topic": "Merc_Ranger 2_Retreat_9",
+      "en": "Feel like shite - good luck!",
+      "tr": "Kendimi boktan hissediyorum, bol şans!"
+    },
+    {
+      "id": "Merc_Ranger2_RogueHarbour",
+      "topic": "Merc_Ranger 2_Rogue Harbour",
+      "en": "Underbelly street rats! Just like home!",
+      "tr": "Alt sınıf sokak fareleri! Tıpkı evdeki gibi!"
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_Random",
+      "topic": "Merc_Ranger 2_Set To Reserve_Random",
+      "en": "I'll try not to take it personally.",
+      "tr": "Kişisel almamaya çalışacağım."
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_2",
+      "topic": "Merc_Ranger 2_Set To Reserve_2",
+      "en": "I'll try not to take it personally.",
+      "tr": "Kişisel almamaya çalışacağım."
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_3",
+      "topic": "Merc_Ranger 2_Set To Reserve_3",
+      "en": "I'll try not to take it personally.",
+      "tr": "Kişisel almamaya çalışacağım."
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_4",
+      "topic": "Merc_Ranger 2_Set To Reserve_4",
+      "en": "Alright... but you won't get better than me.",
+      "tr": "Peki... ama benden iyisini bulamazsın."
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_5",
+      "topic": "Merc_Ranger 2_Set To Reserve_5",
+      "en": "Alright... but you won't get better than me.",
+      "tr": "Peki... ama benden iyisini bulamazsın."
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_6",
+      "topic": "Merc_Ranger 2_Set To Reserve_6",
+      "en": "Alright... but you won't get better than me.",
+      "tr": "Peki... ama benden iyisini bulamazsın."
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_7",
+      "topic": "Merc_Ranger 2_Set To Reserve_7",
+      "en": "Who's dumb enough to take my spot?",
+      "tr": "Benim yerimi alacak kadar aptal kim?"
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_8",
+      "topic": "Merc_Ranger 2_Set To Reserve_8",
+      "en": "Who's dumb enough to take my spot?",
+      "tr": "Benim yerimi alacak kadar aptal kim?"
+    },
+    {
+      "id": "Merc_Ranger2_SetToReserve_9",
+      "topic": "Merc_Ranger 2_Set To Reserve_9",
+      "en": "Who's dumb enough to take my spot?",
+      "tr": "Benim yerimi alacak kadar aptal kim?"
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_Random",
+      "topic": "Merc_Ranger 2_Take Item Generic_Random",
+      "en": "Ugh... fine. Happy now? ",
+      "tr": "Off... peki. Memnun musun?"
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_2",
+      "topic": "Merc_Ranger 2_Take Item Generic_2",
+      "en": "Ugh... fine. Happy now? ",
+      "tr": "Off... peki. Memnun musun?"
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_3",
+      "topic": "Merc_Ranger 2_Take Item Generic_3",
+      "en": "Ugh... fine. Happy now? ",
+      "tr": "Off... peki. Memnun musun?"
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_4",
+      "topic": "Merc_Ranger 2_Take Item Generic_4",
+      "en": "Trarthan Code, innit? Loser pays up.",
+      "tr": "Trarthan Code, değil mi? Kaybeden öder."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_5",
+      "topic": "Merc_Ranger 2_Take Item Generic_5",
+      "en": "Trarthan Code, innit? Loser pays up.",
+      "tr": "Trarthan Code, değil mi? Kaybeden öder."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_6",
+      "topic": "Merc_Ranger 2_Take Item Generic_6",
+      "en": "Trarthan Code, innit? Loser pays up.",
+      "tr": "Trarthan Code, değil mi? Kaybeden öder."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_7",
+      "topic": "Merc_Ranger 2_Take Item Generic_7",
+      "en": "If you're <i>{that} desperate... have it.",
+      "tr": "<i>{O kadar} çaresizsen... al."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_8",
+      "topic": "Merc_Ranger 2_Take Item Generic_8",
+      "en": "If you're <i>{that} desperate... have it.",
+      "tr": "<i>{O kadar} çaresizsen... al."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemGeneric_9",
+      "topic": "Merc_Ranger 2_Take Item Generic_9",
+      "en": "If you're <i>{that} desperate... have it.",
+      "tr": "<i>{O kadar} çaresizsen... al."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_Random",
+      "topic": "Merc_Ranger 2_Take Item Rare_Random",
+      "en": "No way! Ugh... Just take it. ",
+      "tr": "Hayır ya! Off... Al şunu."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_2",
+      "topic": "Merc_Ranger 2_Take Item Rare_2",
+      "en": "No way! Ugh... Just take it. ",
+      "tr": "Hayır ya! Off... Al şunu."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_3",
+      "topic": "Merc_Ranger 2_Take Item Rare_3",
+      "en": "No way! Ugh... Just take it. ",
+      "tr": "Hayır ya! Off... Al şunu."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_4",
+      "topic": "Merc_Ranger 2_Take Item Rare_4",
+      "en": "Could just shoot you... but I'm feelin' generous. ",
+      "tr": "Seni vurabilirdim... ama cömertim bugün."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_5",
+      "topic": "Merc_Ranger 2_Take Item Rare_5",
+      "en": "Could just shoot you... but I'm feelin' generous. ",
+      "tr": "Seni vurabilirdim... ama cömertim bugün."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_6",
+      "topic": "Merc_Ranger 2_Take Item Rare_6",
+      "en": "Could just shoot you... but I'm feelin' generous. ",
+      "tr": "Seni vurabilirdim... ama cömertim bugün."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_7",
+      "topic": "Merc_Ranger 2_Take Item Rare_7",
+      "en": "Fine, you win. But keep your gob shut.",
+      "tr": "Peki, kazandın. Ama çeneni kapalı tut."
+    },
+    {
+      "id": "Merc_Ranger2_TakeItemRare_8",
+      "topic": "Merc_Ranger 2_Take Item Rare_8",
+      "en": "Fine, you win. But keep your gob shut.",
+      "tr": "Peki, kazandın. Ama çeneni kapalı tut."
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_Random",
+      "topic": "Merc_Ranger 2_Ultimate_Random",
+      "en": "Catch this, scum!",
+      "tr": "Tut şunu, pislik!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_2",
+      "topic": "Merc_Ranger 2_Ultimate_2",
+      "en": "Catch this, scum!",
+      "tr": "Tut şunu, pislik!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_3",
+      "topic": "Merc_Ranger 2_Ultimate_3",
+      "en": "Catch this, scum!",
+      "tr": "Tut şunu, pislik!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_4",
+      "topic": "Merc_Ranger 2_Ultimate_4",
+      "en": "Die, ya bastard!",
+      "tr": "Geber, piç!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_5",
+      "topic": "Merc_Ranger 2_Ultimate_5",
+      "en": "Die, ya bastard!",
+      "tr": "Geber, piç!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_6",
+      "topic": "Merc_Ranger 2_Ultimate_6",
+      "en": "Die, ya bastard!",
+      "tr": "Geber, piç!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_7",
+      "topic": "Merc_Ranger 2_Ultimate_7",
+      "en": "Don't bother dodgin'! ",
+      "tr": "Kaçmaya uğraşma!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_8",
+      "topic": "Merc_Ranger 2_Ultimate_8",
+      "en": "Don't bother dodgin'! ",
+      "tr": "Kaçmaya uğraşma!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_9",
+      "topic": "Merc_Ranger 2_Ultimate_9",
+      "en": "Don't bother dodgin'! ",
+      "tr": "Kaçmaya uğraşma!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_10",
+      "topic": "Merc_Ranger 2_Ultimate_10",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_11",
+      "topic": "Merc_Ranger 2_Ultimate_11",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_12",
+      "topic": "Merc_Ranger 2_Ultimate_12",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_13",
+      "topic": "Merc_Ranger 2_Ultimate_13",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_14",
+      "topic": "Merc_Ranger 2_Ultimate_14",
+      "en": "Bleed for me!",
+      "tr": "Benim için kanamak!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_15",
+      "topic": "Merc_Ranger 2_Ultimate_15",
+      "en": "Bleed for me!",
+      "tr": "Benim için kanamak!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_16",
+      "topic": "Merc_Ranger 2_Ultimate_16",
+      "en": "Bleed for me!",
+      "tr": "Benim için kanamak!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_17",
+      "topic": "Merc_Ranger 2_Ultimate_17",
+      "en": "Let's make a mess!",
+      "tr": "Pislik çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_18",
+      "topic": "Merc_Ranger 2_Ultimate_18",
+      "en": "Let's make a mess!",
+      "tr": "Pislik çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_Ultimate_19",
+      "topic": "Merc_Ranger 2_Ultimate_19",
+      "en": "Let's make a mess!",
+      "tr": "Pislik çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_Vinderi",
+      "topic": "Merc_Ranger 2_Vinderi",
+      "en": "I'd like a word or two with Vinderi... We could make quite a mess!",
+      "tr": "Vinderi'yle bir iki kelam etmek isterim... Büyük pislik çıkarabiliriz!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_Random",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_Random",
+      "en": "Catch this, scum!",
+      "tr": "Tut şunu, pislik!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_2",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_2",
+      "en": "Catch this, scum!",
+      "tr": "Tut şunu, pislik!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_3",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_3",
+      "en": "Catch this, scum!",
+      "tr": "Tut şunu, pislik!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_4",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_4",
+      "en": "Die, ya bastard!",
+      "tr": "Geber, piç!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_5",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_5",
+      "en": "Die, ya bastard!",
+      "tr": "Geber, piç!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_6",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_6",
+      "en": "Die, ya bastard!",
+      "tr": "Geber, piç!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_7",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_7",
+      "en": "Don't bother dodgin'!",
+      "tr": "Kaçmaya uğraşma!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_8",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_8",
+      "en": "Don't bother dodgin'!",
+      "tr": "Kaçmaya uğraşma!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_9",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_9",
+      "en": "Don't bother dodgin'!",
+      "tr": "Kaçmaya uğraşma!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_10",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_10",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_11",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_11",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_12",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_12",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_13",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_13",
+      "en": "Right in the guts!",
+      "tr": "Tam karnına!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_14",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_14",
+      "en": "Bleed for me!",
+      "tr": "Benim için kanamak!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_15",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_15",
+      "en": "Bleed for me!",
+      "tr": "Benim için kanamak!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_16",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_16",
+      "en": "Bleed for me!",
+      "tr": "Benim için kanamak!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_17",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_17",
+      "en": "Let's make a mess!",
+      "tr": "Pislik çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_18",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_18",
+      "en": "Let's make a mess!",
+      "tr": "Pislik çıkaralım!"
+    },
+    {
+      "id": "Merc_Ranger2_EnemyUltimate_19",
+      "topic": "Merc_Ranger 2_Enemy Ultimate_19",
+      "en": "Let's make a mess!",
+      "tr": "Pislik çıkaralım!"
+    }
+  ]
+}

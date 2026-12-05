@@ -165,7 +165,6 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
 |-----|---------|-------|
-| `mercenaries` | 0 / 3015 | ⏳ Bekliyor |
 | `heist` | 0 / 2630 | ⏳ Bekliyor |
 | `betrayal` | 11 / 2404 | 🚧 Devam ediyor |
 | `maven` | 0 / 2170 | ⏳ Bekliyor |
@@ -187,6 +186,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `expedition` | 807 / 807 | ✅ Tamamlandı |
 | `affliction` | 323 / 323 | ✅ Tamamlandı |
 | `necropolis` | 166 / 166 | ✅ Tamamlandı |
+| `mercenaries` | 3015 / 3015 | ✅ Tamamlandı |
 | `mirage` | 414 / 414 | ✅ Tamamlandı |
 | `deepwater` | 827 / 827 | ✅ Tamamlandı |
 | `abyss` | 3 / 3 | ✅ Tamamlandı |

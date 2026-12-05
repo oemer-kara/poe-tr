@@ -1,0 +1,1032 @@
+{
+  "npc": "DuelistDW",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_DW_BattleStart_Random",
+      "topic": "Merc_DW_Battle Start_Random",
+      "en": "Alright then - come on!",
+      "tr": "Pekâlâ, gel bakalım!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_2",
+      "topic": "Merc_DW_Battle Start_2",
+      "en": "Alright then - come on!",
+      "tr": "Pekâlâ, gel bakalım!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_3",
+      "topic": "Merc_DW_Battle Start_3",
+      "en": "Alright then - come on!",
+      "tr": "Pekâlâ, gel bakalım!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_4",
+      "topic": "Merc_DW_Battle Start_4",
+      "en": "You asked for it!",
+      "tr": "İstedin, buldun!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_5",
+      "topic": "Merc_DW_Battle Start_5",
+      "en": "You asked for it!",
+      "tr": "İstedin, buldun!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_6",
+      "topic": "Merc_DW_Battle Start_6",
+      "en": "You asked for it!",
+      "tr": "İstedin, buldun!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_7",
+      "topic": "Merc_DW_Battle Start_7",
+      "en": "Bring it on, landlubber! ",
+      "tr": "Hadi gel, kara sıçanı!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_8",
+      "topic": "Merc_DW_Battle Start_8",
+      "en": "Bring it on, landlubber! ",
+      "tr": "Hadi gel, kara sıçanı!"
+    },
+    {
+      "id": "Merc_DW_BattleStart_9",
+      "topic": "Merc_DW_Battle Start_9",
+      "en": "Bring it on, landlubber! ",
+      "tr": "Hadi gel, kara sıçanı!"
+    },
+    {
+      "id": "Merc_DW_ChangeGear_Random",
+      "topic": "Merc_DW_Change Gear_Random",
+      "en": "What you say goes. ",
+      "tr": "Sen ne dersen o."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_2",
+      "topic": "Merc_DW_Change Gear_2",
+      "en": "What you say goes. ",
+      "tr": "Sen ne dersen o."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_3",
+      "topic": "Merc_DW_Change Gear_3",
+      "en": "What you say goes. ",
+      "tr": "Sen ne dersen o."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_4",
+      "topic": "Merc_DW_Change Gear_4",
+      "en": "As you wish.",
+      "tr": "Nasıl istersen."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_5",
+      "topic": "Merc_DW_Change Gear_5",
+      "en": "As you wish.",
+      "tr": "Nasıl istersen."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_6",
+      "topic": "Merc_DW_Change Gear_6",
+      "en": "As you wish.",
+      "tr": "Nasıl istersen."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_7",
+      "topic": "Merc_DW_Change Gear_7",
+      "en": "Oh, alright then.",
+      "tr": "Ah, peki öyleyse."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_8",
+      "topic": "Merc_DW_Change Gear_8",
+      "en": "Oh, alright then.",
+      "tr": "Ah, peki öyleyse."
+    },
+    {
+      "id": "Merc_DW_ChangeGear_9",
+      "topic": "Merc_DW_Change Gear_9",
+      "en": "Oh, alright then.",
+      "tr": "Ah, peki öyleyse."
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_Random",
+      "topic": "Merc_DW_Defeated Banish_Random",
+      "en": "Back to the ocean I go.",
+      "tr": "Okyanusa geri dönüyorum."
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_2",
+      "topic": "Merc_DW_Defeated Banish_2",
+      "en": "Back to the ocean I go.",
+      "tr": "Okyanusa geri dönüyorum."
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_3",
+      "topic": "Merc_DW_Defeated Banish_3",
+      "en": "Back to the ocean I go.",
+      "tr": "Okyanusa geri dönüyorum."
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_4",
+      "topic": "Merc_DW_Defeated Banish_4",
+      "en": "All that, just to send me away? ",
+      "tr": "Bunca şey sırf beni göndermek için mi?"
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_5",
+      "topic": "Merc_DW_Defeated Banish_5",
+      "en": "All that, just to send me away? ",
+      "tr": "Bunca şey sırf beni göndermek için mi?"
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_6",
+      "topic": "Merc_DW_Defeated Banish_6",
+      "en": "All that, just to send me away? ",
+      "tr": "Bunca şey sırf beni göndermek için mi?"
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_7",
+      "topic": "Merc_DW_Defeated Banish_7",
+      "en": "Hm. Gladly.  ",
+      "tr": "Hm. Memnuniyetle."
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_8",
+      "topic": "Merc_DW_Defeated Banish_8",
+      "en": "Hm. Gladly.  ",
+      "tr": "Hm. Memnuniyetle."
+    },
+    {
+      "id": "Merc_DW_DefeatedBanish_9",
+      "topic": "Merc_DW_Defeated Banish_9",
+      "en": "Hm. Gladly.  ",
+      "tr": "Hm. Memnuniyetle."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_Random",
+      "topic": "Merc_DW_Defeated Join_Random",
+      "en": "Guess we're partners now. ",
+      "tr": "Sanırım artık ortağız."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_2",
+      "topic": "Merc_DW_Defeated Join_2",
+      "en": "Guess we're partners now. ",
+      "tr": "Sanırım artık ortağız."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_3",
+      "topic": "Merc_DW_Defeated Join_3",
+      "en": "Guess we're partners now. ",
+      "tr": "Sanırım artık ortağız."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_4",
+      "topic": "Merc_DW_Defeated Join_4",
+      "en": "Should be less lonely, if nothing else.",
+      "tr": "En azından o kadar yalnız olmam."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_5",
+      "topic": "Merc_DW_Defeated Join_5",
+      "en": "Should be less lonely, if nothing else.",
+      "tr": "En azından o kadar yalnız olmam."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_6",
+      "topic": "Merc_DW_Defeated Join_6",
+      "en": "Should be less lonely, if nothing else.",
+      "tr": "En azından o kadar yalnız olmam."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_7",
+      "topic": "Merc_DW_Defeated Join_7",
+      "en": "Alright. If you insist.",
+      "tr": "Peki. Israr ediyorsan."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_8",
+      "topic": "Merc_DW_Defeated Join_8",
+      "en": "Alright. If you insist.",
+      "tr": "Peki. Israr ediyorsan."
+    },
+    {
+      "id": "Merc_DW_DefeatedJoin_9",
+      "topic": "Merc_DW_Defeated Join_9",
+      "en": "Alright. If you insist.",
+      "tr": "Peki. Israr ediyorsan."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_Random",
+      "topic": "Merc_DW_Defeated Take Item_Random",
+      "en": "Go on then. Fair's fair.",
+      "tr": "Hadi bakalım. Hakkaniyet bu."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_2",
+      "topic": "Merc_DW_Defeated Take Item_2",
+      "en": "Go on then. Fair's fair.",
+      "tr": "Hadi bakalım. Hakkaniyet bu."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_3",
+      "topic": "Merc_DW_Defeated Take Item_3",
+      "en": "Go on then. Fair's fair.",
+      "tr": "Hadi bakalım. Hakkaniyet bu."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_4",
+      "topic": "Merc_DW_Defeated Take Item_4",
+      "en": "Get on with it already.",
+      "tr": "Hadi bitir şu işi."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_5",
+      "topic": "Merc_DW_Defeated Take Item_5",
+      "en": "Get on with it already.",
+      "tr": "Hadi bitir şu işi."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_6",
+      "topic": "Merc_DW_Defeated Take Item_6",
+      "en": "Get on with it already.",
+      "tr": "Hadi bitir şu işi."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_7",
+      "topic": "Merc_DW_Defeated Take Item_7",
+      "en": "Fine. It's yours.",
+      "tr": "Peki. Senin olsun."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_8",
+      "topic": "Merc_DW_Defeated Take Item_8",
+      "en": "Fine. It's yours.",
+      "tr": "Peki. Senin olsun."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItem_9",
+      "topic": "Merc_DW_Defeated Take Item_9",
+      "en": "Fine. It's yours.",
+      "tr": "Peki. Senin olsun."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_Random",
+      "topic": "Merc_DW_Defeated Take Item Rare_Random",
+      "en": "Greedy lil' bastard.",
+      "tr": "Açgözlü küçük hergele."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_2",
+      "topic": "Merc_DW_Defeated Take Item Rare_2",
+      "en": "Greedy lil' bastard.",
+      "tr": "Açgözlü küçük hergele."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_3",
+      "topic": "Merc_DW_Defeated Take Item Rare_3",
+      "en": "Greedy lil' bastard.",
+      "tr": "Açgözlü küçük hergele."
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_4",
+      "topic": "Merc_DW_Defeated Take Item Rare_4",
+      "en": "Had to take that one, didn't you?",
+      "tr": "Onu da almak zorundaydın, değil mi?"
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_5",
+      "topic": "Merc_DW_Defeated Take Item Rare_5",
+      "en": "Had to take that one, didn't you?",
+      "tr": "Onu da almak zorundaydın, değil mi?"
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_6",
+      "topic": "Merc_DW_Defeated Take Item Rare_6",
+      "en": "Had to take that one, didn't you?",
+      "tr": "Onu da almak zorundaydın, değil mi?"
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_7",
+      "topic": "Merc_DW_Defeated Take Item Rare_7",
+      "en": "Oh, come on!",
+      "tr": "Ah, yapma ama!"
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_8",
+      "topic": "Merc_DW_Defeated Take Item Rare_8",
+      "en": "Oh, come on!",
+      "tr": "Ah, yapma ama!"
+    },
+    {
+      "id": "Merc_DW_DefeatedTakeItemRare_9",
+      "topic": "Merc_DW_Defeated Take Item Rare_9",
+      "en": "Oh, come on!",
+      "tr": "Ah, yapma ama!"
+    },
+    {
+      "id": "Merc_DW_Dismiss_Random",
+      "topic": "Merc_DW_Dismiss_Random",
+      "en": "Off I go.",
+      "tr": "Ben gidiyorum."
+    },
+    {
+      "id": "Merc_DW_Dismiss_2",
+      "topic": "Merc_DW_Dismiss_2",
+      "en": "Off I go.",
+      "tr": "Ben gidiyorum."
+    },
+    {
+      "id": "Merc_DW_Dismiss_3",
+      "topic": "Merc_DW_Dismiss_3",
+      "en": "Off I go.",
+      "tr": "Ben gidiyorum."
+    },
+    {
+      "id": "Merc_DW_Dismiss_4",
+      "topic": "Merc_DW_Dismiss_4",
+      "en": "It's your call. ",
+      "tr": "Karar senin."
+    },
+    {
+      "id": "Merc_DW_Dismiss_5",
+      "topic": "Merc_DW_Dismiss_5",
+      "en": "It's your call. ",
+      "tr": "Karar senin."
+    },
+    {
+      "id": "Merc_DW_Dismiss_6",
+      "topic": "Merc_DW_Dismiss_6",
+      "en": "It's your call. ",
+      "tr": "Karar senin."
+    },
+    {
+      "id": "Merc_DW_Dismiss_7",
+      "topic": "Merc_DW_Dismiss_7",
+      "en": "Your loss.",
+      "tr": "Zararı sana."
+    },
+    {
+      "id": "Merc_DW_Dismiss_8",
+      "topic": "Merc_DW_Dismiss_8",
+      "en": "Your loss.",
+      "tr": "Zararı sana."
+    },
+    {
+      "id": "Merc_DW_Dismiss_9",
+      "topic": "Merc_DW_Dismiss_9",
+      "en": "Your loss.",
+      "tr": "Zararı sana."
+    },
+    {
+      "id": "Merc_DW_FirstApproach_Random",
+      "topic": "Merc_DW_First Approach_Random",
+      "en": "What are you doing here?",
+      "tr": "Burada ne arıyorsun?"
+    },
+    {
+      "id": "Merc_DW_FirstApproach_2",
+      "topic": "Merc_DW_First Approach_2",
+      "en": "What are you doing here?",
+      "tr": "Burada ne arıyorsun?"
+    },
+    {
+      "id": "Merc_DW_FirstApproach_3",
+      "topic": "Merc_DW_First Approach_3",
+      "en": "What are you doing here?",
+      "tr": "Burada ne arıyorsun?"
+    },
+    {
+      "id": "Merc_DW_FirstApproach_4",
+      "topic": "Merc_DW_First Approach_4",
+      "en": "You lost or something?",
+      "tr": "Kayboldun falan mı?"
+    },
+    {
+      "id": "Merc_DW_FirstApproach_5",
+      "topic": "Merc_DW_First Approach_5",
+      "en": "You lost or something?",
+      "tr": "Kayboldun falan mı?"
+    },
+    {
+      "id": "Merc_DW_FirstApproach_6",
+      "topic": "Merc_DW_First Approach_6",
+      "en": "You lost or something?",
+      "tr": "Kayboldun falan mı?"
+    },
+    {
+      "id": "Merc_DW_FirstApproach_7",
+      "topic": "Merc_DW_First Approach_7",
+      "en": "Choose your next move carefully.",
+      "tr": "Bir sonraki hamleni dikkatle seç."
+    },
+    {
+      "id": "Merc_DW_FirstApproach_8",
+      "topic": "Merc_DW_First Approach_8",
+      "en": "Choose your next move carefully.",
+      "tr": "Bir sonraki hamleni dikkatle seç."
+    },
+    {
+      "id": "Merc_DW_FirstApproach_9",
+      "topic": "Merc_DW_First Approach_9",
+      "en": "Choose your next move carefully.",
+      "tr": "Bir sonraki hamleni dikkatle seç."
+    },
+    {
+      "id": "Merc_DW_Inspect_Random",
+      "topic": "Merc_DW_Inspect_Random",
+      "en": "Well? Haven't got all day.",
+      "tr": "Eee? Bütün günüm yok."
+    },
+    {
+      "id": "Merc_DW_Inspect_2",
+      "topic": "Merc_DW_Inspect_2",
+      "en": "Well? Haven't got all day.",
+      "tr": "Eee? Bütün günüm yok."
+    },
+    {
+      "id": "Merc_DW_Inspect_3",
+      "topic": "Merc_DW_Inspect_3",
+      "en": "Well? Haven't got all day.",
+      "tr": "Eee? Bütün günüm yok."
+    },
+    {
+      "id": "Merc_DW_Inspect_4",
+      "topic": "Merc_DW_Inspect_4",
+      "en": "Hurry up!",
+      "tr": "Çabuk ol!"
+    },
+    {
+      "id": "Merc_DW_Inspect_5",
+      "topic": "Merc_DW_Inspect_5",
+      "en": "Hurry up!",
+      "tr": "Çabuk ol!"
+    },
+    {
+      "id": "Merc_DW_Inspect_6",
+      "topic": "Merc_DW_Inspect_6",
+      "en": "Hurry up!",
+      "tr": "Çabuk ol!"
+    },
+    {
+      "id": "Merc_DW_Inspect_7",
+      "topic": "Merc_DW_Inspect_7",
+      "en": "Make your choice – and quickly.",
+      "tr": "Seçimini yap, hem de çabuk."
+    },
+    {
+      "id": "Merc_DW_Inspect_8",
+      "topic": "Merc_DW_Inspect_8",
+      "en": "Make your choice – and quickly.",
+      "tr": "Seçimini yap, hem de çabuk."
+    },
+    {
+      "id": "Merc_DW_Inspect_9",
+      "topic": "Merc_DW_Inspect_9",
+      "en": "Make your choice – and quickly.",
+      "tr": "Seçimini yap, hem de çabuk."
+    },
+    {
+      "id": "Merc_DW_InspectParty_Random",
+      "topic": "Merc_DW_Inspect Party_Random",
+      "en": "Yeah?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "Merc_DW_InspectParty_2",
+      "topic": "Merc_DW_Inspect Party_2",
+      "en": "Yeah?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "Merc_DW_InspectParty_3",
+      "topic": "Merc_DW_Inspect Party_3",
+      "en": "Yeah?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "Merc_DW_InspectParty_4",
+      "topic": "Merc_DW_Inspect Party_4",
+      "en": "What you need?",
+      "tr": "Ne lazım?"
+    },
+    {
+      "id": "Merc_DW_InspectParty_5",
+      "topic": "Merc_DW_Inspect Party_5",
+      "en": "What you need?",
+      "tr": "Ne lazım?"
+    },
+    {
+      "id": "Merc_DW_InspectParty_6",
+      "topic": "Merc_DW_Inspect Party_6",
+      "en": "What you need?",
+      "tr": "Ne lazım?"
+    },
+    {
+      "id": "Merc_DW_InspectParty_7",
+      "topic": "Merc_DW_Inspect Party_7",
+      "en": "Can't wait to see what you do next.",
+      "tr": "Sıradaki hamleni görmek için sabırsızlanıyorum."
+    },
+    {
+      "id": "Merc_DW_InspectParty_8",
+      "topic": "Merc_DW_Inspect Party_8",
+      "en": "Can't wait to see what you do next.",
+      "tr": "Sıradaki hamleni görmek için sabırsızlanıyorum."
+    },
+    {
+      "id": "Merc_DW_InspectParty_9",
+      "topic": "Merc_DW_Inspect Party_9",
+      "en": "Can't wait to see what you do next.",
+      "tr": "Sıradaki hamleni görmek için sabırsızlanıyorum."
+    },
+    {
+      "id": "Merc_DW_KillRare_Random",
+      "topic": "Merc_DW_Kill Rare_Random",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "Merc_DW_KillRare_2",
+      "topic": "Merc_DW_Kill Rare_2",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "Merc_DW_KillRare_3",
+      "topic": "Merc_DW_Kill Rare_3",
+      "en": "Easy!",
+      "tr": "Kolay!"
+    },
+    {
+      "id": "Merc_DW_KillRare_4",
+      "topic": "Merc_DW_Kill Rare_4",
+      "en": "Down they go!",
+      "tr": "Hepsi düşüyor!"
+    },
+    {
+      "id": "Merc_DW_KillRare_5",
+      "topic": "Merc_DW_Kill Rare_5",
+      "en": "Down they go!",
+      "tr": "Hepsi düşüyor!"
+    },
+    {
+      "id": "Merc_DW_KillRare_6",
+      "topic": "Merc_DW_Kill Rare_6",
+      "en": "Down they go!",
+      "tr": "Hepsi düşüyor!"
+    },
+    {
+      "id": "Merc_DW_KillRare_7",
+      "topic": "Merc_DW_Kill Rare_7",
+      "en": "Bagged ourselves a big one!",
+      "tr": "İri bir tane avladık!"
+    },
+    {
+      "id": "Merc_DW_KillRare_8",
+      "topic": "Merc_DW_Kill Rare_8",
+      "en": "Bagged ourselves a big one!",
+      "tr": "İri bir tane avladık!"
+    },
+    {
+      "id": "Merc_DW_KillRare_9",
+      "topic": "Merc_DW_Kill Rare_9",
+      "en": "Bagged ourselves a big one!",
+      "tr": "İri bir tane avladık!"
+    },
+    {
+      "id": "Merc_DW_PlayerDies_Random",
+      "topic": "Merc_DW_Player Dies_Random",
+      "en": "Well... shite.",
+      "tr": "Eh... boktan bir durum."
+    },
+    {
+      "id": "Merc_DW_PlayerDies_2",
+      "topic": "Merc_DW_Player Dies_2",
+      "en": "Well... shite.",
+      "tr": "Eh... boktan bir durum."
+    },
+    {
+      "id": "Merc_DW_PlayerDies_3",
+      "topic": "Merc_DW_Player Dies_3",
+      "en": "Well... shite.",
+      "tr": "Eh... boktan bir durum."
+    },
+    {
+      "id": "Merc_DW_PlayerDies_4",
+      "topic": "Merc_DW_Player Dies_4",
+      "en": "Hello? You still alive? ",
+      "tr": "Alo? Hâlâ hayatta mısın?"
+    },
+    {
+      "id": "Merc_DW_PlayerDies_5",
+      "topic": "Merc_DW_Player Dies_5",
+      "en": "Hello? You still alive? ",
+      "tr": "Alo? Hâlâ hayatta mısın?"
+    },
+    {
+      "id": "Merc_DW_PlayerDies_6",
+      "topic": "Merc_DW_Player Dies_6",
+      "en": "Hello? You still alive? ",
+      "tr": "Alo? Hâlâ hayatta mısın?"
+    },
+    {
+      "id": "Merc_DW_PlayerDies_7",
+      "topic": "Merc_DW_Player Dies_7",
+      "en": "Oh, for crying out loud!",
+      "tr": "Aman Tanrım, yapma!"
+    },
+    {
+      "id": "Merc_DW_PlayerDies_8",
+      "topic": "Merc_DW_Player Dies_8",
+      "en": "Oh, for crying out loud!",
+      "tr": "Aman Tanrım, yapma!"
+    },
+    {
+      "id": "Merc_DW_PlayerDies_9",
+      "topic": "Merc_DW_Player Dies_9",
+      "en": "Oh, for crying out loud!",
+      "tr": "Aman Tanrım, yapma!"
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_Random",
+      "topic": "Merc_DW_Player Dies Battle_Random",
+      "en": "Tried to warn you.",
+      "tr": "Seni uyarmaya çalışmıştım."
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_2",
+      "topic": "Merc_DW_Player Dies Battle_2",
+      "en": "Tried to warn you.",
+      "tr": "Seni uyarmaya çalışmıştım."
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_3",
+      "topic": "Merc_DW_Player Dies Battle_3",
+      "en": "Tried to warn you.",
+      "tr": "Seni uyarmaya çalışmıştım."
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_4",
+      "topic": "Merc_DW_Player Dies Battle_4",
+      "en": "No surprises there.",
+      "tr": "Şaşıracak bir şey yok."
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_5",
+      "topic": "Merc_DW_Player Dies Battle_5",
+      "en": "No surprises there.",
+      "tr": "Şaşıracak bir şey yok."
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_6",
+      "topic": "Merc_DW_Player Dies Battle_6",
+      "en": "No surprises there.",
+      "tr": "Şaşıracak bir şey yok."
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_7",
+      "topic": "Merc_DW_Player Dies Battle_7",
+      "en": "What did you expect?",
+      "tr": "Ne bekliyordun?"
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_8",
+      "topic": "Merc_DW_Player Dies Battle_8",
+      "en": "What did you expect?",
+      "tr": "Ne bekliyordun?"
+    },
+    {
+      "id": "Merc_DW_PlayerDiesBattle_9",
+      "topic": "Merc_DW_Player Dies Battle_9",
+      "en": "What did you expect?",
+      "tr": "Ne bekliyordun?"
+    },
+    {
+      "id": "Merc_DW_Rehire_Random",
+      "topic": "Merc_DW_Rehire_Random",
+      "en": "I go where the current takes me. ",
+      "tr": "Akıntı beni nereye götürürse oraya giderim."
+    },
+    {
+      "id": "Merc_DW_Rehire_2",
+      "topic": "Merc_DW_Rehire_2",
+      "en": "I go where the current takes me. ",
+      "tr": "Akıntı beni nereye götürürse oraya giderim."
+    },
+    {
+      "id": "Merc_DW_Rehire_3",
+      "topic": "Merc_DW_Rehire_3",
+      "en": "I go where the current takes me. ",
+      "tr": "Akıntı beni nereye götürürse oraya giderim."
+    },
+    {
+      "id": "Merc_DW_Rehire_4",
+      "topic": "Merc_DW_Rehire_4",
+      "en": "The tide turns once more.",
+      "tr": "Gelgit bir kez daha dönüyor."
+    },
+    {
+      "id": "Merc_DW_Rehire_5",
+      "topic": "Merc_DW_Rehire_5",
+      "en": "The tide turns once more.",
+      "tr": "Gelgit bir kez daha dönüyor."
+    },
+    {
+      "id": "Merc_DW_Rehire_6",
+      "topic": "Merc_DW_Rehire_6",
+      "en": "The tide turns once more.",
+      "tr": "Gelgit bir kez daha dönüyor."
+    },
+    {
+      "id": "Merc_DW_Rehire_7",
+      "topic": "Merc_DW_Rehire_7",
+      "en": "You're the boss... for now. ",
+      "tr": "Patron sensin... şimdilik."
+    },
+    {
+      "id": "Merc_DW_Rehire_8",
+      "topic": "Merc_DW_Rehire_8",
+      "en": "You're the boss... for now. ",
+      "tr": "Patron sensin... şimdilik."
+    },
+    {
+      "id": "Merc_DW_Rehire_9",
+      "topic": "Merc_DW_Rehire_9",
+      "en": "You're the boss... for now. ",
+      "tr": "Patron sensin... şimdilik."
+    },
+    {
+      "id": "Merc_DW_Reserve_Random",
+      "topic": "Merc_DW_Reserve_Random",
+      "en": "I'm due a bath anyway.",
+      "tr": "Zaten bir banyom vardı."
+    },
+    {
+      "id": "Merc_DW_Reserve_2",
+      "topic": "Merc_DW_Reserve_2",
+      "en": "I'm due a bath anyway.",
+      "tr": "Zaten bir banyom vardı."
+    },
+    {
+      "id": "Merc_DW_Reserve_3",
+      "topic": "Merc_DW_Reserve_3",
+      "en": "I'm due a bath anyway.",
+      "tr": "Zaten bir banyom vardı."
+    },
+    {
+      "id": "Merc_DW_Reserve_4",
+      "topic": "Merc_DW_Reserve_4",
+      "en": "Could do with a break.",
+      "tr": "Bir molaya ihtiyacım var."
+    },
+    {
+      "id": "Merc_DW_Reserve_5",
+      "topic": "Merc_DW_Reserve_5",
+      "en": "Could do with a break.",
+      "tr": "Bir molaya ihtiyacım var."
+    },
+    {
+      "id": "Merc_DW_Reserve_6",
+      "topic": "Merc_DW_Reserve_6",
+      "en": "Could do with a break.",
+      "tr": "Bir molaya ihtiyacım var."
+    },
+    {
+      "id": "Merc_DW_Reserve_7",
+      "topic": "Merc_DW_Reserve_7",
+      "en": "See you when I see you.",
+      "tr": "Görüşürüz, nasıl görüşürsek."
+    },
+    {
+      "id": "Merc_DW_Reserve_8",
+      "topic": "Merc_DW_Reserve_8",
+      "en": "See you when I see you.",
+      "tr": "Görüşürüz, nasıl görüşürsek."
+    },
+    {
+      "id": "Merc_DW_Reserve_9",
+      "topic": "Merc_DW_Reserve_9",
+      "en": "See you when I see you.",
+      "tr": "Görüşürüz, nasıl görüşürsek."
+    },
+    {
+      "id": "Merc_DW_Retreat_Random",
+      "topic": "Merc_DW_Retreat_Random",
+      "en": "Gotta regroup!",
+      "tr": "Toparlanmam lazım!"
+    },
+    {
+      "id": "Merc_DW_Retreat_2",
+      "topic": "Merc_DW_Retreat_2",
+      "en": "Gotta regroup!",
+      "tr": "Toparlanmam lazım!"
+    },
+    {
+      "id": "Merc_DW_Retreat_3",
+      "topic": "Merc_DW_Retreat_3",
+      "en": "Gotta regroup!",
+      "tr": "Toparlanmam lazım!"
+    },
+    {
+      "id": "Merc_DW_Retreat_4",
+      "topic": "Merc_DW_Retreat_4",
+      "en": "Heading back to base! ",
+      "tr": "Üsse dönüyorum!"
+    },
+    {
+      "id": "Merc_DW_Retreat_5",
+      "topic": "Merc_DW_Retreat_5",
+      "en": "Heading back to base! ",
+      "tr": "Üsse dönüyorum!"
+    },
+    {
+      "id": "Merc_DW_Retreat_6",
+      "topic": "Merc_DW_Retreat_6",
+      "en": "Heading back to base! ",
+      "tr": "Üsse dönüyorum!"
+    },
+    {
+      "id": "Merc_DW_Retreat_7",
+      "topic": "Merc_DW_Retreat_7",
+      "en": "Need to catch my breath!",
+      "tr": "Nefes almam lazım!"
+    },
+    {
+      "id": "Merc_DW_Retreat_8",
+      "topic": "Merc_DW_Retreat_8",
+      "en": "Need to catch my breath!",
+      "tr": "Nefes almam lazım!"
+    },
+    {
+      "id": "Merc_DW_Retreat_9",
+      "topic": "Merc_DW_Retreat_9",
+      "en": "Need to catch my breath!",
+      "tr": "Nefes almam lazım!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_Random",
+      "topic": "Merc_DW_Ultimate_Random",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_2",
+      "topic": "Merc_DW_Ultimate_2",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_3",
+      "topic": "Merc_DW_Ultimate_3",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_4",
+      "topic": "Merc_DW_Ultimate_4",
+      "en": "The call of the sea!",
+      "tr": "Denizin çağrısı!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_5",
+      "topic": "Merc_DW_Ultimate_5",
+      "en": "The call of the sea!",
+      "tr": "Denizin çağrısı!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_6",
+      "topic": "Merc_DW_Ultimate_6",
+      "en": "The call of the sea!",
+      "tr": "Denizin çağrısı!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_7",
+      "topic": "Merc_DW_Ultimate_7",
+      "en": "Sink like a stone!",
+      "tr": "Taş gibi dibe vur!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_8",
+      "topic": "Merc_DW_Ultimate_8",
+      "en": "Sink like a stone!",
+      "tr": "Taş gibi dibe vur!"
+    },
+    {
+      "id": "Merc_DW_Ultimate_9",
+      "topic": "Merc_DW_Ultimate_9",
+      "en": "Sink like a stone!",
+      "tr": "Taş gibi dibe vur!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_Random",
+      "topic": "Merc_DW_Ultimate Enemy_Random",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_2",
+      "topic": "Merc_DW_Ultimate Enemy_2",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_3",
+      "topic": "Merc_DW_Ultimate Enemy_3",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_4",
+      "topic": "Merc_DW_Ultimate Enemy_4",
+      "en": "The call of the sea!",
+      "tr": "Denizin çağrısı!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_5",
+      "topic": "Merc_DW_Ultimate Enemy_5",
+      "en": "The call of the sea!",
+      "tr": "Denizin çağrısı!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_6",
+      "topic": "Merc_DW_Ultimate Enemy_6",
+      "en": "The call of the sea!",
+      "tr": "Denizin çağrısı!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_7",
+      "topic": "Merc_DW_Ultimate Enemy_7",
+      "en": "Sink like a stone!",
+      "tr": "Taş gibi dibe vur!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_8",
+      "topic": "Merc_DW_Ultimate Enemy_8",
+      "en": "Sink like a stone!",
+      "tr": "Taş gibi dibe vur!"
+    },
+    {
+      "id": "Merc_DW_UltimateEnemy_9",
+      "topic": "Merc_DW_Ultimate Enemy_9",
+      "en": "Sink like a stone!",
+      "tr": "Taş gibi dibe vur!"
+    },
+    {
+      "id": "Merc_DW_WalkAway_Random",
+      "topic": "Merc_DW_Walk Away_Random",
+      "en": "Yeah, thought so.",
+      "tr": "Evet, tahmin etmiştim."
+    },
+    {
+      "id": "Merc_DW_WalkAway_2",
+      "topic": "Merc_DW_Walk Away_2",
+      "en": "Yeah, thought so.",
+      "tr": "Evet, tahmin etmiştim."
+    },
+    {
+      "id": "Merc_DW_WalkAway_3",
+      "topic": "Merc_DW_Walk Away_3",
+      "en": "Yeah, thought so.",
+      "tr": "Evet, tahmin etmiştim."
+    },
+    {
+      "id": "Merc_DW_WalkAway_4",
+      "topic": "Merc_DW_Walk Away_4",
+      "en": "Heh. So long. ",
+      "tr": "Heh. Hoşça kal."
+    },
+    {
+      "id": "Merc_DW_WalkAway_5",
+      "topic": "Merc_DW_Walk Away_5",
+      "en": "Heh. So long. ",
+      "tr": "Heh. Hoşça kal."
+    },
+    {
+      "id": "Merc_DW_WalkAway_6",
+      "topic": "Merc_DW_Walk Away_6",
+      "en": "Heh. So long. ",
+      "tr": "Heh. Hoşça kal."
+    },
+    {
+      "id": "Merc_DW_WalkAway_7",
+      "topic": "Merc_DW_Walk Away_7",
+      "en": "As brave as you look.",
+      "tr": "Göründüğün kadar cesursun."
+    },
+    {
+      "id": "Merc_DW_WalkAway_8",
+      "topic": "Merc_DW_Walk Away_8",
+      "en": "As brave as you look.",
+      "tr": "Göründüğün kadar cesursun."
+    },
+    {
+      "id": "Merc_DW_WalkAway_9",
+      "topic": "Merc_DW_Walk Away_9",
+      "en": "As brave as you look.",
+      "tr": "Göründüğün kadar cesursun."
+    }
+  ]
+}

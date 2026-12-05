@@ -1,0 +1,1254 @@
+{
+  "npc": "Witch1",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_Witch1_Banish_Random",
+      "topic": "Merc_Witch 1_Banish_Random",
+      "en": "You want me to leave? Gladly.",
+      "tr": "Gitmemi mi istiyorsun? Memnuniyetle."
+    },
+    {
+      "id": "Merc_Witch1_Banish_2",
+      "topic": "Merc_Witch 1_Banish_2",
+      "en": "You want me to leave? Gladly.",
+      "tr": "Gitmemi mi istiyorsun? Memnuniyetle."
+    },
+    {
+      "id": "Merc_Witch1_Banish_3",
+      "topic": "Merc_Witch 1_Banish_3",
+      "en": "You want me to leave? Gladly.",
+      "tr": "Gitmemi mi istiyorsun? Memnuniyetle."
+    },
+    {
+      "id": "Merc_Witch1_Banish_4",
+      "topic": "Merc_Witch 1_Banish_4",
+      "en": "Prefer to be alone, do ya? Finally something we agree on.",
+      "tr": "Yalnız kalmayı mı tercih ediyorsun? Sonunda anlaştığımız bir şey."
+    },
+    {
+      "id": "Merc_Witch1_Banish_5",
+      "topic": "Merc_Witch 1_Banish_5",
+      "en": "Prefer to be alone, do ya? Finally something we agree on.",
+      "tr": "Yalnız kalmayı mı tercih ediyorsun? Sonunda anlaştığımız bir şey."
+    },
+    {
+      "id": "Merc_Witch1_Banish_6",
+      "topic": "Merc_Witch 1_Banish_6",
+      "en": "Prefer to be alone, do ya? Finally something we agree on.",
+      "tr": "Yalnız kalmayı mı tercih ediyorsun? Sonunda anlaştığımız bir şey."
+    },
+    {
+      "id": "Merc_Witch1_Banish_7",
+      "topic": "Merc_Witch 1_Banish_7",
+      "en": "Prefer to be alone, do ya? Finally something we agree on.",
+      "tr": "Yalnız kalmayı mı tercih ediyorsun? Sonunda anlaştığımız bir şey."
+    },
+    {
+      "id": "Merc_Witch1_Banish_8",
+      "topic": "Merc_Witch 1_Banish_8",
+      "en": "Don't worry - I'm already gone.",
+      "tr": "Merak etme, çoktan gittim."
+    },
+    {
+      "id": "Merc_Witch1_Banish_9",
+      "topic": "Merc_Witch 1_Banish_9",
+      "en": "Don't worry - I'm already gone.",
+      "tr": "Merak etme, çoktan gittim."
+    },
+    {
+      "id": "Merc_Witch1_Banish_10",
+      "topic": "Merc_Witch 1_Banish_10",
+      "en": "Don't worry - I'm already gone.",
+      "tr": "Merak etme, çoktan gittim."
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_Random",
+      "topic": "Merc_Witch 1_Battle Start_Random",
+      "en": "So be it!",
+      "tr": "Öyle olsun!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_2",
+      "topic": "Merc_Witch 1_Battle Start_2",
+      "en": "So be it!",
+      "tr": "Öyle olsun!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_3",
+      "topic": "Merc_Witch 1_Battle Start_3",
+      "en": "So be it!",
+      "tr": "Öyle olsun!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_4",
+      "topic": "Merc_Witch 1_Battle Start_4",
+      "en": "So be it!",
+      "tr": "Öyle olsun!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_5",
+      "topic": "Merc_Witch 1_Battle Start_5",
+      "en": "Try me, fool!",
+      "tr": "Dene beni, ahmak!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_6",
+      "topic": "Merc_Witch 1_Battle Start_6",
+      "en": "Try me, fool!",
+      "tr": "Dene beni, ahmak!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_7",
+      "topic": "Merc_Witch 1_Battle Start_7",
+      "en": "Try me, fool!",
+      "tr": "Dene beni, ahmak!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_8",
+      "topic": "Merc_Witch 1_Battle Start_8",
+      "en": "Pain's a Cyaxan specialty!",
+      "tr": "Acı Cyaxanların uzmanlık alanı!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_9",
+      "topic": "Merc_Witch 1_Battle Start_9",
+      "en": "Pain's a Cyaxan specialty!",
+      "tr": "Acı Cyaxanların uzmanlık alanı!"
+    },
+    {
+      "id": "Merc_Witch1_BattleStart_10",
+      "topic": "Merc_Witch 1_Battle Start_10",
+      "en": "Pain's a Cyaxan specialty!",
+      "tr": "Acı Cyaxanların uzmanlık alanı!"
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_Random",
+      "topic": "Merc_Witch 1_Change Gear_Random",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_2",
+      "topic": "Merc_Witch 1_Change Gear_2",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_3",
+      "topic": "Merc_Witch 1_Change Gear_3",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_4",
+      "topic": "Merc_Witch 1_Change Gear_4",
+      "en": "If you must.",
+      "tr": "Mecbursan."
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_5",
+      "topic": "Merc_Witch 1_Change Gear_5",
+      "en": "If you must.",
+      "tr": "Mecbursan."
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_6",
+      "topic": "Merc_Witch 1_Change Gear_6",
+      "en": "Ugh, if you must.",
+      "tr": "Off, mecbursan."
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_7",
+      "topic": "Merc_Witch 1_Change Gear_7",
+      "en": "Happy now?",
+      "tr": "Memnun musun şimdi?"
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_8",
+      "topic": "Merc_Witch 1_Change Gear_8",
+      "en": "Happy now?",
+      "tr": "Memnun musun şimdi?"
+    },
+    {
+      "id": "Merc_Witch1_ChangeGear_9",
+      "topic": "Merc_Witch 1_Change Gear_9",
+      "en": "Happy now?",
+      "tr": "Memnun musun şimdi?"
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_Random",
+      "topic": "Merc_Witch 1_Check Gear_Random",
+      "en": "Hurry it up.",
+      "tr": "Çabuk ol."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_2",
+      "topic": "Merc_Witch 1_Check Gear_2",
+      "en": "Hurry it up.",
+      "tr": "Çabuk ol."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_3",
+      "topic": "Merc_Witch 1_Check Gear_3",
+      "en": "Hurry it up.",
+      "tr": "Çabuk ol."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_4",
+      "topic": "Merc_Witch 1_Check Gear_4",
+      "en": "Get it over with.",
+      "tr": "Bitir şu işi."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_5",
+      "topic": "Merc_Witch 1_Check Gear_5",
+      "en": "Get it over with.",
+      "tr": "Bitir şu işi."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_6",
+      "topic": "Merc_Witch 1_Check Gear_6",
+      "en": "Get it over with.",
+      "tr": "Bitir şu işi."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_7",
+      "topic": "Merc_Witch 1_Check Gear_7",
+      "en": "Move it along.",
+      "tr": "Hadi ilerle."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_8",
+      "topic": "Merc_Witch 1_Check Gear_8",
+      "en": "Move it along.",
+      "tr": "Hadi ilerle."
+    },
+    {
+      "id": "Merc_Witch1_CheckGear_9",
+      "topic": "Merc_Witch 1_Check Gear_9",
+      "en": "Move it along.",
+      "tr": "Hadi ilerle."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_Random",
+      "topic": "Merc_Witch 1_Dismiss_Random",
+      "en": "Thought that would never end.",
+      "tr": "Hiç bitmeyecek sanmıştım."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_2",
+      "topic": "Merc_Witch 1_Dismiss_2",
+      "en": "Thought that would never end.",
+      "tr": "Hiç bitmeyecek sanmıştım."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_3",
+      "topic": "Merc_Witch 1_Dismiss_3",
+      "en": "Thought that would never end.",
+      "tr": "Hiç bitmeyecek sanmıştım."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_4",
+      "topic": "Merc_Witch 1_Dismiss_4",
+      "en": "Can't get outta here fast enough.",
+      "tr": "Buradan yeterince hızlı çıkamıyorum."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_5",
+      "topic": "Merc_Witch 1_Dismiss_5",
+      "en": "Can't get outta here fast enough.",
+      "tr": "Buradan yeterince hızlı çıkamıyorum."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_6",
+      "topic": "Merc_Witch 1_Dismiss_6",
+      "en": "Finally.",
+      "tr": "Sonunda."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_7",
+      "topic": "Merc_Witch 1_Dismiss_7",
+      "en": "Finally.",
+      "tr": "Sonunda."
+    },
+    {
+      "id": "Merc_Witch1_Dismiss_8",
+      "topic": "Merc_Witch 1_Dismiss_8",
+      "en": "Finally.",
+      "tr": "Sonunda."
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_Random",
+      "topic": "Merc_Witch 1_First Approach_Random",
+      "en": "Did House Cyaxan send you? No? Then begone!",
+      "tr": "House Cyaxan mı gönderdi seni? Hayır mı? O zaman defol!"
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_2",
+      "topic": "Merc_Witch 1_First Approach_2",
+      "en": "Did House Cyaxan send you? No? Then begone!",
+      "tr": "House Cyaxan mı gönderdi seni? Hayır mı? O zaman defol!"
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_3",
+      "topic": "Merc_Witch 1_First Approach_3",
+      "en": "Did House Cyaxan send you? No? Then begone!",
+      "tr": "House Cyaxan mı gönderdi seni? Hayır mı? O zaman defol!"
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_4",
+      "topic": "Merc_Witch 1_First Approach_4",
+      "en": "Turn around. I won't ask twice.",
+      "tr": "Arkanı dön. İkinci kez söylemem."
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_5",
+      "topic": "Merc_Witch 1_First Approach_5",
+      "en": "Turn around. I won't ask twice.",
+      "tr": "Arkanı dön. İkinci kez söylemem."
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_6",
+      "topic": "Merc_Witch 1_First Approach_6",
+      "en": "Turn around. I won't ask twice.",
+      "tr": "Arkanı dön. İkinci kez söylemem."
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_7",
+      "topic": "Merc_Witch 1_First Approach_7",
+      "en": "Hold your tongue. I do not wish to hear your voice.",
+      "tr": "Sus. Sesini duymak istemiyorum."
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_8",
+      "topic": "Merc_Witch 1_First Approach_8",
+      "en": "Hold your tongue. I do not wish to hear your voice.",
+      "tr": "Sus. Sesini duymak istemiyorum."
+    },
+    {
+      "id": "Merc_Witch1_FirstApproach_9",
+      "topic": "Merc_Witch 1_First Approach_9",
+      "en": "Hold your tongue. I do not wish to hear your voice.",
+      "tr": "Sus. Sesini duymak istemiyorum."
+    },
+    {
+      "id": "Merc_Witch1_Inspect_Random",
+      "topic": "Merc_Witch 1_Inspect_Random",
+      "en": "Make your choice... and be quick about it!",
+      "tr": "Seçimini yap... ve çabuk ol!"
+    },
+    {
+      "id": "Merc_Witch1_Inspect_2",
+      "topic": "Merc_Witch 1_Inspect_2",
+      "en": "Make your choice... and be quick about it!",
+      "tr": "Seçimini yap... ve çabuk ol!"
+    },
+    {
+      "id": "Merc_Witch1_Inspect_3",
+      "topic": "Merc_Witch 1_Inspect_3",
+      "en": "Make your choice... and be quick about it!",
+      "tr": "Seçimini yap... ve çabuk ol!"
+    },
+    {
+      "id": "Merc_Witch1_Inspect_4",
+      "topic": "Merc_Witch 1_Inspect_4",
+      "en": "Well?",
+      "tr": "Eee?"
+    },
+    {
+      "id": "Merc_Witch1_Inspect_5",
+      "topic": "Merc_Witch 1_Inspect_5",
+      "en": "Well?",
+      "tr": "Eee?"
+    },
+    {
+      "id": "Merc_Witch1_Inspect_6",
+      "topic": "Merc_Witch 1_Inspect_6",
+      "en": "Well?",
+      "tr": "Eee?"
+    },
+    {
+      "id": "Merc_Witch1_Inspect_7",
+      "topic": "Merc_Witch 1_Inspect_7",
+      "en": "Time waits for no one...",
+      "tr": "Zaman kimseyi beklemez..."
+    },
+    {
+      "id": "Merc_Witch1_Inspect_8",
+      "topic": "Merc_Witch 1_Inspect_8",
+      "en": "Time waits for no one...",
+      "tr": "Zaman kimseyi beklemez..."
+    },
+    {
+      "id": "Merc_Witch1_Inspect_9",
+      "topic": "Merc_Witch 1_Inspect_9",
+      "en": "Time waits for no one...",
+      "tr": "Zaman kimseyi beklemez..."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_Random",
+      "topic": "Merc_Witch 1_Inspect Notable_Random",
+      "en": "Want to test a Cyaxan? Be my guest.",
+      "tr": "Bir Cyaxan'ı sınamak mı istiyorsun? Buyur."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_2",
+      "topic": "Merc_Witch 1_Inspect Notable_2",
+      "en": "Want to test a Cyaxan? Be my guest.",
+      "tr": "Bir Cyaxan'ı sınamak mı istiyorsun? Buyur."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_3",
+      "topic": "Merc_Witch 1_Inspect Notable_3",
+      "en": "Want to test a Cyaxan? Be my guest.",
+      "tr": "Bir Cyaxan'ı sınamak mı istiyorsun? Buyur."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_4",
+      "topic": "Merc_Witch 1_Inspect Notable_4",
+      "en": "We Cyaxans know one thing above all: kill or be killed.",
+      "tr": "Biz Cyaxanlar her şeyden önce bir şey biliriz: öldür ya da öl."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_5",
+      "topic": "Merc_Witch 1_Inspect Notable_5",
+      "en": "We Cyaxans know one thing above all: kill or be killed.",
+      "tr": "Biz Cyaxanlar her şeyden önce bir şey biliriz: öldür ya da öl."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_6",
+      "topic": "Merc_Witch 1_Inspect Notable_6",
+      "en": "We Cyaxans know one thing above all: kill or be killed.",
+      "tr": "Biz Cyaxanlar her şeyden önce bir şey biliriz: öldür ya da öl."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_7",
+      "topic": "Merc_Witch 1_Inspect Notable_7",
+      "en": "Ugh. I left Trarthus to get <i>{away} from people.",
+      "tr": "Off. Trarthus'tan insanlardan <i>{uzaklaşmak} için ayrıldım."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_8",
+      "topic": "Merc_Witch 1_Inspect Notable_8",
+      "en": "Ugh. I left Trarthus to get <i>{away} from people.",
+      "tr": "Off. Trarthus'tan insanlardan <i>{uzaklaşmak} için ayrıldım."
+    },
+    {
+      "id": "Merc_Witch1_InspectNotable_9",
+      "topic": "Merc_Witch 1_Inspect Notable_9",
+      "en": "Ugh. I left Trarthus to get <i>{away} from people.",
+      "tr": "Off. Trarthus'tan insanlardan <i>{uzaklaşmak} için ayrıldım."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_Random",
+      "topic": "Merc_Witch 1_Join Party_Random",
+      "en": "So now I get to join you. Wonderful.",
+      "tr": "Şimdi de sana katılacağım. Harika."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_2",
+      "topic": "Merc_Witch 1_Join Party_2",
+      "en": "So now I get to join you? Wonderful.",
+      "tr": "Şimdi de sana mı katılacağım? Harika."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_3",
+      "topic": "Merc_Witch 1_Join Party_3",
+      "en": "So now I get to join you. Wonderful.",
+      "tr": "Şimdi de sana katılacağım. Harika."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_4",
+      "topic": "Merc_Witch 1_Join Party_4",
+      "en": "So now I get to join you. Wonderful.",
+      "tr": "Şimdi de sana katılacağım. Harika."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_5",
+      "topic": "Merc_Witch 1_Join Party_5",
+      "en": "Yes, yes, I'll follow. Just try not to talk to me.",
+      "tr": "Evet, evet, peşinden gelirim. Yeter ki benimle konuşma."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_6",
+      "topic": "Merc_Witch 1_Join Party_6",
+      "en": "Yes, yes, I'll follow. Just try not to talk to me.",
+      "tr": "Evet, evet, peşinden gelirim. Yeter ki benimle konuşma."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_7",
+      "topic": "Merc_Witch 1_Join Party_7",
+      "en": "Yes, yes, I'll follow. Just try not to talk to me.",
+      "tr": "Evet, evet, peşinden gelirim. Yeter ki benimle konuşma."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_8",
+      "topic": "Merc_Witch 1_Join Party_8",
+      "en": "Ugh... Should've stayed in Trarthus.",
+      "tr": "Off... Trarthus'ta kalmalıydım."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_9",
+      "topic": "Merc_Witch 1_Join Party_9",
+      "en": "Ugh... Should've stayed in Trarthus.",
+      "tr": "Off... Trarthus'ta kalmalıydım."
+    },
+    {
+      "id": "Merc_Witch1_JoinParty_10",
+      "topic": "Merc_Witch 1_Join Party_10",
+      "en": "Ugh... Should've stayed in Trarthus.",
+      "tr": "Off... Trarthus'ta kalmalıydım."
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_Random",
+      "topic": "Merc_Witch 1_Kill Unique_Random",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_2",
+      "topic": "Merc_Witch 1_Kill Unique_2",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_3",
+      "topic": "Merc_Witch 1_Kill Unique_3",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_4",
+      "topic": "Merc_Witch 1_Kill Unique_4",
+      "en": "Is it over now?",
+      "tr": "Bitti mi şimdi?"
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_5",
+      "topic": "Merc_Witch 1_Kill Unique_5",
+      "en": "Is it over now?",
+      "tr": "Bitti mi şimdi?"
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_6",
+      "topic": "Merc_Witch 1_Kill Unique_6",
+      "en": "Is it over now?",
+      "tr": "Bitti mi şimdi?"
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_7",
+      "topic": "Merc_Witch 1_Kill Unique_7",
+      "en": "You did it... Well done.",
+      "tr": "Başardın... Aferin."
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_8",
+      "topic": "Merc_Witch 1_Kill Unique_8",
+      "en": "You did it... Well done...",
+      "tr": "Başardın... Aferin..."
+    },
+    {
+      "id": "Merc_Witch1_KillUnique_9",
+      "topic": "Merc_Witch 1_Kill Unique_9",
+      "en": "You did it... Well done.",
+      "tr": "Başardın... Aferin."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_Random",
+      "topic": "Merc_Witch 1_Player Dies_Random",
+      "en": "Expected.",
+      "tr": "Beklenen."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_2",
+      "topic": "Merc_Witch 1_Player Dies_2",
+      "en": "Expected.",
+      "tr": "Beklenen."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_3",
+      "topic": "Merc_Witch 1_Player Dies_3",
+      "en": "Expected.",
+      "tr": "Beklenen."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_4",
+      "topic": "Merc_Witch 1_Player Dies_4",
+      "en": "Huh, I like you better this way.",
+      "tr": "Hı, seni böyle daha çok sevdim."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_5",
+      "topic": "Merc_Witch 1_Player Dies_5",
+      "en": "Huh, I like you better this way.",
+      "tr": "Hı, seni böyle daha çok sevdim."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_6",
+      "topic": "Merc_Witch 1_Player Dies_6",
+      "en": "Huh, I like you better this way.",
+      "tr": "Hı, seni böyle daha çok sevdim."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_7",
+      "topic": "Merc_Witch 1_Player Dies_7",
+      "en": "This is why I work alone.",
+      "tr": "Bu yüzden yalnız çalışırım."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_8",
+      "topic": "Merc_Witch 1_Player Dies_8",
+      "en": "This is why I work alone.",
+      "tr": "Bu yüzden yalnız çalışırım."
+    },
+    {
+      "id": "Merc_Witch1_PlayerDies_9",
+      "topic": "Merc_Witch 1_Player Dies_9",
+      "en": "This is why I work alone.",
+      "tr": "Bu yüzden yalnız çalışırım."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_Random",
+      "topic": "Merc_Witch 1_Player Kill_Random",
+      "en": "Silence, at last.",
+      "tr": "Sessizlik, sonunda."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_2",
+      "topic": "Merc_Witch 1_Player Kill_2",
+      "en": "Silence, at last.",
+      "tr": "Sessizlik, sonunda."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_3",
+      "topic": "Merc_Witch 1_Player Kill_3",
+      "en": "Silence, at last.",
+      "tr": "Sessizlik, sonunda."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_4",
+      "topic": "Merc_Witch 1_Player Kill_4",
+      "en": "Should've walked away.",
+      "tr": "Gitmeliydin."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_5",
+      "topic": "Merc_Witch 1_Player Kill_5",
+      "en": "Should've walked away.",
+      "tr": "Gitmeliydin."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_6",
+      "topic": "Merc_Witch 1_Player Kill_6",
+      "en": "Should've walked away.",
+      "tr": "Gitmeliydin."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_7",
+      "topic": "Merc_Witch 1_Player Kill_7",
+      "en": "Should've walked away.",
+      "tr": "Gitmeliydin."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_8",
+      "topic": "Merc_Witch 1_Player Kill_8",
+      "en": "Dead. Good.",
+      "tr": "Öldü. İyi."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_9",
+      "topic": "Merc_Witch 1_Player Kill_9",
+      "en": "Dead. Good.",
+      "tr": "Öldü. İyi."
+    },
+    {
+      "id": "Merc_Witch1_PlayerKill_10",
+      "topic": "Merc_Witch 1_Player Kill_10",
+      "en": "Dead. Good.",
+      "tr": "Öldü. İyi."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_Random",
+      "topic": "Merc_Witch 1_Player Retreat_Random",
+      "en": "Keep walking.",
+      "tr": "Yürümeye devam et."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_2",
+      "topic": "Merc_Witch 1_Player Retreat_2",
+      "en": "Keep walking.",
+      "tr": "Yürümeye devam et."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_3",
+      "topic": "Merc_Witch 1_Player Retreat_3",
+      "en": "Keep walking.",
+      "tr": "Yürümeye devam et."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_4",
+      "topic": "Merc_Witch 1_Player Retreat_4",
+      "en": "Walking away is probably the best decision you'll make all day.",
+      "tr": "Gitmek, bugün vereceğin en iyi karar olabilir."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_5",
+      "topic": "Merc_Witch 1_Player Retreat_5",
+      "en": "Walking away is probably the best decision you'll make all day.",
+      "tr": "Gitmek, bugün vereceğin en iyi karar olabilir."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_6",
+      "topic": "Merc_Witch 1_Player Retreat_6",
+      "en": "Walking away is probably the best decision you'll make all day.",
+      "tr": "Gitmek, bugün vereceğin en iyi karar olabilir."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_7",
+      "topic": "Merc_Witch 1_Player Retreat_7",
+      "en": "Whatever you do, don't hurry back.",
+      "tr": "Ne yaparsan yap, acele edip dönme."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_8",
+      "topic": "Merc_Witch 1_Player Retreat_8",
+      "en": "Whatever you do, don't hurry back.",
+      "tr": "Ne yaparsan yap, acele edip dönme."
+    },
+    {
+      "id": "Merc_Witch1_PlayerRetreat_9",
+      "topic": "Merc_Witch 1_Player Retreat_9",
+      "en": "Whatever you do, don't hurry back.",
+      "tr": "Ne yaparsan yap, acele edip dönme."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_Random",
+      "topic": "Merc_Witch 1_Rehire_Random",
+      "en": "And here I thought I'd escaped you.",
+      "tr": "Senden kurtulduğumu sanmıştım."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_2",
+      "topic": "Merc_Witch 1_Rehire_2",
+      "en": "And here I thought I'd escaped you.",
+      "tr": "Senden kurtulduğumu sanmıştım."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_3",
+      "topic": "Merc_Witch 1_Rehire_3",
+      "en": "And here I thought I'd escaped you.",
+      "tr": "Senden kurtulduğumu sanmıştım."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_4",
+      "topic": "Merc_Witch 1_Rehire_4",
+      "en": "Ugh. You again.",
+      "tr": "Off. Yine sen."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_5",
+      "topic": "Merc_Witch 1_Rehire_5",
+      "en": "Ugh. You again.",
+      "tr": "Off. Yine sen."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_6",
+      "topic": "Merc_Witch 1_Rehire_6",
+      "en": "Ugh. You again.",
+      "tr": "Off. Yine sen."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_7",
+      "topic": "Merc_Witch 1_Rehire_7",
+      "en": "No sense struggling against the tide.",
+      "tr": "Akıntıya karşı çabalamanın anlamı yok."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_8",
+      "topic": "Merc_Witch 1_Rehire_8",
+      "en": "No sense struggling against the tide.",
+      "tr": "Akıntıya karşı çabalamanın anlamı yok."
+    },
+    {
+      "id": "Merc_Witch1_Rehire_9",
+      "topic": "Merc_Witch 1_Rehire_9",
+      "en": "No sense struggling against the tide.",
+      "tr": "Akıntıya karşı çabalamanın anlamı yok."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_Random",
+      "topic": "Merc_Witch 1_Retreat_Random",
+      "en": "Make do without me.",
+      "tr": "Bensiz idare et."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_2",
+      "topic": "Merc_Witch 1_Retreat_2",
+      "en": "Make do without me.",
+      "tr": "Bensiz idare et."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_3",
+      "topic": "Merc_Witch 1_Retreat_3",
+      "en": "Make do without me.",
+      "tr": "Bensiz idare et."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_4",
+      "topic": "Merc_Witch 1_Retreat_4",
+      "en": "Had enough of this.",
+      "tr": "Buna yeter."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_5",
+      "topic": "Merc_Witch 1_Retreat_5",
+      "en": "Had enough of this.",
+      "tr": "Buna yeter."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_6",
+      "topic": "Merc_Witch 1_Retreat_6",
+      "en": "Had enough of this.",
+      "tr": "Buna yeter."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_7",
+      "topic": "Merc_Witch 1_Retreat_7",
+      "en": "You're on your own now.",
+      "tr": "Artık yalnızsın."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_8",
+      "topic": "Merc_Witch 1_Retreat_8",
+      "en": "You're on your own now.",
+      "tr": "Artık yalnızsın."
+    },
+    {
+      "id": "Merc_Witch1_Retreat_9",
+      "topic": "Merc_Witch 1_Retreat_9",
+      "en": "You're on your own now.",
+      "tr": "Artık yalnızsın."
+    },
+    {
+      "id": "Merc_Witch1_RogueHarbour",
+      "topic": "Merc_Witch 1_Rogue Harbour",
+      "en": "So full of people. Let's not linger long.",
+      "tr": "İnsanla dolu. Fazla oyalanmayalım."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_Random",
+      "topic": "Merc_Witch 1_Set To Reserve_Random",
+      "en": "Suits me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_2",
+      "topic": "Merc_Witch 1_Set To Reserve_2",
+      "en": "Suits me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_3",
+      "topic": "Merc_Witch 1_Set To Reserve_3",
+      "en": "Suits me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_4",
+      "topic": "Merc_Witch 1_Set To Reserve_4",
+      "en": "Don't rush me back.",
+      "tr": "Beni geri çağırmak için acele etme."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_5",
+      "topic": "Merc_Witch 1_Set To Reserve_5",
+      "en": "Don't rush me back.",
+      "tr": "Beni geri çağırmak için acele etme."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_6",
+      "topic": "Merc_Witch 1_Set To Reserve_6",
+      "en": "Don't rush me back.",
+      "tr": "Beni geri çağırmak için acele etme."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_7",
+      "topic": "Merc_Witch 1_Set To Reserve_7",
+      "en": "I prefer this.",
+      "tr": "Böylesini tercih ederim."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_8",
+      "topic": "Merc_Witch 1_Set To Reserve_8",
+      "en": "I prefer this.",
+      "tr": "Böylesini tercih ederim."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_9",
+      "topic": "Merc_Witch 1_Set To Reserve_9",
+      "en": "I prefer this.",
+      "tr": "Böylesini tercih ederim."
+    },
+    {
+      "id": "Merc_Witch1_SetToReserve_10",
+      "topic": "Merc_Witch 1_Set To Reserve_10",
+      "en": "I prefer this.",
+      "tr": "Böylesini tercih ederim."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_Random",
+      "topic": "Merc_Witch 1_Take Item Generic_Random",
+      "en": "Fine. Just take it already.",
+      "tr": "Peki. Sadece al şunu."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_2",
+      "topic": "Merc_Witch 1_Take Item Generic_2",
+      "en": "Fine. Just take it already.",
+      "tr": "Peki. Sadece al şunu."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_3",
+      "topic": "Merc_Witch 1_Take Item Generic_3",
+      "en": "Fine. Just take it already.",
+      "tr": "Peki. Sadece al şunu."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_4",
+      "topic": "Merc_Witch 1_Take Item Generic_4",
+      "en": "Take if you must. Just make it quick.",
+      "tr": "Alacaksan al. Yeter ki çabuk ol."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_5",
+      "topic": "Merc_Witch 1_Take Item Generic_5",
+      "en": "Take if you must. Just make it quick.",
+      "tr": "Alacaksan al. Yeter ki çabuk ol."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_6",
+      "topic": "Merc_Witch 1_Take Item Generic_6",
+      "en": "Take if you must. Just make it quick.",
+      "tr": "Alacaksan al. Yeter ki çabuk ol."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_7",
+      "topic": "Merc_Witch 1_Take Item Generic_7",
+      "en": "What are you waiting for? Take your trophy and go.",
+      "tr": "Neyi bekliyorsun? Ganimetini al ve git."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_8",
+      "topic": "Merc_Witch 1_Take Item Generic_8",
+      "en": "What are you waiting for? Take your trophy and go.",
+      "tr": "Neyi bekliyorsun? Ganimetini al ve git."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemGeneric_9",
+      "topic": "Merc_Witch 1_Take Item Generic_9",
+      "en": "What are you waiting for? Take your trophy and go.",
+      "tr": "Neyi bekliyorsun? Ganimetini al ve git."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_Random",
+      "topic": "Merc_Witch 1_Take Item Rare_Random",
+      "en": "I very much doubt you'll know what to do with it. But it's yours...",
+      "tr": "Ne yapacağını bileceğinden çok şüpheliyim. Ama senin..."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_2",
+      "topic": "Merc_Witch 1_Take Item Rare_2",
+      "en": "I very much doubt you'll know what to do with it. But it's yours...",
+      "tr": "Ne yapacağını bileceğinden çok şüpheliyim. Ama senin..."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_3",
+      "topic": "Merc_Witch 1_Take Item Rare_3",
+      "en": "I very much doubt you'll know what to do with it. But it's yours...",
+      "tr": "Ne yapacağını bileceğinden çok şüpheliyim. Ama senin..."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_4",
+      "topic": "Merc_Witch 1_Take Item Rare_4",
+      "en": "Tch. Try not to embarrass yourself with it.",
+      "tr": "Tch. Onunla kendini rezil etmemeye bak."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_5",
+      "topic": "Merc_Witch 1_Take Item Rare_5",
+      "en": "Tch. Try not to embarrass yourself with it.",
+      "tr": "Tch. Onunla kendini rezil etmemeye bak."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_6",
+      "topic": "Merc_Witch 1_Take Item Rare_6",
+      "en": "Tch. Try not to embarrass yourself with it.",
+      "tr": "Tch. Onunla kendini rezil etmemeye bak."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_7",
+      "topic": "Merc_Witch 1_Take Item Rare_7",
+      "en": "That one is wasted on you. But... the Code is the Code.",
+      "tr": "Bu sana boşuna gidiyor. Ama... Code, Code'dur."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_8",
+      "topic": "Merc_Witch 1_Take Item Rare_8",
+      "en": "That one is wasted on you. But... the Code is the Code.",
+      "tr": "Bu sana boşuna gidiyor. Ama... Code, Code'dur."
+    },
+    {
+      "id": "Merc_Witch1_TakeItemRare_9",
+      "topic": "Merc_Witch 1_Take Item Rare_9",
+      "en": "That one is wasted on you. But the Code is the Code.",
+      "tr": "Bu sana boşuna gidiyor. Ama Code, Code'dur."
+    },
+    {
+      "id": "Merc_Witch1_Tullina",
+      "topic": "Merc_Witch 1_Tullina",
+      "en": "Tullina... What a marvel. I wish I could move unseen like that.",
+      "tr": "Tullina... Ne harika. Keşke ben de öyle görünmeden hareket edebilsem."
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_Random",
+      "topic": "Merc_Witch 1_Ultimate_Random",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_2",
+      "topic": "Merc_Witch 1_Ultimate_2",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_3",
+      "topic": "Merc_Witch 1_Ultimate_3",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_4",
+      "topic": "Merc_Witch 1_Ultimate_4",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_5",
+      "topic": "Merc_Witch 1_Ultimate_5",
+      "en": "Marked for death!",
+      "tr": "Ölüme işaretlendin!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_6",
+      "topic": "Merc_Witch 1_Ultimate_6",
+      "en": "Marked for death!",
+      "tr": "Ölüme işaretlendin!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_7",
+      "topic": "Merc_Witch 1_Ultimate_7",
+      "en": "Marked for death!",
+      "tr": "Ölüme işaretlendin!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_8",
+      "topic": "Merc_Witch 1_Ultimate_8",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_9",
+      "topic": "Merc_Witch 1_Ultimate_9",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_10",
+      "topic": "Merc_Witch 1_Ultimate_10",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_11",
+      "topic": "Merc_Witch 1_Ultimate_11",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_12",
+      "topic": "Merc_Witch 1_Ultimate_12",
+      "en": "Ash to ash!",
+      "tr": "Küllere kül!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_13",
+      "topic": "Merc_Witch 1_Ultimate_13",
+      "en": "Ash to ash!",
+      "tr": "Küllere kül!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_14",
+      "topic": "Merc_Witch 1_Ultimate_14",
+      "en": "Ash to ash!",
+      "tr": "Küllere kül!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_15",
+      "topic": "Merc_Witch 1_Ultimate_15",
+      "en": "I will unmake you!",
+      "tr": "Seni yok edeceğim!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_16",
+      "topic": "Merc_Witch 1_Ultimate_16",
+      "en": "I will unmake you!",
+      "tr": "Seni yok edeceğim!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_17",
+      "topic": "Merc_Witch 1_Ultimate_17",
+      "en": "I will unmake you!",
+      "tr": "Seni yok edeceğim!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_18",
+      "topic": "Merc_Witch 1_Ultimate_18",
+      "en": "Break beneath me!",
+      "tr": "Altımda ez!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_19",
+      "topic": "Merc_Witch 1_Ultimate_19",
+      "en": "Break beneath me!",
+      "tr": "Altımda ez!"
+    },
+    {
+      "id": "Merc_Witch1_Ultimate_20",
+      "topic": "Merc_Witch 1_Ultimate_20",
+      "en": "Break beneath me!",
+      "tr": "Altımda ez!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_Random",
+      "topic": "Merc_Witch 1_Enemy Ultimate_Random",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_2",
+      "topic": "Merc_Witch 1_Enemy Ultimate_2",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_3",
+      "topic": "Merc_Witch 1_Enemy Ultimate_3",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_4",
+      "topic": "Merc_Witch 1_Enemy Ultimate_4",
+      "en": "Let fury take you!",
+      "tr": "Öfken seni ele geçirsin!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_5",
+      "topic": "Merc_Witch 1_Enemy Ultimate_5",
+      "en": "Marked for death!",
+      "tr": "Ölüme işaretlendin!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_6",
+      "topic": "Merc_Witch 1_Enemy Ultimate_6",
+      "en": "Marked for death!",
+      "tr": "Ölüme işaretlendin!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_7",
+      "topic": "Merc_Witch 1_Enemy Ultimate_7",
+      "en": "Marked for death!",
+      "tr": "Ölüme işaretlendin!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_8",
+      "topic": "Merc_Witch 1_Enemy Ultimate_8",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_9",
+      "topic": "Merc_Witch 1_Enemy Ultimate_9",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_10",
+      "topic": "Merc_Witch 1_Enemy Ultimate_10",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_11",
+      "topic": "Merc_Witch 1_Enemy Ultimate_11",
+      "en": "Draw your last breath!",
+      "tr": "Son nefesini ver!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_12",
+      "topic": "Merc_Witch 1_Enemy Ultimate_12",
+      "en": "Ash to ash!",
+      "tr": "Küllere kül!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_13",
+      "topic": "Merc_Witch 1_Enemy Ultimate_13",
+      "en": "Ash to ash!",
+      "tr": "Küllere kül!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_14",
+      "topic": "Merc_Witch 1_Enemy Ultimate_14",
+      "en": "Ash to ash!",
+      "tr": "Küllere kül!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_15",
+      "topic": "Merc_Witch 1_Enemy Ultimate_15",
+      "en": "I will unmake you!",
+      "tr": "Seni yok edeceğim!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_16",
+      "topic": "Merc_Witch 1_Enemy Ultimate_16",
+      "en": "I will unmake you!",
+      "tr": "Seni yok edeceğim!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_17",
+      "topic": "Merc_Witch 1_Enemy Ultimate_17",
+      "en": "I will unmake you!",
+      "tr": "Seni yok edeceğim!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_18",
+      "topic": "Merc_Witch 1_Enemy Ultimate_18",
+      "en": "Break beneath me!",
+      "tr": "Altımda ez!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_19",
+      "topic": "Merc_Witch 1_Enemy Ultimate_19",
+      "en": "Break beneath me!",
+      "tr": "Altımda ez!"
+    },
+    {
+      "id": "Merc_Witch1_EnemyUltimate_20",
+      "topic": "Merc_Witch 1_Enemy Ultimate_20",
+      "en": "Break beneath me!",
+      "tr": "Altımda ez!"
+    }
+  ]
+}

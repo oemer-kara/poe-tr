@@ -1,0 +1,1170 @@
+{
+  "npc": "Duelist2",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_Duelist2_FirstApproach_Random",
+      "topic": "Merc_Duelist 2_First Approach_Random",
+      "en": "Your skin... I shall wear it. ",
+      "tr": "Derini... giyeceğim."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_2",
+      "topic": "Merc_Duelist 2_First Approach_2",
+      "en": "Your skin... I shall wear it. ",
+      "tr": "Derini... giyeceğim."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_3",
+      "topic": "Merc_Duelist 2_First Approach_3",
+      "en": "Your skin... I shall wear it. ",
+      "tr": "Derini... giyeceğim."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_4",
+      "topic": "Merc_Duelist 2_First Approach_4",
+      "en": "Your flesh begs to be studied. ",
+      "tr": "Etin incelenmeyi yalvarıyor."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_5",
+      "topic": "Merc_Duelist 2_First Approach_5",
+      "en": "Your flesh begs to be studied. ",
+      "tr": "Etin incelenmeyi yalvarıyor."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_6",
+      "topic": "Merc_Duelist 2_First Approach_6",
+      "en": "Your flesh begs to be studied. ",
+      "tr": "Etin incelenmeyi yalvarıyor."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_7",
+      "topic": "Merc_Duelist 2_First Approach_7",
+      "en": "Your body is the canvas. My blade, the brush. ",
+      "tr": "Bedenin tuval. Kılıcım da fırça."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_8",
+      "topic": "Merc_Duelist 2_First Approach_8",
+      "en": "Your body is the canvas. My blade, the brush. ",
+      "tr": "Bedenin tuval. Kılıcım da fırça."
+    },
+    {
+      "id": "Merc_Duelist2_FirstApproach_9",
+      "topic": "Merc_Duelist 2_First Approach_9",
+      "en": "Your body is the canvas. My blade, the brush. ",
+      "tr": "Bedenin tuval. Kılıcım da fırça."
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_Random",
+      "topic": "Merc_Duelist 2_Battle Start_Random",
+      "en": "You'll make my finest piece yet! ",
+      "tr": "Şimdiye kadarki en güzel eserim olacaksın!"
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_2",
+      "topic": "Merc_Duelist 2_Battle Start_2",
+      "en": "You'll make my finest piece yet! ",
+      "tr": "Şimdiye kadarki en güzel eserim olacaksın!"
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_3",
+      "topic": "Merc_Duelist 2_Battle Start_3",
+      "en": "Now, now - remain calm.",
+      "tr": "Sakin, sakin. Sakin kal."
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_4",
+      "topic": "Merc_Duelist 2_Battle Start_4",
+      "en": "Now, now - remain calm.",
+      "tr": "Sakin, sakin. Sakin kal."
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_5",
+      "topic": "Merc_Duelist 2_Battle Start_5",
+      "en": "Now, now - remain calm.",
+      "tr": "Sakin, sakin. Sakin kal."
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_6",
+      "topic": "Merc_Duelist 2_Battle Start_6",
+      "en": "This will be easier if you hold still. ",
+      "tr": "Kıpırdamazsan daha kolay olur."
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_7",
+      "topic": "Merc_Duelist 2_Battle Start_7",
+      "en": "This will be easier if you hold still. ",
+      "tr": "Kıpırdamazsan daha kolay olur."
+    },
+    {
+      "id": "Merc_Duelist2_BattleStart_8",
+      "topic": "Merc_Duelist 2_Battle Start_8",
+      "en": "This will be easier if you hold still. ",
+      "tr": "Kıpırdamazsan daha kolay olur."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_Random",
+      "topic": "Merc_Duelist 2_Change Gear_Random",
+      "en": "Crude... but serviceable. ",
+      "tr": "Kaba... ama iş görür."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_2",
+      "topic": "Merc_Duelist 2_Change Gear_2",
+      "en": "Crude... but serviceable. ",
+      "tr": "Kaba... ama iş görür."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_3",
+      "topic": "Merc_Duelist 2_Change Gear_3",
+      "en": "Crude... but serviceable. ",
+      "tr": "Kaba... ama iş görür."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_4",
+      "topic": "Merc_Duelist 2_Change Gear_4",
+      "en": "For me? You shouldn't have.",
+      "tr": "Benim için mi? Zahmet etmeseydin."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_5",
+      "topic": "Merc_Duelist 2_Change Gear_5",
+      "en": "For me? You shouldn't have.",
+      "tr": "Benim için mi? Zahmet etmeseydin."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_6",
+      "topic": "Merc_Duelist 2_Change Gear_6",
+      "en": "For me? You shouldn't have.",
+      "tr": "Benim için mi? Zahmet etmeseydin."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_7",
+      "topic": "Merc_Duelist 2_Change Gear_7",
+      "en": "A poor craftsman blames his tools. ",
+      "tr": "Kötü işçi aletini suçlar."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_8",
+      "topic": "Merc_Duelist 2_Change Gear_8",
+      "en": "A poor craftsman blames his tools. ",
+      "tr": "Kötü işçi aletini suçlar."
+    },
+    {
+      "id": "Merc_Duelist2_ChangeGear_9",
+      "topic": "Merc_Duelist 2_Change Gear_9",
+      "en": "A poor craftsman blames his tools. ",
+      "tr": "Kötü işçi aletini suçlar."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_Random",
+      "topic": "Merc_Duelist 2_Banish_Random",
+      "en": "You win. But you'll regret refusing me. ",
+      "tr": "Kazandın. Ama beni reddettiğine pişman olacaksın."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_2",
+      "topic": "Merc_Duelist 2_Banish_2",
+      "en": "You win. But you'll regret refusing me. ",
+      "tr": "Kazandın. Ama beni reddettiğine pişman olacaksın."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_3",
+      "topic": "Merc_Duelist 2_Banish_3",
+      "en": "You win. But you'll regret refusing me. ",
+      "tr": "Kazandın. Ama beni reddettiğine pişman olacaksın."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_4",
+      "topic": "Merc_Duelist 2_Banish_4",
+      "en": "A strong hand, led by a weak mind. ",
+      "tr": "Güçlü bir el, zayıf bir akılla yönetiliyor."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_5",
+      "topic": "Merc_Duelist 2_Banish_5",
+      "en": "A strong hand, led by a weak mind. ",
+      "tr": "Güçlü bir el, zayıf bir akılla yönetiliyor."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_6",
+      "topic": "Merc_Duelist 2_Banish_6",
+      "en": "A strong hand, led by a weak mind. ",
+      "tr": "Güçlü bir el, zayıf bir akılla yönetiliyor."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_7",
+      "topic": "Merc_Duelist 2_Banish_7",
+      "en": "You fight better than you choose your allies.",
+      "tr": "Savaşırken iyisin, müttefik seçerken pek değil."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_8",
+      "topic": "Merc_Duelist 2_Banish_8",
+      "en": "You fight better than you choose your allies.",
+      "tr": "Savaşırken iyisin, müttefik seçerken pek değil."
+    },
+    {
+      "id": "Merc_Duelist2_Banish_9",
+      "topic": "Merc_Duelist 2_Banish_9",
+      "en": "You fight better than you choose your allies.",
+      "tr": "Savaşırken iyisin, müttefik seçerken pek değil."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemGeneric_Random",
+      "topic": "Merc_Duelist 2_Take Item Generic_Random",
+      "en": "Stronger than you look. Very well, it's yours. ",
+      "tr": "Göründüğünden güçlüsün. Peki, senin olsun."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemGeneric_2",
+      "topic": "Merc_Duelist 2_Take Item Generic_2",
+      "en": "Stronger than you look. Very well, it's yours. ",
+      "tr": "Göründüğünden güçlüsün. Peki, senin olsun."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemGeneric_3",
+      "topic": "Merc_Duelist 2_Take Item Generic_3",
+      "en": "You're stronger than you look. Very well, it's yours. ",
+      "tr": "Göründüğünden güçlüsün. Peki, senin olsun."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemGeneric_4",
+      "topic": "Merc_Duelist 2_Take Item Generic_4",
+      "en": "I've no choice but to let you have it. ",
+      "tr": "Almana göz yummaktan başka çarem yok."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemGeneric_5",
+      "topic": "Merc_Duelist 2_Take Item Generic_5",
+      "en": "I've no choice but to let you have it. ",
+      "tr": "Almana göz yummaktan başka çarem yok."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemGeneric_6",
+      "topic": "Merc_Duelist 2_Take Item Generic_6",
+      "en": "It's not often I lose. I suppose that means it's yours.",
+      "tr": "Pek kaybetmem. Demek ki bu senin oluyor."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemGeneric_7",
+      "topic": "Merc_Duelist 2_Take Item Generic_7",
+      "en": "It's not often that I lose. I suppose that means it's yours.",
+      "tr": "Pek kaybetmem. Demek ki bu senin oluyor."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_Random",
+      "topic": "Merc_Duelist 2_Take Item Rare_Random",
+      "en": "You win, so take your damn trophy. ",
+      "tr": "Kazandın, al şu lanet ganimetini."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_2",
+      "topic": "Merc_Duelist 2_Take Item Rare_2",
+      "en": "You win, so take your damn trophy. ",
+      "tr": "Kazandın, al şu lanet ganimetini."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_3",
+      "topic": "Merc_Duelist 2_Take Item Rare_3",
+      "en": "You win, so take your damn trophy. ",
+      "tr": "Kazandın, al şu lanet ganimetini."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_4",
+      "topic": "Merc_Duelist 2_Take Item Rare_4",
+      "en": "Kick me while I'm down, why don't you? ",
+      "tr": "Yere düşmüşken bir de tekmele, ne olur?"
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_5",
+      "topic": "Merc_Duelist 2_Take Item Rare_5",
+      "en": "Kick me while I'm down, why don't you? ",
+      "tr": "Yere düşmüşken bir de tekmele, ne olur?"
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_6",
+      "topic": "Merc_Duelist 2_Take Item Rare_6",
+      "en": "Take your prize. Just don't rub it in. ",
+      "tr": "Ödülünü al. Yalnız yüzüme vurma."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_7",
+      "topic": "Merc_Duelist 2_Take Item Rare_7",
+      "en": "Take your prize. Just don't rub it in. ",
+      "tr": "Ödülünü al. Yalnız yüzüme vurma."
+    },
+    {
+      "id": "Merc_Duelist2_TakeItemRare_8",
+      "topic": "Merc_Duelist 2_Take Item Rare_8",
+      "en": "Take your prize. Just don't rub it in. ",
+      "tr": "Ödülünü al. Yalnız yüzüme vurma."
+    },
+    {
+      "id": "Merc_Duelist2_JoinParty_Random",
+      "topic": "Merc_Duelist 2_Join Party_Random",
+      "en": "Alright then, I'll join you. But I keep the bodies. ",
+      "tr": "Pekâlâ, sana katılırım. Ama cesetler bende kalır."
+    },
+    {
+      "id": "Merc_Duelist2_JoinParty_2",
+      "topic": "Merc_Duelist 2_Join Party_2",
+      "en": "Alright, I'll join you. But I keep the bodies. ",
+      "tr": "Pekâlâ, katılırım. Ama cesetler bende kalır."
+    },
+    {
+      "id": "Merc_Duelist2_JoinParty_3",
+      "topic": "Merc_Duelist 2_Join Party_3",
+      "en": "Alright, I'll join you. But I keep the bodies. ",
+      "tr": "Pekâlâ, katılırım. Ama cesetler bende kalır."
+    },
+    {
+      "id": "Merc_Duelist2_JoinParty_4",
+      "topic": "Merc_Duelist 2_Join Party_4",
+      "en": "I'm yours - for now. Handle with care. ",
+      "tr": "Şimdilik senindir. Dikkatli davran."
+    },
+    {
+      "id": "Merc_Duelist2_JoinParty_5",
+      "topic": "Merc_Duelist 2_Join Party_5",
+      "en": "I'm yours - for now. Handle with care. ",
+      "tr": "Şimdilik senindir. Dikkatli davran."
+    },
+    {
+      "id": "Merc_Duelist2_JoinParty_6",
+      "topic": "Merc_Duelist 2_Join Party_6",
+      "en": "You fight well. Together, we can do extraordinary things. ",
+      "tr": "İyi dövüşüyorsun. Birlikte olağanüstü şeyler yapabiliriz."
+    },
+    {
+      "id": "Merc_Duelist2_JoinParty_7",
+      "topic": "Merc_Duelist 2_Join Party_7",
+      "en": "You fight well. Together, we can do extraordinary things. ",
+      "tr": "İyi dövüşüyorsun. Birlikte olağanüstü şeyler yapabiliriz."
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_Random",
+      "topic": "Merc_Duelist 2_Dismiss_Random",
+      "en": "I was just getting started! ",
+      "tr": "Daha yeni ısınıyordum!"
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_2",
+      "topic": "Merc_Duelist 2_Dismiss_2",
+      "en": "I was just getting started! ",
+      "tr": "Daha yeni ısınıyordum!"
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_3",
+      "topic": "Merc_Duelist 2_Dismiss_3",
+      "en": "I was just getting started! ",
+      "tr": "Daha yeni ısınıyordum!"
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_4",
+      "topic": "Merc_Duelist 2_Dismiss_4",
+      "en": "Watch your back. ",
+      "tr": "Arkana dikkat et."
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_5",
+      "topic": "Merc_Duelist 2_Dismiss_5",
+      "en": "Watch your back. ",
+      "tr": "Arkana dikkat et."
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_6",
+      "topic": "Merc_Duelist 2_Dismiss_6",
+      "en": "Watch your back. ",
+      "tr": "Arkana dikkat et."
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_7",
+      "topic": "Merc_Duelist 2_Dismiss_7",
+      "en": "Don't have too much fun without me. ",
+      "tr": "Bensiz fazla eğlenme."
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_8",
+      "topic": "Merc_Duelist 2_Dismiss_8",
+      "en": "Don't have too much fun without me. ",
+      "tr": "Bensiz fazla eğlenme."
+    },
+    {
+      "id": "Merc_Duelist2_Dismiss_9",
+      "topic": "Merc_Duelist 2_Dismiss_9",
+      "en": "Don't have too much fun without me. ",
+      "tr": "Bensiz fazla eğlenme."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_Random",
+      "topic": "Merc_Duelist 2_Inspect_Random",
+      "en": "I <i>{eagerly} await your decision. ",
+      "tr": "Kararını <i>{iştahla} bekliyorum."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_2",
+      "topic": "Merc_Duelist 2_Inspect_2",
+      "en": "I <i>{eagerly} await your decision. ",
+      "tr": "Kararını <i>{iştahla} bekliyorum."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_3",
+      "topic": "Merc_Duelist 2_Inspect_3",
+      "en": "I <i>{eagerly} await your decision. ",
+      "tr": "Kararını <i>{iştahla} bekliyorum."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_4",
+      "topic": "Merc_Duelist 2_Inspect_4",
+      "en": "Choose to fight... if you dare. ",
+      "tr": "Cesaretin varsa dövüşmeyi seç."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_5",
+      "topic": "Merc_Duelist 2_Inspect_5",
+      "en": "Choose to fight... if you dare. ",
+      "tr": "Cesaretin varsa dövüşmeyi seç."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_6",
+      "topic": "Merc_Duelist 2_Inspect_6",
+      "en": "Choose to fight... if you dare. ",
+      "tr": "Cesaretin varsa dövüşmeyi seç."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_7",
+      "topic": "Merc_Duelist 2_Inspect_7",
+      "en": "Choice, after all, is part of the craft. ",
+      "tr": "Seçim de zanaatın bir parçasıdır sonuçta."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_8",
+      "topic": "Merc_Duelist 2_Inspect_8",
+      "en": "Choice, after all, is part of the craft. ",
+      "tr": "Seçim de zanaatın bir parçasıdır sonuçta."
+    },
+    {
+      "id": "Merc_Duelist2_Inspect_9",
+      "topic": "Merc_Duelist 2_Inspect_9",
+      "en": "Choice, after all, is part of the craft. ",
+      "tr": "Seçim de zanaatın bir parçasıdır sonuçta."
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_Random",
+      "topic": "Merc_Duelist 2_Check Gear_Random",
+      "en": "Don't look too closely...",
+      "tr": "Çok yakından bakma..."
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_2",
+      "topic": "Merc_Duelist 2_Check Gear_2",
+      "en": "Don't look too closely...",
+      "tr": "Çok yakından bakma..."
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_3",
+      "topic": "Merc_Duelist 2_Check Gear_3",
+      "en": "Don't look too closely...",
+      "tr": "Çok yakından bakma..."
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_4",
+      "topic": "Merc_Duelist 2_Check Gear_4",
+      "en": "Mind the mess. My work is... ongoing. ",
+      "tr": "Dağınıklığa aldırma. Çalışmam... sürüyor."
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_5",
+      "topic": "Merc_Duelist 2_Check Gear_5",
+      "en": "Mind the mess. My work is... ongoing. ",
+      "tr": "Dağınıklığa aldırma. Çalışmam... sürüyor."
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_6",
+      "topic": "Merc_Duelist 2_Check Gear_6",
+      "en": "Mind the mess. My work is... ongoing. ",
+      "tr": "Dağınıklığa aldırma. Çalışmam... sürüyor."
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_7",
+      "topic": "Merc_Duelist 2_Check Gear_7",
+      "en": "Well? ",
+      "tr": "Eee?"
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_8",
+      "topic": "Merc_Duelist 2_Check Gear_8",
+      "en": "Well? ",
+      "tr": "Eee?"
+    },
+    {
+      "id": "Merc_Duelist2_CheckGear_9",
+      "topic": "Merc_Duelist 2_Check Gear_9",
+      "en": "Well? ",
+      "tr": "Eee?"
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_Random",
+      "topic": "Merc_Duelist 2_Retreat_Random",
+      "en": "I must recover! ",
+      "tr": "İyileşmem lazım!"
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_2",
+      "topic": "Merc_Duelist 2_Retreat_2",
+      "en": "I must recover! ",
+      "tr": "İyileşmem lazım!"
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_3",
+      "topic": "Merc_Duelist 2_Retreat_3",
+      "en": "I'm not dying for this. ",
+      "tr": "Bunun için ölmeyeceğim."
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_4",
+      "topic": "Merc_Duelist 2_Retreat_4",
+      "en": "I'm not dying for this. ",
+      "tr": "Bunun için ölmeyeceğim."
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_5",
+      "topic": "Merc_Duelist 2_Retreat_5",
+      "en": "I'm not dying for this. ",
+      "tr": "Bunun için ölmeyeceğim."
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_6",
+      "topic": "Merc_Duelist 2_Retreat_6",
+      "en": "Don't wait for me. ",
+      "tr": "Beni beklemeyin."
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_7",
+      "topic": "Merc_Duelist 2_Retreat_7",
+      "en": "Don't wait for me. ",
+      "tr": "Beni beklemeyin."
+    },
+    {
+      "id": "Merc_Duelist2_Retreat_8",
+      "topic": "Merc_Duelist 2_Retreat_8",
+      "en": "Don't wait for me. ",
+      "tr": "Beni beklemeyin."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_Random",
+      "topic": "Merc_Duelist 2_Player Dies_Random",
+      "en": "I shan't let your flesh go to waste...",
+      "tr": "Etinin boşa gitmesine izin vermem..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_2",
+      "topic": "Merc_Duelist 2_Player Dies_2",
+      "en": "I shan't let your flesh go to waste...",
+      "tr": "Etinin boşa gitmesine izin vermem..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_3",
+      "topic": "Merc_Duelist 2_Player Dies_3",
+      "en": "I shan't let your flesh go to waste...",
+      "tr": "Etinin boşa gitmesine izin vermem..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_4",
+      "topic": "Merc_Duelist 2_Player Dies_4",
+      "en": "Whatever shall I do with your body?",
+      "tr": "Cesedini ne yapsam acaba?"
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_5",
+      "topic": "Merc_Duelist 2_Player Dies_5",
+      "en": "Whatever shall I do with your body?",
+      "tr": "Cesedini ne yapsam acaba?"
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_6",
+      "topic": "Merc_Duelist 2_Player Dies_6",
+      "en": "Whatever shall I do with your body?",
+      "tr": "Cesedini ne yapsam acaba?"
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_7",
+      "topic": "Merc_Duelist 2_Player Dies_7",
+      "en": "Oh... now the fun begins.",
+      "tr": "Ah... şimdi eğlence başlıyor."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_8",
+      "topic": "Merc_Duelist 2_Player Dies_8",
+      "en": "Oh... now the fun begins.",
+      "tr": "Ah... şimdi eğlence başlıyor."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerDies_9",
+      "topic": "Merc_Duelist 2_Player Dies_9",
+      "en": "Oh... now the fun begins.",
+      "tr": "Ah... şimdi eğlence başlıyor."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_Random",
+      "topic": "Merc_Duelist 2_Rehire_Random",
+      "en": "I knew you'd be back. ",
+      "tr": "Döneceğini biliyordum."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_2",
+      "topic": "Merc_Duelist 2_Rehire_2",
+      "en": "I knew you'd be back. ",
+      "tr": "Döneceğini biliyordum."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_3",
+      "topic": "Merc_Duelist 2_Rehire_3",
+      "en": "I knew you'd be back. ",
+      "tr": "Döneceğini biliyordum."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_4",
+      "topic": "Merc_Duelist 2_Rehire_4",
+      "en": "Once is never enough. ",
+      "tr": "Bir kez asla yetmez."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_5",
+      "topic": "Merc_Duelist 2_Rehire_5",
+      "en": "Once is never enough. ",
+      "tr": "Bir kez asla yetmez."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_6",
+      "topic": "Merc_Duelist 2_Rehire_6",
+      "en": "Once is never enough. ",
+      "tr": "Bir kez asla yetmez."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_7",
+      "topic": "Merc_Duelist 2_Rehire_7",
+      "en": "We've unfinished business, you and I. ",
+      "tr": "Seninle yarım kalan işlerimiz var."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_8",
+      "topic": "Merc_Duelist 2_Rehire_8",
+      "en": "We've unfinished business, you and I. ",
+      "tr": "Seninle yarım kalan işlerimiz var."
+    },
+    {
+      "id": "Merc_Duelist2_Rehire_9",
+      "topic": "Merc_Duelist 2_Rehire_9",
+      "en": "We've unfinished business, you and I. ",
+      "tr": "Seninle yarım kalan işlerimiz var."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_Random",
+      "topic": "Merc_Duelist 2_Set To Reserve_Random",
+      "en": "If I must. ",
+      "tr": "Mecbursam."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_2",
+      "topic": "Merc_Duelist 2_Set To Reserve_2",
+      "en": "If I must. ",
+      "tr": "Mecbursam."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_3",
+      "topic": "Merc_Duelist 2_Set To Reserve_3",
+      "en": "If I must. ",
+      "tr": "Mecbursam."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_4",
+      "topic": "Merc_Duelist 2_Set To Reserve_4",
+      "en": "If I must. ",
+      "tr": "Mecbursam."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_5",
+      "topic": "Merc_Duelist 2_Set To Reserve_5",
+      "en": "I have... 'work' to attend to anyway.",
+      "tr": "Zaten ilgilenmem gereken... 'işler' var."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_6",
+      "topic": "Merc_Duelist 2_Set To Reserve_6",
+      "en": "I have... 'work' to attend to anyway.",
+      "tr": "Zaten ilgilenmem gereken... 'işler' var."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_7",
+      "topic": "Merc_Duelist 2_Set To Reserve_7",
+      "en": "I have... 'work' to attend to anyway.",
+      "tr": "Zaten ilgilenmem gereken... 'işler' var."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_8",
+      "topic": "Merc_Duelist 2_Set To Reserve_8",
+      "en": "No matter. My craft awaits. ",
+      "tr": "Önemi yok. Zanaatım beni bekliyor."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_9",
+      "topic": "Merc_Duelist 2_Set To Reserve_9",
+      "en": "No matter. My craft awaits. ",
+      "tr": "Önemi yok. Zanaatım beni bekliyor."
+    },
+    {
+      "id": "Merc_Duelist2_SetToReserve_10",
+      "topic": "Merc_Duelist 2_Set To Reserve_10",
+      "en": "No matter. My craft awaits. ",
+      "tr": "Önemi yok. Zanaatım beni bekliyor."
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_Random",
+      "topic": "Merc_Duelist 2_Ultimate_Random",
+      "en": "Flesh and blood!",
+      "tr": "Et ve kan!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_2",
+      "topic": "Merc_Duelist 2_Ultimate_2",
+      "en": "Flesh and blood!",
+      "tr": "Et ve kan!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_3",
+      "topic": "Merc_Duelist 2_Ultimate_3",
+      "en": "Flesh and blood!",
+      "tr": "Et ve kan!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_4",
+      "topic": "Merc_Duelist 2_Ultimate_4",
+      "en": "Pure ecstacy! ",
+      "tr": "Tam bir kendinden geçiş!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_5",
+      "topic": "Merc_Duelist 2_Ultimate_5",
+      "en": "Pure ecstacy! ",
+      "tr": "Tam bir kendinden geçiş!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_6",
+      "topic": "Merc_Duelist 2_Ultimate_6",
+      "en": "Pure ecstacy! ",
+      "tr": "Tam bir kendinden geçiş!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_7",
+      "topic": "Merc_Duelist 2_Ultimate_7",
+      "en": "Art through agony! ",
+      "tr": "Acıyla sanat!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_8",
+      "topic": "Merc_Duelist 2_Ultimate_8",
+      "en": "Art through agony! ",
+      "tr": "Acıyla sanat!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_9",
+      "topic": "Merc_Duelist 2_Ultimate_9",
+      "en": "Art through agony! ",
+      "tr": "Acıyla sanat!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_10",
+      "topic": "Merc_Duelist 2_Ultimate_10",
+      "en": "Such sweet suffering!",
+      "tr": "Ne tatlı bir ıstırap!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_11",
+      "topic": "Merc_Duelist 2_Ultimate_11",
+      "en": "Such sweet suffering!",
+      "tr": "Ne tatlı bir ıstırap!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_12",
+      "topic": "Merc_Duelist 2_Ultimate_12",
+      "en": "Such sweet suffering!",
+      "tr": "Ne tatlı bir ıstırap!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_13",
+      "topic": "Merc_Duelist 2_Ultimate_13",
+      "en": "Pain is purpose! ",
+      "tr": "Acı bir amaçtır!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_14",
+      "topic": "Merc_Duelist 2_Ultimate_14",
+      "en": "Pain is purpose! ",
+      "tr": "Acı bir amaçtır!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_15",
+      "topic": "Merc_Duelist 2_Ultimate_15",
+      "en": "Pain is purpose! ",
+      "tr": "Acı bir amaçtır!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_16",
+      "topic": "Merc_Duelist 2_Ultimate_16",
+      "en": "This is bliss! ",
+      "tr": "Bu mutluluk!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_17",
+      "topic": "Merc_Duelist 2_Ultimate_17",
+      "en": "This is bliss! ",
+      "tr": "Bu mutluluk!"
+    },
+    {
+      "id": "Merc_Duelist2_Ultimate_18",
+      "topic": "Merc_Duelist 2_Ultimate_18",
+      "en": "Oh, this is bliss! ",
+      "tr": "Ah, bu mutluluk!"
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_Random",
+      "topic": "Merc_Duelist 2_Kill Unique_Random",
+      "en": "Such glorious ruin! ",
+      "tr": "Ne muhteşem bir yıkım!"
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_2",
+      "topic": "Merc_Duelist 2_Kill Unique_2",
+      "en": "Oh, such glorious ruin! ",
+      "tr": "Ah, ne muhteşem bir yıkım!"
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_3",
+      "topic": "Merc_Duelist 2_Kill Unique_3",
+      "en": "Such glorious ruin! ",
+      "tr": "Ne muhteşem bir yıkım!"
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_4",
+      "topic": "Merc_Duelist 2_Kill Unique_4",
+      "en": "Yes! Paint the ground with their blood! ",
+      "tr": "Evet! Yeri kanlarıyla boya!"
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_5",
+      "topic": "Merc_Duelist 2_Kill Unique_5",
+      "en": "Yes! Paint the ground with their blood! ",
+      "tr": "Evet! Yeri kanlarıyla boya!"
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_6",
+      "topic": "Merc_Duelist 2_Kill Unique_6",
+      "en": "Yes! Paint the ground with their blood! ",
+      "tr": "Evet! Yeri kanlarıyla boya!"
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_7",
+      "topic": "Merc_Duelist 2_Kill Unique_7",
+      "en": "Flay with care. ",
+      "tr": "Dikkatle yüz."
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_8",
+      "topic": "Merc_Duelist 2_Kill Unique_8",
+      "en": "Flay with care. ",
+      "tr": "Dikkatle yüz."
+    },
+    {
+      "id": "Merc_Duelist2_KillUnique_9",
+      "topic": "Merc_Duelist 2_Kill Unique_9",
+      "en": "Flay with care. ",
+      "tr": "Dikkatle yüz."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_Random",
+      "topic": "Merc_Duelist 2_Player Retreat_Random",
+      "en": "Nobody walks away... from me. ",
+      "tr": "Kimse benden... kaçıp kurtulamaz."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_2",
+      "topic": "Merc_Duelist 2_Player Retreat_2",
+      "en": "Nobody walks away... from me. ",
+      "tr": "Kimse benden... kaçıp kurtulamaz."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_3",
+      "topic": "Merc_Duelist 2_Player Retreat_3",
+      "en": "Nobody walks away from me. ",
+      "tr": "Kimse benden kaçıp kurtulamaz."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_4",
+      "topic": "Merc_Duelist 2_Player Retreat_4",
+      "en": "If I were you, I'd turn tail and run too. ",
+      "tr": "Yerinde olsam ben de kuyruğumu kıstırıp kaçardım."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_5",
+      "topic": "Merc_Duelist 2_Player Retreat_5",
+      "en": "If I were you, I'd turn tail and run too. ",
+      "tr": "Yerinde olsam ben de kuyruğumu kıstırıp kaçardım."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_6",
+      "topic": "Merc_Duelist 2_Player Retreat_6",
+      "en": "If I were you, I'd turn tail and run too. ",
+      "tr": "Yerinde olsam ben de kuyruğumu kıstırıp kaçardım."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_7",
+      "topic": "Merc_Duelist 2_Player Retreat_7",
+      "en": "Where do you think you're going? ",
+      "tr": "Nereye gittiğini sanıyorsun?"
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_8",
+      "topic": "Merc_Duelist 2_Player Retreat_8",
+      "en": "Where do you think you're going? ",
+      "tr": "Nereye gittiğini sanıyorsun?"
+    },
+    {
+      "id": "Merc_Duelist2_PlayerRetreat_9",
+      "topic": "Merc_Duelist 2_Player Retreat_9",
+      "en": "Where do you think you're going? ",
+      "tr": "Nereye gittiğini sanıyorsun?"
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_Random",
+      "topic": "Merc_Duelist 2_Player Kill_Random",
+      "en": "The things I could do with you...",
+      "tr": "Seninle neler yapabilirim..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_2",
+      "topic": "Merc_Duelist 2_Player Kill_2",
+      "en": "Oh, the things I could do with you...",
+      "tr": "Ah, seninle neler yapabilirim..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_3",
+      "topic": "Merc_Duelist 2_Player Kill_3",
+      "en": "Oh, the things I could do with you...",
+      "tr": "Ah, seninle neler yapabilirim..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_4",
+      "topic": "Merc_Duelist 2_Player Kill_4",
+      "en": "I think this might be my masterpiece...",
+      "tr": "Sanırım bu benim şaheserim olabilir..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_5",
+      "topic": "Merc_Duelist 2_Player Kill_5",
+      "en": "I think this might be my masterpiece...",
+      "tr": "Sanırım bu benim şaheserim olabilir..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_6",
+      "topic": "Merc_Duelist 2_Player Kill_6",
+      "en": "I think this might be my masterpiece...",
+      "tr": "Sanırım bu benim şaheserim olabilir..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_7",
+      "topic": "Merc_Duelist 2_Player Kill_7",
+      "en": "Such supple flesh...",
+      "tr": "Ne yumuşak bir et..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_8",
+      "topic": "Merc_Duelist 2_Player Kill_8",
+      "en": "Such supple flesh...",
+      "tr": "Ne yumuşak bir et..."
+    },
+    {
+      "id": "Merc_Duelist2_PlayerKill_9",
+      "topic": "Merc_Duelist 2_Player Kill_9",
+      "en": "Such supple flesh...",
+      "tr": "Ne yumuşak bir et..."
+    },
+    {
+      "id": "Merc_Duelist2_RogueHarbour",
+      "topic": "Merc_Duelist 2_Rogue Harbour",
+      "en": "Hmm... I wonder if someone 'round here shares my eye for detail.",
+      "tr": "Hmm... Acaba buralarda ayrıntı konusunda benim gözüme sahip biri var mı?"
+    },
+    {
+      "id": "Merc_Duelist2_OnTibbs",
+      "topic": "Merc_Duelist 2_On Tibbs",
+      "en": "That Tibbs... would make a rather nice piece.",
+      "tr": "Şu Tibbs... hoş bir eser olurdu."
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_Random",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_Random",
+      "en": "Flesh and blood!",
+      "tr": "Et ve kan!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_2",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_2",
+      "en": "Flesh and blood!",
+      "tr": "Et ve kan!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_3",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_3",
+      "en": "Flesh and blood!",
+      "tr": "Et ve kan!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_4",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_4",
+      "en": "Pure ecstacy!",
+      "tr": "Tam bir kendinden geçiş!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_5",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_5",
+      "en": "Pure ecstacy!",
+      "tr": "Tam bir kendinden geçiş!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_6",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_6",
+      "en": "Pure ecstacy!",
+      "tr": "Tam bir kendinden geçiş!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_7",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_7",
+      "en": "Art through agony!",
+      "tr": "Acıyla sanat!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_8",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_8",
+      "en": "Art through agony!",
+      "tr": "Acıyla sanat!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_9",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_9",
+      "en": "Art through agony!",
+      "tr": "Acıyla sanat!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_10",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_10",
+      "en": "Such sweet suffering!",
+      "tr": "Ne tatlı bir ıstırap!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_11",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_11",
+      "en": "Such sweet suffering!",
+      "tr": "Ne tatlı bir ıstırap!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_12",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_12",
+      "en": "Such sweet suffering!",
+      "tr": "Ne tatlı bir ıstırap!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_13",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_13",
+      "en": "Pain is purpose!",
+      "tr": "Acı bir amaçtır!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_14",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_14",
+      "en": "Pain is purpose!",
+      "tr": "Acı bir amaçtır!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_15",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_15",
+      "en": "Pain is purpose!",
+      "tr": "Acı bir amaçtır!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_16",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_16",
+      "en": "This is bliss!",
+      "tr": "Bu mutluluk!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_17",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_17",
+      "en": "This is bliss!",
+      "tr": "Bu mutluluk!"
+    },
+    {
+      "id": "Merc_Duelist2_EnemyUltimate_18",
+      "topic": "Merc_Duelist 2_Enemy Ultimate_18",
+      "en": "Oh, this is bliss!",
+      "tr": "Ah, bu mutluluk!"
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_Random",
+      "topic": "Merc_Duelist 2_Inspect Notable_Random",
+      "en": "My Azadi brethren ensured I never lacked for... raw material. Care to do the same?",
+      "tr": "Azadi kardeşlerim ham maddeden hiç yoksun kalmamamı sağladı. Sen de yapar mısın?"
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_2",
+      "topic": "Merc_Duelist 2_Inspect Notable_2",
+      "en": "My Azadi brethren ensured I never lacked for... raw material. Care to do the same?",
+      "tr": "Azadi kardeşlerim ham maddeden hiç yoksun kalmamamı sağladı. Sen de yapar mısın?"
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_3",
+      "topic": "Merc_Duelist 2_Inspect Notable_3",
+      "en": "My Azadi brethren ensured I never lacked for... raw material. Care to do the same?",
+      "tr": "Azadi kardeşlerim ham maddeden hiç yoksun kalmamamı sağladı. Sen de yapar mısın?"
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_4",
+      "topic": "Merc_Duelist 2_Inspect Notable_4",
+      "en": "Fresh meat. It's like I never left home.",
+      "tr": "Taze et. Sanki hiç evden ayrılmamışım."
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_5",
+      "topic": "Merc_Duelist 2_Inspect Notable_5",
+      "en": "Fresh meat. It's like I never left home.",
+      "tr": "Taze et. Sanki hiç evden ayrılmamışım."
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_6",
+      "topic": "Merc_Duelist 2_Inspect Notable_6",
+      "en": "Fresh meat. It's like I never left home.",
+      "tr": "Taze et. Sanki hiç evden ayrılmamışım."
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_7",
+      "topic": "Merc_Duelist 2_Inspect Notable_7",
+      "en": "Azadins know potential when they see it, and you... you'll do nicely.",
+      "tr": "Azadiler potansiyeli görünce tanır. Sen... işimi görürsün."
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_8",
+      "topic": "Merc_Duelist 2_Inspect Notable_8",
+      "en": "Azadins know potential when they see it, and you... you'll do nicely.",
+      "tr": "Azadiler potansiyeli görünce tanır. Sen... işimi görürsün."
+    },
+    {
+      "id": "Merc_Duelist2_InspectNotable_9",
+      "topic": "Merc_Duelist 2_Inspect Notable_9",
+      "en": "Azadins know potential when they see it, and you... you'll do nicely.",
+      "tr": "Azadiler potansiyeli görünce tanır. Sen... işimi görürsün."
+    }
+  ]
+}

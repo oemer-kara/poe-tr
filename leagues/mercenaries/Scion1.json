@@ -1,0 +1,1362 @@
+{
+  "npc": "Scion1",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_Scion1_FirstApproach_Random",
+      "topic": "Merc_Scion 1_First Approach_Random",
+      "en": "You only get one first impression. Try not to ruin it.",
+      "tr": "İlk izlenim bir kez olur. Mahvetmemeye çalış."
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_2",
+      "topic": "Merc_Scion 1_First Approach_2",
+      "en": "You only get one first impression. Try not to ruin it.",
+      "tr": "İlk izlenim bir kez olur. Mahvetmemeye çalış."
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_3",
+      "topic": "Merc_Scion 1_First Approach_3",
+      "en": "You only get one first impression. Try not to ruin it.",
+      "tr": "İlk izlenim bir kez olur. Mahvetmemeye çalış."
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_4",
+      "topic": "Merc_Scion 1_First Approach_4",
+      "en": "You only get one first impression. Try not to ruin it.",
+      "tr": "İlk izlenim bir kez olur. Mahvetmemeye çalış."
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_5",
+      "topic": "Merc_Scion 1_First Approach_5",
+      "en": "Let me guess - House Azadi sent you to finish what they couldn't? ",
+      "tr": "Tahmin edeyim, House Azadi seni yarım bıraktıkları işi bitirmen için gönderdi?"
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_6",
+      "topic": "Merc_Scion 1_First Approach_6",
+      "en": "Let me guess - House Azadi sent you to finish what they couldn't? ",
+      "tr": "Tahmin edeyim, House Azadi seni yarım bıraktıkları işi bitirmen için gönderdi?"
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_7",
+      "topic": "Merc_Scion 1_First Approach_7",
+      "en": "Let me guess - House Azadi sent you to finish what they couldn't? ",
+      "tr": "Tahmin edeyim, House Azadi seni yarım bıraktıkları işi bitirmen için gönderdi?"
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_8",
+      "topic": "Merc_Scion 1_First Approach_8",
+      "en": "Let me guess - House Azadi sent you to finish what they couldn't? ",
+      "tr": "Tahmin edeyim, House Azadi seni yarım bıraktıkları işi bitirmen için gönderdi?"
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_9",
+      "topic": "Merc_Scion 1_First Approach_9",
+      "en": "Choose your next move... <i>{very} carefully.",
+      "tr": "Sıradaki hamleni <i>{çok} dikkatli seç."
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_10",
+      "topic": "Merc_Scion 1_First Approach_10",
+      "en": "Choose your next move... <i>{very} carefully.",
+      "tr": "Sıradaki hamleni <i>{çok} dikkatli seç."
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_11",
+      "topic": "Merc_Scion 1_First Approach_11",
+      "en": "Choose your next move... <i>{very} carefully.",
+      "tr": "Sıradaki hamleni <i>{çok} dikkatli seç."
+    },
+    {
+      "id": "Merc_Scion1_FirstApproach_12",
+      "topic": "Merc_Scion 1_First Approach_12",
+      "en": "Choose your next move... <i>{very} carefully.",
+      "tr": "Sıradaki hamleni <i>{çok} dikkatli seç."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_Random",
+      "topic": "Merc_Scion 1_Change Gear_Random",
+      "en": "I've made do with worse.",
+      "tr": "Daha kötüsüyle idare ettim."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_2",
+      "topic": "Merc_Scion 1_Change Gear_2",
+      "en": "I've made do with worse.",
+      "tr": "Daha kötüsüyle idare ettim."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_3",
+      "topic": "Merc_Scion 1_Change Gear_3",
+      "en": "I've made do with worse.",
+      "tr": "Daha kötüsüyle idare ettim."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_4",
+      "topic": "Merc_Scion 1_Change Gear_4",
+      "en": "No accounting for taste.",
+      "tr": "Zevk tartışılmaz."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_5",
+      "topic": "Merc_Scion 1_Change Gear_5",
+      "en": "No accounting for taste.",
+      "tr": "Zevk tartışılmaz."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_6",
+      "topic": "Merc_Scion 1_Change Gear_6",
+      "en": "No accounting for taste.",
+      "tr": "Zevk tartışılmaz."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_7",
+      "topic": "Merc_Scion 1_Change Gear_7",
+      "en": "Back to the grind, I suppose.",
+      "tr": "Sanırım işe dönüyorum."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_8",
+      "topic": "Merc_Scion 1_Change Gear_8",
+      "en": "Back to the grind, I suppose.",
+      "tr": "Sanırım işe dönüyorum."
+    },
+    {
+      "id": "Merc_Scion1_ChangeGear_9",
+      "topic": "Merc_Scion 1_Change Gear_9",
+      "en": "Back to the grind, I suppose.",
+      "tr": "Sanırım işe dönüyorum."
+    },
+    {
+      "id": "Merc_Scion1_Banish_Random",
+      "topic": "Merc_Scion 1_Banish_Random",
+      "en": "This is the last you'll see of me, so take a good look!",
+      "tr": "Beni son kez görüyorsun, iyi bak!"
+    },
+    {
+      "id": "Merc_Scion1_Banish_2",
+      "topic": "Merc_Scion 1_Banish_2",
+      "en": "This is the last you'll see of me, so take a good look!",
+      "tr": "Beni son kez görüyorsun, iyi bak!"
+    },
+    {
+      "id": "Merc_Scion1_Banish_3",
+      "topic": "Merc_Scion 1_Banish_3",
+      "en": "This is the last you'll see of me, so take a good look!",
+      "tr": "Beni son kez görüyorsun, iyi bak!"
+    },
+    {
+      "id": "Merc_Scion1_Banish_4",
+      "topic": "Merc_Scion 1_Banish_4",
+      "en": "Ha! You're either brave or foolish. Not many refuse House Bardiya.",
+      "tr": "Ha! Ya cesursun ya aptal. House Bardiya'yı reddeden pek yoktur."
+    },
+    {
+      "id": "Merc_Scion1_Banish_5",
+      "topic": "Merc_Scion 1_Banish_5",
+      "en": "You're either brave or foolish. Not many refuse House Bardiya.",
+      "tr": "Ya cesursun ya aptal. House Bardiya'yı reddeden pek yoktur."
+    },
+    {
+      "id": "Merc_Scion1_Banish_6",
+      "topic": "Merc_Scion 1_Banish_6",
+      "en": "You're either brave or foolish. Not many refuse House Bardiya.",
+      "tr": "Ya cesursun ya aptal. House Bardiya'yı reddeden pek yoktur."
+    },
+    {
+      "id": "Merc_Scion1_Banish_7",
+      "topic": "Merc_Scion 1_Banish_7",
+      "en": "I didn't relish the thought of working with you either.",
+      "tr": "Seninle çalışma fikri benim de hoşuma gitmemişti."
+    },
+    {
+      "id": "Merc_Scion1_Banish_8",
+      "topic": "Merc_Scion 1_Banish_8",
+      "en": "Ha! I didn't relish the thought of working with you either. ",
+      "tr": "Ha! Seninle çalışma fikri benim de hoşuma gitmemişti."
+    },
+    {
+      "id": "Merc_Scion1_Banish_9",
+      "topic": "Merc_Scion 1_Banish_9",
+      "en": "I didn't relish the thought of working with you either. ",
+      "tr": "Seninle çalışma fikri benim de hoşuma gitmemişti."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_Random",
+      "topic": "Merc_Scion 1_Take Item Generic_Random",
+      "en": "If it means that much to you... fine.",
+      "tr": "Senin için bu kadar önemliyse... peki."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_2",
+      "topic": "Merc_Scion 1_Take Item Generic_2",
+      "en": "If it means that much to you... fine.",
+      "tr": "Senin için bu kadar önemliyse... peki."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_3",
+      "topic": "Merc_Scion 1_Take Item Generic_3",
+      "en": "If it means that much to you... fine.",
+      "tr": "Senin için bu kadar önemliyse... peki."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_4",
+      "topic": "Merc_Scion 1_Take Item Generic_4",
+      "en": "If it means that much to you... fine.",
+      "tr": "Senin için bu kadar önemliyse... peki."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_5",
+      "topic": "Merc_Scion 1_Take Item Generic_5",
+      "en": "Hardly a prize worth fighting over. Take it.",
+      "tr": "Uğruna savaşmaya değecek bir ödül değil. Al."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_6",
+      "topic": "Merc_Scion 1_Take Item Generic_6",
+      "en": "Hardly a prize worth fighting over. Take it.",
+      "tr": "Uğruna savaşmaya değecek bir ödül değil. Al."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_7",
+      "topic": "Merc_Scion 1_Take Item Generic_7",
+      "en": "Have it, then. It's worthless to me, anyway. ",
+      "tr": "Al o zaman. Zaten bana bir işe yaramaz."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemGeneric_8",
+      "topic": "Merc_Scion 1_Take Item Generic_8",
+      "en": "Have it, then. It's worthless to me, anyway.",
+      "tr": "Al o zaman. Zaten bana bir işe yaramaz."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_Random",
+      "topic": "Merc_Scion 1_Take Item Rare_Random",
+      "en": "Have it, then. It's worthless to me, anyway.",
+      "tr": "Al o zaman. Zaten bana bir işe yaramaz."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_2",
+      "topic": "Merc_Scion 1_Take Item Rare_2",
+      "en": "Ugh. It's usually us Bardiyans doing the robbing.",
+      "tr": "Off. Genelde soygunu biz Bardiyalar yaparız."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_3",
+      "topic": "Merc_Scion 1_Take Item Rare_3",
+      "en": "Ugh. It's usually us Bardiyans doing the robbing.",
+      "tr": "Off. Genelde soygunu biz Bardiyalar yaparız."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_4",
+      "topic": "Merc_Scion 1_Take Item Rare_4",
+      "en": "Ugh. It's usually us Bardiyans doing the robbing.",
+      "tr": "Off. Genelde soygunu biz Bardiyalar yaparız."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_5",
+      "topic": "Merc_Scion 1_Take Item Rare_5",
+      "en": "Yes, yes. I'm no stranger to a shakedown.",
+      "tr": "Evet, evet. Haraç kesilmesine yabancı değilim."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_6",
+      "topic": "Merc_Scion 1_Take Item Rare_6",
+      "en": "Yes, yes. I'm no stranger to a shakedown.",
+      "tr": "Evet, evet. Haraç kesilmesine yabancı değilim."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_7",
+      "topic": "Merc_Scion 1_Take Item Rare_7",
+      "en": "Yes, yes. I'm no stranger to a shakedown.",
+      "tr": "Evet, evet. Haraç kesilmesine yabancı değilim."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_8",
+      "topic": "Merc_Scion 1_Take Item Rare_8",
+      "en": "I imagine this is the nicest thing you'll ever own. ",
+      "tr": "Sanırım sahip olacağın en güzel şey bu."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_9",
+      "topic": "Merc_Scion 1_Take Item Rare_9",
+      "en": "I imagine this is the nicest thing you'll ever own.",
+      "tr": "Sanırım sahip olacağın en güzel şey bu."
+    },
+    {
+      "id": "Merc_Scion1_TakeItemRare_10",
+      "topic": "Merc_Scion 1_Take Item Rare_10",
+      "en": "I imagine this is the nicest thing you'll ever own.",
+      "tr": "Sanırım sahip olacağın en güzel şey bu."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_Random",
+      "topic": "Merc_Scion 1_Join Party_Random",
+      "en": "You win. Where you lead, I will follow... for now. ",
+      "tr": "Kazandın. Nereye gidersen peşindeyim... şimdilik."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_2",
+      "topic": "Merc_Scion 1_Join Party_2",
+      "en": "You win. Where you lead, I will follow... for now. ",
+      "tr": "Kazandın. Nereye gidersen peşindeyim... şimdilik."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_3",
+      "topic": "Merc_Scion 1_Join Party_3",
+      "en": "You win. Where you lead, I will follow... for now. ",
+      "tr": "Kazandın. Nereye gidersen peşindeyim... şimdilik."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_4",
+      "topic": "Merc_Scion 1_Join Party_4",
+      "en": "Don't tell my house. They'd never let me live it down.",
+      "tr": "Hanemde söyleme. Bunu ömür boyu yüzüme vururlar."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_5",
+      "topic": "Merc_Scion 1_Join Party_5",
+      "en": "Don't tell my house. They'd never let me live it down.",
+      "tr": "Hanemde söyleme. Bunu ömür boyu yüzüme vururlar."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_6",
+      "topic": "Merc_Scion 1_Join Party_6",
+      "en": "Don't tell my house. They'd never let me live it down.",
+      "tr": "Hanemde söyleme. Bunu ömür boyu yüzüme vururlar."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_7",
+      "topic": "Merc_Scion 1_Join Party_7",
+      "en": "Don't tell my house. They'd never let me live it down.",
+      "tr": "Hanemde söyleme. Bunu ömür boyu yüzüme vururlar."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_8",
+      "topic": "Merc_Scion 1_Join Party_8",
+      "en": "We're partners, then. But let's not pretend we're equals. ",
+      "tr": "O zaman ortağız. Ama eşitmişiz gibi davranmayalım."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_9",
+      "topic": "Merc_Scion 1_Join Party_9",
+      "en": "We're partners, then. But let's not pretend we're equals. ",
+      "tr": "O zaman ortağız. Ama eşitmişiz gibi davranmayalım."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_10",
+      "topic": "Merc_Scion 1_Join Party_10",
+      "en": "We're partners, then. But let's not pretend we're equals. ",
+      "tr": "O zaman ortağız. Ama eşitmişiz gibi davranmayalım."
+    },
+    {
+      "id": "Merc_Scion1_JoinParty_11",
+      "topic": "Merc_Scion 1_Join Party_11",
+      "en": "We're partners, then. But let's not pretend we're equals. ",
+      "tr": "O zaman ortağız. Ama eşitmişiz gibi davranmayalım."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_Random",
+      "topic": "Merc_Scion 1_Dismiss_Random",
+      "en": "No matter. I have other engagements.",
+      "tr": "Önemi yok. Başka işlerim var."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_2",
+      "topic": "Merc_Scion 1_Dismiss_2",
+      "en": "No matter. I have other engagements.",
+      "tr": "Önemi yok. Başka işlerim var."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_3",
+      "topic": "Merc_Scion 1_Dismiss_3",
+      "en": "No matter. I have other engagements. ",
+      "tr": "Önemi yok. Başka işlerim var."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_4",
+      "topic": "Merc_Scion 1_Dismiss_4",
+      "en": "I've seen wiser choices, certainly.",
+      "tr": "Daha akıllıca seçimler gördüm, kesinlikle."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_5",
+      "topic": "Merc_Scion 1_Dismiss_5",
+      "en": "I've seen wiser choices, certainly.",
+      "tr": "Daha akıllıca seçimler gördüm, kesinlikle."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_6",
+      "topic": "Merc_Scion 1_Dismiss_6",
+      "en": "I've seen wiser choices, certainly.",
+      "tr": "Daha akıllıca seçimler gördüm, kesinlikle."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_7",
+      "topic": "Merc_Scion 1_Dismiss_7",
+      "en": "Dismiss me if you must. Just know what you're giving up.",
+      "tr": "Gerekiyorsa kov beni. Yalnız neyi bıraktığını bil."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_8",
+      "topic": "Merc_Scion 1_Dismiss_8",
+      "en": "Dismiss me if you must. Just know what you're giving up.",
+      "tr": "Gerekiyorsa kov beni. Yalnız neyi bıraktığını bil."
+    },
+    {
+      "id": "Merc_Scion1_Dismiss_9",
+      "topic": "Merc_Scion 1_Dismiss_9",
+      "en": "Dismiss me if you must. Just know what you're giving up.",
+      "tr": "Gerekiyorsa kov beni. Yalnız neyi bıraktığını bil."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_Random",
+      "topic": "Merc_Scion 1_Inspect_Random",
+      "en": "My time is precious. Don't waste it.",
+      "tr": "Vaktim değerli. Boşa harcama."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_2",
+      "topic": "Merc_Scion 1_Inspect_2",
+      "en": "My time is precious. Don't waste it.",
+      "tr": "Vaktim değerli. Boşa harcama."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_3",
+      "topic": "Merc_Scion 1_Inspect_3",
+      "en": "My time is precious. Don't waste it.",
+      "tr": "Vaktim değerli. Boşa harcama."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_4",
+      "topic": "Merc_Scion 1_Inspect_4",
+      "en": "I still abide by the Trarthan Code. Choose your fate.",
+      "tr": "Hâlâ Trarthan Code'a uyarım. Kaderini seç."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_5",
+      "topic": "Merc_Scion 1_Inspect_5",
+      "en": "I still abide by the Trarthan Code. Choose your fate.",
+      "tr": "Hâlâ Trarthan Code'a uyarım. Kaderini seç."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_6",
+      "topic": "Merc_Scion 1_Inspect_6",
+      "en": "I still abide by the Trarthan Code. Choose your fate.",
+      "tr": "Hâlâ Trarthan Code'a uyarım. Kaderini seç."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_7",
+      "topic": "Merc_Scion 1_Inspect_7",
+      "en": "I still abide by the Trarthan Code. Choose your fate.",
+      "tr": "Hâlâ Trarthan Code'a uyarım. Kaderini seç."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_8",
+      "topic": "Merc_Scion 1_Inspect_8",
+      "en": "The choice is yours.",
+      "tr": "Seçim senin."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_9",
+      "topic": "Merc_Scion 1_Inspect_9",
+      "en": "The choice is yours.",
+      "tr": "Seçim senin."
+    },
+    {
+      "id": "Merc_Scion1_Inspect_10",
+      "topic": "Merc_Scion 1_Inspect_10",
+      "en": "The choice is yours.",
+      "tr": "Seçim senin."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_Random",
+      "topic": "Merc_Scion 1_Check Gear_Random",
+      "en": "Well? Let's have it, then.",
+      "tr": "Eee? Haydi bakalım."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_2",
+      "topic": "Merc_Scion 1_Check Gear_2",
+      "en": "Well? Let's have it, then.",
+      "tr": "Eee? Haydi bakalım."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_3",
+      "topic": "Merc_Scion 1_Check Gear_3",
+      "en": "Well, let's have it, then.",
+      "tr": "Eee, haydi bakalım."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_4",
+      "topic": "Merc_Scion 1_Check Gear_4",
+      "en": "Well? What will it be, then?",
+      "tr": "Eee? Ne olacak bakalım?"
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_5",
+      "topic": "Merc_Scion 1_Check Gear_5",
+      "en": "Well? What will it be, then?",
+      "tr": "Eee? Ne olacak bakalım?"
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_6",
+      "topic": "Merc_Scion 1_Check Gear_6",
+      "en": "Well? What will it be, then?",
+      "tr": "Eee? Ne olacak bakalım?"
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_7",
+      "topic": "Merc_Scion 1_Check Gear_7",
+      "en": "Not just here to stare, I hope. ",
+      "tr": "Umarım sadece bakmaya gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_8",
+      "topic": "Merc_Scion 1_Check Gear_8",
+      "en": "Not just here to stare, I hope.",
+      "tr": "Umarım sadece bakmaya gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_9",
+      "topic": "Merc_Scion 1_Check Gear_9",
+      "en": "Not just here to stare, I hope.",
+      "tr": "Umarım sadece bakmaya gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_10",
+      "topic": "Merc_Scion 1_Check Gear_10",
+      "en": "Go on - out with it. ",
+      "tr": "Hadi, söyle."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_11",
+      "topic": "Merc_Scion 1_Check Gear_11",
+      "en": "Go on - out with it.",
+      "tr": "Hadi, söyle."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_12",
+      "topic": "Merc_Scion 1_Check Gear_12",
+      "en": "Go on - out with it.",
+      "tr": "Hadi, söyle."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_13",
+      "topic": "Merc_Scion 1_Check Gear_13",
+      "en": "Go on - get on with it.",
+      "tr": "Hadi, bitir şu işi."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_14",
+      "topic": "Merc_Scion 1_Check Gear_14",
+      "en": "Go on - get on with it.",
+      "tr": "Hadi, bitir şu işi."
+    },
+    {
+      "id": "Merc_Scion1_CheckGear_15",
+      "topic": "Merc_Scion 1_Check Gear_15",
+      "en": "Go on - get on with it.",
+      "tr": "Hadi, bitir şu işi."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_Random",
+      "topic": "Merc_Scion 1_Inspect Notable_Random",
+      "en": "You do realise who I am, don't you?",
+      "tr": "Kim olduğumun farkındasın, değil mi?"
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_2",
+      "topic": "Merc_Scion 1_Inspect Notable_2",
+      "en": "You do realise who I am, don't you?",
+      "tr": "Kim olduğumun farkındasın, değil mi?"
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_3",
+      "topic": "Merc_Scion 1_Inspect Notable_3",
+      "en": "You do realise who I am, don't you?",
+      "tr": "Kim olduğumun farkındasın, değil mi?"
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_4",
+      "topic": "Merc_Scion 1_Inspect Notable_4",
+      "en": "Time is coin, exile - and Bardiyans don't waste either.",
+      "tr": "Zaman paradır, sürgün, ve Bardiyalar ikisini de boşa harcamaz."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_5",
+      "topic": "Merc_Scion 1_Inspect Notable_5",
+      "en": "Time is coin, exile - and Bardiyans don't waste either.",
+      "tr": "Zaman paradır, sürgün, ve Bardiyalar ikisini de boşa harcamaz."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_6",
+      "topic": "Merc_Scion 1_Inspect Notable_6",
+      "en": "Time is coin, exile - and Bardiyans don't waste either.",
+      "tr": "Zaman paradır, sürgün, ve Bardiyalar ikisini de boşa harcamaz."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_7",
+      "topic": "Merc_Scion 1_Inspect Notable_7",
+      "en": "I hope you're not here to curry favour with House Bardiya.",
+      "tr": "Umarım House Bardiya'nın gözüne girmeye gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_8",
+      "topic": "Merc_Scion 1_Inspect Notable_8",
+      "en": "I hope you're not here to curry favour with House Bardiya.",
+      "tr": "Umarım House Bardiya'nın gözüne girmeye gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_9",
+      "topic": "Merc_Scion 1_Inspect Notable_9",
+      "en": "I hope you're not here to curry favour with House Bardiya.",
+      "tr": "Umarım House Bardiya'nın gözüne girmeye gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_10",
+      "topic": "Merc_Scion 1_Inspect Notable_10",
+      "en": "I hope you're not here to curry favour with my family.",
+      "tr": "Umarım ailemin gözüne girmeye gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_11",
+      "topic": "Merc_Scion 1_Inspect Notable_11",
+      "en": "I hope you're not here to curry favour with my family.",
+      "tr": "Umarım ailemin gözüne girmeye gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_InspectNotable_12",
+      "topic": "Merc_Scion 1_Inspect Notable_12",
+      "en": "I hope you're not here to curry favour with my family.",
+      "tr": "Umarım ailemin gözüne girmeye gelmedin."
+    },
+    {
+      "id": "Merc_Scion1_Karst",
+      "topic": "Merc_Scion 1_Karst",
+      "en": "If I could recruit one of these rats, it'd be Karst. A good lockpick is worth their weight in gold.",
+      "tr": "Şu farelerden birini işe alabilseydim Karst olurdu. İyi bir kilit açıcı ağırlığınca altın eder."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_Random",
+      "topic": "Merc_Scion 1_Player Kill_Random",
+      "en": "Death suits you.",
+      "tr": "Ölüm sana yakışıyor."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_2",
+      "topic": "Merc_Scion 1_Player Kill_2",
+      "en": "Death suits you.",
+      "tr": "Ölüm sana yakışıyor."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_3",
+      "topic": "Merc_Scion 1_Player Kill_3",
+      "en": "Death suits you.",
+      "tr": "Ölüm sana yakışıyor."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_4",
+      "topic": "Merc_Scion 1_Player Kill_4",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_5",
+      "topic": "Merc_Scion 1_Player Kill_5",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_6",
+      "topic": "Merc_Scion 1_Player Kill_6",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_7",
+      "topic": "Merc_Scion 1_Player Kill_7",
+      "en": "Pity. You had potential.",
+      "tr": "Yazık. Potansiyelin vardı."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_8",
+      "topic": "Merc_Scion 1_Player Kill_8",
+      "en": "Pity. You had potential.",
+      "tr": "Yazık. Potansiyelin vardı."
+    },
+    {
+      "id": "Merc_Scion1_PlayerKill_9",
+      "topic": "Merc_Scion 1_Player Kill_9",
+      "en": "Pity. You had potential.",
+      "tr": "Yazık. Potansiyelin vardı."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_Random",
+      "topic": "Merc_Scion 1_Player Dies_Random",
+      "en": "Ugh. I'm not hauling you back to town.",
+      "tr": "Off. Seni şehre taşımayacağım."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_2",
+      "topic": "Merc_Scion 1_Player Dies_2",
+      "en": "Ugh. I'm not hauling you back to town.",
+      "tr": "Off. Seni şehre taşımayacağım."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_3",
+      "topic": "Merc_Scion 1_Player Dies_3",
+      "en": "Ugh. I'm not hauling you back to town.",
+      "tr": "Off. Seni şehre taşımayacağım."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_4",
+      "topic": "Merc_Scion 1_Player Dies_4",
+      "en": "Ugh. Good help is so hard to find.",
+      "tr": "Off. İyi yardımcı bulmak çok zor."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_5",
+      "topic": "Merc_Scion 1_Player Dies_5",
+      "en": "Ugh. Good help is so hard to find.",
+      "tr": "Off. İyi yardımcı bulmak çok zor."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_6",
+      "topic": "Merc_Scion 1_Player Dies_6",
+      "en": "Hmph. Good help is so hard to find.",
+      "tr": "Hmph. İyi yardımcı bulmak çok zor."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_7",
+      "topic": "Merc_Scion 1_Player Dies_7",
+      "en": "Well. Better you than me.",
+      "tr": "Eh. Ben değil de sen."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_8",
+      "topic": "Merc_Scion 1_Player Dies_8",
+      "en": "Well. Better you than me.",
+      "tr": "Eh. Ben değil de sen."
+    },
+    {
+      "id": "Merc_Scion1_PlayerDies_9",
+      "topic": "Merc_Scion 1_Player Dies_9",
+      "en": "Well. Better you than me.",
+      "tr": "Eh. Ben değil de sen."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_Random",
+      "topic": "Merc_Scion 1_Rehire_Random",
+      "en": "Never could stay away from the Death Trades for long.",
+      "tr": "Ölüm Ticareti'nden hiç uzun süre uzak kalamadım."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_2",
+      "topic": "Merc_Scion 1_Rehire_2",
+      "en": "Never could stay away from the Death Trades for long.",
+      "tr": "Ölüm Ticareti'nden hiç uzun süre uzak kalamadım."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_3",
+      "topic": "Merc_Scion 1_Rehire_3",
+      "en": "Never could stay away from the Death Trades for long.",
+      "tr": "Ölüm Ticareti'nden hiç uzun süre uzak kalamadım."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_4",
+      "topic": "Merc_Scion 1_Rehire_4",
+      "en": "Never could stay away from the Death Trades for long.",
+      "tr": "Ölüm Ticareti'nden hiç uzun süre uzak kalamadım."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_5",
+      "topic": "Merc_Scion 1_Rehire_5",
+      "en": "Still here. Still looking to make some coin.",
+      "tr": "Hâlâ buradayım. Hâlâ para kazanmak peşindeyim."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_6",
+      "topic": "Merc_Scion 1_Rehire_6",
+      "en": "Still here. Still looking to make some coin.",
+      "tr": "Hâlâ buradayım. Hâlâ para kazanmak peşindeyim."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_7",
+      "topic": "Merc_Scion 1_Rehire_7",
+      "en": "Still here. Still looking to make some coin.",
+      "tr": "Hâlâ buradayım. Hâlâ para kazanmak peşindeyim."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_8",
+      "topic": "Merc_Scion 1_Rehire_8",
+      "en": "Still here. Still looking to make some coin.",
+      "tr": "Hâlâ buradayım. Hâlâ para kazanmak peşindeyim."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_9",
+      "topic": "Merc_Scion 1_Rehire_9",
+      "en": "As long as you're still paying.",
+      "tr": "Ödemeye devam ettiğin sürece."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_10",
+      "topic": "Merc_Scion 1_Rehire_10",
+      "en": "As long as you're still paying.",
+      "tr": "Ödemeye devam ettiğin sürece."
+    },
+    {
+      "id": "Merc_Scion1_Rehire_11",
+      "topic": "Merc_Scion 1_Rehire_11",
+      "en": "As long as you're still paying.",
+      "tr": "Ödemeye devam ettiğin sürece."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_Random",
+      "topic": "Merc_Scion 1_Set To Reserve_Random",
+      "en": "Come get me when there's coin to be made.",
+      "tr": "Kazanılacak para olunca gel al beni."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_2",
+      "topic": "Merc_Scion 1_Set To Reserve_2",
+      "en": "Come get me when there's coin to be made.",
+      "tr": "Kazanılacak para olunca gel al beni."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_3",
+      "topic": "Merc_Scion 1_Set To Reserve_3",
+      "en": "Come get me when there's coin to be made.",
+      "tr": "Kazanılacak para olunca gel al beni."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_4",
+      "topic": "Merc_Scion 1_Set To Reserve_4",
+      "en": "A moment's rest.",
+      "tr": "Bir anlık dinlenme."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_5",
+      "topic": "Merc_Scion 1_Set To Reserve_5",
+      "en": "A moment's rest.",
+      "tr": "Bir anlık dinlenme."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_6",
+      "topic": "Merc_Scion 1_Set To Reserve_6",
+      "en": "A moment's rest.",
+      "tr": "Bir anlık dinlenme."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_7",
+      "topic": "Merc_Scion 1_Set To Reserve_7",
+      "en": "You won't find better - certainly not from other houses.",
+      "tr": "Daha iyisini bulamazsın, başka hanelerden hele hiç."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_8",
+      "topic": "Merc_Scion 1_Set To Reserve_8",
+      "en": "You won't find better - certainly not from other houses.",
+      "tr": "Daha iyisini bulamazsın, başka hanelerden hele hiç."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_9",
+      "topic": "Merc_Scion 1_Set To Reserve_9",
+      "en": "You won't find better - certainly not from other houses.",
+      "tr": "Daha iyisini bulamazsın, başka hanelerden hele hiç."
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_10",
+      "topic": "Merc_Scion 1_Set To Reserve_10",
+      "en": "Are you sure?",
+      "tr": "Emin misin?"
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_11",
+      "topic": "Merc_Scion 1_Set To Reserve_11",
+      "en": "Are you sure?",
+      "tr": "Emin misin?"
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_12",
+      "topic": "Merc_Scion 1_Set To Reserve_12",
+      "en": "Are you sure?",
+      "tr": "Emin misin?"
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_13",
+      "topic": "Merc_Scion 1_Set To Reserve_13",
+      "en": "Are you an idiot?",
+      "tr": "Aptal mısın sen?"
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_14",
+      "topic": "Merc_Scion 1_Set To Reserve_14",
+      "en": "Are you an idiot?",
+      "tr": "Aptal mısın sen?"
+    },
+    {
+      "id": "Merc_Scion1_SetToReserve_15",
+      "topic": "Merc_Scion 1_Set To Reserve_15",
+      "en": "Are you an idiot?",
+      "tr": "Aptal mısın sen?"
+    },
+    {
+      "id": "Merc_Scion1_Retreat_Random",
+      "topic": "Merc_Scion 1_Retreat_Random",
+      "en": "Even I know when to withdraw.",
+      "tr": "Ben bile ne zaman çekileceğimi bilirim."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_2",
+      "topic": "Merc_Scion 1_Retreat_2",
+      "en": "Even I know when to withdraw.",
+      "tr": "Ben bile ne zaman çekileceğimi bilirim."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_3",
+      "topic": "Merc_Scion 1_Retreat_3",
+      "en": "Even I know when to withdraw.",
+      "tr": "Ben bile ne zaman çekileceğimi bilirim."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_4",
+      "topic": "Merc_Scion 1_Retreat_4",
+      "en": "Even I know when to withdraw.",
+      "tr": "Ben bile ne zaman çekileceğimi bilirim."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_5",
+      "topic": "Merc_Scion 1_Retreat_5",
+      "en": "I'll return when I'm fighting fit.",
+      "tr": "Dövüşe hazır olunca döneceğim."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_6",
+      "topic": "Merc_Scion 1_Retreat_6",
+      "en": "I'll return when I'm fighting fit.",
+      "tr": "Dövüşe hazır olunca döneceğim."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_7",
+      "topic": "Merc_Scion 1_Retreat_7",
+      "en": "I'll return when I'm fighting fit.",
+      "tr": "Dövüşe hazır olunca döneceğim."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_8",
+      "topic": "Merc_Scion 1_Retreat_8",
+      "en": "Too close for my liking.",
+      "tr": "Hoşuma gitmeyecek kadar yakındı."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_9",
+      "topic": "Merc_Scion 1_Retreat_9",
+      "en": "Too close for my liking.",
+      "tr": "Hoşuma gitmeyecek kadar yakındı."
+    },
+    {
+      "id": "Merc_Scion1_Retreat_10",
+      "topic": "Merc_Scion 1_Retreat_10",
+      "en": "Too close for my liking.",
+      "tr": "Hoşuma gitmeyecek kadar yakındı."
+    },
+    {
+      "id": "Merc_Scion1_RogueHarbour",
+      "topic": "Merc_Scion 1_Rogue Harbour",
+      "en": "Unbound potential... and no oversight. A perfect place to do business.",
+      "tr": "Sınırsız potansiyel... ve denetim yok. İş yapmak için mükemmel bir yer."
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_Random",
+      "topic": "Merc_Scion 1_Battle Start_Random",
+      "en": "If you mean to die, die quickly!",
+      "tr": "Ölecekse çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_2",
+      "topic": "Merc_Scion 1_Battle Start_2",
+      "en": "If you mean to die, die quickly!",
+      "tr": "Ölecekse çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_3",
+      "topic": "Merc_Scion 1_Battle Start_3",
+      "en": "If you mean to die, die quickly!",
+      "tr": "Ölecekse çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_4",
+      "topic": "Merc_Scion 1_Battle Start_4",
+      "en": "Let's not drag this out.",
+      "tr": "Uzatmayalım."
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_5",
+      "topic": "Merc_Scion 1_Battle Start_5",
+      "en": "Let's not drag this out.",
+      "tr": "Uzatmayalım."
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_6",
+      "topic": "Merc_Scion 1_Battle Start_6",
+      "en": "Let's not drag this out.",
+      "tr": "Uzatmayalım."
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_7",
+      "topic": "Merc_Scion 1_Battle Start_7",
+      "en": "By all means, throw your life away.",
+      "tr": "Elbette, hayatını çöpe at."
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_8",
+      "topic": "Merc_Scion 1_Battle Start_8",
+      "en": "By all means, throw your life away.",
+      "tr": "Elbette, hayatını çöpe at."
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_9",
+      "topic": "Merc_Scion 1_Battle Start_9",
+      "en": "By all means, throw your life away.",
+      "tr": "Elbette, hayatını çöpe at."
+    },
+    {
+      "id": "Merc_Scion1_BattleStart_10",
+      "topic": "Merc_Scion 1_Battle Start_10",
+      "en": "By all means, throw your life away.",
+      "tr": "Elbette, hayatını çöpe at."
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_Random",
+      "topic": "Merc_Scion 1_Ultimate_Random",
+      "en": "Die quickly!",
+      "tr": "Çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_2",
+      "topic": "Merc_Scion 1_Ultimate_2",
+      "en": "Die quickly!",
+      "tr": "Çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_3",
+      "topic": "Merc_Scion 1_Ultimate_3",
+      "en": "Die quickly!",
+      "tr": "Çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_4",
+      "topic": "Merc_Scion 1_Ultimate_4",
+      "en": "Kneel!",
+      "tr": "Diz çök!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_5",
+      "topic": "Merc_Scion 1_Ultimate_5",
+      "en": "Kneel!",
+      "tr": "Diz çök!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_6",
+      "topic": "Merc_Scion 1_Ultimate_6",
+      "en": "Kneel!",
+      "tr": "Diz çök!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_7",
+      "topic": "Merc_Scion 1_Ultimate_7",
+      "en": "You are nothing!",
+      "tr": "Hiçsin!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_8",
+      "topic": "Merc_Scion 1_Ultimate_8",
+      "en": "You are nothing!",
+      "tr": "Hiçsin!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_9",
+      "topic": "Merc_Scion 1_Ultimate_9",
+      "en": "You are nothing!",
+      "tr": "Hiçsin!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_10",
+      "topic": "Merc_Scion 1_Ultimate_10",
+      "en": "Know your place!",
+      "tr": "Yerini bil!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_11",
+      "topic": "Merc_Scion 1_Ultimate_11",
+      "en": "Know your place!",
+      "tr": "Yerini bil!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_12",
+      "topic": "Merc_Scion 1_Ultimate_12",
+      "en": "Know your place!",
+      "tr": "Yerini bil!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_13",
+      "topic": "Merc_Scion 1_Ultimate_13",
+      "en": "Bardiyans strike true!",
+      "tr": "Bardiyalar tam isabet vurur!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_14",
+      "topic": "Merc_Scion 1_Ultimate_14",
+      "en": "Bardiyans strike true!",
+      "tr": "Bardiyalar tam isabet vurur!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_15",
+      "topic": "Merc_Scion 1_Ultimate_15",
+      "en": "Bardiyans strike true!",
+      "tr": "Bardiyalar tam isabet vurur!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_16",
+      "topic": "Merc_Scion 1_Ultimate_16",
+      "en": "A swift end!",
+      "tr": "Çabuk bir son!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_17",
+      "topic": "Merc_Scion 1_Ultimate_17",
+      "en": "A swift end!",
+      "tr": "Çabuk bir son!"
+    },
+    {
+      "id": "Merc_Scion1_Ultimate_18",
+      "topic": "Merc_Scion 1_Ultimate_18",
+      "en": "A swift end!",
+      "tr": "Çabuk bir son!"
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_Random",
+      "topic": "Merc_Scion 1_Kill Unique_Random",
+      "en": "Dreadfully dull.",
+      "tr": "Korkunç sıkıcı."
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_2",
+      "topic": "Merc_Scion 1_Kill Unique_2",
+      "en": "Dreadfully dull.",
+      "tr": "Korkunç sıkıcı."
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_3",
+      "topic": "Merc_Scion 1_Kill Unique_3",
+      "en": "Dreadfully dull.",
+      "tr": "Korkunç sıkıcı."
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_4",
+      "topic": "Merc_Scion 1_Kill Unique_4",
+      "en": "Ha! Hardly worth the effort!",
+      "tr": "Ha! Zahmete değmez!"
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_5",
+      "topic": "Merc_Scion 1_Kill Unique_5",
+      "en": "Ha! Hardly worth the effort!",
+      "tr": "Ha! Zahmete değmez!"
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_6",
+      "topic": "Merc_Scion 1_Kill Unique_6",
+      "en": "Ha! Hardly worth the effort!",
+      "tr": "Ha! Zahmete değmez!"
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_7",
+      "topic": "Merc_Scion 1_Kill Unique_7",
+      "en": "Check them for trinkets!",
+      "tr": "Üstlerini ara, süs eşyası var mı!"
+    },
+    {
+      "id": "Merc_Scion1_KillUnique_8",
+      "topic": "Merc_Scion 1_Kill Unique_8",
+      "en": "Check them for trinkets!",
+      "tr": "Üstlerini ara, süs eşyası var mı!"
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_Random",
+      "topic": "Merc_Scion 1_Player Retreat_Random",
+      "en": "Some would call you a 'coward'.",
+      "tr": "Bazıları sana 'korkak' derdi."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_2",
+      "topic": "Merc_Scion 1_Player Retreat_2",
+      "en": "Some would call you a 'coward'.",
+      "tr": "Bazıları sana 'korkak' derdi."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_3",
+      "topic": "Merc_Scion 1_Player Retreat_3",
+      "en": "Some would call you a 'coward'.",
+      "tr": "Bazıları sana 'korkak' derdi."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_4",
+      "topic": "Merc_Scion 1_Player Retreat_4",
+      "en": "Some would call you a 'coward'.",
+      "tr": "Bazıları sana 'korkak' derdi."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_5",
+      "topic": "Merc_Scion 1_Player Retreat_5",
+      "en": "You seem to be going the wrong way.",
+      "tr": "Yanlış yöne gidiyorsun gibi."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_6",
+      "topic": "Merc_Scion 1_Player Retreat_6",
+      "en": "You seem to be going the wrong way.",
+      "tr": "Yanlış yöne gidiyorsun gibi."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_7",
+      "topic": "Merc_Scion 1_Player Retreat_7",
+      "en": "You seem to be going the wrong way.",
+      "tr": "Yanlış yöne gidiyorsun gibi."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_8",
+      "topic": "Merc_Scion 1_Player Retreat_8",
+      "en": "Charmed, I'm sure. Now run along.",
+      "tr": "Memnun oldum, eminim. Şimdi git."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_9",
+      "topic": "Merc_Scion 1_Player Retreat_9",
+      "en": "Charmed, I'm sure. Now run along.",
+      "tr": "Memnun oldum, eminim. Şimdi git."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_10",
+      "topic": "Merc_Scion 1_Player Retreat_10",
+      "en": "Charmed, I'm sure. Now run along.",
+      "tr": "Memnun oldum, eminim. Şimdi git."
+    },
+    {
+      "id": "Merc_Scion1_PlayerRetreat_11",
+      "topic": "Merc_Scion 1_Player Retreat_11",
+      "en": "Charmed, I'm sure. Now run along.",
+      "tr": "Memnun oldum, eminim. Şimdi git."
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_Random",
+      "topic": "Merc_Scion 1_Enemy Ultimate_Random",
+      "en": "Die quickly!",
+      "tr": "Çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_2",
+      "topic": "Merc_Scion 1_Enemy Ultimate_2",
+      "en": "Die quickly!",
+      "tr": "Çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_3",
+      "topic": "Merc_Scion 1_Enemy Ultimate_3",
+      "en": "Die quickly!",
+      "tr": "Çabuk öl!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_4",
+      "topic": "Merc_Scion 1_Enemy Ultimate_4",
+      "en": "Kneel!",
+      "tr": "Diz çök!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_5",
+      "topic": "Merc_Scion 1_Enemy Ultimate_5",
+      "en": "Kneel!",
+      "tr": "Diz çök!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_6",
+      "topic": "Merc_Scion 1_Enemy Ultimate_6",
+      "en": "Kneel!",
+      "tr": "Diz çök!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_7",
+      "topic": "Merc_Scion 1_Enemy Ultimate_7",
+      "en": "You are nothing!",
+      "tr": "Hiçsin!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_8",
+      "topic": "Merc_Scion 1_Enemy Ultimate_8",
+      "en": "You are nothing!",
+      "tr": "Hiçsin!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_9",
+      "topic": "Merc_Scion 1_Enemy Ultimate_9",
+      "en": "You are nothing!",
+      "tr": "Hiçsin!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_10",
+      "topic": "Merc_Scion 1_Enemy Ultimate_10",
+      "en": "Know your place!",
+      "tr": "Yerini bil!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_11",
+      "topic": "Merc_Scion 1_Enemy Ultimate_11",
+      "en": "Know your place!",
+      "tr": "Yerini bil!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_12",
+      "topic": "Merc_Scion 1_Enemy Ultimate_12",
+      "en": "Know your place!",
+      "tr": "Yerini bil!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_13",
+      "topic": "Merc_Scion 1_Enemy Ultimate_13",
+      "en": "Bardiyans strike true!",
+      "tr": "Bardiyalar tam isabet vurur!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_14",
+      "topic": "Merc_Scion 1_Enemy Ultimate_14",
+      "en": "Bardiyans strike true!",
+      "tr": "Bardiyalar tam isabet vurur!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_15",
+      "topic": "Merc_Scion 1_Enemy Ultimate_15",
+      "en": "Bardiyans strike true!",
+      "tr": "Bardiyalar tam isabet vurur!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_16",
+      "topic": "Merc_Scion 1_Enemy Ultimate_16",
+      "en": "A swift end!",
+      "tr": "Çabuk bir son!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_17",
+      "topic": "Merc_Scion 1_Enemy Ultimate_17",
+      "en": "A swift end!",
+      "tr": "Çabuk bir son!"
+    },
+    {
+      "id": "Merc_Scion1_EnemyUltimate_18",
+      "topic": "Merc_Scion 1_Enemy Ultimate_18",
+      "en": "A swift end!",
+      "tr": "Çabuk bir son!"
+    }
+  ]
+}

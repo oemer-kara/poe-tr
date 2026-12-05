@@ -1,0 +1,1242 @@
+{
+  "npc": "Ranger1",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_Ranger1_Banish_Random",
+      "topic": "Merc_Ranger 1_Banish_Random",
+      "en": "Fine, I'm gone. Don't come crying when you change your mind. ",
+      "tr": "Peki, gidiyorum. Fikrini değiştirince ağlayarak gelme."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_2",
+      "topic": "Merc_Ranger 1_Banish_2",
+      "en": "Fine, I'm gone. Don't come crying when you change your mind. ",
+      "tr": "Peki, gidiyorum. Fikrini değiştirince ağlayarak gelme."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_3",
+      "topic": "Merc_Ranger 1_Banish_3",
+      "en": "Fine, I'm gone. Don't come crying when you change your mind. ",
+      "tr": "Peki, gidiyorum. Fikrini değiştirince ağlayarak gelme."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_4",
+      "topic": "Merc_Ranger 1_Banish_4",
+      "en": "Don't need telling twice. I'm out of here.",
+      "tr": "İki kere söylemene gerek yok. Gidiyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_5",
+      "topic": "Merc_Ranger 1_Banish_5",
+      "en": "Don't need telling twice. I'm out of here.",
+      "tr": "İki kere söylemene gerek yok. Gidiyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_6",
+      "topic": "Merc_Ranger 1_Banish_6",
+      "en": "Don't need telling twice. I'm out of here.",
+      "tr": "İki kere söylemene gerek yok. Gidiyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_7",
+      "topic": "Merc_Ranger 1_Banish_7",
+      "en": "Don't need telling twice. I'm out of here.",
+      "tr": "İki kere söylemene gerek yok. Gidiyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_8",
+      "topic": "Merc_Ranger 1_Banish_8",
+      "en": "Alright, alright. Message received.",
+      "tr": "Tamam, tamam. Mesaj alındı."
+    },
+    {
+      "id": "Merc_Ranger1_Banish_9",
+      "topic": "Merc_Ranger 1_Banish_9",
+      "en": "Alright, alright. Message received.",
+      "tr": "Tamam, tamam. Mesaj alındı."
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_Random",
+      "topic": "Merc_Ranger 1_Battle Start_Random",
+      "en": "Target in sight!",
+      "tr": "Hedef görüşte!"
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_2",
+      "topic": "Merc_Ranger 1_Battle Start_2",
+      "en": "Target in sight!",
+      "tr": "Hedef görüşte!"
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_3",
+      "topic": "Merc_Ranger 1_Battle Start_3",
+      "en": "Target in sight!",
+      "tr": "Hedef görüşte!"
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_4",
+      "topic": "Merc_Ranger 1_Battle Start_4",
+      "en": "One shot. That's all I need.",
+      "tr": "Tek atış. Yeter bana."
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_5",
+      "topic": "Merc_Ranger 1_Battle Start_5",
+      "en": "One shot. That's all I need.",
+      "tr": "Tek atış. Yeter bana."
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_6",
+      "topic": "Merc_Ranger 1_Battle Start_6",
+      "en": "One shot. That's all I need.",
+      "tr": "Tek atış. Yeter bana."
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_7",
+      "topic": "Merc_Ranger 1_Battle Start_7",
+      "en": "I don't miss.",
+      "tr": "Ben ıskalamam."
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_8",
+      "topic": "Merc_Ranger 1_Battle Start_8",
+      "en": "I don't miss.",
+      "tr": "Ben ıskalamam."
+    },
+    {
+      "id": "Merc_Ranger1_BattleStart_9",
+      "topic": "Merc_Ranger 1_Battle Start_9",
+      "en": "I don't miss.",
+      "tr": "Ben ıskalamam."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_Random",
+      "topic": "Merc_Ranger 1_Change Gear_Random",
+      "en": "If that's the call.",
+      "tr": "Karar buysa."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_2",
+      "topic": "Merc_Ranger 1_Change Gear_2",
+      "en": "If that's the call.",
+      "tr": "Karar buysa."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_3",
+      "topic": "Merc_Ranger 1_Change Gear_3",
+      "en": "If that's the call.",
+      "tr": "Karar buysa."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_4",
+      "topic": "Merc_Ranger 1_Change Gear_4",
+      "en": "Doesn't change my aim.",
+      "tr": "Nişanımı değiştirmez."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_5",
+      "topic": "Merc_Ranger 1_Change Gear_5",
+      "en": "Doesn't change my aim.",
+      "tr": "Nişanımı değiştirmez."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_6",
+      "topic": "Merc_Ranger 1_Change Gear_6",
+      "en": "Doesn't change my aim.",
+      "tr": "Nişanımı değiştirmez."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_7",
+      "topic": "Merc_Ranger 1_Change Gear_7",
+      "en": "Locked in.",
+      "tr": "Kilitlendim."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_8",
+      "topic": "Merc_Ranger 1_Change Gear_8",
+      "en": "Locked in.",
+      "tr": "Kilitlendim."
+    },
+    {
+      "id": "Merc_Ranger1_ChangeGear_9",
+      "topic": "Merc_Ranger 1_Change Gear_9",
+      "en": "Locked in.",
+      "tr": "Kilitlendim."
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_Random",
+      "topic": "Merc_Ranger 1_Check Gear_Random",
+      "en": "What's our next move?",
+      "tr": "Sıradaki hamlemiz ne?"
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_2",
+      "topic": "Merc_Ranger 1_Check Gear_2",
+      "en": "What's our next move?",
+      "tr": "Sıradaki hamlemiz ne?"
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_3",
+      "topic": "Merc_Ranger 1_Check Gear_3",
+      "en": "What's our next move?",
+      "tr": "Sıradaki hamlemiz ne?"
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_4",
+      "topic": "Merc_Ranger 1_Check Gear_4",
+      "en": "Any changes to the mission?",
+      "tr": "Görevde değişiklik var mı?"
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_5",
+      "topic": "Merc_Ranger 1_Check Gear_5",
+      "en": "Any changes to the mission?",
+      "tr": "Görevde değişiklik var mı?"
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_6",
+      "topic": "Merc_Ranger 1_Check Gear_6",
+      "en": "Any changes to the mission?",
+      "tr": "Görevde değişiklik var mı?"
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_7",
+      "topic": "Merc_Ranger 1_Check Gear_7",
+      "en": "Cyaxan steel. Never fails.",
+      "tr": "Cyaxan çeliği. Asla yüz kızartmaz."
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_8",
+      "topic": "Merc_Ranger 1_Check Gear_8",
+      "en": "Cyaxan steel. Never fails.",
+      "tr": "Cyaxan çeliği. Asla yüz kızartmaz."
+    },
+    {
+      "id": "Merc_Ranger1_CheckGear_9",
+      "topic": "Merc_Ranger 1_Check Gear_9",
+      "en": "Cyaxan steel. Never fails.",
+      "tr": "Cyaxan çeliği. Asla yüz kızartmaz."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_Random",
+      "topic": "Merc_Ranger 1_Dismiss_Random",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_2",
+      "topic": "Merc_Ranger 1_Dismiss_2",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_3",
+      "topic": "Merc_Ranger 1_Dismiss_3",
+      "en": "Fine.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_4",
+      "topic": "Merc_Ranger 1_Dismiss_4",
+      "en": "Suits me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_5",
+      "topic": "Merc_Ranger 1_Dismiss_5",
+      "en": "Suits me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_6",
+      "topic": "Merc_Ranger 1_Dismiss_6",
+      "en": "Suits me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_7",
+      "topic": "Merc_Ranger 1_Dismiss_7",
+      "en": "I'm already gone.",
+      "tr": "Çoktan gittim bile."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_8",
+      "topic": "Merc_Ranger 1_Dismiss_8",
+      "en": "I'm already gone.",
+      "tr": "Çoktan gittim bile."
+    },
+    {
+      "id": "Merc_Ranger1_Dismiss_9",
+      "topic": "Merc_Ranger 1_Dismiss_9",
+      "en": "I'm already gone.",
+      "tr": "Çoktan gittim bile."
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_Random",
+      "topic": "Merc_Ranger 1_First Approach_Random",
+      "en": "You sure you want to do this?",
+      "tr": "Bunu yapmak istediğine emin misin?"
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_2",
+      "topic": "Merc_Ranger 1_First Approach_2",
+      "en": "You sure you want to do this?",
+      "tr": "Bunu yapmak istediğine emin misin?"
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_3",
+      "topic": "Merc_Ranger 1_First Approach_3",
+      "en": "You sure you want to do this?",
+      "tr": "Bunu yapmak istediğine emin misin?"
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_4",
+      "topic": "Merc_Ranger 1_First Approach_4",
+      "en": "I'm ex-Trarthan militia. You're as good as dead.",
+      "tr": "Eski Trarthan milisiyim. Ölmüş sayılırsın."
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_5",
+      "topic": "Merc_Ranger 1_First Approach_5",
+      "en": "I'm ex-Trarthan militia. You're as good as dead.",
+      "tr": "Eski Trarthan milisiyim. Ölmüş sayılırsın."
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_6",
+      "topic": "Merc_Ranger 1_First Approach_6",
+      "en": "I'm ex-Trarthan militia. You're as good as dead.",
+      "tr": "Eski Trarthan milisiyim. Ölmüş sayılırsın."
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_7",
+      "topic": "Merc_Ranger 1_First Approach_7",
+      "en": "You don't stand a chance.",
+      "tr": "Hiç şansın yok."
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_8",
+      "topic": "Merc_Ranger 1_First Approach_8",
+      "en": "You don't stand a chance.",
+      "tr": "Hiç şansın yok."
+    },
+    {
+      "id": "Merc_Ranger1_FirstApproach_9",
+      "topic": "Merc_Ranger 1_First Approach_9",
+      "en": "Ha! You don't stand a chance.",
+      "tr": "Ha! Hiç şansın yok."
+    },
+    {
+      "id": "Merc_Ranger1_Huck",
+      "topic": "Merc_Ranger 1_Huck",
+      "en": "Huck seems to be a man of discipline. I'd like to know more of him.",
+      "tr": "Huck disiplinli biri gibi. Onu daha iyi tanımak isterim."
+    },
+    {
+      "id": "Merc_Ranger1_Inspect_Random",
+      "topic": "Merc_Ranger 1_Inspect_Random",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Merc_Ranger1_Inspect_2",
+      "topic": "Merc_Ranger 1_Inspect_2",
+      "en": "Make your choice.",
+      "tr": "Seçimini yap."
+    },
+    {
+      "id": "Merc_Ranger1_Inspect_3",
+      "topic": "Merc_Ranger 1_Inspect_3",
+      "en": "I know what I'd choose.",
+      "tr": "Ben ne seçeceğimi biliyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Inspect_4",
+      "topic": "Merc_Ranger 1_Inspect_4",
+      "en": "I know what I'd choose.",
+      "tr": "Ben ne seçeceğimi biliyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Inspect_5",
+      "topic": "Merc_Ranger 1_Inspect_5",
+      "en": "Clock's ticking.",
+      "tr": "Saat işliyor."
+    },
+    {
+      "id": "Merc_Ranger1_Inspect_6",
+      "topic": "Merc_Ranger 1_Inspect_6",
+      "en": "Clock's ticking.",
+      "tr": "Saat işliyor."
+    },
+    {
+      "id": "Merc_Ranger1_Inspect_7",
+      "topic": "Merc_Ranger 1_Inspect_7",
+      "en": "Clock's ticking.",
+      "tr": "Saat işliyor."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_Random",
+      "topic": "Merc_Ranger 1_Inspect Notable_Random",
+      "en": "No Cyaxan - no Trarthan of any kind - draws a bow better than me.",
+      "tr": "Hiçbir Cyaxan, hiçbir Trarthan benden iyi ok atamaz."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_2",
+      "topic": "Merc_Ranger 1_Inspect Notable_2",
+      "en": "No Cyaxan - no Trarthan of any kind - draws a bow better than me.",
+      "tr": "Hiçbir Cyaxan, hiçbir Trarthan benden iyi ok atamaz."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_3",
+      "topic": "Merc_Ranger 1_Inspect Notable_3",
+      "en": "No Cyaxan - no Trarthan of any kind - draws a bow better than me.",
+      "tr": "Hiçbir Cyaxan, hiçbir Trarthan benden iyi ok atamaz."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_4",
+      "topic": "Merc_Ranger 1_Inspect Notable_4",
+      "en": "Trust me, you don't want to be in the sights of House Cyaxan.",
+      "tr": "İnan bana, House Cyaxan'ın nişangâhında olmak istemezsin."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_5",
+      "topic": "Merc_Ranger 1_Inspect Notable_5",
+      "en": "Trust me, you don't want to be in the sights of House Cyaxan.",
+      "tr": "İnan bana, House Cyaxan'ın nişangâhında olmak istemezsin."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_6",
+      "topic": "Merc_Ranger 1_Inspect Notable_6",
+      "en": "Trust me, you don't want to be in the sights of House Cyaxan.",
+      "tr": "İnan bana, House Cyaxan'ın nişangâhında olmak istemezsin."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_7",
+      "topic": "Merc_Ranger 1_Inspect Notable_7",
+      "en": "Cyaxans don't bluff. Know what you're walking into.",
+      "tr": "Cyaxanlar blöf yapmaz. Neyin içine girdiğini bil."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_8",
+      "topic": "Merc_Ranger 1_Inspect Notable_8",
+      "en": "Cyaxans don't bluff. Know what you're walking into.",
+      "tr": "Cyaxanlar blöf yapmaz. Neyin içine girdiğini bil."
+    },
+    {
+      "id": "Merc_Ranger1_InspectNotable_9",
+      "topic": "Merc_Ranger 1_Inspect Notable_9",
+      "en": "Cyaxans don't bluff. Know what you're walking into.",
+      "tr": "Cyaxanlar blöf yapmaz. Neyin içine girdiğini bil."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_Random",
+      "topic": "Merc_Ranger 1_Join Party_Random",
+      "en": "Fine. You earned it. I'm in.",
+      "tr": "Peki. Hak ettin. Varım."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_2",
+      "topic": "Merc_Ranger 1_Join Party_2",
+      "en": "Fine. You earned it. I'm in.",
+      "tr": "Peki. Hak ettin. Varım."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_3",
+      "topic": "Merc_Ranger 1_Join Party_3",
+      "en": "Fine. You earned it. I'm in.",
+      "tr": "Peki. Hak ettin. Varım."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_4",
+      "topic": "Merc_Ranger 1_Join Party_4",
+      "en": "You got the drop on me. Won't happen again.",
+      "tr": "Beni sıkıştırdın. Bir daha olmaz."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_5",
+      "topic": "Merc_Ranger 1_Join Party_5",
+      "en": "You got the drop on me. Won't happen again.",
+      "tr": "Beni sıkıştırdın. Bir daha olmaz."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_6",
+      "topic": "Merc_Ranger 1_Join Party_6",
+      "en": "Y-you got the drop on me. Won't happen again.",
+      "tr": "S-sen beni sıkıştırdın. Bir daha olmaz."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_7",
+      "topic": "Merc_Ranger 1_Join Party_7",
+      "en": "Fine. You lead, I'll cover you.",
+      "tr": "Peki. Sen yönet, ben seni kollarım."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_8",
+      "topic": "Merc_Ranger 1_Join Party_8",
+      "en": "Fine. You lead, I'll cover you.",
+      "tr": "Peki. Sen yönet, ben seni kollarım."
+    },
+    {
+      "id": "Merc_Ranger1_JoinParty_9",
+      "topic": "Merc_Ranger 1_Join Party_9",
+      "en": "Fine. You lead, I'll cover you.",
+      "tr": "Peki. Sen yönet, ben seni kollarım."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_Random",
+      "topic": "Merc_Ranger 1_Kill Unique_Random",
+      "en": "Heh. Their last mistake.",
+      "tr": "Heh. Son hataları."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_2",
+      "topic": "Merc_Ranger 1_Kill Unique_2",
+      "en": "Ha! Their last mistake.",
+      "tr": "Ha! Son hataları."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_3",
+      "topic": "Merc_Ranger 1_Kill Unique_3",
+      "en": "Ha! Their last mistake.",
+      "tr": "Ha! Son hataları."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_4",
+      "topic": "Merc_Ranger 1_Kill Unique_4",
+      "en": "Hardly worth the arrows.",
+      "tr": "Oklara değmez."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_5",
+      "topic": "Merc_Ranger 1_Kill Unique_5",
+      "en": "Hardly worth the arrows.",
+      "tr": "Oklara değmez."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_6",
+      "topic": "Merc_Ranger 1_Kill Unique_6",
+      "en": "Hardly worth the arrows.",
+      "tr": "Oklara değmez."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_7",
+      "topic": "Merc_Ranger 1_Kill Unique_7",
+      "en": "Target down.",
+      "tr": "Hedef indi."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_8",
+      "topic": "Merc_Ranger 1_Kill Unique_8",
+      "en": "Target down.",
+      "tr": "Hedef indi."
+    },
+    {
+      "id": "Merc_Ranger1_KillUnique_9",
+      "topic": "Merc_Ranger 1_Kill Unique_9",
+      "en": "Target down.",
+      "tr": "Hedef indi."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerDies_Random",
+      "topic": "Merc_Ranger 1_Player Dies_Random",
+      "en": "Well... shite!",
+      "tr": "Eh... bok!"
+    },
+    {
+      "id": "Merc_Ranger1_PlayerDies_2",
+      "topic": "Merc_Ranger 1_Player Dies_2",
+      "en": "Well... shite.",
+      "tr": "Eh... boktan bir durum."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerDies_3",
+      "topic": "Merc_Ranger 1_Player Dies_3",
+      "en": "Well... shite.",
+      "tr": "Eh... boktan bir durum."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerDies_4",
+      "topic": "Merc_Ranger 1_Player Dies_4",
+      "en": "Well... shite.",
+      "tr": "Eh... boktan bir durum."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerDies_5",
+      "topic": "Merc_Ranger 1_Player Dies_5",
+      "en": "Dead already?",
+      "tr": "Şimdiden mi öldün?"
+    },
+    {
+      "id": "Merc_Ranger1_PlayerDies_6",
+      "topic": "Merc_Ranger 1_Player Dies_6",
+      "en": "Dead already?",
+      "tr": "Şimdiden mi öldün?"
+    },
+    {
+      "id": "Merc_Ranger1_PlayerDies_7",
+      "topic": "Merc_Ranger 1_Player Dies_7",
+      "en": "Dead already?",
+      "tr": "Şimdiden mi öldün?"
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_Random",
+      "topic": "Merc_Ranger 1_Player Kill_Random",
+      "en": "I did try to warn you.",
+      "tr": "Seni uyarmaya çalışmıştım."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_2",
+      "topic": "Merc_Ranger 1_Player Kill_2",
+      "en": "I did try to warn you.",
+      "tr": "Seni uyarmaya çalışmıştım."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_3",
+      "topic": "Merc_Ranger 1_Player Kill_3",
+      "en": "I did try to warn you.",
+      "tr": "Seni uyarmaya çalışmıştım."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_4",
+      "topic": "Merc_Ranger 1_Player Kill_4",
+      "en": "Ugh. They never listen...",
+      "tr": "Off. Hiç dinlemiyorlar..."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_5",
+      "topic": "Merc_Ranger 1_Player Kill_5",
+      "en": "Ugh. They never listen...",
+      "tr": "Off. Hiç dinlemiyorlar..."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_6",
+      "topic": "Merc_Ranger 1_Player Kill_6",
+      "en": "Ugh. They never listen...",
+      "tr": "Off. Hiç dinlemiyorlar..."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_7",
+      "topic": "Merc_Ranger 1_Player Kill_7",
+      "en": "Shoulda kept your head down.",
+      "tr": "Başını eğik tutsaydın."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_8",
+      "topic": "Merc_Ranger 1_Player Kill_8",
+      "en": "Shoulda kept your head down.",
+      "tr": "Başını eğik tutsaydın."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerKill_9",
+      "topic": "Merc_Ranger 1_Player Kill_9",
+      "en": "Shoulda kept your head down.",
+      "tr": "Başını eğik tutsaydın."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_Random",
+      "topic": "Merc_Ranger 1_Player Retreat_Random",
+      "en": "Stay, go - I don't care. Just be quick about it.",
+      "tr": "Kal, git, umurumda değil. Yeter ki çabuk ol."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_2",
+      "topic": "Merc_Ranger 1_Player Retreat_2",
+      "en": "Stay, go - I don't care. Just be quick about it.",
+      "tr": "Kal, git, umurumda değil. Yeter ki çabuk ol."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_3",
+      "topic": "Merc_Ranger 1_Player Retreat_3",
+      "en": "Stay, go - I don't care. Just be quick about it.",
+      "tr": "Kal, git, umurumda değil. Yeter ki çabuk ol."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_4",
+      "topic": "Merc_Ranger 1_Player Retreat_4",
+      "en": "Ha! \"Tactical retreat\", is it?",
+      "tr": "Ha! \"Taktik geri çekilme\" demek, öyle mi?"
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_5",
+      "topic": "Merc_Ranger 1_Player Retreat_5",
+      "en": "Ha! \"Tactical retreat\", is it?",
+      "tr": "Ha! \"Taktik geri çekilme\" demek, öyle mi?"
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_6",
+      "topic": "Merc_Ranger 1_Player Retreat_6",
+      "en": "Ooh! \"Tactical retreat\", is it?",
+      "tr": "Ooh! \"Taktik geri çekilme\" demek, öyle mi?"
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_7",
+      "topic": "Merc_Ranger 1_Player Retreat_7",
+      "en": "Not the first to run. Won't be the last.",
+      "tr": "İlk kaçan değilsin. Son da olmayacaksın."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_8",
+      "topic": "Merc_Ranger 1_Player Retreat_8",
+      "en": "Not the first to run. Won't be the last.",
+      "tr": "İlk kaçan değilsin. Son da olmayacaksın."
+    },
+    {
+      "id": "Merc_Ranger1_PlayerRetreat_9",
+      "topic": "Merc_Ranger 1_Player Retreat_9",
+      "en": "Not the first to run. Won't be the last.",
+      "tr": "İlk kaçan değilsin. Son da olmayacaksın."
+    },
+    {
+      "id": "Merc_Ranger1_Rehire_Random",
+      "topic": "Merc_Ranger 1_Rehire_Random",
+      "en": "Ready for action.",
+      "tr": "Aksiyona hazır."
+    },
+    {
+      "id": "Merc_Ranger1_Rehire_2",
+      "topic": "Merc_Ranger 1_Rehire_2",
+      "en": "Ready for action.",
+      "tr": "Aksiyona hazır."
+    },
+    {
+      "id": "Merc_Ranger1_Rehire_3",
+      "topic": "Merc_Ranger 1_Rehire_3",
+      "en": "Ready for action.",
+      "tr": "Aksiyona hazır."
+    },
+    {
+      "id": "Merc_Ranger1_Rehire_4",
+      "topic": "Merc_Ranger 1_Rehire_4",
+      "en": "Let's get back out there.",
+      "tr": "Hadi tekrar dışarı."
+    },
+    {
+      "id": "Merc_Ranger1_Rehire_5",
+      "topic": "Merc_Ranger 1_Rehire_5",
+      "en": "Let's get back out there.",
+      "tr": "Hadi tekrar dışarı."
+    },
+    {
+      "id": "Merc_Ranger1_Rehire_6",
+      "topic": "Merc_Ranger 1_Rehire_6",
+      "en": "Let's get back out there.",
+      "tr": "Hadi tekrar dışarı."
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_Random",
+      "topic": "Merc_Ranger 1_Retreat_Random",
+      "en": "Gotta retreat!",
+      "tr": "Geri çekilmem lazım!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_2",
+      "topic": "Merc_Ranger 1_Retreat_2",
+      "en": "Gotta retreat!",
+      "tr": "Geri çekilmem lazım!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_3",
+      "topic": "Merc_Ranger 1_Retreat_3",
+      "en": "Gotta retreat!",
+      "tr": "Geri çekilmem lazım!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_4",
+      "topic": "Merc_Ranger 1_Retreat_4",
+      "en": "Fallin' back! ",
+      "tr": "Geri çekiliyorum!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_5",
+      "topic": "Merc_Ranger 1_Retreat_5",
+      "en": "Fallin' back! ",
+      "tr": "Geri çekiliyorum!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_6",
+      "topic": "Merc_Ranger 1_Retreat_6",
+      "en": "Fallin' back! ",
+      "tr": "Geri çekiliyorum!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_7",
+      "topic": "Merc_Ranger 1_Retreat_7",
+      "en": "Back when I'm able!",
+      "tr": "Elim ayağım tutunca dönerim!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_8",
+      "topic": "Merc_Ranger 1_Retreat_8",
+      "en": "Back when I'm able!",
+      "tr": "Elim ayağım tutunca dönerim!"
+    },
+    {
+      "id": "Merc_Ranger1_Retreat_9",
+      "topic": "Merc_Ranger 1_Retreat_9",
+      "en": "Back when I'm able!",
+      "tr": "Elim ayağım tutunca dönerim!"
+    },
+    {
+      "id": "Merc_Ranger1_RogueHarbour",
+      "topic": "Merc_Ranger 1_Rogue Harbour",
+      "en": "I can tell this operation is well-run. I approve.",
+      "tr": "Bu operasyonun iyi yönetildiği belli. Beğendim."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_Random",
+      "topic": "Merc_Ranger 1_Set To Reserve_Random",
+      "en": "It's your call.",
+      "tr": "Karar senin."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_2",
+      "topic": "Merc_Ranger 1_Set To Reserve_2",
+      "en": "It's your call.",
+      "tr": "Karar senin."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_3",
+      "topic": "Merc_Ranger 1_Set To Reserve_3",
+      "en": "Ugh. It's your call.",
+      "tr": "Off. Karar senin."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_4",
+      "topic": "Merc_Ranger 1_Set To Reserve_4",
+      "en": "You're the boss.",
+      "tr": "Patron sensin."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_5",
+      "topic": "Merc_Ranger 1_Set To Reserve_5",
+      "en": "You're the boss.",
+      "tr": "Patron sensin."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_6",
+      "topic": "Merc_Ranger 1_Set To Reserve_6",
+      "en": "You're the boss.",
+      "tr": "Patron sensin."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_7",
+      "topic": "Merc_Ranger 1_Set To Reserve_7",
+      "en": "Standing down.",
+      "tr": "Geri çekiliyorum."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_8",
+      "topic": "Merc_Ranger 1_Set To Reserve_8",
+      "en": "Standing down.",
+      "tr": "Geri çekiliyorum."
+    },
+    {
+      "id": "Merc_Ranger1_SetToReserve_9",
+      "topic": "Merc_Ranger 1_Set To Reserve_9",
+      "en": "Standing down.",
+      "tr": "Geri çekiliyorum."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_Random",
+      "topic": "Merc_Ranger 1_Take Item Generic_Random",
+      "en": "You fought for it. Take it. ",
+      "tr": "Uğruna dövüştün. Al."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_2",
+      "topic": "Merc_Ranger 1_Take Item Generic_2",
+      "en": "You fought for it. Take it.",
+      "tr": "Uğruna dövüştün. Al."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_3",
+      "topic": "Merc_Ranger 1_Take Item Generic_3",
+      "en": "You fought for it. Take it.",
+      "tr": "Uğruna dövüştün. Al."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_4",
+      "topic": "Merc_Ranger 1_Take Item Generic_4",
+      "en": "Ugh. Trarthan Code. You beat me, you claim it.",
+      "tr": "Off. Trarthan Code. Beni yendin, sen alırsın."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_5",
+      "topic": "Merc_Ranger 1_Take Item Generic_5",
+      "en": "Ugh. Trarthan Code. You beat me, you claim it.",
+      "tr": "Off. Trarthan Code. Beni yendin, sen alırsın."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_6",
+      "topic": "Merc_Ranger 1_Take Item Generic_6",
+      "en": "Ugh. Trarthan Code. You beat me, you claim it.",
+      "tr": "Off. Trarthan Code. Beni yendin, sen alırsın."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_7",
+      "topic": "Merc_Ranger 1_Take Item Generic_7",
+      "en": "Ugh. That's what I get for losing. It's yours.",
+      "tr": "Off. Kaybedince böyle oluyor. Senin."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_8",
+      "topic": "Merc_Ranger 1_Take Item Generic_8",
+      "en": "Ugh. That's what I get for losing. It's yours.",
+      "tr": "Off. Kaybedince böyle oluyor. Senin."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemGeneric_9",
+      "topic": "Merc_Ranger 1_Take Item Generic_9",
+      "en": "Ugh. That's what I get for losing. It's yours.",
+      "tr": "Off. Kaybedince böyle oluyor. Senin."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_Random",
+      "topic": "Merc_Ranger 1_Take Item Rare_Random",
+      "en": "Ah, damn it. Take it, then.",
+      "tr": "Ah, kahretsin. Al o zaman."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_2",
+      "topic": "Merc_Ranger 1_Take Item Rare_2",
+      "en": "Ah, damn it. Take it, then.",
+      "tr": "Ah, kahretsin. Al o zaman."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_3",
+      "topic": "Merc_Ranger 1_Take Item Rare_3",
+      "en": "Damn it. Take it, then.",
+      "tr": "Kahretsin. Al o zaman."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_4",
+      "topic": "Merc_Ranger 1_Take Item Rare_4",
+      "en": "Had this one for years... but you earned it.",
+      "tr": "Yıllardır bendeydi... ama hak ettin."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_5",
+      "topic": "Merc_Ranger 1_Take Item Rare_5",
+      "en": "Had this one for years... but you earned it.",
+      "tr": "Yıllardır bendeydi... ama hak ettin."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_6",
+      "topic": "Merc_Ranger 1_Take Item Rare_6",
+      "en": "Had this one for years... but you earned it.",
+      "tr": "Yıllardır bendeydi... ama hak ettin."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_7",
+      "topic": "Merc_Ranger 1_Take Item Rare_7",
+      "en": "Bastard. Didn't think I'd ever part with this.",
+      "tr": "Piç. Bundan ayrılacağımı hiç sanmazdım."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_8",
+      "topic": "Merc_Ranger 1_Take Item Rare_8",
+      "en": "Bastard. Didn't think I'd ever part with this.",
+      "tr": "Piç. Bundan ayrılacağımı hiç sanmazdım."
+    },
+    {
+      "id": "Merc_Ranger1_TakeItemRare_9",
+      "topic": "Merc_Ranger 1_Take Item Rare_9",
+      "en": "Bastard. Didn't think I'd ever part with this.",
+      "tr": "Piç. Bundan ayrılacağımı hiç sanmazdım."
+    },
+    {
+      "id": "Merc_Ranger1_TutFirstApproach",
+      "topic": "Merc_Ranger 1_Tut First Approach",
+      "en": "Oi - exile! Over here. Let's have a word, eh?",
+      "tr": "Hey, sürgün! Buraya gel. Bir konuşalım, ha?"
+    },
+    {
+      "id": "Merc_Ranger1_Tut_FightCallout",
+      "topic": "Merc_Ranger 1_Tut_Fight Callout",
+      "en": "Gonna take more than that! Come on!",
+      "tr": "Bundan fazlası lazım! Hadi gel!"
+    },
+    {
+      "id": "Merc_Ranger1_Tut_IntroBoxVersion",
+      "topic": "Merc_Ranger 1_Tut_Intro Box Version",
+      "en": "Surprised to see a Trarthan in Wraeclast? It's simple. Once the Bardiyans formed their so-called Merchant Council, Trarthus got... boring. Rules. Laws. Bloody taxes, if you can believe it.\r\n\r\nFolk like me didn't fit their new vision. Some of us got exiled. Some left before the noose tightened.\r\n\r\nNow we're here, plying our trade in a place that still respects strength.",
+      "tr": "Wraeclast'te bir Trarthan görmek şaşırttı mı? Basit. Bardiyalar sözde Tüccar Konseyi'ni kurunca Trarthus... sıkıcılaştı. Kurallar. Yasalar. Bir de kahrolası vergiler, inanabiliyor musun?\\n\\nBenim gibiler onların yeni vizyonuna uymadı. Bazılarımız sürüldü. Bazılarımız ip boğazı sıkmadan kaçtı.\\n\\nŞimdi buradayız, gücün hâlâ saygı gördüğü bir yerde zanaatımızı icra ediyoruz."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_IntroShortAlt",
+      "topic": "Merc_Ranger 1_Tut_Intro Short Alt",
+      "en": "Surprised to see a Trarthan in Wraeclast? It's simple, really. Due to... <i>{political reasons}... work's dried up. So, here we are. ",
+      "tr": "Wraeclast'te bir Trarthan görmek şaşırttı mı? Aslında basit. <i>{Siyasi nedenlerle}... iş kurudu. Biz de buradayız."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_LayingOutOptions",
+      "topic": "Merc_Ranger 1_Tut_Laying Out Options",
+      "en": "Beat me, and the choice is yours: take my gear, recruit me, or send me packing. That's the Trarthan Code.",
+      "tr": "Beni yen, seçim senin: ekipmanımı al, beni işe al ya da kov. Trarthan Code böyle der."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_PlayerLosesFight",
+      "topic": "Merc_Ranger 1_Tut_Player Loses Fight",
+      "en": "Huh. Seems Wraeclast ain't all it's cracked up to be. ",
+      "tr": "Hı. Wraeclast anlatıldığı kadar değilmiş."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_StartFightBanish",
+      "topic": "Merc_Ranger 1_Tut_Start Fight Banish",
+      "en": "Want me to piss off? Go on, then. Make me. ",
+      "tr": "Defolup gitmemi mi istiyorsun? Hadi, yaptır bakalım."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_StartFightGeneric",
+      "topic": "Merc_Ranger 1_Tut_Start Fight Generic",
+      "en": "Come on. Let's see what passes for strength in Wraeclast.",
+      "tr": "Hadi. Wraeclast'te güç dediğin ne varmış görelim."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_StartFightHire",
+      "topic": "Merc_Ranger 1_Tut_Start Fight Hire",
+      "en": "Want me to work for you, first you've gotta prove yourself.",
+      "tr": "Sana çalışmamı istiyorsan önce kendini kanıtla."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_StartFightItem",
+      "topic": "Merc_Ranger 1_Tut_Start Fight Item",
+      "en": "You want it? Then earn it!",
+      "tr": "İstiyor musun? O zaman hak et!"
+    },
+    {
+      "id": "Merc_Ranger1_Tut_WInFightBanish",
+      "topic": "Merc_Ranger 1_Tut_WIn Fight Banish",
+      "en": "Alright, alright! One hiding's enough. Won't be stickin' around for a second.",
+      "tr": "Tamam, tamam! Bir dayak yeter. İkincisi için burada durmam."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_WinFightHired",
+      "topic": "Merc_Ranger 1_Tut_Win Fight Hired",
+      "en": "If there's one thing us Trarthans respect, it's strength - and you showed yours. You lead, I'll follow.",
+      "tr": "Biz Trarthanların saygı duyduğu tek şey güçtür, sen de gücünü gösterdin. Sen yönet, ben peşinden gelirim."
+    },
+    {
+      "id": "Merc_Ranger1_Tut_WinFightTakeItem",
+      "topic": "Merc_Ranger 1_Tut_Win Fight Take Item",
+      "en": "That's how it's done. It's yours now.",
+      "tr": "İşte böyle yapılır. Artık senin."
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_Random",
+      "topic": "Merc_Ranger 1_Ultimate_Random",
+      "en": "Right between the eyes!",
+      "tr": "Tam gözlerinin arasına!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_2",
+      "topic": "Merc_Ranger 1_Ultimate_2",
+      "en": "Right between the eyes!",
+      "tr": "Tam gözlerinin arasına!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_3",
+      "topic": "Merc_Ranger 1_Ultimate_3",
+      "en": "Right between the eyes!",
+      "tr": "Tam gözlerinin arasına!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_4",
+      "topic": "Merc_Ranger 1_Ultimate_4",
+      "en": "Lining up the shot.",
+      "tr": "Atışa hazırlanıyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_5",
+      "topic": "Merc_Ranger 1_Ultimate_5",
+      "en": "Lining up the shot.",
+      "tr": "Atışa hazırlanıyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_6",
+      "topic": "Merc_Ranger 1_Ultimate_6",
+      "en": "Lining up the shot.",
+      "tr": "Atışa hazırlanıyorum."
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_7",
+      "topic": "Merc_Ranger 1_Ultimate_7",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_8",
+      "topic": "Merc_Ranger 1_Ultimate_8",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_9",
+      "topic": "Merc_Ranger 1_Ultimate_9",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_10",
+      "topic": "Merc_Ranger 1_Ultimate_10",
+      "en": "Last thing you'll ever see!",
+      "tr": "Göreceğin son şey!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_11",
+      "topic": "Merc_Ranger 1_Ultimate_11",
+      "en": "Last thing you'll ever see!",
+      "tr": "Göreceğin son şey!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_12",
+      "topic": "Merc_Ranger 1_Ultimate_12",
+      "en": "Last thing you'll ever see!",
+      "tr": "Göreceğin son şey!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_13",
+      "topic": "Merc_Ranger 1_Ultimate_13",
+      "en": "One shot. One kill.",
+      "tr": "Bir atış. Bir ölüm."
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_14",
+      "topic": "Merc_Ranger 1_Ultimate_14",
+      "en": "One shot. One kill.",
+      "tr": "Bir atış. Bir ölüm."
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_15",
+      "topic": "Merc_Ranger 1_Ultimate_15",
+      "en": "One shot. One kill.",
+      "tr": "Bir atış. Bir ölüm."
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_16",
+      "topic": "Merc_Ranger 1_Ultimate_16",
+      "en": "Marked!",
+      "tr": "İşaretlendi!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_17",
+      "topic": "Merc_Ranger 1_Ultimate_17",
+      "en": "Marked!",
+      "tr": "İşaretlendi!"
+    },
+    {
+      "id": "Merc_Ranger1_Ultimate_18",
+      "topic": "Merc_Ranger 1_Ultimate_18",
+      "en": "Marked!",
+      "tr": "İşaretlendi!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_Random",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_Random",
+      "en": "Right between the eyes!",
+      "tr": "Tam gözlerinin arasına!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_2",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_2",
+      "en": "Right between the eyes!",
+      "tr": "Tam gözlerinin arasına!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_3",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_3",
+      "en": "Right between the eyes!",
+      "tr": "Tam gözlerinin arasına!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_4",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_4",
+      "en": "Lining up the shot.",
+      "tr": "Atışa hazırlanıyorum."
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_5",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_5",
+      "en": "Lining up the shot.",
+      "tr": "Atışa hazırlanıyorum."
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_6",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_6",
+      "en": "Lining up the shot.",
+      "tr": "Atışa hazırlanıyorum."
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_7",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_7",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_8",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_8",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_9",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_9",
+      "en": "You're finished!",
+      "tr": "İşin bitti!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_10",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_10",
+      "en": "Last thing you'll ever see!",
+      "tr": "Göreceğin son şey!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_11",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_11",
+      "en": "Last thing you'll ever see!",
+      "tr": "Göreceğin son şey!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_12",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_12",
+      "en": "Last thing you'll ever see!",
+      "tr": "Göreceğin son şey!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_13",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_13",
+      "en": "One shot. One kill.",
+      "tr": "Bir atış. Bir ölüm."
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_14",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_14",
+      "en": "One shot. One kill.",
+      "tr": "Bir atış. Bir ölüm."
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_15",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_15",
+      "en": "One shot. One kill.",
+      "tr": "Bir atış. Bir ölüm."
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_16",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_16",
+      "en": "Marked!",
+      "tr": "İşaretlendi!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_17",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_17",
+      "en": "Marked!",
+      "tr": "İşaretlendi!"
+    },
+    {
+      "id": "Merc_Ranger1_EnemyUltimate_18",
+      "topic": "Merc_Ranger 1_Enemy Ultimate_18",
+      "en": "Marked!",
+      "tr": "İşaretlendi!"
+    }
+  ]
+}

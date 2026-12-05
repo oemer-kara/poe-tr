@@ -1,0 +1,966 @@
+{
+  "npc": "Templar3",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_TAbyss_Banish_Random",
+      "topic": "Merc_TAbyss_Banish_Random",
+      "en": "As you desire.",
+      "tr": "İstediğin gibi."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_2",
+      "topic": "Merc_TAbyss_Banish_2",
+      "en": "As you desire.",
+      "tr": "İstediğin gibi."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_3",
+      "topic": "Merc_TAbyss_Banish_3",
+      "en": "As you desire.",
+      "tr": "İstediğin gibi."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_4",
+      "topic": "Merc_TAbyss_Banish_4",
+      "en": "Then I shall be on my way.",
+      "tr": "O zaman yoluma giderim."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_5",
+      "topic": "Merc_TAbyss_Banish_5",
+      "en": "Then I shall be on my way.",
+      "tr": "O zaman yoluma giderim."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_6",
+      "topic": "Merc_TAbyss_Banish_6",
+      "en": "Then I shall be on my way.",
+      "tr": "O zaman yoluma giderim."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_7",
+      "topic": "Merc_TAbyss_Banish_7",
+      "en": "If that is your wish.",
+      "tr": "Dileğin buysa."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_8",
+      "topic": "Merc_TAbyss_Banish_8",
+      "en": "If that is your wish.",
+      "tr": "Dileğin buysa."
+    },
+    {
+      "id": "Merc_TAbyss_Banish_9",
+      "topic": "Merc_TAbyss_Banish_9",
+      "en": "If that is your wish.",
+      "tr": "Dileğin buysa."
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_Random",
+      "topic": "Merc_TAbyss_Battle Start_Random",
+      "en": "I will strike you down!",
+      "tr": "Seni yere sereceğim!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_2",
+      "topic": "Merc_TAbyss_Battle Start_2",
+      "en": "I will strike you down!",
+      "tr": "Seni yere sereceğim!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_3",
+      "topic": "Merc_TAbyss_Battle Start_3",
+      "en": "I will strike you down!",
+      "tr": "Seni yere sereceğim!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_4",
+      "topic": "Merc_TAbyss_Battle Start_4",
+      "en": "You will know true terror!",
+      "tr": "Gerçek dehşeti tadacaksın!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_5",
+      "topic": "Merc_TAbyss_Battle Start_5",
+      "en": "You will know true terror!",
+      "tr": "Gerçek dehşeti tadacaksın!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_6",
+      "topic": "Merc_TAbyss_Battle Start_6",
+      "en": "You will know true terror!",
+      "tr": "Gerçek dehşeti tadacaksın!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_7",
+      "topic": "Merc_TAbyss_Battle Start_7",
+      "en": "Give yourself to the abyss! ",
+      "tr": "Kendini uçuruma ver!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_8",
+      "topic": "Merc_TAbyss_Battle Start_8",
+      "en": "Give yourself to the abyss! ",
+      "tr": "Kendini uçuruma ver!"
+    },
+    {
+      "id": "Merc_TAbyss_BattleStart_9",
+      "topic": "Merc_TAbyss_Battle Start_9",
+      "en": "Give yourself to the abyss! ",
+      "tr": "Kendini uçuruma ver!"
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_Random",
+      "topic": "Merc_TAbyss_Change Gear_Random",
+      "en": "I will adapt.",
+      "tr": "Uyum sağlarım."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_2",
+      "topic": "Merc_TAbyss_Change Gear_2",
+      "en": "I will adapt.",
+      "tr": "Uyum sağlarım."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_3",
+      "topic": "Merc_TAbyss_Change Gear_3",
+      "en": "I will adapt.",
+      "tr": "Uyum sağlarım."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_4",
+      "topic": "Merc_TAbyss_Change Gear_4",
+      "en": "This will serve.",
+      "tr": "İş görür."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_5",
+      "topic": "Merc_TAbyss_Change Gear_5",
+      "en": "This will serve.",
+      "tr": "İş görür."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_6",
+      "topic": "Merc_TAbyss_Change Gear_6",
+      "en": "This will serve.",
+      "tr": "İş görür."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_7",
+      "topic": "Merc_TAbyss_Change Gear_7",
+      "en": "No matter the tool, we shall prevail.",
+      "tr": "Alet ne olursa olsun, galip geleceğiz."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_8",
+      "topic": "Merc_TAbyss_Change Gear_8",
+      "en": "No matter the tool, we shall prevail.",
+      "tr": "Alet ne olursa olsun, galip geleceğiz."
+    },
+    {
+      "id": "Merc_TAbyss_ChangeGear_9",
+      "topic": "Merc_TAbyss_Change Gear_9",
+      "en": "No matter the tool, we shall prevail.",
+      "tr": "Alet ne olursa olsun, galip geleceğiz."
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_Random",
+      "topic": "Merc_TAbyss_Dismiss_Random",
+      "en": "<i>{Now} you spurn me?",
+      "tr": "<i>{Şimdi} mi beni reddediyorsun?"
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_2",
+      "topic": "Merc_TAbyss_Dismiss_2",
+      "en": "<i>{Now} you spurn me?",
+      "tr": "<i>{Şimdi} mi beni reddediyorsun?"
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_3",
+      "topic": "Merc_TAbyss_Dismiss_3",
+      "en": "<i>{Now} you spurn me?",
+      "tr": "<i>{Şimdi} mi beni reddediyorsun?"
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_4",
+      "topic": "Merc_TAbyss_Dismiss_4",
+      "en": "The mistake is yours to make.",
+      "tr": "Hata yapmak sana kalmış."
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_5",
+      "topic": "Merc_TAbyss_Dismiss_5",
+      "en": "The mistake is yours to make.",
+      "tr": "Hata yapmak sana kalmış."
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_6",
+      "topic": "Merc_TAbyss_Dismiss_6",
+      "en": "The mistake is yours to make.",
+      "tr": "Hata yapmak sana kalmış."
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_7",
+      "topic": "Merc_TAbyss_Dismiss_7",
+      "en": "So be it. My allegiance lies elsewhere.",
+      "tr": "Öyle olsun. Bağlılığım başka yerde."
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_8",
+      "topic": "Merc_TAbyss_Dismiss_8",
+      "en": "So be it. My allegiance lies elsewhere.",
+      "tr": "Öyle olsun. Bağlılığım başka yerde."
+    },
+    {
+      "id": "Merc_TAbyss_Dismiss_9",
+      "topic": "Merc_TAbyss_Dismiss_9",
+      "en": "So be it. My allegiance lies elsewhere.",
+      "tr": "Öyle olsun. Bağlılığım başka yerde."
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_Random",
+      "topic": "Merc_TAbyss_First Approach_Random",
+      "en": "Who approaches?",
+      "tr": "Kim yaklaşıyor?"
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_2",
+      "topic": "Merc_TAbyss_First Approach_2",
+      "en": "Who approaches?",
+      "tr": "Kim yaklaşıyor?"
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_3",
+      "topic": "Merc_TAbyss_First Approach_3",
+      "en": "Who approaches?",
+      "tr": "Kim yaklaşıyor?"
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_4",
+      "topic": "Merc_TAbyss_First Approach_4",
+      "en": "Another child of the Well...  ",
+      "tr": "Well'in bir çocuğu daha..."
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_5",
+      "topic": "Merc_TAbyss_First Approach_5",
+      "en": "Another child of the Well...  ",
+      "tr": "Well'in bir çocuğu daha..."
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_6",
+      "topic": "Merc_TAbyss_First Approach_6",
+      "en": "Another child of the Well...  ",
+      "tr": "Well'in bir çocuğu daha..."
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_7",
+      "topic": "Merc_TAbyss_First Approach_7",
+      "en": "I am a mere servant of Kulemak. ",
+      "tr": "Ben Kulemak'ın sadece bir hizmetkârıyım."
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_8",
+      "topic": "Merc_TAbyss_First Approach_8",
+      "en": "I am a mere servant of Kulemak. ",
+      "tr": "Ben Kulemak'ın sadece bir hizmetkârıyım."
+    },
+    {
+      "id": "Merc_TAbyss_FirstApproach_9",
+      "topic": "Merc_TAbyss_First Approach_9",
+      "en": "I am a mere servant of Kulemak. ",
+      "tr": "Ben Kulemak'ın sadece bir hizmetkârıyım."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_Random",
+      "topic": "Merc_TAbyss_Inspect_Random",
+      "en": "Time marches on. ",
+      "tr": "Zaman akıp gidiyor."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_2",
+      "topic": "Merc_TAbyss_Inspect_2",
+      "en": "Time marches on. ",
+      "tr": "Zaman akıp gidiyor."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_3",
+      "topic": "Merc_TAbyss_Inspect_3",
+      "en": "Time marches on. ",
+      "tr": "Zaman akıp gidiyor."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_4",
+      "topic": "Merc_TAbyss_Inspect_4",
+      "en": "Decide. And do so with haste.",
+      "tr": "Karar ver. Hem de çabuk."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_5",
+      "topic": "Merc_TAbyss_Inspect_5",
+      "en": "Decide. And do so with haste.",
+      "tr": "Karar ver. Hem de çabuk."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_6",
+      "topic": "Merc_TAbyss_Inspect_6",
+      "en": "Decide. And do so with haste.",
+      "tr": "Karar ver. Hem de çabuk."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_7",
+      "topic": "Merc_TAbyss_Inspect_7",
+      "en": "Test my patience at your peril. ",
+      "tr": "Sabrımı sınama, bedelini ödersin."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_8",
+      "topic": "Merc_TAbyss_Inspect_8",
+      "en": "Test my patience at your peril. ",
+      "tr": "Sabrımı sınama, bedelini ödersin."
+    },
+    {
+      "id": "Merc_TAbyss_Inspect_9",
+      "topic": "Merc_TAbyss_Inspect_9",
+      "en": "Test my patience at your peril. ",
+      "tr": "Sabrımı sınama, bedelini ödersin."
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_Random",
+      "topic": "Merc_TAbyss_Inspect Party_Random",
+      "en": "I serve only the Lich Lords.",
+      "tr": "Sadece Lich Lordlara hizmet ederim."
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_2",
+      "topic": "Merc_TAbyss_Inspect Party_2",
+      "en": "I serve only the Lich Lords.",
+      "tr": "Sadece Lich Lordlara hizmet ederim."
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_3",
+      "topic": "Merc_TAbyss_Inspect Party_3",
+      "en": "I serve only the Lich Lords.",
+      "tr": "Sadece Lich Lordlara hizmet ederim."
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_4",
+      "topic": "Merc_TAbyss_Inspect Party_4",
+      "en": "What is your wish? ",
+      "tr": "Dileğin nedir?"
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_5",
+      "topic": "Merc_TAbyss_Inspect Party_5",
+      "en": "What is your wish? ",
+      "tr": "Dileğin nedir?"
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_6",
+      "topic": "Merc_TAbyss_Inspect Party_6",
+      "en": "What is your wish? ",
+      "tr": "Dileğin nedir?"
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_7",
+      "topic": "Merc_TAbyss_Inspect Party_7",
+      "en": "Do as you will.",
+      "tr": "Ne istersen yap."
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_8",
+      "topic": "Merc_TAbyss_Inspect Party_8",
+      "en": "Do as you will.",
+      "tr": "Ne istersen yap."
+    },
+    {
+      "id": "Merc_TAbyss_InspectParty_9",
+      "topic": "Merc_TAbyss_Inspect Party_9",
+      "en": "Do as you will.",
+      "tr": "Ne istersen yap."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_Random",
+      "topic": "Merc_TAbyss_Join Party_Random",
+      "en": "Then I shall lend you my strength. ",
+      "tr": "O zaman sana gücümü ödünç veririm."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_2",
+      "topic": "Merc_TAbyss_Join Party_2",
+      "en": "Then I shall lend you my strength. ",
+      "tr": "O zaman sana gücümü ödünç veririm."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_3",
+      "topic": "Merc_TAbyss_Join Party_3",
+      "en": "Lead, and I shall follow. ",
+      "tr": "Sen yönet, ben izlerim."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_4",
+      "topic": "Merc_TAbyss_Join Party_4",
+      "en": "Lead, and I shall follow. ",
+      "tr": "Sen yönet, ben izlerim."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_5",
+      "topic": "Merc_TAbyss_Join Party_5",
+      "en": "Lead, and I shall follow. ",
+      "tr": "Sen yönet, ben izlerim."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_6",
+      "topic": "Merc_TAbyss_Join Party_6",
+      "en": "My allegiance is to the Lich Lords, but I shall obey.",
+      "tr": "Bağlılığım Lich Lordlara, ama itaat edeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_7",
+      "topic": "Merc_TAbyss_Join Party_7",
+      "en": "My allegiance is to the Lich Lords, but I shall obey.",
+      "tr": "Bağlılığım Lich Lordlara, ama itaat edeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_JoinParty_8",
+      "topic": "Merc_TAbyss_Join Party_8",
+      "en": "My allegiance is to the Lich Lords, but I shall obey.",
+      "tr": "Bağlılığım Lich Lordlara, ama itaat edeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_Random",
+      "topic": "Merc_TAbyss_Kill Unique_Random",
+      "en": "We won't be denied!",
+      "tr": "Bize hayır denmez!"
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_2",
+      "topic": "Merc_TAbyss_Kill Unique_2",
+      "en": "We won't be denied!",
+      "tr": "Bize hayır denmez!"
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_3",
+      "topic": "Merc_TAbyss_Kill Unique_3",
+      "en": "We won't be denied!",
+      "tr": "Bize hayır denmez!"
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_4",
+      "topic": "Merc_TAbyss_Kill Unique_4",
+      "en": "Drown in ash!",
+      "tr": "Küle boğul!"
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_5",
+      "topic": "Merc_TAbyss_Kill Unique_5",
+      "en": "Drown in ash!",
+      "tr": "Küle boğul!"
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_6",
+      "topic": "Merc_TAbyss_Kill Unique_6",
+      "en": "Drown in ash!",
+      "tr": "Küle boğul!"
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_7",
+      "topic": "Merc_TAbyss_Kill Unique_7",
+      "en": "All in service to my liege! ",
+      "tr": "Hepsi efendime hizmet için!"
+    },
+    {
+      "id": "Merc_TAbyss_KillUnique_8",
+      "topic": "Merc_TAbyss_Kill Unique_8",
+      "en": "All in service to my liege! ",
+      "tr": "Hepsi efendime hizmet için!"
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_Random",
+      "topic": "Merc_TAbyss_Player Dies_Random",
+      "en": "Your soul returns to seed.",
+      "tr": "Ruhun tohuma dönüyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_2",
+      "topic": "Merc_TAbyss_Player Dies_2",
+      "en": "Your soul returns to seed.",
+      "tr": "Ruhun tohuma dönüyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_3",
+      "topic": "Merc_TAbyss_Player Dies_3",
+      "en": "Your soul returns to seed.",
+      "tr": "Ruhun tohuma dönüyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_4",
+      "topic": "Merc_TAbyss_Player Dies_4",
+      "en": "The Well of Souls calls you home.",
+      "tr": "Well of Souls seni eve çağırıyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_5",
+      "topic": "Merc_TAbyss_Player Dies_5",
+      "en": "The Well of Souls calls you home.",
+      "tr": "Well of Souls seni eve çağırıyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_6",
+      "topic": "Merc_TAbyss_Player Dies_6",
+      "en": "The Well of Souls calls you home.",
+      "tr": "Well of Souls seni eve çağırıyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_7",
+      "topic": "Merc_TAbyss_Player Dies_7",
+      "en": "So the cycle continues. ",
+      "tr": "Döngü devam ediyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_8",
+      "topic": "Merc_TAbyss_Player Dies_8",
+      "en": "So the cycle continues. ",
+      "tr": "Döngü devam ediyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerDies_9",
+      "topic": "Merc_TAbyss_Player Dies_9",
+      "en": "So the cycle continues. ",
+      "tr": "Döngü devam ediyor."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_Random",
+      "topic": "Merc_TAbyss_Player Kill_Random",
+      "en": "You are no match for the Lightless. ",
+      "tr": "Lightless'a denk değilsin."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_2",
+      "topic": "Merc_TAbyss_Player Kill_2",
+      "en": "You are no match for the Lightless. ",
+      "tr": "Lightless'a denk değilsin."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_3",
+      "topic": "Merc_TAbyss_Player Kill_3",
+      "en": "You are no match for the Lightless. ",
+      "tr": "Lightless'a denk değilsin."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_4",
+      "topic": "Merc_TAbyss_Player Kill_4",
+      "en": "Do you see now the strength we command?",
+      "tr": "Şimdi emrimizdeki gücü görüyor musun?"
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_5",
+      "topic": "Merc_TAbyss_Player Kill_5",
+      "en": "Do you see now the strength we command?",
+      "tr": "Şimdi emrimizdeki gücü görüyor musun?"
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_6",
+      "topic": "Merc_TAbyss_Player Kill_6",
+      "en": "Do you see now the strength we command?",
+      "tr": "Şimdi emrimizdeki gücü görüyor musun?"
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_7",
+      "topic": "Merc_TAbyss_Player Kill_7",
+      "en": "From the Well you came... to the Well you return.",
+      "tr": "Well'den geldin... Well'e dönüyorsun."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_8",
+      "topic": "Merc_TAbyss_Player Kill_8",
+      "en": "From the Well you came... to the Well you return.",
+      "tr": "Well'den geldin... Well'e dönüyorsun."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerKill_9",
+      "topic": "Merc_TAbyss_Player Kill_9",
+      "en": "From the Well you came... to the Well you return.",
+      "tr": "Well'den geldin... Well'e dönüyorsun."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_Random",
+      "topic": "Merc_TAbyss_Player Retreat_Random",
+      "en": "A wise decision.",
+      "tr": "Akıllıca bir karar."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_2",
+      "topic": "Merc_TAbyss_Player Retreat_2",
+      "en": "A wise decision.",
+      "tr": "Akıllıca bir karar."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_3",
+      "topic": "Merc_TAbyss_Player Retreat_3",
+      "en": "A wise decision.",
+      "tr": "Akıllıca bir karar."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_4",
+      "topic": "Merc_TAbyss_Player Retreat_4",
+      "en": "Then you live to fight another day.",
+      "tr": "O zaman başka bir gün dövüşmek için yaşarsın."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_5",
+      "topic": "Merc_TAbyss_Player Retreat_5",
+      "en": "Then you live to fight another day.",
+      "tr": "O zaman başka bir gün dövüşmek için yaşarsın."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_6",
+      "topic": "Merc_TAbyss_Player Retreat_6",
+      "en": "Then you live to fight another day.",
+      "tr": "O zaman başka bir gün dövüşmek için yaşarsın."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_7",
+      "topic": "Merc_TAbyss_Player Retreat_7",
+      "en": "Live and let live.",
+      "tr": "Yaşa ve yaşat."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_8",
+      "topic": "Merc_TAbyss_Player Retreat_8",
+      "en": "Live and let live.",
+      "tr": "Yaşa ve yaşat."
+    },
+    {
+      "id": "Merc_TAbyss_PlayerRetreat_9",
+      "topic": "Merc_TAbyss_Player Retreat_9",
+      "en": "Live and let live.",
+      "tr": "Yaşa ve yaşat."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_Random",
+      "topic": "Merc_TAbyss_Rehire_Random",
+      "en": "I will face what comes.",
+      "tr": "Ne gelirse karşılarım."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_2",
+      "topic": "Merc_TAbyss_Rehire_2",
+      "en": "I will face what comes.",
+      "tr": "Ne gelirse karşılarım."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_3",
+      "topic": "Merc_TAbyss_Rehire_3",
+      "en": "I will face what comes.",
+      "tr": "Ne gelirse karşılarım."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_4",
+      "topic": "Merc_TAbyss_Rehire_4",
+      "en": "Ready and able.",
+      "tr": "Hazır ve nazırım."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_5",
+      "topic": "Merc_TAbyss_Rehire_5",
+      "en": "Ready and able.",
+      "tr": "Hazır ve nazırım."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_6",
+      "topic": "Merc_TAbyss_Rehire_6",
+      "en": "Ready and able.",
+      "tr": "Hazır ve nazırım."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_7",
+      "topic": "Merc_TAbyss_Rehire_7",
+      "en": "We shall bring your foes to heel.",
+      "tr": "Düşmanlarını diz çöktüreceğiz."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_8",
+      "topic": "Merc_TAbyss_Rehire_8",
+      "en": "We shall bring your foes to heel.",
+      "tr": "Düşmanlarını diz çöktüreceğiz."
+    },
+    {
+      "id": "Merc_TAbyss_Rehire_9",
+      "topic": "Merc_TAbyss_Rehire_9",
+      "en": "We shall bring your foes to heel.",
+      "tr": "Düşmanlarını diz çöktüreceğiz."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_Random",
+      "topic": "Merc_TAbyss_Retreat_Random",
+      "en": "I must regroup.",
+      "tr": "Toparlanmam lazım."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_2",
+      "topic": "Merc_TAbyss_Retreat_2",
+      "en": "I must regroup.",
+      "tr": "Toparlanmam lazım."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_3",
+      "topic": "Merc_TAbyss_Retreat_3",
+      "en": "I must regroup.",
+      "tr": "Toparlanmam lazım."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_4",
+      "topic": "Merc_TAbyss_Retreat_4",
+      "en": "My body is broken.",
+      "tr": "Bedenim kırıldı."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_5",
+      "topic": "Merc_TAbyss_Retreat_5",
+      "en": "My body is broken.",
+      "tr": "Bedenim kırıldı."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_6",
+      "topic": "Merc_TAbyss_Retreat_6",
+      "en": "My body is broken.",
+      "tr": "Bedenim kırıldı."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_7",
+      "topic": "Merc_TAbyss_Retreat_7",
+      "en": "I will not die today. ",
+      "tr": "Bugün ölmeyeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_8",
+      "topic": "Merc_TAbyss_Retreat_8",
+      "en": "I will not die today. ",
+      "tr": "Bugün ölmeyeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_Retreat_9",
+      "topic": "Merc_TAbyss_Retreat_9",
+      "en": "I will not die today. ",
+      "tr": "Bugün ölmeyeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_Random",
+      "topic": "Merc_TAbyss_Set To Reserve_Random",
+      "en": "Until you require me once more.",
+      "tr": "Bana tekrar ihtiyaç duyana kadar."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_2",
+      "topic": "Merc_TAbyss_Set To Reserve_2",
+      "en": "Until you require me once more.",
+      "tr": "Bana tekrar ihtiyaç duyana kadar."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_3",
+      "topic": "Merc_TAbyss_Set To Reserve_3",
+      "en": "Until you require me once more.",
+      "tr": "Bana tekrar ihtiyaç duyana kadar."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_4",
+      "topic": "Merc_TAbyss_Set To Reserve_4",
+      "en": "Then I will wait. ",
+      "tr": "O zaman bekleyeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_5",
+      "topic": "Merc_TAbyss_Set To Reserve_5",
+      "en": "Then I will wait. ",
+      "tr": "O zaman bekleyeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_6",
+      "topic": "Merc_TAbyss_Set To Reserve_6",
+      "en": "Then I will wait. ",
+      "tr": "O zaman bekleyeceğim."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_7",
+      "topic": "Merc_TAbyss_Set To Reserve_7",
+      "en": "I question your judgement... but so be it. ",
+      "tr": "Muhakemene şüpheyle bakıyorum... ama öyle olsun."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_8",
+      "topic": "Merc_TAbyss_Set To Reserve_8",
+      "en": "I question your judgement... but so be it. ",
+      "tr": "Muhakemene şüpheyle bakıyorum... ama öyle olsun."
+    },
+    {
+      "id": "Merc_TAbyss_SetToReserve_9",
+      "topic": "Merc_TAbyss_Set To Reserve_9",
+      "en": "I question your judgement... but so be it. ",
+      "tr": "Muhakemene şüpheyle bakıyorum... ama öyle olsun."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_Random",
+      "topic": "Merc_TAbyss_Take Item Generic_Random",
+      "en": "Then let it be so. ",
+      "tr": "O zaman öyle olsun."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_2",
+      "topic": "Merc_TAbyss_Take Item Generic_2",
+      "en": "Then let it be so. ",
+      "tr": "O zaman öyle olsun."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_3",
+      "topic": "Merc_TAbyss_Take Item Generic_3",
+      "en": "Then let it be so. ",
+      "tr": "O zaman öyle olsun."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_4",
+      "topic": "Merc_TAbyss_Take Item Generic_4",
+      "en": "Your request is granted.",
+      "tr": "İsteğin yerine getirildi."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_5",
+      "topic": "Merc_TAbyss_Take Item Generic_5",
+      "en": "Your request is granted.",
+      "tr": "İsteğin yerine getirildi."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_6",
+      "topic": "Merc_TAbyss_Take Item Generic_6",
+      "en": "Your request is granted.",
+      "tr": "İsteğin yerine getirildi."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_7",
+      "topic": "Merc_TAbyss_Take Item Generic_7",
+      "en": "Use it well.",
+      "tr": "İyi kullan."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_8",
+      "topic": "Merc_TAbyss_Take Item Generic_8",
+      "en": "Use it well.",
+      "tr": "İyi kullan."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemGeneric_9",
+      "topic": "Merc_TAbyss_Take Item Generic_9",
+      "en": "Use it well.",
+      "tr": "İyi kullan."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_Random",
+      "topic": "Merc_TAbyss_Take Item Rare_Random",
+      "en": "May it serve you as it served me. ",
+      "tr": "Bana hizmet ettiği gibi sana da hizmet etsin."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_2",
+      "topic": "Merc_TAbyss_Take Item Rare_2",
+      "en": "May it serve you as it served me. ",
+      "tr": "Bana hizmet ettiği gibi sana da hizmet etsin."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_3",
+      "topic": "Merc_TAbyss_Take Item Rare_3",
+      "en": "May it serve you as it served me. ",
+      "tr": "Bana hizmet ettiği gibi sana da hizmet etsin."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_4",
+      "topic": "Merc_TAbyss_Take Item Rare_4",
+      "en": "You know not what you ask... but it is yours.",
+      "tr": "Ne istediğini bilmiyorsun... ama senin."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_5",
+      "topic": "Merc_TAbyss_Take Item Rare_5",
+      "en": "You know not what you ask... but it is yours.",
+      "tr": "Ne istediğini bilmiyorsun... ama senin."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_6",
+      "topic": "Merc_TAbyss_Take Item Rare_6",
+      "en": "You know not what you ask... but it is yours.",
+      "tr": "Ne istediğini bilmiyorsun... ama senin."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_7",
+      "topic": "Merc_TAbyss_Take Item Rare_7",
+      "en": "Treat it with care.",
+      "tr": "Özenle davran."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_8",
+      "topic": "Merc_TAbyss_Take Item Rare_8",
+      "en": "Treat it with care.",
+      "tr": "Özenle davran."
+    },
+    {
+      "id": "Merc_TAbyss_TakeItemRare_9",
+      "topic": "Merc_TAbyss_Take Item Rare_9",
+      "en": "Treat it with care.",
+      "tr": "Özenle davran."
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_Random",
+      "topic": "Merc_TAbyss_Ultimate_Random",
+      "en": "The abyss awaits you!",
+      "tr": "Uçurum seni bekliyor!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_2",
+      "topic": "Merc_TAbyss_Ultimate_2",
+      "en": "The abyss awaits you!",
+      "tr": "Uçurum seni bekliyor!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_3",
+      "topic": "Merc_TAbyss_Ultimate_3",
+      "en": "The abyss awaits you!",
+      "tr": "Uçurum seni bekliyor!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_4",
+      "topic": "Merc_TAbyss_Ultimate_4",
+      "en": "Bathe in darkness!",
+      "tr": "Karanlıkta yıkan!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_5",
+      "topic": "Merc_TAbyss_Ultimate_5",
+      "en": "Bathe in darkness!",
+      "tr": "Karanlıkta yıkan!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_6",
+      "topic": "Merc_TAbyss_Ultimate_6",
+      "en": "Bathe in darkness!",
+      "tr": "Karanlıkta yıkan!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_7",
+      "topic": "Merc_TAbyss_Ultimate_7",
+      "en": "By the might of Kulemak! ",
+      "tr": "Kulemak'ın gücüyle!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_8",
+      "topic": "Merc_TAbyss_Ultimate_8",
+      "en": "By the might of Kulemak! ",
+      "tr": "Kulemak'ın gücüyle!"
+    },
+    {
+      "id": "Merc_TAbyss_Ultimate_9",
+      "topic": "Merc_TAbyss_Ultimate_9",
+      "en": "By the might of Kulemak! ",
+      "tr": "Kulemak'ın gücüyle!"
+    }
+  ]
+}

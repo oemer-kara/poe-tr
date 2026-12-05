@@ -1,0 +1,450 @@
+{
+  "npc": "Neon",
+  "league": "mercenaries",
+  "dialogues": [
+    {
+      "id": "Merc_Neon_FirstApproach_Random",
+      "topic": "Merc_Neon_First Approach_Random",
+      "en": "Well, well... what have we got here?",
+      "tr": "Bakın bakın... burada neler var?"
+    },
+    {
+      "id": "Merc_Neon_FirstApproach_2",
+      "topic": "Merc_Neon_First Approach_2",
+      "en": "'Scuse me - who are you?",
+      "tr": "Pardon, sen kimsin?"
+    },
+    {
+      "id": "Merc_Neon_FirstApproach_3",
+      "topic": "Merc_Neon_First Approach_3",
+      "en": "Have we met before?",
+      "tr": "Daha önce tanıştık mı?"
+    },
+    {
+      "id": "Merc_Neon_BattleStart_Random",
+      "topic": "Merc_Neon_Battle Start_Random",
+      "en": "Let the ruckus begin!",
+      "tr": "Gürültü başlasın!"
+    },
+    {
+      "id": "Merc_Neon_ChangeGear_Random",
+      "topic": "Merc_Neon_Change Gear_Random",
+      "en": "Uh... sure.",
+      "tr": "Şey... tabii."
+    },
+    {
+      "id": "Merc_Neon_ChangeGear_2",
+      "topic": "Merc_Neon_Change Gear_2",
+      "en": "Uh... sure.",
+      "tr": "Şey... tabii."
+    },
+    {
+      "id": "Merc_Neon_ChangeGear_3",
+      "topic": "Merc_Neon_Change Gear_3",
+      "en": "Hey - I liked that.",
+      "tr": "Hey, onu beğenmiştim."
+    },
+    {
+      "id": "Merc_Neon_ChangeGear_4",
+      "topic": "Merc_Neon_Change Gear_4",
+      "en": "Hey, what the heck? I liked that.",
+      "tr": "Hey, ne oluyor ya? Onu beğenmiştim."
+    },
+    {
+      "id": "Merc_Neon_ChangeGear_5",
+      "topic": "Merc_Neon_Change Gear_5",
+      "en": "Well, you're the boss... for now.",
+      "tr": "Eh, patron sensin... şimdilik."
+    },
+    {
+      "id": "Merc_Neon_ChangeGear_6",
+      "topic": "Merc_Neon_Change Gear_6",
+      "en": "You're the boss... for now.",
+      "tr": "Patron sensin... şimdilik."
+    },
+    {
+      "id": "Merc_Neon_Banish_Random",
+      "topic": "Merc_Neon_Banish_Random",
+      "en": "Ugh, that's fine. I got loads to do.",
+      "tr": "Off, sorun değil. Yapacak çok işim var."
+    },
+    {
+      "id": "Merc_Neon_Banish_2",
+      "topic": "Merc_Neon_Banish_2",
+      "en": "Pity... but whatever.",
+      "tr": "Yazık... ama neyse."
+    },
+    {
+      "id": "Merc_Neon_TakeItemGeneric_Random",
+      "topic": "Merc_Neon_Take Item Generic_Random",
+      "en": "Eh, I got loads of those at home. Whatever.",
+      "tr": "Eh, evde bunlardan bir sürü var. Neyse."
+    },
+    {
+      "id": "Merc_Neon_TakeItemGeneric_2",
+      "topic": "Merc_Neon_Take Item Generic_2",
+      "en": "You want <i>{that} thing? Alright, then.",
+      "tr": "<i>{Şunu} mu istiyorsun? Peki öyleyse."
+    },
+    {
+      "id": "Merc_Neon_TakeItemGeneric_3",
+      "topic": "Merc_Neon_Take Item Generic_3",
+      "en": "To be honest, I couldn't care less about that.",
+      "tr": "Doğrusu, onu hiç umursamıyorum."
+    },
+    {
+      "id": "Merc_Neon_TakeItemRare_Random",
+      "topic": "Merc_Neon_Take Item Rare_Random",
+      "en": "Really? Not that one!",
+      "tr": "Gerçekten mi? O olmasın!"
+    },
+    {
+      "id": "Merc_Neon_TakeItemRare_2",
+      "topic": "Merc_Neon_Take Item Rare_2",
+      "en": "You lucky bugger!",
+      "tr": "Şanslı herif!"
+    },
+    {
+      "id": "Merc_Neon_TakeItemRare_3",
+      "topic": "Merc_Neon_Take Item Rare_3",
+      "en": "Uh, that's a bannable offence.",
+      "tr": "Şey, bu ban yedirir."
+    },
+    {
+      "id": "Merc_Neon_JoinParty_Random",
+      "topic": "Merc_Neon_Join Party_Random",
+      "en": "Keep this one to yourself.",
+      "tr": "Bunu kendine sakla."
+    },
+    {
+      "id": "Merc_Neon_JoinParty_2",
+      "topic": "Merc_Neon_Join Party_2",
+      "en": "Alright, alright, if you insist.",
+      "tr": "Tamam, tamam, ısrar ediyorsan."
+    },
+    {
+      "id": "Merc_Neon_Dismiss_Random",
+      "topic": "Merc_Neon_Dismiss_Random",
+      "en": "Churr.",
+      "tr": "Churr."
+    },
+    {
+      "id": "Merc_Neon_CheckGear_Random",
+      "topic": "Merc_Neon_Check Gear_Random",
+      "en": "Whaddaya reckon?",
+      "tr": "Ne dersin?"
+    },
+    {
+      "id": "Merc_Neon_CheckGear_2",
+      "topic": "Merc_Neon_Check Gear_2",
+      "en": "Whaddaya reckon?",
+      "tr": "Ne dersin?"
+    },
+    {
+      "id": "Merc_Neon_CheckGear_3",
+      "topic": "Merc_Neon_Check Gear_3",
+      "en": "So, what'll it be?",
+      "tr": "Eee, ne olacak?"
+    },
+    {
+      "id": "Merc_Neon_CheckGear_4",
+      "topic": "Merc_Neon_Check Gear_4",
+      "en": "So, what'll it be?",
+      "tr": "Eee, ne olacak?"
+    },
+    {
+      "id": "Merc_Neon_CheckGear_5",
+      "topic": "Merc_Neon_Check Gear_5",
+      "en": "Go on, then.",
+      "tr": "Hadi bakalım."
+    },
+    {
+      "id": "Merc_Neon_CheckGear_6",
+      "topic": "Merc_Neon_Check Gear_6",
+      "en": "Go on, then.",
+      "tr": "Hadi bakalım."
+    },
+    {
+      "id": "Merc_Neon_CheckGear_7",
+      "topic": "Merc_Neon_Check Gear_7",
+      "en": "Yes, it is I - the Ruckus-Maker.",
+      "tr": "Evet, benim, Gürültü Çıkaran."
+    },
+    {
+      "id": "Merc_Neon_CheckGear_8",
+      "topic": "Merc_Neon_Check Gear_8",
+      "en": "Behold! Me!",
+      "tr": "Bak! Ben!"
+    },
+    {
+      "id": "Merc_Neon_InspectNotable_Random",
+      "topic": "Merc_Neon_Inspect Notable_Random",
+      "en": "Yes, it is I - the Ruckus-Maker.",
+      "tr": "Evet, benim, Gürültü Çıkaran."
+    },
+    {
+      "id": "Merc_Neon_InspectNotable_2",
+      "topic": "Merc_Neon_Inspect Notable_2",
+      "en": "Behold! Me!",
+      "tr": "Bak! Ben!"
+    },
+    {
+      "id": "Merc_Neon_PlayerKill_Random",
+      "topic": "Merc_Neon_Player Kill_Random",
+      "en": "Oh, you died. Just deal with it.",
+      "tr": "Ah, öldün. Kabullen gitsin."
+    },
+    {
+      "id": "Merc_Neon_PlayerKill_2",
+      "topic": "Merc_Neon_Player Kill_2",
+      "en": "Ideally, you'd get good.",
+      "tr": "İdeali, iyi oynaman olurdu."
+    },
+    {
+      "id": "Merc_Neon_PlayerKill_3",
+      "topic": "Merc_Neon_Player Kill_3",
+      "en": "It's definitely a build issue.",
+      "tr": "Kesinlikle build sorunu."
+    },
+    {
+      "id": "Merc_Neon_KillUnique_Random",
+      "topic": "Merc_Neon_Kill Unique_Random",
+      "en": "Oh! Rip.",
+      "tr": "Ah! Rip."
+    },
+    {
+      "id": "Merc_Neon_KillUnique_2",
+      "topic": "Merc_Neon_Kill Unique_2",
+      "en": "Rip.",
+      "tr": "Rip."
+    },
+    {
+      "id": "Merc_Neon_KillUnique_3",
+      "topic": "Merc_Neon_Kill Unique_3",
+      "en": "Yep. Dead as.",
+      "tr": "Evet. Ölmüş."
+    },
+    {
+      "id": "Merc_Neon_KillUnique_4",
+      "topic": "Merc_Neon_Kill Unique_4",
+      "en": "Aw, love to see it!",
+      "tr": "Aww, görmesi ne güzel!"
+    },
+    {
+      "id": "Merc_Neon_Kurai",
+      "topic": "Merc_Neon_Kurai",
+      "en": "Kurai knows the weight of responsibility. So many moving parts... So many deadlines... Such a ruckus...",
+      "tr": "Kurai sorumluluğun ağırlığını bilir. Bu kadar hareketli parça... Bu kadar teslim tarihi... Bu kadar gürültü..."
+    },
+    {
+      "id": "Merc_Neon_Retreat_Random",
+      "topic": "Merc_Neon_Retreat_Random",
+      "en": "Good thing <i>{I'm} not in hardcore.",
+      "tr": "İyi ki <i>{ben} hardcore'da değilim."
+    },
+    {
+      "id": "Merc_Neon_Retreat_2",
+      "topic": "Merc_Neon_Retreat_2",
+      "en": "I'll be back... uh, I just gotta go nerf something.",
+      "tr": "Döneceğim... şey, gidip bir şeyi nerflemem lazım."
+    },
+    {
+      "id": "Merc_Neon_PlayerDies_Random",
+      "topic": "Merc_Neon_Player Dies_Random",
+      "en": "Really, bruh? Get good.",
+      "tr": "Cidden mi kanka? İyi oyna biraz."
+    },
+    {
+      "id": "Merc_Neon_PlayerDies_2",
+      "topic": "Merc_Neon_Player Dies_2",
+      "en": "I guess the loot is mine, then.",
+      "tr": "Sanırım loot benim o zaman."
+    },
+    {
+      "id": "Merc_Neon_PlayerDies_3",
+      "topic": "Merc_Neon_Player Dies_3",
+      "en": "I guess this was just a little bit difficult for you.",
+      "tr": "Sanırım bu senin için biraz zordu."
+    },
+    {
+      "id": "Merc_Neon_PlayerDies_4",
+      "topic": "Merc_Neon_Player Dies_4",
+      "en": "Oh, you died. Just deal with it.",
+      "tr": "Ah, öldün. Kabullen gitsin."
+    },
+    {
+      "id": "Merc_Neon_PlayerDies_5",
+      "topic": "Merc_Neon_Player Dies_5",
+      "en": "Ideally, you'd get good.",
+      "tr": "İdeali, iyi oynaman olurdu."
+    },
+    {
+      "id": "Merc_Neon_PlayerDies_6",
+      "topic": "Merc_Neon_Player Dies_6",
+      "en": "It's definitely a build issue.",
+      "tr": "Kesinlikle build sorunu."
+    },
+    {
+      "id": "Merc_Neon_PlayerDies_7",
+      "topic": "Merc_Neon_Player Dies_7",
+      "en": "Ah, that's a bannable offence.",
+      "tr": "Ah, bu ban yedirir."
+    },
+    {
+      "id": "Merc_Neon_Rehire_Random",
+      "topic": "Merc_Neon_Rehire_Random",
+      "en": "That's smart - I can feel a divine's about to drop.",
+      "tr": "Akıllıca, bir divine'ın düşeceğini hissediyorum."
+    },
+    {
+      "id": "Merc_Neon_Rehire_2",
+      "topic": "Merc_Neon_Rehire_2",
+      "en": "Alright, fine then - let's go again.",
+      "tr": "Peki, tamam, bir daha girelim."
+    },
+    {
+      "id": "Merc_Neon_Rehire_3",
+      "topic": "Merc_Neon_Rehire_3",
+      "en": "You <i>{probably} won't regret it.",
+      "tr": "<i>{Muhtemelen} pişman olmazsın."
+    },
+    {
+      "id": "Merc_Neon_SetToReserve_Random",
+      "topic": "Merc_Neon_Set To Reserve_Random",
+      "en": "You do know who I am, right?",
+      "tr": "Kim olduğumu biliyorsun, değil mi?"
+    },
+    {
+      "id": "Merc_Neon_SetToReserve_2",
+      "topic": "Merc_Neon_Set To Reserve_2",
+      "en": "What the heck?",
+      "tr": "Ne oluyor ya?"
+    },
+    {
+      "id": "Merc_Neon_SetToReserve_3",
+      "topic": "Merc_Neon_Set To Reserve_3",
+      "en": "That's... just stupid. But fine.",
+      "tr": "Bu... düpedüz salakça. Ama peki."
+    },
+    {
+      "id": "Merc_Neon_RogueHarbour",
+      "topic": "Merc_Neon_Rogue Harbour",
+      "en": "Thankfully, there's not too many people here.",
+      "tr": "Neyse ki burada fazla kimse yok."
+    },
+    {
+      "id": "Merc_Neon_Ultimate_Random",
+      "topic": "Merc_Neon_Ultimate_Random",
+      "en": "Ruckus!",
+      "tr": "Gürültü!"
+    },
+    {
+      "id": "Merc_Neon_Ultimate_2",
+      "topic": "Merc_Neon_Ultimate_2",
+      "en": "It's a ruckus!",
+      "tr": "Tam bir gürültü!"
+    },
+    {
+      "id": "Merc_Neon_Ultimate_3",
+      "topic": "Merc_Neon_Ultimate_3",
+      "en": "Auras for everyone!",
+      "tr": "Herkese aura!"
+    },
+    {
+      "id": "Merc_Neon_Ultimate_4",
+      "topic": "Merc_Neon_Ultimate_4",
+      "en": "All of the auras!",
+      "tr": "Bütün aurar!"
+    },
+    {
+      "id": "Merc_Neon_Ultimate_5",
+      "topic": "Merc_Neon_Ultimate_5",
+      "en": "Bear witness!",
+      "tr": "Şahit ol!"
+    },
+    {
+      "id": "Merc_Neon_Ultimate_7",
+      "topic": "Merc_Neon_Ultimate_7",
+      "en": "Reckoning!",
+      "tr": "Hesaplaşma!"
+    },
+    {
+      "id": "Merc_Neon_Ultimate_8",
+      "topic": "Merc_Neon_Ultimate_8",
+      "en": "Wrath! ... And anger.",
+      "tr": "Gazap! ... Ve öfke."
+    },
+    {
+      "id": "Merc_Neon_Ultimate_9",
+      "topic": "Merc_Neon_Ultimate_9",
+      "en": "Behold!",
+      "tr": "Bak!"
+    },
+    {
+      "id": "Merc_Neon_PlayerRetreat_Random",
+      "topic": "Merc_Neon_Player Retreat_Random",
+      "en": "You're a silly goose, aren't ya?",
+      "tr": "Sen koca bir aptalsın, değil mi?"
+    },
+    {
+      "id": "Merc_Neon_PlayerRetreat_2",
+      "topic": "Merc_Neon_Player Retreat_2",
+      "en": "Eh. Your loss.",
+      "tr": "Eh. Zararı sana."
+    },
+    {
+      "id": "Merc_Neon_PlayerRetreat_3",
+      "topic": "Merc_Neon_Player Retreat_3",
+      "en": "We've added a flag to ya - 'Garbage'.",
+      "tr": "Sana bir bayrak ekledik: 'Çöp'."
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_Random",
+      "topic": "Merc_Neon_Enemy Ultimate_Random",
+      "en": "Ruckus!",
+      "tr": "Gürültü!"
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_2",
+      "topic": "Merc_Neon_Enemy Ultimate_2",
+      "en": "It's a ruckus!",
+      "tr": "Tam bir gürültü!"
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_3",
+      "topic": "Merc_Neon_Enemy Ultimate_3",
+      "en": "Auras for everyone!",
+      "tr": "Herkese aura!"
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_4",
+      "topic": "Merc_Neon_Enemy Ultimate_4",
+      "en": "All of the auras!",
+      "tr": "Bütün aurar!"
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_5",
+      "topic": "Merc_Neon_Enemy Ultimate_5",
+      "en": "Bear witness!",
+      "tr": "Şahit ol!"
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_7",
+      "topic": "Merc_Neon_Enemy Ultimate_7",
+      "en": "Reckoning!",
+      "tr": "Hesaplaşma!"
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_8",
+      "topic": "Merc_Neon_Enemy Ultimate_8",
+      "en": "Wrath! ... And anger.",
+      "tr": "Gazap! ... Ve öfke."
+    },
+    {
+      "id": "Merc_Neon_EnemyUltimate_9",
+      "topic": "Merc_Neon_Enemy Ultimate_9",
+      "en": "Behold!",
+      "tr": "Bak!"
+    }
+  ]
+}

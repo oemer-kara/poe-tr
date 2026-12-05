@@ -5,7 +5,6 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 
 | Lig | Çevrilen / Toplam | Konuşmacı dosyası | Durum |
 |---|---|---|---|
-| `mercenaries` | 0 / 3015 | 16 | [ ] |
 | `heist` | 0 / 2630 | 30 | [ ] |
 | `betrayal` | 11 / 2404 | 2 | [ ] |
 | `maven` | 0 / 2170 | 3 | [ ] |
@@ -27,6 +26,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `expedition` | 807 / 807 | 8 | [x] |
 | `affliction` | 323 / 323 | 6 | [x] |
 | `necropolis` | 166 / 166 | 1 | [x] |
+| `mercenaries` | 3015 / 3015 | 16 | [x] |
 | `mirage` | 414 / 414 | 10 | [x] |
 | `deepwater` | 827 / 827 | 11 | [x] |
 | `abyss` | 3 / 3 | 1 | [x] |
