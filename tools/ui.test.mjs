@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs';
 const { strings } = JSON.parse(readFileSync(new URL('../ui/strings.json', import.meta.url), 'utf8'));
 const done = strings.filter((s) => s.tr);
 const skeleton = (t) => ({
-  tokens: (t.match(/<[^>]+>|\{\d*\}|[{}]|%\w|\n/g) ?? []).sort(),
+  tokens: (t.match(/<[^>]+>|\{\d*\}|[{}]|%[sd](?![a-z])|\n/g) ?? []).sort(),
   lines: t.split('\n').length,
 });
 
