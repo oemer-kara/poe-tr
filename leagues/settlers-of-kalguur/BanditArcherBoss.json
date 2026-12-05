@@ -1,0 +1,348 @@
+{
+  "npc": "BanditArcherBoss",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "BanditArcherBoss_Emerge_Random",
+      "topic": "Bandit Archer Boss_Emerge_Random",
+      "en": "Kalguurans got another lapdog eh? No matter, you'll die like the rest.",
+      "tr": "Kalguurluların yeni bir köpeği çıkmış, ha? Fark etmez, sen de ötekiler gibi öleceksin."
+    },
+    {
+      "id": "BanditArcherBoss_Emerge_2",
+      "topic": "Bandit Archer Boss_Emerge_2",
+      "en": "Why are you helping these colonising bastards? You in it for the money eh?",
+      "tr": "Bu sömürgeci piçlere neden yardım ediyorsun? Para için mi, ha?"
+    },
+    {
+      "id": "BanditArcherBoss_Emerge_3",
+      "topic": "Bandit Archer Boss_Emerge_3",
+      "en": "I won't stop until every last one of these colonising bastards are dead!",
+      "tr": "Bu sömürgeci piçlerin sonuncusu ölene kadar durmayacağım!"
+    },
+    {
+      "id": "BanditArcherBoss_Emerge_4",
+      "topic": "Bandit Archer Boss_Emerge_4",
+      "en": "Kalguurans got you under their thumb eh? None of these bastards are worth savin'!",
+      "tr": "Kalguurlular seni de avucuna almış, ha? Bu piçlerin hiçbiri kurtarılmaya değmez!"
+    },
+    {
+      "id": "BanditArcherBoss_Emerge_5",
+      "topic": "Bandit Archer Boss_Emerge_5",
+      "en": "I'd love to see the look on these Kalguuran faces once you're dead!",
+      "tr": "Sen ölünce Kalguurluların suratlarındaki hali görmeyi çok isterdim!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_Start_Random",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_Start_Random",
+      "en": "Up in flames!",
+      "tr": "Alevler içinde kal!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_Start_2",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_Start_2",
+      "en": "Up in flames!",
+      "tr": "Alevler içinde kal!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_Start_3",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_Start_3",
+      "en": "This is your end!",
+      "tr": "Bu senin sonun!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_Start_4",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_Start_4",
+      "en": "This is your end!",
+      "tr": "Bu senin sonun!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_Start_5",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_Start_5",
+      "en": "Death take you!",
+      "tr": "Ölüm alsın seni!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_Start_6",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_Start_6",
+      "en": "Death take you!",
+      "tr": "Ölüm alsın seni!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_End_Random",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_End_Random",
+      "en": "Die!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_End_2",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_End_2",
+      "en": "Die!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_End_3",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_End_3",
+      "en": "Die!",
+      "tr": "Geber!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_End_4",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_End_4",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_End_5",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_End_5",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "BanditArcherBoss_BarrageToSnipe_End_6",
+      "topic": "Bandit Archer Boss_Barrage To Snipe_End_6",
+      "en": "Begone!",
+      "tr": "Defol!"
+    },
+    {
+      "id": "BanditArcherBoss_CircleFlame_Random",
+      "topic": "Bandit Archer Boss_Circle Flame_Random",
+      "en": "You're Trapped!",
+      "tr": "Tuzağa düştün!"
+    },
+    {
+      "id": "BanditArcherBoss_CircleFlame_2",
+      "topic": "Bandit Archer Boss_Circle Flame_2",
+      "en": "You're Trapped!",
+      "tr": "Tuzağa düştün!"
+    },
+    {
+      "id": "BanditArcherBoss_CircleFlame_3",
+      "topic": "Bandit Archer Boss_Circle Flame_3",
+      "en": "Gotcha!",
+      "tr": "Yakaladım!"
+    },
+    {
+      "id": "BanditArcherBoss_CircleFlame_4",
+      "topic": "Bandit Archer Boss_Circle Flame_4",
+      "en": "No running!",
+      "tr": "Kaçış yok!"
+    },
+    {
+      "id": "BanditArcherBoss_CircleFlame_5",
+      "topic": "Bandit Archer Boss_Circle Flame_5",
+      "en": "Cooked alive!",
+      "tr": "Diri diri pişeceksin!"
+    },
+    {
+      "id": "BanditArcherBoss_DoubleFireArrow_Random",
+      "topic": "Bandit Archer Boss_Double Fire Arrow_Random",
+      "en": "Wildfire spreads!",
+      "tr": "Yangın yayılıyor!"
+    },
+    {
+      "id": "BanditArcherBoss_DoubleFireArrow_2",
+      "topic": "Bandit Archer Boss_Double Fire Arrow_2",
+      "en": "Wildfire spreads!",
+      "tr": "Yangın yayılıyor!"
+    },
+    {
+      "id": "BanditArcherBoss_DoubleFireArrow_3",
+      "topic": "Bandit Archer Boss_Double Fire Arrow_3",
+      "en": "Set you ablaze!",
+      "tr": "Alev alev yanacaksın!"
+    },
+    {
+      "id": "BanditArcherBoss_DoubleFireArrow_4",
+      "topic": "Bandit Archer Boss_Double Fire Arrow_4",
+      "en": "Set you ablaze!",
+      "tr": "Alev alev yanacaksın!"
+    },
+    {
+      "id": "BanditArcherBoss_DoubleFireArrow_5",
+      "topic": "Bandit Archer Boss_Double Fire Arrow_5",
+      "en": "Enveloped in flame!",
+      "tr": "Alevlere sarılacaksın!"
+    },
+    {
+      "id": "BanditArcherBoss_DoubleFireArrow_6",
+      "topic": "Bandit Archer Boss_Double Fire Arrow_6",
+      "en": "Enveloped in flame!",
+      "tr": "Alevlere sarılacaksın!"
+    },
+    {
+      "id": "BanditArcherBoss_FlareSignal_Random",
+      "topic": "Bandit Archer Boss_Flare Signal_Random",
+      "en": "Put 'em down!",
+      "tr": "Vurun şunları!"
+    },
+    {
+      "id": "BanditArcherBoss_FlareSignal_2",
+      "topic": "Bandit Archer Boss_Flare Signal_2",
+      "en": "Put 'em down!",
+      "tr": "Vurun şunları!"
+    },
+    {
+      "id": "BanditArcherBoss_FlareSignal_3",
+      "topic": "Bandit Archer Boss_Flare Signal_3",
+      "en": "Rain fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "BanditArcherBoss_FlareSignal_4",
+      "topic": "Bandit Archer Boss_Flare Signal_4",
+      "en": "Archers; Release!",
+      "tr": "Okçular, salın!"
+    },
+    {
+      "id": "BanditArcherBoss_FlareSignal_5",
+      "topic": "Bandit Archer Boss_Flare Signal_5",
+      "en": "Archers; Fire!",
+      "tr": "Okçular, ateş!"
+    },
+    {
+      "id": "BanditArcherBoss_FlareSignal_6",
+      "topic": "Bandit Archer Boss_Flare Signal_6",
+      "en": "Archers; Fire!",
+      "tr": "Okçular, ateş!"
+    },
+    {
+      "id": "BanditArcherBoss_PullFire_Random",
+      "topic": "Bandit Archer Boss_Pull Fire_Random",
+      "en": "In my sight!",
+      "tr": "Nişangâhımdasın!"
+    },
+    {
+      "id": "BanditArcherBoss_PullFire_2",
+      "topic": "Bandit Archer Boss_Pull Fire_2",
+      "en": "In my sight!",
+      "tr": "Nişangâhımdasın!"
+    },
+    {
+      "id": "BanditArcherBoss_PullFire_3",
+      "topic": "Bandit Archer Boss_Pull Fire_3",
+      "en": "It's over!",
+      "tr": "Bitti!"
+    },
+    {
+      "id": "BanditArcherBoss_PullFire_4",
+      "topic": "Bandit Archer Boss_Pull Fire_4",
+      "en": "It's over!",
+      "tr": "Bitti!"
+    },
+    {
+      "id": "BanditArcherBoss_PullFire_5",
+      "topic": "Bandit Archer Boss_Pull Fire_5",
+      "en": "Meet your maker!",
+      "tr": "Yaratıcınla tanış!"
+    },
+    {
+      "id": "BanditArcherBoss_PullFire_6",
+      "topic": "Bandit Archer Boss_Pull Fire_6",
+      "en": "Meet your maker!",
+      "tr": "Yaratıcınla tanış!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_Random",
+      "topic": "Bandit Archer Boss_Roll_Random",
+      "en": "Were you aimin'?",
+      "tr": "Nişan mı alıyordun?"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_2",
+      "topic": "Bandit Archer Boss_Roll_2",
+      "en": "Where ya aimin'?",
+      "tr": "Nereye nişan alıyorsun?"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_3",
+      "topic": "Bandit Archer Boss_Roll_3",
+      "en": "What was that?!",
+      "tr": "O da neydi?!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_4",
+      "topic": "Bandit Archer Boss_Roll_4",
+      "en": "What was that?!",
+      "tr": "O da neydi?!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_5",
+      "topic": "Bandit Archer Boss_Roll_5",
+      "en": "Too slow!",
+      "tr": "Çok yavaş!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_6",
+      "topic": "Bandit Archer Boss_Roll_6",
+      "en": "Pathetic!",
+      "tr": "Acınası!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_7",
+      "topic": "Bandit Archer Boss_Roll_7",
+      "en": "Pathetic!",
+      "tr": "Acınası!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_8",
+      "topic": "Bandit Archer Boss_Roll_8",
+      "en": "Amateur!",
+      "tr": "Acemi!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_9",
+      "topic": "Bandit Archer Boss_Roll_9",
+      "en": "Amateur!",
+      "tr": "Acemi!"
+    },
+    {
+      "id": "BanditArcherBoss_Roll_10",
+      "topic": "Bandit Archer Boss_Roll_10",
+      "en": "Sloppy!",
+      "tr": "Beceriksiz!"
+    },
+    {
+      "id": "BanditArcherBoss_Death_Random",
+      "topic": "Bandit Archer Boss_Death_Random",
+      "en": "You don't know what you're doing...",
+      "tr": "Ne yaptığını bilmiyorsun..."
+    },
+    {
+      "id": "BanditArcherBoss_Death_2",
+      "topic": "Bandit Archer Boss_Death_2",
+      "en": "The Kalguurans... Must be stopped...",
+      "tr": "Kalguurluların... durdurulması lazım..."
+    },
+    {
+      "id": "BanditArcherBoss_Death_3",
+      "topic": "Bandit Archer Boss_Death_3",
+      "en": "You're making a mistake...",
+      "tr": "Hata yapıyorsun..."
+    },
+    {
+      "id": "BanditArcherBoss_Death_4",
+      "topic": "Bandit Archer Boss_Death_4",
+      "en": "You're making a mistake...",
+      "tr": "Hata yapıyorsun..."
+    },
+    {
+      "id": "BanditArcherBoss_Death_5",
+      "topic": "Bandit Archer Boss_Death_5",
+      "en": "You ignorant bastard...",
+      "tr": "Cahil herif..."
+    },
+    {
+      "id": "BanditArcherBoss_Death_6",
+      "topic": "Bandit Archer Boss_Death_6",
+      "en": "You ignorant bastard...",
+      "tr": "Cahil herif..."
+    },
+    {
+      "id": "BanditArcherBoss_Letter",
+      "topic": "Bandit Archer Boss_Letter",
+      "en": "No matter how far I run... no matter where I hide... Raulf's hiring letters always find me...",
+      "tr": "Ne kadar kaçarsam kaçayım... nereye saklanırsam saklanayım... Raulf'un işe alım mektupları beni hep buluyor..."
+    }
+  ]
+}

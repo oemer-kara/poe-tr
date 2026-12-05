@@ -1,0 +1,360 @@
+{
+  "npc": "TheBlackKnight",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "TheBlackKnight_Emerge_Random",
+      "topic": "The Black Knight_Emerge_Random",
+      "en": "Only the worthy may pass!",
+      "tr": "Yalnızca layık olanlar geçebilir!"
+    },
+    {
+      "id": "TheBlackKnight_Emerge_2",
+      "topic": "The Black Knight_Emerge_2",
+      "en": "Only the worthy may pass!",
+      "tr": "Yalnızca layık olanlar geçebilir!"
+    },
+    {
+      "id": "TheBlackKnight_Emerge_3",
+      "topic": "The Black Knight_Emerge_3",
+      "en": "Prove yourself, warrior!",
+      "tr": "Kendini kanıtla savaşçı!"
+    },
+    {
+      "id": "TheBlackKnight_Emerge_4",
+      "topic": "The Black Knight_Emerge_4",
+      "en": "Prove yourself, warrior!",
+      "tr": "Kendini kanıtla savaşçı!"
+    },
+    {
+      "id": "TheBlackKnight_Emerge_5",
+      "topic": "The Black Knight_Emerge_5",
+      "en": "The runic arts do not reveal themselves to just anyone!",
+      "tr": "Rün sanatı herkese kendini göstermez!"
+    },
+    {
+      "id": "TheBlackKnight_Emerge_6",
+      "topic": "The Black Knight_Emerge_6",
+      "en": "The runic arts do not reveal themselves to just anyone!",
+      "tr": "Rün sanatı herkese kendini göstermez!"
+    },
+    {
+      "id": "TheBlackKnight_Cleave_Random",
+      "topic": "The Black Knight_Cleave_Random",
+      "en": "Take this!",
+      "tr": "Al şunu!"
+    },
+    {
+      "id": "TheBlackKnight_Cleave_2",
+      "topic": "The Black Knight_Cleave_2",
+      "en": "Take this!",
+      "tr": "Al şunu!"
+    },
+    {
+      "id": "TheBlackKnight_Cleave_3",
+      "topic": "The Black Knight_Cleave_3",
+      "en": "Take this!",
+      "tr": "Al şunu!"
+    },
+    {
+      "id": "TheBlackKnight_Cleave_4",
+      "topic": "The Black Knight_Cleave_4",
+      "en": "Take this!",
+      "tr": "Al şunu!"
+    },
+    {
+      "id": "TheBlackKnight_Dash_Random",
+      "topic": "The Black Knight_Dash_Random",
+      "en": "En garde!",
+      "tr": "Siper al!"
+    },
+    {
+      "id": "TheBlackKnight_Dash_2",
+      "topic": "The Black Knight_Dash_2",
+      "en": "En garde!",
+      "tr": "Siper al!"
+    },
+    {
+      "id": "TheBlackKnight_Dash_3",
+      "topic": "The Black Knight_Dash_3",
+      "en": "En garde!",
+      "tr": "Siper al!"
+    },
+    {
+      "id": "TheBlackKnight_Dash_4",
+      "topic": "The Black Knight_Dash_4",
+      "en": "Face me!",
+      "tr": "Yüzleş benimle!"
+    },
+    {
+      "id": "TheBlackKnight_Dash_5",
+      "topic": "The Black Knight_Dash_5",
+      "en": "Face me!",
+      "tr": "Yüzleş benimle!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_Start_Random",
+      "topic": "The Black Knight_Deflection_Start_Random",
+      "en": "Let's see you handle this!",
+      "tr": "Bakalım bununla başa çıkabilecek misin!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_Start_2",
+      "topic": "The Black Knight_Deflection_Start_2",
+      "en": "Let's see you handle this!",
+      "tr": "Bakalım bununla başa çıkabilecek misin!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_Start_3",
+      "topic": "The Black Knight_Deflection_Start_3",
+      "en": "Let's see you handle this!",
+      "tr": "Bakalım bununla başa çıkabilecek misin!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_Start_4",
+      "topic": "The Black Knight_Deflection_Start_4",
+      "en": "Show me what you've got!",
+      "tr": "Neyin varsa göster!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_Start_5",
+      "topic": "The Black Knight_Deflection_Start_5",
+      "en": "Show me what you've got!",
+      "tr": "Neyin varsa göster!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_Start_6",
+      "topic": "The Black Knight_Deflection_Start_6",
+      "en": "Show me what you've got!",
+      "tr": "Neyin varsa göster!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_End_Random",
+      "topic": "The Black Knight_Deflection_End_Random",
+      "en": "Not bad!",
+      "tr": "Fena değil!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_End_2",
+      "topic": "The Black Knight_Deflection_End_2",
+      "en": "Not bad!",
+      "tr": "Fena değil!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_End_3",
+      "topic": "The Black Knight_Deflection_End_3",
+      "en": "Not bad!",
+      "tr": "Fena değil!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_End_4",
+      "topic": "The Black Knight_Deflection_End_4",
+      "en": "Impressive!",
+      "tr": "Etkileyici!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_End_5",
+      "topic": "The Black Knight_Deflection_End_5",
+      "en": "Impressive!",
+      "tr": "Etkileyici!"
+    },
+    {
+      "id": "TheBlackKnight_Deflection_End_6",
+      "topic": "The Black Knight_Deflection_End_6",
+      "en": "Impressive!",
+      "tr": "Etkileyici!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Random",
+      "topic": "The Black Knight_Ground Slam_Random",
+      "en": "Stand tall!",
+      "tr": "Dimdik dur!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_2",
+      "topic": "The Black Knight_Ground Slam_2",
+      "en": "Stand tall!",
+      "tr": "Dimdik dur!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_3",
+      "topic": "The Black Knight_Ground Slam_3",
+      "en": "Stand tall!",
+      "tr": "Dimdik dur!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_4",
+      "topic": "The Black Knight_Ground Slam_4",
+      "en": "Brave this!",
+      "tr": "Göğüs ger buna!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_5",
+      "topic": "The Black Knight_Ground Slam_5",
+      "en": "Brave this!",
+      "tr": "Göğüs ger buna!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_6",
+      "topic": "The Black Knight_Ground Slam_6",
+      "en": "Brave this!",
+      "tr": "Göğüs ger buna!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Epic_Start_Random",
+      "topic": "The Black Knight_Ground Slam_Epic_Start_Random",
+      "en": "I think you'll appreciate this one...",
+      "tr": "Bunu beğeneceğini sanıyorum..."
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Epic_Start_2",
+      "topic": "The Black Knight_Ground Slam_Epic_Start_2",
+      "en": "I think you'll appreciate this one...",
+      "tr": "Bunu beğeneceğini sanıyorum..."
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Epic_Start_3",
+      "topic": "The Black Knight_Ground Slam_Epic_Start_3",
+      "en": "Not many live to see this technique...",
+      "tr": "Bu tekniği görüp de yaşayan çok az kişi var..."
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Epic_Start_4",
+      "topic": "The Black Knight_Ground Slam_Epic_Start_4",
+      "en": "Not many live to see this technique...",
+      "tr": "Bu tekniği görüp de yaşayan çok az kişi var..."
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Epic_End_Random",
+      "topic": "The Black Knight_Ground Slam_Epic_End_Random",
+      "en": "Haaaaa!",
+      "tr": "Haaaaa!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Epic_End_2",
+      "topic": "The Black Knight_Ground Slam_Epic_End_2",
+      "en": "Coup de grâce!",
+      "tr": "Coup de grâce!"
+    },
+    {
+      "id": "TheBlackKnight_GroundSlam_Epic_End_3",
+      "topic": "The Black Knight_Ground Slam_Epic_End_3",
+      "en": "Coup de grâce!",
+      "tr": "Coup de grâce!"
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_Start_Random",
+      "topic": "The Black Knight_Raise_Onto_Platform_Start_Random",
+      "en": "Let's test your resolve.",
+      "tr": "Kararlılığını sınayalım."
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_Start_2",
+      "topic": "The Black Knight_Raise_Onto_Platform_Start_2",
+      "en": "Let's test your resolve.",
+      "tr": "Kararlılığını sınayalım."
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_Start_3",
+      "topic": "The Black Knight_Raise_Onto_Platform_Start_3",
+      "en": "Steel yourself, warrior!",
+      "tr": "Kendini sağlama al savaşçı!"
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_Start_4",
+      "topic": "The Black Knight_Raise_Onto_Platform_Start_4",
+      "en": "Steel yourself, warrior!",
+      "tr": "Kendini sağlama al savaşçı!"
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_End_Random",
+      "topic": "The Black Knight_Raise_Onto_Platform_End_Random",
+      "en": "Hah, I can truly fight at full strength against you!",
+      "tr": "Ha, sonunda sana karşı tüm gücümle dövüşebilirim!"
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_End_2",
+      "topic": "The Black Knight_Raise_Onto_Platform_End_2",
+      "en": "Hah, I can truly fight at full strength against you!",
+      "tr": "Ha, sonunda sana karşı tüm gücümle dövüşebilirim!"
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_End_3",
+      "topic": "The Black Knight_Raise_Onto_Platform_End_3",
+      "en": "I'm finally starting to enjoy myself!",
+      "tr": "Sonunda eğlenmeye başlıyorum!"
+    },
+    {
+      "id": "TheBlackKnight_Raise_Onto_Platform_End_4",
+      "topic": "The Black Knight_Raise_Onto_Platform_End_4",
+      "en": "I'm finally starting to enjoy myself!",
+      "tr": "Sonunda eğlenmeye başlıyorum!"
+    },
+    {
+      "id": "TheBlackKnight_Minion_Phase_Start_Random",
+      "topic": "The Black Knight_Minion_Phase_Start_Random",
+      "en": "How do you fare against numbers?",
+      "tr": "Kalabalığa karşı nasılsın bakalım?"
+    },
+    {
+      "id": "TheBlackKnight_Minion_Phase_Start_2",
+      "topic": "The Black Knight_Minion_Phase_Start_2",
+      "en": "The odds are against you!",
+      "tr": "Sayılar senin aleyhine!"
+    },
+    {
+      "id": "TheBlackKnight_Minion_Phase_Start_3",
+      "topic": "The Black Knight_Minion_Phase_Start_3",
+      "en": "The odds are against you!",
+      "tr": "Sayılar senin aleyhine!"
+    },
+    {
+      "id": "TheBlackKnight_Minion_Phase_End_Random",
+      "topic": "The Black Knight_Minion_Phase_End_Random",
+      "en": "Sometimes, one is worth one hundred!",
+      "tr": "Bazen bir kişi yüze bedeldir!"
+    },
+    {
+      "id": "TheBlackKnight_Minion_Phase_End_2",
+      "topic": "The Black Knight_Minion_Phase_End_2",
+      "en": "Sometimes, one is worth one hundred!",
+      "tr": "Bazen bir kişi yüze bedeldir!"
+    },
+    {
+      "id": "TheBlackKnight_Minion_Phase_End_3",
+      "topic": "The Black Knight_Minion_Phase_End_3",
+      "en": "Shine like the stars!",
+      "tr": "Yıldızlar gibi parla!"
+    },
+    {
+      "id": "TheBlackKnight_Minion_Phase_End_4",
+      "topic": "The Black Knight_Minion_Phase_End_4",
+      "en": "Shine like the stars!",
+      "tr": "Yıldızlar gibi parla!"
+    },
+    {
+      "id": "TheBlackKnight_Death_Random",
+      "topic": "The Black Knight_Death_Random",
+      "en": "You fight well. Partake of this bounty!",
+      "tr": "İyi dövüşüyorsun. Şu ganimeti al!"
+    },
+    {
+      "id": "TheBlackKnight_Death_2",
+      "topic": "The Black Knight_Death_2",
+      "en": "Satisfactory! Until next time, warrior!",
+      "tr": "Tatmin edici! Bir dahaki sefere kadar savaşçı!"
+    },
+    {
+      "id": "TheBlackKnight_Death_3",
+      "topic": "The Black Knight_Death_3",
+      "en": "You have shown yourself to be worthy.",
+      "tr": "Layık olduğunu gösterdin."
+    },
+    {
+      "id": "TheBlackKnight_Glyph",
+      "topic": "The Black Knight_Glyph",
+      "en": "You are ever being watched and judged, warrior. Do not dare disappoint.",
+      "tr": "Her an izleniyor ve yargılanıyorsun savaşçı. Hayal kırıklığına uğratmaya kalkma sakın."
+    }
+  ]
+}

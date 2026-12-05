@@ -1,0 +1,558 @@
+{
+  "npc": "PirateBossValerious",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "PirateCannon1_Random",
+      "topic": "Pirate Cannon 1_Random",
+      "en": "Blast 'em!",
+      "tr": "Patlat onları!"
+    },
+    {
+      "id": "PirateCannon1_2",
+      "topic": "Pirate Cannon 1_2",
+      "en": "Blast 'em to bits!",
+      "tr": "Paramparça edin hepsini!"
+    },
+    {
+      "id": "PirateCannon1_3",
+      "topic": "Pirate Cannon 1_3",
+      "en": "Blast 'em men!",
+      "tr": "Vurun şunları, çocuklar!"
+    },
+    {
+      "id": "PirateCannon1_4",
+      "topic": "Pirate Cannon 1_4",
+      "en": "Blast 'em!",
+      "tr": "Patlat onları!"
+    },
+    {
+      "id": "PirateCannon1_5",
+      "topic": "Pirate Cannon 1_5",
+      "en": "Broadside!",
+      "tr": "Borda ateşi!"
+    },
+    {
+      "id": "PirateCannon1_6",
+      "topic": "Pirate Cannon 1_6",
+      "en": "Broadside!",
+      "tr": "Borda ateşi!"
+    },
+    {
+      "id": "PirateCannon1_7",
+      "topic": "Pirate Cannon 1_7",
+      "en": "Broadside!",
+      "tr": "Borda ateşi!"
+    },
+    {
+      "id": "PirateCannon1_8",
+      "topic": "Pirate Cannon 1_8",
+      "en": "Broadside!",
+      "tr": "Borda ateşi!"
+    },
+    {
+      "id": "PirateCannon1_9",
+      "topic": "Pirate Cannon 1_9",
+      "en": "Broadside!",
+      "tr": "Borda ateşi!"
+    },
+    {
+      "id": "PirateCannon1_10",
+      "topic": "Pirate Cannon 1_10",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon1_11",
+      "topic": "Pirate Cannon 1_11",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon1_12",
+      "topic": "Pirate Cannon 1_12",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon1_13",
+      "topic": "Pirate Cannon 1_13",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon1_14",
+      "topic": "Pirate Cannon 1_14",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon1_15",
+      "topic": "Pirate Cannon 1_15",
+      "en": "Fire the cannons!",
+      "tr": "Topları ateşleyin!"
+    },
+    {
+      "id": "PirateCannon1_16",
+      "topic": "Pirate Cannon 1_16",
+      "en": "Fire the cannons!",
+      "tr": "Topları ateşleyin!"
+    },
+    {
+      "id": "PirateCannon1_17",
+      "topic": "Pirate Cannon 1_17",
+      "en": "Give 'em hell!",
+      "tr": "Cehennemi yaşatın onlara!"
+    },
+    {
+      "id": "PirateCannon1_18",
+      "topic": "Pirate Cannon 1_18",
+      "en": "Give 'em hell!",
+      "tr": "Cehennemi yaşatın onlara!"
+    },
+    {
+      "id": "PirateCannon1_19",
+      "topic": "Pirate Cannon 1_19",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon1_20",
+      "topic": "Pirate Cannon 1_20",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon1_21",
+      "topic": "Pirate Cannon 1_21",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon1_22",
+      "topic": "Pirate Cannon 1_22",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon1_23",
+      "topic": "Pirate Cannon 1_23",
+      "en": "Let 'em loose!",
+      "tr": "Salın gitsin!"
+    },
+    {
+      "id": "PirateCannon1_24",
+      "topic": "Pirate Cannon 1_24",
+      "en": "Let 'em loose boys!",
+      "tr": "Salın gitsin, çocuklar!"
+    },
+    {
+      "id": "PirateCannon1_25",
+      "topic": "Pirate Cannon 1_25",
+      "en": "Let 'em loose boys!",
+      "tr": "Salın gitsin, çocuklar!"
+    },
+    {
+      "id": "PirateCannon1_26",
+      "topic": "Pirate Cannon 1_26",
+      "en": "Open fire!",
+      "tr": "Ateş açın!"
+    },
+    {
+      "id": "PirateCannon1_27",
+      "topic": "Pirate Cannon 1_27",
+      "en": "Open fire!",
+      "tr": "Ateş açın!"
+    },
+    {
+      "id": "PirateCannon1_28",
+      "topic": "Pirate Cannon 1_28",
+      "en": "Open fire boys!",
+      "tr": "Ateş açın, çocuklar!"
+    },
+    {
+      "id": "PirateCannon1_29",
+      "topic": "Pirate Cannon 1_29",
+      "en": "Open fire!",
+      "tr": "Ateş açın!"
+    },
+    {
+      "id": "PirateCannon1_30",
+      "topic": "Pirate Cannon 1_30",
+      "en": "Rain Fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "PirateCannon2_Random",
+      "topic": "Pirate Cannon 2_Random",
+      "en": "Attack!",
+      "tr": "Saldırın!"
+    },
+    {
+      "id": "PirateCannon2_2",
+      "topic": "Pirate Cannon 2_2",
+      "en": "Blast 'em!",
+      "tr": "Patlat onları!"
+    },
+    {
+      "id": "PirateCannon2_3",
+      "topic": "Pirate Cannon 2_3",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon2_4",
+      "topic": "Pirate Cannon 2_4",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon2_5",
+      "topic": "Pirate Cannon 2_5",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon2_6",
+      "topic": "Pirate Cannon 2_6",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon2_7",
+      "topic": "Pirate Cannon 2_7",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon2_8",
+      "topic": "Pirate Cannon 2_8",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon2_9",
+      "topic": "Pirate Cannon 2_9",
+      "en": "Fire!",
+      "tr": "Ateş!"
+    },
+    {
+      "id": "PirateCannon2_10",
+      "topic": "Pirate Cannon 2_10",
+      "en": "Fire the cannons!",
+      "tr": "Topları ateşleyin!"
+    },
+    {
+      "id": "PirateCannon2_11",
+      "topic": "Pirate Cannon 2_11",
+      "en": "Fire the cannons!",
+      "tr": "Topları ateşleyin!"
+    },
+    {
+      "id": "PirateCannon2_12",
+      "topic": "Pirate Cannon 2_12",
+      "en": "Give them hell!",
+      "tr": "Cehennemi yaşatın onlara!"
+    },
+    {
+      "id": "PirateCannon2_13",
+      "topic": "Pirate Cannon 2_13",
+      "en": "Give them hell!",
+      "tr": "Cehennemi yaşatın onlara!"
+    },
+    {
+      "id": "PirateCannon2_14",
+      "topic": "Pirate Cannon 2_14",
+      "en": "Give them hell!",
+      "tr": "Cehennemi yaşatın onlara!"
+    },
+    {
+      "id": "PirateCannon2_15",
+      "topic": "Pirate Cannon 2_15",
+      "en": "Give them hell!",
+      "tr": "Cehennemi yaşatın onlara!"
+    },
+    {
+      "id": "PirateCannon2_16",
+      "topic": "Pirate Cannon 2_16",
+      "en": "Give them hell!",
+      "tr": "Cehennemi yaşatın onlara!"
+    },
+    {
+      "id": "PirateCannon2_17",
+      "topic": "Pirate Cannon 2_17",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon2_18",
+      "topic": "Pirate Cannon 2_18",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon2_19",
+      "topic": "Pirate Cannon 2_19",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon2_20",
+      "topic": "Pirate Cannon 2_20",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon2_21",
+      "topic": "Pirate Cannon 2_21",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon2_22",
+      "topic": "Pirate Cannon 2_22",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon2_23",
+      "topic": "Pirate Cannon 2_23",
+      "en": "Let 'em have it!",
+      "tr": "Ne istiyorlarsa verin!"
+    },
+    {
+      "id": "PirateCannon2_24",
+      "topic": "Pirate Cannon 2_24",
+      "en": "Let 'em loose!",
+      "tr": "Salın gitsin!"
+    },
+    {
+      "id": "PirateCannon2_25",
+      "topic": "Pirate Cannon 2_25",
+      "en": "Let 'em loose!",
+      "tr": "Salın gitsin!"
+    },
+    {
+      "id": "PirateCannon2_26",
+      "topic": "Pirate Cannon 2_26",
+      "en": "Open fire!",
+      "tr": "Ateş açın!"
+    },
+    {
+      "id": "PirateCannon2_27",
+      "topic": "Pirate Cannon 2_27",
+      "en": "Open fire!",
+      "tr": "Ateş açın!"
+    },
+    {
+      "id": "PirateCannon2_28",
+      "topic": "Pirate Cannon 2_28",
+      "en": "Rain fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "PirateCannon2_29",
+      "topic": "Pirate Cannon 2_29",
+      "en": "Rain fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "PirateCannon2_30",
+      "topic": "Pirate Cannon 2_30",
+      "en": "Rain fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "PirateCannon2_31",
+      "topic": "Pirate Cannon 2_31",
+      "en": "Rain fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "PirateCannon2_32",
+      "topic": "Pirate Cannon 2_32",
+      "en": "Rain fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "PirateCannon2_33",
+      "topic": "Pirate Cannon 2_33",
+      "en": "Rain fire!",
+      "tr": "Ateş yağdırın!"
+    },
+    {
+      "id": "AdmiralValerious_Anchor_Random",
+      "topic": "Admiral Valerious_Anchor_Random",
+      "en": "Be crushed!",
+      "tr": "Ez geç!"
+    },
+    {
+      "id": "AdmiralValerious_Anchor_2",
+      "topic": "Admiral Valerious_Anchor_2",
+      "en": "Depths crush you!",
+      "tr": "Derinlikler seni ezsin!"
+    },
+    {
+      "id": "AdmiralValerious_Anchor_3",
+      "topic": "Admiral Valerious_Anchor_3",
+      "en": "Sink!",
+      "tr": "Bat!"
+    },
+    {
+      "id": "AdmiralValerious_Anchor_4",
+      "topic": "Admiral Valerious_Anchor_4",
+      "en": "Sink!",
+      "tr": "Bat!"
+    },
+    {
+      "id": "AdmiralValerious_Anchor_5",
+      "topic": "Admiral Valerious_Anchor_5",
+      "en": "Sink!",
+      "tr": "Bat!"
+    },
+    {
+      "id": "AdmiralValerious_Anchor_6",
+      "topic": "Admiral Valerious_Anchor_6",
+      "en": "Sink!",
+      "tr": "Bat!"
+    },
+    {
+      "id": "AdmiralValerious_Anchor_7",
+      "topic": "Admiral Valerious_Anchor_7",
+      "en": "Sink!",
+      "tr": "Bat!"
+    },
+    {
+      "id": "AdmiralValerious_Dash_Random",
+      "topic": "Admiral Valerious_Dash_Random",
+      "en": "Run you through!",
+      "tr": "Seni biçerim!"
+    },
+    {
+      "id": "AdmiralValerious_Dash_2",
+      "topic": "Admiral Valerious_Dash_2",
+      "en": "Run you through!",
+      "tr": "Seni biçerim!"
+    },
+    {
+      "id": "AdmiralValerious_Dash_3",
+      "topic": "Admiral Valerious_Dash_3",
+      "en": "Run you through!",
+      "tr": "Seni biçerim!"
+    },
+    {
+      "id": "AdmiralValerious_Death_Random",
+      "topic": "Admiral Valerious_Death_Random",
+      "en": "A Captain always goes down with his ship...",
+      "tr": "Kaptan gemisiyle birlikte batar hep..."
+    },
+    {
+      "id": "AdmiralValerious_Death_2",
+      "topic": "Admiral Valerious_Death_2",
+      "en": "Give me an admiral's burial..",
+      "tr": "Bana bir amiral cenazesi yapın.."
+    },
+    {
+      "id": "AdmiralValerious_Death_3",
+      "topic": "Admiral Valerious_Death_3",
+      "en": "The way of the sea...",
+      "tr": "Denizin kanunu bu..."
+    },
+    {
+      "id": "AdmiralValerious_DoubleStrike_Random",
+      "topic": "Admiral Valerious_Double Strike_Random",
+      "en": "Lashing cut!",
+      "tr": "Kırbaç darbesi!"
+    },
+    {
+      "id": "AdmiralValerious_DoubleStrike_2",
+      "topic": "Admiral Valerious_Double Strike_2",
+      "en": "Lashing cut!",
+      "tr": "Kırbaç darbesi!"
+    },
+    {
+      "id": "AdmiralValerious_DoubleStrike_3",
+      "topic": "Admiral Valerious_Double Strike_3",
+      "en": "Lashing cut!",
+      "tr": "Kırbaç darbesi!"
+    },
+    {
+      "id": "AdmiralValerious_DoubleStrike_4",
+      "topic": "Admiral Valerious_Double Strike_4",
+      "en": "Lashing cut!",
+      "tr": "Kırbaç darbesi!"
+    },
+    {
+      "id": "AdmiralValerious_DoubleStrike_5",
+      "topic": "Admiral Valerious_Double Strike_5",
+      "en": "Lashing cut!",
+      "tr": "Kırbaç darbesi!"
+    },
+    {
+      "id": "AdmiralValerious_Emerge_Random",
+      "topic": "Admiral Valerious_Emerge_Random",
+      "en": "Those filthy opportunists will be next... after you!",
+      "tr": "Şu pis fırsatçılar da sıradaki... senden sonra!"
+    },
+    {
+      "id": "AdmiralValerious_Emerge_2",
+      "topic": "Admiral Valerious_Emerge_2",
+      "en": "You should have paid the ransom..",
+      "tr": "Fidyeyi ödemeliydin.."
+    },
+    {
+      "id": "AdmiralValerious_Geyser_Random",
+      "topic": "Admiral Valerious_Geyser_Random",
+      "en": "Face the wrath of the sea!",
+      "tr": "Denizin gazabıyla yüzleş!"
+    },
+    {
+      "id": "AdmiralValerious_Geyser_2",
+      "topic": "Admiral Valerious_Geyser_2",
+      "en": "Face the wrath of the sea!",
+      "tr": "Denizin gazabıyla yüzleş!"
+    },
+    {
+      "id": "AdmiralValerious_Wave_Random",
+      "topic": "Admiral Valerious_Wave_Random",
+      "en": "Be washed away!",
+      "tr": "Dalgalar seni alıp götürsün!"
+    },
+    {
+      "id": "AdmiralValerious_Wave_2",
+      "topic": "Admiral Valerious_Wave_2",
+      "en": "Be washed away!",
+      "tr": "Dalgalar seni alıp götürsün!"
+    },
+    {
+      "id": "AdmiralValerious_Wave_3",
+      "topic": "Admiral Valerious_Wave_3",
+      "en": "Be washed away!",
+      "tr": "Dalgalar seni alıp götürsün!"
+    },
+    {
+      "id": "AdmiralValerious_EasterEgg_Random",
+      "topic": "Admiral Valerious_Easter Egg_Random",
+      "en": "Finally got boats eh?",
+      "tr": "Sonunda tekneleriniz de oldu, ha?"
+    },
+    {
+      "id": "AdmiralValerious_EasterEgg_2",
+      "topic": "Admiral Valerious_Easter Egg_2",
+      "en": "Finally got boats eh?",
+      "tr": "Sonunda tekneleriniz de oldu, ha?"
+    },
+    {
+      "id": "AdmiralValerious_EasterEgg_3",
+      "topic": "Admiral Valerious_Easter Egg_3",
+      "en": "Boats eh?",
+      "tr": "Tekne mi, ha?"
+    },
+    {
+      "id": "AdmiralValerious_EasterEgg_4",
+      "topic": "Admiral Valerious_Easter Egg_4",
+      "en": "Boats eh?",
+      "tr": "Tekne mi, ha?"
+    }
+  ]
+}

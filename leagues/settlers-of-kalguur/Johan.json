@@ -1,0 +1,1134 @@
+{
+  "npc": "Johan",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "JohanOnKingsmarch",
+      "topic": "Johan On Kingsmarch",
+      "en": "Several of our people were already here in Wraeclast, undertaking expeditions of their own. When their outpost reached a certain size, the King, in his great wisdom, gifted them an official charter—and a name. I was sent to aid in the execution and management of that charter. I serve as the King's Hand.",
+      "tr": "Halkımızdan birkaç kişi Wraeclast'teydi bile, kendi seferlerini yürütüyordu. Karakolları belli bir büyüklüğe ulaşınca Kral, yüce bilgeliğiyle onlara resmî bir sözleşme ve bir ad bağışladı. Ben de bu sözleşmenin yürütülmesine ve yönetilmesine yardım etmek için gönderildim. Kralın Eli olarak hizmet ediyorum."
+    },
+    {
+      "id": "JohanOnAbilities",
+      "topic": "Johan On Abilities",
+      "en": "You don't appear to employ the power of runes, like we Kalguurans do. I am very curious how you accomplished what you did. I see that you have upon your person one of those so-called 'virtue gems,' but Nessa allowed me to borrow one, and it did nothing as far as I could determine.",
+      "tr": "Biz Kalguurluların yaptığı gibi rünlerin gücünü kullanmıyor görünüyorsun. Yaptıklarını nasıl başardığını çok merak ediyorum. Üzerinde şu 'erdem taşları'ndan birini görüyorum ama Nessa birini ödünç almama izin verdi ve anladığım kadarıyla hiçbir işe yaramadı."
+    },
+    {
+      "id": "JohanOnRunes",
+      "topic": "Johan On Runes",
+      "en": "You'll have to ask our smith, Dannig, about runes. I am a man of figures and calculation, not metallurgy. You might actually know more than I do, if you're familiar with your 'Ezomytes.' They use a system of runes that is... oddly similar to our own.",
+      "tr": "Rünler hakkında demircimiz Dannig'e sormalısın. Ben hesap kitap adamıyım, metalürji değil. Aslında sen benden daha çok şey biliyor olabilirsin, 'Ezomyte'larınla aran varsa. Onlar bizimkine... tuhaf biçimde benzeyen bir rün sistemi kullanıyor."
+    },
+    {
+      "id": "JohanOnHome",
+      "topic": "Johan On Home",
+      "en": "I am from Kalguur, on the continent of Middengard. We have reached Wraeclast by ship. The journey was quite long, and quite dangerous. Eventually, we may be able to open trade with Kalguur, but for now, we're on our own.",
+      "tr": "Ben Middengard kıtasındaki Kalguur'dan geliyorum. Wraeclast'e gemiyle ulaştık. Yolculuk epey uzun ve epey tehlikeliydi. Zamanla Kalguur'la ticaret kurabiliriz ama şimdilik kendi başımızayız."
+    },
+    {
+      "id": "JohanOnTheKing",
+      "topic": "Johan On The King",
+      "en": "A reckoning is coming, have no doubt about that. The King has his eye on Wraeclast, and he lays far-reaching plans. Only time will tell...",
+      "tr": "Bir hesaplaşma yaklaşıyor, buna hiç şüphen olmasın. Kralın gözü Wraeclast'te ve geniş kapsamlı planlar yapıyor. Zaman gösterecek..."
+    },
+    {
+      "id": "JohanOnLoyalty",
+      "topic": "Johan On Loyalty",
+      "en": "I make no secret that I am a man of two loyalties. I must serve the King's wishes, and I must also serve this Charter to the letter of the law. I am aware that Kingsmarch is a destination for many that would be considered... less than upstanding citizens. So long as I directly see no evidence of crime, sedition, or another rebellion, there is no conflict of interest. Kindly do not discuss your thoughts in my presence.",
+      "tr": "İki bağlılığı olan bir adam olduğumu saklamıyorum. Hem Kralın isteklerine hizmet etmeliyim hem de bu Sözleşme'ye kanunun harfiyen gereğince. Kingsmarch'ın... pek namuslu sayılmayabilecek birçok kişinin gittiği bir yer olduğunun farkındayım. Gözümle suç, isyan ya da başka bir ayaklanma kanıtı görmediğim sürece bir çıkar çatışması yok. Lütfen düşüncelerini benim yanımda konuşma."
+    },
+    {
+      "id": "JohanOnTheTavern",
+      "topic": "Johan On The Tavern",
+      "en": "I choose not to waste resources on a gilded office. It is here, in the Tavern, where drink and loose talk best meet. My presence may, hopefully, keep any <i>{dangerous talk} to the shadows... where it belongs.",
+      "tr": "Kaynakları yaldızlı bir ofise harcamamayı tercih ediyorum. İçkinin ve boş konuşmanın en iyi buluştuğu yer burası, Meyhane. Varlığım umarım her türlü <i>{tehlikeli konuşmayı} ait olduğu yerde, gölgelerde tutar."
+    },
+    {
+      "id": "JohanWildHalfGold_Random",
+      "topic": "Johan Wild Half Gold_Random",
+      "en": "We are down to half of our Dinar reserves.",
+      "tr": "Dinar rezervlerimizin yarısına düştük."
+    },
+    {
+      "id": "JohanWildHalfGold_2",
+      "topic": "Johan Wild Half Gold_2",
+      "en": "We are down to half of our Dinar reserves.",
+      "tr": "Dinar rezervlerimizin yarısına düştük."
+    },
+    {
+      "id": "JohanWildHalfGold_3",
+      "topic": "Johan Wild Half Gold_3",
+      "en": "We are down to half of our Dinar reserves.",
+      "tr": "Dinar rezervlerimizin yarısına düştük."
+    },
+    {
+      "id": "JohanWildHalfGold_4",
+      "topic": "Johan Wild Half Gold_4",
+      "en": "Our currency balance is down to half.",
+      "tr": "Para bakiyemiz yarıya indi."
+    },
+    {
+      "id": "JohanWildHalfGold_5",
+      "topic": "Johan Wild Half Gold_5",
+      "en": "Our currency balance is down to half.",
+      "tr": "Para bakiyemiz yarıya indi."
+    },
+    {
+      "id": "JohanWildHalfGold_6",
+      "topic": "Johan Wild Half Gold_6",
+      "en": "Our currency balance is down to half.",
+      "tr": "Para bakiyemiz yarıya indi."
+    },
+    {
+      "id": "JohanWildHalfGold_7",
+      "topic": "Johan Wild Half Gold_7",
+      "en": "We still have half of our Dinar reserves.",
+      "tr": "Dinar rezervlerimizin hâlâ yarısı duruyor."
+    },
+    {
+      "id": "JohanWildHalfGold_8",
+      "topic": "Johan Wild Half Gold_8",
+      "en": "We still have half of our Dinar reserves.",
+      "tr": "Dinar rezervlerimizin hâlâ yarısı duruyor."
+    },
+    {
+      "id": "JohanWildHalfGold_9",
+      "topic": "Johan Wild Half Gold_9",
+      "en": "We still have half of our Dinar reserves.",
+      "tr": "Dinar rezervlerimizin hâlâ yarısı duruyor."
+    },
+    {
+      "id": "JohanWildLowGold_Random",
+      "topic": "Johan Wild Low Gold_Random",
+      "en": "Our Dinar reserves are concerning.",
+      "tr": "Dinar rezervlerimiz endişe verici."
+    },
+    {
+      "id": "JohanWildLowGold_2",
+      "topic": "Johan Wild Low Gold_2",
+      "en": "Our Dinar reserves are concerning.",
+      "tr": "Dinar rezervlerimiz endişe verici."
+    },
+    {
+      "id": "JohanWildLowGold_3",
+      "topic": "Johan Wild Low Gold_3",
+      "en": "Our Dinar reserves are concerning.",
+      "tr": "Dinar rezervlerimiz endişe verici."
+    },
+    {
+      "id": "JohanWildLowGold_4",
+      "topic": "Johan Wild Low Gold_4",
+      "en": "Our currency reserves are quite low.",
+      "tr": "Para rezervlerimiz epey düşük."
+    },
+    {
+      "id": "JohanWildLowGold_5",
+      "topic": "Johan Wild Low Gold_5",
+      "en": "Our currency reserves are quite low.",
+      "tr": "Para rezervlerimiz epey düşük."
+    },
+    {
+      "id": "JohanWildLowGold_6",
+      "topic": "Johan Wild Low Gold_6",
+      "en": "Our balance sheets are getting rather low.",
+      "tr": "Bilançolarımız oldukça düşmeye başladı."
+    },
+    {
+      "id": "JohanWildLowGold_7",
+      "topic": "Johan Wild Low Gold_7",
+      "en": "Our balance sheets are getting rather low.",
+      "tr": "Bilançolarımız oldukça düşmeye başladı."
+    },
+    {
+      "id": "JohanWildLowGold_8",
+      "topic": "Johan Wild Low Gold_8",
+      "en": "Our balance sheets are getting rather low.",
+      "tr": "Bilançolarımız oldukça düşmeye başladı."
+    },
+    {
+      "id": "JohanWildCriticalGold_Random",
+      "topic": "Johan Wild Critical Gold_Random",
+      "en": "Our reserves are dangerously low.",
+      "tr": "Rezervlerimiz tehlikeli derecede düşük."
+    },
+    {
+      "id": "JohanWildCriticalGold_2",
+      "topic": "Johan Wild Critical Gold_2",
+      "en": "Our reserves are dangerously low.",
+      "tr": "Rezervlerimiz tehlikeli derecede düşük."
+    },
+    {
+      "id": "JohanWildCriticalGold_3",
+      "topic": "Johan Wild Critical Gold_3",
+      "en": "Our reserves are dangerously low.",
+      "tr": "Rezervlerimiz tehlikeli derecede düşük."
+    },
+    {
+      "id": "JohanWildCriticalGold_4",
+      "topic": "Johan Wild Critical Gold_4",
+      "en": "We are almost out of Dinars.",
+      "tr": "Dinarlarımız bitmek üzere."
+    },
+    {
+      "id": "JohanWildCriticalGold_5",
+      "topic": "Johan Wild Critical Gold_5",
+      "en": "We are almost out of Dinars.",
+      "tr": "Dinarlarımız bitmek üzere."
+    },
+    {
+      "id": "JohanWildCriticalGold_6",
+      "topic": "Johan Wild Critical Gold_6",
+      "en": "We are almost out of Dinars.",
+      "tr": "Dinarlarımız bitmek üzere."
+    },
+    {
+      "id": "JohanWildCriticalGold_7",
+      "topic": "Johan Wild Critical Gold_7",
+      "en": "We sorely need more Dinars.",
+      "tr": "Daha fazla Dinar'a şiddetle ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildCriticalGold_8",
+      "topic": "Johan Wild Critical Gold_8",
+      "en": "We sorely need more Dinars.",
+      "tr": "Daha fazla Dinar'a şiddetle ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildCriticalGold_9",
+      "topic": "Johan Wild Critical Gold_9",
+      "en": "We sorely need more Dinars.",
+      "tr": "Daha fazla Dinar'a şiddetle ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildCriticalGold_10",
+      "topic": "Johan Wild Critical Gold_10",
+      "en": "Our currency on hand is almost depleted.",
+      "tr": "Elimizdeki para neredeyse tükendi."
+    },
+    {
+      "id": "JohanWildCriticalGold_11",
+      "topic": "Johan Wild Critical Gold_11",
+      "en": "Our currency on hand is almost depleted.",
+      "tr": "Elimizdeki para neredeyse tükendi."
+    },
+    {
+      "id": "JohanWildCriticalGold_12",
+      "topic": "Johan Wild Critical Gold_12",
+      "en": "Our currency on hand is almost depleted.",
+      "tr": "Elimizdeki para neredeyse tükendi."
+    },
+    {
+      "id": "JohanWildCriticalGold_13",
+      "topic": "Johan Wild Critical Gold_13",
+      "en": "As Tujen would put it, we are 'damn near broke.'",
+      "tr": "Tujen'in deyimiyle, 'lanet olası meteliksiz' sayılırız."
+    },
+    {
+      "id": "JohanWildCriticalGold_14",
+      "topic": "Johan Wild Critical Gold_14",
+      "en": "As Tujen would put it, we are 'damn near broke.'",
+      "tr": "Tujen'in deyimiyle, 'lanet olası meteliksiz' sayılırız."
+    },
+    {
+      "id": "JohanWildCriticalGold_15",
+      "topic": "Johan Wild Critical Gold_15",
+      "en": "As Tujen would put it, we are 'damn near broke.'",
+      "tr": "Tujen'in deyimiyle, 'lanet olası meteliksiz' sayılırız."
+    },
+    {
+      "id": "JohanWildDepositGold_Random",
+      "topic": "Johan Wild Deposit Gold_Random",
+      "en": "That will do nicely.",
+      "tr": "Bu iş görür."
+    },
+    {
+      "id": "JohanWildDepositGold_2",
+      "topic": "Johan Wild Deposit Gold_2",
+      "en": "That will do nicely.",
+      "tr": "Bu iş görür."
+    },
+    {
+      "id": "JohanWildDepositGold_3",
+      "topic": "Johan Wild Deposit Gold_3",
+      "en": "That will do nicely.",
+      "tr": "Bu iş görür."
+    },
+    {
+      "id": "JohanWildDepositGold_4",
+      "topic": "Johan Wild Deposit Gold_4",
+      "en": "That will do nicely.",
+      "tr": "Bu iş görür."
+    },
+    {
+      "id": "JohanWildDepositGold_5",
+      "topic": "Johan Wild Deposit Gold_5",
+      "en": "A timely infusion.",
+      "tr": "Zamanında bir takviye."
+    },
+    {
+      "id": "JohanWildDepositGold_6",
+      "topic": "Johan Wild Deposit Gold_6",
+      "en": "A timely infusion.",
+      "tr": "Zamanında bir takviye."
+    },
+    {
+      "id": "JohanWildDepositGold_7",
+      "topic": "Johan Wild Deposit Gold_7",
+      "en": "A timely infusion.",
+      "tr": "Zamanında bir takviye."
+    },
+    {
+      "id": "JohanWildDepositGold_8",
+      "topic": "Johan Wild Deposit Gold_8",
+      "en": "I'll add it to our balance.",
+      "tr": "Bakiyemize ekleyeceğim."
+    },
+    {
+      "id": "JohanWildDepositGold_9",
+      "topic": "Johan Wild Deposit Gold_9",
+      "en": "I'll add it to our balance.",
+      "tr": "Bakiyemize ekleyeceğim."
+    },
+    {
+      "id": "JohanWildDepositGold_10",
+      "topic": "Johan Wild Deposit Gold_10",
+      "en": "I'll add it to our balance.",
+      "tr": "Bakiyemize ekleyeceğim."
+    },
+    {
+      "id": "JohanWildDepositGold_11",
+      "topic": "Johan Wild Deposit Gold_11",
+      "en": "I'll add it to our balance.",
+      "tr": "Bakiyemize ekleyeceğim."
+    },
+    {
+      "id": "JohanWildWithdrawGold_Random",
+      "topic": "Johan Wild Withdraw Gold_Random",
+      "en": "I'll handle the paperwork for that.",
+      "tr": "Bunun evrakını ben hallederim."
+    },
+    {
+      "id": "JohanWildWithdrawGold_2",
+      "topic": "Johan Wild Withdraw Gold_2",
+      "en": "I'll handle the paperwork for that.",
+      "tr": "Bunun evrakını ben hallederim."
+    },
+    {
+      "id": "JohanWildWithdrawGold_3",
+      "topic": "Johan Wild Withdraw Gold_3",
+      "en": "I'll handle the paperwork for that.",
+      "tr": "Bunun evrakını ben hallederim."
+    },
+    {
+      "id": "JohanWildWithdrawGold_4",
+      "topic": "Johan Wild Withdraw Gold_4",
+      "en": "Handle it wisely.",
+      "tr": "Akıllıca harca."
+    },
+    {
+      "id": "JohanWildWithdrawGold_5",
+      "topic": "Johan Wild Withdraw Gold_5",
+      "en": "Handle it wisely.",
+      "tr": "Akıllıca harca."
+    },
+    {
+      "id": "JohanWildWithdrawGold_6",
+      "topic": "Johan Wild Withdraw Gold_6",
+      "en": "Handle it wisely.",
+      "tr": "Akıllıca harca."
+    },
+    {
+      "id": "JohanWildWithdrawGold_7",
+      "topic": "Johan Wild Withdraw Gold_7",
+      "en": "'Don't spend it all in one place,' as they say.",
+      "tr": "Dedikleri gibi, 'hepsini tek yerde harcama.'"
+    },
+    {
+      "id": "JohanWildWithdrawGold_8",
+      "topic": "Johan Wild Withdraw Gold_8",
+      "en": "'Don't spend it all in one place,' as they say.",
+      "tr": "Dedikleri gibi, 'hepsini tek yerde harcama.'"
+    },
+    {
+      "id": "JohanWildWithdrawGold_9",
+      "topic": "Johan Wild Withdraw Gold_9",
+      "en": "'Don't spend it all in one place,' as they say.",
+      "tr": "Dedikleri gibi, 'hepsini tek yerde harcama.'"
+    },
+    {
+      "id": "JohanWildInfrastructureDisenchanting",
+      "topic": "Johan Wild Infrastructure Disenchanting",
+      "en": "We now have the means to construct a building for disenchanting.",
+      "tr": "Artık büyü bozma için bir bina yapacak imkânımız var."
+    },
+    {
+      "id": "JohanWildInfrastructureMining",
+      "topic": "Johan Wild Infrastructure Mining",
+      "en": "We are now in a position to build mining infrastructure.",
+      "tr": "Artık madencilik altyapısı kurabilecek durumdayız."
+    },
+    {
+      "id": "JohanWildInfrastructureFarming",
+      "topic": "Johan Wild Infrastructure Farming",
+      "en": "We can now set up farming capabilities.",
+      "tr": "Artık çiftçilik imkânlarını kurabiliriz."
+    },
+    {
+      "id": "JohanWildInfrastructureSmelting",
+      "topic": "Johan Wild Infrastructure Smelting",
+      "en": "We can now build the proper structures for smelting.",
+      "tr": "Artık eritme için gerekli yapıları kurabiliriz."
+    },
+    {
+      "id": "JohanWildInfrastructureMapRunning",
+      "topic": "Johan Wild Infrastructure Map Running",
+      "en": "It is now possible for us to consider excursions into the Atlas.",
+      "tr": "Artık Atlas'a akınları düşünebiliriz."
+    },
+    {
+      "id": "JohanWildInfrastructureGuarding",
+      "topic": "Johan Wild Infrastructure Guarding",
+      "en": "We can now invest in naval protection.",
+      "tr": "Artık deniz korumasına yatırım yapabiliriz."
+    },
+    {
+      "id": "JohanWildUpgradeT1",
+      "topic": "Johan Wild Upgrade T1",
+      "en": "Mining infrastructure will be crucial to our expansion",
+      "tr": "Madencilik altyapısı büyümemiz için çok önemli olacak"
+    },
+    {
+      "id": "JohanWildUpgradeT2",
+      "topic": "Johan Wild Upgrade T2",
+      "en": "If you can keep Tujen off the drink, he's a highly capable harbourmaster.",
+      "tr": "Tujen'i içkiden uzak tutabilirsen çok yetkin bir liman kaptanı."
+    },
+    {
+      "id": "JohanWildUpgradeT3",
+      "topic": "Johan Wild Upgrade T3",
+      "en": "Basic industry will certainly bolster our growth.",
+      "tr": "Temel sanayi büyümemizi kesinlikle destekler."
+    },
+    {
+      "id": "JohanWildUpgradeT4",
+      "topic": "Johan Wild Upgrade T4",
+      "en": "The finer arts are an important step forward.",
+      "tr": "İnce sanatlar ileriye doğru önemli bir adım."
+    },
+    {
+      "id": "JohanWildUpgradeT5",
+      "topic": "Johan Wild Upgrade T5",
+      "en": "I know Rog's been interested in running something for quite some time.",
+      "tr": "Rog'un uzun zamandır bir şey işletmekle ilgilendiğini biliyorum."
+    },
+    {
+      "id": "JohanWildUpgradeT6",
+      "topic": "Johan Wild Upgrade T6",
+      "en": "I don't know how much I trust this 'Atlas', but the decision is yours.",
+      "tr": "Bu 'Atlas'a ne kadar güvendiğimi bilmiyorum ama karar senin."
+    },
+    {
+      "id": "JohanWildKidnapped_Random",
+      "topic": "Johan Wild Kidnapped_Random",
+      "en": "There's been a development. Our scouts in the Atlas have been taken! We must do something immediately.",
+      "tr": "Bir gelişme var. Atlas'taki izcilerimiz alıkonuldu! Hemen bir şey yapmalıyız."
+    },
+    {
+      "id": "JohanWildKidnapped_2",
+      "topic": "Johan Wild Kidnapped_2",
+      "en": "There's been a development. Our scouts in the Atlas have been taken! We must do something immediately.",
+      "tr": "Bir gelişme var. Atlas'taki izcilerimiz alıkonuldu! Hemen bir şey yapmalıyız."
+    },
+    {
+      "id": "JohanWildKidnapped_3",
+      "topic": "Johan Wild Kidnapped_3",
+      "en": "There's been a development. Our scouts in the Atlas have been taken! We must do something immediately.",
+      "tr": "Bir gelişme var. Atlas'taki izcilerimiz alıkonuldu! Hemen bir şey yapmalıyız."
+    },
+    {
+      "id": "JohanWildKidnapped_4",
+      "topic": "Johan Wild Kidnapped_4",
+      "en": "Our men in the Atlas have been accosted! We must rescue them.",
+      "tr": "Atlas'taki adamlarımıza saldırıldı! Onları kurtarmalıyız."
+    },
+    {
+      "id": "JohanWildKidnapped_5",
+      "topic": "Johan Wild Kidnapped_5",
+      "en": "Our men in the Atlas have been accosted! We must rescue them.",
+      "tr": "Atlas'taki adamlarımıza saldırıldı! Onları kurtarmalıyız."
+    },
+    {
+      "id": "JohanWildKidnapped_6",
+      "topic": "Johan Wild Kidnapped_6",
+      "en": "Our men in the Atlas have been accosted! We must rescue them.",
+      "tr": "Atlas'taki adamlarımıza saldırıldı! Onları kurtarmalıyız."
+    },
+    {
+      "id": "JohanWildKidnapped_7",
+      "topic": "Johan Wild Kidnapped_7",
+      "en": "Our Atlas scouts have been kidnapped! Action must be taken!",
+      "tr": "Atlas izcilerimiz kaçırıldı! Harekete geçilmeli!"
+    },
+    {
+      "id": "JohanWildKidnapped_8",
+      "topic": "Johan Wild Kidnapped_8",
+      "en": "Our Atlas scouts have been kidnapped! Action must be taken!",
+      "tr": "Atlas izcilerimiz kaçırıldı! Harekete geçilmeli!"
+    },
+    {
+      "id": "JohanWildKidnapped_9",
+      "topic": "Johan Wild Kidnapped_9",
+      "en": "Our Atlas scouts have been kidnapped! Action must be taken!",
+      "tr": "Atlas izcilerimiz kaçırıldı! Harekete geçilmeli!"
+    },
+    {
+      "id": "JohanWildShipAttacked_Random",
+      "topic": "Johan Wild Ship Attacked_Random",
+      "en": "One of our ships has been attacked! We must move swiftly.",
+      "tr": "Gemilerimizden birine saldırıldı! Hızlı davranmalıyız."
+    },
+    {
+      "id": "JohanWildShipAttacked_2",
+      "topic": "Johan Wild Ship Attacked_2",
+      "en": "One of our ships has been attacked! We must move swiftly.",
+      "tr": "Gemilerimizden birine saldırıldı! Hızlı davranmalıyız."
+    },
+    {
+      "id": "JohanWildShipAttacked_3",
+      "topic": "Johan Wild Ship Attacked_3",
+      "en": "One of our ships has been attacked! We must move swiftly.",
+      "tr": "Gemilerimizden birine saldırıldı! Hızlı davranmalıyız."
+    },
+    {
+      "id": "JohanWildShipAttacked_4",
+      "topic": "Johan Wild Ship Attacked_4",
+      "en": "We have a ship in distress. You must go, quickly!",
+      "tr": "Başı dertte bir gemimiz var. Gitmelisin, çabuk!"
+    },
+    {
+      "id": "JohanWildShipAttacked_5",
+      "topic": "Johan Wild Ship Attacked_5",
+      "en": "We have a ship in distress. You must go, quickly!",
+      "tr": "Başı dertte bir gemimiz var. Gitmelisin, çabuk!"
+    },
+    {
+      "id": "JohanWildShipAttacked_6",
+      "topic": "Johan Wild Ship Attacked_6",
+      "en": "Some of our sailors have been taken. Your skills are needed!",
+      "tr": "Bazı gemicilerimiz esir alındı. Senin yeteneklerine ihtiyaç var!"
+    },
+    {
+      "id": "JohanWildShipAttacked_7",
+      "topic": "Johan Wild Ship Attacked_7",
+      "en": "Some of our sailors have been taken. Your skills are needed!",
+      "tr": "Bazı gemicilerimiz esir alındı. Senin yeteneklerine ihtiyaç var!"
+    },
+    {
+      "id": "JohanWildShipAttacked_8",
+      "topic": "Johan Wild Ship Attacked_8",
+      "en": "Some of our sailors have been taken. Your skills are needed!",
+      "tr": "Bazı gemicilerimiz esir alındı. Senin yeteneklerine ihtiyaç var!"
+    },
+    {
+      "id": "JohanWildKidnappedKilled_Random",
+      "topic": "Johan Wild Kidnapped Killed_Random",
+      "en": "It seems our kidnapped men... have been put to death. We were too late.",
+      "tr": "Görünüşe göre kaçırılan adamlarımız... idam edilmiş. Çok geç kaldık."
+    },
+    {
+      "id": "JohanWildKidnappedKilled_2",
+      "topic": "Johan Wild Kidnapped Killed_2",
+      "en": "It seems our kidnapped men... have been put to death. We were too late.",
+      "tr": "Görünüşe göre kaçırılan adamlarımız... idam edilmiş. Çok geç kaldık."
+    },
+    {
+      "id": "JohanWildKidnappedKilled_3",
+      "topic": "Johan Wild Kidnapped Killed_3",
+      "en": "It seems our kidnapped men... have been put to death. We were too late.",
+      "tr": "Görünüşe göre kaçırılan adamlarımız... idam edilmiş. Çok geç kaldık."
+    },
+    {
+      "id": "JohanWildKidnappedKilled_4",
+      "topic": "Johan Wild Kidnapped Killed_4",
+      "en": "Our captured scouts have been killed. A dark day.",
+      "tr": "Esir düşen izcilerimiz öldürüldü. Kara bir gün."
+    },
+    {
+      "id": "JohanWildKidnappedKilled_5",
+      "topic": "Johan Wild Kidnapped Killed_5",
+      "en": "Our captured scouts have been killed. A dark day.",
+      "tr": "Esir düşen izcilerimiz öldürüldü. Kara bir gün."
+    },
+    {
+      "id": "JohanWildKidnappedKilled_6",
+      "topic": "Johan Wild Kidnapped Killed_6",
+      "en": "Our captured scouts have been killed. A dark day.",
+      "tr": "Esir düşen izcilerimiz öldürüldü. Kara bir gün."
+    },
+    {
+      "id": "JohanWildKidnappedPlayerDied_Random",
+      "topic": "Johan Wild Kidnapped Player Died_Random",
+      "en": "The sting of defeat wounds us all, sooner or later. Our men will be given posthumous honours.",
+      "tr": "Yenilginin acısı er geç hepimizi yaralar. Adamlarımıza ölümlerinden sonra onur verilecek."
+    },
+    {
+      "id": "JohanWildKidnappedPlayerDied_2",
+      "topic": "Johan Wild Kidnapped Player Died_2",
+      "en": "The sting of defeat wounds us all, sooner or later. Our men will be given posthumous honours.",
+      "tr": "Yenilginin acısı er geç hepimizi yaralar. Adamlarımıza ölümlerinden sonra onur verilecek."
+    },
+    {
+      "id": "JohanWildKidnappedPlayerDied_3",
+      "topic": "Johan Wild Kidnapped Player Died_3",
+      "en": "The sting of defeat wounds us all, sooner or later. Our men will be given posthumous honours.",
+      "tr": "Yenilginin acısı er geç hepimizi yaralar. Adamlarımıza ölümlerinden sonra onur verilecek."
+    },
+    {
+      "id": "JohanWildRescueShipFailTime_Random",
+      "topic": "Johan Wild Rescue Ship Fail Time_Random",
+      "en": "The pirates have executed our men. We just needed more <i>{time...}",
+      "tr": "Korsanlar adamlarımızı idam etti. Sadece biraz daha <i>{zamana} ihtiyacımız vardı..."
+    },
+    {
+      "id": "JohanWildRescueShipFailTime_2",
+      "topic": "Johan Wild Rescue Ship Fail Time_2",
+      "en": "The pirates have executed our men. We just needed more <i>{time...}",
+      "tr": "Korsanlar adamlarımızı idam etti. Sadece biraz daha <i>{zamana} ihtiyacımız vardı..."
+    },
+    {
+      "id": "JohanWildRescueShipFailTime_3",
+      "topic": "Johan Wild Rescue Ship Fail Time_3",
+      "en": "The pirates have executed our men. We just needed more <i>{time...}",
+      "tr": "Korsanlar adamlarımızı idam etti. Sadece biraz daha <i>{zamana} ihtiyacımız vardı..."
+    },
+    {
+      "id": "JohanWildRescueShipFailPlayerDied_Random",
+      "topic": "Johan Wild Rescue Ship Fail Player Died_Random",
+      "en": "Not all battles can be won. Many of the people here know that more than most.",
+      "tr": "Her savaş kazanılamaz. Buradaki insanların çoğu bunu herkesten iyi bilir."
+    },
+    {
+      "id": "JohanWildRescueShipFailPlayerDied_2",
+      "topic": "Johan Wild Rescue Ship Fail Player Died_2",
+      "en": "Not all battles can be won. Many of the people here know that more than most.",
+      "tr": "Her savaş kazanılamaz. Buradaki insanların çoğu bunu herkesten iyi bilir."
+    },
+    {
+      "id": "JohanWildRescueShipFailPlayerDied_3",
+      "topic": "Johan Wild Rescue Ship Fail Player Died_3",
+      "en": "Not all battles can be won. Many of the people here know that more than most.",
+      "tr": "Her savaş kazanılamaz. Buradaki insanların çoğu bunu herkesten iyi bilir."
+    },
+    {
+      "id": "JohanWildRescueKidnappedSuccess_Random",
+      "topic": "Johan Wild Rescue Kidnapped Success_Random",
+      "en": "Rescuing our kidnapped men has greatly improved morale. I'm beginning to believe Dannig's tales about you.",
+      "tr": "Kaçırılan adamlarımızı kurtarmak morali çok yükseltti. Dannig'in sana dair anlattıklarına inanmaya başlıyorum."
+    },
+    {
+      "id": "JohanWildRescueKidnappedSuccess_2",
+      "topic": "Johan Wild Rescue Kidnapped Success_2",
+      "en": "Rescuing our kidnapped men has greatly improved morale. I'm beginning to believe Dannig's tales about you.",
+      "tr": "Kaçırılan adamlarımızı kurtarmak morali çok yükseltti. Dannig'in sana dair anlattıklarına inanmaya başlıyorum."
+    },
+    {
+      "id": "JohanWildRescueKidnappedSuccess_3",
+      "topic": "Johan Wild Rescue Kidnapped Success_3",
+      "en": "Rescuing our kidnapped men has greatly improved morale. I'm beginning to believe Dannig's tales about you.",
+      "tr": "Kaçırılan adamlarımızı kurtarmak morali çok yükseltti. Dannig'in sana dair anlattıklarına inanmaya başlıyorum."
+    },
+    {
+      "id": "JohanWildRescueShipSuccess_Random",
+      "topic": "Johan Wild Rescue Ship Success_Random",
+      "en": "Your prowess is indeed great. Rescuing our ship from those pirates has earned you some loyalty around here.",
+      "tr": "Becerin gerçekten büyük. Gemimizi şu korsanlardan kurtarman buralarda sana biraz sadakat kazandırdı."
+    },
+    {
+      "id": "JohanWildRescueShipSuccess_2",
+      "topic": "Johan Wild Rescue Ship Success_2",
+      "en": "Your prowess is indeed great. Rescuing our ship from those pirates has earned you some loyalty around here.",
+      "tr": "Becerin gerçekten büyük. Gemimizi şu korsanlardan kurtarman buralarda sana biraz sadakat kazandırdı."
+    },
+    {
+      "id": "JohanWildRescueShipSuccess_3",
+      "topic": "Johan Wild Rescue Ship Success_3",
+      "en": "Your prowess is indeed great. Rescuing our ship from those pirates has earned you some loyalty around here.",
+      "tr": "Becerin gerçekten büyük. Gemimizi şu korsanlardan kurtarman buralarda sana biraz sadakat kazandırdı."
+    },
+    {
+      "id": "JohanWildMapAssignDisenchanting_Random",
+      "topic": "Johan Wild Map Assign Disenchanting_Random",
+      "en": "A wise assignment.",
+      "tr": "Akıllıca bir görevlendirme."
+    },
+    {
+      "id": "JohanWildMapAssignDisenchanting_2",
+      "topic": "Johan Wild Map Assign Disenchanting_2",
+      "en": "A wise assignment.",
+      "tr": "Akıllıca bir görevlendirme."
+    },
+    {
+      "id": "JohanWildMapAssignDisenchanting_3",
+      "topic": "Johan Wild Map Assign Disenchanting_3",
+      "en": "A wise assignment.",
+      "tr": "Akıllıca bir görevlendirme."
+    },
+    {
+      "id": "JohanWildMapAssignDisenchanting_4",
+      "topic": "Johan Wild Map Assign Disenchanting_4",
+      "en": "A wise assignment.",
+      "tr": "Akıllıca bir görevlendirme."
+    },
+    {
+      "id": "JohanWildMapAssignDisenchanting_5",
+      "topic": "Johan Wild Map Assign Disenchanting_5",
+      "en": "A wise assignment.",
+      "tr": "Akıllıca bir görevlendirme."
+    },
+    {
+      "id": "JohanWildMapAssignMining_Random",
+      "topic": "Johan Wild Map Assign Mining_Random",
+      "en": "One more for the mines.",
+      "tr": "Madenler için bir kişi daha."
+    },
+    {
+      "id": "JohanWildMapAssignMining_2",
+      "topic": "Johan Wild Map Assign Mining_2",
+      "en": "One more for the mines.",
+      "tr": "Madenler için bir kişi daha."
+    },
+    {
+      "id": "JohanWildMapAssignMining_3",
+      "topic": "Johan Wild Map Assign Mining_3",
+      "en": "One more for the mines.",
+      "tr": "Madenler için bir kişi daha."
+    },
+    {
+      "id": "JohanWildMapAssignMining_4",
+      "topic": "Johan Wild Map Assign Mining_4",
+      "en": "One more for the mines.",
+      "tr": "Madenler için bir kişi daha."
+    },
+    {
+      "id": "JohanWildMapAssignMining_5",
+      "topic": "Johan Wild Map Assign Mining_5",
+      "en": "One more for the mines.",
+      "tr": "Madenler için bir kişi daha."
+    },
+    {
+      "id": "JohanWildMapAssignFarming_Random",
+      "topic": "Johan Wild Map Assign Farming_Random",
+      "en": "Sonja will make good use of them.",
+      "tr": "Sonja onları iyi değerlendirecektir."
+    },
+    {
+      "id": "JohanWildMapAssignFarming_2",
+      "topic": "Johan Wild Map Assign Farming_2",
+      "en": "Sonja will make good use of them.",
+      "tr": "Sonja onları iyi değerlendirecektir."
+    },
+    {
+      "id": "JohanWildMapAssignFarming_3",
+      "topic": "Johan Wild Map Assign Farming_3",
+      "en": "Sonja will make good use of them.",
+      "tr": "Sonja onları iyi değerlendirecektir."
+    },
+    {
+      "id": "JohanWildMapAssignFarming_4",
+      "topic": "Johan Wild Map Assign Farming_4",
+      "en": "Sonja will make good use of them.",
+      "tr": "Sonja onları iyi değerlendirecektir."
+    },
+    {
+      "id": "JohanWildMapAssignFarming_5",
+      "topic": "Johan Wild Map Assign Farming_5",
+      "en": "Sonja will make good use of them.",
+      "tr": "Sonja onları iyi değerlendirecektir."
+    },
+    {
+      "id": "JohanWildMapAssignSmelting_Random",
+      "topic": "Johan Wild Map Assign Smelting_Random",
+      "en": "A good apprentice for Dannig.",
+      "tr": "Dannig için iyi bir çırak."
+    },
+    {
+      "id": "JohanWildMapAssignSmelting_2",
+      "topic": "Johan Wild Map Assign Smelting_2",
+      "en": "A good apprentice for Dannig.",
+      "tr": "Dannig için iyi bir çırak."
+    },
+    {
+      "id": "JohanWildMapAssignSmelting_3",
+      "topic": "Johan Wild Map Assign Smelting_3",
+      "en": "A good apprentice for Dannig.",
+      "tr": "Dannig için iyi bir çırak."
+    },
+    {
+      "id": "JohanWildMapAssignSmelting_4",
+      "topic": "Johan Wild Map Assign Smelting_4",
+      "en": "A good apprentice for Dannig.",
+      "tr": "Dannig için iyi bir çırak."
+    },
+    {
+      "id": "JohanWildMapAssignMapRunning_Random",
+      "topic": "Johan Wild Map Assign Map Running_Random",
+      "en": "It's dangerous work, but they can handle it.",
+      "tr": "Tehlikeli iş ama altından kalkabilirler."
+    },
+    {
+      "id": "JohanWildMapAssignMapRunning_2",
+      "topic": "Johan Wild Map Assign Map Running_2",
+      "en": "It's dangerous work, but they can handle it.",
+      "tr": "Tehlikeli iş ama altından kalkabilirler."
+    },
+    {
+      "id": "JohanWildMapAssignMapRunning_3",
+      "topic": "Johan Wild Map Assign Map Running_3",
+      "en": "It's dangerous work, but they can handle it.",
+      "tr": "Tehlikeli iş ama altından kalkabilirler."
+    },
+    {
+      "id": "JohanWildMapAssignMapRunning_4",
+      "topic": "Johan Wild Map Assign Map Running_4",
+      "en": "It's dangerous work, but they can handle it.",
+      "tr": "Tehlikeli iş ama altından kalkabilirler."
+    },
+    {
+      "id": "JohanWildMapAssignShipGuarding_Random",
+      "topic": "Johan Wild Map Assign Ship Guarding_Random",
+      "en": "The shipping lanes will be somewhat safer.",
+      "tr": "Nakliye hatları biraz daha güvenli olacak."
+    },
+    {
+      "id": "JohanWildMapAssignShipGuarding_2",
+      "topic": "Johan Wild Map Assign Ship Guarding_2",
+      "en": "The shipping lanes will be somewhat safer.",
+      "tr": "Nakliye hatları biraz daha güvenli olacak."
+    },
+    {
+      "id": "JohanWildMapAssignShipGuarding_3",
+      "topic": "Johan Wild Map Assign Ship Guarding_3",
+      "en": "The shipping lanes will be somewhat safer.",
+      "tr": "Nakliye hatları biraz daha güvenli olacak."
+    },
+    {
+      "id": "JohanWildMapAssignShipGuarding_4",
+      "topic": "Johan Wild Map Assign Ship Guarding_4",
+      "en": "The shipping lanes will be somewhat safer.",
+      "tr": "Nakliye hatları biraz daha güvenli olacak."
+    },
+    {
+      "id": "JohanWildMapAssignGeneric_Random",
+      "topic": "Johan Wild Map Assign Generic_Random",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "JohanWildMapAssignGeneric_2",
+      "topic": "Johan Wild Map Assign Generic_2",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "JohanWildMapAssignGeneric_3",
+      "topic": "Johan Wild Map Assign Generic_3",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "JohanWildMapAssignGeneric_4",
+      "topic": "Johan Wild Map Assign Generic_4",
+      "en": "The choice is made.",
+      "tr": "Seçim yapıldı."
+    },
+    {
+      "id": "JohanWildMapAssignGeneric_5",
+      "topic": "Johan Wild Map Assign Generic_5",
+      "en": "The choice is made.",
+      "tr": "Seçim yapıldı."
+    },
+    {
+      "id": "JohanWildMapAssignGeneric_6",
+      "topic": "Johan Wild Map Assign Generic_6",
+      "en": "The choice is made.",
+      "tr": "Seçim yapıldı."
+    },
+    {
+      "id": "JohanWildMapAssignGeneric_7",
+      "topic": "Johan Wild Map Assign Generic_7",
+      "en": "The choice is made.",
+      "tr": "Seçim yapıldı."
+    },
+    {
+      "id": "JohanWildLowWorkersDisenchanting_Random",
+      "topic": "Johan Wild Low Workers Disenchanting_Random",
+      "en": "Rog needs more manpower.",
+      "tr": "Rog'un daha çok insan gücüne ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersDisenchanting_2",
+      "topic": "Johan Wild Low Workers Disenchanting_2",
+      "en": "Rog needs more manpower.",
+      "tr": "Rog'un daha çok insan gücüne ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersDisenchanting_3",
+      "topic": "Johan Wild Low Workers Disenchanting_3",
+      "en": "Rog needs more manpower.",
+      "tr": "Rog'un daha çok insan gücüne ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersDisenchanting_4",
+      "topic": "Johan Wild Low Workers Disenchanting_4",
+      "en": "Rog needs more manpower.",
+      "tr": "Rog'un daha çok insan gücüne ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersDisenchanting_5",
+      "topic": "Johan Wild Low Workers Disenchanting_5",
+      "en": "The disenchanting facility needs more specialists.",
+      "tr": "Büyü bozma tesisinin daha çok uzmana ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersDisenchanting_6",
+      "topic": "Johan Wild Low Workers Disenchanting_6",
+      "en": "The disenchanting facility needs more specialists.",
+      "tr": "Büyü bozma tesisinin daha çok uzmana ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersDisenchanting_7",
+      "topic": "Johan Wild Low Workers Disenchanting_7",
+      "en": "The disenchanting facility needs more specialists.",
+      "tr": "Büyü bozma tesisinin daha çok uzmana ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersMining_Random",
+      "topic": "Johan Wild Low Workers Mining_Random",
+      "en": "Our mining operations cannot run at peak efficiency without more manpower.",
+      "tr": "Madencilik faaliyetlerimiz daha çok insan gücü olmadan tam verimle çalışamaz."
+    },
+    {
+      "id": "JohanWildLowWorkersMining_2",
+      "topic": "Johan Wild Low Workers Mining_2",
+      "en": "Our mining operations cannot run at peak efficiency without more manpower.",
+      "tr": "Madencilik faaliyetlerimiz daha çok insan gücü olmadan tam verimle çalışamaz."
+    },
+    {
+      "id": "JohanWildLowWorkersMining_3",
+      "topic": "Johan Wild Low Workers Mining_3",
+      "en": "Our mining operations cannot run at peak efficiency without more manpower.",
+      "tr": "Madencilik faaliyetlerimiz daha çok insan gücü olmadan tam verimle çalışamaz."
+    },
+    {
+      "id": "JohanWildLowWorkersMining_4",
+      "topic": "Johan Wild Low Workers Mining_4",
+      "en": "We need more miners.",
+      "tr": "Daha çok madenciye ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersMining_5",
+      "topic": "Johan Wild Low Workers Mining_5",
+      "en": "We need more miners.",
+      "tr": "Daha çok madenciye ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersMining_6",
+      "topic": "Johan Wild Low Workers Mining_6",
+      "en": "We need more miners.",
+      "tr": "Daha çok madenciye ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersFarming_Random",
+      "topic": "Johan Wild Low Workers Farming_Random",
+      "en": "Sonja could use some more farmers.",
+      "tr": "Sonja'nın birkaç çiftçiye daha ihtiyacı olabilir."
+    },
+    {
+      "id": "JohanWildLowWorkersFarming_2",
+      "topic": "Johan Wild Low Workers Farming_2",
+      "en": "Sonja could use some more farmers.",
+      "tr": "Sonja'nın birkaç çiftçiye daha ihtiyacı olabilir."
+    },
+    {
+      "id": "JohanWildLowWorkersFarming_3",
+      "topic": "Johan Wild Low Workers Farming_3",
+      "en": "Sonja could use some more farmers.",
+      "tr": "Sonja'nın birkaç çiftçiye daha ihtiyacı olabilir."
+    },
+    {
+      "id": "JohanWildLowWorkersFarming_4",
+      "topic": "Johan Wild Low Workers Farming_4",
+      "en": "Sonja could use some more farmers.",
+      "tr": "Sonja'nın birkaç çiftçiye daha ihtiyacı olabilir."
+    },
+    {
+      "id": "JohanWildLowWorkersFarming_5",
+      "topic": "Johan Wild Low Workers Farming_5",
+      "en": "Our farming operations need more manpower.",
+      "tr": "Çiftçilik faaliyetlerimizin daha çok insan gücüne ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersFarming_6",
+      "topic": "Johan Wild Low Workers Farming_6",
+      "en": "Our farming operations need more manpower.",
+      "tr": "Çiftçilik faaliyetlerimizin daha çok insan gücüne ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersSmelting_Random",
+      "topic": "Johan Wild Low Workers Smelting_Random",
+      "en": "Our smelting process needs more workers.",
+      "tr": "Eritme sürecimizin daha çok işçiye ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersSmelting_2",
+      "topic": "Johan Wild Low Workers Smelting_2",
+      "en": "Our smelting process needs more workers.",
+      "tr": "Eritme sürecimizin daha çok işçiye ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersSmelting_3",
+      "topic": "Johan Wild Low Workers Smelting_3",
+      "en": "Our smelting process needs more workers.",
+      "tr": "Eritme sürecimizin daha çok işçiye ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersSmelting_4",
+      "topic": "Johan Wild Low Workers Smelting_4",
+      "en": "We need more workers smelting.",
+      "tr": "Eritme işinde daha çok işçiye ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersSmelting_5",
+      "topic": "Johan Wild Low Workers Smelting_5",
+      "en": "We need more workers smelting.",
+      "tr": "Eritme işinde daha çok işçiye ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersSmelting_6",
+      "topic": "Johan Wild Low Workers Smelting_6",
+      "en": "We need more workers smelting.",
+      "tr": "Eritme işinde daha çok işçiye ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersMapRunning_Random",
+      "topic": "Johan Wild Low Workers Map Running_Random",
+      "en": "We need to field more men in the Atlas.",
+      "tr": "Atlas'a daha çok adam sürmemiz gerek."
+    },
+    {
+      "id": "JohanWildLowWorkersMapRunning_2",
+      "topic": "Johan Wild Low Workers Map Running_2",
+      "en": "We need to field more men in the Atlas.",
+      "tr": "Atlas'a daha çok adam sürmemiz gerek."
+    },
+    {
+      "id": "JohanWildLowWorkersMapRunning_3",
+      "topic": "Johan Wild Low Workers Map Running_3",
+      "en": "We need to field more men in the Atlas.",
+      "tr": "Atlas'a daha çok adam sürmemiz gerek."
+    },
+    {
+      "id": "JohanWildLowWorkersMapRunning_4",
+      "topic": "Johan Wild Low Workers Map Running_4",
+      "en": "We need to field more men in the Atlas.",
+      "tr": "Atlas'a daha çok adam sürmemiz gerek."
+    },
+    {
+      "id": "JohanWildLowWorkersMapRunning_5",
+      "topic": "Johan Wild Low Workers Map Running_5",
+      "en": "We could sorely use more men in the Atlas.",
+      "tr": "Atlas'ta daha çok adama şiddetle ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersMapRunning_6",
+      "topic": "Johan Wild Low Workers Map Running_6",
+      "en": "We could sorely use more men in the Atlas.",
+      "tr": "Atlas'ta daha çok adama şiddetle ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersMapRunning_7",
+      "topic": "Johan Wild Low Workers Map Running_7",
+      "en": "We could sorely use more men in the Atlas.",
+      "tr": "Atlas'ta daha çok adama şiddetle ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersShipGuarding_Random",
+      "topic": "Johan Wild Low Workers Ship Guarding_Random",
+      "en": "We need more men guarding our shipping lanes.",
+      "tr": "Nakliye hatlarımızı koruyacak daha çok adama ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersShipGuarding_2",
+      "topic": "Johan Wild Low Workers Ship Guarding_2",
+      "en": "We need more men guarding our shipping lanes.",
+      "tr": "Nakliye hatlarımızı koruyacak daha çok adama ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersShipGuarding_3",
+      "topic": "Johan Wild Low Workers Ship Guarding_3",
+      "en": "We need more men guarding our shipping lanes.",
+      "tr": "Nakliye hatlarımızı koruyacak daha çok adama ihtiyacımız var."
+    },
+    {
+      "id": "JohanWildLowWorkersShipGuarding_4",
+      "topic": "Johan Wild Low Workers Ship Guarding_4",
+      "en": "Our ships need more guards.",
+      "tr": "Gemilerimizin daha çok muhafıza ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersShipGuarding_5",
+      "topic": "Johan Wild Low Workers Ship Guarding_5",
+      "en": "Our ships need more guards.",
+      "tr": "Gemilerimizin daha çok muhafıza ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersShipGuarding_6",
+      "topic": "Johan Wild Low Workers Ship Guarding_6",
+      "en": "Our ships need more guards.",
+      "tr": "Gemilerimizin daha çok muhafıza ihtiyacı var."
+    },
+    {
+      "id": "JohanWildLowWorkersGeneric_Random",
+      "topic": "Johan Wild Low Workers Generic_Random",
+      "en": "You should consider speaking to the recruiter.",
+      "tr": "İşe alım uzmanıyla konuşmayı düşünmelisin."
+    },
+    {
+      "id": "JohanWildLowWorkersGeneric_2",
+      "topic": "Johan Wild Low Workers Generic_2",
+      "en": "You should consider speaking to the recruiter.",
+      "tr": "İşe alım uzmanıyla konuşmayı düşünmelisin."
+    },
+    {
+      "id": "JohanWildLowWorkersGeneric_3",
+      "topic": "Johan Wild Low Workers Generic_3",
+      "en": "You should consider speaking to the recruiter.",
+      "tr": "İşe alım uzmanıyla konuşmayı düşünmelisin."
+    },
+    {
+      "id": "JohanWildLowWorkersGeneric_4",
+      "topic": "Johan Wild Low Workers Generic_4",
+      "en": "Raulf may have worthy candidates. You should speak to him.",
+      "tr": "Raulf'un değerli adayları olabilir. Onunla konuşmalısın."
+    },
+    {
+      "id": "JohanWildLowWorkersGeneric_5",
+      "topic": "Johan Wild Low Workers Generic_5",
+      "en": "Raulf may have worthy candidates. You should speak to him.",
+      "tr": "Raulf'un değerli adayları olabilir. Onunla konuşmalısın."
+    },
+    {
+      "id": "JohanWildLowWorkersGeneric_6",
+      "topic": "Johan Wild Low Workers Generic_6",
+      "en": "Raulf may have worthy candidates. You should speak to him.",
+      "tr": "Raulf'un değerli adayları olabilir. Onunla konuşmalısın."
+    },
+    {
+      "id": "JohanGlyph",
+      "topic": "Johan Glyph",
+      "en": "It seems the recent Royal Order of Criminal Hanging was damaged by seawater on its long journey over the ocean. Unfortunately, the pages listing the individuals to be tried were, in my opinion, unreadable. I would be remiss in my duties if I were to hang the wrong man based on my own interpretation of salt-bled letters. As it takes many months to make the voyage—both there, for you to receive this reply, and back, for us to receive the proper text—the punishment in question will exceed the Charter statute of limitations. With regret, I am unable to enforce the Order as the situation currently stands.\r\n\r\nMy Deepest Apologies,\r\n\r\nJohan, your Hand on Wraeclast\r\n",
+      "tr": "Görünüşe göre son Kraliyet Asma Emri, okyanus ötesi uzun yolculuğunda deniz suyundan zarar görmüş. Maalesef yargılanacak kişilerin listelendiği sayfalar bana göre okunamaz durumda. Tuzdan akan harfleri kendi yorumuma dayanarak yanlış adamı asarsam görevimi ihmal etmiş olurum. Yolculuk aylar sürdüğü için, bu cevabı almanız için gidiş, doğru metni almamız için dönüş, söz konusu ceza Sözleşme'nin zamanaşımı süresini aşacak. Esefle, durum şu hâliyle Emri uygulayamıyorum.\r\n\r\nEn derin özürlerimle,\r\n\r\nJohan, Wraeclast'teki Eliniz"
+    }
+  ]
+}

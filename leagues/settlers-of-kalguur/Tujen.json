@@ -1,0 +1,990 @@
+{
+  "npc": "Tujen",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "TujenSettlersMetNotBuilt",
+      "topic": "Tujen Settlers Met Not Built",
+      "en": "Name's Tujen. I'm the harbourmaster 'round 'ere. If you care to assist, this is where we can crew ships and send out goods for trade.",
+      "tr": "Adım Tujen. Buranın liman kaptanı benim. Yardım etmek istersen gemilere tayfa toplayıp ticaret mallarını yola çıkardığımız yer burası."
+    },
+    {
+      "id": "TujenSettlersMetBuilt",
+      "topic": "Tujen Settlers Met Built",
+      "en": "Figured you'd eventually find your way to Kingsmarch. I'm the harbourmaster 'round 'ere now. If you care to assist, this is where we can crew ships and send out goods for trade.",
+      "tr": "Er geç Kingsmarch'a yolunun düşeceğini tahmin ediyordum. Artık buranın liman kaptanı benim. Yardım etmek istersen gemilere tayfa toplayıp ticaret mallarını yola çıkardığımız yer burası."
+    },
+    {
+      "id": "TujenSettlersNotMetNotBuilt",
+      "topic": "Tujen Settlers Not Met Not Built",
+      "en": "Name's Tujen. I'm the harbourmaster 'round 'ere, but there ain't much to master, if you catch my drift. Could use some investment in our docks and shipping.",
+      "tr": "Adım Tujen. Buranın liman kaptanı benim ama kaptanlık edecek pek bir şey yok, ne demek istediğimi anlarsın. Rıhtımlarımıza ve nakliyemize biraz yatırım iyi olurdu."
+    },
+    {
+      "id": "TujenSettlersNotMetBuilt",
+      "topic": "Tujen Settlers Not Met Built",
+      "en": "Figured you'd eventually find your way to Kingsmarch. I'm the harbourmaster 'round 'ere, but there ain't much to master, if you catch my drift. Could use some investment in our docks and shipping.",
+      "tr": "Er geç Kingsmarch'a yolunun düşeceğini tahmin ediyordum. Buranın liman kaptanı benim ama kaptanlık edecek pek bir şey yok, ne demek istediğimi anlarsın. Rıhtımlarımıza ve nakliyemize biraz yatırım iyi olurdu."
+    },
+    {
+      "id": "TujenSettlersUnlockShipping",
+      "topic": "Tujen Settlers Unlock Shipping",
+      "en": "We'll need good crews, and luck with the weather... hmm... we'll see.",
+      "tr": "İyi tayfa lazım, bir de havanın yüzü gülmeli... hmm... göreceğiz."
+    },
+    {
+      "id": "TujenSettlersUnlockCrewOne",
+      "topic": "Tujen Settlers Unlock Crew One",
+      "en": "Yeah, more berths, more men!",
+      "tr": "Evet, daha çok ranza, daha çok adam!"
+    },
+    {
+      "id": "TujenSettlersUnlockShipCrewTwo",
+      "topic": "Tujen Settlers Unlock Ship Crew Two",
+      "en": "This business is all about manpower.",
+      "tr": "Bu işin hepsi insan gücü."
+    },
+    {
+      "id": "TujenSettlersUnlockShipSpeedOne",
+      "topic": "Tujen Settlers Unlock Ship Speed One",
+      "en": "Ugh, 'bout time.",
+      "tr": "Ugh, zamanı da gelmişti."
+    },
+    {
+      "id": "TujenSettlersUnlockShipSpeedTwo",
+      "topic": "Tujen Settlers Unlock Ship Speed Two",
+      "en": "Time to get some decent sails made.",
+      "tr": "Düzgün birkaç yelken diktirme vakti."
+    },
+    {
+      "id": "TujenSettlersUnlockPorts",
+      "topic": "Tujen Settlers Unlock Ports",
+      "en": "Let's see what we can scratch up from new places.",
+      "tr": "Yeni yerlerden neler kazıyabileceğimize bakalım."
+    },
+    {
+      "id": "TujenSettlersUnlockAddShipOne",
+      "topic": "Tujen Settlers Unlock Add Ship One",
+      "en": "It's the start of a real fleet.",
+      "tr": "Gerçek bir filonun başlangıcı bu."
+    },
+    {
+      "id": "TujenSettlersUnlockAddShipTwo",
+      "topic": "Tujen Settlers Unlock Add Ship Two",
+      "en": "We'll have the mightiest fleet on Wraeclast!",
+      "tr": "Wraeclast'in en güçlü filosu bizim olacak!"
+    },
+    {
+      "id": "TujenSettlersUnlockExtra",
+      "topic": "Tujen Settlers Unlock Extra",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "TujenSettlersUnlockBonusChance",
+      "topic": "Tujen Settlers Unlock Bonus Chance",
+      "en": "I know some port overseers who are about to like us a whole lot more.",
+      "tr": "Birkaç liman müfettişi bizi çok daha fazla sevecek."
+    },
+    {
+      "id": "TujenSettlersUnlockQuotaDouble",
+      "topic": "Tujen Settlers Unlock Quota Double",
+      "en": "Heh, heh, time to make some bribes - er, donations.",
+      "tr": "He he, birkaç rüşvet vakti, şey, bağış."
+    },
+    {
+      "id": "TujenSettlersUnlockFishing",
+      "topic": "Tujen Settlers Unlock Fishing",
+      "en": "The fish ain't great around here, but let's see what we can do.",
+      "tr": "Buradaki balık pek iyi değil ama bakalım ne yapabiliriz."
+    },
+    {
+      "id": "TujenSettlersFishingUpgradeOne",
+      "topic": "Tujen Settlers Fishing Upgrade One",
+      "en": "This'll be good... if you like fish.",
+      "tr": "Bu iyi olacak... balığı seviyorsan."
+    },
+    {
+      "id": "TujenSettlersFishingUpgradeTwo",
+      "topic": "Tujen Settlers Fishing Upgrade Two",
+      "en": "A few more fishermen couldn't hurt.",
+      "tr": "Birkaç balıkçı daha zarar etmez."
+    },
+    {
+      "id": "TujenSettlersFishingUpgradeThree",
+      "topic": "Tujen Settlers Fishing Upgrade Three",
+      "en": "You know anything about fish being 'alluring'?",
+      "tr": "Balıkların 'çekici' olması hakkında bir şey biliyor musun?"
+    },
+    {
+      "id": "TujenSettlersFishingUpgradeFour",
+      "topic": "Tujen Settlers Fishing Upgrade Four",
+      "en": "We'll outdo Krillson himself at this rate.",
+      "tr": "Bu gidişle Krillson'un kendisini bile geçeriz."
+    },
+    {
+      "id": "TujenSettlersFishingUpgradeFive",
+      "topic": "Tujen Settlers Fishing Upgrade Five",
+      "en": "Never thought I'd see the day.",
+      "tr": "Bu günü göreceğimi hiç sanmazdım."
+    },
+    {
+      "id": "TujenSettlersLoseOreAtSea_Random",
+      "topic": "Tujen Settlers Lose Ore At Sea_Random",
+      "en": "There's... there's been a storm at sea. The ship took on water, and the crew had to dump the ore just to stay afloat. Good news is, nobody's hurt.",
+      "tr": "Denizde... denizde bir fırtına koptu. Gemiye su doldu, tayfa suyun üstünde kalabilmek için cevheri denize atmak zorunda kaldı. İyi haber şu: kimse yaralanmadı."
+    },
+    {
+      "id": "TujenSettlersLoseOreAtSea_2",
+      "topic": "Tujen Settlers Lose Ore At Sea_2",
+      "en": "One of our ships <i>{mysteriously} lost all its ore on the voyage. You can believe I'll be asking some questions.",
+      "tr": "Gemilerimizden biri yolculukta bütün cevherini <i>{esrarengiz} biçimde kaybetmiş. Birkaç soru soracağıma emin olabilirsin."
+    },
+    {
+      "id": "TujenSettlersLoseResourcesAtSeaOne",
+      "topic": "Tujen Settlers Lose Resources At Sea One",
+      "en": "Pirates. Good number of 'em, apparently. Got the upper hand n' demanded half a shipment. Damn 'em all.",
+      "tr": "Korsanlar. Hatırı sayılır bir kalabalıkmış. Üstünlüğü ele geçirip sevkiyatın yarısını istemişler. Hepsine lanet olsun."
+    },
+    {
+      "id": "TujenSettlersLoseResourcesAtSeaTwo",
+      "topic": "Tujen Settlers Lose Resources At Sea Two",
+      "en": "Ship lost half of what it was carrying in a storm.",
+      "tr": "Gemi bir fırtınada taşıdığının yarısını kaybetti."
+    },
+    {
+      "id": "TujenSettlersRewardsStolenAtPort_Random",
+      "topic": "Tujen Settlers Rewards Stolen At Port_Random",
+      "en": "Damn paperwork... they've seized half of our spoils!",
+      "tr": "Lanet evrak işi... ganimetimizin yarısına el koymuşlar!"
+    },
+    {
+      "id": "TujenSettlersRewardsStolenAtPort_2",
+      "topic": "Tujen Settlers Rewards Stolen At Port_2",
+      "en": "Returning ship only brought back half of what we were expecting.",
+      "tr": "Dönen gemi beklediğimizin yarısını getirdi."
+    },
+    {
+      "id": "TujenSettlersRewardsStolenAtPort_3",
+      "topic": "Tujen Settlers Rewards Stolen At Port_3",
+      "en": "Someone stole half of our returns at port! Who runs the security out there?!",
+      "tr": "Biri limanda kazancımızın yarısını çalmış! Oradaki güvenliği kim yönetiyor?!"
+    },
+    {
+      "id": "TujenSettlersLoseCrewBrawl_Random",
+      "topic": "Tujen Settlers Lose Crew Brawl_Random",
+      "en": "One of our own got themselves killed in a tavern brawl. Damn shame.",
+      "tr": "Adamlarımızdan biri meyhane kavgasında can verdi. Çok yazık."
+    },
+    {
+      "id": "TujenSettlersLoseCrewBrawl_2",
+      "topic": "Tujen Settlers Lose Crew Brawl_2",
+      "en": "We've lost a crewmember. Got knifed in a fight. I'll inform the next of kin.",
+      "tr": "Bir tayfa kaybettik. Kavgada bıçaklanmış. Yakınlarına haber vereceğim."
+    },
+    {
+      "id": "TujenSettlersLoseCrewBrawl_3",
+      "topic": "Tujen Settlers Lose Crew Brawl_3",
+      "en": "There's been a brawl in the tavern. Royalists stirring trouble. One of our men aided them, so I had to let 'em go. You just can't trust someone like that.",
+      "tr": "Meyhanede kavga çıktı. Kralcılar kışkırtmış. Adamlarımızdan biri onlara yardım etti, o yüzden onu kovmak zorunda kaldım. Öyle birine güvenemezsin."
+    },
+    {
+      "id": "TujenSettlersLoseCrewOverboardOutgoing_Random",
+      "topic": "Tujen Settlers Lose Crew Overboard Outgoing_Random",
+      "en": "A storm claimed the life of one of our own on the voyage out. Dark day.",
+      "tr": "Giden yolculukta bir fırtına adamlarımızdan birinin canını aldı. Kara bir gün."
+    },
+    {
+      "id": "TujenSettlersLoseCrewOverboardOutgoing_2",
+      "topic": "Tujen Settlers Lose Crew Overboard Outgoing_2",
+      "en": "We lost someone overboard, and the crew couldn't find 'em. Can only hope they made it to shore.",
+      "tr": "Biri denize düştü, tayfa onu bulamadı. Kıyıya ulaşmış olmasını umabiliriz ancak."
+    },
+    {
+      "id": "TujenSettlersLoseCrewOverboardReturning_Random",
+      "topic": "Tujen Settlers Lose Crew Overboard Returning_Random",
+      "en": "One of our shipmen decided to stay behind - make a new life. Can't blame 'em.",
+      "tr": "Gemicilerimizden biri geride kalıp yeni bir hayat kurmaya karar verdi. Kınayamam."
+    },
+    {
+      "id": "TujenSettlersLoseCrewOverboardReturning_2",
+      "topic": "Tujen Settlers Lose Crew Overboard Returning_2",
+      "en": "We're down a man on a returning ship. Nobody's saying a word, not even the Captain. Ugh, let's leave it at that. Ship's business.",
+      "tr": "Dönen gemide bir adamımız eksik. Kimse tek kelime etmiyor, Kaptan bile. Ugh, bu kadarıyla bırakalım. Gemi işi."
+    },
+    {
+      "id": "TujenSettlersLoseCrewOverboardReturning_3",
+      "topic": "Tujen Settlers Lose Crew Overboard Returning_3",
+      "en": "Had a bloody turncoat try to aid pirates! Been dealt with, but we're down a man.",
+      "tr": "Korsanlara yardım etmeye kalkan lanet bir hain çıktı! Hakkından gelindi ama bir adamımız eksik."
+    },
+    {
+      "id": "TujenSettlersShipmentDelayed_Random",
+      "topic": "Tujen Settlers Shipment Delayed_Random",
+      "en": "Unfortunately, one of our shipments has been delayed. Dangerous weather, an' all.",
+      "tr": "Maalesef sevkiyatlarımızdan biri gecikti. Tehlikeli hava falan."
+    },
+    {
+      "id": "TujenSettlersShipmentDelayed_2",
+      "topic": "Tujen Settlers Shipment Delayed_2",
+      "en": "Paperwork. Bloody paperwork! Ugh, there's gonna be a bit of delay.",
+      "tr": "Evrak işi. Lanet evrak işi! Ugh, biraz gecikme olacak."
+    },
+    {
+      "id": "TujenSettlersShipmentDelayed_3",
+      "topic": "Tujen Settlers Shipment Delayed_3",
+      "en": "We've got some delays in our shipping. One word: bloody pirates.",
+      "tr": "Nakliyemizde gecikmeler var. Tek kelime: lanet korsanlar."
+    },
+    {
+      "id": "TujenSettlersShipWreckedOutgoing_Random",
+      "topic": "Tujen Settlers Ship Wrecked Outgoing_Random",
+      "en": "Uh, we had a ship run aground on the way out. Bad luck.",
+      "tr": "Şey, giderken bir gemimiz karaya oturdu. Şanssızlık."
+    },
+    {
+      "id": "TujenSettlersShipWreckedOutgoing_2",
+      "topic": "Tujen Settlers Ship Wrecked Outgoing_2",
+      "en": "Shoals caught one of our bloody ships. I can tell ya, It wasn't pretty.",
+      "tr": "Sığlıklar lanet gemilerimizden birini yakaladı. Sana söyleyeyim, hiç hoş değildi."
+    },
+    {
+      "id": "TujenSettlersShipWreckedOutgoing_3",
+      "topic": "Tujen Settlers Ship Wrecked Outgoing_3",
+      "en": "Oh great, seems we've found some new rocks! Bloody Wraeclast.",
+      "tr": "Ah harika, yeni kayalar bulmuşuz anlaşılan! Lanet Wraeclast."
+    },
+    {
+      "id": "TujenSettlersShipWreckedReturning_Random",
+      "topic": "Tujen Settlers Ship Wrecked Returning_Random",
+      "en": "Ship full of wealth ran aground on the way back. Ugh.",
+      "tr": "Serveti yüklü gemi dönüşte karaya oturdu. Ugh."
+    },
+    {
+      "id": "TujenSettlersShipWreckedReturning_2",
+      "topic": "Tujen Settlers Ship Wrecked Returning_2",
+      "en": "Had some, ahh... difficulties with a returning ship.",
+      "tr": "Dönen bir gemide, şey... sıkıntılar yaşadık."
+    },
+    {
+      "id": "TujenSettlersShipWreckedReturning_3",
+      "topic": "Tujen Settlers Ship Wrecked Returning_3",
+      "en": "Ugh, the shoals around here are provin' more treacherous than we thought. One of our ships ran into problems on the way in.",
+      "tr": "Ugh, buradaki sığlıklar sandığımızdan daha alçakça çıkıyor. Gemilerimizden biri gelirken başına dert açtı."
+    },
+    {
+      "id": "TujenSettlersCommandeered_Random",
+      "topic": "Tujen Settlers Commandeered_Random",
+      "en": "One of our outgoing ships has been captured by pirates! They're going to execute the crew... unless <i>{you} can do something about it.",
+      "tr": "Giden gemilerimizden biri korsanlara esir düştü! Tayfayı idam edecekler... <i>{sen} bir şey yapmazsan."
+    },
+    {
+      "id": "TujenSettlersCommandeered_2",
+      "topic": "Tujen Settlers Commandeered_2",
+      "en": "There's been a raid on our shipping lines. Can you go back them up? Got an inkling they're in trouble. If we don't hurry, they might be thrown overboard.",
+      "tr": "Nakliye hatlarımıza baskın yapıldı. Gidip onlara destek olabilir misin? Başları belada gibi. Acele etmezsek denize atılabilirler."
+    },
+    {
+      "id": "TujenSettlersCommandeered_3",
+      "topic": "Tujen Settlers Commandeered_3",
+      "en": "We've received demands about one of our outgoing ships. Must have been captured. They want to talk to <i>{you}, and only you, about a potential ransom. I say you go give 'em a bloody nose.",
+      "tr": "Giden gemilerimizden biriyle ilgili talepler geldi. Ele geçirilmiş olmalı. Olası bir fidye için <i>{seninle}, sadece seninle konuşmak istiyorlar. Bence git de burunlarını kanat."
+    },
+    {
+      "id": "TujenSettlersCommandeered_4",
+      "topic": "Tujen Settlers Commandeered_4",
+      "en": "Some of our men have been taken prisoner by an 'Admiral Valerius'. I don't take kindly to those who threaten our own. You should handle it. You know, the way you do.",
+      "tr": "Adamlarımızdan bazılarını bir 'Amiral Valerius' esir almış. Bizimkileri tehdit edenlere iyi gözle bakmam. Sen hallet bunu. Bilirsin, alışık olduğun gibi."
+    },
+    {
+      "id": "TujenSettlersCommandeered_5",
+      "topic": "Tujen Settlers Commandeered_5",
+      "en": "Seems one of our ships has been seized by pirates. Go, quick as you can - time's short!",
+      "tr": "Görünüşe göre gemilerimizden birine korsanlar el koymuş. Git, olabildiğince hızlı, vakit dar!"
+    },
+    {
+      "id": "TujenSettlersCommandeered_6",
+      "topic": "Tujen Settlers Commandeered_6",
+      "en": "A returning ship loaded with goods has been captured. It's gonna get bloody real quick unless you can do something.",
+      "tr": "Mal yüklü dönen bir gemi ele geçirildi. Sen bir şey yapmazsan işler çabucak kanlı bir hal alacak."
+    },
+    {
+      "id": "TujenSettlersGenericBadNews_Random",
+      "topic": "Tujen Settlers Generic Bad News_Random",
+      "en": "Some bad news...",
+      "tr": "Kötü haberler var..."
+    },
+    {
+      "id": "TujenSettlersGenericBadNews_2",
+      "topic": "Tujen Settlers Generic Bad News_2",
+      "en": "It uh... it hasn't gone well.",
+      "tr": "Şey... iyi gitmedi."
+    },
+    {
+      "id": "TujenSettlersGenericBadNews_3",
+      "topic": "Tujen Settlers Generic Bad News_3",
+      "en": "Things have gone a bit... what's the word... awry.",
+      "tr": "İşler biraz... nasıl desem... ters gitti."
+    },
+    {
+      "id": "TujenSettlersOnKingsmarch",
+      "topic": "Tujen Settlers On Kingsmarch",
+      "en": "A name and a charter might have been stamped on it from afar, but this is <i>{our} home. When we first arrived on Wraeclast, we picked this spot out as a good place to stash some supplies... and now it's going to be a city. If I had it my way, I'd call it... I dunno, Tujensmarch. Or Tujenborg. I'd even take Rogsthwaithe. He deserves a little recognition, anyhow.",
+      "tr": "Üstüne uzaktan bir ad ve sözleşme damgalanmış olabilir ama burası <i>{bizim} yurdumuz. Wraeclast'e ilk geldiğimizde bu yeri biraz erzak saklamak için uygun bulmuştuk... şimdi bir şehir olacak. Benim bildiğim olsa adını... bilmem, Tujensmarch koyardım. Ya da Tujenborg. Rogsthwaithe bile olur. Zaten biraz takdir hak ediyor."
+    },
+    {
+      "id": "TujenSettlersOnExpeditions",
+      "topic": "Tujen Settlers On Expeditions",
+      "en": "We're still on our grand quest, as Dannig would put it. This is just basecamp. Of course, the longer I'm here drinkin' a good beer and relaxing in a bed, the harder it is to get back out there.",
+      "tr": "Dannig'in deyimiyle hâlâ büyük görevimizdeyiz. Burası sadece karargâh. Tabii burada iyi bir bira içip yatakta dinlendikçe tekrar dışarı çıkmak zorlaşıyor."
+    },
+    {
+      "id": "TujenSettlersOnNgakanu",
+      "topic": "Tujen Settlers On Ngakanu",
+      "en": "Don't know much about the tribe at Ngakanu. Think they worship some war god, something like 'Tukohama.' From what I've heard, we'd get along.",
+      "tr": "Ngakanu'daki kabile hakkında pek bir şey bilmem. Sanırım 'Tukohama' gibi bir savaş tanrısına tapıyorlar. Duyduğuma göre anlaşırız."
+    },
+    {
+      "id": "TujenSettlersOnPondium",
+      "topic": "Tujen Settlers On Pondium",
+      "en": "Buncha smugglers and thieves. They're after my own heart, they are. Can drink even <i>{me} under the table.",
+      "tr": "Bir sürü kaçakçı ve hırsız. Tam benim gönlümce, yani. <i>{Beni} bile masanın altına sokarlar."
+    },
+    {
+      "id": "TujenSettlersOnOnui",
+      "topic": "Tujen Settlers On Onui",
+      "en": "The southern Karui are less open to trading with us, but they quite like Dannig's songs and tales of heroism, so they're willing to see how this goes.",
+      "tr": "Güneydeki Karui'ler bizimle ticarete daha az açık ama Dannig'in şarkılarını ve kahramanlık hikâyelerini epey seviyorlar, o yüzden işlerin nereye varacağını görmeye razılar."
+    },
+    {
+      "id": "TujenSettlersOnRibenFell",
+      "topic": "Tujen Settlers On Riben Fell",
+      "en": "For a place you might call a monastery, they sure have a lot to trade...",
+      "tr": "Manastır diyebileceğin bir yer için ticaret yapacak epey şeyleri var..."
+    },
+    {
+      "id": "TujenSettlersOnKalguur",
+      "topic": "Tujen Settlers On Kalguur",
+      "en": "It's a long and dangerous journey back home. I do miss it, but the home I remember ain't there anymore. Well, not the way it was.",
+      "tr": "Eve dönüş uzun ve tehlikeli bir yolculuk. Özlüyorum ama hatırladığım ev artık orada değil. Yani eskisi gibi değil."
+    },
+    {
+      "id": "TujenSettlersExpeditionIntro",
+      "topic": "Tujen Settlers Expedition Intro",
+      "en": "You want to work with us out here, too? Then you're to do the dirty work while we do the diggin'. It's as good an alliance as any. Well, c'mon, let's hop to it.",
+      "tr": "Burada da bizimle mi çalışmak istiyorsun? O zaman biz kazarken kirli işi sen yapacaksın. Her anlaşma kadar iyi bir ittifak. Hadi, harekete geçelim."
+    },
+    {
+      "id": "TujenSettlersExpeditionIntro_Witch",
+      "topic": "Tujen Settlers Expedition Intro_Witch",
+      "en": "You want to work with us out here, too? Never got a chance to say this back in Kingsmarch, but you've quite the aura of darkness. Glad to work with ya. That's just the kind of temperament this Wraeclast demands.",
+      "tr": "Burada da bizimle mi çalışmak istiyorsun? Kingsmarch'ta söyleme fırsatı bulamamıştım ama epey karanlık bir aurın var. Seninle çalışmak hoşuma gitti. Bu Wraeclast'in gerektirdiği mizaç tam da bu."
+    },
+    {
+      "id": "TujenSettlersExpeditionIntro_Shadow",
+      "topic": "Tujen Settlers Expedition Intro_Shadow",
+      "en": "You want to work with us out here, too? You've as murderous an edge as I've ever seen, though you hide it with a pleasant smile. Normally I'd stay far away from one such as you, but this Wraeclast demands a bit of darkness. We'll get on just fine.",
+      "tr": "Burada da bizimle mi çalışmak istiyorsun? Gördüğüm en katil keskinliğe sahipsin ama hoş bir gülümsemeyle gizliyorsun. Normalde senin gibilerden uzak dururdum ama bu Wraeclast biraz karanlık istiyor. Gayet iyi anlaşırız."
+    },
+    {
+      "id": "TujenSettlersWildBuildReaction",
+      "topic": "Tujen Settlers Wild Build Reaction",
+      "en": "Now we can finally start getting somewhere!",
+      "tr": "Sonunda bir yerlere varmaya başlayabiliriz!"
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_Random",
+      "topic": "Tujen Settlers Wild Send Shipment_Random",
+      "en": "They're on their way.",
+      "tr": "Yola çıktılar."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_2",
+      "topic": "Tujen Settlers Wild Send Shipment_2",
+      "en": "They're on their way.",
+      "tr": "Yola çıktılar."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_3",
+      "topic": "Tujen Settlers Wild Send Shipment_3",
+      "en": "They're on their way.",
+      "tr": "Yola çıktılar."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_4",
+      "topic": "Tujen Settlers Wild Send Shipment_4",
+      "en": "Heheh, they're on their way.",
+      "tr": "He he, yola çıktılar."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_5",
+      "topic": "Tujen Settlers Wild Send Shipment_5",
+      "en": "I'll give 'em the word.",
+      "tr": "Haber salarım onlara."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_6",
+      "topic": "Tujen Settlers Wild Send Shipment_6",
+      "en": "I'll give 'em the word.",
+      "tr": "Haber salarım onlara."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_7",
+      "topic": "Tujen Settlers Wild Send Shipment_7",
+      "en": "I'll give 'em the word.",
+      "tr": "Haber salarım onlara."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_8",
+      "topic": "Tujen Settlers Wild Send Shipment_8",
+      "en": "Off they go.",
+      "tr": "Gittiler."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_9",
+      "topic": "Tujen Settlers Wild Send Shipment_9",
+      "en": "Off they go.",
+      "tr": "Gittiler."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_10",
+      "topic": "Tujen Settlers Wild Send Shipment_10",
+      "en": "Oh... off they go.",
+      "tr": "Ah... gittiler."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_11",
+      "topic": "Tujen Settlers Wild Send Shipment_11",
+      "en": "Off they go.",
+      "tr": "Gittiler."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_12",
+      "topic": "Tujen Settlers Wild Send Shipment_12",
+      "en": "Sailor's luck, I hope.",
+      "tr": "Gemici şansı yanlarında olsun."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_13",
+      "topic": "Tujen Settlers Wild Send Shipment_13",
+      "en": "Sailor's luck, I hope.",
+      "tr": "Gemici şansı yanlarında olsun."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_14",
+      "topic": "Tujen Settlers Wild Send Shipment_14",
+      "en": "Sailor's luck, I hope.",
+      "tr": "Gemici şansı yanlarında olsun."
+    },
+    {
+      "id": "TujenSettlersWildSendShipment_15",
+      "topic": "Tujen Settlers Wild Send Shipment_15",
+      "en": "Sailor's luck, I hope.",
+      "tr": "Gemici şansı yanlarında olsun."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_Random",
+      "topic": "Tujen Settlers Wild Collect Kalguur_Random",
+      "en": "We got shipments need collectin' from Kalguur.",
+      "tr": "Kalguur'dan toplanacak sevkiyatlar var."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_2",
+      "topic": "Tujen Settlers Wild Collect Kalguur_2",
+      "en": "We got shipments need collectin' from Kalguur.",
+      "tr": "Kalguur'dan toplanacak sevkiyatlar var."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_3",
+      "topic": "Tujen Settlers Wild Collect Kalguur_3",
+      "en": "We got shipments need collectin'.",
+      "tr": "Toplanacak sevkiyatlarımız var."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_4",
+      "topic": "Tujen Settlers Wild Collect Kalguur_4",
+      "en": "We've got shipments need collectin'.",
+      "tr": "Toplanacak sevkiyatlarımız var."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_5",
+      "topic": "Tujen Settlers Wild Collect Kalguur_5",
+      "en": "We got shipments need collectin'.",
+      "tr": "Toplanacak sevkiyatlarımız var."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_6",
+      "topic": "Tujen Settlers Wild Collect Kalguur_6",
+      "en": "Got some in from Kalguur.",
+      "tr": "Kalguur'dan bir şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_7",
+      "topic": "Tujen Settlers Wild Collect Kalguur_7",
+      "en": "Just got some in from Kalguur.",
+      "tr": "Kalguur'dan az önce bir şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_8",
+      "topic": "Tujen Settlers Wild Collect Kalguur_8",
+      "en": "Got some in from Kalguur.",
+      "tr": "Kalguur'dan bir şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_9",
+      "topic": "Tujen Settlers Wild Collect Kalguur_9",
+      "en": "Got some in on the latest ship.",
+      "tr": "Son gemiyle bir şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_10",
+      "topic": "Tujen Settlers Wild Collect Kalguur_10",
+      "en": "Got some in on the latest ship.",
+      "tr": "Son gemiyle bir şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectKalguur_11",
+      "topic": "Tujen Settlers Wild Collect Kalguur_11",
+      "en": "Got some in on the latest ship.",
+      "tr": "Son gemiyle bir şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_Random",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_Random",
+      "en": "Got some goods in from the Karui.",
+      "tr": "Karui'lerden mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_2",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_2",
+      "en": "Got some goods in from the Karui.",
+      "tr": "Karui'lerden mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_3",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_3",
+      "en": "Got some goods in from the Karui.",
+      "tr": "Karui'lerden mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_4",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_4",
+      "en": "Interesting stuff in from Ngakanu.",
+      "tr": "Ngakanu'dan ilginç şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_5",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_5",
+      "en": "Interesting stuff in from Ngakanu.",
+      "tr": "Ngakanu'dan ilginç şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_6",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_6",
+      "en": "Interesting stuff in from Ngakanu.",
+      "tr": "Ngakanu'dan ilginç şeyler geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_7",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_7",
+      "en": "You should check out what came in from Ngakanu.",
+      "tr": "Ngakanu'dan gelenlere bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_8",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_8",
+      "en": "You should really check out what came in from Ngakanu.",
+      "tr": "Ngakanu'dan gelenlere mutlaka bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildCollectNgakanu_9",
+      "topic": "Tujen Settlers Wild Collect Ngakanu_9",
+      "en": "You should check out what came in from Ngakanu.",
+      "tr": "Ngakanu'dan gelenlere bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_Random",
+      "topic": "Tujen Settlers Wild Collect Te Onui_Random",
+      "en": "Got a ship back in with Karui goods.",
+      "tr": "Karui mallarıyla bir gemi döndü."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_2",
+      "topic": "Tujen Settlers Wild Collect Te Onui_2",
+      "en": "Got a ship back in with Karui goods.",
+      "tr": "Karui mallarıyla bir gemi döndü."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_3",
+      "topic": "Tujen Settlers Wild Collect Te Onui_3",
+      "en": "Got a ship back in with Karui goods.",
+      "tr": "Karui mallarıyla bir gemi döndü."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_4",
+      "topic": "Tujen Settlers Wild Collect Te Onui_4",
+      "en": "Ship's come in from Te Onui. Check out the goods.",
+      "tr": "Te Onui'den gemi geldi. Mallara bir bak."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_5",
+      "topic": "Tujen Settlers Wild Collect Te Onui_5",
+      "en": "Ship's come in from Te Onui. Check out the goods.",
+      "tr": "Te Onui'den gemi geldi. Mallara bir bak."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_6",
+      "topic": "Tujen Settlers Wild Collect Te Onui_6",
+      "en": "Ship's just come in from Te Onui. Check out the goods.",
+      "tr": "Te Onui'den gemi az önce geldi. Mallara bir bak."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_7",
+      "topic": "Tujen Settlers Wild Collect Te Onui_7",
+      "en": "Got some shinies in. Bet you'll find a use.",
+      "tr": "Parlak şeyler geldi. Bir işine yarayacaktır."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_8",
+      "topic": "Tujen Settlers Wild Collect Te Onui_8",
+      "en": "Got some shinies in. Bet you'll find a use.",
+      "tr": "Parlak şeyler geldi. Bir işine yarayacaktır."
+    },
+    {
+      "id": "TujenSettlersWildCollectTeOnui_9",
+      "topic": "Tujen Settlers Wild Collect Te Onui_9",
+      "en": "Got some shinies in. I bet you'll find a use.",
+      "tr": "Parlak şeyler geldi. Eminim bir işine yarar."
+    },
+    {
+      "id": "TujenSettlersWildCollectPondium_Random",
+      "topic": "Tujen Settlers Wild Collect Pondium_Random",
+      "en": "Got some goods in from Pondium.",
+      "tr": "Pondium'dan mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectPondium_2",
+      "topic": "Tujen Settlers Wild Collect Pondium_2",
+      "en": "Got some goods in from Pondium.",
+      "tr": "Pondium'dan mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectPondium_3",
+      "topic": "Tujen Settlers Wild Collect Pondium_3",
+      "en": "Got some goods in from Pondium.",
+      "tr": "Pondium'dan mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectPondium_4",
+      "topic": "Tujen Settlers Wild Collect Pondium_4",
+      "en": "You should check out what came in from Pondium.",
+      "tr": "Pondium'dan gelenlere bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildCollectPondium_5",
+      "topic": "Tujen Settlers Wild Collect Pondium_5",
+      "en": "You should check out what came in from Pondium.",
+      "tr": "Pondium'dan gelenlere bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildCollectPondium_6",
+      "topic": "Tujen Settlers Wild Collect Pondium_6",
+      "en": "You should probably check out what came in from Pondium.",
+      "tr": "Pondium'dan gelenlere bir göz atsan iyi olur."
+    },
+    {
+      "id": "TujenSettlersWildCollectRibenFell_Random",
+      "topic": "Tujen Settlers Wild Collect Riben Fell_Random",
+      "en": "Got some goods in from Riben Fell.",
+      "tr": "Riben Fell'den mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectRibenFell_2",
+      "topic": "Tujen Settlers Wild Collect Riben Fell_2",
+      "en": "Got some goods in from Riben Fell.",
+      "tr": "Riben Fell'den mal geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectRibenFell_3",
+      "topic": "Tujen Settlers Wild Collect Riben Fell_3",
+      "en": "You got some goods in from Riben Fell.",
+      "tr": "Riben Fell'den malların geldi."
+    },
+    {
+      "id": "TujenSettlersWildCollectRibenFell_4",
+      "topic": "Tujen Settlers Wild Collect Riben Fell_4",
+      "en": "You should check out what came in from Riben Fell.",
+      "tr": "Riben Fell'den gelenlere bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildCollectRibenFell_5",
+      "topic": "Tujen Settlers Wild Collect Riben Fell_5",
+      "en": "You should really check out what came in from Riben Fell.",
+      "tr": "Riben Fell'den gelenlere mutlaka bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildCollectRibenFell_6",
+      "topic": "Tujen Settlers Wild Collect Riben Fell_6",
+      "en": "You should check out what came in from Riben Fell.",
+      "tr": "Riben Fell'den gelenlere bir göz at."
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_Random",
+      "topic": "Tujen Settlers Wild Yell Worker_Random",
+      "en": "Get those <i>{bloody} crates where they need to be!",
+      "tr": "Şu <i>{lanet} sandıkları olmaları gereken yere götürün!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_2",
+      "topic": "Tujen Settlers Wild Yell Worker_2",
+      "en": "Get those crates where they need to be!",
+      "tr": "Şu sandıkları olmaları gereken yere götürün!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_3",
+      "topic": "Tujen Settlers Wild Yell Worker_3",
+      "en": "Get those crates where they need to be, now!",
+      "tr": "Şu sandıkları olmaları gereken yere götürün, hemen!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_4",
+      "topic": "Tujen Settlers Wild Yell Worker_4",
+      "en": "We're not paying you to laze about!",
+      "tr": "Size ortalıkta vakit öldürün diye para vermiyoruz!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_5",
+      "topic": "Tujen Settlers Wild Yell Worker_5",
+      "en": "We're not paying you to laze about!",
+      "tr": "Size ortalıkta vakit öldürün diye para vermiyoruz!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_6",
+      "topic": "Tujen Settlers Wild Yell Worker_6",
+      "en": "We're not bloody paying you to laze about!",
+      "tr": "Size ortalıkta vakit öldürün diye lanet para vermiyoruz!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_7",
+      "topic": "Tujen Settlers Wild Yell Worker_7",
+      "en": "That shipment's got to go out today!",
+      "tr": "O sevkiyat bugün çıkmak zorunda!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_8",
+      "topic": "Tujen Settlers Wild Yell Worker_8",
+      "en": "That shipment's got to go out today!",
+      "tr": "O sevkiyat bugün çıkmak zorunda!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_9",
+      "topic": "Tujen Settlers Wild Yell Worker_9",
+      "en": "That shipment's got to go out today!",
+      "tr": "O sevkiyat bugün çıkmak zorunda!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_10",
+      "topic": "Tujen Settlers Wild Yell Worker_10",
+      "en": "Let's get that loaded!",
+      "tr": "Yükleyelim şunu!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_11",
+      "topic": "Tujen Settlers Wild Yell Worker_11",
+      "en": "Let's get that loaded, c'mon, c'mon!",
+      "tr": "Yükleyelim şunu, hadi, hadi!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_12",
+      "topic": "Tujen Settlers Wild Yell Worker_12",
+      "en": "C'mon, let's get that loaded!",
+      "tr": "Hadi, yükleyelim şunu!"
+    },
+    {
+      "id": "TujenSettlersWildYellWorker_13",
+      "topic": "Tujen Settlers Wild Yell Worker_13",
+      "en": "No, just leave the shipment there, it's not like it's gotta go out today or anythin'!",
+      "tr": "Yok yok, sevkiyatı orada bırakın, bugün çıkması gerekmiyor ya da bir şey!"
+    },
+    {
+      "id": "TujenSettlersWildTalkToSelf_Random",
+      "topic": "Tujen Settlers Wild Talk To Self_Random",
+      "en": "Now what was the name of that wench last night?",
+      "tr": "Dün geceki hatunun adı neydi şimdi?"
+    },
+    {
+      "id": "TujenSettlersWildTalkToSelf_2",
+      "topic": "Tujen Settlers Wild Talk To Self_2",
+      "en": "Ah, the smell of sea salt on the wind.",
+      "tr": "Ah, rüzgârdaki deniz tuzu kokusu."
+    },
+    {
+      "id": "TujenSettlersWildTalkToSelf_3",
+      "topic": "Tujen Settlers Wild Talk To Self_3",
+      "en": "Damn this leg itch.",
+      "tr": "Lanet olsun bu bacağımın kaşıntısına."
+    },
+    {
+      "id": "TujenSettlersWildTalkToSelf_4",
+      "topic": "Tujen Settlers Wild Talk To Self_4",
+      "en": "I <i>{love} this job.",
+      "tr": "Bu işi <i>{seviyorum}."
+    },
+    {
+      "id": "TujenSettlersConvoWithDannigOne",
+      "topic": "Tujen Settlers Convo With Dannig One",
+      "en": "Damn it all. Damn the war. Damn the King!",
+      "tr": "Hepsine lanet olsun. Savaşa lanet olsun. Krala lanet olsun!"
+    },
+    {
+      "id": "TujenSettlersConvoWithDannigTwo",
+      "topic": "Tujen Settlers Convo With Dannig Two",
+      "en": "You know why. You were there.",
+      "tr": "Nedenini biliyorsun. Sen de oradaydın."
+    },
+    {
+      "id": "TujenSettlersConvoWithDannigThree",
+      "topic": "Tujen Settlers Convo With Dannig Three",
+      "en": "Yeah, yeah, yeah...",
+      "tr": "Evet, evet, evet..."
+    },
+    {
+      "id": "TujenSettlersConvoWithIslaOne",
+      "topic": "Tujen Settlers Convo With Isla One",
+      "en": "Hey Isla, how's that self-propelling ship coming along?",
+      "tr": "Hey Isla, kendi kendine giden gemi nasıl gidiyor?"
+    },
+    {
+      "id": "TujenSettlersConvoWithIslaTwo",
+      "topic": "Tujen Settlers Convo With Isla Two",
+      "en": "Does it now? I think I can guess the bad news.",
+      "tr": "Öyle mi? Kötü haberi tahmin edebiliyorum."
+    },
+    {
+      "id": "TujenSettlersConvoWithRogOne",
+      "topic": "Tujen Settlers Convo With Rog One",
+      "en": "Rog, when's our next game?",
+      "tr": "Rog, bir sonraki oyunumuz ne zaman?"
+    },
+    {
+      "id": "TujenSettlersConvoWithRogTwo",
+      "topic": "Tujen Settlers Convo With Rog Two",
+      "en": "Ain't that the bloody truth.",
+      "tr": "Lanet doğru söylüyorsun."
+    },
+    {
+      "id": "TujenSettlersConvoWithFaustusOne",
+      "topic": "Tujen Settlers Convo With Faustus One",
+      "en": "You seem to know a lot about shipping lane particulars, Faustus.",
+      "tr": "Nakliye güzergâhlarının ayrıntılarını epey iyi biliyorsun Faustus."
+    },
+    {
+      "id": "TujenSettlersConvoWithFaustusTwo",
+      "topic": "Tujen Settlers Convo With Faustus Two",
+      "en": "Yeah, yeah.",
+      "tr": "Evet, evet."
+    },
+    {
+      "id": "TujenSettlersConvoWithRaulfOne",
+      "topic": "Tujen Settlers Convo With Raulf One",
+      "en": "How'd you uh, lose the eye, Raulf?",
+      "tr": "Gözünü nasıl kaybettin, Raulf?"
+    },
+    {
+      "id": "TujenSettlersConvoWithRaulfTwo",
+      "topic": "Tujen Settlers Convo With Raulf Two",
+      "en": "Hahahaha! Oh, I like you.",
+      "tr": "Hahahaha! Ah, seni sevdim."
+    },
+    {
+      "id": "TujenSettlersConvoWithSonjaOne",
+      "topic": "Tujen Settlers Convo With Sonja One",
+      "en": "Is it your day off, Sonja?",
+      "tr": "Bugün izin günün mü, Sonja?"
+    },
+    {
+      "id": "TujenSettlersConvoWithSonjaTwo",
+      "topic": "Tujen Settlers Convo With Sonja Two",
+      "en": "Then how do you relax?",
+      "tr": "O zaman nasıl dinleniyorsun?"
+    },
+    {
+      "id": "TujenSettlersConvoWithSonjaThree",
+      "topic": "Tujen Settlers Convo With Sonja Three",
+      "en": "Heh heh, don't mind if I do.",
+      "tr": "He he, ben de içerim."
+    },
+    {
+      "id": "TujenSettlersConvoWithGwennenOne",
+      "topic": "Tujen Settlers Convo With Gwennen One",
+      "en": "How's your luck lately?",
+      "tr": "Şansın son zamanlarda nasıl?"
+    },
+    {
+      "id": "TujenSettlersConvoWithGwennenTwo",
+      "topic": "Tujen Settlers Convo With Gwennen Two",
+      "en": "I'll drink to that.",
+      "tr": "Ona içerim."
+    },
+    {
+      "id": "TujenSettlersConvoWithJohanOne",
+      "topic": "Tujen Settlers Convo With Johan One",
+      "en": "How do you get off playing both sides, Johan?",
+      "tr": "İki tarafı birden nasıl oynuyorsun, Johan?"
+    },
+    {
+      "id": "TujenSettlersConvoWithJohanTwo",
+      "topic": "Tujen Settlers Convo With Johan Two",
+      "en": "Whatever helps you sleep at night.",
+      "tr": "Geceleri seni uyutan her neyse."
+    },
+    {
+      "id": "TujenSettlersWildApproach_Random",
+      "topic": "Tujen Settlers Wild Approach_Random",
+      "en": "Eh, whosat?",
+      "tr": "Ee, kim o?"
+    },
+    {
+      "id": "TujenSettlersWildApproach_2",
+      "topic": "Tujen Settlers Wild Approach_2",
+      "en": "Eh, whosat?",
+      "tr": "Ee, kim o?"
+    },
+    {
+      "id": "TujenSettlersWildApproach_3",
+      "topic": "Tujen Settlers Wild Approach_3",
+      "en": "Eh, whosat?",
+      "tr": "Ee, kim o?"
+    },
+    {
+      "id": "TujenSettlersWildApproach_4",
+      "topic": "Tujen Settlers Wild Approach_4",
+      "en": "Oh good, more work.",
+      "tr": "Ah güzel, daha çok iş."
+    },
+    {
+      "id": "TujenSettlersWildApproach_5",
+      "topic": "Tujen Settlers Wild Approach_5",
+      "en": "Oh good, more work.",
+      "tr": "Ah güzel, daha çok iş."
+    },
+    {
+      "id": "TujenSettlersWildApproach_6",
+      "topic": "Tujen Settlers Wild Approach_6",
+      "en": "Oh good, more work.",
+      "tr": "Ah güzel, daha çok iş."
+    },
+    {
+      "id": "TujenSettlersWildApproach_7",
+      "topic": "Tujen Settlers Wild Approach_7",
+      "en": "Oh good, more work.",
+      "tr": "Ah güzel, daha çok iş."
+    },
+    {
+      "id": "TujenSettlersGlyph",
+      "topic": "Tujen Settlers Glyph",
+      "en": "Tolis. Oskar. Naja. Thea. Sven.\r\n\r\nI won't forget. And someday, I'll make sure those bastards remember.",
+      "tr": "Tolis. Oskar. Naja. Thea. Sven.\r\n\r\nUnutmayacağım. Bir gün o piçlerin de hatırlamasını sağlayacağım."
+    }
+  ]
+}

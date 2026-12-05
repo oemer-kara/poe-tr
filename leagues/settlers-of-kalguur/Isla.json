@@ -1,0 +1,846 @@
+{
+  "npc": "Isla",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "IslaSettlersHeistMetNotBuilt",
+      "topic": "Isla Settlers Heist Met Not Built",
+      "en": "Oh, hello! I'm Isla. Have we met? I always forget a face, as they say. Oh, yes... we <I>{definitely don't know each other.} I'm hoping to sign on as an engineer here, and I don't have <i>{any other job.} Just like you. <I>{Wink!} If you build the proper facilities, I can put together all sorts of contraptions you might find useful!",
+      "tr": "Ah, merhaba! Ben Isla. Daha önce tanışmış mıydık? Dedikleri gibi, yüzleri hep unuturum. Ah, evet... <I>{kesinlikle birbirimizi tanımıyoruz.} Burada mühendis olarak işe girmeyi umuyorum, <i>{başka bir işim} de yok zaten. Tıpkı senin gibi. <I>{Göz kırpma!} Gerekli tesisleri kurarsan işine yarayacak her türlü düzeneği yapabilirim!"
+    },
+    {
+      "id": "IslaSettlersHeistNotMetNotBuilt",
+      "topic": "Isla Settlers Heist Not Met Not Built",
+      "en": "Oh, hello! Have we met? I always forget a face, as they say. I'd like to sign on here as an engineer. I can build all sorts of contraptions you might find useful. We would need the proper facilities, however. Until then, there's not much I can do. Can't have my inventions getting rained on!",
+      "tr": "Ah, merhaba! Tanışmış mıydık? Dedikleri gibi, yüzleri hep unuturum. Burada mühendis olarak işe girmek istiyorum. İşine yarayacak her türlü düzeneği yapabilirim. Yalnız uygun tesisler lazım. O zamana kadar yapabileceğim pek bir şey yok. İcatlarımın yağmura yakalanmasını istemem!"
+    },
+    {
+      "id": "IslaSettlersHeistMetBuilt",
+      "topic": "Isla Settlers Heist Met Built",
+      "en": "Oh, hello! I'm Isla. Have we met? I always forget a face, as they say. Oh, yes... we <I>{definitely don't know each other.} I'm the engineer here, and I don't <i>{any other job.} Just like you. <I>{Wink!}",
+      "tr": "Ah, merhaba! Ben Isla. Daha önce tanışmış mıydık? Dedikleri gibi, yüzleri hep unuturum. Ah, evet... <I>{kesinlikle birbirimizi tanımıyoruz.} Buranın mühendisi benim, <i>{başka bir işim} de yok. Tıpkı senin gibi. <I>{Göz kırpma!}"
+    },
+    {
+      "id": "IslaSettlersHeistNotMetBuilt",
+      "topic": "Isla Settlers Heist Not Met Built",
+      "en": "Oh, hello! Have we met? I always forget a face, as they say. I'm Isla, your local engineer! I specialise in contraptions, devices, inventions, and gadgets!",
+      "tr": "Ah, merhaba! Tanışmış mıydık? Dedikleri gibi, yüzleri hep unuturum. Ben Isla, buranın mühendisi! Düzenekler, aygıtlar, icatlar ve zımbırtılar benim uzmanlık alanım!"
+    },
+    {
+      "id": "IslaSettlersBeforeBuildingBuilt",
+      "topic": "Isla Settlers Before Building Built",
+      "en": "I'm tinkering with what I have, but we're going to need some investment before I can get a proper facility up and running.",
+      "tr": "Elimdekilerle uğraşıp duruyorum ama düzgün bir tesisi çalışır hâle getirebilmem için biraz yatırım gerekecek."
+    },
+    {
+      "id": "IslaSettlersRecombinatorIntro",
+      "topic": "Isla Settlers Recombinator Intro",
+      "en": "I've always had a <i>{penchant} for taking things apart. You could say I'm something of a savant, if I do flatter myself. On the other hand, I've spent most of my life studying how to put things back together again, with... mixed results. The thing is, that actually might be quite useful to you. I've drawn plans for a device. A disassembling-reassembling contraption. It could take things apart, and put them back together differently, <i>{on purpose.} It's my own personal talent in machine form. I call it 'The Isla-nator!' If you're interested in funding such a project, just let me know.",
+      "tr": "Eşyaları sökmeye karşı hep bir <i>{meylim} oldu. Kendimi övmüş olmayayım ama bir tür dâhi sayılabilirim. Öte yandan hayatımın çoğunu şeyleri geri takmayı inceleyerek geçirdim, sonuçlar... karışık. Mesele şu ki bu aslında senin için epey işe yarayabilir. Bir aygıtın planlarını çizdim. Söküp yeniden takan bir düzenek. Şeyleri sökebilir ve farklı biçimde geri takabilir, <i>{bilerek.} Kendi kişisel yeteneğim, makine hâlinde. Adı 'Isla-nator!' Böyle bir projeyi finanse etmek istersen haber ver yeter."
+    },
+    {
+      "id": "IslaSettlersUnlockRecombinator",
+      "topic": "Isla Settlers Unlock Recombinator",
+      "en": "Ooh, I'm so excited! Stage one of the 'Isla-nator' can only... <i>{recombinate} weapons, but I'm sure you'll have lots of fun with that! Recombinate... <i>{recombinate...} such a pleasurable word...",
+      "tr": "Ooh, çok heyecanlıyım! 'Isla-nator'ın birinci aşaması sadece silahları... <i>{yeniden birleştirebiliyor} ama bununla çok eğleneceğinden eminim! Yeniden birleştirmek... <i>{yeniden birleştirmek...} ne hoş bir kelime..."
+    },
+    {
+      "id": "IslaSettlersUpgradeArmour",
+      "topic": "Isla Settlers Upgrade Armour",
+      "en": "Stage two of the Recombinator—I'm calling it the Recombinator now!—can disassemble and reassemble armour. With another upgrade, it could do even more!",
+      "tr": "Recombinator'ın ikinci aşaması—artık ona Recombinator diyorum!—zırhları da sökebiliyor, yeniden takabiliyor. Bir yükseltmeyle daha fazlasını yapabilir!"
+    },
+    {
+      "id": "IslaSettlersUpgradeJewellery",
+      "topic": "Isla Settlers Upgrade Jewellery",
+      "en": "Stage three! Time to throw all your prettiest rings and necklaces into the Recombinator!",
+      "tr": "Üçüncü aşama! En güzel yüzüklerini ve kolyelerini Recombinator'a atma vakti!"
+    },
+    {
+      "id": "IslaSettlersUpgradeCost",
+      "topic": "Isla Settlers Upgrade Cost",
+      "en": "I've restructured some internal mechanisms. The <i>{recombination} process should be more efficient now!",
+      "tr": "İç mekanizmaların bir kısmını yeniden düzenledim. <i>{Yeniden birleştirme} süreci artık daha verimli olmalı!"
+    },
+    {
+      "id": "IslaSettlersUpgradeTier",
+      "topic": "Isla Settlers Upgrade Tier",
+      "en": "With all the work I've done on the Recombinator, it's starting to reassemble things better than they were before! That's... actually quite concerning, to a woman of science...",
+      "tr": "Recombinator üzerinde yaptığım onca işten sonra eşyaları eskisinden daha iyi birleştirmeye başladı! Bu... aslında bir bilim kadını için epey endişe verici..."
+    },
+    {
+      "id": "IslaSettlersUpgradeKeepMods",
+      "topic": "Isla Settlers Upgrade Keep Mods",
+      "en": "That's it! The Recombinator is complete! It defies known science in a few fundamental ways, but I'm not about to take it apart to find out why... no matter how tempting that might be...",
+      "tr": "İşte bu! Recombinator tamamlandı! Birkaç temel noktada bilinen bilime meydan okuyor ama nedenini bulmak için onu sökmeyeceğim... ne kadar cazip olursa olsun..."
+    },
+    {
+      "id": "IslaSettlersMappingIntro",
+      "topic": "Isla Settlers Mapping Intro",
+      "en": "There are rumours that you're venturing into the Atlas. Oh, yes, I know all about that. It was twenty years ago, now, that I had the opportunity to work on a map device. I wasn't the one that put it together, but I learned quite a bit by taking it apart. This older, wiser Isla might be able to build one for you... with the proper investment.",
+      "tr": "Atlas'a açıldığına dair söylentiler var. Ah, evet, hepsini biliyorum. Bir harita aygıtı üzerinde çalışma fırsatını yirmi yıl önce buldum. Onu birleştiren ben değildim ama söküp bakarak epey şey öğrendim. Daha yaşlı, daha bilge Isla belki sana bir tane yapabilir... uygun bir yatırımla."
+    },
+    {
+      "id": "IslaSettlersUnlockMapping",
+      "topic": "Isla Settlers Unlock Mapping",
+      "en": "Here it is! This prototype map device can only maintain two portals, but I'm quite proud of it. My interplanar bridges are also more like... tubes... than doorways, so whoever uses it will have to more or less... <i>{slide...} but the important thing is that it works!",
+      "tr": "İşte burada! Bu prototip harita aygıtı yalnızca iki portal taşıyabiliyor ama onunla gurur duyuyorum. Düzlemler arası köprülerim de kapıdan çok... tüp gibi, yani kullanan kişi az çok... <i>{kayacak...} ama önemli olan çalışması!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradePortalsOne",
+      "topic": "Isla Settlers Map Upgrade Portals One",
+      "en": "I've added more power couplers, and now it should be able to maintain four portals. The ride might be a little bumpier, but that's why we don't test these contraptions ourselves!",
+      "tr": "Daha fazla güç kaplini ekledim, artık dört portal taşıyabilmeli. İniş biraz sarsıntılı olabilir ama bu aygıtları kendimiz denemememizin sebebi de bu!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradePortalsTwo",
+      "topic": "Isla Settlers Map Upgrade Portals Two",
+      "en": "MORE POWER!",
+      "tr": "DAHA FAZLA GÜÇ!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradeYellow",
+      "topic": "Isla Settlers Map Upgrade Yellow",
+      "en": "I've added more danger to the device, as requested!",
+      "tr": "Talep ettiğin gibi aygıta daha fazla tehlike ekledim!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradeRed",
+      "topic": "Isla Settlers Map Upgrade Red",
+      "en": "We can now extend the reach of our interplanar tubes. They're gonna slide right into horrible dangers, just like you wanted!",
+      "tr": "Artık düzlemler arası tüplerimizin erişimini uzatabiliriz. İstediğin gibi, tam dehşet verici tehlikelerin içine kayacaklar!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradeHardMaps",
+      "topic": "Isla Settlers Map Upgrade Hard Maps",
+      "en": "I've overclocked the power cores. We should be able to plumb the darkest and deadliest depths of the Atlas now! How exciting!",
+      "tr": "Güç çekirdeklerini hız aşırtmaya aldım. Artık Atlas'ın en karanlık ve en ölümcül derinliklerine inebilmeliyiz! Ne heyecanlı!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradeDeviceOne",
+      "topic": "Isla Settlers Map Upgrade Device One",
+      "en": "Now we can operate a second map device! This one's even using custom-made parts, instead of pieces I—oh, no, Isla, don't mention <i>{that...}",
+      "tr": "Artık ikinci bir harita aygıtı işletebiliriz! Bu seferkinde benim parçalarımı değil, özel yapım parçalar kullandık, yani ben—ah hayır, Isla, <i>{bundan} bahsetme..."
+    },
+    {
+      "id": "IslaSettlersMapUpgradeDeviceTwo",
+      "topic": "Isla Settlers Map Upgrade Device Two",
+      "en": "With parts smithed by Dannig and your generous investment, we've finally been able to complete a third map device!",
+      "tr": "Dannig'in dövdüğü parçalar ve cömert yatırımınla nihayet üçüncü bir harita aygıtını tamamlayabildik!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradeSpeed",
+      "topic": "Isla Settlers Map Upgrade Speed",
+      "en": "Ooh, it's finally time to implement my Minion—I mean, Labourer Incentives Program! ",
+      "tr": "Ooh, sonunda Minion—şey, İşçi Teşvik Programımı uygulama vakti!"
+    },
+    {
+      "id": "IslaSettlersMapUpgradeExtra",
+      "topic": "Isla Settlers Map Upgrade Extra",
+      "en": "I've altered a few of the mechanisms. Don't worry, it <i>{should} be safe.",
+      "tr": "Birkaç mekanizmayı değiştirdim. Merak etme, güvenli <i>{olmalı}."
+    },
+    {
+      "id": "IslaSettlersMapUpgradeFinal",
+      "topic": "Isla Settlers Map Upgrade Final",
+      "en": "I now consider my prototypes complete! With my interplanar tubes, you can slide into any of a thousand different maps! Oh, Isla, you've certainly outdone yourself this time!",
+      "tr": "Prototiplerimi artık tamamlanmış sayıyorum! Düzlemler arası tüplerimle binlerce farklı haritadan herhangi birine kayabilirsin! Ah Isla, bu sefer kendini aştın!"
+    },
+    {
+      "id": "IslaSettlersRecombinatorGossip",
+      "topic": "Isla Settlers Recombinator Gossip",
+      "en": "Place equipment in the Recombinator. Like matches with like. The machine will break the objects down into their constituent components, then try to reintegrate them as one fresh new piece. It's simply genius!",
+      "tr": "Teçhizatı Recombinator'a koy. Benzer benzerle eşleşir. Makine nesneleri bileşenlerine ayırır, sonra onları yepyeni tek bir parça olarak yeniden bütünleştirmeye çalışır. Düpedüz dâhiyane!"
+    },
+    {
+      "id": "IslaSettlersMapGossip",
+      "topic": "Isla Settlers Map Gossip",
+      "en": "With these facilities, any runners you assign will go through my portals and explore the Atlas. They'll bring back all sorts of treasures, and you can collect the gains at your leisure! It sure beats stealing... not that... either of us would ever be involved in anything like that.",
+      "tr": "Bu tesislerle görevlendirdiğin koşucular portallarımdan geçip Atlas'ı keşfedecek. Her türlü hazineyi geri getirirler, kazançları da keyfine göre toplarsın! Çalmaktan kesinlikle iyi... ikimiz de öyle bir şeye bulaşmazdık tabii."
+    },
+    {
+      "id": "IslaSettlersPreviousExperience",
+      "topic": "Isla Settlers Previous Experience",
+      "en": "Twenty years ago, when I was in my first year, a certain High Templar picked me out of a crowd of Academy engineers. I was taken to the Chief Arkhon's laboratory, among other staff and guards. That building held a functioning map device, and it was my job to repair and maintain it. Several terrible things happened there... but I learned more high science on that single job than I would have in years at the university! Good thing, too...",
+      "tr": "Yirmi yıl önce, birinci yılımdayken belli bir Yüce Tapınakçı beni Akademi mühendisleri arasından seçti. Diğer personel ve muhafızlarla birlikte Başarkon'un laboratuvarına götürüldüm. O binada çalışan bir harita aygıtı vardı ve onu onarıp bakımını yapmak benim işimdi. Orada birkaç korkunç şey yaşandı... ama o tek işte, üniversitede yıllarca öğreneceğimden fazla yüksek bilim öğrendim! İyi ki de öyle olmuş..."
+    },
+    {
+      "id": "IslaSettlersOnOriath",
+      "topic": "Isla Settlers On Oriath",
+      "en": "I heard about Oriath. I've no love for that city. I... wasn't treated very well there...",
+      "tr": "Oriath'ı duydum. O şehre hiç sevgim yok. Orada bana pek iyi davranılmadı..."
+    },
+    {
+      "id": "IslaSettlersOnKingsmarch",
+      "topic": "Isla Settlers On Kingsmarch",
+      "en": "This place is going to be grand! When that handsome Dannig spins his tales about the years to come, I can see it as clearly as I see my inventions in my head. I'd rather be working here than for the Templars any day.",
+      "tr": "Burası harika olacak! O yakışıklı Dannig önümüzdeki yıllar hakkında hikâyeler anlattığında, icatlarımı kafamda gördüğüm kadar net görüyorum. Burada çalışmayı Tapınakçılar için çalışmaya her gün tercih ederim."
+    },
+    {
+      "id": "IslaSettlersOnTheRing",
+      "topic": "Isla Settlers On The Ring",
+      "en": "<i>{Hush!} We can't have anybody overhearing that kind of business! ",
+      "tr": "<i>{Şşt!} O tür işleri kimsenin duymasını istemeyiz!"
+    },
+    {
+      "id": "IslaSettlersRecruited",
+      "topic": "Isla Settlers Recruited",
+      "en": "You want <i>{me} to be your engineer? This 'Kingsmarch' sounds like a place for a proper and upstanding job. Been awhile since I had one of those. Hmm... I'll give it a look.",
+      "tr": "<i>{Beni} mühendisin yapmak mı istiyorsun? Bu 'Kingsmarch' düzgün ve namuslu bir iş gibi geliyor. Öyle bir işim olmayalı epey oldu. Hmm... bir bakacağım."
+    },
+    {
+      "id": "IslaSettlersIntroInHeist",
+      "topic": "Isla Settlers Intro In Heist",
+      "en": "Got somethin' needs made? Or unmade? I can take 'em apart fast as I—oh, it's you! I hope you won't hold this moonlighting against me... science is a costly business. An inventor's got to make ends meet! All's fair, I won't even ask what's brought you here. Welcome.",
+      "tr": "Yapılacak bir şeyin mi var? Ya da sökülecek? Çabucak sökebilirim—ah, sensin! Umarım bu ek işi bana karşı kullanmazsın... bilim pahalı bir iş. İcatçının da ay sonunu getirmesi lazım! Hakkı hakkı, seni buraya neyin getirdiğini sormayacağım bile. Hoş geldin."
+    },
+    {
+      "id": "IslaSettlersGlyph",
+      "topic": "Isla Settlers Glyph",
+      "en": "I'm so happy you're alive! I always wondered what happened to you. A shame about your father. He was the smartest man I've ever known. Of course I'll keep you apprised of my progress with the map devices! We should definitely correspond about the strange effect Kalguuran runes have on portals. I'll send more in my next letter.",
+      "tr": "Hayatta olduğuna çok sevindim! Sana ne olduğunu hep merak ederdim. Baban için üzüldüm. Tanıdığım en zeki adamdı. Harita aygıtlarındaki ilerlememden seni elbette haberdar edeceğim! Kalguur rünlerinin portallar üzerindeki tuhaf etkisini mutlaka yazışmalıyız. Bir sonraki mektubumda daha fazlasını gönderirim."
+    },
+    {
+      "id": "IslaSettlersWildBuildingReaction",
+      "topic": "Isla Settlers Wild Building Reaction",
+      "en": "My very own <i>{invention-atorium!}",
+      "tr": "Kendi <i>{icat-hanem!}"
+    },
+    {
+      "id": "IslaSettlersWildApproach_Random",
+      "topic": "Isla Settlers Wild Approach_Random",
+      "en": "Oh, hello there!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_2",
+      "topic": "Isla Settlers Wild Approach_2",
+      "en": "Oh, hello there!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_3",
+      "topic": "Isla Settlers Wild Approach_3",
+      "en": "Oh, hello there!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_4",
+      "topic": "Isla Settlers Wild Approach_4",
+      "en": "Oh, hello there!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_5",
+      "topic": "Isla Settlers Wild Approach_5",
+      "en": "Why hello!",
+      "tr": "Ay, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_6",
+      "topic": "Isla Settlers Wild Approach_6",
+      "en": "Why hello!",
+      "tr": "Ay, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_7",
+      "topic": "Isla Settlers Wild Approach_7",
+      "en": "Why hello!",
+      "tr": "Ay, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_8",
+      "topic": "Isla Settlers Wild Approach_8",
+      "en": "Why hello!",
+      "tr": "Ay, merhaba!"
+    },
+    {
+      "id": "IslaSettlersWildApproach_9",
+      "topic": "Isla Settlers Wild Approach_9",
+      "en": "Just a little tighter... oops.",
+      "tr": "Biraz daha sıkı... hay aksi."
+    },
+    {
+      "id": "IslaSettlersWildApproach_10",
+      "topic": "Isla Settlers Wild Approach_10",
+      "en": "Just a little tighter... oops.",
+      "tr": "Biraz daha sıkı... hay aksi."
+    },
+    {
+      "id": "IslaSettlersWildApproach_11",
+      "topic": "Isla Settlers Wild Approach_11",
+      "en": "Just a little tighter... oops.",
+      "tr": "Biraz daha sıkı... hay aksi."
+    },
+    {
+      "id": "IslaSettlersWildApproach_12",
+      "topic": "Isla Settlers Wild Approach_12",
+      "en": "What was I doing again?",
+      "tr": "Ne yapıyordum ben?"
+    },
+    {
+      "id": "IslaSettlersWildApproach_13",
+      "topic": "Isla Settlers Wild Approach_13",
+      "en": "What was I doing again?",
+      "tr": "Ne yapıyordum ben?"
+    },
+    {
+      "id": "IslaSettlersWildApproach_14",
+      "topic": "Isla Settlers Wild Approach_14",
+      "en": "What was I doing again?",
+      "tr": "Ne yapıyordum ben?"
+    },
+    {
+      "id": "IslaSettlersWildApproach_15",
+      "topic": "Isla Settlers Wild Approach_15",
+      "en": "What was I doing again?",
+      "tr": "Ne yapıyordum ben?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_Random",
+      "topic": "Isla Settlers Wild Recombinate_Random",
+      "en": "Activate the machine!",
+      "tr": "Makineyi çalıştırın!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_2",
+      "topic": "Isla Settlers Wild Recombinate_2",
+      "en": "Activate the machine!",
+      "tr": "Makineyi çalıştırın!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_3",
+      "topic": "Isla Settlers Wild Recombinate_3",
+      "en": "Activate the machine!",
+      "tr": "Makineyi çalıştırın!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_4",
+      "topic": "Isla Settlers Wild Recombinate_4",
+      "en": "Activate the machine!",
+      "tr": "Makineyi çalıştırın!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_5",
+      "topic": "Isla Settlers Wild Recombinate_5",
+      "en": "All circuits are go!",
+      "tr": "Bütün devreler hazır!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_6",
+      "topic": "Isla Settlers Wild Recombinate_6",
+      "en": "All circuits are go!",
+      "tr": "Bütün devreler hazır!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_7",
+      "topic": "Isla Settlers Wild Recombinate_7",
+      "en": "All circuits are go!",
+      "tr": "Bütün devreler hazır!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_8",
+      "topic": "Isla Settlers Wild Recombinate_8",
+      "en": "All circuits are go!",
+      "tr": "Bütün devreler hazır!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_9",
+      "topic": "Isla Settlers Wild Recombinate_9",
+      "en": "That's an interesting result.",
+      "tr": "İlginç bir sonuç."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_10",
+      "topic": "Isla Settlers Wild Recombinate_10",
+      "en": "That's an interesting result.",
+      "tr": "İlginç bir sonuç."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_11",
+      "topic": "Isla Settlers Wild Recombinate_11",
+      "en": "That's an interesting result.",
+      "tr": "İlginç bir sonuç."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_12",
+      "topic": "Isla Settlers Wild Recombinate_12",
+      "en": "What'd you get?",
+      "tr": "Ne çıktı?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_13",
+      "topic": "Isla Settlers Wild Recombinate_13",
+      "en": "What'd you get?",
+      "tr": "Ne çıktı?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_14",
+      "topic": "Isla Settlers Wild Recombinate_14",
+      "en": "What'd you get?",
+      "tr": "Ne çıktı?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_15",
+      "topic": "Isla Settlers Wild Recombinate_15",
+      "en": "Hmm, I'll add this result to my log.",
+      "tr": "Hmm, bu sonucu kayıt defterime ekleyeceğim."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_16",
+      "topic": "Isla Settlers Wild Recombinate_16",
+      "en": "Hmm, I'll add this result to my log.",
+      "tr": "Hmm, bu sonucu kayıt defterime ekleyeceğim."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_17",
+      "topic": "Isla Settlers Wild Recombinate_17",
+      "en": "Hmm, I'll add this result to my log.",
+      "tr": "Hmm, bu sonucu kayıt defterime ekleyeceğim."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_18",
+      "topic": "Isla Settlers Wild Recombinate_18",
+      "en": "Hmm, I'll add this result to my log.",
+      "tr": "Hmm, bu sonucu kayıt defterime ekleyeceğim."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_19",
+      "topic": "Isla Settlers Wild Recombinate_19",
+      "en": "Fire the main cannon!... Oops, wrong machine.",
+      "tr": "Ana topu ateşleyin!... Hay aksi, yanlış makine."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_20",
+      "topic": "Isla Settlers Wild Recombinate_20",
+      "en": "Fire the main cannon!... Oops, wrong machine.",
+      "tr": "Ana topu ateşleyin!... Hay aksi, yanlış makine."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_21",
+      "topic": "Isla Settlers Wild Recombinate_21",
+      "en": "Fire the main cannon!... Oops, wrong machine.",
+      "tr": "Ana topu ateşleyin!... Hay aksi, yanlış makine."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_22",
+      "topic": "Isla Settlers Wild Recombinate_22",
+      "en": "Oooo!",
+      "tr": "Oooo!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_23",
+      "topic": "Isla Settlers Wild Recombinate_23",
+      "en": "Oooo!",
+      "tr": "Oooo!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_24",
+      "topic": "Isla Settlers Wild Recombinate_24",
+      "en": "Oooo!",
+      "tr": "Oooo!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_25",
+      "topic": "Isla Settlers Wild Recombinate_25",
+      "en": "Did you hear that clanging?",
+      "tr": "O takırtıyı duydun mu?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_26",
+      "topic": "Isla Settlers Wild Recombinate_26",
+      "en": "Did you hear that clanging?",
+      "tr": "O takırtıyı duydun mu?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_27",
+      "topic": "Isla Settlers Wild Recombinate_27",
+      "en": "Did you hear that clanging?",
+      "tr": "O takırtıyı duydun mu?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_28",
+      "topic": "Isla Settlers Wild Recombinate_28",
+      "en": "Did you hear that clanging?",
+      "tr": "O takırtıyı duydun mu?"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_29",
+      "topic": "Isla Settlers Wild Recombinate_29",
+      "en": "That's definitely supposed to happen.",
+      "tr": "Bu kesinlikle olması gereken bir şey."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_30",
+      "topic": "Isla Settlers Wild Recombinate_30",
+      "en": "That's... definitely supposed to happen.",
+      "tr": "Bu... kesinlikle olması gereken bir şey."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_31",
+      "topic": "Isla Settlers Wild Recombinate_31",
+      "en": "That's... definitely supposed to happen.",
+      "tr": "Bu... kesinlikle olması gereken bir şey."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_32",
+      "topic": "Isla Settlers Wild Recombinate_32",
+      "en": "That's... definitely supposed to happen.",
+      "tr": "Bu... kesinlikle olması gereken bir şey."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_33",
+      "topic": "Isla Settlers Wild Recombinate_33",
+      "en": "Did you feel that? Maybe it was just me...",
+      "tr": "Hissettin mi? Belki sadece bendim..."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_34",
+      "topic": "Isla Settlers Wild Recombinate_34",
+      "en": "Did you feel that? Maybe it was just me...",
+      "tr": "Hissettin mi? Belki sadece bendim..."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_35",
+      "topic": "Isla Settlers Wild Recombinate_35",
+      "en": "Did you feel that? Maybe it was just me...",
+      "tr": "Hissettin mi? Belki sadece bendim..."
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_36",
+      "topic": "Isla Settlers Wild Recombinate_36",
+      "en": "My hair is standing on end!",
+      "tr": "Saçlarım diken diken oldu!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_37",
+      "topic": "Isla Settlers Wild Recombinate_37",
+      "en": "My hair is standing on end!",
+      "tr": "Saçlarım diken diken oldu!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_38",
+      "topic": "Isla Settlers Wild Recombinate_38",
+      "en": "My hair is standing on end!",
+      "tr": "Saçlarım diken diken oldu!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_39",
+      "topic": "Isla Settlers Wild Recombinate_39",
+      "en": "My hair is standing on end!",
+      "tr": "Saçlarım diken diken oldu!"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_40",
+      "topic": "Isla Settlers Wild Recombinate_40",
+      "en": "<i>{You put the left one in, you put the right one in, then you take a shiny out...}",
+      "tr": "<i>{Soldakini koy, sağdakini koy, sonra parlak bir şey çıkar...}"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_41",
+      "topic": "Isla Settlers Wild Recombinate_41",
+      "en": "<i>{You put the left one in, you put the right one in, then you take a shiny out...}",
+      "tr": "<i>{Soldakini koy, sağdakini koy, sonra parlak bir şey çıkar...}"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_42",
+      "topic": "Isla Settlers Wild Recombinate_42",
+      "en": "<i>{You put the left one in, you put the right one in, then you take a shiny out...}",
+      "tr": "<i>{Soldakini koy, sağdakini koy, sonra parlak bir şey çıkar...}"
+    },
+    {
+      "id": "IslaSettlersWildRecombinate_43",
+      "topic": "Isla Settlers Wild Recombinate_43",
+      "en": "<i>{You put the left one in, you put the right one in, then you take a shiny out...}",
+      "tr": "<i>{Soldakini koy, sağdakini koy, sonra parlak bir şey çıkar...}"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_Random",
+      "topic": "Isla Settlers Wild Loot Available_Random",
+      "en": "The runners have brought back some interesting things!",
+      "tr": "Koşucular ilginç şeyler getirmiş!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_2",
+      "topic": "Isla Settlers Wild Loot Available_2",
+      "en": "The runners have brought back some interesting things!",
+      "tr": "Koşucular ilginç şeyler getirmiş!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_3",
+      "topic": "Isla Settlers Wild Loot Available_3",
+      "en": "The runners have brought back some interesting things!",
+      "tr": "Koşucular ilginç şeyler getirmiş!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_4",
+      "topic": "Isla Settlers Wild Loot Available_4",
+      "en": "The runners have brought back some interesting things!",
+      "tr": "Koşucular ilginç şeyler getirmiş!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_5",
+      "topic": "Isla Settlers Wild Loot Available_5",
+      "en": "There's a whole load of baubles ready to be looted!",
+      "tr": "Toplanmaya hazır bir yığın süs var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_6",
+      "topic": "Isla Settlers Wild Loot Available_6",
+      "en": "There's a whole load of baubles ready to be looted!",
+      "tr": "Toplanmaya hazır bir yığın süs var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_7",
+      "topic": "Isla Settlers Wild Loot Available_7",
+      "en": "There's a whole load of baubles ready to be looted!",
+      "tr": "Toplanmaya hazır bir yığın süs var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_8",
+      "topic": "Isla Settlers Wild Loot Available_8",
+      "en": "There's a whole load of baubles ready to be looted!",
+      "tr": "Toplanmaya hazır bir yığın süs var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_9",
+      "topic": "Isla Settlers Wild Loot Available_9",
+      "en": "Don't forget, you've got a bit of treasure to fetch!",
+      "tr": "Unutma, alınacak biraz hazine var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_10",
+      "topic": "Isla Settlers Wild Loot Available_10",
+      "en": "Don't forget, you've got a bit of treasure to fetch!",
+      "tr": "Unutma, alınacak biraz hazine var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_11",
+      "topic": "Isla Settlers Wild Loot Available_11",
+      "en": "Don't forget, you've got a bit of treasure to fetch!",
+      "tr": "Unutma, alınacak biraz hazine var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_12",
+      "topic": "Isla Settlers Wild Loot Available_12",
+      "en": "Don't forget, you've got a bit of treasure to fetch!",
+      "tr": "Unutma, alınacak biraz hazine var!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_13",
+      "topic": "Isla Settlers Wild Loot Available_13",
+      "en": "You've left something valuable in the device!",
+      "tr": "Aygıtta değerli bir şey bırakmışsın!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_14",
+      "topic": "Isla Settlers Wild Loot Available_14",
+      "en": "You've left something valuable in the device!",
+      "tr": "Aygıtta değerli bir şey bırakmışsın!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_15",
+      "topic": "Isla Settlers Wild Loot Available_15",
+      "en": "You've left something valuable in the device!",
+      "tr": "Aygıtta değerli bir şey bırakmışsın!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_16",
+      "topic": "Isla Settlers Wild Loot Available_16",
+      "en": "You've left something valuable in the device!",
+      "tr": "Aygıtta değerli bir şey bırakmışsın!"
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_17",
+      "topic": "Isla Settlers Wild Loot Available_17",
+      "en": "They've brought back some things from the Atlas.",
+      "tr": "Atlas'tan birkaç şey getirmişler."
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_18",
+      "topic": "Isla Settlers Wild Loot Available_18",
+      "en": "They've brought back some things from the Atlas.",
+      "tr": "Atlas'tan birkaç şey getirmişler."
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_19",
+      "topic": "Isla Settlers Wild Loot Available_19",
+      "en": "They've brought back some things from the Atlas.",
+      "tr": "Atlas'tan birkaç şey getirmişler."
+    },
+    {
+      "id": "IslaSettlersWildLootAvailable_20",
+      "topic": "Isla Settlers Wild Loot Available_20",
+      "en": "They've brought back some things from the Atlas.",
+      "tr": "Atlas'tan birkaç şey getirmişler."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_Random",
+      "topic": "Isla Settlers Wild To Herself_Random",
+      "en": "Hmm... but the angular momentum...",
+      "tr": "Hmm... ama açısal momentum..."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_2",
+      "topic": "Isla Settlers Wild To Herself_2",
+      "en": "Hmm... but the angular momentum...",
+      "tr": "Hmm... ama açısal momentum..."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_3",
+      "topic": "Isla Settlers Wild To Herself_3",
+      "en": "Hmm... but the angular momentum...",
+      "tr": "Hmm... ama açısal momentum..."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_4",
+      "topic": "Isla Settlers Wild To Herself_4",
+      "en": "Maybe if I attached several blades...",
+      "tr": "Belki birkaç bıçak taksam..."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_5",
+      "topic": "Isla Settlers Wild To Herself_5",
+      "en": "Maybe if I attached several blades...",
+      "tr": "Belki birkaç bıçak taksam..."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_6",
+      "topic": "Isla Settlers Wild To Herself_6",
+      "en": "Maybe if I attached several blades...",
+      "tr": "Belki birkaç bıçak taksam..."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_7",
+      "topic": "Isla Settlers Wild To Herself_7",
+      "en": "Come on, Isla, think it through!",
+      "tr": "Hadi Isla, iyice düşün!"
+    },
+    {
+      "id": "IslaSettlersWildToHerself_8",
+      "topic": "Isla Settlers Wild To Herself_8",
+      "en": "Come on, Isla, think it through!",
+      "tr": "Hadi Isla, iyice düşün!"
+    },
+    {
+      "id": "IslaSettlersWildToHerself_9",
+      "topic": "Isla Settlers Wild To Herself_9",
+      "en": "Come on, Isla, think it through!",
+      "tr": "Hadi Isla, iyice düşün!"
+    },
+    {
+      "id": "IslaSettlersWildToHerself_10",
+      "topic": "Isla Settlers Wild To Herself_10",
+      "en": "Now what was I thinking about just now?",
+      "tr": "Az önce ne düşünüyordum ben?"
+    },
+    {
+      "id": "IslaSettlersWildToHerself_11",
+      "topic": "Isla Settlers Wild To Herself_11",
+      "en": "Now what was I thinking about just now?",
+      "tr": "Az önce ne düşünüyordum ben?"
+    },
+    {
+      "id": "IslaSettlersWildToHerself_12",
+      "topic": "Isla Settlers Wild To Herself_12",
+      "en": "Now what was I thinking about just now?",
+      "tr": "Az önce ne düşünüyordum ben?"
+    },
+    {
+      "id": "IslaSettlersWildToHerself_13",
+      "topic": "Isla Settlers Wild To Herself_13",
+      "en": "Yes... yes... the perfect excuse to see Dannig...",
+      "tr": "Evet... evet... Dannig'i görmek için mükemmel bir bahane..."
+    },
+    {
+      "id": "IslaSettlersWildToHerself_14",
+      "topic": "Isla Settlers Wild To Herself_14",
+      "en": "Yes... yes... the perfect excuse to see Dannig...",
+      "tr": "Evet... evet... Dannig'i görmek için mükemmel bir bahane..."
+    },
+    {
+      "id": "IslaSettlersConvoWithDannigOne",
+      "topic": "Isla Settlers Convo With Dannig One",
+      "en": "Are you going to sing any songs for us tonight, Dannig?",
+      "tr": "Bu gece bize şarkı söyleyecek misin, Dannig?"
+    },
+    {
+      "id": "IslaSettlersConvoWithDannigTwo",
+      "topic": "Isla Settlers Convo With Dannig Two",
+      "en": "Oh, hoo wow!",
+      "tr": "Ah, vay canına!"
+    },
+    {
+      "id": "IslaSettlersConvoWithFaustusOne",
+      "topic": "Isla Settlers Convo With Faustus One",
+      "en": "Nice to meet you! Faustus, is it?",
+      "tr": "Tanıştığıma memnun oldum! Faustus, değil mi?"
+    },
+    {
+      "id": "IslaSettlersConvoWithFaustusTwo",
+      "topic": "Isla Settlers Convo With Faustus Two",
+      "en": "Indeed. We have encountered each other here in Kingsmarch for the first time!",
+      "tr": "Gerçekten. Kingsmarch'ta ilk kez karşılaşıyoruz!"
+    },
+    {
+      "id": "IslaSettlersConvoWithRogOne",
+      "topic": "Isla Settlers Convo With Rog One",
+      "en": "Rog, I've heard you play a game with figurines, and lots of dice?",
+      "tr": "Rog, figürinlerle ve bir sürü zarla oynanan bir oyun oynadığını duydum?"
+    },
+    {
+      "id": "IslaSettlersConvoWithRogTwo",
+      "topic": "Isla Settlers Convo With Rog Two",
+      "en": "Oh my. <i>{Roleplaying?} Will Dannig be there?",
+      "tr": "Aman. <i>{Rol yapma mı?} Dannig de orada olacak mı?"
+    },
+    {
+      "id": "IslaSettlersConvoWithTujen",
+      "topic": "Isla Settlers Convo With Tujen",
+      "en": "I've got some good news and some bad news. The good news is, it does propel itself.",
+      "tr": "Sana iyi ve kötü bir haberim var. İyi haber şu: kendi kendine gidiyor."
+    },
+    {
+      "id": "IslaSettlersConvoWithRaulfOne",
+      "topic": "Isla Settlers Convo With Raulf One",
+      "en": "What was your name again? I've trouble with names. It's Ralph, right?",
+      "tr": "Adın neydi tekrar? İsimlerle aram kötüdür. Ralph, değil mi?"
+    },
+    {
+      "id": "IslaSettlersConvoWithRaulfTwo",
+      "topic": "Isla Settlers Convo With Raulf Two",
+      "en": "But that's not how the others pronounce it when you're not around! How strange.",
+      "tr": "Ama sen yokken diğerleri öyle telaffuz etmiyor! Ne tuhaf."
+    },
+    {
+      "id": "IslaSettlersConvoWithSonjaOne",
+      "topic": "Isla Settlers Convo With Sonja One",
+      "en": "It's only because Johan wouldn't let me attach a proper reactor!",
+      "tr": "Sırf Johan düzgün bir reaktör takmama izin vermedi diye!"
+    },
+    {
+      "id": "IslaSettlersConvoWithSonjaTwo",
+      "topic": "Isla Settlers Convo With Sonja Two",
+      "en": "Yes, yes, but they don't all explode!",
+      "tr": "Evet, evet ama hepsi patlamıyor!"
+    },
+    {
+      "id": "IslaSettlersConvoWithJohan",
+      "topic": "Isla Settlers Convo With Johan",
+      "en": "Ha! It's my day off.",
+      "tr": "Ha! Bugün izin günüm."
+    },
+    {
+      "id": "IslaSettlersConvoWithGwennenOne",
+      "topic": "Isla Settlers Convo With Gwennen One",
+      "en": "There's no chance involved when it comes to science! Except at the smallest level.",
+      "tr": "Bilimde şansın yeri yok! En küçük ölçek hariç."
+    },
+    {
+      "id": "IslaSettlersConvoWithGwennenTwo",
+      "topic": "Isla Settlers Convo With Gwennen Two",
+      "en": "That's very poignant.",
+      "tr": "Bu çok dokunaklı."
+    }
+  ]
+}

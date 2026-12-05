@@ -1,0 +1,696 @@
+{
+  "npc": "Dannig",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "DannigSettlersInviteToKingsmarch",
+      "topic": "Dannig Settlers Invite To Kingsmarch",
+      "en": "You've impressed me, hero. I've sung of your exploits, to be sure, but we now find ourselves embarking on a very different adventure. The <i>{King...} in his eternal wisdom... has seen fit to bestow a full charter upon the outpost we've been using as a home here in Wraeclast. We could greatly use your aid in building a bit of civilisation here. If you're with us, then meet me at our outpost... now called 'Kingsmarch.'",
+      "tr": "Beni etkiledin kahraman. Destanlarını söyledim, orası kesin, ama şimdi bambaşka bir maceraya atılıyoruz. <i>{Kral...} ebedi bilgeliğiyle... Wraeclast'te yurt edindiğimiz karakola tam bir sözleşme bahşetmeyi uygun bulmuş. Burada biraz medeniyet kurarken yardımına çok ihtiyacımız var. Bizimle isen, karakolda buluşalım... artık adı 'Kingsmarch.'"
+    },
+    {
+      "id": "DannigSettlersTownIntroductiion",
+      "topic": "Dannig Settlers Town Introductiion",
+      "en": "Welcome to our little jewel on the sea! It's not much just yet, but you've got to see it with the eyes of history! If we all do our part, this will be the start of something glorious. I'll be doing the smithing, of course, but the paperwork is out of our hands. Speak to Johan about that. As the King's Hand on Wraeclast, he handles the finances and administration. He'll put your plans into motion.",
+      "tr": "Denizin üstündeki küçük mücevherimize hoş geldin! Henüz pek bir şey sayılmaz ama onu tarihin gözüyle görmen lazım! Hepimiz üzerimize düşeni yaparsak bu şanlı bir şeyin başlangıcı olacak. Demirciliği ben yapacağım tabii, ama evrak işi bizim elimizde değil. Onun için Johan'la konuş. Kralın Wraeclast'teki Eli olarak maliyeyi ve idareyi o yürütüyor. Planlarını harekete geçirecek olan o."
+    },
+    {
+      "id": "DannigSettlersNotMetNotBuilt",
+      "topic": "Dannig Settlers Not Met Not Built",
+      "en": "Hail. I know you can't see it now, but this little jewel on the sea will be home to a legendary forge... someday. We just need the will to create it... and the resources.",
+      "tr": "Selam. Şimdilik göremezsin biliyorum ama denizin üstündeki bu küçük mücevher bir gün efsanevi bir demirhaneye ev sahipliği yapacak... Tek eksiğimiz onu kurma isteği... bir de kaynaklar."
+    },
+    {
+      "id": "DannigSettlersNotMetBuilt",
+      "topic": "Dannig Settlers Not Met Built",
+      "en": "Welcome to the Kingsmarch forge! Here, I can smelt any ores you find into useful materials. Eventually, I may even be able to start runesmithing again. Oh, that'll be the day!",
+      "tr": "Kingsmarch demirhanesine hoş geldin! Burada bulduğun her cevheri işe yarar malzemeye dönüştürebilirim. Zamanla belki rün demirciliğine bile geri dönerim. Ah, o gün gelsin de!"
+    },
+    {
+      "id": "DannigSettlersMetNotBuilt",
+      "topic": "Dannig Settlers Met Not Built",
+      "en": "Can you see it, hero? This little jewel on the sea will be home to a legendary forge... someday. We just need the will to create it... and the resources.",
+      "tr": "Görebiliyor musun kahraman? Denizin üstündeki bu küçük mücevher bir gün efsanevi bir demirhaneye ev sahipliği yapacak... Tek eksiğimiz onu kurma isteği... bir de kaynaklar."
+    },
+    {
+      "id": "DannigSettlersMetBuilt",
+      "topic": "Dannig Settlers Met Built",
+      "en": "There you are, hero! Welcome to the Kingsmarch forge. Here, I can smelt any ores you find into useful materials. Eventually, I may even be able to start runesmithing again. Oh, that'll be the day!",
+      "tr": "İşte buradasın kahraman! Kingsmarch demirhanesine hoş geldin. Burada bulduğun her cevheri işe yarar malzemeye dönüştürebilirim. Zamanla belki rün demirciliğine bile geri dönerim. Ah, o gün gelsin de!"
+    },
+    {
+      "id": "DannigSettlersOfferRunecrafting",
+      "topic": "Dannig Settlers Offer Runecrafting",
+      "en": "We're ready to do more. Smelting's one thing, but runesmithing... it's an art. It can't be accomplished with any old forge. If we had the proper resources, I could create equipment the likes of which Wraeclast has never seen.",
+      "tr": "Daha fazlasına hazırız. Cevher eritmek bir şey, ama rün demirciliği... o bir sanat. Her demirhanede yapılacak iş değil. Elimizde doğru kaynaklar olsa Wraeclast'in daha önce hiç görmediği türden teçhizat yaratabilirim."
+    },
+    {
+      "id": "DannigSettlersOnSmithing",
+      "topic": "Dannig Settlers On Smithing",
+      "en": "I don't know how it's seen on Wraeclast, but smithing is something of a fine art back home. We smiths aren't priests—not by a long-shot—but we do study the science of runes, and the philosophies of meaning and will. That education allowed me to forge <i>{myself} much the same way I would a sword. A man makes his own destiny. Runes are just another tool in that glorious struggle. I'm the only runesmith this side of the sea, so the best thing I can do for Kingsmarch is lend it my skills.",
+      "tr": "Wraeclast'te nasıl görülüyor bilmem ama bizim memlekette demircilik ince bir sanattır. Biz demirciler rahip değiliz, hem de hiç, ama rünlerin bilimini, anlam ve irade felsefelerini okuruz. O eğitim sayesinde <i>{kendimi} bir kılıç dövermiş gibi biçimlendirebildim. İnsan kendi kaderini kendisi yapar. Rünler bu şanlı mücadelede bir araç daha. Denizin bu yakasındaki tek rün demircisi benim, o yüzden Kingsmarch için yapabileceğim en iyi şey ona becerilerimi vermek."
+    },
+    {
+      "id": "DannigSettlersOnRunes",
+      "topic": "Dannig Settlers On Runes",
+      "en": "Runes are a complex science, and a delicate art. If a smith doesn't understand their nuance, they'll only produce equipment one might call... <i>{cursed.} For that reason, novice runesmiths are rather dangerous. There is an energy in runelight, and power in Verisium - and other metals. Runes channel those forces, like signposts... or diversions altering a river's flow. The final meaning is the sum of what you've engraved. It means exactly what you told it to mean, for better... or for worse.",
+      "tr": "Rünler karmaşık bir bilim, hassas bir sanattır. Demirci inceliklerini kavramazsa ortaya çıkan teçhizata olsa olsa... <i>{lanetli} denebilir. Bu yüzden acemi rün demircileri hayli tehlikelidir. Rünışığında bir enerji, Verisium'da ve öteki madenlerde bir güç var. Rünler bu güçleri yönlendirir; tabela gibi... ya da bir nehrin akışını değiştiren saptırma kanalları gibi. Nihai anlam, kazıdığın her şeyin toplamıdır. Ona ne anlam yüklediysen tam olarak onu ifade eder; iyiye de... kötüye de."
+    },
+    {
+      "id": "DannigSettlersOnVerisium",
+      "topic": "Dannig Settlers On Verisium",
+      "en": "If you encounter any Verisium, do bring it to me. It's the most effective of all runesmithing metals. It doesn't occur naturally in the ground. It only falls from the sky. The how and the why of such events, I'll leave up to the priests and their calculations.",
+      "tr": "Karşına Verisium çıkarsa mutlaka bana getir. Rün demirciliği madenlerinin en etkilisi. Yerde doğal olarak bulunmaz, sadece gökten düşer. Bunun nasıl ve neden olduğunu rahiplere ve hesaplarına bırakıyorum."
+    },
+    {
+      "id": "DannigSettlersIntroExpedition",
+      "topic": "Dannig Settlers Intro Expedition",
+      "en": "I see you've found your way into the wilds. While you're out here, care to lend your skills to a matter of honour?",
+      "tr": "Vahşi doğaya kadar gelmişsin demek. Madem buradasın, bir şeref meselesine yeteneklerini katmak ister misin?"
+    },
+    {
+      "id": "DannigSettlersWildBuildReaction",
+      "topic": "Dannig Settlers Wild Build Reaction",
+      "en": "It's just like we envisioned. It's no legendary forge—not yet—but it's a start! ",
+      "tr": "Tam hayal ettiğimiz gibi. Efsanevi bir demirhane değil, henüz değil, ama bir başlangıç!"
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_Random",
+      "topic": "Dannig Settlers Runesmith Craft_Random",
+      "en": "All in a day's work.",
+      "tr": "Günlük iş işte."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_2",
+      "topic": "Dannig Settlers Runesmith Craft_2",
+      "en": "All in a day's work.",
+      "tr": "Günlük iş işte."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_3",
+      "topic": "Dannig Settlers Runesmith Craft_3",
+      "en": "All in a day's work.",
+      "tr": "Günlük iş işte."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_4",
+      "topic": "Dannig Settlers Runesmith Craft_4",
+      "en": "All in a day's work.",
+      "tr": "Günlük iş işte."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_5",
+      "topic": "Dannig Settlers Runesmith Craft_5",
+      "en": "Proud of that one.",
+      "tr": "Bununla gurur duyuyorum."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_6",
+      "topic": "Dannig Settlers Runesmith Craft_6",
+      "en": "Proud of that one.",
+      "tr": "Bununla gurur duyuyorum."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_7",
+      "topic": "Dannig Settlers Runesmith Craft_7",
+      "en": "Proud of that one.",
+      "tr": "Bununla gurur duyuyorum."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_8",
+      "topic": "Dannig Settlers Runesmith Craft_8",
+      "en": "Proud of that one.",
+      "tr": "Bununla gurur duyuyorum."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_9",
+      "topic": "Dannig Settlers Runesmith Craft_9",
+      "en": "Use that to make some legends.",
+      "tr": "Bununla birkaç efsane yarat."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_10",
+      "topic": "Dannig Settlers Runesmith Craft_10",
+      "en": "Use that to make some legends.",
+      "tr": "Bununla birkaç efsane yarat."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_11",
+      "topic": "Dannig Settlers Runesmith Craft_11",
+      "en": "Use that to make some legends.",
+      "tr": "Bununla birkaç efsane yarat."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_12",
+      "topic": "Dannig Settlers Runesmith Craft_12",
+      "en": "Use that to make some legends.",
+      "tr": "Bununla birkaç efsane yarat."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_13",
+      "topic": "Dannig Settlers Runesmith Craft_13",
+      "en": "Today's finest work.",
+      "tr": "Bugünün en güzel işi."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_14",
+      "topic": "Dannig Settlers Runesmith Craft_14",
+      "en": "Today's finest work.",
+      "tr": "Bugünün en güzel işi."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_15",
+      "topic": "Dannig Settlers Runesmith Craft_15",
+      "en": "Today's finest work.",
+      "tr": "Bugünün en güzel işi."
+    },
+    {
+      "id": "DannigSettlersRunesmithCraft_16",
+      "topic": "Dannig Settlers Runesmith Craft_16",
+      "en": "Today's finest work.",
+      "tr": "Bugünün en güzel işi."
+    },
+    {
+      "id": "DannigSettlersSmelting_Random",
+      "topic": "Dannig Settlers Smelting_Random",
+      "en": "We'll break that down in no time.",
+      "tr": "Bunu çabucak ayırırız."
+    },
+    {
+      "id": "DannigSettlersSmelting_2",
+      "topic": "Dannig Settlers Smelting_2",
+      "en": "We'll break that down in no time.",
+      "tr": "Bunu çabucak ayırırız."
+    },
+    {
+      "id": "DannigSettlersSmelting_3",
+      "topic": "Dannig Settlers Smelting_3",
+      "en": "We'll break that down in no time.",
+      "tr": "Bunu çabucak ayırırız."
+    },
+    {
+      "id": "DannigSettlersSmelting_4",
+      "topic": "Dannig Settlers Smelting_4",
+      "en": "We'll break that down in no time.",
+      "tr": "Bunu çabucak ayırırız."
+    },
+    {
+      "id": "DannigSettlersSmelting_5",
+      "topic": "Dannig Settlers Smelting_5",
+      "en": "A hammer will make quick work of that.",
+      "tr": "Bir çekiç bunu çabucak halleder."
+    },
+    {
+      "id": "DannigSettlersSmelting_6",
+      "topic": "Dannig Settlers Smelting_6",
+      "en": "A hammer will make quick work of that.",
+      "tr": "Bir çekiç bunu çabucak halleder."
+    },
+    {
+      "id": "DannigSettlersSmelting_7",
+      "topic": "Dannig Settlers Smelting_7",
+      "en": "A hammer will make quick work of that.",
+      "tr": "Bir çekiç bunu çabucak halleder."
+    },
+    {
+      "id": "DannigSettlersSmelting_8",
+      "topic": "Dannig Settlers Smelting_8",
+      "en": "A hammer will make quick work of that.",
+      "tr": "Bir çekiç bunu çabucak halleder."
+    },
+    {
+      "id": "DannigSettlersSmelting_9",
+      "topic": "Dannig Settlers Smelting_9",
+      "en": "We'll sing while we work!",
+      "tr": "Çalışırken türkü söyleyeceğiz!"
+    },
+    {
+      "id": "DannigSettlersSmelting_10",
+      "topic": "Dannig Settlers Smelting_10",
+      "en": "We'll sing while we work!",
+      "tr": "Çalışırken türkü söyleyeceğiz!"
+    },
+    {
+      "id": "DannigSettlersSmelting_11",
+      "topic": "Dannig Settlers Smelting_11",
+      "en": "We'll sing while we work!",
+      "tr": "Çalışırken türkü söyleyeceğiz!"
+    },
+    {
+      "id": "DannigSettlersSmelting_12",
+      "topic": "Dannig Settlers Smelting_12",
+      "en": "We'll sing while we work!",
+      "tr": "Çalışırken türkü söyleyeceğiz!"
+    },
+    {
+      "id": "DannigSettlersSmelting_13",
+      "topic": "Dannig Settlers Smelting_13",
+      "en": "Understood!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "id": "DannigSettlersSmelting_14",
+      "topic": "Dannig Settlers Smelting_14",
+      "en": "Understood!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "id": "DannigSettlersSmelting_15",
+      "topic": "Dannig Settlers Smelting_15",
+      "en": "Understood!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "id": "DannigSettlersSmelting_16",
+      "topic": "Dannig Settlers Smelting_16",
+      "en": "Understood!",
+      "tr": "Anlaşıldı!"
+    },
+    {
+      "id": "DannigSettlersUnlockSmithing",
+      "topic": "Dannig Settlers Unlock Smithing",
+      "en": "Oh, it'll be good to have a smithing hammer back in my hand.",
+      "tr": "Elimde yeniden demirci çekici olması iyi gelecek."
+    },
+    {
+      "id": "DannigSettlersUpgradeSmeltWood",
+      "topic": "Dannig Settlers Upgrade Smelt Wood",
+      "en": "Every journey begins with a humble first step.",
+      "tr": "Her yolculuk mütevazı bir ilk adımla başlar."
+    },
+    {
+      "id": "DannigSettlersUpgradeWorkerSpeedOne",
+      "topic": "Dannig Settlers Upgrade Worker Speed One",
+      "en": "We're just getting into the swing of things!",
+      "tr": "İşin temposunu yeni yakalıyoruz!"
+    },
+    {
+      "id": "DannigSettlersUpgradeWorkerCountOne",
+      "topic": "Dannig Settlers Upgrade Worker Count One",
+      "en": "The more the merrier!",
+      "tr": "Kalabalık olsun, şenlik olsun!"
+    },
+    {
+      "id": "DannigSettlersUpgradeSmeltBismuth",
+      "topic": "Dannig Settlers Upgrade Smelt Bismuth",
+      "en": "Bismuth will be no match for our strength!",
+      "tr": "Bizim gücümüzün yanında bizmut hiç kalır!"
+    },
+    {
+      "id": "DannigSettlersUpgradeWorkerCountTwo",
+      "topic": "Dannig Settlers Upgrade Worker Count Two",
+      "en": "It's always best to outnumber the enemy, even if the enemy is inanimate!",
+      "tr": "Düşmandan çok olmak her zaman iyidir, düşman cansız bile olsa!"
+    },
+    {
+      "id": "DannigSettlersUpgradeSmeltVirisium",
+      "topic": "Dannig Settlers Upgrade Smelt Virisium",
+      "en": "Ah, Verisium, the most exquisite of metals.",
+      "tr": "Ah, Verisium, madenlerin en nefisi."
+    },
+    {
+      "id": "DannigSettlersUpgradeExtraOne",
+      "topic": "Dannig Settlers Upgrade Extra One",
+      "en": "Ha hah!",
+      "tr": "Ha ha!"
+    },
+    {
+      "id": "DannigSettlersUpgradeWorkerSpeedTwo",
+      "topic": "Dannig Settlers Upgrade Worker Speed Two",
+      "en": "We'll work tirelessly, day and night!",
+      "tr": "Gece gündüz yorulmadan çalışacağız!"
+    },
+    {
+      "id": "DannigSettlersUpgradeWorkerCountThree",
+      "topic": "Dannig Settlers Upgrade Worker Count Three",
+      "en": "It's a veritable army!",
+      "tr": "Resmen bir ordu!"
+    },
+    {
+      "id": "DannigSettlersUpgradeExtraTwo",
+      "topic": "Dannig Settlers Upgrade Extra Two",
+      "en": "It's the legendary forge of Kingsmarch, just as I envisioned!",
+      "tr": "İşte Kingsmarch'ın efsanevi demirhanesi, tam hayal ettiğim gibi!"
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_Random",
+      "topic": "Dannig Settlers Upgrade Generic_Random",
+      "en": "That will certainly help.",
+      "tr": "Bu kesinlikle işe yarar."
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_2",
+      "topic": "Dannig Settlers Upgrade Generic_2",
+      "en": "Starting to look like a real forge now!",
+      "tr": "Artık gerçek bir demirhaneye benzemeye başladı!"
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_3",
+      "topic": "Dannig Settlers Upgrade Generic_3",
+      "en": "This place is looking decently civilised!",
+      "tr": "Burası epey medenileşmiş görünüyor!"
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_4",
+      "topic": "Dannig Settlers Upgrade Generic_4",
+      "en": "Reminds me of my forge back home...",
+      "tr": "Memleketteki demirhanemi hatırlatıyor..."
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_5",
+      "topic": "Dannig Settlers Upgrade Generic_5",
+      "en": "The work continues!",
+      "tr": "İş devam ediyor!"
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_6",
+      "topic": "Dannig Settlers Upgrade Generic_6",
+      "en": "We'll accomplish grand things with this.",
+      "tr": "Bununla büyük işler başaracağız."
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_7",
+      "topic": "Dannig Settlers Upgrade Generic_7",
+      "en": "It's wondrous, how far we've come.",
+      "tr": "Ne kadar yol aldığımız harika."
+    },
+    {
+      "id": "DannigSettlersUpgradeGeneric_8",
+      "topic": "Dannig Settlers Upgrade Generic_8",
+      "en": "I couldn't ask for a grander forge.",
+      "tr": "Bundan görkemli bir demirhane isteyemezdim."
+    },
+    {
+      "id": "DannigSettlersUnlockRunecrafting",
+      "topic": "Dannig Settlers Unlock Runecrafting",
+      "en": "We'll forge wonders. Just you wait and see!",
+      "tr": "Harikalar yaratacağız. Bekle de gör!"
+    },
+    {
+      "id": "DannigSettlersUnlockWarRune",
+      "topic": "Dannig Settlers Unlock War Rune",
+      "en": "Ah, the War rune. It represents conflict, often in surprising ways.",
+      "tr": "Ah, Savaş rünü. Çatışmayı temsil eder, çoğu zaman şaşırtıcı yollardan."
+    },
+    {
+      "id": "DannigSettlersUnlockRiverRune",
+      "topic": "Dannig Settlers Unlock River Rune",
+      "en": "The River rune helps direct the flow of energies in the equipment...",
+      "tr": "Nehir rünü, teçhizattaki enerjilerin akışını yönlendirmeye yarar..."
+    },
+    {
+      "id": "DannigSettlersUnlockBountyRune",
+      "topic": "Dannig Settlers Unlock Bounty Rune",
+      "en": "The Bounty rune is one of the most cryptic to work with.",
+      "tr": "Bolluk rünü, işlemesi en gizemli rünlerden biridir."
+    },
+    {
+      "id": "DannigSettlersUnlockJourneyRune",
+      "topic": "Dannig Settlers Unlock Journey Rune",
+      "en": "If there's a question, or a doubt, the Journey rune is critical. It's a determinant.",
+      "tr": "Bir soru ya da şüphe varsa Yolculuk rünü şarttır. Belirleyici olan o."
+    },
+    {
+      "id": "DannigSettlersUnlockMountainRune",
+      "topic": "Dannig Settlers Unlock Mountain Rune",
+      "en": "Ah, we're working with expert runes now. The Mountain can mean many things.",
+      "tr": "Ah, artık usta rünlerle çalışıyoruz. Dağ pek çok şey ifade edebilir."
+    },
+    {
+      "id": "DannigSettlersUnlockTimeRune",
+      "topic": "Dannig Settlers Unlock Time Rune",
+      "en": "Onwards and upwards! Time has only one direction, and we can do naught but follow.",
+      "tr": "İleri ve yukarı! Zamanın tek yönü var, biz de ancak peşinden gidebiliriz."
+    },
+    {
+      "id": "DannigSettlersUnlockPowerRune",
+      "topic": "Dannig Settlers Unlock Power Rune",
+      "en": "It's been many years since I dared smith using the Power rune. It's a symbol only for use by true artificers.",
+      "tr": "Güç rünüyle demir döğmeye cesaret edeli yıllar oldu. Gerçek usta sanatkârlara ait bir simge."
+    },
+    {
+      "id": "DannigSettlersConvoToHimself_Random",
+      "topic": "Dannig Settlers Convo To Himself_Random",
+      "en": "Hmm... the runes are fickle here...",
+      "tr": "Hmm... rünler burada kararsız..."
+    },
+    {
+      "id": "DannigSettlersConvoToHimself_2",
+      "topic": "Dannig Settlers Convo To Himself_2",
+      "en": "Yes... yes, that's a plausible reason to speak to Isla...",
+      "tr": "Evet... evet, Isla'yla konuşmak için makul bir sebep bu..."
+    },
+    {
+      "id": "DannigSettlersConvoToHimself_3",
+      "topic": "Dannig Settlers Convo To Himself_3",
+      "en": "I should have a drink with Tujen later.",
+      "tr": "Tujen'le sonra bir şeyler içmeliyim."
+    },
+    {
+      "id": "DannigSettlersConvoToHimself_4",
+      "topic": "Dannig Settlers Convo To Himself_4",
+      "en": "I really must visit Te Onui again...",
+      "tr": "Te Onui'ye gerçekten tekrar uğramam lazım..."
+    },
+    {
+      "id": "DannigSettlersConvoToHimself_5",
+      "topic": "Dannig Settlers Convo To Himself_5",
+      "en": "Damn useless virtue gem, doesn't do anything...",
+      "tr": "Lanet olasıca işe yaramaz erdem taşı, hiçbir işe yaramıyor..."
+    },
+    {
+      "id": "DannigSettlersConvoJohanOne",
+      "topic": "Dannig Settlers Convo Johan One",
+      "en": "Everything is going forward as sworn.",
+      "tr": "Her şey yemin edildiği gibi ilerliyor."
+    },
+    {
+      "id": "DannigSettlersConvoJohanTwo",
+      "topic": "Dannig Settlers Convo Johan Two",
+      "en": "<i>{You} might not.",
+      "tr": "<i>{Sen} etmeyebilirsin."
+    },
+    {
+      "id": "DannigSettlersConvoTujenOne",
+      "topic": "Dannig Settlers Convo Tujen One",
+      "en": "Tujen, you've had too much to drink.",
+      "tr": "Tujen, fazla içmişsin."
+    },
+    {
+      "id": "DannigSettlersConvoTujenTwo",
+      "topic": "Dannig Settlers Convo Tujen Two",
+      "en": "Just <i>{watch what you say.}",
+      "tr": "Sadece <i>{ağzından çıkana dikkat et.}"
+    },
+    {
+      "id": "DannigSettlersConvoRog",
+      "topic": "Dannig Settlers Convo Rog",
+      "en": "Rog! How goes the dream?",
+      "tr": "Rog! Hayal nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersConvoIsla",
+      "topic": "Dannig Settlers Convo Isla",
+      "en": "Oh beautiful, just. You. Wait!",
+      "tr": "Ah güzelim, sadece. Sen. Bekle!"
+    },
+    {
+      "id": "DannigSettlersOnApproach_Random",
+      "topic": "Dannig Settlers On Approach_Random",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproach_2",
+      "topic": "Dannig Settlers On Approach_2",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproach_3",
+      "topic": "Dannig Settlers On Approach_3",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproach_4",
+      "topic": "Dannig Settlers On Approach_4",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproach_5",
+      "topic": "Dannig Settlers On Approach_5",
+      "en": "There you are.",
+      "tr": "İşte buradasın."
+    },
+    {
+      "id": "DannigSettlersOnApproach_6",
+      "topic": "Dannig Settlers On Approach_6",
+      "en": "There you are.",
+      "tr": "İşte buradasın."
+    },
+    {
+      "id": "DannigSettlersOnApproach_7",
+      "topic": "Dannig Settlers On Approach_7",
+      "en": "There you are.",
+      "tr": "İşte buradasın."
+    },
+    {
+      "id": "DannigSettlersOnApproach_8",
+      "topic": "Dannig Settlers On Approach_8",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_9",
+      "topic": "Dannig Settlers On Approach_9",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_10",
+      "topic": "Dannig Settlers On Approach_10",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_11",
+      "topic": "Dannig Settlers On Approach_11",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_12",
+      "topic": "Dannig Settlers On Approach_12",
+      "en": "Need something smithed?",
+      "tr": "Dövülecek bir şey mi var?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_13",
+      "topic": "Dannig Settlers On Approach_13",
+      "en": "Need something smithed?",
+      "tr": "Dövülecek bir şey mi var?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_14",
+      "topic": "Dannig Settlers On Approach_14",
+      "en": "Need something smithed?",
+      "tr": "Dövülecek bir şey mi var?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_15",
+      "topic": "Dannig Settlers On Approach_15",
+      "en": "Need something smithed?",
+      "tr": "Dövülecek bir şey mi var?"
+    },
+    {
+      "id": "DannigSettlersOnApproach_16",
+      "topic": "Dannig Settlers On Approach_16",
+      "en": "Welcome to the forge.",
+      "tr": "Demirhaneye hoş geldin."
+    },
+    {
+      "id": "DannigSettlersOnApproach_17",
+      "topic": "Dannig Settlers On Approach_17",
+      "en": "Welcome to the forge.",
+      "tr": "Demirhaneye hoş geldin."
+    },
+    {
+      "id": "DannigSettlersOnApproach_18",
+      "topic": "Dannig Settlers On Approach_18",
+      "en": "Welcome to the forge.",
+      "tr": "Demirhaneye hoş geldin."
+    },
+    {
+      "id": "DannigSettlersOnApproach_19",
+      "topic": "Dannig Settlers On Approach_19",
+      "en": "Welcome to the forge.",
+      "tr": "Demirhaneye hoş geldin."
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_Random",
+      "topic": "Dannig Settlers On Approach No Smithy_Random",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_2",
+      "topic": "Dannig Settlers On Approach No Smithy_2",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_3",
+      "topic": "Dannig Settlers On Approach No Smithy_3",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_4",
+      "topic": "Dannig Settlers On Approach No Smithy_4",
+      "en": "Hail!",
+      "tr": "Selam!"
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_5",
+      "topic": "Dannig Settlers On Approach No Smithy_5",
+      "en": "There you are.",
+      "tr": "İşte buradasın."
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_6",
+      "topic": "Dannig Settlers On Approach No Smithy_6",
+      "en": "There you are.",
+      "tr": "İşte buradasın."
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_7",
+      "topic": "Dannig Settlers On Approach No Smithy_7",
+      "en": "There you are.",
+      "tr": "İşte buradasın."
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_8",
+      "topic": "Dannig Settlers On Approach No Smithy_8",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_9",
+      "topic": "Dannig Settlers On Approach No Smithy_9",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_10",
+      "topic": "Dannig Settlers On Approach No Smithy_10",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersOnApproachNoSmithy_11",
+      "topic": "Dannig Settlers On Approach No Smithy_11",
+      "en": "How goes the adventure?",
+      "tr": "Macera nasıl gidiyor?"
+    },
+    {
+      "id": "DannigSettlersGlyphPartOne",
+      "topic": "Dannig Settlers Glyph Part One",
+      "en": "<i>{Hark! What grace have I to live in the time of such a great beauty!} Yes... \r\n\r\n<i>{With crimson hair unlike any in Middengard}—no! No no no no no no no, too basic!\r\n\r\nThe hair... the hair is nothing compared to the sparkle in her eyes, the spring in her step, the toss of her hair like a... like a stallion in the spring fields! Ohh... alright.",
+      "tr": "<i>{Dinleyin! Böylesine büyük bir güzelliğin çağında yaşamak bana nasıl bir lütuf!} Evet... \r\n\r\n<i>{Middengard'da eşi benzeri olmayan kızıl saçlarıyla}—hayır! Yok yok yok yok yok yok yok, fazla basit!\r\n\r\nSaçlar... saçlar, gözlerindeki ışıltının, adımlarındaki yayın, ilkbahar çayırlarındaki bir aygır gibi savurduğu saçlarının yanında hiçbir şey değil! Ohh... peki tamam."
+    },
+    {
+      "id": "DannigSettlersGlyphPartTwo",
+      "topic": "Dannig Settlers Glyph Part Two",
+      "en": "<i>{Hark! What luck does this man have}—terrible! Hark? Hark!? Oh...",
+      "tr": "<i>{Dinleyin! Bu adam ne talih kuşuna sahip}—berbat! Dinleyin mi? Dinleyin mi!? Ah..."
+    },
+    {
+      "id": "DannigSettlersGlyphPartThree",
+      "topic": "Dannig Settlers Glyph Part Three",
+      "en": "<i>{My dearest engineer, by the lamplight on your dirty face, by the stars}—D'oh, where are my words when it comes to this woman?! Ugh...",
+      "tr": "<i>{Sevgili mühendisim, kirli yüzündeki lamba ışığı hakkı, yıldızlar hakkı}—Eyvah, bu kadın söz konusu olunca sözcüklerim nerede?! Ugh..."
+    }
+  ]
+}

@@ -10,7 +10,6 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `maven` | 0 / 2170 | 3 | [ ] |
 | `cosmetic` | 13 / 1990 | 17 | [ ] |
 | `atlas` | 2 / 1794 | 30 | [ ] |
-| `settlers-of-kalguur` | 17 / 1478 | 12 | [ ] |
 | `trial-of-the-ancestors` | 1442 / 1445 | 12 | [ ] |
 | `breach` | 626 / 627 | 14 | [ ] |
 | `synthesis` | 415 / 415 | 4 | [x] |
@@ -26,6 +25,7 @@ Sıradaki lig için: `node tools/extract_league.mjs <lig>` iskeleti yazar, `tr` 
 | `expedition` | 807 / 807 | 8 | [x] |
 | `affliction` | 323 / 323 | 6 | [x] |
 | `necropolis` | 166 / 166 | 1 | [x] |
+| `settlers-of-kalguur` | 1478 / 1478 | 12 | [x] |
 | `mercenaries` | 3015 / 3015 | 16 | [x] |
 | `mirage` | 414 / 414 | 10 | [x] |
 | `deepwater` | 827 / 827 | 11 | [x] |

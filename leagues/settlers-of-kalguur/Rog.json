@@ -1,0 +1,1002 @@
+{
+  "npc": "Rog",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "RogSettlersNotMetNotBuilt",
+      "topic": "Rog Settlers Not Met Not Built",
+      "en": "Hello, stranger. Come to grow this little town with us? With some hard work, we'll make it our own. I've got dreams, too. One day, my own shop, right here in Kingsmarch. I'm going to call it 'Rog's Rare Reagents.' Til then, I'll pay my dues. I know a thing or two about <i>{disenchantment.} We should build an apothecary here. You might be surprised at what we discover.",
+      "tr": "Merhaba yabancı. Bu küçük kasabayı bizimle büyütmeye mi geldin? Biraz emekle burayı kendimize ait yaparız. Benim de hayallerim var. Bir gün Kingsmarch'ta, tam burada kendi dükkânım olacak. Adını 'Rog'un Nadide Reaktifleri' koyacağım. O güne kadar üzerime düşeni yaparım. <i>{Büyü bozma} konusunda bir iki şey bilirim. Buraya bir eczane kurmalıyız. Neler keşfedeceğimize şaşırabilirsin."
+    },
+    {
+      "id": "RogSettlersNotMetBuilt",
+      "topic": "Rog Settlers Not Met Built",
+      "en": "Hello, stranger. Come to grow this little town with us? With some hard work, we'll make it our own. I've got dreams, too. One day, my own shop, right here in Kingsmarch. I'm going to call it 'Rog's Rare Reagents.' Heh heh! Til then, I'll pay my dues. I know a thing or two about <i>{disenchantment.} This apothecary is perfect for it! You might be surprised at what we discover.",
+      "tr": "Merhaba yabancı. Bu küçük kasabayı bizimle büyütmeye mi geldin? Biraz emekle burayı kendimize ait yaparız. Benim de hayallerim var. Bir gün Kingsmarch'ta, tam burada kendi dükkânım olacak. Adını 'Rog'un Nadide Reaktifleri' koyacağım. He he! O güne kadar üzerime düşeni yaparım. <i>{Büyü bozma} konusunda bir iki şey bilirim. Bu eczane tam buna göre! Neler keşfedeceğimize şaşırabilirsin."
+    },
+    {
+      "id": "RogSettlersMetNotBuilt",
+      "topic": "Rog Settlers Met Not Built",
+      "en": "Oh, it's you! Come to grow this little town with us? We'll make this place our own. I've got dreams, too. One day, my own shop, right here in Kingsmarch. I'm going to call it 'Rog's Rare Reagents.' Til then, I'll pay my dues. I know a thing or two about <i>{disenchantment.} We should build an apothecary here. You might be surprised at what we discover.",
+      "tr": "Ah, sensin! Bu küçük kasabayı bizimle büyütmeye mi geldin? Burayı kendimize ait yapacağız. Benim de hayallerim var. Bir gün Kingsmarch'ta, tam burada kendi dükkânım olacak. Adını 'Rog'un Nadide Reaktifleri' koyacağım. O güne kadar üzerime düşeni yaparım. <i>{Büyü bozma} konusunda bir iki şey bilirim. Buraya bir eczane kurmalıyız. Neler keşfedeceğimize şaşırabilirsin."
+    },
+    {
+      "id": "RogSettlersMetBuilt",
+      "topic": "Rog Settlers Met Built",
+      "en": "Oh, it's you! Come to grow this little town with us? We'll make this place our own. I've got dreams, too. One day, my own shop, right here in Kingsmarch. I'm going to call it 'Rog's Rare Reagents.' Til then, I'll pay my dues. I know a thing or two about <i>{disenchantment.} This apothecary is perfect for it. You might be surprised at what we discover.",
+      "tr": "Ah, sensin! Bu küçük kasabayı bizimle büyütmeye mi geldin? Burayı kendimize ait yapacağız. Benim de hayallerim var. Bir gün Kingsmarch'ta, tam burada kendi dükkânım olacak. Adını 'Rog'un Nadide Reaktifleri' koyacağım. O güne kadar üzerime düşeni yaparım. <i>{Büyü bozma} konusunda bir iki şey bilirim. Bu eczane tam buna göre. Neler keşfedeceğimize şaşırabilirsin."
+    },
+    {
+      "id": "RogSettlersUnlockDisenchanting",
+      "topic": "Rog Settlers Unlock Disenchanting",
+      "en": "Oh ho, I can't wait to see what interesting materials we discover...",
+      "tr": "Oo, ne ilginç malzemeler çıkacak, görmek için sabırsızlanıyorum..."
+    },
+    {
+      "id": "RogSettlersUnlockDisenchantingRare",
+      "topic": "Rog Settlers Unlock Disenchanting Rare",
+      "en": "This investment will help me build an apparatus I had in mind. It'll break down more powerful pieces of equipment.",
+      "tr": "Bu yatırım, aklımdaki bir aleti yapmama yardım edecek. Daha güçlü teçhizat parçalarını ayıracak."
+    },
+    {
+      "id": "RogSettlersUpgradeWorkerSpeedOne",
+      "topic": "Rog Settlers Upgrade Worker Speed One",
+      "en": "We can work a bit more efficiently now!",
+      "tr": "Artık biraz daha verimli çalışabiliriz!"
+    },
+    {
+      "id": "RogSettlersUpgradeWorkerCountOne",
+      "topic": "Rog Settlers Upgrade Worker Count One",
+      "en": "I can certainly use the extra help!",
+      "tr": "Fazladan yardım elbette işime yarar!"
+    },
+    {
+      "id": "RogSettlersUpgradeQualityDust",
+      "topic": "Rog Settlers Upgrade Quality Dust",
+      "en": "We can do more <i>{delicate} work with this investment. Quality means quantity!",
+      "tr": "Bu yatırımla daha <i>{hassas} işler yapabiliriz. Kalite, miktar demek!"
+    },
+    {
+      "id": "RogSettlersUnlockDisenchantingUnique",
+      "topic": "Rog Settlers Unlock Disenchanting Unique",
+      "en": "Have you got any ancient artefacts of great importance? We'll break them right down and see what we get!",
+      "tr": "Büyük önem taşıyan kadim bir eserin var mı? Hemen parçalayıp ne çıkıyor bakalım!"
+    },
+    {
+      "id": "RogSettlersUpgradeWorkerSpeedTwo",
+      "topic": "Rog Settlers Upgrade Worker Speed Two",
+      "en": "I'll tell everyone that the faster we finish, the sooner we can play some games!",
+      "tr": "Herkese söyleyeceğim: ne kadar çabuk bitirirsek o kadar çabuk oyun oynarız!"
+    },
+    {
+      "id": "RogSettlersUpgradeWorkerCountTwo",
+      "topic": "Rog Settlers Upgrade Worker Count Two",
+      "en": "Always happy to have another helping hand.",
+      "tr": "Bir el daha olması her zaman hoş."
+    },
+    {
+      "id": "RogSettlersUpgradeCorruptImplicit",
+      "topic": "Rog Settlers Upgrade Corrupt Implicit",
+      "en": "You-know-who is <i>{very} interested in the science of Corruption... which means I should look into it, too. You know, just in case.",
+      "tr": "Malum kişi, Yozlaşma bilimiyle <i>{çok} ilgileniyor... yani ben de bakmalıyım. Ne olur ne olmaz."
+    },
+    {
+      "id": "RogSettlersUpgradeDustPerInfluence",
+      "topic": "Rog Settlers Upgrade Dust Per Influence",
+      "en": "There's a science at work behind these 'influences.' It may take years to decipher, but I'm on the case.",
+      "tr": "Bu 'etkiler'in arkasında işleyen bir bilim var. Çözmesi yıllar sürebilir ama işin peşindeyim."
+    },
+    {
+      "id": "RogSettlersUpgradeExtra",
+      "topic": "Rog Settlers Upgrade Extra",
+      "en": "*sniff* Ohh... *sniff* This place is really becoming everything I hoped.",
+      "tr": "*hıh* Ohh... *hıh* Burası gerçekten umduğum her şey oluyor."
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAverage_Random",
+      "topic": "Rog Settlers Assign Disenchant Average_Random",
+      "en": "Decent choice.",
+      "tr": "Fena seçim değil."
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAverage_2",
+      "topic": "Rog Settlers Assign Disenchant Average_2",
+      "en": "Decent choice.",
+      "tr": "Fena seçim değil."
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAverage_3",
+      "topic": "Rog Settlers Assign Disenchant Average_3",
+      "en": "Decent choice.",
+      "tr": "Fena seçim değil."
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAverage_4",
+      "topic": "Rog Settlers Assign Disenchant Average_4",
+      "en": "They'll do.",
+      "tr": "İdare eder."
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAverage_5",
+      "topic": "Rog Settlers Assign Disenchant Average_5",
+      "en": "They'll do.",
+      "tr": "İdare eder."
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAverage_6",
+      "topic": "Rog Settlers Assign Disenchant Average_6",
+      "en": "They'll do.",
+      "tr": "İdare eder."
+    },
+    {
+      "id": "RogSettlersAssignDisenchantGood_Random",
+      "topic": "Rog Settlers Assign Disenchant Good_Random",
+      "en": "Great!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantGood_2",
+      "topic": "Rog Settlers Assign Disenchant Good_2",
+      "en": "Great!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantGood_3",
+      "topic": "Rog Settlers Assign Disenchant Good_3",
+      "en": "Great!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantGood_4",
+      "topic": "Rog Settlers Assign Disenchant Good_4",
+      "en": "That'll work!",
+      "tr": "Bu iş görür!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantGood_5",
+      "topic": "Rog Settlers Assign Disenchant Good_5",
+      "en": "That'll work!",
+      "tr": "Bu iş görür!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantGood_6",
+      "topic": "Rog Settlers Assign Disenchant Good_6",
+      "en": "Ooo! That'll work!",
+      "tr": "Ooo! Bu iş görür!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAmazing_Random",
+      "topic": "Rog Settlers Assign Disenchant Amazing_Random",
+      "en": "Ah, an expert!",
+      "tr": "Ah, bir uzman!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAmazing_2",
+      "topic": "Rog Settlers Assign Disenchant Amazing_2",
+      "en": "Ah, an expert!",
+      "tr": "Ah, bir uzman!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAmazing_3",
+      "topic": "Rog Settlers Assign Disenchant Amazing_3",
+      "en": "Oh hoh, an expert!",
+      "tr": "Oo ho, bir uzman!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAmazing_4",
+      "topic": "Rog Settlers Assign Disenchant Amazing_4",
+      "en": "Fantastic!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAmazing_5",
+      "topic": "Rog Settlers Assign Disenchant Amazing_5",
+      "en": "Fantastic!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "RogSettlersAssignDisenchantAmazing_6",
+      "topic": "Rog Settlers Assign Disenchant Amazing_6",
+      "en": "Fantastic!",
+      "tr": "Harika!"
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_Random",
+      "topic": "Rog Settlers Remove Disenchant Average_Random",
+      "en": "That's understandable.",
+      "tr": "Anlaşılır bir şey."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_2",
+      "topic": "Rog Settlers Remove Disenchant Average_2",
+      "en": "Understandable.",
+      "tr": "Anlaşılır."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_3",
+      "topic": "Rog Settlers Remove Disenchant Average_3",
+      "en": "Understandable.",
+      "tr": "Anlaşılır."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_4",
+      "topic": "Rog Settlers Remove Disenchant Average_4",
+      "en": "Understandable.",
+      "tr": "Anlaşılır."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_5",
+      "topic": "Rog Settlers Remove Disenchant Average_5",
+      "en": "Gotcha.",
+      "tr": "Tamamdır."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_6",
+      "topic": "Rog Settlers Remove Disenchant Average_6",
+      "en": "Gotcha.",
+      "tr": "Tamamdır."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_7",
+      "topic": "Rog Settlers Remove Disenchant Average_7",
+      "en": "Gotcha.",
+      "tr": "Tamamdır."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAverage_8",
+      "topic": "Rog Settlers Remove Disenchant Average_8",
+      "en": "I gotcha.",
+      "tr": "Anladım ben."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantGood_Random",
+      "topic": "Rog Settlers Remove Disenchant Good_Random",
+      "en": "Aw, too bad.",
+      "tr": "Ah, yazık."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantGood_2",
+      "topic": "Rog Settlers Remove Disenchant Good_2",
+      "en": "Aw, too bad.",
+      "tr": "Ah, yazık."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantGood_3",
+      "topic": "Rog Settlers Remove Disenchant Good_3",
+      "en": "Aw, too bad.",
+      "tr": "Ah, yazık."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantGood_4",
+      "topic": "Rog Settlers Remove Disenchant Good_4",
+      "en": "Shame.",
+      "tr": "Yazık."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantGood_5",
+      "topic": "Rog Settlers Remove Disenchant Good_5",
+      "en": "That's a shame.",
+      "tr": "Ne yazık."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantGood_6",
+      "topic": "Rog Settlers Remove Disenchant Good_6",
+      "en": "Shame.",
+      "tr": "Yazık."
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAmazing_Random",
+      "topic": "Rog Settlers Remove Disenchant Amazing_Random",
+      "en": "Really enjoyed working with them!",
+      "tr": "Onunla çalışmak çok hoştu!"
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAmazing_2",
+      "topic": "Rog Settlers Remove Disenchant Amazing_2",
+      "en": "Really enjoyed working with them!",
+      "tr": "Onunla çalışmak çok hoştu!"
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAmazing_3",
+      "topic": "Rog Settlers Remove Disenchant Amazing_3",
+      "en": "I really enjoyed working with them!",
+      "tr": "Onunla çalışmayı gerçekten sevmiştim!"
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAmazing_4",
+      "topic": "Rog Settlers Remove Disenchant Amazing_4",
+      "en": "Hope to work with them again!",
+      "tr": "Umarım yine birlikte çalışırız!"
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAmazing_5",
+      "topic": "Rog Settlers Remove Disenchant Amazing_5",
+      "en": "Ha hah, I hope to work with them again!",
+      "tr": "Ha ha, umarım yine birlikte çalışırız!"
+    },
+    {
+      "id": "RogSettlersRemoveDisenchantAmazing_6",
+      "topic": "Rog Settlers Remove Disenchant Amazing_6",
+      "en": "Oh, I hope to work with them again!",
+      "tr": "Ah, umarım yine birlikte çalışırız!"
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_Random",
+      "topic": "Rog Settlers Idle Worker No Gold_Random",
+      "en": "Go see the treasurer - we got idle hands over here!",
+      "tr": "Gidip hazinedarı bul, burada elleri boş duranlar var!"
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_2",
+      "topic": "Rog Settlers Idle Worker No Gold_2",
+      "en": "Go see the treasurer - we got idle hands over here!",
+      "tr": "Gidip hazinedarı bul, burada elleri boş duranlar var!"
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_3",
+      "topic": "Rog Settlers Idle Worker No Gold_3",
+      "en": "Go see the treasurer - we got idle hands over here!",
+      "tr": "Gidip hazinedarı bul, burada elleri boş duranlar var!"
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_4",
+      "topic": "Rog Settlers Idle Worker No Gold_4",
+      "en": "We're out of funding. Can't do anything at the moment.",
+      "tr": "Fonumuz bitti. Şu an hiçbir şey yapamayız."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_5",
+      "topic": "Rog Settlers Idle Worker No Gold_5",
+      "en": "We're out of funding. Can't do anything at the moment.",
+      "tr": "Fonumuz bitti. Şu an hiçbir şey yapamayız."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_6",
+      "topic": "Rog Settlers Idle Worker No Gold_6",
+      "en": "We're out of funding. Can't do anything at the moment.",
+      "tr": "Fonumuz bitti. Şu an hiçbir şey yapamayız."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_7",
+      "topic": "Rog Settlers Idle Worker No Gold_7",
+      "en": "We're out of funding. Can't do anything at the moment.",
+      "tr": "Fonumuz bitti. Şu an hiçbir şey yapamayız."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_8",
+      "topic": "Rog Settlers Idle Worker No Gold_8",
+      "en": "This may be a bit awkward, but we haven't got any money.",
+      "tr": "Biraz garip olacak ama hiç paramız yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_9",
+      "topic": "Rog Settlers Idle Worker No Gold_9",
+      "en": "This may be a bit awkward, but we haven't got any money.",
+      "tr": "Biraz garip olacak ama hiç paramız yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_10",
+      "topic": "Rog Settlers Idle Worker No Gold_10",
+      "en": "This may be a bit awkward, but we haven't got any money.",
+      "tr": "Biraz garip olacak ama hiç paramız yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_11",
+      "topic": "Rog Settlers Idle Worker No Gold_11",
+      "en": "Uh, this may be a bit awkward, but we haven't got any money.",
+      "tr": "Şey, biraz garip olacak ama hiç paramız yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_12",
+      "topic": "Rog Settlers Idle Worker No Gold_12",
+      "en": "The workers won't work unless they are paid.",
+      "tr": "İşçiler maaş almadan çalışmaz."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_13",
+      "topic": "Rog Settlers Idle Worker No Gold_13",
+      "en": "The workers won't work unless they're paid.",
+      "tr": "İşçiler maaşları ödenmeden çalışmaz."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_14",
+      "topic": "Rog Settlers Idle Worker No Gold_14",
+      "en": "The workers won't work unless they're paid.",
+      "tr": "İşçiler maaşları ödenmeden çalışmaz."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoGold_15",
+      "topic": "Rog Settlers Idle Worker No Gold_15",
+      "en": "The workers won't work unless they're paid.",
+      "tr": "İşçiler maaşları ödenmeden çalışmaz."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_Random",
+      "topic": "Rog Settlers Idle Worker No Items_Random",
+      "en": "We haven't got anything to disenchant.",
+      "tr": "Parçalayacak hiçbir şeyimiz yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_2",
+      "topic": "Rog Settlers Idle Worker No Items_2",
+      "en": "We haven't got anything to disenchant.",
+      "tr": "Parçalayacak hiçbir şeyimiz yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_3",
+      "topic": "Rog Settlers Idle Worker No Items_3",
+      "en": "We haven't got anything to disenchant.",
+      "tr": "Parçalayacak hiçbir şeyimiz yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_4",
+      "topic": "Rog Settlers Idle Worker No Items_4",
+      "en": "We haven't got anything to disenchant.",
+      "tr": "Parçalayacak hiçbir şeyimiz yok."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_5",
+      "topic": "Rog Settlers Idle Worker No Items_5",
+      "en": "Could really use more items to disenchant. At the moment, we're idle.",
+      "tr": "Parçalayacak daha fazla eşya iyi olurdu. Şu an boş duruyoruz."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_6",
+      "topic": "Rog Settlers Idle Worker No Items_6",
+      "en": "Could really use more items to disenchant. At the moment, we're idle.",
+      "tr": "Parçalayacak daha fazla eşya iyi olurdu. Şu an boş duruyoruz."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_7",
+      "topic": "Rog Settlers Idle Worker No Items_7",
+      "en": "Could really use more items to disenchant. At the moment, we're idle.",
+      "tr": "Parçalayacak daha fazla eşya iyi olurdu. Şu an boş duruyoruz."
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_8",
+      "topic": "Rog Settlers Idle Worker No Items_8",
+      "en": "Have anything for us to disenchant?",
+      "tr": "Bize parçalatacak bir şeyin var mı?"
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_9",
+      "topic": "Rog Settlers Idle Worker No Items_9",
+      "en": "Have anything for us to disenchant?",
+      "tr": "Bize parçalatacak bir şeyin var mı?"
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_10",
+      "topic": "Rog Settlers Idle Worker No Items_10",
+      "en": "Have you got anything for us to disenchant?",
+      "tr": "Parçalamamız için bir şeyin var mı?"
+    },
+    {
+      "id": "RogSettlersIdleWorkerNoItems_11",
+      "topic": "Rog Settlers Idle Worker No Items_11",
+      "en": "Have you got anything for us to disenchant?",
+      "tr": "Parçalamamız için bir şeyin var mı?"
+    },
+    {
+      "id": "RogSettlersAddItemAny_Random",
+      "topic": "Rog Settlers Add Item Any_Random",
+      "en": "On it!",
+      "tr": "Hemen!"
+    },
+    {
+      "id": "RogSettlersAddItemAny_2",
+      "topic": "Rog Settlers Add Item Any_2",
+      "en": "We're on it!",
+      "tr": "Hemen başlıyoruz!"
+    },
+    {
+      "id": "RogSettlersAddItemAny_3",
+      "topic": "Rog Settlers Add Item Any_3",
+      "en": "On it!",
+      "tr": "Hemen!"
+    },
+    {
+      "id": "RogSettlersAddItemAny_4",
+      "topic": "Rog Settlers Add Item Any_4",
+      "en": "On it!",
+      "tr": "Hemen!"
+    },
+    {
+      "id": "RogSettlersAddItemAny_5",
+      "topic": "Rog Settlers Add Item Any_5",
+      "en": "We'll get to it right away.",
+      "tr": "Hemen girişiriz."
+    },
+    {
+      "id": "RogSettlersAddItemAny_6",
+      "topic": "Rog Settlers Add Item Any_6",
+      "en": "We'll get to it right away.",
+      "tr": "Hemen girişiriz."
+    },
+    {
+      "id": "RogSettlersAddItemAny_7",
+      "topic": "Rog Settlers Add Item Any_7",
+      "en": "We'll get to it right away.",
+      "tr": "Hemen girişiriz."
+    },
+    {
+      "id": "RogSettlersAddItemAny_8",
+      "topic": "Rog Settlers Add Item Any_8",
+      "en": "We'll get to it right away.",
+      "tr": "Hemen girişiriz."
+    },
+    {
+      "id": "RogSettlersAddItemAverage_Random",
+      "topic": "Rog Settlers Add Item Average_Random",
+      "en": "Let's make some dust.",
+      "tr": "Biraz toz yapalım."
+    },
+    {
+      "id": "RogSettlersAddItemAverage_2",
+      "topic": "Rog Settlers Add Item Average_2",
+      "en": "Hoh hoh, Let's make some dust.",
+      "tr": "Ho ho, biraz toz yapalım."
+    },
+    {
+      "id": "RogSettlersAddItemAverage_3",
+      "topic": "Rog Settlers Add Item Average_3",
+      "en": "Let's make some dust.",
+      "tr": "Biraz toz yapalım."
+    },
+    {
+      "id": "RogSettlersAddItemAverage_4",
+      "topic": "Rog Settlers Add Item Average_4",
+      "en": "Not bad, not bad.",
+      "tr": "Fena değil, fena değil."
+    },
+    {
+      "id": "RogSettlersAddItemAverage_5",
+      "topic": "Rog Settlers Add Item Average_5",
+      "en": "Not bad, not bad.",
+      "tr": "Fena değil, fena değil."
+    },
+    {
+      "id": "RogSettlersAddItemAverage_6",
+      "topic": "Rog Settlers Add Item Average_6",
+      "en": "Not bad, not bad.",
+      "tr": "Fena değil, fena değil."
+    },
+    {
+      "id": "RogSettlersAddItemStrong_Random",
+      "topic": "Rog Settlers Add Item Strong_Random",
+      "en": "This one'll make great dust.",
+      "tr": "Bundan harika toz çıkar."
+    },
+    {
+      "id": "RogSettlersAddItemStrong_2",
+      "topic": "Rog Settlers Add Item Strong_2",
+      "en": "Ho hoh, this one'll make great dust.",
+      "tr": "Ho ho, bundan harika toz çıkar."
+    },
+    {
+      "id": "RogSettlersAddItemStrong_3",
+      "topic": "Rog Settlers Add Item Strong_3",
+      "en": "This one will make great dust.",
+      "tr": "Bundan harika toz çıkacak."
+    },
+    {
+      "id": "RogSettlersAddItemStrong_4",
+      "topic": "Rog Settlers Add Item Strong_4",
+      "en": "This one'll make great dust.",
+      "tr": "Bundan harika toz çıkar."
+    },
+    {
+      "id": "RogSettlersAddItemStrong_5",
+      "topic": "Rog Settlers Add Item Strong_5",
+      "en": "We're going to have fun with that one!",
+      "tr": "Bununla eğleneceğiz!"
+    },
+    {
+      "id": "RogSettlersAddItemStrong_6",
+      "topic": "Rog Settlers Add Item Strong_6",
+      "en": "We're going to have fun with that one!",
+      "tr": "Bununla eğleneceğiz!"
+    },
+    {
+      "id": "RogSettlersAddItemStrong_7",
+      "topic": "Rog Settlers Add Item Strong_7",
+      "en": "We're going to have fun with that one!",
+      "tr": "Bununla eğleneceğiz!"
+    },
+    {
+      "id": "RogSettlersAddItemStrong_8",
+      "topic": "Rog Settlers Add Item Strong_8",
+      "en": "We're going to have fun with that one!",
+      "tr": "Bununla eğleneceğiz!"
+    },
+    {
+      "id": "RogSettlersAddItemPowerful_Random",
+      "topic": "Rog Settlers Add Item Powerful_Random",
+      "en": "Can't wait to break that one down!",
+      "tr": "Bunu parçalamak için sabırsızlanıyorum!"
+    },
+    {
+      "id": "RogSettlersAddItemPowerful_2",
+      "topic": "Rog Settlers Add Item Powerful_2",
+      "en": "Oh hoh hoh hoh! Can't wait to break that one down!",
+      "tr": "Oo ho ho ho! Bunu parçalamak için sabırsızlanıyorum!"
+    },
+    {
+      "id": "RogSettlersAddItemPowerful_3",
+      "topic": "Rog Settlers Add Item Powerful_3",
+      "en": "Ooo, Can't wait to break that one down!",
+      "tr": "Ooo, bunu parçalamak için sabırsızlanıyorum!"
+    },
+    {
+      "id": "RogSettlersAddItemPowerful_4",
+      "topic": "Rog Settlers Add Item Powerful_4",
+      "en": "Let's get melting!",
+      "tr": "Haydi eritelim!"
+    },
+    {
+      "id": "RogSettlersAddItemPowerful_5",
+      "topic": "Rog Settlers Add Item Powerful_5",
+      "en": "Let's get melting!",
+      "tr": "Haydi eritelim!"
+    },
+    {
+      "id": "RogSettlersAddItemPowerful_6",
+      "topic": "Rog Settlers Add Item Powerful_6",
+      "en": "Ho hoh, let's get melting!",
+      "tr": "Ho ho, haydi eritelim!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_Random",
+      "topic": "Rog Settlers Add Item Generic_Random",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_2",
+      "topic": "Rog Settlers Add Item Generic_2",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_3",
+      "topic": "Rog Settlers Add Item Generic_3",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_4",
+      "topic": "Rog Settlers Add Item Generic_4",
+      "en": "That'll do.",
+      "tr": "Olur bu."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_5",
+      "topic": "Rog Settlers Add Item Generic_5",
+      "en": "I'm on it!",
+      "tr": "Hallediyorum!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_6",
+      "topic": "Rog Settlers Add Item Generic_6",
+      "en": "I'm on it!",
+      "tr": "Hallediyorum!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_7",
+      "topic": "Rog Settlers Add Item Generic_7",
+      "en": "I'm on it!",
+      "tr": "Hallediyorum!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_8",
+      "topic": "Rog Settlers Add Item Generic_8",
+      "en": "I'm on it!",
+      "tr": "Hallediyorum!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_9",
+      "topic": "Rog Settlers Add Item Generic_9",
+      "en": "Always a pleasure.",
+      "tr": "Her zaman zevk."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_10",
+      "topic": "Rog Settlers Add Item Generic_10",
+      "en": "Always a pleasure.",
+      "tr": "Her zaman zevk."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_11",
+      "topic": "Rog Settlers Add Item Generic_11",
+      "en": "Always a pleasure.",
+      "tr": "Her zaman zevk."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_12",
+      "topic": "Rog Settlers Add Item Generic_12",
+      "en": "Heh heh, always a pleasure.",
+      "tr": "He he, hep zevk."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_13",
+      "topic": "Rog Settlers Add Item Generic_13",
+      "en": "Things are looking up!",
+      "tr": "İşler düzeliyor!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_14",
+      "topic": "Rog Settlers Add Item Generic_14",
+      "en": "Ho hoh, things are looking up!",
+      "tr": "Ho ho, işler düzeliyor!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_15",
+      "topic": "Rog Settlers Add Item Generic_15",
+      "en": "Things are looking up!",
+      "tr": "İşler düzeliyor!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_16",
+      "topic": "Rog Settlers Add Item Generic_16",
+      "en": "Things are looking up!",
+      "tr": "İşler düzeliyor!"
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_17",
+      "topic": "Rog Settlers Add Item Generic_17",
+      "en": "Onward and upward, as Dannig might say.",
+      "tr": "İleri ve yukarı, Dannig'in dediği gibi."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_18",
+      "topic": "Rog Settlers Add Item Generic_18",
+      "en": "Onward and upward, as Dannig might say.",
+      "tr": "İleri ve yukarı, Dannig'in dediği gibi."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_19",
+      "topic": "Rog Settlers Add Item Generic_19",
+      "en": "Onward and upward, as Dannig might say.",
+      "tr": "İleri ve yukarı, Dannig'in dediği gibi."
+    },
+    {
+      "id": "RogSettlersAddItemGeneric_20",
+      "topic": "Rog Settlers Add Item Generic_20",
+      "en": "Onward and upward, as Dannig might say.",
+      "tr": "İleri ve yukarı, Dannig'in dediği gibi."
+    },
+    {
+      "id": "RogSettlersOnKingsmarch",
+      "topic": "Rog Settlers On Kingsmarch",
+      "en": "When we first arrived, we didn't intend for this to be anything permanent. It was more of a supply dump so we wouldn't have to keep going back to our ship. That was <i>{my} idea. Heh heh! In the course of our expeditions, we built it up bit by bit. Eventually, it felt something like home. People back in Kalguur became interested in joining us, for adventure, opportunity, or freedom. Word must have gotten out, because that's when Johan arrived with the King's charter.",
+      "tr": "İlk geldiğimizde burayı kalıcı bir yer yapmayı düşünmemiştik. Daha çok bir erzak deposuydu; sürekli gemiye dönmek zorunda kalmayalım diye. Bu <i>{benim} fikrimdi. He he! Seferlerimiz boyunca onu parça parça büyüttük. Zamanla yuva gibi bir şey olmaya başladı. Kalguur'daki insanlar maceranın, fırsatın ya da özgürlüğün peşinde bize katılmakla ilgilenmeye başladı. Haber yayılmış olmalı, çünkü Johan tam o sırada Kralın sözleşmesiyle geldi."
+    },
+    {
+      "id": "RogSettlersOnCharter",
+      "topic": "Rog Settlers On Charter",
+      "en": "The charter for Kingsmarch brings many Kalguuran laws to Wraeclast, including our guild associations and criminal penalties. There is very little enforcement for most of it right now... there are only two things on Wraeclast the King seems to truly care about. One of those things is <i>{taxes.} Ugh.",
+      "tr": "Kingsmarch sözleşmesi, loncalarımız ve cezalarımız dahil Kalguur'un birçok yasasını Wraeclast'e getiriyor. Çoğunun şu an pek uygulaması yok... Kralın Wraeclast'te gerçekten umursadığı iki şey var. Bunlardan biri <i>{vergi.} Ugh."
+    },
+    {
+      "id": "RogSettlersOnTaxes",
+      "topic": "Rog Settlers On Taxes",
+      "en": "I like to think I'm a kind man. I mean, don't we all? But these taxes—ooh, I just—no, no, Rog, don't let it get to you... the dream is still alive...",
+      "tr": "Kendimi iyi kalpli biri sayarım. Yani, hepimiz öyle değil miyiz? Ama bu vergiler... ooh, ben sadece... yok yok Rog, kendine dert etme... hayal hâlâ yaşıyor..."
+    },
+    {
+      "id": "RogSettlersExpeditionIntro",
+      "topic": "Rog Settlers Expedition Intro",
+      "en": "Oh, it's you! Hello again. Are you aiding us with our grand quest? Out here, I specialise in logistics and planning. I'll do what I can to support you with my supply skills! From the back. Far from combat.",
+      "tr": "Ah, sensin! Yine merhaba. Büyük görevimizde bize yardım ediyor musun? Burada lojistik ve planlama benim işim. Tedarik becerilerimle elimden geldiğince seni desteklerim! Arkadan. Çatışmadan uzakta."
+    },
+    {
+      "id": "RogSettlersOnKalguurans",
+      "topic": "Rog Settlers On Kalguurans",
+      "en": "Oh, what to say about my people? Many of us here on Wraeclast are in various guilds. I'm in the Meridian Free Traders, the trade guild that executes the King's charter for Kingsmarch. You can't beat our logistics! Heh heh. Dannig is in the Artificers' Guild these days, and, Tujen's a freelance harbourmaster, but he stays close. Gotta keep the family together, you know?",
+      "tr": "Ah, halkım için ne diyeyim? Wraeclast'teki çoğumuz çeşitli loncalardayız. Ben Meridian Free Traders'tayım; Kralın Kingsmarch sözleşmesini yürüten ticaret loncası. Lojistiğimizi kimse geçemez! He he. Dannig bugünlerde Artificers' Guild'de, Tujen de serbest liman kaptanı ama yakınımızda duruyor. Aileyi bir arada tutmak lazım, bilirsin!"
+    },
+    {
+      "id": "RogSettlersGlyph",
+      "topic": "Rog Settlers Glyph",
+      "en": "Rog's Fantastical Items... Rog's Apothecary Extraordinaire... Rog's Rare Amazements... Rog's Amazing Rarities... Rog and Gwennen's Extraordinary Emporium...?",
+      "tr": "Rog'un Muhteşem Eşyaları... Rog'un Üstün Eczanesi... Rog'un Nadide Harikaları... Rog'un Şaşırtıcı Nadirleri... Rog ve Gwennen'in Olağanüstü Pazarı...?"
+    },
+    {
+      "id": "RogSettlersWildBuildShop",
+      "topic": "Rog Settlers Wild Build Shop",
+      "en": "One step closer to the dream.",
+      "tr": "Hayale bir adım daha yaklaştık."
+    },
+    {
+      "id": "RogSettlersWildToHimself_Random",
+      "topic": "Rog Settlers Wild To Himself_Random",
+      "en": "In our next game, I should have them fight one of those 'gods'...",
+      "tr": "Bir sonraki oyunda onları şu 'tanrılardan' biriyle dövüştürmeliyim..."
+    },
+    {
+      "id": "RogSettlersWildToHimself_2",
+      "topic": "Rog Settlers Wild To Himself_2",
+      "en": "Dannig can attend that night, but Tujen can't...",
+      "tr": "Dannig o gece gelebilir ama Tujen gelemez..."
+    },
+    {
+      "id": "RogSettlersWildToHimself_3",
+      "topic": "Rog Settlers Wild To Himself_3",
+      "en": "Tujen can attend <i>{that} night, but Gwennen can't...",
+      "tr": "Tujen <i>{o} gece gelebilir ama Gwennen gelemez..."
+    },
+    {
+      "id": "RogSettlersWildToHimself_4",
+      "topic": "Rog Settlers Wild To Himself_4",
+      "en": "Gwennen can attend the day before, but Dannig can't...",
+      "tr": "Gwennen bir önceki gün gelebilir ama Dannig gelemez..."
+    },
+    {
+      "id": "RogSettlersConvoTujen",
+      "topic": "Rog Settlers Convo Tujen",
+      "en": "Oh, who knows, It's tough getting everyone together at the same time.",
+      "tr": "Ah, kim bilir, herkesi aynı anda bir araya getirmek zor."
+    },
+    {
+      "id": "RogSettlersConvoIslaOne",
+      "topic": "Rog Settlers Convo Isla One",
+      "en": "We do! Would you like to join us? It involves roleplaying.",
+      "tr": "Var! Sen de katılmak ister misin? Rol yapmayı gerektiriyor."
+    },
+    {
+      "id": "RogSettlersConvoIslaTwo",
+      "topic": "Rog Settlers Convo Isla Two",
+      "en": "Uhh... we might be talking about different things.",
+      "tr": "Şey... belki de farklı şeylerden bahsediyoruz."
+    },
+    {
+      "id": "RogSettlersConvoDannig",
+      "topic": "Rog Settlers Convo Dannig",
+      "en": "Oh, you know, one step at a time.",
+      "tr": "Ah, bilirsin, adım adım."
+    },
+    {
+      "id": "RogSettlersOnApproach_Random",
+      "topic": "Rog Settlers On Approach_Random",
+      "en": "Hello!",
+      "tr": "Merhaba!"
+    },
+    {
+      "id": "RogSettlersOnApproach_2",
+      "topic": "Rog Settlers On Approach_2",
+      "en": "Hello!",
+      "tr": "Merhaba!"
+    },
+    {
+      "id": "RogSettlersOnApproach_3",
+      "topic": "Rog Settlers On Approach_3",
+      "en": "Hellooo!",
+      "tr": "Merhabaaa!"
+    },
+    {
+      "id": "RogSettlersOnApproach_4",
+      "topic": "Rog Settlers On Approach_4",
+      "en": "Hello!",
+      "tr": "Merhaba!"
+    },
+    {
+      "id": "RogSettlersOnApproach_5",
+      "topic": "Rog Settlers On Approach_5",
+      "en": "We're always open.",
+      "tr": "Her zaman açığız."
+    },
+    {
+      "id": "RogSettlersOnApproach_6",
+      "topic": "Rog Settlers On Approach_6",
+      "en": "We're always open.",
+      "tr": "Her zaman açığız."
+    },
+    {
+      "id": "RogSettlersOnApproach_7",
+      "topic": "Rog Settlers On Approach_7",
+      "en": "We're always open.",
+      "tr": "Her zaman açığız."
+    },
+    {
+      "id": "RogSettlersOnApproach_8",
+      "topic": "Rog Settlers On Approach_8",
+      "en": "We're always open.",
+      "tr": "Her zaman açığız."
+    },
+    {
+      "id": "RogSettlersOnApproach_9",
+      "topic": "Rog Settlers On Approach_9",
+      "en": "Come on in.",
+      "tr": "Gel, içeri gir."
+    },
+    {
+      "id": "RogSettlersOnApproach_10",
+      "topic": "Rog Settlers On Approach_10",
+      "en": "Come on in.",
+      "tr": "Gel, içeri gir."
+    },
+    {
+      "id": "RogSettlersOnApproach_11",
+      "topic": "Rog Settlers On Approach_11",
+      "en": "Come on in.",
+      "tr": "Gel, içeri gir."
+    },
+    {
+      "id": "RogSettlersOnApproach_12",
+      "topic": "Rog Settlers On Approach_12",
+      "en": "Come on in.",
+      "tr": "Gel, içeri gir."
+    },
+    {
+      "id": "RogSettlersOnApproach_13",
+      "topic": "Rog Settlers On Approach_13",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "RogSettlersOnApproach_14",
+      "topic": "Rog Settlers On Approach_14",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "RogSettlersOnApproach_15",
+      "topic": "Rog Settlers On Approach_15",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "RogSettlersOnApproach_16",
+      "topic": "Rog Settlers On Approach_16",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_Random",
+      "topic": "Rog Settlers On Approach No Shop_Random",
+      "en": "Hello!",
+      "tr": "Merhaba!"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_2",
+      "topic": "Rog Settlers On Approach No Shop_2",
+      "en": "Hello!",
+      "tr": "Merhaba!"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_3",
+      "topic": "Rog Settlers On Approach No Shop_3",
+      "en": "Hellooo!",
+      "tr": "Merhabaaa!"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_4",
+      "topic": "Rog Settlers On Approach No Shop_4",
+      "en": "Hello!",
+      "tr": "Merhaba!"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_5",
+      "topic": "Rog Settlers On Approach No Shop_5",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_6",
+      "topic": "Rog Settlers On Approach No Shop_6",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_7",
+      "topic": "Rog Settlers On Approach No Shop_7",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    },
+    {
+      "id": "RogSettlersOnApproachNoShop_8",
+      "topic": "Rog Settlers On Approach No Shop_8",
+      "en": "What can I do for you?",
+      "tr": "Sana nasıl yardımcı olabilirim?"
+    }
+  ]
+}

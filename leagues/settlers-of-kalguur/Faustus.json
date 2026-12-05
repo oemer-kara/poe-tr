@@ -1,0 +1,1440 @@
+{
+  "npc": "Faustus",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "FaustusSettlersInviteToHideout",
+      "topic": "Faustus Settlers Invite To Hideout",
+      "en": "Are you inviting <i>{me} to work with <i>{you?} Hmm, I suppose I could keep worse company. Why not? Consider me... 'in!'",
+      "tr": "<i>{Beni} <i>{seninle} çalışmaya mı çağırıyorsun? Hmm, daha kötü arkadaşlıklar da kurabilirdim sanırım. Neden olmasın? Beni... 'içeri' say!"
+    },
+    {
+      "id": "FaustusSettlersMeetInHideout",
+      "topic": "Faustus Settlers Meet In Hideout",
+      "en": "It's not the most comfortable hideaway I've ever graced with my presence, but it'll do. We're in this to make money, after all. Nothing else matters.",
+      "tr": "Şimdiye kadar varlığımla şereflendirdiğim en rahat sığınak değil ama idare eder. Sonuçta buradaki amacımız para kazanmak. Başka hiçbir şey önemli değil."
+    },
+    {
+      "id": "FaustusSettlersOnTheRing",
+      "topic": "Faustus Settlers On The Ring",
+      "en": "Yes, it's a beautiful ring, mmm! That's real gold. Inherited it, believe it or not. \r\n\r\n<i>{Are you mad? Get out of here with dangerous questions like that!}",
+      "tr": "Evet, güzel bir yüzük, mmm! Gerçek altın. İnan ya da inanma, miras kaldı.\r\n\r\n<i>{Delirdin mi? Böyle tehlikeli sorularla çek git buradan!}"
+    },
+    {
+      "id": "FaustusSettlersOnOriath",
+      "topic": "Faustus Settlers On Oriath",
+      "en": "With Oriath evacuated, I suppose Kingsmarch is the last bit of civilisation left on Wraeclast. Oh, I <i>{could} go live with the Karui like the rest, but that's just not the way the winds are taking me.",
+      "tr": "Oriath boşaltılınca sanırım Wraeclast'te geriye kalan son medeniyet kırıntısı Kingsmarch. Ah, <i>{gidip} Karui'lerle yaşayabilirdim, herkes gibi, ama rüzgâr beni o yöne esmiyor."
+    },
+    {
+      "id": "FaustusSettlersOnAdmiralty",
+      "topic": "Faustus Settlers On Admiralty",
+      "en": "With Darnaw dead, I've promoted myself to Admiral. Of course, the Oriathan Navy no longer officially exists... damn that Kirac!... so I'll have to make my own. The <i>{Faustian Flotilla!} Admiral Faustus commands boldly from the helm! Oh, yes, it's quite magnificent, I know.",
+      "tr": "Darnaw öldüğüne göre kendimi Amiral ilan ettim. Tabii Oriath Donanması artık resmen yok... o Kirac'a lanet olsun!... o yüzden kendi donanmamı kurmam gerekecek. <i>{Faustian Flotilla!} Amiral Faustus dümenden cesurca komuta ediyor! Ah, evet, bayağı muhteşem, biliyorum."
+    },
+    {
+      "id": "FaustusSettlersOnTheKing",
+      "topic": "Faustus Settlers On The King",
+      "en": "You keep vigilant, exile. Something's afoot, and I feel a sinister shadow over my shoulder that only grows longer with each passing day.",
+      "tr": "Tetikte ol sürgün. Bir iş çeviriliyor ve omzumun üstünde, her geçen gün uzayan uğursuz bir gölge hissediyorum."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_Random",
+      "topic": "Faustus Settlers Order Filled_Random",
+      "en": "There's a fair breeze on the wind today, wouldn't you say, exile?",
+      "tr": "Bugün rüzgârda hoş bir esinti var, değil mi sürgün?"
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_2",
+      "topic": "Faustus Settlers Order Filled_2",
+      "en": "There's a fair breeze on the wind today, wouldn't you say, exile?",
+      "tr": "Bugün rüzgârda hoş bir esinti var, değil mi sürgün?"
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_3",
+      "topic": "Faustus Settlers Order Filled_3",
+      "en": "There's a fair breeze on the wind today, wouldn't you say, exile?",
+      "tr": "Bugün rüzgârda hoş bir esinti var, değil mi sürgün?"
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_4",
+      "topic": "Faustus Settlers Order Filled_4",
+      "en": "The dog is in the henhouse, as a commoner might say.",
+      "tr": "Avam tabiriyle, tilki tavuk kümesinde."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_5",
+      "topic": "Faustus Settlers Order Filled_5",
+      "en": "The dog is in the henhouse, as a commoner might say.",
+      "tr": "Avam tabiriyle, tilki tavuk kümesinde."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_6",
+      "topic": "Faustus Settlers Order Filled_6",
+      "en": "The dog is in the henhouse, as a commoner might say.",
+      "tr": "Avam tabiriyle, tilki tavuk kümesinde."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_7",
+      "topic": "Faustus Settlers Order Filled_7",
+      "en": "You've got affairs you might want to tend.",
+      "tr": "İlgilenmek isteyeceğin işlerin var."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_8",
+      "topic": "Faustus Settlers Order Filled_8",
+      "en": "You've got affairs you might want to tend.",
+      "tr": "İlgilenmek isteyeceğin işlerin var."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_9",
+      "topic": "Faustus Settlers Order Filled_9",
+      "en": "You've got affairs you might want to tend.",
+      "tr": "İlgilenmek isteyeceğin işlerin var."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_10",
+      "topic": "Faustus Settlers Order Filled_10",
+      "en": "Order's in. 'Twas a long journey, but the exchange went well enough.",
+      "tr": "Sipariş geldi. Uzun yolculuktu ama alışveriş yeterince iyi geçti."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_11",
+      "topic": "Faustus Settlers Order Filled_11",
+      "en": "Order's in. 'Twas a long journey, but the exchange went well enough.",
+      "tr": "Sipariş geldi. Uzun yolculuktu ama alışveriş yeterince iyi geçti."
+    },
+    {
+      "id": "FaustusSettlersOrderFilled_12",
+      "topic": "Faustus Settlers Order Filled_12",
+      "en": "Order's in. 'Twas a long journey, but the exchange went well enough.",
+      "tr": "Sipariş geldi. Uzun yolculuktu ama alışveriş yeterince iyi geçti."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_Random",
+      "topic": "Faustus Settlers Place Order_Random",
+      "en": "I'll put the word out.",
+      "tr": "Haberi salarım."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_2",
+      "topic": "Faustus Settlers Place Order_2",
+      "en": "Hmm! I'll put the word out.",
+      "tr": "Hmm! Haberi salarım."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_3",
+      "topic": "Faustus Settlers Place Order_3",
+      "en": "I'll put the word out.",
+      "tr": "Haberi salarım."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_4",
+      "topic": "Faustus Settlers Place Order_4",
+      "en": "All in order. I'll let you know.",
+      "tr": "Her şey yolunda. Haber veririm."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_5",
+      "topic": "Faustus Settlers Place Order_5",
+      "en": "All in order. I'll let you know.",
+      "tr": "Her şey yolunda. Haber veririm."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_6",
+      "topic": "Faustus Settlers Place Order_6",
+      "en": "All in order. I'll let you know.",
+      "tr": "Her şey yolunda. Haber veririm."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_7",
+      "topic": "Faustus Settlers Place Order_7",
+      "en": "We'll make it happen.",
+      "tr": "Yaparız bir şekilde."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_8",
+      "topic": "Faustus Settlers Place Order_8",
+      "en": "We'll make it happen.",
+      "tr": "Yaparız bir şekilde."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_9",
+      "topic": "Faustus Settlers Place Order_9",
+      "en": "We'll make it happen.",
+      "tr": "Yaparız bir şekilde."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_10",
+      "topic": "Faustus Settlers Place Order_10",
+      "en": "Hmm, I should raise my fees.",
+      "tr": "Hmm, ücretlerimi artırmalıyım."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_11",
+      "topic": "Faustus Settlers Place Order_11",
+      "en": "Ugh, I should raise my fees.",
+      "tr": "Ugh, ücretlerimi artırmalıyım."
+    },
+    {
+      "id": "FaustusSettlersPlaceOrder_12",
+      "topic": "Faustus Settlers Place Order_12",
+      "en": "Ugh, I should raise my fees.",
+      "tr": "Ugh, ücretlerimi artırmalıyım."
+    },
+    {
+      "id": "FaustusSettlersGenericInteraction_Random",
+      "topic": "Faustus Settlers Generic Interaction_Random",
+      "en": "The <i>{Fair Marylene} will set sail right away.",
+      "tr": "<i>{Fair Marylene} hemen yelken açacak."
+    },
+    {
+      "id": "FaustusSettlersGenericInteraction_2",
+      "topic": "Faustus Settlers Generic Interaction_2",
+      "en": "The <i>{Fair Marylene} will set sail right away.",
+      "tr": "<i>{Fair Marylene} hemen yelken açacak."
+    },
+    {
+      "id": "FaustusSettlersGenericInteraction_3",
+      "topic": "Faustus Settlers Generic Interaction_3",
+      "en": "The <i>{Fair Marylene} will set sail right away.",
+      "tr": "<i>{Fair Marylene} hemen yelken açacak."
+    },
+    {
+      "id": "FaustusSettlersGenericInteraction_4",
+      "topic": "Faustus Settlers Generic Interaction_4",
+      "en": "Our course is set.",
+      "tr": "Rotamız belirlendi."
+    },
+    {
+      "id": "FaustusSettlersGenericInteraction_5",
+      "topic": "Faustus Settlers Generic Interaction_5",
+      "en": "Our course is set.",
+      "tr": "Rotamız belirlendi."
+    },
+    {
+      "id": "FaustusSettlersGenericInteraction_6",
+      "topic": "Faustus Settlers Generic Interaction_6",
+      "en": "Our course is set.",
+      "tr": "Rotamız belirlendi."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_Random",
+      "topic": "Faustus Settlers Gamble Magic_Random",
+      "en": "Well, it's not <i>{nothing.}",
+      "tr": "Eh, <i>{hiç} yoktan iyi."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_2",
+      "topic": "Faustus Settlers Gamble Magic_2",
+      "en": "Well, it's not <i>{nothing.}",
+      "tr": "Eh, <i>{hiç} yoktan iyi."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_3",
+      "topic": "Faustus Settlers Gamble Magic_3",
+      "en": "Well, it's not <i>{nothing.}",
+      "tr": "Eh, <i>{hiç} yoktan iyi."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_4",
+      "topic": "Faustus Settlers Gamble Magic_4",
+      "en": "Doubt even I could sell <i>{that.}",
+      "tr": "<i>{Bunu} ben bile satabilirim sanmam."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_5",
+      "topic": "Faustus Settlers Gamble Magic_5",
+      "en": "Ugh, doubt even I could sell <i>{that.}",
+      "tr": "Ugh, <i>{bunu} ben bile satabilirim sanmam."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_6",
+      "topic": "Faustus Settlers Gamble Magic_6",
+      "en": "Oh dear, doubt even I could sell <i>{that.}",
+      "tr": "Eyvah, <i>{bunu} ben bile satabilirim sanmam."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_7",
+      "topic": "Faustus Settlers Gamble Magic_7",
+      "en": "Hmm.",
+      "tr": "Hmm."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_8",
+      "topic": "Faustus Settlers Gamble Magic_8",
+      "en": "Ugh.",
+      "tr": "Öf."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_9",
+      "topic": "Faustus Settlers Gamble Magic_9",
+      "en": "Egh.",
+      "tr": "Eh."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_10",
+      "topic": "Faustus Settlers Gamble Magic_10",
+      "en": "Ohh...",
+      "tr": "Ohh..."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_11",
+      "topic": "Faustus Settlers Gamble Magic_11",
+      "en": "Oh no...",
+      "tr": "Ah hayır..."
+    },
+    {
+      "id": "FaustusSettlersGambleMagic_12",
+      "topic": "Faustus Settlers Gamble Magic_12",
+      "en": "Ugh, oh dear.",
+      "tr": "Ugh, eyvah."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_Random",
+      "topic": "Faustus Settlers Gamble Rare_Random",
+      "en": "Not bad. Not bad at all.",
+      "tr": "Fena değil. Hiç fena değil."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_2",
+      "topic": "Faustus Settlers Gamble Rare_2",
+      "en": "Not bad. Hmm! Not bad at all.",
+      "tr": "Fena değil. Hmm! Hiç fena değil."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_3",
+      "topic": "Faustus Settlers Gamble Rare_3",
+      "en": "Not bad. Not bad at all.",
+      "tr": "Fena değil. Hiç fena değil."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_4",
+      "topic": "Faustus Settlers Gamble Rare_4",
+      "en": "Could do worse, exile.",
+      "tr": "Daha kötüsü olabilirdi sürgün."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_5",
+      "topic": "Faustus Settlers Gamble Rare_5",
+      "en": "Could do worse, exile.",
+      "tr": "Daha kötüsü olabilirdi sürgün."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_6",
+      "topic": "Faustus Settlers Gamble Rare_6",
+      "en": "Eh, heh! Could do worse, exile.",
+      "tr": "Eh, heh! Daha kötüsü olabilirdi sürgün."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_7",
+      "topic": "Faustus Settlers Gamble Rare_7",
+      "en": "I'd consider that a win.",
+      "tr": "Ben buna kazanç derim."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_8",
+      "topic": "Faustus Settlers Gamble Rare_8",
+      "en": "I'd consider that a win.",
+      "tr": "Ben buna kazanç derim."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_9",
+      "topic": "Faustus Settlers Gamble Rare_9",
+      "en": "I'd consider that a win.",
+      "tr": "Ben buna kazanç derim."
+    },
+    {
+      "id": "FaustusSettlersGambleRare_10",
+      "topic": "Faustus Settlers Gamble Rare_10",
+      "en": "I'd consider that... a win!",
+      "tr": "Ben buna... kazanç derim!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_Random",
+      "topic": "Faustus Settlers Gamble Unique_Random",
+      "en": "It seems every dog has his day!",
+      "tr": "Görünüşe göre herkesin bir günü gelir!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_2",
+      "topic": "Faustus Settlers Gamble Unique_2",
+      "en": "It seems every dog has his day!",
+      "tr": "Görünüşe göre herkesin bir günü gelir!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_3",
+      "topic": "Faustus Settlers Gamble Unique_3",
+      "en": "It seems every dog has his day! Heh heh heh he!",
+      "tr": "Görünüşe göre herkesin bir günü gelir! He he he he!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_4",
+      "topic": "Faustus Settlers Gamble Unique_4",
+      "en": "Oh hoh, it seems every dog has his day! He he!",
+      "tr": "Oh ho, görünüşe göre herkesin bir günü gelir! He he!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_5",
+      "topic": "Faustus Settlers Gamble Unique_5",
+      "en": "Oh, wish I'd kept that one.",
+      "tr": "Ah, keşke onu elimde tutsaydım."
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_6",
+      "topic": "Faustus Settlers Gamble Unique_6",
+      "en": "Wish I'd kept that one.",
+      "tr": "Keşke onu elimde tutsaydım."
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_7",
+      "topic": "Faustus Settlers Gamble Unique_7",
+      "en": "Ohh, wish I'd kept that one.",
+      "tr": "Ohh, keşke onu elimde tutsaydım."
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_8",
+      "topic": "Faustus Settlers Gamble Unique_8",
+      "en": "It's a gilded wonder!",
+      "tr": "Yaldızlı bir harika bu!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_9",
+      "topic": "Faustus Settlers Gamble Unique_9",
+      "en": "It's a gilded wonder!",
+      "tr": "Yaldızlı bir harika bu!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_10",
+      "topic": "Faustus Settlers Gamble Unique_10",
+      "en": "It's a... gilded wonder!",
+      "tr": "Bu... yaldızlı bir harika!"
+    },
+    {
+      "id": "FaustusSettlersGambleUnique_11",
+      "topic": "Faustus Settlers Gamble Unique_11",
+      "en": "It's a gilded wonder!",
+      "tr": "Yaldızlı bir harika bu!"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_Random",
+      "topic": "Faustus Settlers Open Respec_Random",
+      "en": "Let's fix what's broken!",
+      "tr": "Bozuk olanı onaralım!"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_2",
+      "topic": "Faustus Settlers Open Respec_2",
+      "en": "Let's fix what's broken!",
+      "tr": "Bozuk olanı onaralım!"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_3",
+      "topic": "Faustus Settlers Open Respec_3",
+      "en": "Ahh, let's fix what's broken!",
+      "tr": "Ahh, bozuk olanı onaralım!"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_4",
+      "topic": "Faustus Settlers Open Respec_4",
+      "en": "Nothing is truly set in stone.",
+      "tr": "Hiçbir şey gerçekten taşa kazınmış değildir."
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_5",
+      "topic": "Faustus Settlers Open Respec_5",
+      "en": "Nothing is truly set in stone.",
+      "tr": "Hiçbir şey gerçekten taşa kazınmış değildir."
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_6",
+      "topic": "Faustus Settlers Open Respec_6",
+      "en": "Nothing is truly set in stone.",
+      "tr": "Hiçbir şey gerçekten taşa kazınmış değildir."
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_7",
+      "topic": "Faustus Settlers Open Respec_7",
+      "en": "Let's see what we can do.",
+      "tr": "Bakalım ne yapabiliriz."
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_8",
+      "topic": "Faustus Settlers Open Respec_8",
+      "en": "Let's see what we can do, eh?",
+      "tr": "Bakalım ne yapabiliriz, ha?"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_9",
+      "topic": "Faustus Settlers Open Respec_9",
+      "en": "Let's see what we can do.",
+      "tr": "Bakalım ne yapabiliriz."
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_10",
+      "topic": "Faustus Settlers Open Respec_10",
+      "en": "You don't know what you don't know, now do you, hmm?",
+      "tr": "Bilmediğini bilemezsin, değil mi, hmm?"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_11",
+      "topic": "Faustus Settlers Open Respec_11",
+      "en": "You don't know what you don't know, now do you?",
+      "tr": "Bilmediğini bilemezsin, değil mi?"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_12",
+      "topic": "Faustus Settlers Open Respec_12",
+      "en": "You don't know what you don't know, now do you?",
+      "tr": "Bilmediğini bilemezsin, değil mi?"
+    },
+    {
+      "id": "FaustusSettlersOpenRespec_13",
+      "topic": "Faustus Settlers Open Respec_13",
+      "en": "You don't know what you don't know, now do you?",
+      "tr": "Bilmediğini bilemezsin, değil mi?"
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_Random",
+      "topic": "Faustus Settlers Wild Hideout Idle_Random",
+      "en": "Ohh, It's a bit cold here.",
+      "tr": "Ohh, burası biraz soğuk."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_2",
+      "topic": "Faustus Settlers Wild Hideout Idle_2",
+      "en": "It's a bit cold here.",
+      "tr": "Burası biraz soğuk."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_3",
+      "topic": "Faustus Settlers Wild Hideout Idle_3",
+      "en": "It's a bit cold here, it really is...",
+      "tr": "Burası biraz soğuk, gerçekten soğuk..."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_4",
+      "topic": "Faustus Settlers Wild Hideout Idle_4",
+      "en": "Never have I seen such strange architecture...",
+      "tr": "Böylesine tuhaf bir mimari hiç görmedim..."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_5",
+      "topic": "Faustus Settlers Wild Hideout Idle_5",
+      "en": "Never have I seen such strange architecture...",
+      "tr": "Böylesine tuhaf bir mimari hiç görmedim..."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_6",
+      "topic": "Faustus Settlers Wild Hideout Idle_6",
+      "en": "Never have I seen such strange architecture...",
+      "tr": "Böylesine tuhaf bir mimari hiç görmedim..."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_7",
+      "topic": "Faustus Settlers Wild Hideout Idle_7",
+      "en": "How did they ever find this place?",
+      "tr": "Burayı nasıl bulmuşlar?"
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_8",
+      "topic": "Faustus Settlers Wild Hideout Idle_8",
+      "en": "Oh, how did they ever find this place?",
+      "tr": "Ah, burayı nasıl bulmuşlar?"
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_9",
+      "topic": "Faustus Settlers Wild Hideout Idle_9",
+      "en": "How did they even find this place?",
+      "tr": "Burayı nasıl bulmuş olabilirler?"
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_10",
+      "topic": "Faustus Settlers Wild Hideout Idle_10",
+      "en": "I should have moved to Trarthus.",
+      "tr": "Trarthus'a taşınmalıydım."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_11",
+      "topic": "Faustus Settlers Wild Hideout Idle_11",
+      "en": "Oh, I should have moved to Trarthus.",
+      "tr": "Ah, Trarthus'a taşınmalıydım."
+    },
+    {
+      "id": "FaustusSettlersWildHideoutIdle_12",
+      "topic": "Faustus Settlers Wild Hideout Idle_12",
+      "en": "Oh, I should have moved to Trarthus.",
+      "tr": "Ah, Trarthus'a taşınmalıydım."
+    },
+    {
+      "id": "FaustusSettlersConvoJohanOne",
+      "topic": "Faustus Settlers Convo Johan One",
+      "en": "What's a good and upstanding man of honour like yourself doing in a place like this, Johan?",
+      "tr": "Senin gibi iyi ve namuslu bir şeref adamı burada ne arıyor, Johan?"
+    },
+    {
+      "id": "FaustusSettlersConvoJohanTwo",
+      "topic": "Faustus Settlers Convo Johan Two",
+      "en": "Oh, you're no fun.",
+      "tr": "Ah, hiç eğlenceli değilsin."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_Random",
+      "topic": "Faustus Settlers Wild Tavern Idle_Random",
+      "en": "I spend far too much time here...",
+      "tr": "Burada fazla zaman harcıyorum..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_2",
+      "topic": "Faustus Settlers Wild Tavern Idle_2",
+      "en": "Oh, I spend far too much time here...",
+      "tr": "Ah, burada fazla zaman harcıyorum..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_3",
+      "topic": "Faustus Settlers Wild Tavern Idle_3",
+      "en": "I spend far too much time here...",
+      "tr": "Burada fazla zaman harcıyorum..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_4",
+      "topic": "Faustus Settlers Wild Tavern Idle_4",
+      "en": "The <i>{Fair Marylene} should be sailing high, not stuck here in port!",
+      "tr": "<i>{Fair Marylene} limanda takılı kalmamalı, yelkenleri şişirmeli!"
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_5",
+      "topic": "Faustus Settlers Wild Tavern Idle_5",
+      "en": "The <i>{Fair Marylene} should be sailing high, not stuck here in port!",
+      "tr": "<i>{Fair Marylene} limanda takılı kalmamalı, yelkenleri şişirmeli!"
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_6",
+      "topic": "Faustus Settlers Wild Tavern Idle_6",
+      "en": "The <i>{Fair Marylene} should be sailing high, not stuck here in port!",
+      "tr": "<i>{Fair Marylene} limanda takılı kalmamalı, yelkenleri şişirmeli!"
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_7",
+      "topic": "Faustus Settlers Wild Tavern Idle_7",
+      "en": "Need to find more of those damned exotic coins for the harbourmaster...",
+      "tr": "Liman kaptanı için şu lanet egzotik paralardan daha çok bulmam lazım..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_8",
+      "topic": "Faustus Settlers Wild Tavern Idle_8",
+      "en": "Need to find more of those damn exotic coins for the harbourmaster...",
+      "tr": "Liman kaptanı için şu lanet egzotik paralardan daha çok bulmam lazım..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_9",
+      "topic": "Faustus Settlers Wild Tavern Idle_9",
+      "en": "Need to find more of those damned exotic coins for the harbourmaster...",
+      "tr": "Liman kaptanı için şu lanet egzotik paralardan daha çok bulmam lazım..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_10",
+      "topic": "Faustus Settlers Wild Tavern Idle_10",
+      "en": "Around here, far too much money passes through hands that aren't mine...",
+      "tr": "Buralarda benim olmayan ellerden fazla para geçiyor..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_11",
+      "topic": "Faustus Settlers Wild Tavern Idle_11",
+      "en": "Oh, around here, far too much money passes through hands that aren't mine...",
+      "tr": "Ah, buralarda benim olmayan ellerden fazla para geçiyor..."
+    },
+    {
+      "id": "FaustusSettlersWildTavernIdle_12",
+      "topic": "Faustus Settlers Wild Tavern Idle_12",
+      "en": "Around here, far too much money passes through hands that aren't mine...",
+      "tr": "Buralarda benim olmayan ellerden fazla para geçiyor..."
+    },
+    {
+      "id": "FaustusSettlersConvoRaulfOne",
+      "topic": "Faustus Settlers Convo Raulf One",
+      "en": "Raulf, have a drink with me.",
+      "tr": "Raulf, benimle bir içki iç."
+    },
+    {
+      "id": "FaustusSettlersConvoRaulfTwo",
+      "topic": "Faustus Settlers Convo Raulf Two",
+      "en": "That's... why that's just insane.",
+      "tr": "Bu... bu düpedüz çılgınlık."
+    },
+    {
+      "id": "FaustusSettlersConvoJohanThree",
+      "topic": "Faustus Settlers Convo Johan Three",
+      "en": "No, my good chap, we absolutely do not.",
+      "tr": "Hayır sevgili dostum, kesinlikle ödemiyoruz."
+    },
+    {
+      "id": "FaustusSettlersConvoJohanFour",
+      "topic": "Faustus Settlers Convo Johan Four",
+      "en": "I do not pay taxes to <i>{foreign powers.} I don't even pay taxes to my own people.",
+      "tr": "<i>{Yabancı güçlere} vergi vermem. Kendi halkıma bile vermem."
+    },
+    {
+      "id": "FaustusSettlersConvoJohanFive",
+      "topic": "Faustus Settlers Convo Johan Five",
+      "en": "Yes, the high sea... you can't tax what you can't find.",
+      "tr": "Evet, açık deniz... bulamadığın şeyi vergilendiremezsin."
+    },
+    {
+      "id": "FaustusSettlersConvoTujenOne",
+      "topic": "Faustus Settlers Convo Tujen One",
+      "en": "It pays to be observant.",
+      "tr": "Gözlemci olmak kazandırır."
+    },
+    {
+      "id": "FaustusSettlersConvoIslaOne",
+      "topic": "Faustus Settlers Convo Isla One",
+      "en": "You don't have to... we've met here!",
+      "tr": "Gerek yok... burada tanıştık ya!"
+    },
+    {
+      "id": "FaustusSettlersConvoIslaTwo",
+      "topic": "Faustus Settlers Convo Isla Two",
+      "en": "That's what meeting <i>{is!}",
+      "tr": "Tanışmak <i>{budur!}"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_Random",
+      "topic": "Faustus Settlers Wild Enter Tavern_Random",
+      "en": "Well, look who it is!",
+      "tr": "Vay, kimler gelmiş!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_2",
+      "topic": "Faustus Settlers Wild Enter Tavern_2",
+      "en": "Well, look who it is.",
+      "tr": "Vay, kimler gelmiş."
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_3",
+      "topic": "Faustus Settlers Wild Enter Tavern_3",
+      "en": "Well, look who it is.",
+      "tr": "Vay, kimler gelmiş."
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_4",
+      "topic": "Faustus Settlers Wild Enter Tavern_4",
+      "en": "Well, look who it is.",
+      "tr": "Vay, kimler gelmiş."
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_5",
+      "topic": "Faustus Settlers Wild Enter Tavern_5",
+      "en": "Is that the exile I spy?",
+      "tr": "Gördüğüm sürgün mü?"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_6",
+      "topic": "Faustus Settlers Wild Enter Tavern_6",
+      "en": "Is that the exile I spy?",
+      "tr": "Gördüğüm sürgün mü?"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_7",
+      "topic": "Faustus Settlers Wild Enter Tavern_7",
+      "en": "Is that the exile I spy?",
+      "tr": "Gördüğüm sürgün mü?"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_8",
+      "topic": "Faustus Settlers Wild Enter Tavern_8",
+      "en": "Is that the exile I spy?",
+      "tr": "Gördüğüm sürgün mü?"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_9",
+      "topic": "Faustus Settlers Wild Enter Tavern_9",
+      "en": "Another beer, damnit!",
+      "tr": "Bir bira daha, kahretsin!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_10",
+      "topic": "Faustus Settlers Wild Enter Tavern_10",
+      "en": "Another beer, damnit!",
+      "tr": "Bir bira daha, kahretsin!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_11",
+      "topic": "Faustus Settlers Wild Enter Tavern_11",
+      "en": "Another beer, damnit!",
+      "tr": "Bir bira daha, kahretsin!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_12",
+      "topic": "Faustus Settlers Wild Enter Tavern_12",
+      "en": "Another beer, damnit!",
+      "tr": "Bir bira daha, kahretsin!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_13",
+      "topic": "Faustus Settlers Wild Enter Tavern_13",
+      "en": "Fair weather!",
+      "tr": "Güzel hava!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_14",
+      "topic": "Faustus Settlers Wild Enter Tavern_14",
+      "en": "Fair weather!",
+      "tr": "Güzel hava!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_15",
+      "topic": "Faustus Settlers Wild Enter Tavern_15",
+      "en": "Fair weather!",
+      "tr": "Güzel hava!"
+    },
+    {
+      "id": "FaustusSettlersWildEnterTavern_16",
+      "topic": "Faustus Settlers Wild Enter Tavern_16",
+      "en": "Fair weather!",
+      "tr": "Güzel hava!"
+    },
+    {
+      "id": "FaustusSettlersGlyph",
+      "topic": "Faustus Settlers Glyph",
+      "en": "I want you to know that I share the same concerns. For now, let's play along. We are perfectly positioned to wait and watch. The dark underbelly of civilisation carries with it truths that cannot be obscured by the might of authority. They're all terrified, whether they admit it or not. We'll speak more on this in person. I don't dare put pen to paper on the topic.",
+      "tr": "Aynı kaygıları paylaştığımı bilmeni isterim. Şimdilik oyuna uyalım. Beklemek ve izlemek için mükemmel bir konumdayız. Medeniyetin karanlık karnı, otoritenin gücüyle örtülemeyecek gerçekler taşır. Kabul etsinler etmesinler hepsi dehşet içinde. Bunu yüz yüze daha çok konuşuruz. Bu konuyu kâğıda dökmeye cesaret edemem."
+    },
+    {
+      "id": "Faustus_Async_ListItem_Random",
+      "topic": "Faustus_Async_List Item_Random",
+      "en": "Hopefully, there'll be interest.",
+      "tr": "Umarım ilgi çeker."
+    },
+    {
+      "id": "Faustus_Async_ListItem_2",
+      "topic": "Faustus_Async_List Item_2",
+      "en": "Hopefully, there'll be interest.",
+      "tr": "Umarım ilgi çeker."
+    },
+    {
+      "id": "Faustus_Async_ListItem_3",
+      "topic": "Faustus_Async_List Item_3",
+      "en": "Hopefully, there'll be interest.",
+      "tr": "Umarım ilgi çeker."
+    },
+    {
+      "id": "Faustus_Async_ListItem_4",
+      "topic": "Faustus_Async_List Item_4",
+      "en": "I think I can sell... that.",
+      "tr": "Sanırım... bunu satabilirim."
+    },
+    {
+      "id": "Faustus_Async_ListItem_5",
+      "topic": "Faustus_Async_List Item_5",
+      "en": "I think I can sell... that.",
+      "tr": "Sanırım... bunu satabilirim."
+    },
+    {
+      "id": "Faustus_Async_ListItem_6",
+      "topic": "Faustus_Async_List Item_6",
+      "en": "I think I can sell... that.",
+      "tr": "Sanırım... bunu satabilirim."
+    },
+    {
+      "id": "Faustus_Async_ListItem_7",
+      "topic": "Faustus_Async_List Item_7",
+      "en": "I'll let you know.",
+      "tr": "Haber veririm."
+    },
+    {
+      "id": "Faustus_Async_ListItem_8",
+      "topic": "Faustus_Async_List Item_8",
+      "en": "I'll let you know.",
+      "tr": "Haber veririm."
+    },
+    {
+      "id": "Faustus_Async_ListItem_9",
+      "topic": "Faustus_Async_List Item_9",
+      "en": "I'll let you know.",
+      "tr": "Haber veririm."
+    },
+    {
+      "id": "Faustus_Async_ListItem_10",
+      "topic": "Faustus_Async_List Item_10",
+      "en": "Hmm, really?",
+      "tr": "Hmm, gerçekten mi?"
+    },
+    {
+      "id": "Faustus_Async_ListItem_11",
+      "topic": "Faustus_Async_List Item_11",
+      "en": "Hmm, really?",
+      "tr": "Hmm, gerçekten mi?"
+    },
+    {
+      "id": "Faustus_Async_ListItem_12",
+      "topic": "Faustus_Async_List Item_12",
+      "en": "Hmm, really?",
+      "tr": "Hmm, gerçekten mi?"
+    },
+    {
+      "id": "Faustus_Async_ListItem_13",
+      "topic": "Faustus_Async_List Item_13",
+      "en": "At that price?",
+      "tr": "Bu fiyata mı?"
+    },
+    {
+      "id": "Faustus_Async_ListItem_14",
+      "topic": "Faustus_Async_List Item_14",
+      "en": "At that price?",
+      "tr": "Bu fiyata mı?"
+    },
+    {
+      "id": "Faustus_Async_ListItem_15",
+      "topic": "Faustus_Async_List Item_15",
+      "en": "At that price?",
+      "tr": "Bu fiyata mı?"
+    },
+    {
+      "id": "Faustus_Async_PriceLower_Random",
+      "topic": "Faustus_Async_Price Lower_Random",
+      "en": "Fair enough.",
+      "tr": "Adil."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_2",
+      "topic": "Faustus_Async_Price Lower_2",
+      "en": "Fair enough.",
+      "tr": "Adil."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_3",
+      "topic": "Faustus_Async_Price Lower_3",
+      "en": "Fair enough.",
+      "tr": "Adil."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_4",
+      "topic": "Faustus_Async_Price Lower_4",
+      "en": "Not selling, was it?",
+      "tr": "Satılmıyormuş, öyle mi?"
+    },
+    {
+      "id": "Faustus_Async_PriceLower_5",
+      "topic": "Faustus_Async_Price Lower_5",
+      "en": "Not selling, was it?",
+      "tr": "Satılmıyormuş, öyle mi?"
+    },
+    {
+      "id": "Faustus_Async_PriceLower_6",
+      "topic": "Faustus_Async_Price Lower_6",
+      "en": "Not selling, was it?",
+      "tr": "Satılmıyormuş, öyle mi?"
+    },
+    {
+      "id": "Faustus_Async_PriceLower_7",
+      "topic": "Faustus_Async_Price Lower_7",
+      "en": "I'll update that.",
+      "tr": "Güncellerim."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_8",
+      "topic": "Faustus_Async_Price Lower_8",
+      "en": "I'll update that.",
+      "tr": "Güncellerim."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_9",
+      "topic": "Faustus_Async_Price Lower_9",
+      "en": "I'll update that.",
+      "tr": "Güncellerim."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_10",
+      "topic": "Faustus_Async_Price Lower_10",
+      "en": "Thought so.",
+      "tr": "Tahmin etmiştim."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_11",
+      "topic": "Faustus_Async_Price Lower_11",
+      "en": "Thought so.",
+      "tr": "Tahmin etmiştim."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_12",
+      "topic": "Faustus_Async_Price Lower_12",
+      "en": "Thought so.",
+      "tr": "Tahmin etmiştim."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_13",
+      "topic": "Faustus_Async_Price Lower_13",
+      "en": "We'll find a buyer eventually.",
+      "tr": "Er geç bir alıcı çıkar."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_14",
+      "topic": "Faustus_Async_Price Lower_14",
+      "en": "We'll find a buyer eventually.",
+      "tr": "Er geç bir alıcı çıkar."
+    },
+    {
+      "id": "Faustus_Async_PriceLower_15",
+      "topic": "Faustus_Async_Price Lower_15",
+      "en": "We'll find a buyer eventually.",
+      "tr": "Er geç bir alıcı çıkar."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_Random",
+      "topic": "Faustus_Async_Price Higher_Random",
+      "en": "Why not go even higher?",
+      "tr": "Daha da yükseğe çıksak?"
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_2",
+      "topic": "Faustus_Async_Price Higher_2",
+      "en": "Why not go even higher?",
+      "tr": "Daha da yükseğe çıksak?"
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_3",
+      "topic": "Faustus_Async_Price Higher_3",
+      "en": "Why not go even higher?",
+      "tr": "Daha da yükseğe çıksak?"
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_4",
+      "topic": "Faustus_Async_Price Higher_4",
+      "en": "Makes sense.",
+      "tr": "Mantıklı."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_5",
+      "topic": "Faustus_Async_Price Higher_5",
+      "en": "Makes sense.",
+      "tr": "Mantıklı."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_6",
+      "topic": "Faustus_Async_Price Higher_6",
+      "en": "Makes sense.",
+      "tr": "Mantıklı."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_7",
+      "topic": "Faustus_Async_Price Higher_7",
+      "en": "Gouge those rubes, I say.",
+      "tr": "Ben derim ki şu bön adamları iyice soyalım."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_8",
+      "topic": "Faustus_Async_Price Higher_8",
+      "en": "Gouge those rubes, I say.",
+      "tr": "Ben derim ki şu bön adamları iyice soyalım."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_9",
+      "topic": "Faustus_Async_Price Higher_9",
+      "en": "Gouge those rubes, I say.",
+      "tr": "Ben derim ki şu bön adamları iyice soyalım."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_10",
+      "topic": "Faustus_Async_Price Higher_10",
+      "en": "Noted.",
+      "tr": "Not edildi."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_11",
+      "topic": "Faustus_Async_Price Higher_11",
+      "en": "Noted.",
+      "tr": "Not edildi."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_12",
+      "topic": "Faustus_Async_Price Higher_12",
+      "en": "Noted.",
+      "tr": "Not edildi."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_13",
+      "topic": "Faustus_Async_Price Higher_13",
+      "en": "Higher and higher.",
+      "tr": "Yukarı, daha yukarı."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_14",
+      "topic": "Faustus_Async_Price Higher_14",
+      "en": "Higher and higher.",
+      "tr": "Yukarı, daha yukarı."
+    },
+    {
+      "id": "Faustus_Async_PriceHigher_15",
+      "topic": "Faustus_Async_Price Higher_15",
+      "en": "Higher and higher.",
+      "tr": "Yukarı, daha yukarı."
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_Random",
+      "topic": "Faustus_Async_Sold In Zone_Random",
+      "en": "We've made a sale!",
+      "tr": "Satış yaptık!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_2",
+      "topic": "Faustus_Async_Sold In Zone_2",
+      "en": "We've made a sale!",
+      "tr": "Satış yaptık!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_3",
+      "topic": "Faustus_Async_Sold In Zone_3",
+      "en": "We've made a sale!",
+      "tr": "Satış yaptık!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_4",
+      "topic": "Faustus_Async_Sold In Zone_4",
+      "en": "That's it! Sold!",
+      "tr": "İşte bu! Satıldı!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_5",
+      "topic": "Faustus_Async_Sold In Zone_5",
+      "en": "That's it! Sold!",
+      "tr": "İşte bu! Satıldı!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_6",
+      "topic": "Faustus_Async_Sold In Zone_6",
+      "en": "That's it! Sold!",
+      "tr": "İşte bu! Satıldı!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_7",
+      "topic": "Faustus_Async_Sold In Zone_7",
+      "en": "A deal is struck!",
+      "tr": "Anlaşma tamam!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_8",
+      "topic": "Faustus_Async_Sold In Zone_8",
+      "en": "A deal is struck!",
+      "tr": "Anlaşma tamam!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_9",
+      "topic": "Faustus_Async_Sold In Zone_9",
+      "en": "A deal is struck!",
+      "tr": "Anlaşma tamam!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_10",
+      "topic": "Faustus_Async_Sold In Zone_10",
+      "en": "Another customer satisfied.",
+      "tr": "Bir müşteri daha memnun."
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_11",
+      "topic": "Faustus_Async_Sold In Zone_11",
+      "en": "Another customer satisfied.",
+      "tr": "Bir müşteri daha memnun."
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_12",
+      "topic": "Faustus_Async_Sold In Zone_12",
+      "en": "Our empire grows!",
+      "tr": "İmparatorluğumuz büyüyor!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_13",
+      "topic": "Faustus_Async_Sold In Zone_13",
+      "en": "Our empire grows!",
+      "tr": "İmparatorluğumuz büyüyor!"
+    },
+    {
+      "id": "Faustus_Async_SoldInZone_14",
+      "topic": "Faustus_Async_Sold In Zone_14",
+      "en": "Our empire grows!",
+      "tr": "İmparatorluğumuz büyüyor!"
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_Random",
+      "topic": "Faustus_Async_Sold Out Of Zone_Random",
+      "en": "You've had a sale, exile.",
+      "tr": "Bir satışın oldu sürgün."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_2",
+      "topic": "Faustus_Async_Sold Out Of Zone_2",
+      "en": "You've had a sale, exile.",
+      "tr": "Bir satışın oldu sürgün."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_3",
+      "topic": "Faustus_Async_Sold Out Of Zone_3",
+      "en": "You've had a sale, exile.",
+      "tr": "Bir satışın oldu sürgün."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_4",
+      "topic": "Faustus_Async_Sold Out Of Zone_4",
+      "en": "Sold something while you were gone.",
+      "tr": "Sen yokken bir şey sattım."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_5",
+      "topic": "Faustus_Async_Sold Out Of Zone_5",
+      "en": "Sold something while you were gone.",
+      "tr": "Sen yokken bir şey sattım."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_6",
+      "topic": "Faustus_Async_Sold Out Of Zone_6",
+      "en": "Sold something while you were gone.",
+      "tr": "Sen yokken bir şey sattım."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_7",
+      "topic": "Faustus_Async_Sold Out Of Zone_7",
+      "en": "I've got some wealth for you.",
+      "tr": "Sana biraz servet getirdim."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_8",
+      "topic": "Faustus_Async_Sold Out Of Zone_8",
+      "en": "I've got some wealth for you.",
+      "tr": "Sana biraz servet getirdim."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_9",
+      "topic": "Faustus_Async_Sold Out Of Zone_9",
+      "en": "We've made a trade.",
+      "tr": "Bir takas yaptık."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_10",
+      "topic": "Faustus_Async_Sold Out Of Zone_10",
+      "en": "We've made a trade.",
+      "tr": "Bir takas yaptık."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_11",
+      "topic": "Faustus_Async_Sold Out Of Zone_11",
+      "en": "We've made a trade.",
+      "tr": "Bir takas yaptık."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_12",
+      "topic": "Faustus_Async_Sold Out Of Zone_12",
+      "en": "Check in with me when you have a moment.",
+      "tr": "Vaktin olunca bana uğra."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_13",
+      "topic": "Faustus_Async_Sold Out Of Zone_13",
+      "en": "Check in with me when you have a moment.",
+      "tr": "Vaktin olunca bana uğra."
+    },
+    {
+      "id": "Faustus_Async_SoldOutOfZone_14",
+      "topic": "Faustus_Async_Sold Out Of Zone_14",
+      "en": "Check in with me when you have a moment.",
+      "tr": "Vaktin olunca bana uğra."
+    },
+    {
+      "id": "Faustus_Async_Buy_Random",
+      "topic": "Faustus_Async_Buy_Random",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Faustus_Async_Buy_2",
+      "topic": "Faustus_Async_Buy_2",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Faustus_Async_Buy_3",
+      "topic": "Faustus_Async_Buy_3",
+      "en": "Done.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "Faustus_Async_Buy_4",
+      "topic": "Faustus_Async_Buy_4",
+      "en": "No takebacks.",
+      "tr": "İade yok."
+    },
+    {
+      "id": "Faustus_Async_Buy_5",
+      "topic": "Faustus_Async_Buy_5",
+      "en": "No takebacks.",
+      "tr": "İade yok."
+    },
+    {
+      "id": "Faustus_Async_Buy_6",
+      "topic": "Faustus_Async_Buy_6",
+      "en": "No takebacks.",
+      "tr": "İade yok."
+    },
+    {
+      "id": "Faustus_Async_Buy_7",
+      "topic": "Faustus_Async_Buy_7",
+      "en": "Really? Alright.",
+      "tr": "Gerçekten mi? Peki."
+    },
+    {
+      "id": "Faustus_Async_Buy_8",
+      "topic": "Faustus_Async_Buy_8",
+      "en": "Really? Alright.",
+      "tr": "Gerçekten mi? Peki."
+    },
+    {
+      "id": "Faustus_Async_Buy_9",
+      "topic": "Faustus_Async_Buy_9",
+      "en": "Really? Alright.",
+      "tr": "Gerçekten mi? Peki."
+    },
+    {
+      "id": "Faustus_Async_Buy_10",
+      "topic": "Faustus_Async_Buy_10",
+      "en": "Heh.",
+      "tr": "Heh."
+    },
+    {
+      "id": "Faustus_Async_Buy_11",
+      "topic": "Faustus_Async_Buy_11",
+      "en": "Heh.",
+      "tr": "Heh."
+    },
+    {
+      "id": "Faustus_Async_Buy_12",
+      "topic": "Faustus_Async_Buy_12",
+      "en": "Heh.",
+      "tr": "Heh."
+    },
+    {
+      "id": "Faustus_Async_Buy_13",
+      "topic": "Faustus_Async_Buy_13",
+      "en": "Enjoy that.",
+      "tr": "Keyfini çıkar."
+    },
+    {
+      "id": "Faustus_Async_Buy_14",
+      "topic": "Faustus_Async_Buy_14",
+      "en": "Enjoy that.",
+      "tr": "Keyfini çıkar."
+    },
+    {
+      "id": "Faustus_Async_Buy_15",
+      "topic": "Faustus_Async_Buy_15",
+      "en": "Enjoy that.",
+      "tr": "Keyfini çıkar."
+    },
+    {
+      "id": "Faustus_Async_Delist_Random",
+      "topic": "Faustus_Async_Delist_Random",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Faustus_Async_Delist_2",
+      "topic": "Faustus_Async_Delist_2",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Faustus_Async_Delist_3",
+      "topic": "Faustus_Async_Delist_3",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "Faustus_Async_Delist_4",
+      "topic": "Faustus_Async_Delist_4",
+      "en": "That was never going to sell anyway.",
+      "tr": "Zaten satılacak değildi."
+    },
+    {
+      "id": "Faustus_Async_Delist_5",
+      "topic": "Faustus_Async_Delist_5",
+      "en": "That was never going to sell anyway.",
+      "tr": "Zaten satılacak değildi."
+    },
+    {
+      "id": "Faustus_Async_Delist_6",
+      "topic": "Faustus_Async_Delist_6",
+      "en": "That was never going to sell anyway.",
+      "tr": "Zaten satılacak değildi."
+    },
+    {
+      "id": "Faustus_Async_Delist_7",
+      "topic": "Faustus_Async_Delist_7",
+      "en": "Change your mind, eh?",
+      "tr": "Fikrini mi değiştirdin, ha?"
+    },
+    {
+      "id": "Faustus_Async_Delist_8",
+      "topic": "Faustus_Async_Delist_8",
+      "en": "Change your mind, eh?",
+      "tr": "Fikrini mi değiştirdin, ha?"
+    },
+    {
+      "id": "Faustus_Async_Delist_9",
+      "topic": "Faustus_Async_Delist_9",
+      "en": "Change your mind, eh?",
+      "tr": "Fikrini mi değiştirdin, ha?"
+    },
+    {
+      "id": "Faustus_Async_Delist_10",
+      "topic": "Faustus_Async_Delist_10",
+      "en": "What? Are you sure?",
+      "tr": "Ne? Emin misin?"
+    },
+    {
+      "id": "Faustus_Async_Delist_11",
+      "topic": "Faustus_Async_Delist_11",
+      "en": "What? Are you sure?",
+      "tr": "Ne? Emin misin?"
+    },
+    {
+      "id": "Faustus_Async_Delist_12",
+      "topic": "Faustus_Async_Delist_12",
+      "en": "What? Are you sure?",
+      "tr": "Ne? Emin misin?"
+    },
+    {
+      "id": "Faustus_Async_Delist_13",
+      "topic": "Faustus_Async_Delist_13",
+      "en": "Fine. Fine.",
+      "tr": "Peki. Peki."
+    },
+    {
+      "id": "Faustus_Async_Delist_14",
+      "topic": "Faustus_Async_Delist_14",
+      "en": "Fine. Fine.",
+      "tr": "Peki. Peki."
+    },
+    {
+      "id": "Faustus_Async_Delist_15",
+      "topic": "Faustus_Async_Delist_15",
+      "en": "Fine. Fine.",
+      "tr": "Peki. Peki."
+    },
+    {
+      "id": "Faustus_InviteToHideout",
+      "topic": "Faustus_Invite To Hideout",
+      "en": "A <i>{hideout?} Been many years since I operated as a common scallywag. I'll do it! See you there.",
+      "tr": "Bir <i>{sığınak} mı? Sıradan bir külhanbeyi gibi iş yapmayalı yıllar oldu. Kabul! Orada görüşürüz."
+    },
+    {
+      "id": "Faustus_CommentInHideout",
+      "topic": "Faustus_Comment In Hideout",
+      "en": "So this is home away from home, is it? Any port in a storm, I suppose...",
+      "tr": "Demek evimizin dışındaki evimiz burası, öyle mi? Fırtınada her liman limandır sanırım..."
+    },
+    {
+      "id": "Faustus_OnAsyncTrade",
+      "topic": "Faustus_On Async Trade",
+      "en": "As part of my growing little empire, I must also be seen doing legitimate business. The <i>{Fair Marylene} sails anywhere and everywhere, so, if you have cargo you'd like to buy or sell... come to me. I'll handle all the shipping and communications. I won't even charge you full price, since you're doing such important work.",
+      "tr": "Büyüyen küçük imparatorluğumun bir parçası olarak meşru iş yaparken de görülmem lazım. <i>{Fair Marylene} her yere, her yöne yelken açar; yani alıp satmak istediğin bir yükün varsa... bana gel. Bütün nakliyeyi ve haberleşmeyi ben hallederim. Hatta tam fiyat bile almam, çünkü böyle önemli bir iş yapıyorsun."
+    }
+  ]
+}

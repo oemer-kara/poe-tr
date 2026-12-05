@@ -1,0 +1,876 @@
+{
+  "npc": "Sonja",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "SonjaIntro",
+      "topic": "Sonja Intro",
+      "en": "So this is Wraeclast, eh? Strangely warm and humid here, at least compared to back home. Might be better for growin', but we'll see about that. Name's Sonja, and I'm here to help manage the farming.",
+      "tr": "Demek Wraeclast burası. Yurttakine göre garip bir sıcaklık ve nem var. Ekim için daha iyi olabilir ama bakacağız. Adım Sonja, buraya çiftçiliği yönetmeye geldim."
+    },
+    {
+      "id": "SonjaIntroNotBuilt",
+      "topic": "Sonja Intro Not Built",
+      "en": "This soil. It should be barren. It's sandy. It's clay. All my experience farming tells me this spot should be lifeless. And yet... the plants, they grow. They even thrive. We should till, and sow. I am very intrigued to discover the secrets of this land. You, native, can call me Sonja. If you'll invest in the proper tools, I'll be farming here, and if anyone else wants to help, well, that's on them.",
+      "tr": "Bu toprak. Çorak olmalı. Kumlu. Killi. Çiftçilik tecrübemin hepsi bu yerin cansız olması gerektiğini söylüyor. Ama bitkiler büyüyor. Hatta gürbüz büyüyor. Sürmeli, ekmeliyiz. Bu toprağın sırlarını öğrenmek beni çok meraklandırıyor. Sen yerli, bana Sonja diyebilirsin. Doğru aletlere yatırım yaparsan burada çiftçilik yapacağım, başka kim yardım etmek isterse, o onun işi."
+    },
+    {
+      "id": "SonjaIntroBuilt",
+      "topic": "Sonja Intro Built",
+      "en": "This soil. It should be barren. It's sandy. It's clay. All my experience farming tells me this spot should be lifeless. And yet... the plants, they grow. They even thrive... I am very intrigued to discover the secrets of this land. You, native, can call me Sonja. I'll be farming here, and if anyone else wants to help, well, that's on them.",
+      "tr": "Bu toprak. Çorak olmalı. Kumlu. Killi. Çiftçilik tecrübemin hepsi bu yerin cansız olması gerektiğini söylüyor. Ama bitkiler büyüyor. Hatta gürbüz büyüyor... Bu toprağın sırlarını öğrenmek beni çok meraklandırıyor. Sen yerli, bana Sonja diyebilirsin. Burada çiftçilik yapacağım, başka kim yardım etmek isterse, o onun işi."
+    },
+    {
+      "id": "SonjaInvestFarming",
+      "topic": "Sonja Invest Farming",
+      "en": "We all need to eat. With the proper tools, I can get to work right away. I don't really see any other choice here.",
+      "tr": "Hepimizin yemesi lazım. Doğru aletlerle hemen işe koyulabilirim. Burada başka seçenek göremiyorum."
+    },
+    {
+      "id": "SonjaOnHerself",
+      "topic": "Sonja On Herself",
+      "en": "That is my name here, because I have chosen it. I choose to leave behind that which I was, for it was assigned to me. Forced, not given. Family names are the ties that bind.",
+      "tr": "Burada adım bu, çünkü onu ben seçtim. Olduğum şeyi geride bırakmayı seçiyorum, çünkü o bana verilmişti. Zorla, bağışlanmadan. Soyadları insanı bağlayan zincirlerdir."
+    },
+    {
+      "id": "SonjaOnTheSoil",
+      "topic": "Sonja On The Soil",
+      "en": "I have come to learn more about the land's bounty. Far beneath the sand and clay, there is a hidden layer of volcanic soils, and a thick band of ash. These are rich and fertile deposits. Given our distance from the mountains on Tujen's map, I have no doubt that something terrible ravaged this land a very long time ago. Middengard is mostly comprised of volcanoes, but none like this. I am surprised there are people still present on Wraeclast after what must have happened...",
+      "tr": "Bu toprağın bereketini öğrenmeye geldim. Kumun ve kilin çok altında volkanik topraklardan gizli bir katman ve kalın bir kül tabakası var. Bunlar zengin, verimli yataklar. Tujen'in haritasındaki dağlara uzaklığımıza bakılırsa, çok çok eskiden bu toprağı korkunç bir şeyin kasıp kavurduğundan şüphem yok. Middengard çoğunlukla volkanlardan oluşur ama hiçbiri böyle değil. Olanlardan sonra Wraeclast'te hâlâ insan kalmasına şaşırıyorum..."
+    },
+    {
+      "id": "SonjaAfterOshabi",
+      "topic": "Sonja After Oshabi",
+      "en": "This Oshabi you met... this Lifeforce she spoke of... it confirms something I have come to suspect. The plants here do not grow as they should. I do not mean the bounty we have discovered. What we grow is not the same as it would be back home. It is not the same between harvests, nor even between individual plants. The differences are small, but ever-present. Wraeclast is a land of change. Given that we farmers specialise in long-term predictability, I am very concerned for the future. There is also the question... we, too, grow and change. Will <i>{our} children be subject to the same vicissitudes?",
+      "tr": "Tanıştığın bu Oshabi... bahsettiği bu Yaşam Gücü... şüphelenmeye başladığım bir şeyi doğruluyor. Buradaki bitkiler olması gerektiği gibi büyümüyor. Bulduğumuz bereketi kastetmiyorum. Yetiştirdiğimiz şey memlekette yetişecek olandan farklı. Hasatlar arasında da aynı değil, tek tek bitkiler arasında bile. Farklar küçük ama her zaman var. Wraeclast değişim diyarı. Biz çiftçiler uzun vadeli öngörülebilirlikte uzmanlaştığımıza göre geleceğe dair çok endişeliyim. Bir de şu soru var... biz de büyüyüp değişiyoruz. <i>{Bizim} çocuklarımız da aynı hallere mi tabi olacak?"
+    },
+    {
+      "id": "SonjaOnKingsmarch",
+      "topic": "Sonja On Kingsmarch",
+      "en": "I'd rather work than stand around gossiping, if that's alright.",
+      "tr": "Dedikodu yapmak yerine çalışmayı tercih ederim, sakıncası yoksa."
+    },
+    {
+      "id": "SonjaWildNotEnoughMoney_Random",
+      "topic": "Sonja Wild Not Enough Money_Random",
+      "en": "Hah... I ain't got enough for that, friend.",
+      "tr": "Hah... buna yetecek param yok, dostum."
+    },
+    {
+      "id": "SonjaWildNotEnoughMoney_2",
+      "topic": "Sonja Wild Not Enough Money_2",
+      "en": "Ain't got enough for that, friend.",
+      "tr": "Buna yetecek param yok, dostum."
+    },
+    {
+      "id": "SonjaWildNotEnoughMoney_3",
+      "topic": "Sonja Wild Not Enough Money_3",
+      "en": "Ain't got enough for that, friend.",
+      "tr": "Buna yetecek param yok, dostum."
+    },
+    {
+      "id": "SonjaWildBuildFarm",
+      "topic": "Sonja Wild Build Farm",
+      "en": "Let's see what we can grow in this strange land.",
+      "tr": "Bu garip toprakta neler yetişecek bakalım."
+    },
+    {
+      "id": "SonjaWildUnlockFarming",
+      "topic": "Sonja Wild Unlock Farming",
+      "en": "Understood. I'll get to it.",
+      "tr": "Anlaşıldı. İşe koyuluyorum."
+    },
+    {
+      "id": "SonjaWildUpgradeCropThree_Random",
+      "topic": "Sonja Wild Upgrade Crop Three_Random",
+      "en": "Pumpkins aren't my favourite, but the people love 'em.",
+      "tr": "Balkabaklarını pek sevmem ama halk bayılıyor."
+    },
+    {
+      "id": "SonjaWildUpgradePlotNumberOne",
+      "topic": "Sonja Wild Upgrade Plot Number One",
+      "en": "We'll scrape out some more space.",
+      "tr": "Biraz daha yer açarız."
+    },
+    {
+      "id": "SonjaWildUpgradeWorkerSpeedOne",
+      "topic": "Sonja Wild Upgrade Worker Speed One",
+      "en": "Toil is good for the heart.",
+      "tr": "Emek yüreğe iyi gelir."
+    },
+    {
+      "id": "SonjaWildUpgradeCropFour",
+      "topic": "Sonja Wild Upgrade Crop Four",
+      "en": "Orgourd comes from the sea. It should take to the sandy soil.",
+      "tr": "Orgourd denizden gelir. Kumlu toprağa uyum sağlamalı."
+    },
+    {
+      "id": "SonjaWildUpgradePlotNumberTwo",
+      "topic": "Sonja Wild Upgrade Plot Number Two",
+      "en": "More plots, more work. Great.",
+      "tr": "Daha çok parsel, daha çok iş. Harika."
+    },
+    {
+      "id": "SonjaWildUpgradeCropFive",
+      "topic": "Sonja Wild Upgrade Crop Five",
+      "en": "Blue Zanthimum is very fickle. We shall see...",
+      "tr": "Blue Zanthimum çok kaprisli. Göreceğiz..."
+    },
+    {
+      "id": "SonjaWildUpgradeWorkerSpeedTwo",
+      "topic": "Sonja Wild Upgrade Worker Speed Two",
+      "en": "We're getting more efficient with our work now.",
+      "tr": "İşimizde artık daha verimliyiz."
+    },
+    {
+      "id": "SonjaWildUpgradeYieldPerDifferentCrop",
+      "topic": "Sonja Wild Upgrade Yield Per Different Crop",
+      "en": "A rotation system will benefit our yields.",
+      "tr": "Nöbetleşe ekim düzeni verimimize yarar."
+    },
+    {
+      "id": "SonjaWildUpgradePlotNumberThree",
+      "topic": "Sonja Wild Upgrade Plot Number Three",
+      "en": "Now, we're a proper farm.",
+      "tr": "Şimdi düzgün bir çiftlik olduk."
+    },
+    {
+      "id": "SonjaWildUpgradeYieldPerAdjacentCrop",
+      "topic": "Sonja Wild Upgrade Yield Per Adjacent Crop",
+      "en": "It's all about cross-pollination. It shouldn't work like this, but here... it does.",
+      "tr": "Hepsi çapraz tozlaşmayla ilgili. Böyle işlememesi gerekir ama burada... işliyor."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_Random",
+      "topic": "Sonja Wild Assign Mediocre_Random",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_2",
+      "topic": "Sonja Wild Assign Mediocre_2",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_3",
+      "topic": "Sonja Wild Assign Mediocre_3",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_4",
+      "topic": "Sonja Wild Assign Mediocre_4",
+      "en": "Alright.",
+      "tr": "Peki."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_5",
+      "topic": "Sonja Wild Assign Mediocre_5",
+      "en": "Ugh.. I'll have to train 'em.",
+      "tr": "Ugh.. Onları eğitmem gerekecek."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_6",
+      "topic": "Sonja Wild Assign Mediocre_6",
+      "en": "Ugh.. I'll have to train 'em.",
+      "tr": "Ugh.. Onları eğitmem gerekecek."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_7",
+      "topic": "Sonja Wild Assign Mediocre_7",
+      "en": "I'll have to train 'em.",
+      "tr": "Onları eğitmem gerekecek."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_8",
+      "topic": "Sonja Wild Assign Mediocre_8",
+      "en": "You're the boss.",
+      "tr": "Patron sensin."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_9",
+      "topic": "Sonja Wild Assign Mediocre_9",
+      "en": "You're the boss.",
+      "tr": "Patron sensin."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_10",
+      "topic": "Sonja Wild Assign Mediocre_10",
+      "en": "You're the boss.",
+      "tr": "Patron sensin."
+    },
+    {
+      "id": "SonjaWildAssignMediocre_11",
+      "topic": "Sonja Wild Assign Mediocre_11",
+      "en": "You're the boss.",
+      "tr": "Patron sensin."
+    },
+    {
+      "id": "SonjaWildAssignGood_Random",
+      "topic": "Sonja Wild Assign Good_Random",
+      "en": "Fine by me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "SonjaWildAssignGood_2",
+      "topic": "Sonja Wild Assign Good_2",
+      "en": "Fine by me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "SonjaWildAssignGood_3",
+      "topic": "Sonja Wild Assign Good_3",
+      "en": "Fine by me.",
+      "tr": "Bana uyar."
+    },
+    {
+      "id": "SonjaWildAssignGood_4",
+      "topic": "Sonja Wild Assign Good_4",
+      "en": "Hm! Fine by me.",
+      "tr": "Hm! Bana uyar."
+    },
+    {
+      "id": "SonjaWildAssignGood_5",
+      "topic": "Sonja Wild Assign Good_5",
+      "en": "That'll work.",
+      "tr": "İş görür."
+    },
+    {
+      "id": "SonjaWildAssignGood_6",
+      "topic": "Sonja Wild Assign Good_6",
+      "en": "That'll work.",
+      "tr": "İş görür."
+    },
+    {
+      "id": "SonjaWildAssignGood_7",
+      "topic": "Sonja Wild Assign Good_7",
+      "en": "That'll work.",
+      "tr": "İş görür."
+    },
+    {
+      "id": "SonjaWildAssignGood_8",
+      "topic": "Sonja Wild Assign Good_8",
+      "en": "Hmm... that'll work.",
+      "tr": "Hmm... bu iş görür."
+    },
+    {
+      "id": "SonjaWildAssignGood_9",
+      "topic": "Sonja Wild Assign Good_9",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "SonjaWildAssignGood_10",
+      "topic": "Sonja Wild Assign Good_10",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "SonjaWildAssignGood_11",
+      "topic": "Sonja Wild Assign Good_11",
+      "en": "Okay.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "SonjaWildAssignGood_12",
+      "topic": "Sonja Wild Assign Good_12",
+      "en": "Heh! Okay.",
+      "tr": "Heh! Tamam."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_Random",
+      "topic": "Sonja Wild Assign Amazing_Random",
+      "en": "Huh, not bad.",
+      "tr": "Ha, fena değil."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_2",
+      "topic": "Sonja Wild Assign Amazing_2",
+      "en": "Huh, not bad.",
+      "tr": "Ha, fena değil."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_3",
+      "topic": "Sonja Wild Assign Amazing_3",
+      "en": "Not bad.",
+      "tr": "Fena değil."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_4",
+      "topic": "Sonja Wild Assign Amazing_4",
+      "en": "Huh, not bad.",
+      "tr": "Ha, fena değil."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_5",
+      "topic": "Sonja Wild Assign Amazing_5",
+      "en": "Good turn.",
+      "tr": "İyi hamle."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_6",
+      "topic": "Sonja Wild Assign Amazing_6",
+      "en": "Good turn.",
+      "tr": "İyi hamle."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_7",
+      "topic": "Sonja Wild Assign Amazing_7",
+      "en": "Good turn.",
+      "tr": "İyi hamle."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_8",
+      "topic": "Sonja Wild Assign Amazing_8",
+      "en": "Good turn.",
+      "tr": "İyi hamle."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_9",
+      "topic": "Sonja Wild Assign Amazing_9",
+      "en": "We'll get along.",
+      "tr": "Anlaşırız."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_10",
+      "topic": "Sonja Wild Assign Amazing_10",
+      "en": "We'll get along.",
+      "tr": "Anlaşırız."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_11",
+      "topic": "Sonja Wild Assign Amazing_11",
+      "en": "Ha ha ha! We'll get along.",
+      "tr": "Ha ha ha! Anlaşırız."
+    },
+    {
+      "id": "SonjaWildAssignAmazing_12",
+      "topic": "Sonja Wild Assign Amazing_12",
+      "en": "We'll get along.",
+      "tr": "Anlaşırız."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_Random",
+      "topic": "Sonja Wild Remove Mediocre_Random",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_2",
+      "topic": "Sonja Wild Remove Mediocre_2",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_3",
+      "topic": "Sonja Wild Remove Mediocre_3",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_4",
+      "topic": "Sonja Wild Remove Mediocre_4",
+      "en": "Good.",
+      "tr": "İyi."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_5",
+      "topic": "Sonja Wild Remove Mediocre_5",
+      "en": "Fine.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_6",
+      "topic": "Sonja Wild Remove Mediocre_6",
+      "en": "Fine.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_7",
+      "topic": "Sonja Wild Remove Mediocre_7",
+      "en": "Fine.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_8",
+      "topic": "Sonja Wild Remove Mediocre_8",
+      "en": "Fine.",
+      "tr": "Tamam."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_9",
+      "topic": "Sonja Wild Remove Mediocre_9",
+      "en": "Faster on my own, anyway.",
+      "tr": "Tek başıma zaten daha hızlıyım."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_10",
+      "topic": "Sonja Wild Remove Mediocre_10",
+      "en": "Faster on my own, anyway.",
+      "tr": "Tek başıma zaten daha hızlıyım."
+    },
+    {
+      "id": "SonjaWildRemoveMediocre_11",
+      "topic": "Sonja Wild Remove Mediocre_11",
+      "en": "Faster on my own, anyway.",
+      "tr": "Tek başıma zaten daha hızlıyım."
+    },
+    {
+      "id": "SonjaWildRemoveGood_Random",
+      "topic": "Sonja Wild Remove Good_Random",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "SonjaWildRemoveGood_2",
+      "topic": "Sonja Wild Remove Good_2",
+      "en": "Hmm... so it goes.",
+      "tr": "Hmm... hayat böyle."
+    },
+    {
+      "id": "SonjaWildRemoveGood_3",
+      "topic": "Sonja Wild Remove Good_3",
+      "en": "Heh... so it goes.",
+      "tr": "Heh... hayat böyle."
+    },
+    {
+      "id": "SonjaWildRemoveGood_4",
+      "topic": "Sonja Wild Remove Good_4",
+      "en": "So it goes.",
+      "tr": "İş böyle."
+    },
+    {
+      "id": "SonjaWildRemoveGood_5",
+      "topic": "Sonja Wild Remove Good_5",
+      "en": "Seasonal help goes with the weather.",
+      "tr": "Mevsimlik yardım havayla birlikte gider."
+    },
+    {
+      "id": "SonjaWildRemoveGood_6",
+      "topic": "Sonja Wild Remove Good_6",
+      "en": "Seasonal help goes with the weather.",
+      "tr": "Mevsimlik yardım havayla birlikte gider."
+    },
+    {
+      "id": "SonjaWildRemoveGood_7",
+      "topic": "Sonja Wild Remove Good_7",
+      "en": "Seasonal help goes with the weather.",
+      "tr": "Mevsimlik yardım havayla birlikte gider."
+    },
+    {
+      "id": "SonjaWildRemoveGood_8",
+      "topic": "Sonja Wild Remove Good_8",
+      "en": "Ha ha! Seasonal help goes with the weather.",
+      "tr": "Ha ha! Mevsimlik yardım havayla birlikte gider."
+    },
+    {
+      "id": "SonjaWildRemoveGood_9",
+      "topic": "Sonja Wild Remove Good_9",
+      "en": "Ah, alright.",
+      "tr": "Ah, peki."
+    },
+    {
+      "id": "SonjaWildRemoveGood_10",
+      "topic": "Sonja Wild Remove Good_10",
+      "en": "Ah, alright.",
+      "tr": "Ah, peki."
+    },
+    {
+      "id": "SonjaWildRemoveGood_11",
+      "topic": "Sonja Wild Remove Good_11",
+      "en": "Ah, alright.",
+      "tr": "Ah, peki."
+    },
+    {
+      "id": "SonjaWildRemoveGood_12",
+      "topic": "Sonja Wild Remove Good_12",
+      "en": "Ah, alright.",
+      "tr": "Ah, peki."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_Random",
+      "topic": "Sonja Wild Remove Amazing_Random",
+      "en": "Shame.",
+      "tr": "Yazık."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_2",
+      "topic": "Sonja Wild Remove Amazing_2",
+      "en": "Ahh, shame.",
+      "tr": "Ahh, yazık."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_3",
+      "topic": "Sonja Wild Remove Amazing_3",
+      "en": "Shame.",
+      "tr": "Yazık."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_4",
+      "topic": "Sonja Wild Remove Amazing_4",
+      "en": "Shame.",
+      "tr": "Yazık."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_5",
+      "topic": "Sonja Wild Remove Amazing_5",
+      "en": "Oh, wasn't all bad.",
+      "tr": "Ah, hepsi kötü değildi."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_6",
+      "topic": "Sonja Wild Remove Amazing_6",
+      "en": "Oh, wasn't all bad.",
+      "tr": "Ah, hepsi kötü değildi."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_7",
+      "topic": "Sonja Wild Remove Amazing_7",
+      "en": "Wasn't all bad.",
+      "tr": "Hepsi kötü değildi."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_8",
+      "topic": "Sonja Wild Remove Amazing_8",
+      "en": "Oh, wasn't all bad.",
+      "tr": "Ah, hepsi kötü değildi."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_9",
+      "topic": "Sonja Wild Remove Amazing_9",
+      "en": "Good orgourd, that one.",
+      "tr": "İyi orgourd'du o."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_10",
+      "topic": "Sonja Wild Remove Amazing_10",
+      "en": "Good orgourd, that one.",
+      "tr": "İyi orgourd'du o."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_11",
+      "topic": "Sonja Wild Remove Amazing_11",
+      "en": "Good orgourd, that one.",
+      "tr": "İyi orgourd'du o."
+    },
+    {
+      "id": "SonjaWildRemoveAmazing_12",
+      "topic": "Sonja Wild Remove Amazing_12",
+      "en": "Good orgourd, that one.",
+      "tr": "İyi orgourd'du o."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_Random",
+      "topic": "Sonja Wild Idle Workers_Random",
+      "en": "You've saddled me with idle hands. Pay somebody.",
+      "tr": "Başıma boş eller bağladın. Birine maaşını öde."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_2",
+      "topic": "Sonja Wild Idle Workers_2",
+      "en": "You've saddled me with idle hands. Pay somebody.",
+      "tr": "Başıma boş eller bağladın. Birine maaşını öde."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_3",
+      "topic": "Sonja Wild Idle Workers_3",
+      "en": "You've saddled me with idle hands. Pay somebody.",
+      "tr": "Başıma boş eller bağladın. Birine maaşını öde."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_4",
+      "topic": "Sonja Wild Idle Workers_4",
+      "en": "You've saddled me with idle hands. Pay somebody.",
+      "tr": "Başıma boş eller bağladın. Birine maaşını öde."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_5",
+      "topic": "Sonja Wild Idle Workers_5",
+      "en": "There's no gold to pay the farmers.",
+      "tr": "Çiftçilere ödenecek altın yok."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_6",
+      "topic": "Sonja Wild Idle Workers_6",
+      "en": "There's no gold to pay the farmers.",
+      "tr": "Çiftçilere ödenecek altın yok."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_7",
+      "topic": "Sonja Wild Idle Workers_7",
+      "en": "There's no gold to pay the farmers.",
+      "tr": "Çiftçilere ödenecek altın yok."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_8",
+      "topic": "Sonja Wild Idle Workers_8",
+      "en": "Need a few Dinars for wages.",
+      "tr": "Maaşlar için birkaç Dinar lazım."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_9",
+      "topic": "Sonja Wild Idle Workers_9",
+      "en": "Need a few Dinars for wages.",
+      "tr": "Maaşlar için birkaç Dinar lazım."
+    },
+    {
+      "id": "SonjaWildIdleWorkers_10",
+      "topic": "Sonja Wild Idle Workers_10",
+      "en": "Need a few Dinars for wages.",
+      "tr": "Maaşlar için birkaç Dinar lazım."
+    },
+    {
+      "id": "SonjaWildHarvestReady_Random",
+      "topic": "Sonja Wild Harvest Ready_Random",
+      "en": "Got some to pick up.",
+      "tr": "Alınacak biraz mal var."
+    },
+    {
+      "id": "SonjaWildHarvestReady_2",
+      "topic": "Sonja Wild Harvest Ready_2",
+      "en": "Got some to pick up.",
+      "tr": "Alınacak biraz mal var."
+    },
+    {
+      "id": "SonjaWildHarvestReady_3",
+      "topic": "Sonja Wild Harvest Ready_3",
+      "en": "Got some to pick up.",
+      "tr": "Alınacak biraz mal var."
+    },
+    {
+      "id": "SonjaWildHarvestReady_4",
+      "topic": "Sonja Wild Harvest Ready_4",
+      "en": "Bring in the harvest, why don't ya?",
+      "tr": "Hasadı getirsene, ne duruyorsun?"
+    },
+    {
+      "id": "SonjaWildHarvestReady_5",
+      "topic": "Sonja Wild Harvest Ready_5",
+      "en": "Bring in the harvest, why don't ya?",
+      "tr": "Hasadı getirsene, ne duruyorsun?"
+    },
+    {
+      "id": "SonjaWildHarvestReady_6",
+      "topic": "Sonja Wild Harvest Ready_6",
+      "en": "Bring in the harvest, why don't ya?",
+      "tr": "Hasadı getirsene, ne duruyorsun?"
+    },
+    {
+      "id": "SonjaWildHarvestReady_7",
+      "topic": "Sonja Wild Harvest Ready_7",
+      "en": "The fruits of our hard work are ready for <i>{you} to enjoy.",
+      "tr": "Emeğimizin meyveleri <i>{senin} tadını çıkarman için hazır."
+    },
+    {
+      "id": "SonjaWildHarvestReady_8",
+      "topic": "Sonja Wild Harvest Ready_8",
+      "en": "The fruits of our hard work are ready for <i>{you} to enjoy.",
+      "tr": "Emeğimizin meyveleri <i>{senin} tadını çıkarman için hazır."
+    },
+    {
+      "id": "SonjaWildHarvestReady_9",
+      "topic": "Sonja Wild Harvest Ready_9",
+      "en": "The fruits of our hard work are ready for you to enjoy.",
+      "tr": "Emeğimizin meyveleri senin tadını çıkarman için hazır."
+    },
+    {
+      "id": "SonjaConvoToHerself_Random",
+      "topic": "Sonja Convo To Herself_Random",
+      "en": "Fair weather today.",
+      "tr": "Bugün hava güzel."
+    },
+    {
+      "id": "SonjaConvoToHerself_2",
+      "topic": "Sonja Convo To Herself_2",
+      "en": "Fair weather today.",
+      "tr": "Bugün hava güzel."
+    },
+    {
+      "id": "SonjaConvoToHerself_3",
+      "topic": "Sonja Convo To Herself_3",
+      "en": "Hmm... fair weather today.",
+      "tr": "Hmm... bugün hava güzel."
+    },
+    {
+      "id": "SonjaConvoToHerself_4",
+      "topic": "Sonja Convo To Herself_4",
+      "en": "Strange crops...",
+      "tr": "Garip ürünler..."
+    },
+    {
+      "id": "SonjaConvoToHerself_5",
+      "topic": "Sonja Convo To Herself_5",
+      "en": "Strange crops...",
+      "tr": "Garip ürünler..."
+    },
+    {
+      "id": "SonjaConvoToHerself_6",
+      "topic": "Sonja Convo To Herself_6",
+      "en": "Strange crops...",
+      "tr": "Garip ürünler..."
+    },
+    {
+      "id": "SonjaConvoToHerself_7",
+      "topic": "Sonja Convo To Herself_7",
+      "en": "Hmm... strange crops...",
+      "tr": "Hmm... garip ürünler..."
+    },
+    {
+      "id": "SonjaConvoToHerself_8",
+      "topic": "Sonja Convo To Herself_8",
+      "en": "It's good to be free.",
+      "tr": "Özgür olmak güzel."
+    },
+    {
+      "id": "SonjaConvoToHerself_9",
+      "topic": "Sonja Convo To Herself_9",
+      "en": "It's good to be free.",
+      "tr": "Özgür olmak güzel."
+    },
+    {
+      "id": "SonjaConvoToHerself_10",
+      "topic": "Sonja Convo To Herself_10",
+      "en": "It's good to be free.",
+      "tr": "Özgür olmak güzel."
+    },
+    {
+      "id": "SonjaConvoToHerself_11",
+      "topic": "Sonja Convo To Herself_11",
+      "en": "I don't care if you <i>{can} hear me, you bastard. What more can you possibly do to me.",
+      "tr": "Beni <i>{duyabilirsin} umurumda değil alçak. Bana daha ne yapabilirsin ki?"
+    },
+    {
+      "id": "SonjaConvoToHerself_12",
+      "topic": "Sonja Convo To Herself_12",
+      "en": "I don't care if you <i>{can} hear me, you bastard. What more can you possibly do to me.",
+      "tr": "Beni <i>{duyabilirsin} umurumda değil alçak. Bana daha ne yapabilirsin ki?"
+    },
+    {
+      "id": "SonjaConvoToHerself_13",
+      "topic": "Sonja Convo To Herself_13",
+      "en": "I don't care if you can hear me, you bastard. What more can you possibly do to me.",
+      "tr": "Beni duyabilirsin umurumda değil alçak. Bana daha ne yapabilirsin ki?"
+    },
+    {
+      "id": "SonjaConvoWithTujenOne",
+      "topic": "Sonja Convo With Tujen One",
+      "en": "With farm work, there are no days off.",
+      "tr": "Çiftlik işinde izin günü olmaz."
+    },
+    {
+      "id": "SonjaConvoWithTujenTwo",
+      "topic": "Sonja Convo With Tujen Two",
+      "en": "Heheh... buy me a drink, and I'll show you.",
+      "tr": "Hehe... bana bir içki ısmarla, göstereyim."
+    },
+    {
+      "id": "SonjaConvoWithIslaOne",
+      "topic": "Sonja Convo With Isla One",
+      "en": "That ramshackle auto-planter of yours just scratched the dirt around, Isla. Didn't do a lick of good.",
+      "tr": "Şu derme çatma otomatik ekicin sadece toprağı eşeledi, Isla. Zerre faydası olmadı."
+    },
+    {
+      "id": "SonjaConvoWithIslaTwo",
+      "topic": "Sonja Convo With Isla Two",
+      "en": "A reactor? Didn't you already—",
+      "tr": "Reaktör mü? Sen zaten—"
+    },
+    {
+      "id": "SonjaWildOnApproach_Random",
+      "topic": "Sonja Wild On Approach_Random",
+      "en": "Eh.",
+      "tr": "Eh."
+    },
+    {
+      "id": "SonjaWildOnApproach_2",
+      "topic": "Sonja Wild On Approach_2",
+      "en": "Eh.",
+      "tr": "Eh."
+    },
+    {
+      "id": "SonjaWildOnApproach_3",
+      "topic": "Sonja Wild On Approach_3",
+      "en": "Eh.",
+      "tr": "Eh."
+    },
+    {
+      "id": "SonjaWildOnApproach_4",
+      "topic": "Sonja Wild On Approach_4",
+      "en": "Eh.",
+      "tr": "Eh."
+    },
+    {
+      "id": "SonjaWildOnApproach_5",
+      "topic": "Sonja Wild On Approach_5",
+      "en": "Ah.",
+      "tr": "Ah."
+    },
+    {
+      "id": "SonjaWildOnApproach_6",
+      "topic": "Sonja Wild On Approach_6",
+      "en": "Ah.",
+      "tr": "Ah."
+    },
+    {
+      "id": "SonjaWildOnApproach_7",
+      "topic": "Sonja Wild On Approach_7",
+      "en": "Ah.",
+      "tr": "Ah."
+    },
+    {
+      "id": "SonjaWildOnApproach_8",
+      "topic": "Sonja Wild On Approach_8",
+      "en": "Ah.",
+      "tr": "Ah."
+    },
+    {
+      "id": "SonjaWildOnApproach_9",
+      "topic": "Sonja Wild On Approach_9",
+      "en": "Hmm.",
+      "tr": "Hmm."
+    },
+    {
+      "id": "SonjaWildOnApproach_10",
+      "topic": "Sonja Wild On Approach_10",
+      "en": "Hmm.",
+      "tr": "Hmm."
+    },
+    {
+      "id": "SonjaWildOnApproach_11",
+      "topic": "Sonja Wild On Approach_11",
+      "en": "Hmm.",
+      "tr": "Hmm."
+    },
+    {
+      "id": "SonjaWildOnApproach_12",
+      "topic": "Sonja Wild On Approach_12",
+      "en": "Hmm.",
+      "tr": "Hmm."
+    },
+    {
+      "id": "SonjaWildOnApproach_13",
+      "topic": "Sonja Wild On Approach_13",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "SonjaWildOnApproach_14",
+      "topic": "Sonja Wild On Approach_14",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "SonjaWildOnApproach_15",
+      "topic": "Sonja Wild On Approach_15",
+      "en": "Yes?",
+      "tr": "Evet?"
+    },
+    {
+      "id": "SonjaGlyph",
+      "topic": "Sonja Glyph",
+      "en": "I should start a journal... tomorrow.",
+      "tr": "Bir günlük tutmalıyım... yarın."
+    }
+  ]
+}

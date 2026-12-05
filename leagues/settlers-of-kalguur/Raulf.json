@@ -1,0 +1,576 @@
+{
+  "npc": "Raulf",
+  "league": "settlers-of-kalguur",
+  "dialogues": [
+    {
+      "id": "RaulfOnBlackKnight",
+      "topic": "Raulf On Black Knight",
+      "en": "The legendary Black Knight is <i>{here?} On this forsaken continent? I grew up hearing tales of his mysterious appearances... he's supposedly been around for centuries. Oh, I simply must reach out. Pulling off that kind of hire would certainly be a Bounty Rune on my family mantle! But what job is prestigious enough for the <i>{Black Knight?} Certainly not a miner, nor a farmer. Smelter? No. Disenchanter? Mm... no. I doubt he has engineering skills. Maybe a recruiter? Haha, wait, no, that's <i>{my} job! He'll have to guard our shipping lanes. Yes! No one would dare interfere with a Kingsmarch shipment if the Black Knight himself was out there on the high seas! Now, what would a figure like him want for payment? Hmm... everyone's got a price...",
+      "tr": "Efsanevi Kara Şövalye <i>{burada mı?} Şu lanetli kıtada? Gizemli görünüşleri hakkındaki hikâyelerle büyüdüm... güya yüzyıllardır ortalıkta. Ah, mutlaka ulaşmalıyım. Böyle bir adamı işe almak ailemin şömine rafı için tam bir Bolluk Rünü olurdu! Ama <i>{Kara Şövalye'ye} yakışacak itibarda hangi iş var? Madenci olmaz, çiftçi hiç olmaz. Eritici mi? Hayır. Büyü bozan mı? Mm... hayır. Mühendislik becerisi olduğundan şüpheliyim. İşe alım uzmanı belki? Haha, dur, yok, o <i>{benim} işim! Nakliye hatlarımızı koruyacak. Evet! Kara Şövalye'nin kendisi açık denizlerde olsa hiç kimse Kingsmarch sevkiyatına bulaşmaya cesaret edemez! Peki onun gibi birinin ücret olarak istediği ne olur? Hmm... herkesin bir fiyatı var..."
+    },
+    {
+      "id": "RaulfOnSasan",
+      "topic": "Raulf On Sasan",
+      "en": "It's horrible, how Sasan conducts himself. He could be getting far richer by working here, for us! I've reached out, but I've yet to hear back. I have to wonder if he's reading any of my letters at all! If he did, he would understand my impeccable explanation of his best options. It's simply absurd to remain a bandit, when there are so many opportunities here in Kingsmarch!",
+      "tr": "Sasan'ın kendini nasıl yönettiği korkunç. Burada, bizim için çalışsa çok daha zengin olabilirdi! Ulaşmaya çalıştım ama henüz cevap alamadım. Mektuplarımdan herhangi birini okuyor mu, merak ediyorum! Okusa, en iyi seçeneklerine dair kusursuz açıklamamı anlardı. Kingsmarch'ta bunca fırsat varken haydut kalmak düpedüz saçma!"
+    },
+    {
+      "id": "RaulfOnValerius",
+      "topic": "Raulf On Valerius",
+      "en": "Faustus insists I not hire Admiral Valerius. I don't normally take advice from outside the recruiting business, but some of the stories he has told me chill me to the bone. So, I suppose this Valerius fellow will simply have to remain freelance. Pity for him.",
+      "tr": "Faustus, Amiral Valerius'u işe almamam konusunda ısrar ediyor. Normalde işe alım dışından tavsiye almam ama bana anlattığı bazı hikâyeler iliklerimi dondurdu. Yani sanırım bu Valerius serbest çalışmaya devam edecek. Onun için yazık."
+    },
+    {
+      "id": "RaulfOnTavern",
+      "topic": "Raulf On Tavern",
+      "en": "It's not the most auspicious office I've worked in, but it certainly puts me face-to-face with the people of Kingsmarch. I consider it an opportunity!",
+      "tr": "Şimdiye kadar çalıştığım en hayırlı ofis değil ama beni Kingsmarch halkıyla yüz yüze getiriyor. Bunu bir fırsat sayıyorum!"
+    },
+    {
+      "id": "RaulfOnTheGuilds",
+      "topic": "Raulf On The Guilds",
+      "en": "Things operate rather loosely here, but back home, almost all official business is done through one or more guilds. Eh, for example, you cannot simply open up a shop and start selling goods. All designated locations for shops have a process that must be undertaken. There are a set number, and they are all currently licensed to major merchants. Every few years, a new license is created, and bid upon by interested parties. Those without the familial wealth to get 'in on the game,' so to speak, may consider moving across the world to new lands, where regulations are not so strict. It's the best argument in favour of a move to Kingsmarch. Bring your family, start a new life!",
+      "tr": "Burada işler biraz gevşek yürüyor ama memlekette neredeyse bütün resmî işler bir ya da birkaç lonca üzerinden yürür. Yani mesela öylece dükkân açıp mal satamazsın. Dükkân için belirlenmiş her yerin geçilmesi gereken bir süreci var. Sayıları sabit ve hepsi şu an büyük tüccarlara ruhsatlı. Birkaç yılda bir yeni bir ruhsat çıkarılır ve ilgililer için ihaleye açılır. Aile serveti olmayıp 'oyuna giremeyenler' kuralların bu kadar sıkı olmadığı yeni diyarlara, dünyanın öbür ucuna taşınmayı düşünebilir. Kingsmarch'a taşınmak için en güçlü argüman bu. Ailenle gel, yeni bir hayata başla!"
+    },
+    {
+      "id": "RaulfWildOfferRecruitment",
+      "topic": "Raulf Wild Offer Recruitment",
+      "en": "Here is our initial batch of potential recruits. Let me know who you'd like to hire.",
+      "tr": "İşte ilk işe alım aday grubumuz. Kimi işe almak istediğini söyle."
+    },
+    {
+      "id": "RaulfWildReactToRecruitment",
+      "topic": "Raulf Wild React To Recruitment",
+      "en": "Great! It's that simple. Now, you can assign them to the role you'd like them to fill.",
+      "tr": "Harika! O kadar basit. Şimdi onları doldurmasını istediğin göreve atayabilirsin."
+    },
+    {
+      "id": "RaulfWildShowRecruits_Random",
+      "topic": "Raulf Wild Show Recruits_Random",
+      "en": "Here's a list of workers who are interested in a new life in Kingsmarch!",
+      "tr": "İşte Kingsmarch'ta yeni bir hayat isteyen işçilerin listesi!"
+    },
+    {
+      "id": "RaulfWildShowRecruits_2",
+      "topic": "Raulf Wild Show Recruits_2",
+      "en": "Here's a list of workers who are already interested!",
+      "tr": "İşte hâlihazırda ilgilenen işçilerin listesi!"
+    },
+    {
+      "id": "RaulfWildShowRecruits_3",
+      "topic": "Raulf Wild Show Recruits_3",
+      "en": "Here's a list of workers who are already interested!",
+      "tr": "İşte hâlihazırda ilgilenen işçilerin listesi!"
+    },
+    {
+      "id": "RaulfWildUnlockRecruitment",
+      "topic": "Raulf Wild Unlock Recruitment",
+      "en": "I've got quite the list of workers already eager to sign up!",
+      "tr": "İmza atmaya şimdiden hevesli epey işçi listem var!"
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeSmeltingAndFarming",
+      "topic": "Raulf Wild Recruit Upgrade Smelting And Farming",
+      "en": "With investments in my outreach, I'm certain we'll start attracting new talent!",
+      "tr": "Tanıtım çalışmalarıma yapılan yatırımlarla yeni yeteneklerin gelmeye başlayacağından eminim!"
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeMaxVillagersOne",
+      "topic": "Raulf Wild Recruit Upgrade Max Villagers One",
+      "en": "Housing is crucial to making Kingsmarch a desirable place to work and live.",
+      "tr": "Barınma, Kingsmarch'ı çalışmak ve yaşamak için cazip bir yer yapmanın anahtarı."
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeNumberOne",
+      "topic": "Raulf Wild Recruit Upgrade Number One",
+      "en": "Oh, how I do love paperwork!",
+      "tr": "Ah, evrak işini ne kadar seviyorum!"
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeDisenchanting",
+      "topic": "Raulf Wild Recruit Upgrade Disenchanting",
+      "en": "Maybe we can get some specialists in for Rog.",
+      "tr": "Belki Rog için birkaç uzman getirebiliriz."
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeMaxVillagersTwo",
+      "topic": "Raulf Wild Recruit Upgrade Max Villagers Two",
+      "en": "At what point do I upgrade our designation from an 'outpost' to a 'town'?",
+      "tr": "Bizi 'karakol' olmaktan 'kasaba' statüsüne ne zaman çıkaracağım?"
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeMapRunning",
+      "topic": "Raulf Wild Recruit Upgrade Map Running",
+      "en": "The boldest and the brightest would be fools to work anywhere else!",
+      "tr": "En cesurlar ve en parlaklar başka yerde çalışsa aptallık etmiş olur!"
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeNumberTwo",
+      "topic": "Raulf Wild Recruit Upgrade Number Two",
+      "en": "Ah, more paperwork... not to worry! I can handle it.",
+      "tr": "Ah, daha çok evrak işi... aldırma! Hallederim."
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeMaxVillagersThree",
+      "topic": "Raulf Wild Recruit Upgrade Max Villagers Three",
+      "en": "Forget 'town,' soon I can call this place a 'city'!",
+      "tr": "'Kasaba'yı boş ver, yakında burayı 'şehir' diyebilirim!"
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeRank",
+      "topic": "Raulf Wild Recruit Upgrade Rank",
+      "en": "We have enough investment here to attract the best of the best.",
+      "tr": "Buraya yeterince yatırım yapıldı, artık en iyilerin en iyisini çekebiliriz."
+    },
+    {
+      "id": "RaulfWildRecruitUpgradeReducedReroll",
+      "topic": "Raulf Wild Recruit Upgrade Reduced Reroll",
+      "en": "We've got labourers and specialists practically banging our door down. We're the talk of Wraeclast!",
+      "tr": "İşçiler ve uzmanlar kapımızı neredeyse kıracak. Wraeclast'in dilindeyiz!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_Random",
+      "topic": "Raulf Wild On Recruit_Random",
+      "en": "I'll get right on that paperwork!",
+      "tr": "Hemen evrak işine geçiyorum!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_2",
+      "topic": "Raulf Wild On Recruit_2",
+      "en": "I'll get right on that paperwork!",
+      "tr": "Hemen evrak işine geçiyorum!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_3",
+      "topic": "Raulf Wild On Recruit_3",
+      "en": "They can start immediately, and I'll get everything filled out later.",
+      "tr": "Hemen başlayabilirler, her şeyi sonra doldururum."
+    },
+    {
+      "id": "RaulfWildOnRecruit_4",
+      "topic": "Raulf Wild On Recruit_4",
+      "en": "They can start immediately, and I'll get everything filled out later.",
+      "tr": "Hemen başlayabilirler, her şeyi sonra doldururum."
+    },
+    {
+      "id": "RaulfWildOnRecruit_5",
+      "topic": "Raulf Wild On Recruit_5",
+      "en": "Our team continues to grow!",
+      "tr": "Ekibimiz büyümeye devam ediyor!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_6",
+      "topic": "Raulf Wild On Recruit_6",
+      "en": "Our team continues to grow!",
+      "tr": "Ekibimiz büyümeye devam ediyor!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_7",
+      "topic": "Raulf Wild On Recruit_7",
+      "en": "Great choice!",
+      "tr": "Harika seçim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_8",
+      "topic": "Raulf Wild On Recruit_8",
+      "en": "Great choice!",
+      "tr": "Harika seçim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_9",
+      "topic": "Raulf Wild On Recruit_9",
+      "en": "One more for Kingsmarch!",
+      "tr": "Kingsmarch için bir kişi daha!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_10",
+      "topic": "Raulf Wild On Recruit_10",
+      "en": "One more for Kingsmarch!",
+      "tr": "Kingsmarch için bir kişi daha!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_11",
+      "topic": "Raulf Wild On Recruit_11",
+      "en": "Promising pick!",
+      "tr": "Umut vadeden seçim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_12",
+      "topic": "Raulf Wild On Recruit_12",
+      "en": "Promising pick!",
+      "tr": "Umut vadeden seçim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_13",
+      "topic": "Raulf Wild On Recruit_13",
+      "en": "Couldn't have chosen better myself!",
+      "tr": "Ben bile bundan iyisini seçemezdim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_14",
+      "topic": "Raulf Wild On Recruit_14",
+      "en": "Couldn't have chosen better myself!",
+      "tr": "Ben bile bundan iyisini seçemezdim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_15",
+      "topic": "Raulf Wild On Recruit_15",
+      "en": "Oh, okay... yes, that'll work!",
+      "tr": "Ah, tamam... evet, bu iş görür!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_16",
+      "topic": "Raulf Wild On Recruit_16",
+      "en": "Oh, okay... yes, that'll work!",
+      "tr": "Ah, tamam... evet, bu iş görür!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_17",
+      "topic": "Raulf Wild On Recruit_17",
+      "en": "I'll handle their induction right away!",
+      "tr": "Uyum eğitimini hemen hallederim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_18",
+      "topic": "Raulf Wild On Recruit_18",
+      "en": "I'll handle their induction right away!",
+      "tr": "Uyum eğitimini hemen hallederim!"
+    },
+    {
+      "id": "RaulfWildOnRecruit_19",
+      "topic": "Raulf Wild On Recruit_19",
+      "en": "I'll give them the tour.",
+      "tr": "Onlara etrafı gezdiririm."
+    },
+    {
+      "id": "RaulfWildOnRecruit_20",
+      "topic": "Raulf Wild On Recruit_20",
+      "en": "I'll give them the tour.",
+      "tr": "Onlara etrafı gezdiririm."
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_Random",
+      "topic": "Raulf Wild Open Recruit Window_Random",
+      "en": "We've got a promising list of picks.",
+      "tr": "Umut vadeden bir seçim listemiz var."
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_2",
+      "topic": "Raulf Wild Open Recruit Window_2",
+      "en": "We've got a promising list of picks.",
+      "tr": "Umut vadeden bir seçim listemiz var."
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_3",
+      "topic": "Raulf Wild Open Recruit Window_3",
+      "en": "We've got a promising list of picks.",
+      "tr": "Umut vadeden bir seçim listemiz var."
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_4",
+      "topic": "Raulf Wild Open Recruit Window_4",
+      "en": "Who would you like to hire?",
+      "tr": "Kimi işe almak istersin?"
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_5",
+      "topic": "Raulf Wild Open Recruit Window_5",
+      "en": "Who would you like to hire?",
+      "tr": "Kimi işe almak istersin?"
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_6",
+      "topic": "Raulf Wild Open Recruit Window_6",
+      "en": "Who would you like to hire?",
+      "tr": "Kimi işe almak istersin?"
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_7",
+      "topic": "Raulf Wild Open Recruit Window_7",
+      "en": "It's a cornucopia of talent!",
+      "tr": "Yetenek bolluğu!"
+    },
+    {
+      "id": "RaulfWildOpenRecruitWindow_8",
+      "topic": "Raulf Wild Open Recruit Window_8",
+      "en": "It's a cornucopia of talent!",
+      "tr": "Yetenek bolluğu!"
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_Random",
+      "topic": "Raulf Wild Reroll Recruit Window_Random",
+      "en": "I've got plenty more eager to sign up!",
+      "tr": "İmza atmaya hevesli bir sürü kişi daha var!"
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_2",
+      "topic": "Raulf Wild Reroll Recruit Window_2",
+      "en": "I've got plenty more eager to sign up!",
+      "tr": "İmza atmaya hevesli bir sürü kişi daha var!"
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_3",
+      "topic": "Raulf Wild Reroll Recruit Window_3",
+      "en": "I've got plenty more eager to sign up!",
+      "tr": "İmza atmaya hevesli bir sürü kişi daha var!"
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_4",
+      "topic": "Raulf Wild Reroll Recruit Window_4",
+      "en": "Here's the next set!",
+      "tr": "İşte sıradaki grup!"
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_5",
+      "topic": "Raulf Wild Reroll Recruit Window_5",
+      "en": "Here's the next set!",
+      "tr": "İşte sıradaki grup!"
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_6",
+      "topic": "Raulf Wild Reroll Recruit Window_6",
+      "en": "Here's the next set!",
+      "tr": "İşte sıradaki grup!"
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_7",
+      "topic": "Raulf Wild Reroll Recruit Window_7",
+      "en": "Let me just grab the next few applications...",
+      "tr": "Sıradaki birkaç başvuruyu getireyim..."
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_8",
+      "topic": "Raulf Wild Reroll Recruit Window_8",
+      "en": "Let me just grab the next few applications...",
+      "tr": "Sıradaki birkaç başvuruyu getireyim..."
+    },
+    {
+      "id": "RaulfWildRerollRecruitWindow_9",
+      "topic": "Raulf Wild Reroll Recruit Window_9",
+      "en": "Let me just grab the next few applications...",
+      "tr": "Sıradaki birkaç başvuruyu getireyim..."
+    },
+    {
+      "id": "RaulfWildHirelingDies_Random",
+      "topic": "Raulf Wild Hireling Dies_Random",
+      "en": "Death is unfortunate, but inevitable. I'll handle the paperwork, and inform the families.",
+      "tr": "Ölüm talihsiz ama kaçınılmaz. Evrak işini ben hallederim, ailelere de haber veririm."
+    },
+    {
+      "id": "RaulfWildHirelingDies_2",
+      "topic": "Raulf Wild Hireling Dies_2",
+      "en": "Death is unfortunate, but inevitable. I'll handle the paperwork, and inform the families.",
+      "tr": "Ölüm talihsiz ama kaçınılmaz. Evrak işini ben hallederim, ailelere de haber veririm."
+    },
+    {
+      "id": "RaulfWildHirelingDies_3",
+      "topic": "Raulf Wild Hireling Dies_3",
+      "en": "Please do try to keep the workers alive. We hold ourselves to certain standards here.",
+      "tr": "Lütfen işçileri hayatta tutmaya çalış. Burada kendimize belli standartlar koyarız."
+    },
+    {
+      "id": "RaulfWildHirelingDies_4",
+      "topic": "Raulf Wild Hireling Dies_4",
+      "en": "Please do try to keep the workers alive. We hold ourselves to certain standards here.",
+      "tr": "Lütfen işçileri hayatta tutmaya çalış. Burada kendimize belli standartlar koyarız."
+    },
+    {
+      "id": "RaulfWildHirelingDies_5",
+      "topic": "Raulf Wild Hireling Dies_5",
+      "en": "We're going to need some replacements. There's been... some misfortune.",
+      "tr": "Yedek lazım olacak. Bir... talihsizlik yaşandı."
+    },
+    {
+      "id": "RaulfWildHirelingDies_6",
+      "topic": "Raulf Wild Hireling Dies_6",
+      "en": "We're going to need some replacements. There's been... some misfortune.",
+      "tr": "Yedek lazım olacak. Bir... talihsizlik yaşandı."
+    },
+    {
+      "id": "RaulfWildConvoToHimself_Random",
+      "topic": "Raulf Wild Convo To Himself_Random",
+      "en": "It's all about <i>{marketing...}",
+      "tr": "Her şey <i>{pazarlamada bitiyor...}"
+    },
+    {
+      "id": "RaulfWildConvoToHimself_2",
+      "topic": "Raulf Wild Convo To Himself_2",
+      "en": "It's all about <i>{marketing...}",
+      "tr": "Her şey <i>{pazarlamada bitiyor...}"
+    },
+    {
+      "id": "RaulfWildConvoToHimself_3",
+      "topic": "Raulf Wild Convo To Himself_3",
+      "en": "It's all about <i>{marketing...}",
+      "tr": "Her şey <i>{pazarlamada bitiyor...}"
+    },
+    {
+      "id": "RaulfWildConvoToHimself_4",
+      "topic": "Raulf Wild Convo To Himself_4",
+      "en": "'March with us in Kingsmarch!' No no...",
+      "tr": "'Kingsmarch'ta bizimle yürüyün!' Yok yok..."
+    },
+    {
+      "id": "RaulfWildConvoToHimself_5",
+      "topic": "Raulf Wild Convo To Himself_5",
+      "en": "'March with us in Kingsmarch!' Oh, no no...",
+      "tr": "'Kingsmarch'ta bizimle yürüyün!' Ah, yok yok..."
+    },
+    {
+      "id": "RaulfWildConvoToHimself_6",
+      "topic": "Raulf Wild Convo To Himself_6",
+      "en": "'March with us in Kingsmarch!' Oh, no. No...",
+      "tr": "'Kingsmarch'ta bizimle yürüyün!' Ah, yok. Yok..."
+    },
+    {
+      "id": "RaulfWildConvoToHimself_7",
+      "topic": "Raulf Wild Convo To Himself_7",
+      "en": "'At the edge of the world, where even the King might not hear you'... hmm, no, too risky...",
+      "tr": "'Kralın bile sesini duyamayacağı dünyanın kıyısında'... hmm, yok, fazla riskli..."
+    },
+    {
+      "id": "RaulfWildConvoToHimself_8",
+      "topic": "Raulf Wild Convo To Himself_8",
+      "en": "'At the edge of the world, where even the King might not hear you'... hmm, no, too risky...",
+      "tr": "'Kralın bile sesini duyamayacağı dünyanın kıyısında'... hmm, yok, fazla riskli..."
+    },
+    {
+      "id": "RaulfWildConvoToHimself_9",
+      "topic": "Raulf Wild Convo To Himself_9",
+      "en": "'Are you an exile without a home? Kingsmarch is waiting... Kingsmarch is open...' no, no...",
+      "tr": "'Yurtsuz bir sürgün müsün? Kingsmarch seni bekliyor... Kingsmarch açık...' yok, yok..."
+    },
+    {
+      "id": "RaulfWildConvoFaustus",
+      "topic": "Raulf Wild Convo Faustus",
+      "en": "I'm afraid I don't drink, Captain.",
+      "tr": "Korkarım içki içmem, Kaptan."
+    },
+    {
+      "id": "RaulfWildConvoJohanOne",
+      "topic": "Raulf Wild Convo Johan One",
+      "en": "This Wraeclast is a strange continent. Full of extremely talented people who despise authority and cooperation. They seek only their own enrichment.",
+      "tr": "Bu Wraeclast tuhaf bir kıta. Otoriteden ve iş birliğinden nefret eden son derece yetenekli insanlarla dolu. Sadece kendi zenginleşmelerinin peşindeler."
+    },
+    {
+      "id": "RaulfWildConvoJohanTwo",
+      "topic": "Raulf Wild Convo Johan Two",
+      "en": "I suppose I have a higher-minded ideal.",
+      "tr": "Sanırım benim daha yüce bir ülküm var."
+    },
+    {
+      "id": "RaulfWildConvoTujen",
+      "topic": "Raulf Wild Convo Tujen",
+      "en": "How did you lose the leg?",
+      "tr": "Bacağını nasıl kaybettin?"
+    },
+    {
+      "id": "RaulfWildConvoIsla",
+      "topic": "Raulf Wild Convo Isla",
+      "en": "It's RA-ULF!",
+      "tr": "RA-ULF!"
+    },
+    {
+      "id": "RaulfWildOnApproach_Random",
+      "topic": "Raulf Wild On Approach_Random",
+      "en": "Come in!",
+      "tr": "Gir, gir!"
+    },
+    {
+      "id": "RaulfWildOnApproach_2",
+      "topic": "Raulf Wild On Approach_2",
+      "en": "Ahh, come in!",
+      "tr": "Ahh, gir, gir!"
+    },
+    {
+      "id": "RaulfWildOnApproach_3",
+      "topic": "Raulf Wild On Approach_3",
+      "en": "Come in!",
+      "tr": "Gir, gir!"
+    },
+    {
+      "id": "RaulfWildOnApproach_4",
+      "topic": "Raulf Wild On Approach_4",
+      "en": "Come in!",
+      "tr": "Gir, gir!"
+    },
+    {
+      "id": "RaulfWildOnApproach_5",
+      "topic": "Raulf Wild On Approach_5",
+      "en": "Yes, yes, enter!",
+      "tr": "Evet, evet, buyur!"
+    },
+    {
+      "id": "RaulfWildOnApproach_6",
+      "topic": "Raulf Wild On Approach_6",
+      "en": "Yes, yes, enter!",
+      "tr": "Evet, evet, buyur!"
+    },
+    {
+      "id": "RaulfWildOnApproach_7",
+      "topic": "Raulf Wild On Approach_7",
+      "en": "Yes, yes, enter!",
+      "tr": "Evet, evet, buyur!"
+    },
+    {
+      "id": "RaulfWildOnApproach_8",
+      "topic": "Raulf Wild On Approach_8",
+      "en": "Yes, yes, enter!",
+      "tr": "Evet, evet, buyur!"
+    },
+    {
+      "id": "RaulfWildOnApproach_9",
+      "topic": "Raulf Wild On Approach_9",
+      "en": "Oh, hello!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "RaulfWildOnApproach_10",
+      "topic": "Raulf Wild On Approach_10",
+      "en": "Oh, hello!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "RaulfWildOnApproach_11",
+      "topic": "Raulf Wild On Approach_11",
+      "en": "Oh, hello!",
+      "tr": "Ah, merhaba!"
+    },
+    {
+      "id": "RaulfWildOnApproach_12",
+      "topic": "Raulf Wild On Approach_12",
+      "en": "Ahh, hello!",
+      "tr": "Ahh, merhaba!"
+    },
+    {
+      "id": "RaulfWildOnApproach_13",
+      "topic": "Raulf Wild On Approach_13",
+      "en": "I'll be right with you!",
+      "tr": "Hemen geliyorum!"
+    },
+    {
+      "id": "RaulfWildOnApproach_14",
+      "topic": "Raulf Wild On Approach_14",
+      "en": "I'll be right with you!",
+      "tr": "Hemen geliyorum!"
+    },
+    {
+      "id": "RaulfWildOnApproach_15",
+      "topic": "Raulf Wild On Approach_15",
+      "en": "I'll be right with you!",
+      "tr": "Hemen geliyorum!"
+    },
+    {
+      "id": "RaulfWildOnApproach_16",
+      "topic": "Raulf Wild On Approach_16",
+      "en": "I'll be right with you!",
+      "tr": "Hemen geliyorum!"
+    },
+    {
+      "id": "RaulfGlyph",
+      "topic": "Raulf Glyph",
+      "en": "I will not be your secret ear in Kingsmarch, nor would I aid those you call enemies. I will uphold the integrity of my profession over all other causes. Thank you for your inquiry, and good day. \r\n\r\nKindly, Raulf of the Meridian Free Traders",
+      "tr": "Kingsmarch'ta gizli kulağın olmayacağım, düşman dediklerine de yardım etmeyeceğim. Mesleğimin bütünlüğünü her davanın üstünde tutacağım. Sorgunuz için teşekkürler, iyi günler. \r\n\r\nSelamlarımla, Meridian Free Traders'tan Raulf"
+    }
+  ]
+}

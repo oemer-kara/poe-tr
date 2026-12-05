@@ -170,7 +170,6 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `maven` | 0 / 2170 | ⏳ Bekliyor |
 | `cosmetic` | 13 / 1990 | 🚧 Devam ediyor |
 | `atlas` | 2 / 1794 | 🚧 Devam ediyor |
-| `settlers-of-kalguur` | 17 / 1478 | 🚧 Devam ediyor |
 | `trial-of-the-ancestors` | 1442 / 1445 | 🚧 Devam ediyor |
 | `breach` | 626 / 627 | 🚧 Devam ediyor |
 | `synthesis` | 415 / 415 | ✅ Tamamlandı |
@@ -186,6 +185,7 @@ Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyl
 | `expedition` | 807 / 807 | ✅ Tamamlandı |
 | `affliction` | 323 / 323 | ✅ Tamamlandı |
 | `necropolis` | 166 / 166 | ✅ Tamamlandı |
+| `settlers-of-kalguur` | 1478 / 1478 | ✅ Tamamlandı |
 | `mercenaries` | 3015 / 3015 | ✅ Tamamlandı |
 | `mirage` | 414 / 414 | ✅ Tamamlandı |
 | `deepwater` | 827 / 827 | ✅ Tamamlandı |
