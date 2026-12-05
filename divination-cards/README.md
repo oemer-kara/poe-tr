@@ -50,7 +50,7 @@ Alt yazılar kısa, ağırlıklı olarak atasözü, şiir ya da bir karakterin s
 ## Doğrulama
 
 ```
-node --test tools/divination_cards.test.mjs
+node --test tools/flavour.test.mjs
 ```
 
 Test iki şeyi denetler: boş `tr` yok, etiketler/süslü parantezler/satır sayısı İngilizce metinle aynı.

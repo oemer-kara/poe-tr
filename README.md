@@ -160,7 +160,11 @@ Act'lerin NPC tablolarında yer almayan ama hikâye boyunca karşına çıkan me
 
 Dosyalar ilgili act klasörlerinde, `lore.json`, `*_extra.json` ve NPC adlarıyla duruyor. Lig, Atlas, MTX ve tekrar eden savaş çığlıkları bu bölüme dahil değil.
 
-### Lig Mekanikleri
+#### Eşya Alt Yazıları
+
+Unique ve diğer eşyaların alt yazıları (2466 metin) çevrildi ✅ Tamamlandı. Eşya adları ve özellik satırları İngilizce kalır. Ayrıntı: [`item-flavour/README.md`](item-flavour/README.md).
+
+## Lig Mekanikleri
 
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
@@ -228,6 +232,9 @@ tools/
 divination-cards/
   flavour.json     # Divination Card alt yazıları (FlavourText tablosu)
   README.md        # Kartların kuralları ve durumu
+item-flavour/
+  flavour.json     # Eşya alt yazıları (FlavourText tablosu)
+  README.md        # Kurallar ve durum
 export/
   config.json      # pathofexile-dat export ayarları
 ```
@@ -367,7 +374,7 @@ Bu, CDN'den güncel oyun verilerini çeker. `export/tables/English/NPCTextAudio.
 node tools/patch_dat.mjs
 ```
 
-Bu komut `act*/*.json`, `leagues/*/*.json` ve `divination-cards/*.json` dosyalarındaki çevirileri okuyup her tablo için `tools/<Tablo>_original.datc64` dosyasından `tools/<Tablo>_patched.datc64` üretir: `NPCTextAudio`, `Quest`, `QuestStates`, `NPCTalk`, `FlavourText`. Orijinal dosyaları VisualGGPK2 ile `Data/` klasöründen çıkarın; eksik olan tablo atlanır. Patched dosyalar VisualGGPK2 ile Content.ggpk'ye import edilir. Patcher şema için internete bağlanır.
+Bu komut `act*/*.json`, `leagues/*/*.json` ve `divination-cards/*.json` ve `item-flavour/*.json` dosyalarındaki çevirileri okuyup her tablo için `tools/<Tablo>_original.datc64` dosyasından `tools/<Tablo>_patched.datc64` üretir: `NPCTextAudio`, `Quest`, `QuestStates`, `NPCTalk`, `FlavourText`. Orijinal dosyaları VisualGGPK2 ile `Data/` klasöründen çıkarın; eksik olan tablo atlanır. Patched dosyalar VisualGGPK2 ile Content.ggpk'ye import edilir. Patcher şema için internete bağlanır.
 
 Testler: `npm test`
 

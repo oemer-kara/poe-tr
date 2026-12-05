@@ -1,5 +1,5 @@
 /**
- * Patch PoE .datc64 tables with the Turkish translations in act*\/*.json, leagues/ and divination-cards/.
+ * Patch PoE .datc64 tables with the Turkish translations in act*\/*.json, leagues/, divination-cards/ and item-flavour/.
  *
  * Translation files come in two shapes:
  *   - NPC dialogue: { npc, act, dialogues: [{ id, en, tr }] }       -> NPCTextAudio.Text, matched by row Id
@@ -105,7 +105,7 @@ async function main() {
   const leagueDirs = existsSync(join(root, 'leagues'))
     ? readdirSync(join(root, 'leagues'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `leagues/${e.name}`)
     : [];
-  for (const dir of [...readdirSync(root).filter((d) => /^(act\d+|divination-cards)$/.test(d)), ...leagueDirs]) {
+  for (const dir of [...readdirSync(root).filter((d) => /^(act\d+|divination-cards|item-flavour)$/.test(d)), ...leagueDirs]) {
     for (const file of readdirSync(join(root, dir)).filter((f) => f.endsWith('.json'))) {
       const data = JSON.parse(readFileSync(join(root, dir, file), 'utf-8'));
       if (data.dialogues) {
