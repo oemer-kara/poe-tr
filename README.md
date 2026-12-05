@@ -201,10 +201,10 @@ Lig diyalogları act yapısına benzer şekilde `leagues/<lig>/<konuşmacı>.jso
 
 ```
 node tools/extract_league.mjs            # durum tablosu, leagues/TODO.md'yi yeniler
-node tools/extract_league.mjs heist      # sıradaki ligin iskeletini yazar (tr: "")
+node tools/extract_league.mjs betrayal   # sıradaki ligin iskeletini yazar (tr: "")
 ```
 
-Yeni bir sohbette "sıradaki ligi çevir" demek yeterli. TODO.md'deki ilk işaretsiz lig alınır, iskelet çıkarılır, `tr` alanları doldurulur (act kurallarıyla aynı: etiketler korunur, tekrar eden metinlerde aynı çeviri), ardından `npm test` ve `patch_dat.mjs` çalıştırılır. Lig görev ve diyalog seçenekleri (Quest, NPCTalk) henüz dışa aktarılmadı; kapsam dışı. MTX/kozmetik sesler (`cosmetic`) en sona kalır, `[DNT]` satırlarına hiç dokunulmaz.
+Yeni bir sohbette "sıradaki ligi çevir" demek yeterli. TODO.md'deki ilk işaretsiz lig alınır, iskelet çıkarılır, `tr` alanları doldurulur (act kurallarıyla aynı: etiketler korunur, tekrar eden metinlerde aynı çeviri), ardından `npm test` ve `patch_dat.mjs` çalıştırılır. Lig görev ve diyalog seçenekleri (Quest, NPCTalk) henüz dışa aktarılmadı; kapsam dışı. MTX/kozmetik sesler (`cosmetic`) en sona kalır, `[DNT]` yer tutucu satırları çevrilmez ve durum tablosuna sayılmaz.
 
 ## Proje Yapısı
 
@@ -324,6 +324,17 @@ Yardımınıza ihtiyacımız var! Çeviri yapabilecek, Türkçesi güçlü herke
   - **Raulf**: Meridian Free Traders loncasından neşeli işe alım memuru. Konuşkan, ticari, biraz kendini beğenmiş.
   - **Faustus**: Fair Marylene Kaptanı, kendinden memnun tüccar. Süslü, iğneleyici, tatlı dilli konuşur.
   - **Trialmaster**: Chaos'un sınav ustası. Ağır, törensi, tehditkâr ve kısa cümlelerle konuşur.
+  - **Kurai**: Heist çetesi Ring'in sakin, kibar yöneticisi. Resmi, ölçülü, kuru bir nezaketle konuşur; "Patron" için çalışır.
+  - **Karst**: Heist çetesinin kilit ustası. Sokak ağzıyla, "ahbap" ve "çaylak" diyerek konuşan, hesapçı ve şakacı hırsız.
+  - **Adiyah**: Maraketh portal ustası. Resmi, ağırbaşlı, onur ve görev vurgulu konuşur.
+  - **Gianna**: Tiyatrocu hırsız. Abartılı, gösterişli, replik ve sahne benzetmeleriyle konuşur.
+  - **Huck**: Eski Blackguard. Asker ağzıyla, "dostum" ve "efendim" diyerek konuşan, sert ama sıcak biri.
+  - **Isla**: Dalgın mühendis. Hızlı, heyecanlı, icatlarını ve planları anlatarak konuşur.
+  - **Niles**: Eski Tapınakçı sorgucusu, tanrıtanımaz. Kibirli, ağdalı ve alaycı konuşur.
+  - **Nenet**: Faridun dışlanmışı. Kasvetli, yalın ve ölümü hatırlatan cümlelerle konuşur.
+  - **Tibbs**: İri yarı, yumuşak huylu hırsız. Rahat, samimi, "ahbap" diyerek konuşur.
+  - **Tullina**: Soğukkanlı, profesyonel hırsız. Kısa, net, laf kalabalığı yapmadan konuşur.
+  - **Vinderi**: Yaşlı, gevezelik eden yıkım uzmanı. Dağınık anlatır, laf oyunlarıyla şaka yapar.
 - Karakter ve yer isimleri (Wraeclast, Oriath, vb.) aynen kalır.
 - Türkçe karakterleri (İ/ı, ö, ü, ç, ş, ğ) düzgün kullanın.
 - `\r\n` satır sonlarını İngilizce metindeki yerleriyle aynı tutun.
