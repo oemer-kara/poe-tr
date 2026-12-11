@@ -112,9 +112,19 @@ Her act'in NPC diyalogları, görevleri ve seçenekleri tamamen çevrildi.
 
 ## Kurulum
 
-Oyun dosyalarını değiştirmek Grinding Gear Games'in kullanım şartlarına aykırı olabilir. Risk size aittir. Sorun olursa PoE launcher'ın dosya doğrulaması orijinal dosyaları geri getirir.
+Oyun dosyalarını değiştirmek Grinding Gear Games'in kullanım şartlarına aykırı olabilir. Risk size aittir.
 
-Standalone istemci (`Content.ggpk`) için:
+1. [Releases](https://github.com/oemer-kara/poe-tr/releases/latest) sayfasından `PoE-Turkce-Yama.exe` dosyasını indirin. Başka bir şey kurmanız gerekmez.
+2. Oyunu kapatıp programı çalıştırın. Windows "bilinmeyen yayımcı" uyarısı verirse **Ek bilgi → Yine de çalıştır** deyin.
+3. Program oyunu kendisi bulur (Standalone, Steam, Epic). Bulamazsa oyunun klasörünü sorar. `1` ile yamayı kurun.
+
+Oyun her güncellendiğinde yamalı dosyalar İngilizceye dönebilir; programı yeniden çalıştırmanız yeter. Yamayı kaldırmak için programda `2`'yi seçin (ya da launcher'ın dosya doğrulamasını / Steam'in "dosya bütünlüğünü doğrula" seçeneğini kullanın). Bir güncelleme tablo yapısını değiştirirse program o dosyayı atlar ve uyarır; yamanın yeni sürümünü bekleyin.
+
+Program orijinal dosyaların bir kopyasını `%LOCALAPPDATA%\PoE-Turkce-Yama` klasöründe tutar.
+
+## Geliştirme
+
+Standalone istemci (`Content.ggpk`) için yamayı elle kurmak:
 
 ```
 npm install
@@ -128,6 +138,18 @@ Fontin Regular, Bold, Italic (metinler) ve Optimus Princeps'te (düğmeler) `ş 
 
 Yamalanan tablolar: `NPCTextAudio`, `NPCTalk`, `Quest`, `QuestStates`, `FlavourText`, `ClientStrings`. Orijinal tablolar `tools/<Tablo>_original.datc64` olarak VisualGGPK2 ile `Data/` klasöründen çıkarılır.
 
+### Sürüm çıkarmak
+
+`installer/` tek dosyalık bir .NET programıdır (`PoE-Turkce-Yama.exe`). Çeviriler ve yamalı fontlar exe'nin içine gömülür. Program tabloları oyuncunun kendi oyun dosyaları üzerinde, `patch_dat.mjs` ile aynı yöntemle yamalar; böylece tablo yapısını değiştirmeyen oyun güncellemelerinden sonra da çalışır. .NET 10 SDK ve `tools/VisualGGPK2` gerekir.
+
+```
+python tools/patch_fonts.py
+node tools/build_payload.mjs                                       # installer/payload/ (çeviriler + fontlar)
+dotnet publish installer -c Release -o release                     # release/PoE-Turkce-Yama.exe
+release/PoE-Turkce-Yama.exe --verify tools                         # patch_dat.mjs çıktısıyla bayt bayt aynı mı
+gh release create vX.Y release/PoE-Turkce-Yama.exe --draft
+```
+
 ## Proje yapısı
 
 ```
@@ -137,7 +159,8 @@ divination-cards/     # kart alt yazıları
 item-flavour/         # eşya alt yazıları
 ui/                   # arayüz metinleri (ClientStrings)
 docs/                 # ekran görüntüleri, NPC tonları
-tools/                # patch_dat.mjs, extract_*.mjs, ggpk.ps1, testler
+tools/                # patch_dat.mjs, build_payload.mjs, extract_*.mjs, ggpk.ps1, testler
+installer/            # PoE-Turkce-Yama.exe (sürüm programı)
 export/               # pathofexile-dat export ayarları
 ```
 

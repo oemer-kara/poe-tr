@@ -91,12 +91,8 @@ export function patchDat(bytes, schemaColumns, translate) {
 
 // --- CLI ---
 
-async function main() {
-  const { SCHEMA_URL, ValidFor } = await import('pathofexile-dat-schema');
-  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-  const toolsDir = join(root, 'tools');
-
-  // table -> { byId: Map, byText: Map, columns: Set }
+/** Read every translation file under `root`: table -> { byId: Map, byText: Map, columns: Set }. */
+export function loadPlans(root) {
   const plans = new Map();
   const plan = (table) => {
     if (!plans.has(table)) plans.set(table, { byId: new Map(), byText: new Map(), columns: new Set() });
@@ -119,16 +115,31 @@ async function main() {
       }
     }
   }
+  return plans;
+}
 
+/** Fetch the dat schema; returns table name -> PoE1 schema columns. */
+export async function loadSchema() {
+  const { SCHEMA_URL, ValidFor } = await import('pathofexile-dat-schema');
   const schema = await (await fetch(SCHEMA_URL)).json();
+  return (table) => {
+    const tables = schema.tables.filter((t) => t.name === table);
+    return (tables.find((t) => t.validFor & ValidFor.PoE1) ?? tables[0]).columns;
+  };
+}
+
+async function main() {
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const toolsDir = join(root, 'tools');
+  const plans = loadPlans(root);
+  const schemaOf = await loadSchema();
   for (const [table, p] of plans) {
     const origPath = join(toolsDir, `${table}_original.datc64`);
     if (!existsSync(origPath)) {
       console.log(`SKIP ${table}: ${origPath} not found (extract it from the GGPK with VisualGGPK2)`);
       continue;
     }
-    const tables = schema.tables.filter((t) => t.name === table);
-    const sch = tables.find((t) => t.validFor & ValidFor.PoE1) ?? tables[0];
+    const sch = { columns: schemaOf(table) };
     const bytes = readFileSync(origPath);
 
     let ids = [];

@@ -13,3 +13,9 @@ export/.cache/
 
 # Superseded scripts
 tools/patch_dialogue.py
+
+# Installer build output (release/ holds the exe uploaded to GitHub Releases)
+installer/bin/
+installer/obj/
+installer/payload/
+release/
