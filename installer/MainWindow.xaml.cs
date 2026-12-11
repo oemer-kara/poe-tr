@@ -10,6 +10,17 @@ namespace PoeTr;
 
 public record LogItem(string Time, string Message, Brush Brush);
 
+/// <summary>A row in "Neler çevrilsin?".</summary>
+public class Choice(Category c, bool isChecked)
+{
+    public string Id => c.Id;
+    public string Title => c.Title;
+    public string Description => c.Description;
+    public string Example => c.Example;
+    public string CountText => $"  {c.Count:N0} metin";
+    public bool IsChecked { get; set; } = isChecked;
+}
+
 public partial class MainWindow : Window
 {
     const string Repo = "https://github.com/oemer-kara/poe-tr";
@@ -20,6 +31,10 @@ public partial class MainWindow : Window
     readonly Log log = new();
     Game game;
     bool busy;
+    List<Choice> choices = [];
+    HashSet<string> installedSelection = []; // categories last installed on this game
+    Status lastStatus;
+    bool lastRetry;
 
     public MainWindow(string arg)
     {
@@ -61,6 +76,9 @@ public partial class MainWindow : Window
         }
         GamePath.Text = g.Root;
         GameKind.Text = g.Kind;
+        installedSelection = Core.LoadSelection(g);
+        choices = Core.Plan.Categories.Select(c => new Choice(c, installedSelection.Contains(c.Id))).ToList();
+        ChoiceList.ItemsSource = choices;
         await Work(Mode.Check);
     }
 
@@ -73,12 +91,14 @@ public partial class MainWindow : Window
             ShowStatus(Amber, "Oyun açık", "Yamadan önce Path of Exile'ı kapatın.");
             return;
         }
+        var categories = mode == Mode.Check ? installedSelection : Selected();
         SetBusy(true);
         ShowStatus(Muted, mode switch { Mode.Install => "Yama kuruluyor...", Mode.Restore => "Yama kaldırılıyor...", _ => "Kontrol ediliyor..." }, "");
         var g = game;
         try
         {
-            var status = await Task.Run(() => Core.Run(g, mode, log));
+            var status = await Task.Run(() => Core.Run(g, mode, log, categories));
+            if (mode == Mode.Install) installedSelection = categories;
             if (mode == Mode.Install) log.Ok("Yama kuruldu. Oyun güncellendikten sonra programı tekrar çalıştırın.");
             if (mode == Mode.Restore) log.Ok("Yama kaldırıldı, oyun dosyaları orijinal haline döndü.");
             SetBusy(false);
@@ -102,8 +122,10 @@ public partial class MainWindow : Window
     void ShowResult(Status s)
     {
         string skipped = s.Skipped > 0 ? $" {s.Skipped} dosya atlandı (oyun güncellemesi); günlüğe bakın." : "";
+        string what = installedSelection.Count == choices.Count ? "hepsi"
+            : string.Join(", ", choices.Where(c => installedSelection.Contains(c.Id)).Select(c => c.Title));
         if (s.Ours > 0 && s.UpToDate == s.Total - s.Skipped)
-            ShowStatus(Green, "Oyun Türkçe", $"Yama kurulu ve güncel, {s.UpToDate}/{s.Total} dosya.{skipped}");
+            ShowStatus(Green, "Oyun Türkçe", $"Kurulu: {what}.{skipped}");
         else if (s.Ours == 0)
             ShowStatus(Gold, "Oyun İngilizce", "Yama kurulu değil." + skipped);
         else
@@ -119,19 +141,33 @@ public partial class MainWindow : Window
         StatusDetail.Visibility = string.IsNullOrEmpty(detail) ? Visibility.Collapsed : Visibility.Visible;
     }
 
+    HashSet<string> Selected() => choices.Where(c => c.IsChecked).Select(c => c.Id).ToHashSet();
+
+    void Choice_Changed(object sender, RoutedEventArgs e)
+    {
+        var box = (System.Windows.Controls.CheckBox)sender;
+        ((Choice)box.DataContext).IsChecked = box.IsChecked == true; // set here so it is current before UpdateButtons
+        if (!busy) UpdateButtons(lastStatus, lastRetry);
+    }
+
     void UpdateButtons(Status s, bool retry = false)
     {
+        lastStatus = s;
+        lastRetry = retry;
+        var selected = Selected();
         bool installed = s?.Ours > 0;
-        bool current = installed && s.UpToDate == s.Total - s.Skipped;
-        InstallButton.Content = current ? "Yama güncel" : installed ? "Yamayı güncelle" : "Yamayı kur";
-        InstallButton.IsEnabled = game != null && ((s != null && !current) || retry);
+        bool changed = installed && !selected.SetEquals(installedSelection);
+        bool current = installed && !changed && s.UpToDate == s.Total - s.Skipped;
+        InstallButton.Content = selected.Count == 0 ? "En az birini seçin"
+            : changed ? "Seçimi uygula" : current ? "Yama güncel" : installed ? "Yamayı güncelle" : "Yamayı kur";
+        InstallButton.IsEnabled = game != null && selected.Count > 0 && ((s != null && !current) || retry);
         RemoveButton.IsEnabled = game != null && (installed || retry);
     }
 
     void SetBusy(bool on)
     {
         busy = on;
-        InstallButton.IsEnabled = RemoveButton.IsEnabled = ChangeButton.IsEnabled = !on; // callers set the real state after
+        InstallButton.IsEnabled = RemoveButton.IsEnabled = ChangeButton.IsEnabled = ChoiceList.IsEnabled = !on; // callers set the real state after
         Progress.Visibility = on ? Visibility.Visible : Visibility.Hidden;
         if (on)
             ProgressMove.BeginAnimation(TranslateTransform.XProperty, new DoubleAnimation(-180, Math.Max(Progress.ActualWidth, 400), TimeSpan.FromSeconds(1.4))

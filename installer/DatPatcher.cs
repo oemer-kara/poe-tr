@@ -5,12 +5,29 @@ namespace PoeTr;
 
 public record StringColumn(string Name, int Offset, bool Array);
 
-public record TablePlan(string Name, int RowLength, StringColumn[] StringColumns, string[] Columns, int? IdOffset,
-    Dictionary<string, string> ById, Dictionary<string, string> ByText);
+/// <summary>One category's translations for one table (see CATEGORIES in tools/build_payload.mjs).</summary>
+public record TranslationSet(string Category, Dictionary<string, string> ById, Dictionary<string, string> ByText);
+
+public record TablePlan(string Name, int RowLength, StringColumn[] StringColumns, string[] Columns, int? IdOffset, TranslationSet[] Sets)
+{
+    /// <summary>The selected categories' translations merged in payload order; a later set wins, as in patch_dat.mjs.</summary>
+    public (Dictionary<string, string> ById, Dictionary<string, string> ByText) Merge(ISet<string> categories)
+    {
+        Dictionary<string, string> byId = [], byText = [];
+        foreach (var set in Sets.Where(s => categories.Contains(s.Category)))
+        {
+            foreach (var (k, v) in set.ById) byId[k] = v;
+            foreach (var (k, v) in set.ByText) byText[k] = v;
+        }
+        return (byId, byText);
+    }
+}
+
+public record Category(string Id, string Title, string Description, int Count, string Example);
 
 public record FontPlan(string Game, string File, string OriginalSha256);
 
-public record Plan(TablePlan[] Tables, FontPlan[] Fonts);
+public record Plan(Category[] Categories, TablePlan[] Tables, FontPlan[] Fonts);
 
 /// <summary>Port of patchDat in tools/patch_dat.mjs; output must stay byte-identical to it (see --verify).</summary>
 public static class DatPatcher
@@ -40,8 +57,9 @@ public static class DatPatcher
     }
 
     /// <summary>Returns the patched table and how many strings were replaced.</summary>
-    public static (byte[] Bytes, int Count) Patch(byte[] dat, TablePlan plan)
+    public static (byte[] Bytes, int Count) Patch(byte[] dat, TablePlan plan, ISet<string> categories)
     {
+        var (byId, byText) = plan.Merge(categories);
         int rowLength = RowLength(dat, out int rowCount);
         if (rowLength != plan.RowLength)
             throw new InvalidDataException($"row length {rowLength}, expected {plan.RowLength} (game updated the table layout)");
@@ -66,8 +84,8 @@ public static class DatPatcher
         {
             if (!columns.Contains(column)) return;
             string tr = null;
-            if (ids != null) plan.ById.TryGetValue(ids[row], out tr);
-            if (tr == null && !plan.ByText.TryGetValue(ReadString(vd, (int)BinaryPrimitives.ReadUInt32LittleEndian(buf.AsSpan(at))), out tr)) return;
+            if (ids != null) byId.TryGetValue(ids[row], out tr);
+            if (tr == null && !byText.TryGetValue(ReadString(vd, (int)BinaryPrimitives.ReadUInt32LittleEndian(buf.AsSpan(at))), out tr)) return;
             count++;
             if (!appendedAt.TryGetValue(tr, out long offset))
             {

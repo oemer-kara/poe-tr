@@ -63,9 +63,9 @@ public static class Core
         Process.GetProcesses().Any(p => p.ProcessName.StartsWith("PathOfExile", StringComparison.OrdinalIgnoreCase));
 
     /// <summary>Check, install or remove the patch. Returns the status after the run.</summary>
-    public static Status Run(Game game, Mode mode, Log log)
+    public static Status Run(Game game, Mode mode, Log log, ISet<string> categories)
     {
-        try { return RunOnce(game, mode, log); }
+        try { return RunOnce(game, mode, log, categories); }
         finally
         {
             // LibGGPK2 keeps up to 500 MB of decompressed bundles in a static cache
@@ -78,15 +78,17 @@ public static class Core
         }
     }
 
-    static Status RunOnce(Game game, Mode mode, Log log)
+    static Status RunOnce(Game game, Mode mode, Log log, ISet<string> categories)
     {
+        if (mode == Mode.Install)
+            log.Info("Seçilenler: " + string.Join(", ", Plan.Categories.Where(c => categories.Contains(c.Id)).Select(c => c.Title)));
         log.Info($"Oyun dosyaları açılıyor: {game.Root} ({game.Kind})");
         using var container = game.Steam
             ? new GGPKContainer(Path.Combine(game.Root, "Bundles2", "_.index.bin"), false, true, false)
             : new GGPKContainer(Path.Combine(game.Root, "Content.ggpk"), false, false, false); // no file tree: building it takes ~40 s and GBs of RAM
         var files = new Files(container, StoreDir(game), log);
 
-        var targets = Plan.Tables.Select(t => ($"data/{t.Name.ToLowerInvariant()}.datc64", (Func<byte[], byte[]>)(orig => DatPatcher.Patch(orig, t).Bytes)))
+        var targets = Plan.Tables.Select(t => ($"data/{t.Name.ToLowerInvariant()}.datc64", (Func<byte[], byte[]>)(orig => DatPatcher.Patch(orig, t, categories).Bytes)))
             .Concat(Plan.Fonts.Select(f => (f.Game, (Func<byte[], byte[]>)(orig => Sha(orig).Equals(f.OriginalSha256, StringComparison.OrdinalIgnoreCase)
                 ? Resource(f.File)
                 : throw new InvalidDataException("oyundaki font sürümü farklı")))));
@@ -100,6 +102,7 @@ public static class Core
             if (r.Skipped) skipped++;
         }
         files.Save();
+        if (mode == Mode.Install) SaveSelection(game, categories);
         return mode switch
         {
             Mode.Install => new Status(total, total - skipped, total - skipped, skipped),
@@ -218,6 +221,19 @@ public static class Core
             foreach (var lib in libraries) yield return Path.Combine(lib, "steamapps", "common", "Path of Exile");
         }
     }
+
+    /// <summary>The categories last installed on this game; all of them the first time.</summary>
+    public static HashSet<string> LoadSelection(Game game)
+    {
+        var file = Path.Combine(StoreDir(game), "selection.json");
+        var all = Plan.Categories.Select(c => c.Id).ToHashSet();
+        if (!File.Exists(file)) return all;
+        try { return JsonSerializer.Deserialize<string[]>(File.ReadAllText(file)).Where(all.Contains).ToHashSet(); }
+        catch (JsonException) { return all; }
+    }
+
+    static void SaveSelection(Game game, ISet<string> categories) =>
+        File.WriteAllText(Path.Combine(StoreDir(game), "selection.json"), JsonSerializer.Serialize(categories.Order()));
 
     static string StoreDir(Game game)
     {

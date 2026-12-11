@@ -91,12 +91,23 @@ export function patchDat(bytes, schemaColumns, translate) {
 
 // --- CLI ---
 
-/** Read every translation file under `root`: table -> { byId: Map, byText: Map, columns: Set }. */
+/** The installer's choice a translation folder belongs to: story (act*), leagues, ui, item-flavour, divination-cards. */
+export const categoryOf = (dir) => (dir.startsWith('act') ? 'story' : dir.startsWith('leagues/') ? 'leagues' : dir);
+
+/**
+ * Read every translation file under `root`: table -> { byId: Map, byText: Map, columns: Set, sets: Map }.
+ * `sets` holds the same entries split by category (categoryOf) for the installer's choices.
+ */
 export function loadPlans(root) {
   const plans = new Map();
   const plan = (table) => {
-    if (!plans.has(table)) plans.set(table, { byId: new Map(), byText: new Map(), columns: new Set() });
+    if (!plans.has(table)) plans.set(table, { byId: new Map(), byText: new Map(), columns: new Set(), sets: new Map() });
     return plans.get(table);
+  };
+  const setOf = (p, dir) => {
+    const cat = categoryOf(dir);
+    if (!p.sets.has(cat)) p.sets.set(cat, { byId: new Map(), byText: new Map() });
+    return p.sets.get(cat);
   };
   const leagueDirs = existsSync(join(root, 'leagues'))
     ? readdirSync(join(root, 'leagues'), { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => `leagues/${e.name}`)
@@ -107,11 +118,13 @@ export function loadPlans(root) {
       if (data.dialogues) {
         const p = plan('NPCTextAudio');
         p.columns.add('Text');
-        for (const d of data.dialogues) if (d.tr) p.byId.set(d.id, d.tr);
+        const set = setOf(p, dir);
+        for (const d of data.dialogues) if (d.tr) { p.byId.set(d.id, d.tr); set.byId.set(d.id, d.tr); }
       } else {
         const p = plan(data.table);
         data.columns.forEach((c) => p.columns.add(c));
-        for (const s of data.strings) if (s.tr) p.byText.set(s.en, s.tr);
+        const set = setOf(p, dir);
+        for (const s of data.strings) if (s.tr) { p.byText.set(s.en, s.tr); set.byText.set(s.en, s.tr); }
       }
     }
   }

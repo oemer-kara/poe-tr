@@ -116,7 +116,7 @@ Oyun dosyalarını değiştirmek Grinding Gear Games'in kullanım şartlarına a
 
 1. [Releases](https://github.com/oemer-kara/poe-tr/releases/latest) sayfasından `PoE-Turkce-Yama.exe` dosyasını indirin. Başka bir şey kurmanız gerekmez.
 2. Oyunu kapatıp programı çalıştırın. Windows "bilinmeyen yayımcı" uyarısı verirse **Ek bilgi → Yine de çalıştır** deyin.
-3. Program oyunu kendisi bulur (Standalone, Steam, Epic) ve yamanın durumunu gösterir. Bulamazsa **Klasörü değiştir** ile oyunun klasörünü seçin. **Yamayı kur**'a basın.
+3. Program oyunu kendisi bulur (Standalone, Steam, Epic) ve yamanın durumunu gösterir. Bulamazsa **Klasörü değiştir** ile oyunun klasörünü seçin. **Neler çevrilsin?** listesinden istediklerinizi işaretleyin (hikâye, Divination Card ve eşya alt yazıları, arayüz, lig mekanikleri; her birinin yanında örnek bir satır var), sonra **Yamayı kur**'a basın. Seçimi sonradan değiştirip **Seçimi uygula** diyebilirsiniz.
 
 Oyun her güncellendiğinde yamalı dosyalar İngilizceye dönebilir; programı yeniden çalıştırmanız yeter. Yamayı kaldırmak için programda **Yamayı kaldır**'a basın (ya da launcher'ın dosya doğrulamasını / Steam'in "dosya bütünlüğünü doğrula" seçeneğini kullanın). Bir güncelleme tablo yapısını değiştirirse program o dosyayı atlar ve uyarır; yamanın yeni sürümünü bekleyin.
 

@@ -31,7 +31,8 @@ static class Program
         int bad = 0;
         foreach (var t in Core.Plan.Tables)
         {
-            var (bytes, count) = DatPatcher.Patch(File.ReadAllBytes(Path.Combine(toolsDir, $"{t.Name}_original.datc64")), t);
+            var all = Core.Plan.Categories.Select(c => c.Id).ToHashSet();
+            var (bytes, count) = DatPatcher.Patch(File.ReadAllBytes(Path.Combine(toolsDir, $"{t.Name}_original.datc64")), t, all);
             bool same = bytes.AsSpan().SequenceEqual(File.ReadAllBytes(Path.Combine(toolsDir, $"{t.Name}_patched.datc64")));
             Console.WriteLine($"{t.Name}: {count} strings, {(same ? "identical" : "DIFFERENT")}");
             if (!same) bad++;
