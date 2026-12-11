@@ -817,7 +817,7 @@
     {
       "context": "Level",
       "en": "Level",
-      "tr": "Seviye"
+      "tr": ""
     },
     {
       "context": "Experience",
@@ -1207,7 +1207,7 @@
     {
       "context": "ItemDisplayMapQuantityIncrease",
       "en": "Item Quantity",
-      "tr": "Eşya Miktarı"
+      "tr": ""
     },
     {
       "context": "ItemDisplaySkillGemMaxLevel",
@@ -1327,7 +1327,7 @@
     {
       "context": "ItemDisplaySkillGemCriticalStrikeChance",
       "en": "Critical Strike Chance",
-      "tr": "Kritik Vuruş Şansı"
+      "tr": ""
     },
     {
       "context": "ItemDisplaySkillGemCooldownTime",
@@ -1407,37 +1407,37 @@
     {
       "context": "ItemDisplayCharges1Charge",
       "en": "Currently has {0} Charge",
-      "tr": "Şu anda {0} Charge var"
+      "tr": ""
     },
     {
       "context": "ItemDisplayChargesNCharges",
       "en": "Currently has {0} Charges",
-      "tr": "Şu anda {0} Charge var"
+      "tr": ""
     },
     {
       "context": "ItemDisplayWeaponPhysicalDamage",
       "en": "Physical Damage",
-      "tr": "Fiziksel Hasar"
+      "tr": ""
     },
     {
       "context": "ItemDisplayWeaponElementalDamage",
       "en": "Elemental Damage",
-      "tr": "Elemental Hasar"
+      "tr": ""
     },
     {
       "context": "ItemDisplayWeaponChaosDamage",
       "en": "Chaos Damage",
-      "tr": "Chaos Hasarı"
+      "tr": ""
     },
     {
       "context": "ItemDisplayWeaponAttacksPerSecond",
       "en": "Attacks per Second",
-      "tr": "Saniyedeki Saldırı"
+      "tr": ""
     },
     {
       "context": "ItemDisplayShieldBlockChance",
       "en": "Chance to Block",
-      "tr": "Bloklama Şansı"
+      "tr": ""
     },
     {
       "context": "ItemDisplayArmourArmour",
@@ -1457,7 +1457,7 @@
     {
       "context": "ItemDisplayStackSize",
       "en": "Stack Size",
-      "tr": "Yığın Boyutu"
+      "tr": ""
     },
     {
       "context": "ItemDisplayStackDescription",
@@ -1482,7 +1482,7 @@
     {
       "context": "ItemDisplayImprintUnidentified",
       "en": "Unidentified",
-      "tr": "Tanımsız"
+      "tr": ""
     },
     {
       "context": "ItemDisplayRequirementFromGem",
@@ -1492,12 +1492,12 @@
     {
       "context": "ItemDisplayRequirementFromJewel",
       "en": "(jewel)",
-      "tr": "(mücevher)"
+      "tr": ""
     },
     {
       "context": "ItemPopupCannotUseItem",
       "en": "You cannot use this item. Its stats will be ignored",
-      "tr": "Bu eşyayı kullanamazsın. Özellikleri yok sayılacak"
+      "tr": ""
     },
     {
       "context": "ItemPopupCannotTradeOrModify",
@@ -3842,7 +3842,7 @@
     {
       "context": "ItemPopupRequirements",
       "en": "Requirements",
-      "tr": "Gereksinimler"
+      "tr": ""
     },
     {
       "context": "TradeNoSpace",
@@ -9682,7 +9682,7 @@
     {
       "context": "ItemDisplayStringSockets",
       "en": "Sockets",
-      "tr": "Socket'ler"
+      "tr": ""
     },
     {
       "context": "ItemDisplayStringItemLevel",
@@ -9737,7 +9737,7 @@
     {
       "context": "ItemDescriptionItemisedCapturedMonster",
       "en": "Right-click to add this to your bestiary.",
-      "tr": "Bunu bestiary'ne eklemek için sağ tıkla."
+      "tr": ""
     },
     {
       "context": "ProphecyTabItemiseButton",
@@ -10657,12 +10657,12 @@
     {
       "context": "ChatBoxTo",
       "en": "To",
-      "tr": "Kime"
+      "tr": ""
     },
     {
       "context": "ChatBoxFrom",
       "en": "From",
-      "tr": "Kimden"
+      "tr": ""
     },
     {
       "context": "OptionsShowChatTimestamps",
@@ -12142,12 +12142,12 @@
     {
       "context": "ItemDisplayChargesCurrentOfMax1",
       "en": "Currently has {0} of {1} Charge",
-      "tr": "Şu anda {1} Charge'dan {0} tanesi var"
+      "tr": ""
     },
     {
       "context": "ItemDisplayChargesCurrentOfMaxN",
       "en": "Currently has {0} of {1} Charges",
-      "tr": "Şu anda {1} Charge'dan {0} tanesi var"
+      "tr": ""
     },
     {
       "context": "CreateCharacterStateSSF",
@@ -16782,12 +16782,12 @@
     {
       "context": "ItemPopupShaperItem",
       "en": "Shaper Item",
-      "tr": "Shaper Eşyası"
+      "tr": ""
     },
     {
       "context": "ItemPopupElderItem",
       "en": "Elder Item",
-      "tr": "Elder Eşyası"
+      "tr": ""
     },
     {
       "context": "MapStashTierTabEditorUniqueMaps",
@@ -20562,17 +20562,17 @@
     {
       "context": "ModDescriptionLineLevel",
       "en": " (Lvl: {0})",
-      "tr": " (Sv: {0})"
+      "tr": ""
     },
     {
       "context": "ModDescriptionLineTierLevel",
       "en": " (Tier: {0}, Lvl: {1})",
-      "tr": " (Tier: {0}, Sv: {1})"
+      "tr": ""
     },
     {
       "context": "ModDescriptionLineRankLevel",
       "en": " (Rank: {0}, Lvl: {1})",
-      "tr": " (Rank: {0}, Sv: {1})"
+      "tr": ""
     },
     {
       "context": "ObjectDisplayTextBodySynthesisBridgeEndConstruct",
@@ -20622,12 +20622,12 @@
     {
       "context": "ItemPopupFracturedItem",
       "en": "Fractured Item",
-      "tr": "Fractured Eşya"
+      "tr": ""
     },
     {
       "context": "ItemPopupSynthesisedItem",
       "en": "Synthesised Item",
-      "tr": "Synthesised Eşya"
+      "tr": ""
     },
     {
       "context": "SynthesisObjectiveNoBlock",
@@ -22157,7 +22157,7 @@
     {
       "context": "MetamorphosisItemisedMapBoss",
       "en": "Combine this with four other different samples in Tane's Laboratory.",
-      "tr": "Bunu, Tane's Laboratory'de dört farklı örnekle birleştir."
+      "tr": ""
     },
     {
       "context": "MetamorphosisCraftingWindow",
@@ -22422,22 +22422,22 @@
     {
       "context": "ItemPopupCrusaderItem",
       "en": "Crusader Item",
-      "tr": "Crusader Eşyası"
+      "tr": ""
     },
     {
       "context": "ItemPopupRedeemerItem",
       "en": "Redeemer Item",
-      "tr": "Redeemer Eşyası"
+      "tr": ""
     },
     {
       "context": "ItemPopupHunterItem",
       "en": "Hunter Item",
-      "tr": "Hunter Eşyası"
+      "tr": ""
     },
     {
       "context": "ItemPopupWarlordItem",
       "en": "Warlord Item",
-      "tr": "Warlord Eşyası"
+      "tr": ""
     },
     {
       "context": "TemplarLabAreaName",
@@ -22502,7 +22502,7 @@
     {
       "context": "PrimordialWatchstoneDescriptionText",
       "en": "Socket this into your Atlas to empower Maps.",
-      "tr": "Map'leri güçlendirmek için bunu Atlas'ına sokla."
+      "tr": ""
     },
     {
       "context": "AtlasInventoryInformation",
@@ -23507,7 +23507,7 @@
     {
       "context": "ItemDisplayStoredExperience",
       "en": "Stored Experience: {0}",
-      "tr": "Depolanan Deneyim: {0}"
+      "tr": ""
     },
     {
       "context": "HarvestCraftingToSiloPopup",
@@ -23792,7 +23792,7 @@
     {
       "context": "ItemDisplayHeistContractJob",
       "en": "Requires {1} (Level {0})",
-      "tr": "{1} gerekir (Seviye {0})"
+      "tr": ""
     },
     {
       "context": "ItemDisplayHeistContractNPC",
@@ -23802,7 +23802,7 @@
     {
       "context": "ItemDisplayHeistContractLevel",
       "en": "Area Level",
-      "tr": "Bölge Seviyesi"
+      "tr": ""
     },
     {
       "context": "ItemDisplayHeistContractWorldArea",
@@ -23822,7 +23822,7 @@
     {
       "context": "ItemDisplayHeistBlueprintWings",
       "en": "Wings Revealed",
-      "tr": "Açığa Çıkan Kanatlar"
+      "tr": ""
     },
     {
       "context": "ItemDisplayHeistBlueprintRewardRooms",
@@ -24467,12 +24467,12 @@
     {
       "context": "HeistBlueprintRewardMines",
       "en": "Thieves' Trinkets or Currency",
-      "tr": "Thieves' Trinkets veya Currency"
+      "tr": ""
     },
     {
       "context": "HeistBlueprintRewardDungeon",
       "en": "Replicas or Experimented Items",
-      "tr": "Replica'lar veya Experimented Eşyalar"
+      "tr": ""
     },
     {
       "context": "HeistNpcInventoryPanelTitle",
@@ -25552,7 +25552,7 @@
     {
       "context": "ItemPopupSplit",
       "en": "Split",
-      "tr": "Bölünmüş"
+      "tr": ""
     },
     {
       "context": "ItemErrorItemSplit",
@@ -25592,12 +25592,12 @@
     {
       "context": "ItemDescriptionIncursionAccessibleRooms",
       "en": "Open Rooms:",
-      "tr": "Açık Odalar:"
+      "tr": ""
     },
     {
       "context": "ItemDescriptionIncursionInaccessibleRooms",
       "en": "Obstructed Rooms:",
-      "tr": "Engelli Odalar:"
+      "tr": ""
     },
     {
       "context": "IncursionItemiseTempleNoSpaceError",
@@ -25897,7 +25897,7 @@
     {
       "context": "ItemDisplayStringClass",
       "en": "Item Class",
-      "tr": "Eşya Sınıfı"
+      "tr": ""
     },
     {
       "context": "ItemDisplayGemReservationLife",
@@ -27732,32 +27732,32 @@
     {
       "context": "EldritchCurrencyTier1",
       "en": "Lesser",
-      "tr": "Küçük"
+      "tr": ""
     },
     {
       "context": "EldritchCurrencyTier2",
       "en": "Greater",
-      "tr": "Büyük"
+      "tr": ""
     },
     {
       "context": "EldritchCurrencyTier3",
       "en": "Grand",
-      "tr": "Muazzam"
+      "tr": ""
     },
     {
       "context": "EldritchCurrencyTier4",
       "en": "Exceptional",
-      "tr": "Olağanüstü"
+      "tr": ""
     },
     {
       "context": "EldritchCurrencyTier5",
       "en": "Exquisite",
-      "tr": "Enfes"
+      "tr": ""
     },
     {
       "context": "EldritchCurrencyTier6",
       "en": "Perfect",
-      "tr": "Kusursuz"
+      "tr": ""
     },
     {
       "context": "RewardLevelText",
@@ -27867,12 +27867,12 @@
     {
       "context": "ItemPopupSearingExarchItem",
       "en": "Searing Exarch Item",
-      "tr": "Searing Exarch Eşyası"
+      "tr": ""
     },
     {
       "context": "ItemPopupEaterofWorldsItem",
       "en": "Eater of Worlds Item",
-      "tr": "Eater of Worlds Eşyası"
+      "tr": ""
     },
     {
       "context": "AtlasPassVaultDoor01",
@@ -28657,7 +28657,7 @@
     {
       "context": "ItemPopupUnmodifiable",
       "en": "Unmodifiable",
-      "tr": "Değiştirilemez"
+      "tr": ""
     },
     {
       "context": "UberUberBossKillEventComplete",
@@ -31722,7 +31722,7 @@
     {
       "context": "ItemDisplayCorpseLevel",
       "en": "Corpse Level",
-      "tr": "Ceset Seviyesi"
+      "tr": ""
     },
     {
       "context": "AzmeriLeagueBossRitual",
@@ -32557,17 +32557,17 @@
     {
       "context": "ItemDisplayMapMapDropBonus",
       "en": "More Maps",
-      "tr": "Daha Fazla Map"
+      "tr": ""
     },
     {
       "context": "ItemDisplayMapScarabDropBonus",
       "en": "More [Thread|Threads]",
-      "tr": "Daha Fazla [Thread|Threads]"
+      "tr": ""
     },
     {
       "context": "ItemDisplayMapCurrencyDropBonus",
       "en": "More Currency",
-      "tr": "Daha Fazla Currency"
+      "tr": ""
     },
     {
       "context": "LeagueStandardVillage",
@@ -33047,7 +33047,7 @@
     {
       "context": "ItemDisplayMapDivinationCardDropBonus",
       "en": "More Divination Cards",
-      "tr": "Daha Fazla Divination Card"
+      "tr": ""
     },
     {
       "context": "KalguurUpgradeErrorNoRules",
@@ -34582,7 +34582,7 @@
     {
       "context": "ZanaInfluencedItem",
       "en": "Memory Strands",
-      "tr": "Memory Strand'lar"
+      "tr": ""
     },
     {
       "context": "MapDeviceStorageCollapseButtonPopup",
@@ -36137,7 +36137,7 @@
     {
       "context": "MapKeyWorldArea",
       "en": "Map Area",
-      "tr": "Map Bölgesi"
+      "tr": ""
     },
     {
       "context": "TrialsChestNoReopen",
@@ -37717,7 +37717,7 @@
     {
       "context": "ItemPopupDoubleCorrupted",
       "en": "Twice Corrupted",
-      "tr": "İki Kez Corrupted"
+      "tr": ""
     },
     {
       "context": "ErrorCannotUseAllflameEmbersOnBlightedMaps",
@@ -38107,22 +38107,22 @@
     {
       "context": "VisceraItemArm",
       "en": "Upper Limb",
-      "tr": "Üst Uzuv"
+      "tr": ""
     },
     {
       "context": "VisceraItemLeg",
       "en": "Lower Limb",
-      "tr": "Alt Uzuv"
+      "tr": ""
     },
     {
       "context": "VisceraItemHead",
       "en": "Head",
-      "tr": "Baş"
+      "tr": ""
     },
     {
       "context": "VisceraItemTorso",
       "en": "Torso",
-      "tr": "Gövde"
+      "tr": ""
     },
     {
       "context": "AuguryCardsTooManyDuplicates",
