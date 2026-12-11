@@ -9,6 +9,8 @@ Path of Exile'ı Türkçe oynayın. Hikâye, görevler, NPC diyalogları, 27 lig
 
 ![Türkçe Yama programı](docs/img/yukleyici.png)
 
+Kurulum, çevrilen bölümler ve sorunlar için site: **[oemer-kara.github.io/poe-tr](https://oemer-kara.github.io/poe-tr/)**
+
 ## Kurulum
 
 1. [Releases](https://github.com/oemer-kara/poe-tr/releases/latest) sayfasından `PoE-Turkce-Yama.exe` dosyasını indirin. Başka bir şey kurmanız gerekmez.

@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="tr" data-type="software" data-radius="soft" data-buttons="pill" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Path of Exile Türkçe Yama: oyunun hikâyesi, ligleri ve arayüzü Türkçe</title>
+<meta name="description" content="41.000'den fazla metni Türkçeye çeviren ücretsiz Path of Exile yaması. Tek bir exe ile kurulur, istediğiniz bölümleri seçersiniz.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Path of Exile Türkçe Yama">
+<meta property="og:description" content="Hikâye, 27 lig, arayüz ve eşya yazıları Türkçe. Tek bir exe ile kurulur.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/logo.png" type="image/png">
+<meta name="theme-color" content="#0c0a08">
+<!-- <link rel="canonical" href="https://oemer-kara.github.io/poe-tr/"> once Pages is live -->
+<meta name="site-kind" content="gaming">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..600&family=Geist+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #0c0a08; --p-surface: #181512; --p-ink: #ffffff; --p-muted: #8f8a84;
+  --p-accent: #c9a45a; --p-accent-ink: #0c0a08; --p-action: #c9a45a; --p-action-ink: #0c0a08;
+  --p-inv-bg: #ffffff; --p-inv-surface: #ebebeb; --p-inv-ink: #0c0a08; --p-inv-muted: #5c5b59;
+  --p-inv-accent: #0c0a08; --p-inv-accent-ink: #ffffff; --p-inv-action: #0c0a08; --p-inv-action-ink: #ffffff;
+  --font-display: "Mona Sans", system-ui, sans-serif;
+  --font-text: "Mona Sans", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --display-stretch: 104%;
+  --ly-scale: 0.96;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/liquid-hover/moment.js">
+<!-- page CSS: card panels, the logo image, the credits words in Turkish -->
+<style>
+  #ceviri .panel { --p-h: 280px; }
+  #yazilar .frame { --ratio: 43.7%; }
+  @media (max-width: 1023px) { #yazilar .frame { --ratio: 80%; } }
+  .menu-card .panel { --p-h: 200px; }
+  .nav__logo img { width: 28px; height: 28px; border-radius: 6px; }
+  .credits > summary::after { content: "Kaynaklar"; }
+  .credits[open] > summary::after { content: "Gizle"; }
+  @media (max-width: 639px) { #ceviri .panel { --p-h: 200px; } .hero--product .hero__stage { aspect-ratio: 4 / 3; } }
+</style>
+</head>
+<body>
+<!-- type: software (site-kind gaming): a free Turkish translation patch for Path of Exile
+     deal: hero product (the game's own screen on the stage), nav nav-cards, close close-type, footer footer-dark,
+     rhythm space, buttons pill, mark: the client's own logo (img/logo.png), palette warm-black-gold, type mona,
+     grounds none, effect none
+     moments: liquid-hover on #yazilar -->
+
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">İçeriğe geç</a>
+    <a class="nav__logo" href="#top"><img src="img/logo.png" alt="" width="28" height="28">PoE Türkçe</a>
+    <nav class="nav__links" aria-label="Ana menü">
+      <div class="nav__item">
+        <a class="nav__link" href="#ceviri">Çeviri <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <a class="menu-card span-4" href="#ceviri">
+              <div class="panel"><img class="frame__img" src="img/kart-lig.jpg" alt="Eagon Caesarius'un Türkçe diyaloğu" loading="lazy"></div>
+              <span class="t-card">Çevrilen metinler</span>
+              <span class="t-small muted">Hikâye, ligler, arayüz ve alt yazılar</span>
+            </a>
+            <a class="menu-card span-4" href="#yazilar">
+              <div class="panel"><img class="frame__img" src="img/yazilar.jpg" alt="Labirentteki Türkçe etiketli cihaz" loading="lazy"></div>
+              <span class="t-card">Okunan yazılar</span>
+              <span class="t-small muted">Tabletler, kitaplar ve mektuplar</span>
+            </a>
+            <a class="menu-card span-4" href="#ingilizce">
+              <div class="panel"><img class="frame__img" src="img/ingilizce.jpg" alt="Özellik satırları İngilizce, alt yazısı Türkçe bir eşya" loading="lazy"></div>
+              <span class="t-card">İngilizce kalanlar</span>
+              <span class="t-small muted">Eşya adları, özellikler, Ctrl+C</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#kurulum">Kurulum</a></div>
+      <div class="nav__item"><a class="nav__link" href="#sorular">Sorular</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" href="https://buymeacoffee.com/oemerkara">Destek ol</a>
+      <a class="btn btn--primary" href="https://github.com/oemer-kara/poe-tr/releases/latest/download/PoE-Turkce-Yama.exe">Yamayı indir</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menü">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--product" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hero__in">
+      <div class="hero__head">
+        <div>
+          <h1 id="hero-h">Path of Exile için Türkçe yama</h1>
+          <p class="hero__lead">Hikâye, 27 lig, arayüz ve eşya yazıları dahil 41.000'den fazla metin. Sürüm 1.1, tek bir exe; başka bir şey kurmanız gerekmez.</p>
+        </div>
+        <div class="btn-row"><a class="btn btn--primary" href="https://github.com/oemer-kara/poe-tr/releases/latest/download/PoE-Turkce-Yama.exe">Yamayı indir</a><a class="btn btn--secondary" href="#kurulum">Kurulumu gör</a></div>
+      </div>
+      <!-- CLIENT FILE key art: img/hero-kirac.jpg, an in-game capture of Commander Kirac's dialogue in Turkish -->
+      <div class="hero__stage">
+        <img src="img/hero-kirac.jpg" alt="Oyunda Commander Kirac'ın Türkçe diyaloğu" style="--ly-pos: 50% 62%" fetchpriority="high" data-source="client" data-subject="the patched game">
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section g2" id="ceviri" aria-labelledby="ceviri-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="section-head">
+          <h2 id="ceviri-h">Çevrilen metinler. <span class="muted">Her bölümü programda ayrı seçersiniz.</span></h2>
+        </div>
+        <div class="grid">
+          <article class="card card--open span-6">
+            <h3>Hikâyeyi Türkçe okursunuz</h3>
+            <p>Act 1-11 diyalogları, boss replikleri, görev adları ve görev günlüğü: 4.250 metin.</p>
+            <div class="panel"><img class="frame__img" src="img/kart-hikaye.jpg" alt="Labirentteki bronz levhanın Türkçe yazısı" loading="lazy"></div>
+          </article>
+          <article class="card card--open span-6">
+            <h3>Lig NPC'leri Türkçe konuşur</h3>
+            <p>Einhar'dan Kirac'a 27 lig, Atlas ve lig görevleri: 27.355 metin.</p>
+            <div class="panel"><img class="frame__img" src="img/kart-lig.jpg" alt="Eagon Caesarius'un Türkçe diyaloğu" loading="lazy"></div>
+          </article>
+        </div>
+      </div>
+      <div class="grid">
+          <article class="card card--open span-6">
+            <h3>Arayüz Türkçe açılır</h3>
+            <p>Menüler, düğmeler, ipuçları, uyarılar ve eğitimler: 6.377 metin.</p>
+            <div class="panel"><img class="frame__img" src="img/kart-arayuz.jpg" alt="Labirentten çıkarken açılan Türkçe uyarı penceresi" loading="lazy" style="object-position: 0% 100%"></div>
+          </article>
+          <article class="card card--open span-6">
+            <h3>Eşya ve kart alt yazıları çevrildi</h3>
+            <p>Unique, harita, gem ve 469 Divination Card'ın alt yazısı: 2.935 metin. Özellik satırları İngilizce kalır.</p>
+            <div class="panel"><img class="frame__img" src="img/kart-esya.jpg" alt="Death's Oath zırhının Türkçe alt yazısı" loading="lazy" style="object-position: 50% 100%"></div>
+          </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kurulum" aria-labelledby="kurulum-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-5">
+          <h2 id="kurulum-h">Dört adımda kurulum</h2>
+          <ol class="rows">
+            <li><span class="rows__name">1. Programı indirin</span><p>PoE-Turkce-Yama.exe, 63 MB. .NET ya da başka bir şey gerekmez.</p></li>
+            <li><span class="rows__name">2. Oyunu kapatıp açın</span><p>Windows uyarırsa Ek bilgi, ardından Yine de çalıştır.</p></li>
+            <li><span class="rows__name">3. Oyunu bulsun</span><p>Standalone, Steam ya da Epic. Bulamazsa Klasörü değiştir ile seçin.</p></li>
+            <li><span class="rows__name">4. Seçip kurun</span><p>Bölümleri işaretleyin, Yamayı kur'a basın. Güncellemeden sonra tekrar açın.</p></li>
+          </ol>
+          <a class="link" href="https://github.com/oemer-kara/poe-tr/releases">Sürüm notlarını oku</a>
+        </div>
+        <div class="frame frame--photo frame--split span-6 start-7">
+          <img class="frame__img" src="img/yukleyici.jpg" alt="Yama programı: oyun Türkçe, beş bölüm seçili" loading="lazy" style="object-position: 50% 0%" data-source="client" data-subject="the installer">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="yazilar" aria-labelledby="yazilar-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="yazilar-h">Okunan yazılar da Türkçe. <span class="muted">Labirent tabletleri, Sarn kitapları ve Vaal mektupları; ş, ğ, ı ve İ oyunun kendi fontuyla.</span></h2>
+      </div>
+      <figure class="frame frame--photo" data-moment="liquid-hover" data-moment-opts='{"strength": 0.8}'>
+        <img class="frame__img" src="img/yazilar.jpg" alt="Labirentte Türkçe etiketli Labyrinth Etkinleştirme Cihazı ve karakter" loading="lazy" width="954" height="417" data-source="client" data-subject="the patched game">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="ingilizce" aria-labelledby="ingilizce-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-5">
+          <h2 id="ingilizce-h">İngilizce kalanlar</h2>
+          <p class="t-lead">Ticaret siteleri, build rehberleri ve Awakened PoE Trade bu metinleri İngilizce okur.</p>
+          <ul class="rows">
+            <li><span class="rows__name">Adlar</span><p>Eşya, gem, passive, harita, bölge ve boss adları.</p></li>
+            <li><span class="rows__name">Özellik satırları</span><p>"+29% to Chaos Resistance" gibi eşya satırları.</p></li>
+            <li><span class="rows__name">Ctrl+C etiketleri</span><p>Item Class, Requirements: fiyat araçları bunlarla çalışır.</p></li>
+            <li><span class="rows__name">Terimler ve ses</span><p>Life, Mana, Stash, Atlas; seslendirme İngilizce, altyazı Türkçe.</p></li>
+          </ul>
+        </div>
+        <div class="frame frame--photo frame--split span-6 start-7">
+          <img class="frame__img" src="img/ingilizce.jpg" alt="Bino's Kitchen Knife: özellik satırları İngilizce, alt yazısı Türkçe" loading="lazy" data-source="client" data-subject="the patched game">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sorular" aria-labelledby="sorular-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-4">
+          <h2 id="sorular-h">Sorular ve çözümler</h2>
+          <p class="muted">Burada olmayan bir sorunu, programın log dosyasıyla GitHub'a yazın.</p>
+          <a class="link" href="https://github.com/oemer-kara/poe-tr/issues/new">Sorun bildir</a>
+        </div>
+        <div class="faq span-6 start-7">
+          <div class="faq__item"><h3>Güncellemeden sonra metinler İngilizce</h3><p>Oyun yamalı dosyaları değiştirmiş. Programı açıp Yamayı güncelle'ye basın.</p></div>
+          <div class="faq__item"><h3>"Oyun dosyalarına yazılamadı" hatası</h3><p>Programa sağ tıklayıp Yönetici olarak çalıştır'ı seçin.</p></div>
+          <div class="faq__item"><h3>"Dosya kullanımda" hatası</h3><p>Oyunu ve launcher'ı tamamen kapatıp tekrar deneyin.</p></div>
+          <div class="faq__item"><h3>Yamayı nasıl kaldırırım?</h3><p>Programda Yamayı kaldır'a basın. Launcher'ın dosya doğrulaması da oyunu İngilizceye döndürür.</p></div>
+          <div class="faq__item"><h3>Hesabım için risk var mı?</h3><p>Oyun dosyalarını değiştirmek GGG'nin kullanım şartlarına aykırı olabilir. Yama yalnızca metinleri ve fontları değiştirir; risk size aittir.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Oyunu bu akşam Türkçe oynayın</h2>
+        <p>Ücretsiz ve açık kaynak. Windows 10 ve 11, Standalone, Steam ve Epic.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="https://github.com/oemer-kara/poe-tr/releases/latest/download/PoE-Turkce-Yama.exe">Yamayı indir<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><img src="img/logo.png" alt="" width="28" height="28">PoE Türkçe</a>
+          <p class="footer__lede">Path of Exile metinlerini Türkçeye çeviren açık kaynak yama.</p>
+        </div>
+        <div class="span-2 footer__col"><h3>Yama</h3><ul><li><a href="#ceviri">Çeviri</a></li><li><a href="#kurulum">Kurulum</a></li><li><a href="#sorular">Sorular</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>GitHub</h3><ul><li><a href="https://github.com/oemer-kara/poe-tr">Kaynak kod</a></li><li><a href="https://github.com/oemer-kara/poe-tr/releases">Sürümler</a></li><li><a href="https://github.com/oemer-kara/poe-tr#katkı">Katkı rehberi</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Destek</h3><ul><li><a href="https://buymeacoffee.com/oemerkara">Kahve ısmarla</a></li><li><a href="https://github.com/oemer-kara/poe-tr/issues">Sorunlar</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 PoE Türkçe Yama, MIT lisansı. Path of Exile, Grinding Gear Games'in markasıdır; bu proje GGG ile bağlantılı değildir.</span>
+        <details class="credits"><summary>Ekran görüntüleri: Path of Exile, Grinding Gear Games</summary>
+          <p>Oyun içi görüntüler Path of Exile'dan, yamalı istemciyle alındı; oyunun görselleri Grinding Gear Games'e aittir. Yükleyicideki fotoğraf: "Ruins of Castle of Pontaningen", Lucas Mathis, Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, kırpıldı ve renkleri değiştirildi.</p>
+        </details>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
