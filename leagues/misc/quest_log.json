@@ -24,7 +24,7 @@
     {
       "context": "",
       "en": "Choose a Map",
-      "tr": "Bir Harita Seç"
+      "tr": "Bir Map Seç"
     },
     {
       "context": "",
@@ -39,7 +39,7 @@
     {
       "context": "",
       "en": "Capture the Beasts for Einhar",
-      "tr": "Einhar için canavarları yakala"
+      "tr": "Einhar için Beast'leri yakala"
     },
     {
       "context": "",
@@ -119,7 +119,7 @@
     {
       "context": "The Lord's Labyrinth",
       "en": "Solve the Trial of Ascendancy in this Area. Complete Trials to obtain the Offerings to the Goddess required to access the Eternal Labyrinth.",
-      "tr": "Bu bölgedeki Ascendancy Sınavı'nı çöz. Eternal Labyrinth'e girmek için gereken Tanrıça Adaklarını elde etmek üzere Sınavları tamamla."
+      "tr": "Bu bölgedeki Ascendancy Sınavı'nı çöz. Eternal Labyrinth'e girmek için gereken Offering to the Goddess'ları elde etmek üzere Sınavları tamamla."
     },
     {
       "context": "The Lord's Labyrinth",
@@ -134,7 +134,7 @@
     {
       "context": "The Lord's Labyrinth",
       "en": "Solve Trials of Ascendancy to obtain the Offerings to the Goddess required to access the Eternal Labyrinth.",
-      "tr": "Eternal Labyrinth'e girmek için gereken Tanrıça Adaklarını elde etmek üzere Ascendancy Sınavlarını çöz."
+      "tr": "Eternal Labyrinth'e girmek için gereken Offering to the Goddess'ları elde etmek üzere Ascendancy Sınavlarını çöz."
     },
     {
       "context": "Lost Voidstones (map pin)",
@@ -174,7 +174,7 @@
     {
       "context": "",
       "en": "Clear the Hideout",
-      "tr": "Sığınağı temizle"
+      "tr": "Hideout'u temizle"
     },
     {
       "context": "Heist",
@@ -679,17 +679,17 @@
     {
       "context": "Contract: Disengagement",
       "en": "Return the Engagement Ring before Lockdown",
-      "tr": "Lockdown'dan önce Nişan Yüzüğünü iade et"
+      "tr": "Lockdown'dan önce Engagement Ring'i iade et"
     },
     {
       "context": "Contract: Disengagement",
       "en": "Return the Engagement Ring",
-      "tr": "Nişan Yüzüğünü iade et"
+      "tr": "Engagement Ring'i iade et"
     },
     {
       "context": "Contract: Disengagement (map pin)",
       "en": "Take the Engagement Ring from Tullina",
-      "tr": "Nişan Yüzüğünü Tullina'dan al"
+      "tr": "Engagement Ring'i Tullina'dan al"
     },
     {
       "context": "Contract: Rational Tools",
@@ -859,27 +859,27 @@
     {
       "context": "Contract: A Matter of Honour (map pin)",
       "en": "Escape with Solerai's Spear",
-      "tr": "Solerai'nin Mızrağı ile kaç"
+      "tr": "Solerai's Spear ile kaç"
     },
     {
       "context": "Contract: A Matter of Honour",
       "en": "Take Solerai's Spear and Escape",
-      "tr": "Solerai'nin Mızrağını al ve kaç"
+      "tr": "Solerai's Spear'ı al ve kaç"
     },
     {
       "context": "Contract: A Matter of Honour",
       "en": "Steal Solerai's Spear Before Lockdown",
-      "tr": "Lockdown'dan önce Solerai'nin Mızrağını çal"
+      "tr": "Lockdown'dan önce Solerai's Spear'ı çal"
     },
     {
       "context": "Contract: A Matter of Honour (map pin)",
       "en": "Steal Solerai's Spear before Lockdown",
-      "tr": "Lockdown'dan önce Solerai'nin Mızrağını çal"
+      "tr": "Lockdown'dan önce Solerai's Spear'ı çal"
     },
     {
       "context": "Contract: A Matter of Honour",
       "en": "Steal Solerai's Spear",
-      "tr": "Solerai'nin Mızrağını çal"
+      "tr": "Solerai's Spear'ı çal"
     },
     {
       "context": "Contract: A Matter of Honour (map pin)",
@@ -929,12 +929,12 @@
     {
       "context": "Contract: Slaver's Revenge (map pin)",
       "en": "Escape with Hapihapi's Charm",
-      "tr": "Hapihapi'nin Tılsımı ile kaç"
+      "tr": "Hapihapi's Charm ile kaç"
     },
     {
       "context": "Contract: Slaver's Revenge",
       "en": "Take Hapihapi's Charm and Escape",
-      "tr": "Hapihapi'nin Tılsımını al ve kaç"
+      "tr": "Hapihapi's Charm'ı al ve kaç"
     },
     {
       "context": "Contract: Slaver's Revenge",
@@ -1179,27 +1179,27 @@
     {
       "context": "The Maven",
       "en": "The Maven has invited you to attempt a greater challenge. Talk to Kirac in your Hideout to attempt it.",
-      "tr": "The Maven seni daha büyük bir meydan okumayı denemeye davet etti. Denemek için Sığınağında Kirac ile konuş."
+      "tr": "The Maven seni daha büyük bir meydan okumayı denemeye davet etti. Denemek için Hideout'unda Kirac ile konuş."
     },
     {
       "context": "The Maven",
       "en": "Accept the Maven's Invitation",
-      "tr": "The Maven'ın Davetini kabul et"
+      "tr": "The Maven'ın Invitation'ını kabul et"
     },
     {
       "context": "The Maven (map pin)",
       "en": "Talk to Kirac in your Hideout to attempt the Maven's Invitation",
-      "tr": "The Maven'ın Davetini denemek için Sığınağında Kirac ile konuş"
+      "tr": "The Maven'ın Invitation'ını denemek için Hideout'unda Kirac ile konuş"
     },
     {
       "context": "The Maven",
       "en": "Call the Maven to Tier {0}+ Maps and complete them as she watches. You have defeated {1} out of {2}.",
-      "tr": "The Maven'ı Tier {0}+ Haritalara çağır ve o izlerken bunları tamamla. {2} taneden {1} tanesini yendin."
+      "tr": "The Maven'ı Tier {0}+ Map'lere çağır ve o izlerken bunları tamamla. {2} taneden {1} tanesini yendin."
     },
     {
       "context": "The Maven (map pin)",
       "en": "Collect Map Bosses in Tier {0}+ Maps ({1}/{2})",
-      "tr": "Tier {0}+ Haritalarda Map Boss'ları topla ({1}/{2})"
+      "tr": "Tier {0}+ Map'lerde Map Boss'ları topla ({1}/{2})"
     },
     {
       "context": "The Maven",
@@ -1234,12 +1234,12 @@
     {
       "context": "The Maven",
       "en": "Complete the Map as the Maven watches",
-      "tr": "The Maven izlerken Haritayı tamamla"
+      "tr": "The Maven izlerken Map'i tamamla"
     },
     {
       "context": "The Maven (map pin)",
       "en": "Defeat the Map's Boss Encounter as the Maven watches",
-      "tr": "The Maven izlerken Haritanın Boss Karşılaşmasını yen"
+      "tr": "The Maven izlerken Map'in Boss Karşılaşmasını yen"
     },
     {
       "context": "The Maven's Game",
@@ -1384,7 +1384,7 @@
     {
       "context": "The Eater of Worlds (map pin)",
       "en": "Pursue The Eater of Worlds' influence in a Tier {0}+ Map",
-      "tr": "Tier {0}+ bir Haritada The Eater of Worlds'ün etkisinin peşine düş"
+      "tr": "Tier {0}+ bir Map'te The Eater of Worlds'ün etkisinin peşine düş"
     },
     {
       "context": "The Eater of Worlds",
@@ -1524,7 +1524,7 @@
     {
       "context": "The Searing Exarch (map pin)",
       "en": "Pursue the Searing Exarch's influence in a Tier {0}+ Map",
-      "tr": "Tier {0}+ bir Haritada The Searing Exarch'ın etkisinin peşine düş"
+      "tr": "Tier {0}+ bir Map'te The Searing Exarch'ın etkisinin peşine düş"
     },
     {
       "context": "The Searing Exarch",
@@ -1614,7 +1614,7 @@
     {
       "context": "A Call to Arms",
       "en": "This Map contains a powerful Boss somewhere within its depths. Find that Boss and slay it.",
-      "tr": "Bu Haritanın derinliklerinde bir yerde güçlü bir Boss var. O Boss'u bul ve öldür."
+      "tr": "Bu Map'in derinliklerinde bir yerde güçlü bir Boss var. O Boss'u bul ve öldür."
     },
     {
       "context": "A Call to Arms (map pin)",
@@ -1634,27 +1634,27 @@
     {
       "context": "A Call to Arms",
       "en": "Commander Kirac has given you a Map. Place it in the Map Device and activate it.",
-      "tr": "Komutan Kirac sana bir Harita verdi. Onu Map Device'a yerleştir ve etkinleştir."
+      "tr": "Komutan Kirac sana bir Map verdi. Onu Map Device'a yerleştir ve etkinleştir."
     },
     {
       "context": "A Call to Arms",
       "en": "Use a Map in the Map Device",
-      "tr": "Map Device'da bir Harita kullan"
+      "tr": "Map Device'da bir Map kullan"
     },
     {
       "context": "A Call to Arms (map pin)",
       "en": "Place a Map in the Map Device and activate it",
-      "tr": "Map Device'a bir Harita yerleştir ve etkinleştir"
+      "tr": "Map Device'a bir Map yerleştir ve etkinleştir"
     },
     {
       "context": "A Call to Arms",
       "en": "Take a Map from Commander Kirac.",
-      "tr": "Komutan Kirac'tan bir Harita al."
+      "tr": "Komutan Kirac'tan bir Map al."
     },
     {
       "context": "A Call to Arms (map pin)",
       "en": "Take a Map from Commander Kirac",
-      "tr": "Komutan Kirac'tan bir Harita al"
+      "tr": "Komutan Kirac'tan bir Map al"
     },
     {
       "context": "A Call to Arms",
@@ -2139,22 +2139,22 @@
     {
       "context": "Kingsmarch Mapping",
       "en": "Quest Complete - You have unlocked Map Running infrastructure and had your runners complete a Map. Johan has given you a reward.",
-      "tr": "Görev Tamamlandı - Harita Koşturma altyapısının kilidini açtın ve koşucularına bir Harita tamamlattın. Johan sana ödül verdi."
+      "tr": "Görev Tamamlandı - Map Running altyapısının kilidini açtın ve koşucularına bir Map tamamlattın. Johan sana ödül verdi."
     },
     {
       "context": "Kingsmarch Mapping",
       "en": "Assign Runners and have them complete a Map through the Kingsmarch Map Device.",
-      "tr": "Koşucuları ata ve Kingsmarch Map Device'ı üzerinden bir Harita tamamlamalarını sağla."
+      "tr": "Koşucuları ata ve Kingsmarch Map Device'ı üzerinden bir Map tamamlamalarını sağla."
     },
     {
       "context": "Kingsmarch Mapping",
       "en": "Run a Map",
-      "tr": "Bir Harita Koştur"
+      "tr": "Bir Map Koştur"
     },
     {
       "context": "Kingsmarch Mapping (map pin)",
       "en": "Run a Map in Kingsmarch",
-      "tr": "Kingsmarch'ta bir Harita Koştur"
+      "tr": "Kingsmarch'ta bir Map Koştur"
     },
     {
       "context": "Kingsmarch Mapping",
@@ -2164,12 +2164,12 @@
     {
       "context": "Kingsmarch Mapping (map pin)",
       "en": "Talk to Isla about Map Running",
-      "tr": "Isla ile Harita Koşturma hakkında konuş"
+      "tr": "Isla ile Map Running hakkında konuş"
     },
     {
       "context": "Threads of the Originator",
       "en": "Quest Complete - You have relived the Originator's core Memories. You can now find more Memory Tears in Tier 16+ Maps. In total you have gained 6 Atlas Passive Skill Points and 6 Atlas Passive Respec Points.",
-      "tr": "Görev Tamamlandı - Originator'ın temel Anılarını yeniden yaşadın. Artık Tier 16+ Haritalarda daha fazla Memory Tear bulabilirsin. Toplamda 6 Atlas Passive Skill Puanı ve 6 Atlas Passive Respec Puanı kazandın."
+      "tr": "Görev Tamamlandı - Originator'ın temel Anılarını yeniden yaşadın. Artık Tier 16+ Map'lerde daha fazla Memory Tear bulabilirsin. Toplamda 6 Atlas Passive Skill Puanı ve 6 Atlas Passive Respec Puanı kazandın."
     },
     {
       "context": "Threads of the Originator",
@@ -2189,12 +2189,12 @@
     {
       "context": "Threads of the Originator",
       "en": "You have discovered all the Memory Vaults. Speak to Eagon in your Hideout to report your findings.",
-      "tr": "Bütün Memory Vault'ları keşfettin. Bulduklarını bildirmek için Sığınağında Eagon ile konuş."
+      "tr": "Bütün Memory Vault'ları keşfettin. Bulduklarını bildirmek için Hideout'unda Eagon ile konuş."
     },
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout",
-      "tr": "Sığınağında Eagon ile konuş"
+      "tr": "Hideout'unda Eagon ile konuş"
     },
     {
       "context": "Threads of the Originator",
@@ -2234,7 +2234,7 @@
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout to discuss what you found in the Memory Vault.",
-      "tr": "Memory Vault'ta bulduklarını konuşmak için Sığınağında Eagon ile konuş."
+      "tr": "Memory Vault'ta bulduklarını konuşmak için Hideout'unda Eagon ile konuş."
     },
     {
       "context": "Threads of the Originator",
@@ -2309,7 +2309,7 @@
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout for a reward.",
-      "tr": "Ödülün için Sığınağında Eagon ile konuş."
+      "tr": "Ödülün için Hideout'unda Eagon ile konuş."
     },
     {
       "context": "Threads of the Originator",
@@ -2334,12 +2334,12 @@
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout to travel to the Memory Tear.",
-      "tr": "Memory Tear'a gitmek için Sığınağında Eagon ile konuş."
+      "tr": "Memory Tear'a gitmek için Hideout'unda Eagon ile konuş."
     },
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Speak to Eagon in your Hideout to travel to the Memory Tear",
-      "tr": "Memory Tear'a gitmek için Sığınağında Eagon ile konuş"
+      "tr": "Memory Tear'a gitmek için Hideout'unda Eagon ile konuş"
     },
     {
       "context": "Threads of the Originator",
@@ -2374,12 +2374,12 @@
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout to open portals to the Moment of Reverence.",
-      "tr": "Moment of Reverence'a portallar açmak için Sığınağında Eagon ile konuş."
+      "tr": "Moment of Reverence'a portallar açmak için Hideout'unda Eagon ile konuş."
     },
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Speak to Eagon in your Hideout to open portals to the Moment of Reverence",
-      "tr": "Moment of Reverence'a portallar açmak için Sığınağında Eagon ile konuş"
+      "tr": "Moment of Reverence'a portallar açmak için Hideout'unda Eagon ile konuş"
     },
     {
       "context": "Threads of the Originator",
@@ -2419,7 +2419,7 @@
     {
       "context": "Threads of the Originator",
       "en": "Complete the Originator's Memory of Reverence by speaking to Eagon in your Hideout.",
-      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Reverence Anısı'nı tamamla."
+      "tr": "Hideout'unda Eagon ile konuşarak Originator'ın Reverence Anısı'nı tamamla."
     },
     {
       "context": "Threads of the Originator",
@@ -2429,17 +2429,17 @@
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Complete the Originator's Memory of Reverence by speaking to Eagon in your Hideout",
-      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Reverence Anısı'nı tamamla"
+      "tr": "Hideout'unda Eagon ile konuşarak Originator'ın Reverence Anısı'nı tamamla"
     },
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout about the Memory.",
-      "tr": "Sığınağında Eagon ile Anı hakkında konuş."
+      "tr": "Hideout'unda Eagon ile Anı hakkında konuş."
     },
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Speak to Eagon in your Hideout about the Memory",
-      "tr": "Sığınağında Eagon ile Anı hakkında konuş"
+      "tr": "Hideout'unda Eagon ile Anı hakkında konuş"
     },
     {
       "context": "Threads of the Originator",
@@ -2464,12 +2464,12 @@
     {
       "context": "Threads of the Originator",
       "en": "Find another Memory Tear in a Tier 16+ Map.",
-      "tr": "Tier 16+ bir Haritada başka bir Memory Tear bul."
+      "tr": "Tier 16+ bir Map'te başka bir Memory Tear bul."
     },
     {
       "context": "Threads of the Originator",
       "en": "Find another Memory Tear in a Tier 16+ Map",
-      "tr": "Tier 16+ bir Haritada başka bir Memory Tear bul"
+      "tr": "Tier 16+ bir Map'te başka bir Memory Tear bul"
     },
     {
       "context": "Threads of the Originator",
@@ -2504,12 +2504,12 @@
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout to open portals to the Moment of Trauma.",
-      "tr": "Moment of Trauma'ya portallar açmak için Sığınağında Eagon ile konuş."
+      "tr": "Moment of Trauma'ya portallar açmak için Hideout'unda Eagon ile konuş."
     },
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Speak to Eagon in your Hideout to open portals to the Moment of Trauma",
-      "tr": "Moment of Trauma'ya portallar açmak için Sığınağında Eagon ile konuş"
+      "tr": "Moment of Trauma'ya portallar açmak için Hideout'unda Eagon ile konuş"
     },
     {
       "context": "Threads of the Originator",
@@ -2534,7 +2534,7 @@
     {
       "context": "Threads of the Originator",
       "en": "Complete the Originator's Memory of Trauma by speaking to Eagon in your Hideout.",
-      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Trauma Anısı'nı tamamla."
+      "tr": "Hideout'unda Eagon ile konuşarak Originator'ın Trauma Anısı'nı tamamla."
     },
     {
       "context": "Threads of the Originator",
@@ -2544,17 +2544,17 @@
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Complete the Originator's Memory of Trauma by speaking to Eagon in your Hideout",
-      "tr": "Sığınağında Eagon ile konuşarak Originator'ın Trauma Anısı'nı tamamla"
+      "tr": "Hideout'unda Eagon ile konuşarak Originator'ın Trauma Anısı'nı tamamla"
     },
     {
       "context": "Threads of the Originator",
       "en": "Find another Memory Tear in a Tier 15+ Map.",
-      "tr": "Tier 15+ bir Haritada başka bir Memory Tear bul."
+      "tr": "Tier 15+ bir Map'te başka bir Memory Tear bul."
     },
     {
       "context": "Threads of the Originator",
       "en": "Find another Memory Tear in a Tier 15+ Map",
-      "tr": "Tier 15+ bir Haritada başka bir Memory Tear bul"
+      "tr": "Tier 15+ bir Map'te başka bir Memory Tear bul"
     },
     {
       "context": "Threads of the Originator",
@@ -2589,12 +2589,12 @@
     {
       "context": "Threads of the Originator",
       "en": "Speak to Eagon in your Hideout to open portals to the Moment of Loneliness.",
-      "tr": "Moment of Loneliness'a portallar açmak için Sığınağında Eagon ile konuş."
+      "tr": "Moment of Loneliness'a portallar açmak için Hideout'unda Eagon ile konuş."
     },
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Speak to Eagon in your Hideout to open portals to the Moment of Loneliness",
-      "tr": "Moment of Loneliness'a portallar açmak için Sığınağında Eagon ile konuş"
+      "tr": "Moment of Loneliness'a portallar açmak için Hideout'unda Eagon ile konuş"
     },
     {
       "context": "Threads of the Originator",
@@ -2619,7 +2619,7 @@
     {
       "context": "Threads of the Originator",
       "en": "Complete the Memory of Loneliness by speaking to Eagon in your Hideout.",
-      "tr": "Sığınağında Eagon ile konuşarak Loneliness Anısı'nı tamamla."
+      "tr": "Hideout'unda Eagon ile konuşarak Loneliness Anısı'nı tamamla."
     },
     {
       "context": "Threads of the Originator",
@@ -2629,17 +2629,17 @@
     {
       "context": "Threads of the Originator (map pin)",
       "en": "Complete the Memory of Loneliness by speaking to Eagon in your Hideout",
-      "tr": "Sığınağında Eagon ile konuşarak Loneliness Anısı'nı tamamla"
+      "tr": "Hideout'unda Eagon ile konuşarak Loneliness Anısı'nı tamamla"
     },
     {
       "context": "Threads of the Originator",
       "en": "Find another Memory Tear in a Tier 14+ Map.",
-      "tr": "Tier 14+ bir Haritada başka bir Memory Tear bul."
+      "tr": "Tier 14+ bir Map'te başka bir Memory Tear bul."
     },
     {
       "context": "Threads of the Originator",
       "en": "Find another Memory Tear in a Tier 14+ Map",
-      "tr": "Tier 14+ bir Haritada başka bir Memory Tear bul"
+      "tr": "Tier 14+ bir Map'te başka bir Memory Tear bul"
     },
     {
       "context": "Threads of the Originator",
@@ -2924,12 +2924,12 @@
     {
       "context": "Confirm Hideout Submission",
       "en": "Hideout submitted.",
-      "tr": "Sığınak gönderildi."
+      "tr": "Hideout gönderildi."
     },
     {
       "context": "Confirm Hideout Submission",
       "en": "Hideout submitted",
-      "tr": "Sığınak gönderildi"
+      "tr": "Hideout gönderildi"
     },
     {
       "context": "Confirm Hideout Submission",

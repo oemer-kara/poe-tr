@@ -65,6 +65,9 @@ Mod her zaman **repair (onarım)**. Metin zaten var, anlamı İngilizce kaynak b
 - **Gruplar:** Blackguards ("Blackguard'lar", "Blackguard'ları"; tek başına duran seçenek etiketi "Blackguards"), Ebony Legion, Eternals ("Eternal'lar"), Eternal Empire, Eternal Legion, Eternal Emperor.
 - **Tekil/çoğul kaynaktaki gibi kalır.** "their mighty Duelist" → "Yüce Duelist gidince". "Yüce Duelist'leri" yanlış: çoğul gibi okunuyor.
 
+- **Boss, unique, görev eşyası, bölge ve grup adları** (kullanıcı kararı, 2026-12-11): oyundaki adıyla İngilizce kalır. Örnek: Doedre Darktongue (Kara Dilli Doedre değil), Shavronne of Umbra, Inquisitor Maligaro, Puppet Mistress, Great White Beast, Mother of Despair, Spinner of Shadows, Master of a Million Faces, King of Swords, Silver Locket, Medicine Chest, Sewer Keys, Fire Dew, Kishara's Star, Deshret's Banner, Deshret's Seal, Sekhema Feather, Awakening Engine, Sceptre of God, Cruel Labyrinth, Gemling Legion, Highgate Legion, Court of Reckoning, Lioneye.
+- **Eşya terimleri** İngilizce kalır: Map (Harita değil), Map Device, Hideout (Sığınak değil), Invitation, Tattoo, Socket, Book of Skill, Gloves, Boots, Helmet, Ring, Quiver, Dagger, Virtue Gem, Corrupted, Item Level... İstisna: oyun içi mini harita ("Haritayı Ortala", "Harita Rehberi") ve diyalogda genel anlamda "silah", "davet etmek" Türkçe kalır.
+
 **Türkçe kalanlar:**
 
 - **Templar tarikatı ve unvanları:** "Tapınakçılar", "Yüce Tapınakçı" (High Templar), "Tarikat" (the Order), "Tapınakçı zulmü"... Sınıf değil, grup. Yaklaşık 60 satır. Kullanıcıya İngilizceye çevrilip çevrilmeyeceği soruldu, henüz cevap yok. Act 2'ye başlamadan önce sorun.
