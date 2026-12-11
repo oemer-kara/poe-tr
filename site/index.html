@@ -55,7 +55,7 @@
   .nav__logo img { width: 28px; height: 28px; border-radius: 6px; }
   .credits > summary::after { content: "Kaynaklar"; }
   .credits[open] > summary::after { content: "Gizle"; }
-  @media (max-width: 639px) { #ceviri .panel { --p-h: 200px; } .hero--product .hero__stage { aspect-ratio: 4 / 3; } }
+  @media (max-width: 639px) { #ceviri .panel { --p-h: 200px; }  }
 </style>
 </head>
 <body>
@@ -117,7 +117,7 @@
       </div>
       <!-- CLIENT FILE key art: img/hero-kirac.jpg, an in-game capture of Commander Kirac's dialogue in Turkish -->
       <div class="hero__stage">
-        <img src="img/hero-kirac.jpg" alt="Oyunda Commander Kirac'ın Türkçe diyaloğu" style="--ly-pos: 50% 62%" fetchpriority="high" data-source="client" data-subject="the patched game">
+        <img class="is-cutout" src="img/hero-kirac.jpg" alt="Oyunda Commander Kirac'ın Türkçe diyaloğu" width="812" height="592" fetchpriority="high" data-source="client" data-subject="the patched game">
       </div>
     </div></div>
   </section>
