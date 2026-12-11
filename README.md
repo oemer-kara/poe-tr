@@ -116,11 +116,11 @@ Oyun dosyalarını değiştirmek Grinding Gear Games'in kullanım şartlarına a
 
 1. [Releases](https://github.com/oemer-kara/poe-tr/releases/latest) sayfasından `PoE-Turkce-Yama.exe` dosyasını indirin. Başka bir şey kurmanız gerekmez.
 2. Oyunu kapatıp programı çalıştırın. Windows "bilinmeyen yayımcı" uyarısı verirse **Ek bilgi → Yine de çalıştır** deyin.
-3. Program oyunu kendisi bulur (Standalone, Steam, Epic). Bulamazsa oyunun klasörünü sorar. `1` ile yamayı kurun.
+3. Program oyunu kendisi bulur (Standalone, Steam, Epic) ve yamanın durumunu gösterir. Bulamazsa **Klasörü değiştir** ile oyunun klasörünü seçin. **Yamayı kur**'a basın.
 
-Oyun her güncellendiğinde yamalı dosyalar İngilizceye dönebilir; programı yeniden çalıştırmanız yeter. Yamayı kaldırmak için programda `2`'yi seçin (ya da launcher'ın dosya doğrulamasını / Steam'in "dosya bütünlüğünü doğrula" seçeneğini kullanın). Bir güncelleme tablo yapısını değiştirirse program o dosyayı atlar ve uyarır; yamanın yeni sürümünü bekleyin.
+Oyun her güncellendiğinde yamalı dosyalar İngilizceye dönebilir; programı yeniden çalıştırmanız yeter. Yamayı kaldırmak için programda **Yamayı kaldır**'a basın (ya da launcher'ın dosya doğrulamasını / Steam'in "dosya bütünlüğünü doğrula" seçeneğini kullanın). Bir güncelleme tablo yapısını değiştirirse program o dosyayı atlar ve uyarır; yamanın yeni sürümünü bekleyin.
 
-Program orijinal dosyaların bir kopyasını `%LOCALAPPDATA%\PoE-Turkce-Yama` klasöründe tutar.
+Program orijinal dosyaların bir kopyasını `%LOCALAPPDATA%\PoE-Turkce-Yama` klasöründe tutar. Her çalıştırmanın günlüğü `logs` alt klasörüne yazılır (programdaki **Log dosyasını aç** bağlantısı); bir sorun bildirirken bu dosyayı ekleyin.
 
 ## Geliştirme
 
@@ -140,7 +140,7 @@ Yamalanan tablolar: `NPCTextAudio`, `NPCTalk`, `Quest`, `QuestStates`, `FlavourT
 
 ### Sürüm çıkarmak
 
-`installer/` tek dosyalık bir .NET programıdır (`PoE-Turkce-Yama.exe`). Çeviriler ve yamalı fontlar exe'nin içine gömülür. Program tabloları oyuncunun kendi oyun dosyaları üzerinde, `patch_dat.mjs` ile aynı yöntemle yamalar; böylece tablo yapısını değiştirmeyen oyun güncellemelerinden sonra da çalışır. .NET 10 SDK ve `tools/VisualGGPK2` gerekir.
+`installer/` tek dosyalık bir .NET (WPF) programıdır (`PoE-Turkce-Yama.exe`). Soldaki fotoğraf: "Ruins of Castle of Pontaningen", Lucas Mathis, Wikimedia Commons, CC BY-SA 2.0; kırpılıp renkleri değiştirildi (`installer/assets/hero.jpg`, aynı lisansla). Çeviriler ve yamalı fontlar exe'nin içine gömülür. Program tabloları oyuncunun kendi oyun dosyaları üzerinde, `patch_dat.mjs` ile aynı yöntemle yamalar; böylece tablo yapısını değiştirmeyen oyun güncellemelerinden sonra da çalışır. .NET 10 SDK ve `tools/VisualGGPK2` gerekir.
 
 ```
 python tools/patch_fonts.py

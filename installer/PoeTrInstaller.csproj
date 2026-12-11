@@ -1,8 +1,11 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <OutputType>Exe</OutputType>
+    <OutputType>WinExe</OutputType>
     <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Version>1.1.0</Version>
+    <Product>Path of Exile Türkçe Yama</Product>
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>PoE-Turkce-Yama</AssemblyName>
     <RootNamespace>PoeTr</RootNamespace>
@@ -11,7 +14,6 @@
     <PublishSingleFile>true</PublishSingleFile>
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
     <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
-    <InvariantGlobalization>true</InvariantGlobalization>
     <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
   </PropertyGroup>
 
@@ -20,7 +22,10 @@
     <Reference Include="LibGGPK2" HintPath="..\tools\VisualGGPK2\LibGGPK2.dll" />
     <Reference Include="LibBundle" HintPath="..\tools\VisualGGPK2\LibBundle.dll" />
     <None Include="..\tools\VisualGGPK2\oo2core_9_win64.dll" CopyToOutputDirectory="PreserveNewest" Link="oo2core_9_win64.dll" />
+    <!-- hero photo: "Ruins of Castle of Pontaningen" by Lucas Mathis, CC BY-SA 2.0, Wikimedia Commons; cropped and colour-graded -->
+    <Resource Include="assets\hero.jpg" />
     <!-- written by tools/build_payload.mjs -->
+    <Using Include="System.IO" /> <!-- WPF projects leave it out of implicit usings -->
     <EmbeddedResource Include="payload\**" LogicalName="payload/%(Filename)%(Extension)" />
   </ItemGroup>
 
