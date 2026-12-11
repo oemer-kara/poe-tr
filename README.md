@@ -119,9 +119,12 @@ Standalone istemci (`Content.ggpk`) için:
 ```
 npm install
 node tools/patch_dat.mjs      # tools/<Tablo>_patched.datc64 dosyalarını üretir (internet gerekir)
-pwsh tools/ggpk.ps1 -Check    # oyundaki tabloların durumunu gösterir
-pwsh tools/ggpk.ps1           # yamalı tabloları Content.ggpk'ye alır (oyun kapalı olmalı)
+python tools/patch_fonts.py   # tools/fonts/<font>_patched.ttf dosyalarını üretir (pip install fonttools)
+pwsh tools/ggpk.ps1 -Check    # oyundaki tabloların ve fontların durumunu gösterir
+pwsh tools/ggpk.ps1           # yamalı tabloları ve fontları Content.ggpk'ye alır (oyun kapalı olmalı)
 ```
+
+Fontin Regular, Bold, Italic (metinler) ve Optimus Princeps'te (düğmeler) `ş Ş ğ Ğ ı İ` harfleri yok; oyun bunları başka bir fontla çiziyordu. `patch_fonts.py` bu harfleri fontun kendi harf ve aksanlarından (s + çengel, g + kısa çizgi, I + nokta) üretir. Orijinal fontlar `tools/fonts/<font>_original.ttf` olarak VisualGGPK2 ile `Art/2DArt/Fonts/` klasöründen çıkarılır (`fontin-regular`, `fontin-bold`, `fontin-italic`, `optimusprincepssemibold`).
 
 Yamalanan tablolar: `NPCTextAudio`, `NPCTalk`, `Quest`, `QuestStates`, `FlavourText`, `ClientStrings`. Orijinal tablolar `tools/<Tablo>_original.datc64` olarak VisualGGPK2 ile `Data/` klasöründen çıkarılır.
 

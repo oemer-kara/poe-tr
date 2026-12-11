@@ -4,6 +4,7 @@ node_modules/
 
 # Binary game data (too large for git)
 tools/*.datc64
+tools/fonts/*.ttf
 tools/VisualGGPK2/
 
 # Exported tables and cache (can be regenerated)
