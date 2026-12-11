@@ -1,10 +1,38 @@
-# Path of Exile - Türkçe Çeviri
+<img src="docs/img/logo.png" width="96" alt="" align="right">
 
-Path of Exile'ın hikâyesini, görev metinlerini, arayüzünü ve eşya alt yazılarını Türkçeye çeviren bir yama. Oyunun resmi Türkçe desteği yok; bu proje metinleri oyunun kendi veri tablolarına yazarak ekler. Çeviri birebir değil, anlamı koruyan doğal Türkçedir. Özel adlar (eşya, bölge, boss, mekanik) ve temel oyun terimleri İngilizce kalır.
+# Path of Exile Türkçe Yama
 
-**Durum:** hikâye, görevler, NPC diyalogları, lig mekanikleri, Divination Card ve eşya alt yazıları ✅ tamamlandı. Arayüz metinlerinin %87'si çevrildi (kalan kısım özel ad). Eşya özellik satırları, eşya adları ve skill açıklamaları çevrilmedi (aşağıya bakın).
+Path of Exile'ı Türkçe oynayın. Hikâye, görevler, NPC diyalogları, 27 lig, arayüz ve eşya alt yazıları dahil 41.000'den fazla metin, tek bir programla kurulur.
 
-## Ekran görüntüleri
+[![İndir](https://img.shields.io/github/v/release/oemer-kara/poe-tr?label=%C4%B0ndir&color=D2A867&style=for-the-badge)](https://github.com/oemer-kara/poe-tr/releases/latest)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Destek%20ol-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge)](https://buymeacoffee.com/oemerkara)
+
+![Türkçe Yama programı](docs/img/yukleyici.png)
+
+## Kurulum
+
+1. [Releases](https://github.com/oemer-kara/poe-tr/releases/latest) sayfasından `PoE-Turkce-Yama.exe` dosyasını indirin. Başka bir şey kurmanız gerekmez.
+2. Oyunu kapatıp programı açın. Windows "bilinmeyen yayımcı" derse **Ek bilgi → Yine de çalıştır**'a basın.
+3. Program oyunu kendisi bulur. Bulamazsa **Klasörü değiştir** ile oyunun klasörünü seçin.
+4. **Neler çevrilsin?** listesinden istediklerinizi işaretleyip **Yamayı kur**'a basın.
+
+Oyun güncellenince bazı metinler İngilizceye dönebilir. Programı yeniden açıp **Yamayı güncelle**'ye basmanız yeter.
+
+Standalone sürümde test edildi. Steam ve Epic sürümleri de destekleniyor ama daha az denendi; sorun çıkarsa aşağıdaki gibi bildirin.
+
+## Neler Türkçe
+
+Programda her bölümü ayrı seçebilirsiniz. Yanlarındaki örnekler çeviriden alınmıştır.
+
+| Bölüm | Metin | Örnek |
+|-------|------:|-------|
+| Hikâye (Act 1-11): diyaloglar, boss replikleri, görevler, görev günlüğü | 4.250 | Merveil: "Çok üşüyorum ve yapayalnızım. Sarıl bana." |
+| Divination Card alt yazıları | 469 | Vinia's Token: "Adını değiştirebilirsin, ama geçmişini değiştiremezsin." |
+| Eşya alt yazıları: unique, harita, scarab, fragman, gem | 2.466 | "Savaş yatışınca kan paslanır." |
+| Arayüz: menüler, düğmeler, ipuçları, hata mesajları, eğitimler | 6.377 | Giriş Yap · Seçenekler · Emeği Geçenler |
+| Lig mekanikleri: 27 lig, Atlas, Einhar, Alva, Jun, Kirac, Zana… | 27.355 | Einhar: "Haha! Yakalandın, aptal canavar." |
+
+Oyunun fontlarında `ş Ş ğ Ğ ı İ` harfleri yoktu; yama bu harfleri fontların kendisine ekler, düğmelerde ve metinlerde düzgün görünürler.
 
 | NPC diyalog seçenekleri | NPC diyaloğu |
 |:--:|:--:|
@@ -18,25 +46,45 @@ Path of Exile'ın hikâyesini, görev metinlerini, arayüzünü ve eşya alt yaz
 |:--:|:--:|:--:|:--:|
 | ![Görev paneli](docs/img/gorev-paneli.png) | ![Görev bildirimi](docs/img/gorev-bildirimi.png) | ![Görev eşyası](docs/img/gorev-esyasi.png) | ![Logbook](docs/img/logbook.png) |
 
-## Neler çevrildi
+### İngilizce kalanlar
 
-| Kategori | Metin | Durum | Klasör |
-|----------|------:|:-----:|--------|
-| Hikâye NPC diyalogları ve boss replikleri (Act 1-11) | 1.874 | ✅ | `act1` ... `act11` |
-| Görev adları | 130 | ✅ | `act*/quests.json` |
-| Görev günlüğü, bildirimler, harita işaretleri | 1.889 | ✅ | `act*/quest_log.json` |
-| NPC diyalog seçenekleri | 693 | ✅ | `act*/dialogue_options.json` |
-| Lig mekanikleri diyalogları (27 lig, Atlas, MTX, boss çığlıkları) | 25.951 | ✅ | `leagues/` |
-| Lig görev adları, günlüğü ve seçenekleri | 1.404 | ✅ | `leagues/` |
-| Eşya alt yazıları (unique, harita, scarab, fragman, gem) | 2.466 | ✅ | `item-flavour/` |
-| Divination Card alt yazıları | 469 | ✅ | `divination-cards/` |
-| Arayüz metinleri (menüler, düğmeler, ipuçları, hata mesajları, eğitimler) | 6.442 / 7.412 | ◐ | `ui/` |
+| Ne | Neden |
+|----|-------|
+| Eşya, skill gem, passive, harita, bölge, boss ve NPC adları | Ticaret siteleri, build rehberleri ve topluluk bu adlarla çalışıyor. |
+| Eşya özellik satırları ("+10% to Fire Resistance") ve skill açıklamaları | Başka dosyalarda duruyorlar; henüz çevrilmedi. |
+| Ctrl+C ile kopyalanan eşya etiketleri ("Item Class", "Requirements"…) | Awakened PoE Trade gibi araçlar bunları İngilizce okuyor. |
+| Temel terimler: Life, Mana, Energy Shield, Stash, Atlas, League… | Eşya satırlarıyla tutarlı kalsın diye. Ekler apostrofla gelir: `Flask'ı`, `Atlas'ta`. |
+| Karakter sınıfları ve seslendirme | Witch, Templar, Marauder… Yalnızca altyazılar çevrildi. |
 
-Toplam 41.000'den fazla metin. Okunan metinler (Labirent tabletleri, Sarn Kütüphanesi kitapları, Vaal mektupları, vitray pencereler, sürgün belgeleri) hikâye çevirisine dahildir.
+## Sorun çözme
 
-### Act durumu
+**"Oyun dosyalarına yazılamadı"**: programa sağ tıklayıp **Yönetici olarak çalıştır**'ı seçin.
 
-Her act'in NPC diyalogları, görevleri ve seçenekleri tamamen çevrildi.
+**"Dosya kullanımda"**: oyunu ve launcher'ı tamamen kapatıp tekrar deneyin.
+
+**Yamayı kaldırmak**: programda **Yamayı kaldır, İngilizceye dön**'e basın. Launcher'ın dosya doğrulaması ya da Steam'in "dosya bütünlüğünü doğrula" seçeneği de oyunu orijinal haline döndürür.
+
+**Bir güncelleme sonrası dosya atlandı**: oyun bir tablonun yapısını değiştirmiş demektir. Program o dosyayı bozmadan atlar; yamanın yeni sürümünü bekleyin.
+
+**Hata bildirmek**: programdaki **Log dosyasını aç** bağlantısı günlüğü açar (`%LOCALAPPDATA%\PoE-Turkce-Yama\logs`). Bu dosyayı bir [issue](https://github.com/oemer-kara/poe-tr/issues) ile paylaşın.
+
+Oyun dosyalarını değiştirmek Grinding Gear Games'in kullanım şartlarına aykırı olabilir. Risk size aittir.
+
+## Destek
+
+Yama ücretsiz ve öyle kalacak. İşinize yaradıysa bir kahve ısmarlayabilirsiniz: [buymeacoffee.com/oemerkara](https://buymeacoffee.com/oemerkara)
+
+## Katkı
+
+### Çeviri ilkeleri
+
+- Birebir çeviri yok. Anlam korunur, cümle Türkçe düşünülmüş gibi kurulur.
+- Her NPC'nin kendi tonu var: [`docs/npc-tones.md`](docs/npc-tones.md).
+- `{0}`, `{1}`, `%s`, `<etiket>` ve satır sonları İngilizce ile aynı sayıda kalır. `npm test` bunu denetler.
+- Aynı terim her yerde aynı çevrilir: [`normalize_text.md`](normalize_text.md). Arayüz kuralları: [`ui/README.md`](ui/README.md).
+
+<details>
+<summary>Act durumu</summary>
 
 | Act | Yer | Görev adı | Görev günlüğü | Seçenek |
 |-----|-----|----------:|--------------:|--------:|
@@ -52,7 +100,10 @@ Her act'in NPC diyalogları, görevleri ve seçenekleri tamamen çevrildi.
 | 10 | Oriath Docks | 9 | 124 | 94 |
 | 11 (Epilogue) | Karui Shores | 8 | 110 | 75 |
 
-### Lig mekanikleri
+</details>
+
+<details>
+<summary>Lig durumu</summary>
 
 <!-- leagues:start -->
 | Lig | Diyalog | Durum |
@@ -86,43 +137,9 @@ Her act'in NPC diyalogları, görevleri ve seçenekleri tamamen çevrildi.
 | `augury` | 519 / 519 | ✅ Tamamlandı |
 <!-- leagues:end -->
 
-### Arayüz
+</details>
 
-`ClientStrings` tablosundaki 7.412 çevrilebilir metinden 6.442'si çevrildi. Geri kalan yaklaşık 970 metin bilerek İngilizce bırakıldı: bölge, boss ve eşya adları, dosya yolları, hata ayıklama etiketleri. Ayrıntı ve kurallar: [`ui/README.md`](ui/README.md).
-
-## Neler çevrilmedi
-
-| Metin | Neden |
-|-------|-------|
-| Eşya özellik (modifier) satırları, ör. "+10% to Fire Resistance" | `.dat` tablosunda değil, `stat_descriptions` metin dosyalarında. Mevcut yama aracı bunlara dokunmuyor. |
-| Eşya, unique, skill gem, passive ve harita adları | Oyun ve topluluk (ticaret siteleri, build rehberleri) bu adlarla çalışıyor. |
-| Skill ve gem açıklamaları, passive skill metinleri | Henüz ele alınmadı. |
-| Bölge, boss ve NPC adları | Özel ad. İngilizce kalır. |
-| Karakter sınıfları | Witch, Templar, Marauder... İngilizce kalır. Sınıf olarak değil tarikat olarak geçen Templar "Tapınakçı" olur. |
-| Temel oyun terimleri (Passive Skill, Life, Mana, Energy Shield, Stash, Atlas, League...) | Eşya satırlarıyla tutarlı kalsın diye İngilizce. Türkçe ekler apostrofla gelir: `Flask'ı`, `Atlas'ta`. |
-| Ses kayıtları | Yalnızca altyazı ve metinler çevrildi, seslendirme İngilizce. |
-| Konsol metinleri (`XBoxText`, `PlaystationText`) | Bilgisayar sürümünde kullanılmıyor. |
-
-## Çeviri ilkeleri
-
-- Birebir çeviri yok. Anlam korunur, cümle Türkçe düşünülmüş gibi kurulur.
-- Her NPC'nin kendi tonu var: [`docs/npc-tones.md`](docs/npc-tones.md).
-- `{0}`, `{1}`, `%s`, `<etiket>` ve satır sonları İngilizce ile aynı sayıda kalır. `npm test` bunu denetler.
-- Aynı terim her yerde aynı çevrilir. Doğallaştırma turunun notları: [`normalize_text.md`](normalize_text.md).
-
-## Kurulum
-
-Oyun dosyalarını değiştirmek Grinding Gear Games'in kullanım şartlarına aykırı olabilir. Risk size aittir.
-
-1. [Releases](https://github.com/oemer-kara/poe-tr/releases/latest) sayfasından `PoE-Turkce-Yama.exe` dosyasını indirin. Başka bir şey kurmanız gerekmez.
-2. Oyunu kapatıp programı çalıştırın. Windows "bilinmeyen yayımcı" uyarısı verirse **Ek bilgi → Yine de çalıştır** deyin.
-3. Program oyunu kendisi bulur (Standalone, Steam, Epic) ve yamanın durumunu gösterir. Bulamazsa **Klasörü değiştir** ile oyunun klasörünü seçin. **Neler çevrilsin?** listesinden istediklerinizi işaretleyin (hikâye, Divination Card ve eşya alt yazıları, arayüz, lig mekanikleri; her birinin yanında örnek bir satır var), sonra **Yamayı kur**'a basın. Seçimi sonradan değiştirip **Seçimi uygula** diyebilirsiniz.
-
-Oyun her güncellendiğinde yamalı dosyalar İngilizceye dönebilir; programı yeniden çalıştırmanız yeter. Yamayı kaldırmak için programda **Yamayı kaldır**'a basın (ya da launcher'ın dosya doğrulamasını / Steam'in "dosya bütünlüğünü doğrula" seçeneğini kullanın). Bir güncelleme tablo yapısını değiştirirse program o dosyayı atlar ve uyarır; yamanın yeni sürümünü bekleyin.
-
-Program orijinal dosyaların bir kopyasını `%LOCALAPPDATA%\PoE-Turkce-Yama` klasöründe tutar. Her çalıştırmanın günlüğü `logs` alt klasörüne yazılır (programdaki **Log dosyasını aç** bağlantısı); bir sorun bildirirken bu dosyayı ekleyin.
-
-## Geliştirme
+### Geliştirme
 
 Standalone istemci (`Content.ggpk`) için yamayı elle kurmak:
 
@@ -138,9 +155,9 @@ Fontin Regular, Bold, Italic (metinler) ve Optimus Princeps'te (düğmeler) `ş 
 
 Yamalanan tablolar: `NPCTextAudio`, `NPCTalk`, `Quest`, `QuestStates`, `FlavourText`, `ClientStrings`. Orijinal tablolar `tools/<Tablo>_original.datc64` olarak VisualGGPK2 ile `Data/` klasöründen çıkarılır.
 
-### Sürüm çıkarmak
+#### Sürüm çıkarmak
 
-`installer/` tek dosyalık bir .NET (WPF) programıdır (`PoE-Turkce-Yama.exe`). Soldaki fotoğraf: "Ruins of Castle of Pontaningen", Lucas Mathis, Wikimedia Commons, CC BY-SA 2.0; kırpılıp renkleri değiştirildi (`installer/assets/hero.jpg`, aynı lisansla). Çeviriler ve yamalı fontlar exe'nin içine gömülür. Program tabloları oyuncunun kendi oyun dosyaları üzerinde, `patch_dat.mjs` ile aynı yöntemle yamalar; böylece tablo yapısını değiştirmeyen oyun güncellemelerinden sonra da çalışır. .NET 10 SDK ve `tools/VisualGGPK2` gerekir.
+`installer/` tek dosyalık bir .NET (WPF) programıdır (`PoE-Turkce-Yama.exe`). Çeviriler ve yamalı fontlar exe'nin içine gömülür. Program tabloları oyuncunun kendi oyun dosyaları üzerinde, `patch_dat.mjs` ile aynı yöntemle yamalar; böylece tablo yapısını değiştirmeyen oyun güncellemelerinden sonra da çalışır. .NET 10 SDK ve `tools/VisualGGPK2` gerekir.
 
 ```
 python tools/patch_fonts.py
@@ -150,7 +167,7 @@ release/PoE-Turkce-Yama.exe --verify tools                         # patch_dat.m
 gh release create vX.Y release/PoE-Turkce-Yama.exe --draft
 ```
 
-## Proje yapısı
+### Proje yapısı
 
 ```
 act1 ... act11/       # act başına NPC diyalogları, görevler, günlük, seçenekler
@@ -168,4 +185,4 @@ Dosya biçimleri: NPC diyalogları `{npc, act, dialogues: [{id, topic, en, tr}]}
 
 ## Lisans
 
-MIT
+MIT. Programdaki fotoğraf: "Ruins of Castle of Pontaningen", Lucas Mathis, Wikimedia Commons, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); kırpılıp renkleri değiştirildi (`installer/assets/hero.jpg`, aynı lisansla).

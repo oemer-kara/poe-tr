@@ -8,6 +8,8 @@
     <Product>Path of Exile Türkçe Yama</Product>
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>PoE-Turkce-Yama</AssemblyName>
+    <!-- drawn by tools/make_icon.py -->
+    <ApplicationIcon>assets\icon.ico</ApplicationIcon>
     <RootNamespace>PoeTr</RootNamespace>
     <RuntimeIdentifier>win-x64</RuntimeIdentifier>
     <SelfContained>true</SelfContained>
