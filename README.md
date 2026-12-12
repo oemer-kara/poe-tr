@@ -6,6 +6,7 @@ Path of Exile'ı Türkçe oynayın. Hikâye, görevler, NPC diyalogları, 27 lig
 
 [![İndir](https://img.shields.io/github/v/release/oemer-kara/poe-tr?label=%C4%B0ndir&color=D2A867&style=for-the-badge)](https://github.com/oemer-kara/poe-tr/releases/latest)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Destek%20ol-FFDD00?logo=buymeacoffee&logoColor=black&style=for-the-badge)](https://buymeacoffee.com/oemerkara)
+[![Discord](https://img.shields.io/badge/Discord-Toplulu%C4%9Fa%20kat%C4%B1l-5865F2?logo=discord&logoColor=white&style=for-the-badge)](https://discord.gg/93AzwA8bSS)
 
 ![Türkçe Yama programı](docs/img/yukleyici.png)
 
@@ -68,13 +69,15 @@ Oyunun fontlarında `ş Ş ğ Ğ ı İ` harfleri yoktu; yama bu harfleri fontlar
 
 **Bir güncelleme sonrası dosya atlandı**: oyun bir tablonun yapısını değiştirmiş demektir. Program o dosyayı bozmadan atlar; yamanın yeni sürümünü bekleyin.
 
-**Hata bildirmek**: programdaki **Log dosyasını aç** bağlantısı günlüğü açar (`%LOCALAPPDATA%\PoE-Turkce-Yama\logs`). Bu dosyayı bir [issue](https://github.com/oemer-kara/poe-tr/issues) ile paylaşın.
+**Hata bildirmek**: programdaki **Log dosyasını aç** bağlantısı günlüğü açar (`%LOCALAPPDATA%\PoE-Turkce-Yama\logs`). Bu dosyayı bir [issue](https://github.com/oemer-kara/poe-tr/issues) ile paylaşın ya da [Discord sunucusunda](https://discord.gg/93AzwA8bSS) sorun.
 
 Oyun dosyalarını değiştirmek Grinding Gear Games'in kullanım şartlarına aykırı olabilir. Risk size aittir.
 
 ## Destek
 
 Yama ücretsiz ve öyle kalacak. İşinize yaradıysa bir kahve ısmarlayabilirsiniz: [buymeacoffee.com/oemerkara](https://buymeacoffee.com/oemerkara)
+
+Soru, öneri ve çeviri hataları için Discord sunucusu: [discord.gg/93AzwA8bSS](https://discord.gg/93AzwA8bSS)
 
 ## Katkı
 
